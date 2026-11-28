@@ -1,12 +1,7 @@
 #!/usr/bin/env python3
 """Verificador de consistência do Monitor El Niño Brasil — MARÉ.
 Cruza dados, índice, HTML e README; falha ruidosamente em qualquer divergência.
-
-Caminhos relativos ao próprio arquivo (não ao diretório de trabalho nem a um
-sandbox específico) — corrigido em 26/08/2026: a versão anterior usava um
-caminho absoluto fixo (/home/claude/build/...) que só existia no sandbox de
-edição e faria este portão BLOQUEANTE quebrar com FileNotFoundError em
-qualquer outro ambiente real (a Action do GitHub, a máquina de quem publica)."""
+Caminhos relativos ao próprio arquivo (história: docs/HISTORICO_DE_REGIMES.md)."""
 import json, re, sys
 from pagina_completa import ler_pagina
 from pathlib import Path
@@ -30,13 +25,8 @@ transf = json.load(open(f"{D}/transferencias.json"))
 atos_resposta = json.load(open(f"{D}/atos_resposta.json"))
 
 CATS = {"plano","plano_antigo","plano_elaboracao","estrutura","decreto","coberto_estadual","nao_el_nino","nao_localizado","nao_verificado",
-        # 08/10/2026 (D1, §104): plano CITADO por fonte oficial cujo documento nao foi
-        # localizado. Credito 0, como as outras ausencias. Nao e peso novo: e a classe de
-        # ausencia aplicada a quem estava na de presenca, e por isso `CRED_POP` nao muda
-        # -- `CRED_POP.get(cat, 0.0)` ja devolve zero, e as constantes seguem congeladas.
-        "plano_nomeado"}  # v3.0: estrutura (§5.1-bis)
-# 25/09/2026 (§222): era uma cópia, e ficou para trás quando o canal dos diários consorciados
-# passou a produzir dado de verdade. O conjunto agora vem de quem produz — mesma lição do §213.
+        "plano_nomeado"}  # citado sem documento: crédito 0 (D1, §104)  # v3.0: estrutura (§5.1-bis)
+# Canais vêm de quem produz (§222).
 from coletores_base import CANAIS_ATO, hoje_editorial  # noqa: E402
 CANAIS = set(CANAIS_ATO)
 
@@ -47,9 +37,7 @@ for r in municipios:
     for k in ("nome","uf","documento","data","fonte","lat","lon"):
         if k not in r: erro(f"campo ausente {k}: {r.get('nome')}")
 
-# 1b. Atos de resposta (data/atos_resposta.json — eventos de decreto de emergência,
-# NUNCA pontuam; arquivo separado de municipios.json porque é log de eventos, não
-# status por município — ver _governanca do arquivo, achado de 31/08/2026).
+# 1b. Atos de resposta (data/atos_resposta.json): log de eventos de decreto, nunca pontuam.
 _vistos_atos = set()
 for e in atos_resposta["eventos"]:
     for k in ("nome","uf","data","causa","decreto","fonte","lat","lon","canal"):
@@ -75,13 +63,10 @@ for uf, v in pct.items():
     calc = round(100*v["com_ato"]/v["total"], 2)
     if abs(calc - v["pct"]) > 0.011: erro(f"{uf}: pct divergente ({v['pct']} vs {calc})")
 
-# 3b. percentual_uf.json REALMENTE deriva de municipios.json (não apenas consistente
-# consigo mesmo — pega o caso de editar municipios.json e esquecer de rodar
-# recalcular_mare.py --write; achado e corrigido em 26/08/2026)
+# 3b. percentual_uf.json deriva de municipios.json pela contagem do motor (idade do plano conta).
 sys.path.insert(0, str(RAIZ))
 from recalcular_mare import categoria_que_conta, derivar_percentual_uf
 from aplicar_promocoes_do_juiz import municipios_do_cadastro
-# 17/11/2026: a contagem é a do motor — a idade do plano muda a categoria que conta.
 _cod = {(m["nome"], m["uf"]): f"{m['codigo_ibge']:07d}"
         for m in json.load(open(RAIZ / "data" / "municipios_ibge_referencia.json", encoding="utf-8"))}
 _cad = municipios_do_cadastro()
@@ -100,9 +85,7 @@ for uf, esperado in _pct_esperado.items():
                  f"{campo}={real.get(campo)}, deveria ser {esperado.get(campo)} "
                  f"(rode: python3 recalcular_mare.py --write)")
 
-# 4. Índice v3.1: total = média dos 3 componentes; média nacional vs veredito no HTML.
-# Os componentes mudaram de nome em 30/09/2026: `estado` (média de estrutura e instrumento) e
-# `antecipacao` (régua temporal) saíram; entraram `instrumento`, `estrutura` e `cobertura_pop`.
+# 4. Índice v3.1: total = média de instrumento, estrutura e cobertura_pop; média nacional vs veredito no HTML.
 for uf, v in indice.items():
     calc = round((v["instrumento"]+v["estrutura"]+v["cobertura_pop"])/3, 1)
     if abs(calc - v["total"]) > 0.06: erro(f"MARÉ {uf}: total ≠ média dos componentes ({v['total']} vs {calc})")
@@ -113,11 +96,7 @@ soma = sum(r["valor"] for r in transf["repasses_rs"])
 if soma != 32300000: erro(f"repasses RS somam {soma}, esperado 32300000")
 if not all("lat" in r for r in transf["repasses_rs"]): erro("repasse RS sem geocodificação")
 
-# 6. Números no pacote + (se presente) paridade com a prévia single-file.
-# O single-file é um artefato de PRÉVIA gerado à parte para revisão em chat —
-# não faz parte do pacote publicado e não existe em CI nem na máquina de quem
-# publica. A checagem de paridade roda apenas quando ele existe (sessão de
-# edição); nos demais ambientes, é pulada com aviso, não falha o portão.
+# 6. Números no pacote + paridade com a prévia single-file, só quando ela existe (fora disso, aviso).
 pk = ler_pagina(RAIZ / "index.html")
 ver = f"{media:.1f}".replace(".", ",")
 if f'id="gaugeNum">{ver}<' not in pk: erro(f"pacote: veredito (gaugeNum) ≠ média nacional {ver}")
@@ -148,11 +127,7 @@ readme = open(RAIZ / "README.md", encoding="utf-8").read()
 for termo in ["v2.1", "declaração vale metade", "MARÉ", "canal", "0,4", "0,5"]:
     if termo.lower() not in readme.lower(): aviso(f"README sem menção a: {termo}")
 
-# 8. FIGURAS: mapas e gráficos da página dedicada versus dados e classificação canônica
-# (portão criado em 27/08/2026 após o caso chartAreas/COBRADE e o aria fóssil; migrado
-# em 31/08/2026 de index.html para defesa-civil.html, quando mapas/gráficos ganharam
-# página própria — CONSIST também deixou de ser JS embutido e virou data/consist.json,
-# fonte única compartilhada pelas duas páginas que ainda precisam dele.)
+# 8. FIGURAS: defesa-civil.html e data/consist.json versus dados e classificação canônica.
 import re as _re
 _h = ler_pagina(RAIZ / "defesa-civil.html")
 _est = json.load(open(RAIZ / "data" / "estados.json", encoding="utf-8"))
@@ -165,7 +140,6 @@ if _sem != _lac: erro(f"figuras: consist.json SEM difere dos LAC: {sorted(_sem ^
 for _u, _v in _cons.items():
     if (_v["cat"] == "SEM") != _v["instr"].startswith("Nenhum"):
         erro(f"figuras: consist.json {_u} cat×instr inconsistentes")
-# 25/10/2026: a tabela COBRADE de saude.js (AREAS) saiu — nenhum elemento da página a lia; o portão que a cobrava saiu com ela.
 for _n in _re.findall(r"(\d+) munic[íi]pios verificados", _h):
     if int(_n) != len(municipios):
         erro(f"figuras: contagem fóssil de municípios verificados: {_n} × banco {len(municipios)}")
@@ -176,8 +150,7 @@ if _mR:
     if len(_ufsR & _nao_lac | _ufsR & _lac) != 27:
         aviso(f"figuras: RISCO_UF (proteja-se) com {len(_ufsR)} UFs reconhecidas")
 
-# 10. SELOS (31/08/2026): um por UF + nacional, regravados pelo pipeline; o número
-# dentro de cada SVG precisa ser o do índice publicado (e a faixa, a mesma do site).
+# 10. SELOS: um por UF + nacional; o número no SVG é o do índice publicado.
 _selos = RAIZ / "selos"
 if not _selos.exists():
     erro("selos/ ausente — rode gerar_selos.py")
@@ -193,7 +166,7 @@ else:
     if not (_selos / "mare-brasil.svg").exists():
         erro("selo nacional ausente: selos/mare-brasil.svg")
 
-# 11. FEEDS (31/08/2026): 27 UFs + nacional, Atom bem formado, e o histórico existe.
+# 11. FEEDS: 27 UFs + nacional, Atom bem formado, e o histórico existe.
 _feeds = RAIZ / "feeds"
 if not _feeds.exists() or not (RAIZ / "data" / "historico_mudancas.json").exists():
     erro("feeds/ ou data/historico_mudancas.json ausente — rode gerar_feeds.py")
@@ -208,7 +181,7 @@ else:
         except _ET.ParseError as _e:
             erro(f"feed {_p.name} mal formado: {_e}")
 
-# 12. DADOS ABERTOS (31/08/2026): os CSVs exportados têm exatamente as linhas dos JSON de origem.
+# 12. DADOS ABERTOS: os CSVs exportados têm exatamente as linhas dos JSON de origem.
 _da = RAIZ / "dados-abertos"
 if not _da.exists():
     erro("dados-abertos/ ausente — rode gerar_dados_abertos.py")
@@ -226,18 +199,14 @@ else:
     if "zenodo.XXXXXXX" not in (RAIZ / "CITATION.cff").read_text(encoding="utf-8") and "doi" not in (RAIZ / "CITATION.cff").read_text(encoding="utf-8").lower():
         erro("CITATION.cff sem o bloco de DOI (placeholder ou valor)")
 
-# 9. NOMENCLATURA DAS FAIXAS — os quatro nomes precisam ser idênticos em todo lugar
-# (portão criado em 31/08/2026, na quarta renomeação: a METODOLOGIA estava com uma
-# nomenclatura e o site com outra, sem que nada acusasse).
+# 9. NOMENCLATURA DAS FAIXAS: os quatro nomes idênticos em todo lugar.
 FAIXAS = ["estágio inicial", "em construção", "consolidado", "avançado"]
 APOSENTADOS = ["ponto de partida", "caminho aberto", "avanço consistente", "referência nacional",
                "em desenvolvimento", "em consolidação"]
 _alvos = {
-    # 09/09/2026: a pílula da inicial lê nome e cor de MonitorMapas.PALETA.faixaRotulo/faixas (paleta semântica única)
     "assets/mapas.js (faixaRotulo)": _re.search(r"faixaRotulo:\s*\{(.*?)\}", open(RAIZ / "assets" / "mapas.js", encoding="utf-8").read()).group(1).lower(),
     "index.html (PDF)": _re.search(r"const fx = v\.total < 25 \? (.*?);", _h_idx := ler_pagina(RAIZ / "index.html")).group(1).lower(),
     "index.html (régua)": _re.search(r'<div class="gauge-tick-labels">[\s\S]*?<div class="gauge-ends">[\s\S]*?</div>', _h_idx).group(0).lower(),
-    # v3.1 §4: "Como ler" virou três frases sem a lista de faixas; a régua do medidor e o PDF seguem verificados
     "METODOLOGIA.md": _re.search(r"Quarta renomeação[^\n]*", open(RAIZ / "METODOLOGIA.md", encoding="utf-8").read()).group(0).lower(),
     "gerar_pdf_indice.py": _re.search(r"Faixas \(estágio[^\"]*", open(RAIZ / "gerar_pdf_indice.py", encoding="utf-8").read()).group(0).lower(),
 }
@@ -252,22 +221,16 @@ if _velhos: erro(f"faixas: nomenclatura aposentada ainda no site: {_velhos}")
 
 print(f"municípios={len(municipios)} pontos={len(pontos)} UFs pct={len(pct)} UFs índice={len(indice)} média MARÉ={media}")
 if AVISOS: print("AVISOS:"); [print("  ⚠", a) for a in AVISOS]
-# ── Portão de natureza dos instrumentos estaduais (29/08/2026) ──────────────
-# Impede a classe de erro encontrada na revisão de 29/08/2026 (AC/PE): ato de
-# resposta (situação de emergência do rito SINPDEC) pontuado como instrumento
-# ex-ante. Regras bloqueantes: (1) sincronia estados.json ↔ ESTADOS do motor;
-# (2) status pontuável exige natureza_doc "ex-ante"; (3) doc com léxico de
-# emergência + natureza "ex-ante" exige justificativa_ex_ante preenchida
-# (teste do objeto declarado — casos legítimos: emergência ambiental/climática
-# PREVENTIVA, como MS e AM). Cards de capitais com léxico sem a fórmula de
-# registro ("não pontua"/"registro") geram aviso.
+# ── Natureza dos instrumentos estaduais: (1) estados.json ↔ ESTADOS do motor; (2) status
+# pontuável exige natureza_doc "ex-ante"; (3) léxico de emergência + "ex-ante" exige
+# justificativa_ex_ante; card de capital com léxico sem "não pontua"/"registro" gera aviso.
 try:
     _est = json.load(open(f"{D}/estados.json"))
     sys.path.insert(0, str(RAIZ))
     sys.path.insert(0, str(RAIZ / "scripts"))
     from recalcular_mare import ESTADOS as _MOTOR
     from validar_dicionario import get_sinalizadores_resposta
-    _SINAIS = get_sinalizadores_resposta()  # fonte única: data/dicionario_busca.json (29/08/2026)
+    _SINAIS = get_sinalizadores_resposta()  # fonte única: data/dicionario_busca.json
     _LEX = re.compile("|".join(re.escape(s) for s in _SINAIS), re.I)
     for _u in _est["ufs"]:
         _uf = _u["uf"]
@@ -287,12 +250,7 @@ try:
 except Exception as _e:
     erro(f"portão de natureza falhou ao executar: {_e}")
 
-# ── Portão de segredos (C10, achado do auditor, 30/08/2026) ─────────────────
-# A chave de API não é parte do projeto — é credencial pessoal, como senha de
-# e-mail. Este portão bloqueia se um .env.example deixar de ser modelo (algum
-# dos três valores preenchido) ou se um arquivo .env real (com segredo de
-# verdade) escapar do .gitignore e acabar no pacote/commit. Nunca decodifica
-# nem imprime o valor encontrado — só aponta o arquivo e a variável.
+# ── Segredos (C10): .env.example só modelo, .env no .gitignore, nenhum *.env real; nunca imprime o valor.
 try:
     _env_ex = (RAIZ / ".env.example").read_text(encoding="utf-8")
     for _linha in _env_ex.splitlines():
@@ -307,7 +265,7 @@ try:
 except Exception as _e:
     erro(f"portão de segredos falhou ao executar: {_e}")
 
-# ── Portões v2.2.4 (doc de redesenho 02/09/2026, §2, §3, §6) ────────────────
+# ── Portões v2.2.4 (§2, §3, §6) ──
 try:
     from coletores_base import ler_log
     _lg = ler_log()   # item 4
@@ -359,7 +317,7 @@ try:
 except Exception as _e:
     erro(f"portão da verificação municipal falhou ao executar: {_e}")
 
-# ── Portão E10 (v2.3, 02/09/2026): nenhum campo de autor de emenda parlamentar em data/ ──
+# ── Portão E10: nenhum campo de autor de emenda parlamentar em data/ ──
 try:
     import pathlib as _pl, re as _re
     _CAMPOS = _re.compile(r'"(nomeAutor|codigoAutor|autor_emenda|nome_autor|codigo_autor|parlamentar|nomeParlamentar|autorEmenda)"', _re.I)
@@ -380,16 +338,13 @@ try:
 except Exception as _e:
     erro(f"portão de fósseis falhou ao executar: {_e}")
 
-# ── v3.1 (06/09/2026), PR-N1 ──────────────────────────────────────────────────────────────
+# ── v3.1, PR-N1 ──
 # (1) datas de edição/corte só via meta.json: nenhuma data literal junto de 'corte desta edição',
 #     'última verificação:' ou 'última atualização:' no HTML estático (fora de <script>);
 # (2) congelamento das constantes do motor no defeso (Errata C25): hash em data/congelamento_defeso.json.
 try:
     import glob as _g, re as _re2, pathlib
-    # 03/10/2026: `mudancas.html` é gerada do CHANGELOG e publica o registro histórico. As datas
-    # que aparecem nela são CITAÇÃO de uma edição passada — "a nota dizia 'Última verificação:
-    # 24/09/2026'" —, não o carimbo desta edição, que é o que este portão existe para barrar.
-    # Exigir que o histórico não cite data seria exigir que ele não diga o que aconteceu.
+    # mudancas.html cita datas de edições passadas; não é carimbo desta edição.
     _SEM_CARIMBO = {"mudancas.html"}
     for _f in sorted(_g.glob(str(RAIZ / "*.html"))):
         if pathlib.Path(_f).name in _SEM_CARIMBO:
@@ -416,12 +371,7 @@ try:
             def _bloco(n):
                 _m = _re3.search(r"^%s\s*=\s*(\{.*?\n\}|\{[^\n]*\}|[0-9.]+)" % n, _src, _re3.S | _re3.M)
                 return _m.group(0) if _m else f"{n} AUSENTE"
-            # 30/09/2026 (defeito exposto pela v3.1): a lista congelava as CONSTANTES, não a
-            # FÓRMULA. A v3.1 trocou os três componentes, moveu a média nacional de 46,6 para
-            # 45,3 e mudou nove UFs de faixa sem tocar em nenhum dos cinco nomes acima — e este
-            # portão passou verde. Congelar constante e deixar a fórmula solta é congelar a
-            # fechadura e deixar a porta aberta. Entram na conta a escala da v3.1, o mapa de
-            # recorrentes atualizados e a expressão que monta os componentes em calcular().
+            # Congela constantes E a fórmula que monta os componentes em calcular().
             _comp = _re3.search(r'if versao == "v3\.1":.*?comp\.append\(\[.*?\]\)',
                                 _src, _re3.S)
             _formula = _comp.group(0) if _comp else "MONTAGEM DOS COMPONENTES AUSENTE"
@@ -432,11 +382,7 @@ try:
                                          + [_formula]).encode()).hexdigest()
             if _h != _cfg["hash_constantes"]:
                 erro(f"congelamento (Errata C25): constantes do motor mudaram dentro do defeso ({_cfg['desde']}–{_cfg['ate']}); exige errata pública")
-            # Errata C26 (23/09/2026): a trava do C25 congelava num só hash as REGRAS e a CLASSIFICAÇÃO
-            # POR UF (ESTADOS, ESTRUTURA), que é dado. O C6 sempre admitiu correção de dado que viole
-            # regra de prova, "com errata e efeito declarado em pontos por UF" — e a trava tornava isso
-            # impossível. A saída não é afrouxar: é exigir que cada troca de hash deixe errata pública
-            # ENCADEADA. Sem esta conferência, trocar o hash à mão bastaria, e a errata seria enfeite.
+            # Errata C26: cada troca de hash exige errata pública encadeada.
             _orig = _cfg.get("hash_original_05_09")
             _err = _cfg.get("erratas") or []
             if _cfg["hash_constantes"] != (_orig or _cfg["hash_constantes"]) or _err:
@@ -446,10 +392,7 @@ try:
                 for _i, _e in enumerate(_err, 1):
                     for _c in ("codigo", "data", "motivo", "efeito_por_uf", "hash_anterior", "hash_novo"):
                         if _c == "efeito_por_uf":
-                            # §202: efeito_por_uf vazio pode significar duas coisas OPOSTAS — nenhuma UF
-                            # foi afetada, ou ninguém preencheu. Vazio só passa quando o efeito nacional
-                            # CORROBORA explicitamente que são zero UFs; caso contrário é omissão, e
-                            # omissão numa errata de mudança de regra é exatamente o que não pode passar.
+                            # §202: vazio só passa com efeito_nacional.ufs_afetadas == 0.
                             if _c not in _e:
                                 erro(f"congelamento: errata {_i} sem campo obrigatório 'efeito_por_uf' (C26)")
                             elif not _e.get(_c) and (_e.get("efeito_nacional") or {}).get("ufs_afetadas") != 0:
@@ -467,25 +410,17 @@ try:
 except Exception as _e:
     erro(f"portão de congelamento falhou ao executar: {_e}")
 
-# ── PR-N0 §1.6 (06/09/2026): canal de diários e detector de defeso ─────────────────────────
+# ── PR-N0 §1.6: canal de diários e detector de defeso ─────────────────────────
 try:
     import json as _j0
     from coletores_base import ler_log
     _lg = ler_log()   # item 4
-    # 25/09/2026 (§213): era uma cópia, e ficou para trás quando o §194 criou
-    # `sem_edicao_no_periodo` — o portão reprovou 86 execuções legítimas. O conjunto agora vem de
-    # quem produz as decisões, para que as duas listas não possam divergir de novo.
+    # Decisões vêm de quem as produz (§213).
     from coletar_diarios_municipais import DECISOES_DOM as _DEC_DOM
-    _ruins = [e for e in _lg.get("execucoes", []) if e.get("canal") == "DOM" and (e.get("data") or "") >= "2026-09-07"   # a partir da primeira rodada após o §1.2 (a de 06/09 6h ainda era o varredor em lote)
+    _ruins = [e for e in _lg.get("execucoes", []) if e.get("canal") == "DOM" and (e.get("data") or "") >= "2026-09-07"
               and e.get("decisao") not in _DEC_DOM]
     if _ruins: erro(f"log DOM com decisão fora do conjunto do canal ({', '.join(_DEC_DOM)}) em {len(_ruins)} execução(ões) desde 06/09 — ex.: {_ruins[0].get('decisao')!r} {str(_ruins[0].get('resultados'))[:60]!r}")
-    # 'nada localizado' municipal exige cobertura confirmada (cobertura_qd = true) ou bateria completa (§4.1.2)
-    # 11/10/2026 (A3-15 do relatório D): a checagem lia `cobertura_qd` e `bateria_completa` do
-    # registro — campos que o arquivo não tem desde a reestruturação — e nunca disparava. O esquema
-    # em vigor é o que `recalcular_mare.verificacao_municipal` escreve: nível em
-    # {nao_verificado, nacional, estadual, municipal_completo} e achado no conjunto que pontua ou
-    # nulo. "municipal_completo" só nasce do log com a bateria inteira (§4.1.2), então a negativa
-    # municipal já tem cobertura por construção; o que se confere aqui é o vocabulário fechado.
+    # Vocabulário fechado de verificacao_municipal (esquema de recalcular_mare.verificacao_municipal).
     _vm = _j0.load(open(RAIZ / "data" / "verificacao_municipal.json", encoding="utf-8"))
     _NIVEIS = ("nao_verificado", "nacional", "estadual", "municipal_completo")
     _ACHADOS = (None, "plano", "plano_antigo", "plano_elaboracao", "estrutura", "coberto_estadual",
