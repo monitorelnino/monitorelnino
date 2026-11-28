@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-28 · #2199 · Redução: história do `verificar_consistencia.py` ao HISTORICO
+
+Comentários datados do portão de consistência viram uma linha de regra; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. Nenhuma mudança de comportamento (AST idêntica). Código +28/−93 (−65 líquidas).
+
 ## 2026-11-28 · #2189 · União de pistas: o veredito vem inteiro de um lado
 
 Na união pela base comum da fila de pistas, `juiz_tentativas` passa a somar as tentativas dos dois lados, e `juiz`, `status` e `proxima_tentativa_em` vêm do mesmo lado: veredito novo vence adiamento; o mais recente vence; no mesmo dia, duas recusas ficam com a da `main` e a outra vai para `juiz_historico`. Fecha a recusa de 27/11 (robo-registro#483).
