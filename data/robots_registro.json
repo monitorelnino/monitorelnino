@@ -12725,7 +12725,7 @@
    "status_robots": "proibe",
    "crawl_delay": null,
    "primeiro_acesso": "2026-10-24",
-   "total_acessos": 4,
+   "total_acessos": 6,
    "acessos": [
     {
      "url": "https://acailandia.ma.gov.br/",
@@ -12750,9 +12750,21 @@
      "quando": "2026-11-26T14:14:50Z",
      "origem": "descobrir_planos/portal",
      "cliente": "MonitorElNinoBrasil/2.2.4"
+    },
+    {
+     "url": "https://acailandia.ma.gov.br/",
+     "quando": "2026-11-28T19:42:50Z",
+     "origem": "robo",
+     "cliente": "MonitorElNinoBrasil/2.2.4"
+    },
+    {
+     "url": "https://acailandia.ma.gov.br/",
+     "quando": "2026-11-28T19:42:58Z",
+     "origem": "descobrir_planos/portal",
+     "cliente": "MonitorElNinoBrasil/2.2.4"
     }
    ],
-   "ultimo_acesso": "2026-11-26"
+   "ultimo_acesso": "2026-11-28"
   },
   "santaines.ma.gov.br": {
    "status_robots": "proibe",
@@ -17510,7 +17522,7 @@
    "status_robots": "permite",
    "crawl_delay": null,
    "primeiro_acesso": "2026-11-16",
-   "total_acessos": 9,
+   "total_acessos": 10,
    "acessos": [
     {
      "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fc%20%3Fu%20WHERE%20%7B%20%3Fm%20wdt%3AP1585%20%3Fc%20%3B%20wdt%3AP856%20%3Fu%20.%20%7D",
@@ -17563,6 +17575,12 @@
     {
      "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fc%20%3Fu%20WHERE%20%7B%20%3Fm%20wdt%3AP1585%20%3Fc%20%3B%20wdt%3AP856%20%3Fu%20.%20%7D",
      "quando": "2026-11-28T09:18:09Z",
+     "origem": "robo",
+     "cliente": "MonitorElNinoBrasil/2.2.4"
+    },
+    {
+     "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fc%20%3Fu%20WHERE%20%7B%20%3Fm%20wdt%3AP1585%20%3Fc%20%3B%20wdt%3AP856%20%3Fu%20.%20%7D",
+     "quando": "2026-11-28T19:39:22Z",
      "origem": "robo",
      "cliente": "MonitorElNinoBrasil/2.2.4"
     }
@@ -21527,31 +21545,43 @@
    "status_robots": "proibe",
    "crawl_delay": null,
    "primeiro_acesso": "2026-11-26",
-   "total_acessos": 1,
+   "total_acessos": 2,
    "acessos": [
     {
      "url": "https://barradomendes.ba.gov.br/",
      "quando": "2026-11-26T16:09:41Z",
      "origem": "robo",
      "cliente": "MonitorElNinoBrasil/2.2.4"
+    },
+    {
+     "url": "https://barradomendes.ba.gov.br/",
+     "quando": "2026-11-28T21:10:27Z",
+     "origem": "robo",
+     "cliente": "MonitorElNinoBrasil/2.2.4"
     }
    ],
-   "ultimo_acesso": "2026-11-26"
+   "ultimo_acesso": "2026-11-28"
   },
   "www.barradomendes.ba.gov.br": {
    "status_robots": "proibe",
    "crawl_delay": null,
    "primeiro_acesso": "2026-11-26",
-   "total_acessos": 1,
+   "total_acessos": 2,
    "acessos": [
     {
      "url": "https://www.barradomendes.ba.gov.br/",
      "quando": "2026-11-26T16:09:47Z",
      "origem": "robo",
      "cliente": "MonitorElNinoBrasil/2.2.4"
+    },
+    {
+     "url": "https://www.barradomendes.ba.gov.br/",
+     "quando": "2026-11-28T21:10:34Z",
+     "origem": "robo",
+     "cliente": "MonitorElNinoBrasil/2.2.4"
     }
    ],
-   "ultimo_acesso": "2026-11-26"
+   "ultimo_acesso": "2026-11-28"
   },
   "novaaurora.pr.gov.br": {
    "status_robots": "proibe",
