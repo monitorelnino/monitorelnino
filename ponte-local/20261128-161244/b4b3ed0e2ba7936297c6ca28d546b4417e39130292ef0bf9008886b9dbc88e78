@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Página Inicial - Prefeitura Municipal de Jundiá</title>
+    <link rel="icon" href="https://www.jundia.al.gov.br/img/favicon.ico">
+    <!-- OpenGraph -->
+    <meta property="og:title" content="Página Inicial - Prefeitura Municipal de Jundiá"/>
+    <meta property="og:image" content="https://www.jundia.al.gov.br/img/brasao.jpg"/>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Bootstrap core CSS -->
+    <link href="https://www.jundia.al.gov.br/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Material Design Bootstrap -->
+    <link href="https://www.jundia.al.gov.br/css/mdb.min.css" rel="stylesheet">
+    <!-- Custom Styles -->
+    <link href="https://www.jundia.al.gov.br/css/style.css" rel="stylesheet">
+    <!-- Css For Lightbox -->
+    <link rel="stylesheet" href="https://www.jundia.al.gov.br/css/lightbox.css">
+    <!-- Css For Date Picker -->
+    <link href="https://www.jundia.al.gov.br/css/bootstrap-datepicker.css" rel="stylesheet"/>
+    <!-- Js for Google reCAPTCHA -->
+    <script src='https://www.google.com/recaptcha/api.js?hl=pt-BR'></script>
+</head>
+
+<body>
+    
+        <!--Main Navigation-->
+    <header>
+
+        <!--Navbar-->
+        <nav class="navbar navbar-expand-lg navbar-dark green darken-4">
+            <div class="container">
+
+                <!-- Navbar brand -->
+                <a class="navbar-brand" href="https://www.jundia.al.gov.br/home">
+                    <img src="https://www.jundia.al.gov.br/img/brasao.png" height="50" alt="">
+                </a>
+
+                <!-- Collapse button -->
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#basicExampleNav" aria-controls="basicExampleNav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Collapsible content -->
+                <div class="collapse navbar-collapse" id="basicExampleNav">
+
+                    <!-- Links -->
+                    <ul class="navbar-nav mr-auto">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">A Prefeitura</a>
+                            <div class="dropdown-menu dropdown-primary" aria-labelledby="navbarDropdownMenuLink">
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/entenda-a-prefeitura">Entenda a Prefeitura</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/gabinete">Gabinete</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/ex-prefeitos">Ex-Prefeitos</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/gestores-municipais">Gestores Municipais</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/secretarias-e-orgaos">Secretarias e Órgãos</a>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">A Cidade</a>
+                            <div class="dropdown-menu dropdown-primary" aria-labelledby="navbarDropdownMenuLink">
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/historia">História</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/feriados">Feriados</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/agenda-eventos">Agenda de Eventos</a>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Imprensa</a>
+                            <div class="dropdown-menu dropdown-primary" aria-labelledby="navbarDropdownMenuLink">
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/noticias">Notícias</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/diario-municipalx">Diário Municipal</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/publicacoes">Publicações</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/audiencias-publicasx">Audiências Públicas</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/galeria-imagens">Galeria de Imagens</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/videos-institucionais">Vídeos Institucionais</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/podcasts">Podcasts</a>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://www.jundia.al.gov.br/transparencia">Transparência</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://markasystem.com.br/servidor/pmjundia" target="_blank">Contracheque</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://www.jundia.al.gov.br/audiencia-publica">Audiência Pública</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Acesso</a>
+                            <div class="dropdown-menu dropdown-primary" aria-labelledby="navbarDropdownMenuLink">
+                                <a class="dropdown-item" href="https://www.jcsoftwares.online/cpl2022/jundia/" target="_blank">Compras Públicas</a>
+                                <a class="dropdown-item" href="https://www.jcsoftwares.online/obras/jundia/" target="_blank">Obras e Serviços de Engenharia</a>
+                                <a class="dropdown-item" href="https://www.jundia.al.gov.br/sistemas/protocolo">Protocolo</a>
+                                <a class="dropdown-item" href="https://www.jcsoftwares.online/compras/jundia/" target="_blank">Controle de Compras</a>
+                                <a class="dropdown-item" href="https://www.jcsoftwares.online/transparencias/admin/" target="_blank">Publicação da Transparência do RPPS</a>
+                                <a class="dropdown-item" href="https://www.nfse.gov.br/EmissorNacional/Login" target="_blank">Nota Fiscal Eletrônica</a>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://webmail7.ultramail.com.br/" target="_blank">Webmail</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://www.jundia.al.gov.br/fale-conosco">Contato</a>
+                        </li>
+                    </ul>
+                    <!-- Links -->
+                </div>
+                <!-- Collapsible content -->
+
+            </div>
+        </nav>
+        <!--/.Navbar-->
+
+    </header>
+    <!--Main Navigation-->            <!--Carousel Wrapper-->
+    <div id="carousel-featured" class="carousel slide carousel-fade" data-ride="carousel">
+
+      <!--Indicators-->
+      <ol class="carousel-indicators">
+                          <li data-target="#carousel-featured" data-slide-to="0" class="active"></li>
+                      </ol>
+      <!--/.Indicators-->
+
+      <!--Slides-->
+      <div class="carousel-inner" role="listbox">
+                          <!--Slide-->
+                <div class="carousel-item active">            
+                  <div class="view" 
+                                          style="background-image: url('galeria/news/3981924271746632182___WhatsApp Image 2025-05-07 at 12.25.40.jpeg'); background-repeat: no-repeat; background-size: cover; background-position: 
+                            center                         ;"
+                                      >
+
+                    <!-- Mask & flexbox options-->
+                    <div class="mask rgba-black-light d-flex justify-content-left">
+
+                      <!-- Content -->
+                      <div class="news-heading text-left white-text mx-5 pb-5 fixed-bottom">
+
+                        <a href="https://www.jundia.al.gov.br/noticia/cidade-de-jundia-al-07-05-2025-12-36-11" class="inherited-link">
+                          <p class="news-text light-blue-text text-uppercase mb-4">
+                            <strong>07 de maio</strong>
+                          </p>
+
+                                                            <p class="news-text" style="font-style: italic;">
+                                    <strong>Lugar de gente feliz </strong>
+                                  </p>
+                          
+                                                            <h4 class="news-title mb-4">
+                                    <strong>Cidade de Jundiá /AL</strong>
+                                  </h4>
+                          
+                                                            <p class="news-text mb-4" style="font-style: italic;">
+                                    <strong>Acelerar para crescer!</strong>
+                                  </p>
+                                                  </a>
+
+                      </div>
+                      <!-- Content -->
+
+                    </div>
+                    <!-- Mask & flexbox options-->
+
+                  </div>
+                </div>
+                <!--/Slide-->
+                
+      </div>
+      <!--/.Slides-->
+
+    </div>
+    <!--/.Carousel Wrapper-->
+
+    <!--Main layout-->
+    <main class="mt-5">
+
+        <!--Main Container-->
+        <div class="container">
+
+            <!--Section: Calendar-->
+            <section class="text-center">
+
+                <!-- Card -->
+                <div class="card d-flex justify-content-center mb-4 wow fadeIn" data-wow-delay="0.2s">
+
+                    <!--Grid row-->
+                    <div class="row mb-4">
+
+                      <!--Grid column-->
+                      <div class="col-md-12">
+                        <h2 class="card-header primary-color white-text"><i class="fa fa-calendar"></i> Agenda de Eventos</h2>
+                      </div>
+                      <!--Grid column-->
+
+                    </div>
+                    <!--Grid row-->
+
+                    <!-- Card deck -->
+                    <div class="card-deck">
+
+                        
+                    </div>
+                    <!-- Card deck -->
+
+                    <!--Grid row-->
+                    <div class="row">
+
+                      <!--Grid column-->
+                      <div class="col-md-12">
+                        <a class="btn btn-primary btn-block" href="https://www.jundia.al.gov.br/agenda-eventos">Ver Agenda Completa</a>
+                      </div>
+                      <!--Grid column-->
+
+                    </div>
+                    <!--Grid row-->
+
+                </div>
+                <!-- Card -->                
+              
+            </section>
+            <!--Section: Calendar-->
+
+            <hr class="my-5">
+
+            <!--Section: Coronavirus-->
+            <section class="text-center">
+
+              <!--Panel-->
+              <div class="card">
+                  <h2 class="card-header default-color-dark white-text">Boletim Coronavírus (Covid-19)</h2>
+                  <div class="card-body">
+                    <div class="row">
+                      <div class="col-lg-6 mb-3">
+                                                <!-- Title -->
+                        <h3 class="card-header red white-text">Boletim Epidemiológico</h3>
+                                              </div>
+                      <div class="col-lg-6 mb-3">
+                                                <!-- Title -->
+                        <h3 class="card-header blue white-text">Vacinômetro</h3>
+                                              </div>
+                    </div>
+                  </div>
+              </div>
+              <!--/.Panel-->
+
+            </section>
+            <!--Section: Coronavirus-->
+
+            <hr class="my-5">
+
+            <!--Section: Last Featured-->
+            <section class="text-center">
+
+              <!-- Heading -->
+              <h2 class="mb-3 yellow-text font-weight-bold"><i class="fa fa-newspaper-o"></i> Notícias em Destaque</h2>
+              <hr class="yellow mb-4 mt-0 d-inline-block mx-auto" style="width: 70px; border-width: 3px;">
+
+                <!-- Card deck -->
+                <div class="card-deck">
+
+                  <!--Grid row-->
+                  <div class="row">
+                    
+                  </div>
+                  <!--Grid row-->
+
+                </div>
+                <!-- Card deck -->
+
+            </section>
+            <!--Section: Last Featured-->
+
+            <hr class="my-5">
+
+            <!--Section: Weather-->
+            <section class="text-center">
+
+              <a class="weatherwidget-io" href="https://forecast7.com/pt/n8d94n35d55/jundia/" data-label_1="Jundiá, AL" data-label_2="Previsão do Tempo" data-theme="weather_one" >Jundiá, AL Previsão do Tempo</a>
+              <script>
+              !function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+              </script>
+
+            </section>
+            <!--Section: Weather-->
+
+            <hr class="my-5">
+
+            <!--Section: Podcasts-->
+            <section class="text-center">
+
+              <!-- Heading -->
+              <h2 class="mb-3 yellow-text font-weight-bold"><i class="fa fa-file-audio-o"></i> Últimos Podcasts Adicionados</h2>
+              <hr class="yellow mb-4 mt-0 d-inline-block mx-auto" style="width: 70px; border-width: 3px;">
+
+                    <!-- Grid row -->
+                    <div class="row d-flex justify-content-center">
+
+                        
+                    </div>
+                    <!-- Grid row -->
+
+            </section>
+            <!--Section: Podcasts-->
+
+            <hr class="my-5">
+
+            <!--Section: Videos-->
+            <section class="text-center">
+
+                <!-- Heading -->
+              <h2 class="mb-3 yellow-text font-weight-bold"><i class="fa fa-video-camera"></i> Vídeos Institucionais</h2>
+              <hr class="yellow mb-4 mt-0 d-inline-block mx-auto" style="width: 70px; border-width: 3px;">
+
+                <!-- Grid row -->
+                <div class="row d-flex justify-content-center">
+
+                    
+                </div>
+                <!-- Grid row -->
+
+                <!-- Grid row -->
+                <div class="row">
+                    <!--Grid column-->
+                    <div class="col-md-12 mb-4 wow fadeIn" data-wow-delay="0.2s">
+                      <a class="btn btn-yellow btn-sm btn-block" href="https://www.jundia.al.gov.br/videos-institucionais" style="text-transform: none;"><i class="fa fa-angle-double-right mr-1"></i>Clique aqui para visualizar todos os vídeos do nosso site</a>
+                    </div>
+                    <!--Grid column-->
+                </div>
+                <!-- Grid row -->
+
+            </section>
+            <!--Section: Videos-->
+
+            <!--Modal Section-->
+                        <!--Modal Section-->
+
+         </div>
+        <!--/.Main Container-->
+
+    </main>
+    <!--Main layout-->    <!--Footer-->
+    <footer class="page-footer font-small green darken-4 pt-0">
+
+        <!-- Contact Information -->
+        <div class="unique-color-dark">
+            <div class="container">
+
+                <!--Grid row-->
+                <div class="row py-4 d-flex align-items-center">
+
+                    <!--Grid column-->
+                    <div class="col text-center">
+                        <a href="https://www.jundia.al.gov.br/home">
+                            <img src="https://www.jundia.al.gov.br/img/brasao.png"  height="70" alt="">
+                            <h6 class="text-uppercase font-weight-bold mt-3 mb-0">
+                                <strong>Prefeitura Municipal de Jundiá</strong>
+                            </h6>
+                            <hr class="yellow accent-2 my-0 d-inline-block mx-auto" style="width: 60px;">
+                        </a>
+                    </div>
+                    <!--Grid column-->
+
+                </div>
+                <!--Grid row-->
+
+                <!--Grid row-->
+                <div class="row py-4 d-flex align-items-center">
+
+                    <!--Grid column-->
+                    <div class="col text-center">
+                        <p>
+                            <i class="fa fa-home mr-3"></i> Rua do Comércio, 241 - Centro / Jundiá - Alagoas, 57965-000
+                        </p>
+                        <p>
+                            <i class="fa fa-phone mr-3"></i> (82) 3257-1094
+                        </p>
+                        <p>
+                            <i class="fa fa-history mr-3"></i> Segunda a Sexta - 07:00 às 13:00
+                        </p>
+                    </div>
+                    <!--Grid column-->
+
+                </div>
+                <!--Grid row-->
+            </div>
+        </div>        
+        <!--/.Contact Information-->
+
+        <!--Footer Links-->
+        <div class="container mt-5 mb-4 text-center text-md-left">
+            <div class="row mt-3">
+
+                <!--First column-->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
+                    <h6 class="text-uppercase font-weight-bold">
+                        <strong>A Prefeitura</strong>
+                    </h6>
+                    <hr class="yellow accent-2 mb-4 mt-0 d-inline-block mx-auto" style="width: 60px;">
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/entenda-a-prefeitura">Entenda a Prefeitura</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/gabinete">Gabinete</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/ex-prefeitos">Ex-Prefeitos</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/gestores-municipais">Gestores Municipais</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/secretarias-e-orgaos">Secretarias e Órgãos</a>
+                    </p>
+                </div>
+                <!--/.First column-->
+
+                <!--Second column-->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
+                    <h6 class="text-uppercase font-weight-bold">
+                        <strong>A Cidade</strong>
+                    </h6>
+                    <hr class="yellow accent-2 mb-4 mt-0 d-inline-block mx-auto" style="width: 60px;">
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/historia">História</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/feriados">Feriados</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/agenda-eventos">Agenda de Eventos</a>
+                    </p>
+                </div>
+                <!--/.Second column-->
+
+                <!--Third column-->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
+                    <h6 class="text-uppercase font-weight-bold">
+                        <strong>Imprensa</strong>
+                    </h6>
+                    <hr class="yellow accent-2 mb-4 mt-0 d-inline-block mx-auto" style="width: 60px;">
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/noticias">Notícias</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/diario-municipalx">Diário Municipal</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/publicacoes">Publicações</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/audiencias-publicasx">Audiências Públicas</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/galeria-imagens">Galeria de Imagens</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/videos-institucionais">Vídeos Institucionais</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/podcasts">Podcasts</a>
+                    </p>
+                </div>
+                <!--/.Third column-->
+
+                <!--Fourth column-->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
+                    <h6 class="text-uppercase font-weight-bold">
+                        <strong>Links Úteis</strong>
+                    </h6>
+                    <hr class="yellow accent-2 mb-4 mt-0 d-inline-block mx-auto" style="width: 60px;">
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/transparencia">Transparência</a>
+                    </p>
+                    <p>
+                        <a href="https://markasystem.com.br/servidor/pmjundia" target="_blank">Contracheque</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/audiencia-publica">Audiência Pública</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jcsoftwares.online/cpl2022/jundia/" target="_blank">Compras Públicas</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jcsoftwares.online/obras/jundia/" target="_blank">Obras e Serviços de Engenharia</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/sistemas/protocolo">Protocolo</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jcsoftwares.online/compras/jundia/" target="_blank">Controle de Compras</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jcsoftwares.online/transparencias/admin/" target="_blank">Publicação da Transparência do RPPS</a>
+                    </p>
+                    <p>
+                        <a href="https://webmail7.ultramail.com.br/" target="_blank">Webmail</a>
+                    </p>
+                    <p>
+                        <a href="https://www.nfse.gov.br/EmissorNacional/Login" target="_blank">Nota Fiscal Eletrônica</a>
+                    </p>
+                    <p>
+                        <a href="https://www.jundia.al.gov.br/fale-conosco">Contato</a>
+                    </p>
+                </div>
+                <!--/.Fourth column-->
+
+            </div>
+        </div>
+        <!--/.Footer Links-->
+
+        <!--Copyright-->
+        <div class="footer-copyright py-3 text-center">
+          <div class="container">
+            <div class="row">
+                <div class="col-md-12 col-lg-6 text-center text-md-left">
+                  <p>© Todos os direitos reservados</p>
+                </div>
+
+                <div class="col-md-12 col-lg-6 text-center text-md-right">
+                  <p>Desenvolvido por <a href="http://jcsoftwares.com.br" target="_blank">J.C. Softwares</a></p>
+                </div>
+            </div>
+          </div>
+        </div>
+        <!--/.Copyright-->
+
+    </footer>
+    <!--/.Footer-->
+    <!-- SCRIPTS -->
+    <!-- JQuery -->
+    <script type="text/javascript" src="https://www.jundia.al.gov.br/js/jquery-3.3.1.min.js"></script>
+    <!-- Bootstrap tooltips -->
+    <script type="text/javascript" src="https://www.jundia.al.gov.br/js/popper.min.js"></script>
+    <!-- Bootstrap core JavaScript -->
+    <script type="text/javascript" src="https://www.jundia.al.gov.br/js/bootstrap.min.js"></script>
+    <!-- MDB core JavaScript -->
+    <script type="text/javascript" src="https://www.jundia.al.gov.br/js/mdb.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+    <!-- Js For Lightbox -->
+    <script type="text/javascript" src="https://www.jundia.al.gov.br/js/lightbox.js"></script>
+    <!-- Js For Date Picker -->
+    <script type="text/javascript" src="https://www.jundia.al.gov.br/js/bootstrap-datepicker.min.js"></script> 
+    <script type="text/javascript" src="https://www.jundia.al.gov.br/js/locales/bootstrap-datepicker.pt-BR.min.js" charset="UTF-8"></script>
+    <script type="text/javascript">
+        $('.data_formato').datepicker({ 
+            format: "dd/mm/yyyy",
+            autoclose: 1,
+            language: "pt-BR",
+            //startDate: '+0d',
+        });
+    </script>
+    <!-- Share Buttons Tool -->
+    <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5b75816fa82d7951"></script>
+    <!-- Custom Js -->
+    <script type="text/javascript" src="https://www.jundia.al.gov.br/js/custom.js"></script>
+    <script>
+        // Get the element with id="defaultOpen" and click on it
+        document.getElementById("defaultOpen").click();
+    </script>
+    <!-- Launch Modal On Page Load -->
+    <script type="text/javascript">
+        $(window).on('load',function(){
+            $('#LaunchModal').modal('show');
+        });
+    </script>
+    <!-- Masks Js -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.0/jquery.mask.js"></script>
+    <script type="text/javascript">
+        //Masks
+        $(document).ready(function () {
+            var $CampoData     = $(".campodata");
+            var $CampoValor    = $(".campovalor");
+            var $CampoCpf      = $("#cpf");
+            var $CampoPisPasep = $("#pis_pasep");
+            var $CampoCep      = $(".campocep");
+            $CampoData.mask('00/00/0000');
+            $CampoValor.mask('##0,00', {reverse: true});
+            $CampoCpf.mask('[CPF REDIGIDO]');
+            $CampoPisPasep.mask('000.00000.00.0');
+            $CampoCep.mask('00000-000');
+        });
+
+        //Limit Checkbox Options
+        (function(){
+            "use strict";
+
+            var marcados = 0;
+            var verifyCheckeds = function($checks) {
+                if( marcados>=4 ) {
+                    loop($checks, function($element) {
+                        $element.disabled = $element.checked ? '' : 'disabled';
+                    });
+                } else {
+                    loop($checks, function($element) {
+                        $element.disabled = '';
+                    });
+                }
+            };
+            var loop = function($elements, cb) {
+                var max = $elements.length;
+                while(max--) {
+                    cb($elements[max]);
+                }
+            }
+            var count = function($element) {
+                return $element.checked ? marcados + 1 : marcados - 1;
+            }
+            window.onload = function(){
+                var $checks = document.querySelectorAll('input[type="checkbox"]');
+                loop($checks, function($element) {
+                    $element.onclick = function(){
+                        marcados = count(this);
+                        verifyCheckeds($checks);
+                    }
+                    if($element.checked) marcados = marcados + 1;
+                });
+                verifyCheckeds($checks);
+            }
+        }());
+
+        // Tooltips Initialization
+        $(function () {
+          $('[data-toggle="tooltip"]').tooltip()
+        })
+    </script>
+</body>
+
+</html>
