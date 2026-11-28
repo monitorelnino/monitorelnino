@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-11-28 · #PR · Reconhecimentos federais lidos no S2iD (Diário Oficial fora do ar)
+## 2026-11-28 · #2203 · Reconhecimentos federais lidos no S2iD (Diário Oficial fora do ar)
 
 O DOU responde 404 desde 16/11. O relatório oficial do S2iD (Reconhecimentos Vigentes, 28/11) passa a ser fonte de reconhecimento, canal `S2iD`, com evidência preservada: 344 reconhecimentos com ocorrência desde 29/06 que faltavam (343 emergências, 1 calamidade: Tupanciretã/RS). Municípios sob decreto ou reconhecimento: 1.539; com nível: 1.362.
 
