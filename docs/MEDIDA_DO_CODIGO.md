@@ -2,7 +2,7 @@
 
 Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolidação (meta: ≤ 50 mil linhas de .py/.js, mesma proteção).
 
-- **107.942 linhas** em **306 arquivos** .py/.js; **42 workflows**.
+- **108.005 linhas** em **306 arquivos** .py/.js; **42 workflows**.
 - **65 comandos de portão**: dados/portão 19, paginas/autoteste 2, paginas/portão 44.
 - **163 nomes de função** definidos em mais de um arquivo.
 
@@ -10,8 +10,8 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 
 | pasta | linhas |
 |---|---:|
-| `(raiz)` | 62807 |
-| `scripts` | 38146 |
+| `(raiz)` | 62832 |
+| `scripts` | 38184 |
 | `assets` | 6721 |
 | `.claude` | 268 |
 
@@ -20,15 +20,15 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | arquivo | linhas |
 |---|---:|
 | `coletar_sinais_risco.py` | 3252 |
-| `juiz.py` | 2666 |
+| `juiz.py` | 2678 |
 | `coletores_base.py` | 2555 |
 | `verificar_pista_imprensa.py` | 1705 |
 | `coletar_doe.py` | 1661 |
 | `julgar_saude.py` | 1602 |
-| `scripts/unir_conflito_de_rodada.py` | 1515 |
+| `scripts/unir_conflito_de_rodada.py` | 1553 |
 | `scripts/ensaio_da_noite.py` | 1450 |
 | `assets/js/monitor-de-riscos.js` | 1443 |
-| `descobrir_planos.py` | 1416 |
+| `descobrir_planos.py` | 1439 |
 | `scripts/verificar_regras_de_dado.py` | 1400 |
 | `coletar_edicoes_doe.py` | 1372 |
 | `julgar_e_aplicar_descobertas.py` | 1354 |
@@ -42,8 +42,8 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | `gerar_pacote_blog.py` | 913 |
 | `coletar_s2id.py` | 876 |
 | `scripts/pistas.py` | 867 |
+| `seguir_pistas.py` | 838 |
 | `assets/js/saude.js` | 785 |
-| `buscar_planos_fontes_abertas.py` | 783 |
 
 ## Funções de mesmo nome em arquivos distintos (as 40 mais repetidas)
 
