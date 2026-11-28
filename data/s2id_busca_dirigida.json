@@ -38,7 +38,7 @@
    "candidatos": 6
   },
   "3162104": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "saogotardo.mg.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
@@ -351,12 +351,13 @@
    "candidatos": 6
   },
   "3300936": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "carapebus.rj.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "4315750": {
    "consultado_em": "2026-11-12",
@@ -367,12 +368,13 @@
    "candidatos": 6
   },
   "3152006": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "pompeu.mg.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-03-10, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1501782": {
    "consultado_em": "2026-11-12",
@@ -476,12 +478,13 @@
    "candidatos": 6
   },
   "3105400": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "baraodecocais.mg.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-03-09, anterior ao ciclo",
    "pistas": 4,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3121308": {
    "consultado_em": "2026-11-28",
@@ -770,12 +773,13 @@
    "candidatos": 6
   },
   "4205704": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "garopaba.sc.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1506583": {
    "consultado_em": "2026-11-12",
@@ -1025,12 +1029,13 @@
    "candidatos": 6
   },
   "4304408": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "canela.rs.gov.br: respondeu, mas não se identifica como a prefeitura de Canela; www.canela.rs.gov.br: respondeu, mas não se identifica como a prefeitura de Canela; https://prefeituradecanela.rs.gov.br: DNS; http://prefeituradecanela.rs.gov.br: DNS; https://prefeituracanela.rs.gov.br: DNS; http://prefeituracanela.rs.gov.br: DNS; https://pmcanela.rs.gov.br: DNS; http://pmcanela.rs.gov.br: DNS",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3152709": {
    "consultado_em": "2026-11-28",
@@ -1051,12 +1056,13 @@
    "ponte_vista": true
   },
   "1200302": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "feijo.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Feijó; www.feijo.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Feijó; https://prefeituradefeijo.ac.gov.br: DNS; http://prefeituradefeijo.ac.gov.br: DNS; https://prefeiturafeijo.ac.gov.br: DNS; http://prefeiturafeijo.ac.gov.br: DNS; https://pmfeijo.ac.gov.br: DNS; http://pmfeijo.ac.gov.br: DNS",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2100477": {
    "consultado_em": "2026-11-12",
@@ -1172,12 +1178,13 @@
    "ponte_vista": true
   },
   "4219002": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "urussanga.sc.gov.br",
-   "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
-   "pistas": 3,
-   "candidatos": 7
+   "situacao": "recusa_de_fonte",
+   "motivo": "HTTP 403",
+   "pistas": 0,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1100114": {
    "consultado_em": "2026-11-27",
@@ -1214,12 +1221,13 @@
    "ponte_vista": false
   },
   "1300102": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://anori.am.gov.br: URLError; http://anori.am.gov.br: URLError; https://www.anori.am.gov.br: DNS; http://www.anori.am.gov.br: DNS; https://prefeituradeanori.am.gov.br: DNS; http://prefeituradeanori.am.gov.br: DNS; https://prefeituraanori.am.gov.br: DNS; http://prefeituraanori.am.gov.br: DNS; https://pmanori.am.gov.br: DNS; http://pmanori.am.gov.br: DNS",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4302204": {
    "consultado_em": "2026-11-12",
@@ -1418,12 +1426,13 @@
    "candidatos": 7
   },
   "4209607": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "lauromuller.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 15,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "5102504": {
    "consultado_em": "2026-11-12",
@@ -1597,12 +1606,13 @@
    "candidatos": 7
   },
   "1301852": {
-   "consultado_em": "2026-11-26",
-   "dominio": "iranduba.am.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": "www.iranduba.am.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-02-14, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "3140308": {
    "consultado_em": "2026-11-12",
@@ -1705,7 +1715,7 @@
    "candidatos": 6
   },
   "1100338": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "novamamore.ro.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
@@ -1795,12 +1805,13 @@
    "candidatos": 6
   },
   "2926004": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "remanso.ba.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-16, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4310009": {
    "consultado_em": "2026-11-12",
@@ -1880,12 +1891,13 @@
    "candidatos": 6
   },
   "4205407": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://www.pmf.sc.gov.br: timeout; http://www.pmf.sc.gov.br: timeout; https://florianopolis.sc.gov.br: timeout; http://florianopolis.sc.gov.br: timeout; https://www.florianopolis.sc.gov.br: timeout; http://www.florianopolis.sc.gov.br: timeout; https://prefeituradeflorianopolis.sc.gov.br: DNS; http://prefeituradeflorianopolis.sc.gov.br: DNS; https://prefeituraflorianopolis.sc.gov.br: DNS; http://p",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4219309": {
    "consultado_em": "2026-11-11",
@@ -1979,12 +1991,13 @@
    "candidatos": 7
   },
   "3113701": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "carloschagas.mg.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-02-11, anterior ao ciclo",
    "pistas": 5,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3139904": {
    "consultado_em": "2026-11-12",
@@ -2003,12 +2016,13 @@
    "candidatos": 7
   },
   "4213708": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "pousoredondo.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-03-04, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2705507": {
    "consultado_em": "2026-11-12",
@@ -2060,12 +2074,13 @@
    "candidatos": 6
   },
   "4217402": {
-   "consultado_em": "2026-11-27",
-   "dominio": "schroeder.sc.gov.br",
-   "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2026-01-15, anterior ao ciclo",
-   "pistas": 2,
-   "candidatos": 7
+   "consultado_em": "2026-11-28",
+   "dominio": "www.schroeder.com.br",
+   "situacao": "recusa_de_fonte",
+   "motivo": "HTTP 403",
+   "pistas": 0,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3160603": {
    "consultado_em": "2026-11-12",
@@ -2261,12 +2276,13 @@
    "candidatos": 6
   },
   "3133006": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "itamonte.mg.gov.br: respondeu, mas não se identifica como a prefeitura de Itamonte; www.itamonte.mg.gov.br: respondeu, mas não se identifica como a prefeitura de Itamonte; https://prefeituradeitamonte.mg.gov.br: DNS; http://prefeituradeitamonte.mg.gov.br: DNS; https://prefeituraitamonte.mg.gov.br: DNS; http://prefeituraitamonte.mg.gov.br: DNS; https://pmitamonte.mg.gov.br: DNS; http://pmitamonte.m",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4210308": {
    "consultado_em": "2026-11-28",
@@ -2700,12 +2716,13 @@
    "candidatos": 6
   },
   "4202800": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "bracodonorte.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4305009": {
    "consultado_em": "2026-11-12",
@@ -2740,12 +2757,13 @@
    "candidatos": 7
   },
   "4218707": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "tubarao.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-02-24, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "5205109": {
    "consultado_em": "2026-11-12",
@@ -3107,20 +3125,22 @@
    "candidatos": 6
   },
   "4202107": {
-   "consultado_em": "2026-11-26",
-   "dominio": "barravelha.sc.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": "www.barravelha.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2013-08-26, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4212205": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "papanduva.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-01, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3157401": {
    "consultado_em": "2026-11-12",
@@ -3322,12 +3342,13 @@
    "candidatos": 6
   },
   "4206900": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "ibirama.sc.gov.br: respondeu, mas não se identifica como a prefeitura de Ibirama; www.ibirama.sc.gov.br: respondeu, mas não se identifica como a prefeitura de Ibirama; https://prefeituradeibirama.sc.gov.br: DNS; http://prefeituradeibirama.sc.gov.br: DNS; https://prefeituraibirama.sc.gov.br: DNS; http://prefeituraibirama.sc.gov.br: DNS; https://pmibirama.sc.gov.br: DNS; http://pmibirama.sc.gov.br: ",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3107505": {
    "consultado_em": "2026-11-12",
@@ -3559,12 +3580,13 @@
    "candidatos": 6
   },
   "3305000": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "www.sjb.rj.gov.br: respondeu, mas não se identifica como a prefeitura de São João da Barra; https://saojoaodabarra.rj.gov.br: DNS; http://saojoaodabarra.rj.gov.br: DNS; https://www.saojoaodabarra.rj.gov.br: DNS; http://www.saojoaodabarra.rj.gov.br: DNS; https://prefeituradesaojoaodabarra.rj.gov.br: DNS; http://prefeituradesaojoaodabarra.rj.gov.br: DNS; https://prefeiturasaojoaodabarra.rj.gov.br: D",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "5006275": {
    "consultado_em": "2026-11-12",
@@ -3575,12 +3597,13 @@
    "candidatos": 6
   },
   "4213609": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "portouniao.sc.gov.br",
-   "situacao": "recusa_de_fonte",
-   "motivo": "HTTP 403",
-   "pistas": 0,
-   "candidatos": 7
+   "situacao": "portal_nao_verificado",
+   "motivo": "cópia arquivada de 2026-05-15, anterior ao ciclo",
+   "pistas": 2,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3150307": {
    "consultado_em": "2026-11-28",
@@ -3771,12 +3794,13 @@
    "candidatos": 6
   },
   "4211504": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "novatrento.sc.gov.br",
-   "situacao": "recusa_de_fonte",
-   "motivo": "HTTP 403",
-   "pistas": 0,
-   "candidatos": 7
+   "situacao": "portal_nao_verificado",
+   "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
+   "pistas": 5,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3167608": {
    "consultado_em": "2026-11-12",
@@ -3851,12 +3875,13 @@
    "candidatos": 6
   },
   "3303906": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://petropolis.rj.gov.br: timeout; http://petropolis.rj.gov.br: timeout; https://www.petropolis.rj.gov.br: timeout; http://www.petropolis.rj.gov.br: timeout; https://prefeituradepetropolis.rj.gov.br: DNS; http://prefeituradepetropolis.rj.gov.br: DNS; https://prefeiturapetropolis.rj.gov.br: DNS; http://prefeiturapetropolis.rj.gov.br: DNS; https://pmpetropolis.rj.gov.br: DNS; http://pmpetropolis",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4212403": {
    "consultado_em": "2026-11-12",
@@ -3946,12 +3971,13 @@
    }
   },
   "4204806": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "curitibanos.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-04-02, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1300631": {
    "consultado_em": "2026-11-12",
@@ -3978,12 +4004,13 @@
    "candidatos": 6
   },
   "4210100": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "mafra.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 8,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2922508": {
    "consultado_em": "2026-11-12",
@@ -4034,12 +4061,13 @@
    "candidatos": 6
   },
   "4203006": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "cacador.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-12-09, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "4321006": {
    "consultado_em": "2026-11-28",
@@ -4406,12 +4434,13 @@
    "candidatos": 7
   },
   "1303700": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "santoantoniodoica.am.gov.br: respondeu, mas não se identifica como a prefeitura de Santo Antônio do Içá; www.santoantoniodoica.am.gov.br: respondeu, mas não se identifica como a prefeitura de Santo Antônio do Içá; https://prefeituradesantoantoniodoica.am.gov.br: DNS; http://prefeituradesantoantoniodoica.am.gov.br: DNS; https://prefeiturasantoantoniodoica.am.gov.br: DNS; http://prefeiturasantoanton",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "5000252": {
    "consultado_em": "2026-11-12",
@@ -4683,7 +4712,7 @@
    "candidatos": 6
   },
   "3140704": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "mateusleme.mg.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
@@ -4713,12 +4742,13 @@
    }
   },
   "3501608": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "americana.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Americana; www.americana.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Americana; https://prefeituradeamericana.sp.gov.br: DNS; http://prefeituradeamericana.sp.gov.br: DNS; https://prefeituraamericana.sp.gov.br: DNS; http://prefeituraamericana.sp.gov.br: DNS; https://pmamericana.sp.gov.br: DNS; http://pma",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3501905": {
    "consultado_em": "2026-11-12",
@@ -5005,12 +5035,13 @@
    "candidatos": 6
   },
   "3513801": {
-   "consultado_em": "2026-11-26",
-   "dominio": "diadema.sp.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2022-11-07, anterior ao ciclo",
-   "pistas": 1,
-   "candidatos": 7
+   "motivo": "a busca não respondeu",
+   "pistas": 0,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3514403": {
    "consultado_em": "2026-11-12",
@@ -5517,12 +5548,13 @@
    "candidatos": 6
   },
   "3534302": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "orlandia.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Orlândia; www.orlandia.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Orlândia; https://prefeituradeorlandia.sp.gov.br: DNS; http://prefeituradeorlandia.sp.gov.br: DNS; https://prefeituraorlandia.sp.gov.br: DNS; http://prefeituraorlandia.sp.gov.br: DNS; https://pmorlandia.sp.gov.br: DNS; http://pmorlandia.s",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3534401": {
    "consultado_em": "2026-11-12",
@@ -5832,12 +5864,13 @@
    "candidatos": 6
   },
   "3548708": {
-   "consultado_em": "2026-11-26",
-   "dominio": "www.saobernardo.sp.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2025-11-09, anterior ao ciclo",
-   "pistas": 2,
-   "candidatos": 7
+   "motivo": "a busca não respondeu",
+   "pistas": 0,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3548807": {
    "consultado_em": "2026-11-12",
@@ -6023,12 +6056,13 @@
    "candidatos": 6
   },
   "1200013": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "acrelandia.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Acrelândia; www.acrelandia.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Acrelândia; https://prefeituradeacrelandia.ac.gov.br: DNS; http://prefeituradeacrelandia.ac.gov.br: DNS; https://prefeituraacrelandia.ac.gov.br: DNS; http://prefeituraacrelandia.ac.gov.br: DNS; https://pmacrelandia.ac.gov.br: DNS; h",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1200344": {
    "consultado_em": "2026-11-26",
@@ -6047,12 +6081,13 @@
    "candidatos": 6
   },
   "1200336": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "manciolima.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Mâncio Lima; www.manciolima.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Mâncio Lima; https://prefeiturademanciolima.ac.gov.br: DNS; http://prefeiturademanciolima.ac.gov.br: DNS; https://prefeituramanciolima.ac.gov.br: URLError; http://prefeituramanciolima.ac.gov.br: URLError; https://pmmanciolima.ac.go",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1200203": {
    "consultado_em": "2026-11-26",
@@ -6071,20 +6106,22 @@
    "candidatos": 6
   },
   "1200252": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "epitaciolandia.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Epitaciolândia; www.epitaciolandia.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Epitaciolândia; https://prefeituradeepitaciolandia.ac.gov.br: DNS; http://prefeituradeepitaciolandia.ac.gov.br: DNS; https://prefeituraepitaciolandia.ac.gov.br: DNS; http://prefeituraepitaciolandia.ac.gov.br: DNS; https:",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1200385": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://www.placidodecastro.ac.cnm.org.br: DNS; http://www.placidodecastro.ac.cnm.org.br: DNS; placidodecastro.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Plácido de Castro; www.placidodecastro.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Plácido de Castro; https://prefeituradeplacidodecastro.ac.gov.br: DNS; http://prefeituradeplacidodecastro.ac.gov.br: DNS",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1200138": {
    "consultado_em": "2026-11-26",
@@ -6103,12 +6140,13 @@
    "candidatos": 7
   },
   "1200807": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "portoacre.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Porto Acre; www.portoacre.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Porto Acre; https://prefeituradeportoacre.ac.gov.br: DNS; http://prefeituradeportoacre.ac.gov.br: DNS; https://prefeituraportoacre.ac.gov.br: DNS; http://prefeituraportoacre.ac.gov.br: DNS; https://pmportoacre.ac.gov.br: DNS; http://p",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1200427": {
    "consultado_em": "2026-11-26",
@@ -6119,12 +6157,13 @@
    "candidatos": 7
   },
   "1200708": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "xapuri.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Xapuri; www.xapuri.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Xapuri; https://prefeituradexapuri.ac.gov.br: DNS; http://prefeituradexapuri.ac.gov.br: DNS; https://prefeituraxapuri.ac.gov.br: DNS; http://prefeituraxapuri.ac.gov.br: DNS; https://pmxapuri.ac.gov.br: DNS; http://pmxapuri.ac.gov.br: DNS",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1200450": {
    "consultado_em": "2026-11-11",
@@ -6140,20 +6179,22 @@
    }
   },
   "1200500": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "senamadureira.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Sena Madureira; www.senamadureira.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Sena Madureira; https://prefeituradesenamadureira.ac.gov.br: DNS; http://prefeituradesenamadureira.ac.gov.br: DNS; https://prefeiturasenamadureira.ac.gov.br: DNS; http://prefeiturasenamadureira.ac.gov.br: DNS; https://pmse",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1200609": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
-   "situacao": "portal_nao_verificado",
-   "motivo": "https://www.tarauaca.gov.br: DNS; http://www.tarauaca.gov.br: DNS; tarauaca.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Tarauacá; www.tarauaca.ac.gov.br: respondeu, mas não se identifica como a prefeitura de Tarauacá; https://prefeituradetarauaca.ac.gov.br: DNS; http://prefeituradetarauaca.ac.gov.br: DNS; https://prefeituratarauaca.ac.gov.br: DNS; http://prefeituratarauaca.ac.",
-   "pistas": 0,
-   "candidatos": 7
+   "consultado_em": "2026-11-28",
+   "dominio": "tarauaca.ac.gov.br",
+   "situacao": "lido",
+   "motivo": "cópia arquivada de 2026-08-09",
+   "pistas": 1,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2701407": {
    "consultado_em": "2026-11-12",
@@ -6244,12 +6285,13 @@
    "candidatos": 6
   },
   "2704401": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "www.majorizidoro.al.gov.br: respondeu, mas não se identifica como a prefeitura de Major Isidoro; https://majorisidoro.al.gov.br: DNS; http://majorisidoro.al.gov.br: DNS; https://www.majorisidoro.al.gov.br: DNS; http://www.majorisidoro.al.gov.br: DNS; https://prefeiturademajorisidoro.al.gov.br: DNS; http://prefeiturademajorisidoro.al.gov.br: DNS; https://prefeituramajorisidoro.al.gov.br: DNS; http:",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2704005": {
    "consultado_em": "2026-11-12",
@@ -6484,12 +6526,13 @@
    "candidatos": 6
   },
   "1301308": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://www.ale.am.gov.br: DNS; http://www.ale.am.gov.br: DNS; https://codajas.am.gov.br: TLS; http://codajas.am.gov.br: TLS; https://www.codajas.am.gov.br: TLS; http://www.codajas.am.gov.br: TLS; https://prefeituradecodajas.am.gov.br: DNS; http://prefeituradecodajas.am.gov.br: DNS; https://prefeituracodajas.am.gov.br: DNS; http://prefeituracodajas.am.gov.br: DNS; https://pmcodajas.am.gov.br: DNS;",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1300706": {
    "consultado_em": "2026-11-12",
@@ -6516,20 +6559,22 @@
    "candidatos": 6
   },
   "1301605": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://fonteboa.am.gov.br: URLError; http://fonteboa.am.gov.br: URLError; https://www.fonteboa.am.gov.br: DNS; http://www.fonteboa.am.gov.br: DNS; https://prefeituradefonteboa.am.gov.br: DNS; http://prefeituradefonteboa.am.gov.br: DNS; https://prefeiturafonteboa.am.gov.br: DNS; http://prefeiturafonteboa.am.gov.br: DNS; https://pmfonteboa.am.gov.br: DNS; http://pmfonteboa.am.gov.br: DNS",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1301704": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "www.humaita-am.com: HTTP 521; humaita.am.gov.br: respondeu, mas não se identifica como a prefeitura de Humaitá; www.humaita.am.gov.br: respondeu, mas não se identifica como a prefeitura de Humaitá; https://prefeituradehumaita.am.gov.br: DNS; http://prefeituradehumaita.am.gov.br: DNS; https://prefeiturahumaita.am.gov.br: DNS; http://prefeiturahumaita.am.gov.br: DNS; https://pmhumaita.am.gov.br: DNS",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1301407": {
    "consultado_em": "2026-11-12",
@@ -6580,12 +6625,13 @@
    "candidatos": 6
   },
   "1302801": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "maraa.am.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "https://maraa.am.gov.br: URLError; http://maraa.am.gov.br: URLError; https://www.maraa.am.gov.br: DNS; http://www.maraa.am.gov.br: DNS; https://prefeiturademaraa.am.gov.br: DNS; http://prefeiturademaraa.am.gov.br: DNS; https://prefeituramaraa.am.gov.br: DNS; http://prefeituramaraa.am.gov.br: DNS; https://pmmaraa.am.gov.br: DNS; http://pmmaraa.am.gov.br: DNS",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2024-04-23, anterior ao ciclo",
+   "pistas": 1,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1302553": {
    "consultado_em": "2026-11-12",
@@ -6756,12 +6802,13 @@
    "candidatos": 6
   },
   "1600501": {
-   "consultado_em": "2026-11-26",
-   "dominio": "www.oiapoque.ap.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": "oiapoque.ap.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-04-27, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1600154": {
    "consultado_em": "2026-11-07",
@@ -7000,12 +7047,13 @@
    "candidatos": 6
   },
   "2906808": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "cansancao.ba.gov.br: respondeu, mas não se identifica como a prefeitura de Cansanção; www.cansancao.ba.gov.br: respondeu, mas não se identifica como a prefeitura de Cansanção; https://prefeituradecansancao.ba.gov.br: DNS; http://prefeituradecansancao.ba.gov.br: DNS; https://prefeituracansancao.ba.gov.br: DNS; http://prefeituracansancao.ba.gov.br: DNS; https://pmcansancao.ba.gov.br: DNS; http://pmc",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2906204": {
    "consultado_em": "2026-11-12",
@@ -7112,12 +7160,13 @@
    "candidatos": 6
   },
   "2906709": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "candidosales.ba.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-02-02, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2909802": {
    "consultado_em": "2026-11-12",
@@ -7576,12 +7625,13 @@
    "candidatos": 6
   },
   "2924405": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "pilaoarcado.ba.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-05-08, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2922904": {
    "consultado_em": "2026-11-12",
@@ -7878,12 +7928,13 @@
    "candidatos": 6
   },
   "2927705": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "santacruzcabralia.ba.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2024-06-26, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2928703": {
    "consultado_em": "2026-11-07",
@@ -8672,20 +8723,22 @@
    "candidatos": 6
   },
   "3202207": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "fundao.es.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "3202405": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "guarapari.es.gov.br",
-   "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2026-05-19, anterior ao ciclo",
-   "pistas": 3,
-   "candidatos": 7
+   "situacao": "recusa_de_fonte",
+   "motivo": "HTTP 403",
+   "pistas": 0,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3201605": {
    "consultado_em": "2026-11-12",
@@ -8768,12 +8821,13 @@
    "candidatos": 6
   },
   "3203056": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "jaguare.es.gov.br",
-   "situacao": "recusa_de_fonte",
-   "motivo": "HTTP 403",
-   "pistas": 0,
-   "candidatos": 7
+   "situacao": "portal_nao_verificado",
+   "motivo": "cópia arquivada de 2025-04-14, anterior ao ciclo",
+   "pistas": 1,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3200904": {
    "consultado_em": "2026-11-12",
@@ -8874,12 +8928,13 @@
    "candidatos": 6
   },
   "3203700": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "munizfreire.es.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "munizfreire.es.gov.br: respondeu, mas não se identifica como a prefeitura de Muniz Freire; www.munizfreire.es.gov.br: respondeu, mas não se identifica como a prefeitura de Muniz Freire; https://prefeiturademunizfreire.es.gov.br: DNS; http://prefeiturademunizfreire.es.gov.br: DNS; https://prefeituramunizfreire.es.gov.br: DNS; http://prefeituramunizfreire.es.gov.br: DNS; https://pmmunizfreire.es.gov",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2025-05-06, anterior ao ciclo",
+   "pistas": 2,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3204104": {
    "consultado_em": "2026-11-12",
@@ -9390,7 +9445,7 @@
    "candidatos": 6
   },
   "2102036": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "bomjesusdasselvas.ma.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
@@ -9399,12 +9454,13 @@
    "ponte_vista": true
   },
   "2100055": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "acailandia.ma.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: saída do renderizador não é JSON; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2101400": {
    "consultado_em": "2026-11-12",
@@ -9664,7 +9720,7 @@
    "candidatos": 6
   },
   "2106706": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "mirador.ma.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
@@ -9697,12 +9753,13 @@
    "candidatos": 6
   },
   "2107407": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "olhodaguadascunhas.ma.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "2106508": {
    "consultado_em": "2026-11-12",
@@ -9898,12 +9955,13 @@
    "candidatos": 6
   },
   "2110104": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://santaquiteriadomaranhao.ma.gov.br: DNS; http://santaquiteriadomaranhao.ma.gov.br: DNS; https://www.santaquiteriadomaranhao.ma.gov.br: DNS; http://www.santaquiteriadomaranhao.ma.gov.br: DNS; https://prefeituradesantaquiteriadomaranhao.ma.gov.br: DNS; http://prefeituradesantaquiteriadomaranhao.ma.gov.br: DNS; https://prefeiturasantaquiteriadomaranhao.ma.gov.br: DNS; http://prefeiturasantaqui",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2109601": {
    "consultado_em": "2026-11-12",
@@ -9922,7 +9980,7 @@
    "candidatos": 6
   },
   "2110609": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "saobernardo.ma.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
@@ -10086,12 +10144,13 @@
    "candidatos": 6
   },
   "2112803": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "viana.ma.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "2112308": {
    "consultado_em": "2026-11-12",
@@ -10345,7 +10404,7 @@
    "candidatos": 6
   },
   "3109006": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "brumadinho.mg.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
@@ -10674,12 +10733,13 @@
    "candidatos": 6
   },
   "3123908": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "entreriosdeminas.mg.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "3120805": {
    "consultado_em": "2026-11-12",
@@ -10723,12 +10783,13 @@
    "candidatos": 6
   },
   "3126703": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "franciscosa.mg.gov.br",
-   "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2026-04-06, anterior ao ciclo",
+   "situacao": "recusa_de_fonte",
+   "motivo": "HTTP 403",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3127008": {
    "consultado_em": "2026-11-26",
@@ -10819,12 +10880,13 @@
    "candidatos": 6
   },
   "3131158": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "ipaba.mg.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-02-04, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3131208": {
    "consultado_em": "2026-11-12",
@@ -10923,12 +10985,13 @@
    "candidatos": 6
   },
   "3133303": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "itaobim.mg.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-02-28, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3133501": {
    "consultado_em": "2026-11-27",
@@ -11253,12 +11316,13 @@
    "candidatos": 6
   },
   "3142700": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "montalvania.mg.gov.br: respondeu, mas não se identifica como a prefeitura de Montalvânia; www.montalvania.mg.gov.br: respondeu, mas não se identifica como a prefeitura de Montalvânia; https://prefeiturademontalvania.mg.gov.br: DNS; http://prefeiturademontalvania.mg.gov.br: DNS; https://prefeituramontalvania.mg.gov.br: DNS; http://prefeituramontalvania.mg.gov.br: DNS; https://pmmontalvania.mg.gov.b",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3141801": {
    "consultado_em": "2026-11-12",
@@ -11324,12 +11388,13 @@
    "ponte_vista": true
   },
   "3142205": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "mirai.mg.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: saída do renderizador não é JSON; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3144300": {
    "consultado_em": "2026-11-12",
@@ -11372,12 +11437,13 @@
    "candidatos": 6
   },
   "3146909": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "papagaios.mg.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-05-19, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3147006": {
    "consultado_em": "2026-11-12",
@@ -11412,12 +11478,13 @@
    "candidatos": 6
   },
   "3147402": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
-   "situacao": "portal_nao_verificado",
-   "motivo": "paraopeba.mg.gov.br: respondeu, mas não se identifica como a prefeitura de Paraopeba; www.paraopeba.mg.gov.br: respondeu, mas não se identifica como a prefeitura de Paraopeba; https://prefeituradeparaopeba.mg.gov.br: DNS; http://prefeituradeparaopeba.mg.gov.br: DNS; https://prefeituraparaopeba.mg.gov.br: DNS; http://prefeituraparaopeba.mg.gov.br: DNS; https://pmparaopeba.mg.gov.br: DNS; http://pmp",
-   "pistas": 0,
-   "candidatos": 7
+   "consultado_em": "2026-11-28",
+   "dominio": "www.paraopeba.mg.gov.br",
+   "situacao": "lido",
+   "motivo": "cópia arquivada de 2026-10-02",
+   "pistas": 10,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3146107": {
    "consultado_em": "2026-11-12",
@@ -11581,12 +11648,13 @@
    "candidatos": 6
   },
   "3153905": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "raposos.mg.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-07-07, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3151701": {
    "consultado_em": "2026-11-12",
@@ -11669,12 +11737,13 @@
    "candidatos": 6
   },
   "3157203": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "santabarbara.mg.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-03-05, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3154903": {
    "consultado_em": "2026-11-12",
@@ -11685,12 +11754,13 @@
    "candidatos": 6
   },
   "3156809": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "sabinopolis.mg.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "sabinopolis.mg.gov.br: respondeu, mas não se identifica como a prefeitura de Sabinópolis; www.sabinopolis.mg.gov.br: respondeu, mas não se identifica como a prefeitura de Sabinópolis; https://prefeituradesabinopolis.mg.gov.br: DNS; http://prefeituradesabinopolis.mg.gov.br: DNS; https://prefeiturasabinopolis.mg.gov.br: DNS; http://prefeiturasabinopolis.mg.gov.br: DNS; https://pmsabinopolis.mg.gov.b",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2025-05-16, anterior ao ciclo",
+   "pistas": 3,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3154606": {
    "consultado_em": "2026-11-12",
@@ -11834,20 +11904,22 @@
    "candidatos": 6
   },
   "3162906": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://saojoaonepomuceno.mg.gov.br: DNS; http://saojoaonepomuceno.mg.gov.br: DNS; https://www.saojoaonepomuceno.mg.gov.br: DNS; http://www.saojoaonepomuceno.mg.gov.br: DNS; https://prefeituradesaojoaonepomuceno.mg.gov.br: DNS; http://prefeituradesaojoaonepomuceno.mg.gov.br: DNS; https://prefeiturasaojoaonepomuceno.mg.gov.br: DNS; http://prefeiturasaojoaonepomuceno.mg.gov.br: DNS; https://pmsaojoa",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3162807": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "www.sje.mg.gov.br",
-   "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2025-06-03, anterior ao ciclo",
-   "pistas": 2,
-   "candidatos": 7
+   "situacao": "lido",
+   "motivo": null,
+   "pistas": 1,
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "3161106": {
    "consultado_em": "2026-11-12",
@@ -11911,12 +11983,13 @@
    "candidatos": 6
   },
   "3160405": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "www.samonte.mg.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: saída do renderizador não é JSON; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3159605": {
    "consultado_em": "2026-11-12",
@@ -12363,12 +12436,13 @@
    "candidatos": 6
   },
   "5102702": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "canarana.mt.gov.br: respondeu, mas não se identifica como a prefeitura de Canarana; www.canarana.mt.gov.br: respondeu, mas não se identifica como a prefeitura de Canarana; https://prefeituradecanarana.mt.gov.br: DNS; http://prefeituradecanarana.mt.gov.br: DNS; https://prefeituracanarana.mt.gov.br: DNS; http://prefeituracanarana.mt.gov.br: DNS; https://pmcanarana.mt.gov.br: DNS; http://pmcanarana.m",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "5007901": {
    "consultado_em": "2026-11-12",
@@ -13479,12 +13553,13 @@
    "candidatos": 6
   },
   "2512309": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "princesaisabel.pb.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2007-04-04, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2507101": {
    "consultado_em": "2026-11-12",
@@ -13495,12 +13570,13 @@
    "candidatos": 6
   },
   "2512002": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "pocinhos.pb.gov.br: respondeu, mas não se identifica como a prefeitura de Pocinhos; www.pocinhos.pb.gov.br: respondeu, mas não se identifica como a prefeitura de Pocinhos; https://prefeituradepocinhos.pb.gov.br: DNS; http://prefeituradepocinhos.pb.gov.br: DNS; https://prefeiturapocinhos.pb.gov.br: DNS; http://prefeiturapocinhos.pb.gov.br: DNS; https://pmpocinhos.pb.gov.br: DNS; http://pmpocinhos.p",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2510808": {
    "consultado_em": "2026-11-12",
@@ -14413,12 +14489,13 @@
    "candidatos": 6
   },
   "2202000": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "buritidoslopes.pi.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "2616209": {
    "consultado_em": "2026-11-12",
@@ -14429,7 +14506,7 @@
    "candidatos": 6
   },
   "2202703": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "cocal.pi.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
@@ -14502,12 +14579,13 @@
    "candidatos": 6
   },
   "2205409": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "joaquimpires.pi.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "2202901": {
    "consultado_em": "2026-11-12",
@@ -14829,12 +14907,13 @@
    }
   },
   "4105508": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "cianorte.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2023-01-26, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4104907": {
    "consultado_em": "2026-11-12",
@@ -14882,12 +14961,13 @@
    "candidatos": 7
   },
   "4106506": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "coronelvivida.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-02-26, anterior ao ciclo",
    "pistas": 6,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4107652": {
    "consultado_em": "2026-11-28",
@@ -14920,12 +15000,13 @@
    }
   },
   "4108601": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "goioere.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2022-04-10, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4109401": {
    "consultado_em": "2026-11-27",
@@ -14968,12 +15049,13 @@
    "candidatos": 6
   },
   "2211001": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "pmt.pi.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "https://pmt.pi.gov.br: timeout; http://pmt.pi.gov.br: timeout; https://teresina.pi.gov.br: timeout; http://teresina.pi.gov.br: timeout; https://www.teresina.pi.gov.br: timeout; http://www.teresina.pi.gov.br: timeout; https://prefeituradeteresina.pi.gov.br: URLError; http://prefeituradeteresina.pi.gov.br: URLError; https://prefeiturateresina.pi.gov.br: URLError; http://prefeiturateresina.pi.gov.br:",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2025-04-28, anterior ao ciclo",
+   "pistas": 1,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4110706": {
    "consultado_em": "2026-11-12",
@@ -15024,12 +15106,13 @@
    "candidatos": 6
   },
   "4102000": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "assischateaubriand.pr.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "https://assischateaubriand.pr.gov.br: timeout; http://assischateaubriand.pr.gov.br: timeout; https://www.assischateaubriand.pr.gov.br: timeout; http://www.assischateaubriand.pr.gov.br: timeout; https://prefeituradeassischateaubriand.pr.gov.br: DNS; http://prefeituradeassischateaubriand.pr.gov.br: DNS; https://prefeituraassischateaubriand.pr.gov.br: DNS; http://prefeituraassischateaubriand.pr.gov.b",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2026-04-15, anterior ao ciclo",
+   "pistas": 2,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4113304": {
    "consultado_em": "2026-11-12",
@@ -15082,12 +15165,13 @@
    "candidatos": 6
   },
   "4106605": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "cruzeirodooeste.pr.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "https://cruzeirodooeste.pr.gov.br: timeout; http://cruzeirodooeste.pr.gov.br: timeout; https://www.cruzeirodooeste.pr.gov.br: timeout; http://www.cruzeirodooeste.pr.gov.br: timeout; https://prefeituradecruzeirodooeste.pr.gov.br: DNS; http://prefeituradecruzeirodooeste.pr.gov.br: DNS; https://prefeituracruzeirodooeste.pr.gov.br: DNS; http://prefeituracruzeirodooeste.pr.gov.br: DNS; https://pmcruzei",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2026-04-15, anterior ao ciclo",
+   "pistas": 2,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4115804": {
    "consultado_em": "2026-11-12",
@@ -15106,12 +15190,13 @@
    "candidatos": 6
   },
   "4110102": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "imbituva.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-04-15, anterior ao ciclo",
    "pistas": 10,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4111506": {
    "consultado_em": "2026-11-12",
@@ -15162,12 +15247,13 @@
    "candidatos": 7
   },
   "4114807": {
-   "consultado_em": "2026-11-26",
-   "dominio": "www.marialva.pr.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2026-04-15, anterior ao ciclo",
-   "pistas": 1,
-   "candidatos": 7
+   "motivo": "a busca não respondeu",
+   "pistas": 0,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4119152": {
    "consultado_em": "2026-11-11",
@@ -15204,12 +15290,13 @@
    }
   },
   "4115705": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "matinhos.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-07-20, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4119400": {
    "consultado_em": "2026-11-12",
@@ -15276,12 +15363,13 @@
    "candidatos": 6
   },
   "4117305": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "ortigueira.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-04-14, anterior ao ciclo",
    "pistas": 3,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4122305": {
    "consultado_em": "2026-11-11",
@@ -15329,12 +15417,13 @@
    "candidatos": 6
   },
   "4126256": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "sarandi.pr.gov.br: respondeu, mas não se identifica como a prefeitura de Sarandi; www.sarandi.pr.gov.br: respondeu, mas não se identifica como a prefeitura de Sarandi; https://prefeituradesarandi.pr.gov.br: DNS; http://prefeituradesarandi.pr.gov.br: DNS; https://prefeiturasarandi.pr.gov.br: DNS; http://prefeiturasarandi.pr.gov.br: DNS; https://pmsarandi.pr.gov.br: DNS; http://pmsarandi.pr.gov.br: ",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4124103": {
    "consultado_em": "2026-11-11",
@@ -15358,12 +15447,13 @@
    "candidatos": 7
   },
   "4122206": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "riobrancodosul.pr.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4125704": {
    "consultado_em": "2026-11-27",
@@ -15383,12 +15473,13 @@
    "ponte_vista": true
   },
   "4128005": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "ubirata.pr.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "4122404": {
    "consultado_em": "2026-11-12",
@@ -15455,20 +15546,22 @@
    "candidatos": 7
   },
   "4119954": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://www.portaldoparana.pr.gov.br: DNS; http://www.portaldoparana.pr.gov.br: DNS; https://pontaldoparana.pr.gov.br: timeout; http://pontaldoparana.pr.gov.br: timeout; https://www.pontaldoparana.pr.gov.br: timeout; http://www.pontaldoparana.pr.gov.br: timeout; https://prefeituradepontaldoparana.pr.gov.br: DNS; http://prefeituradepontaldoparana.pr.gov.br: DNS; https://prefeiturapontaldoparana.pr.",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4124400": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://santoantoniodosudoeste.pr.gov.br: URLError; http://santoantoniodosudoeste.pr.gov.br: URLError; https://www.santoantoniodosudoeste.pr.gov.br: URLError; http://www.santoantoniodosudoeste.pr.gov.br: URLError; https://prefeituradesantoantoniodosudoeste.pr.gov.br: DNS; http://prefeituradesantoantoniodosudoeste.pr.gov.br: DNS; https://prefeiturasantoantoniodosudoeste.pr.gov.br: DNS; http://prefe",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3300407": {
    "consultado_em": "2026-11-12",
@@ -15479,12 +15572,13 @@
    "candidatos": 6
   },
   "3300803": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "cachoeirasdemacacu.rj.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-05-26, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "3300506": {
    "consultado_em": "2026-11-12",
@@ -15588,12 +15682,13 @@
    "candidatos": 6
   },
   "3302056": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "italva.rj.gov.br: respondeu, mas não se identifica como a prefeitura de Italva; www.italva.rj.gov.br: respondeu, mas não se identifica como a prefeitura de Italva; https://prefeituradeitalva.rj.gov.br: DNS; http://prefeituradeitalva.rj.gov.br: DNS; https://prefeituraitalva.rj.gov.br: DNS; http://prefeituraitalva.rj.gov.br: DNS; https://pmitalva.rj.gov.br: DNS; http://pmitalva.rj.gov.br: DNS",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3301850": {
    "consultado_em": "2026-11-12",
@@ -16049,12 +16144,13 @@
    "candidatos": 6
   },
   "1100023": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "ariquemes.ro.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "1100452": {
    "consultado_em": "2026-11-27",
@@ -16074,12 +16170,13 @@
    "ponte_vista": true
   },
   "1100106": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "guajaramirim.ro.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "1100098": {
    "consultado_em": "2026-11-12",
@@ -16310,12 +16407,13 @@
    "candidatos": 6
   },
   "4301107": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "arroiodosratos.rs.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-04-20, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4303103": {
    "consultado_em": "2026-11-12",
@@ -16350,13 +16448,13 @@
    "candidatos": 7
   },
   "4304200": {
-   "consultado_em": "2026-11-27",
-   "dominio": "www.candelaria.rs.gov.br",
-   "situacao": "recusa_de_fonte",
-   "motivo": "HTTP 403",
+   "consultado_em": "2026-11-28",
+   "dominio": null,
+   "situacao": "portal_nao_verificado",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
    "candidatos": 7,
-   "ponte_vista": true
+   "ponte_vista": false
   },
   "4302709": {
    "consultado_em": "2026-11-12",
@@ -16500,28 +16598,31 @@
    "candidatos": 6
   },
   "4300604": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "www.alvorada.rs.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-03-20, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4306106": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "cruzalta.rs.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4306403": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "doisirmaos.rs.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4305801": {
    "consultado_em": "2026-11-12",
@@ -16602,12 +16703,13 @@
    "candidatos": 7
   },
   "4307807": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "estrela.rs.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4306908": {
    "consultado_em": "2026-11-12",
@@ -16668,20 +16770,22 @@
    "candidatos": 6
   },
   "4309209": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "gravatai.rs.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4309407": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "guapore.rs.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-05-19, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4308102": {
    "consultado_em": "2026-11-11",
@@ -16900,12 +17004,13 @@
    "candidatos": 6
   },
   "4309001": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://girua.rs.gov.br: timeout; http://girua.rs.gov.br: timeout; https://www.girua.rs.gov.br: timeout; http://www.girua.rs.gov.br: timeout; https://prefeituradegirua.rs.gov.br: DNS; http://prefeituradegirua.rs.gov.br: DNS; https://prefeituragirua.rs.gov.br: DNS; http://prefeituragirua.rs.gov.br: DNS; https://pmgirua.rs.gov.br: DNS; http://pmgirua.rs.gov.br: DNS",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4309605": {
    "consultado_em": "2026-11-12",
@@ -16932,12 +17037,13 @@
    "candidatos": 6
   },
   "4313904": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "www.panambi.rs.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4313201": {
    "consultado_em": "2026-11-11",
@@ -17266,12 +17372,13 @@
    "candidatos": 6
   },
   "4320701": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "www.sobradinho-rs.com.br: respondeu, mas não se identifica como a prefeitura de Sobradinho; sobradinho.rs.gov.br: respondeu, mas não se identifica como a prefeitura de Sobradinho; www.sobradinho.rs.gov.br: respondeu, mas não se identifica como a prefeitura de Sobradinho; https://prefeituradesobradinho.rs.gov.br: DNS; http://prefeituradesobradinho.rs.gov.br: DNS; https://prefeiturasobradinho.rs.gov",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4320677": {
    "consultado_em": "2026-11-12",
@@ -17282,12 +17389,13 @@
    "candidatos": 6
   },
   "4316006": {
-   "consultado_em": "2026-11-26",
-   "dominio": "www.rolante.rs.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2020-09-23, anterior ao ciclo",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4318408": {
    "consultado_em": "2026-11-27",
@@ -17354,12 +17462,13 @@
    "candidatos": 7
   },
   "4319406": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "www.saopedrodosul.rs.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "https://saopedrodosul.rs.gov.br: URLError; http://saopedrodosul.rs.gov.br: URLError; https://www.saopedrodosul.rs.gov.br: DNS; http://www.saopedrodosul.rs.gov.br: DNS; https://prefeituradesaopedrodosul.rs.gov.br: DNS; http://prefeituradesaopedrodosul.rs.gov.br: DNS; https://prefeiturasaopedrodosul.rs.gov.br: DNS; http://prefeiturasaopedrodosul.rs.gov.br: DNS; https://pmsaopedrodosul.rs.gov.br: DNS",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2026-05-19, anterior ao ciclo",
+   "pistas": 3,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4318804": {
    "consultado_em": "2026-11-12",
@@ -17480,12 +17589,13 @@
    "candidatos": 6
   },
   "4317905": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "www.santocristo.rs.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "https://santocristo.rs.gov.br: timeout; http://santocristo.rs.gov.br: timeout; https://www.santocristo.rs.gov.br: timeout; http://www.santocristo.rs.gov.br: timeout; https://prefeituradesantocristo.rs.gov.br: DNS; http://prefeituradesantocristo.rs.gov.br: DNS; https://prefeiturasantocristo.rs.gov.br: DNS; http://prefeiturasantocristo.rs.gov.br: DNS; https://pmsantocristo.rs.gov.br: DNS; http://pms",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2024-08-19, anterior ao ciclo",
+   "pistas": 4,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4321956": {
    "consultado_em": "2026-11-12",
@@ -17536,12 +17646,13 @@
    "candidatos": 7
   },
   "4200101": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "abelardoluz.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4322533": {
    "consultado_em": "2026-11-12",
@@ -17610,20 +17721,22 @@
    "candidatos": 7
   },
   "4318903": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://saoluizgonzaga.rs.gov.br: timeout; http://saoluizgonzaga.rs.gov.br: timeout; https://www.saoluizgonzaga.rs.gov.br: timeout; http://www.saoluizgonzaga.rs.gov.br: timeout; https://prefeituradesaoluizgonzaga.rs.gov.br: DNS; http://prefeituradesaoluizgonzaga.rs.gov.br: DNS; https://prefeiturasaoluizgonzaga.rs.gov.br: DNS; http://prefeiturasaoluizgonzaga.rs.gov.br: DNS; https://pmsaoluizgonzaga",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4201406": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "ararangua.sc.gov.br",
    "situacao": "recusa_de_fonte",
    "motivo": "HTTP 403",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4201307": {
    "consultado_em": "2026-11-12",
@@ -17660,12 +17773,13 @@
    "ponte_vista": false
   },
   "4201950": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://balnearioarroiodosilva.sc.gov.br: DNS; http://balnearioarroiodosilva.sc.gov.br: DNS; https://www.balnearioarroiodosilva.sc.gov.br: DNS; http://www.balnearioarroiodosilva.sc.gov.br: DNS; https://prefeituradebalnearioarroiodosilva.sc.gov.br: DNS; http://prefeituradebalnearioarroiodosilva.sc.gov.br: DNS; https://prefeiturabalnearioarroiodosilva.sc.gov.br: DNS; http://prefeiturabalnearioarroio",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4202057": {
    "consultado_em": "2026-11-12",
@@ -17684,12 +17798,13 @@
    "candidatos": 6
   },
   "4321808": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://www.pmtresdemaio.com.br: timeout; http://www.pmtresdemaio.com.br: timeout; https://tresdemaio.rs.gov.br: timeout; http://tresdemaio.rs.gov.br: timeout; https://www.tresdemaio.rs.gov.br: timeout; http://www.tresdemaio.rs.gov.br: timeout; https://prefeituradetresdemaio.rs.gov.br: DNS; http://prefeituradetresdemaio.rs.gov.br: DNS; https://prefeituratresdemaio.rs.gov.br: DNS; http://prefeitura",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4201901": {
    "consultado_em": "2026-11-11",
@@ -17780,12 +17895,13 @@
    "candidatos": 7
   },
   "4322608": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "www.venancioaires.rs.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-03-26, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4203105": {
    "consultado_em": "2026-11-12",
@@ -17812,12 +17928,13 @@
    "candidatos": 7
   },
   "4203600": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "camposnovos.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-03-17, anterior ao ciclo",
    "pistas": 5,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4203501": {
    "consultado_em": "2026-11-28",
@@ -17837,12 +17954,13 @@
    "candidatos": 7
   },
   "4203956": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "capivaridebaixo.sc.gov.br",
-   "situacao": "recusa_de_fonte",
-   "motivo": "HTTP 403",
-   "pistas": 0,
-   "candidatos": 7
+   "situacao": "portal_nao_verificado",
+   "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
+   "pistas": 2,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4202701": {
    "consultado_em": "2026-11-12",
@@ -17853,12 +17971,13 @@
    "candidatos": 6
   },
   "4203907": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "capinzal.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4204004": {
    "consultado_em": "2026-11-12",
@@ -17882,20 +18001,22 @@
    }
   },
   "4204251": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "cocaldosul.sc.gov.br",
-   "situacao": "recusa_de_fonte",
-   "motivo": "HTTP 403",
-   "pistas": 0,
-   "candidatos": 7
+   "situacao": "portal_nao_verificado",
+   "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
+   "pistas": 2,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4204558": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "correiapinto.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-10-05, anterior ao ciclo",
    "pistas": 4,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4204400": {
    "consultado_em": "2026-11-12",
@@ -17930,12 +18051,13 @@
    "candidatos": 6
   },
   "4205001": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "dionisiocerqueira.sc.gov.br",
    "situacao": "recusa_de_fonte",
    "motivo": "HTTP 403",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4205308": {
    "consultado_em": "2026-11-27",
@@ -17970,20 +18092,22 @@
    "candidatos": 6
   },
   "4205456": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "forquilhinha.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-11-21, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4206009": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "governadorcelsoramos.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 4,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4205902": {
    "consultado_em": "2026-11-26",
@@ -18040,12 +18164,13 @@
    "candidatos": 7
   },
   "4206504": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "guaramirim.atende.net",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: saída do renderizador não é JSON; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4206207": {
    "consultado_em": "2026-11-11",
@@ -18061,12 +18186,13 @@
    }
   },
   "4206306": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "guabiruba.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-11, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4204350": {
    "consultado_em": "2026-11-28",
@@ -18094,20 +18220,22 @@
    "candidatos": 6
   },
   "4206702": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "hervaldoeste.sc.gov.br",
-   "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
+   "situacao": "recusa_de_fonte",
+   "motivo": "HTTP 403",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4207106": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "ilhota.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-12-28, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4207205": {
    "consultado_em": "2026-11-27",
@@ -18135,12 +18263,13 @@
    "candidatos": 6
   },
   "4208104": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "itaiopolis.sc.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4208401": {
    "consultado_em": "2026-11-12",
@@ -18260,20 +18389,22 @@
    "candidatos": 7
   },
   "4208807": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "jaguaruna.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4208906": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "portal.jaraguadosul.com.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "https://portal.jaraguadosul.com.br: DNS; http://portal.jaraguadosul.com.br: DNS; https://jaraguadosul.sc.gov.br: timeout; http://jaraguadosul.sc.gov.br: timeout; https://www.jaraguadosul.sc.gov.br: timeout; http://www.jaraguadosul.sc.gov.br: timeout; https://prefeituradejaraguadosul.sc.gov.br: DNS; http://prefeituradejaraguadosul.sc.gov.br: DNS; https://prefeiturajaraguadosul.sc.gov.br: DNS; http:",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2019-04-01, anterior ao ciclo",
+   "pistas": 2,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4209003": {
    "consultado_em": "2026-11-12",
@@ -18333,12 +18464,13 @@
    "candidatos": 7
   },
   "4210605": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "massaranduba.sc.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4210035": {
    "consultado_em": "2026-11-28",
@@ -18350,12 +18482,13 @@
    "ponte_vista": false
   },
   "4211207": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "morrodafumaca.sc.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4210407": {
    "consultado_em": "2026-11-12",
@@ -18382,12 +18515,13 @@
    "candidatos": 6
   },
   "4210506": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "maravilha.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4210803": {
    "consultado_em": "2026-11-28",
@@ -18440,7 +18574,7 @@
    "candidatos": 6
   },
   "4211306": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "navegantes.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
@@ -18449,20 +18583,22 @@
    "ponte_vista": true
   },
   "4211603": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "novaveneza.sc.gov.br",
-   "situacao": "recusa_de_fonte",
-   "motivo": "HTTP 403",
-   "pistas": 0,
-   "candidatos": 7
+   "situacao": "portal_nao_verificado",
+   "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
+   "pistas": 4,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4211751": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "otaciliocosta.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4211801": {
    "consultado_em": "2026-11-27",
@@ -18474,12 +18610,13 @@
    "ponte_vista": true
   },
   "4212106": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "palmitos.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4212239": {
    "consultado_em": "2026-11-12",
@@ -18533,12 +18670,13 @@
    "candidatos": 7
   },
   "4212502": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "penha.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2022-03-15, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4212650": {
    "consultado_em": "2026-11-28",
@@ -18559,12 +18697,13 @@
    "ponte_vista": false
   },
   "4214003": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "presidentegetulio.sc.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4213104": {
    "consultado_em": "2026-11-28",
@@ -18759,12 +18898,13 @@
    "ponte_vista": false
   },
   "4215505": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "santacecilia.sc.gov.br",
-   "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
-   "pistas": 3,
-   "candidatos": 7
+   "situacao": "recusa_de_fonte",
+   "motivo": "HTTP 403",
+   "pistas": 0,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4217006": {
    "consultado_em": "2026-11-12",
@@ -18801,12 +18941,13 @@
    "ponte_vista": false
   },
   "4217501": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "seara.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2022-05-27, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4218004": {
    "consultado_em": "2026-11-12",
@@ -18817,12 +18958,13 @@
    "candidatos": 6
   },
   "4217600": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "sideropolis.sc.gov.br",
-   "situacao": "recusa_de_fonte",
-   "motivo": "HTTP 403",
-   "pistas": 0,
-   "candidatos": 7
+   "situacao": "portal_nao_verificado",
+   "motivo": "cópia arquivada de 2025-07-23, anterior ao ciclo",
+   "pistas": 3,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4216909": {
    "consultado_em": "2026-11-12",
@@ -18849,12 +18991,13 @@
    "candidatos": 6
   },
   "4216503": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "saojoaquim.sc.gov.br",
-   "situacao": "recusa_de_fonte",
-   "motivo": "HTTP 403",
+   "situacao": "portal_nao_verificado",
+   "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4217808": {
    "consultado_em": "2026-11-28",
@@ -18967,12 +19110,13 @@
    "candidatos": 7
   },
   "4219507": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "xanxere.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2801207": {
    "consultado_em": "2026-11-12",
@@ -19092,12 +19236,13 @@
    "candidatos": 6
   },
   "4219705": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "xaxim.sc.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-21, anterior ao ciclo",
    "pistas": 6,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2806701": {
    "consultado_em": "2026-11-12",
@@ -19456,12 +19601,13 @@
    "candidatos": 6
   },
   "3501301": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "alvaresmachado.sp.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2024-03-02, anterior ao ciclo",
    "pistas": 5,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2300705": {
    "consultado_em": "2026-11-12",
@@ -19735,12 +19881,13 @@
    "candidatos": 6
   },
   "4101002": {
-   "consultado_em": "2026-11-26",
-   "dominio": "ampere.pr.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2026-04-15, anterior ao ciclo",
-   "pistas": 1,
-   "candidatos": 7
+   "motivo": "a busca não respondeu",
+   "pistas": 0,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3300225": {
    "consultado_em": "2026-11-12",
@@ -20185,12 +20332,13 @@
    "candidatos": 6
   },
   "2903276": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "barrocas.ba.gov.br: respondeu, mas não se identifica como a prefeitura de Barrocas; https://www.barrocas.ba.gov.br: TLS; www.barrocas.ba.gov.br: respondeu, mas não se identifica como a prefeitura de Barrocas; https://prefeituradebarrocas.ba.gov.br: DNS; http://prefeituradebarrocas.ba.gov.br: DNS; https://prefeiturabarrocas.ba.gov.br: DNS; http://prefeiturabarrocas.ba.gov.br: DNS; https://pmbarroca",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2201929": {
    "consultado_em": "2026-11-12",
@@ -20812,7 +20960,7 @@
    "candidatos": 6
   },
   "1100064": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "coloradodooeste.ro.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
@@ -21866,12 +22014,13 @@
    "ponte_vista": true
   },
   "4109302": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "guaraniacu.pr.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4309902": {
    "consultado_em": "2026-11-12",
@@ -22337,12 +22486,13 @@
    "candidatos": 6
   },
   "2918209": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "jiquirica.ba.gov.br",
-   "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2025-04-20, anterior ao ciclo",
+   "situacao": "recusa_de_fonte",
+   "motivo": "HTTP 403",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2205359": {
    "consultado_em": "2026-11-12",
@@ -22671,12 +22821,13 @@
    "candidatos": 6
   },
   "2106300": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "magalhaesdealmeida.ma.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "5212808": {
    "consultado_em": "2026-11-12",
@@ -24456,12 +24607,13 @@
    "candidatos": 6
   },
   "3546009": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "santabranca.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Santa Branca; www.santabranca.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Santa Branca; https://prefeituradesantabranca.sp.gov.br: DNS; http://prefeituradesantabranca.sp.gov.br: DNS; https://prefeiturasantabranca.sp.gov.br: DNS; http://prefeiturasantabranca.sp.gov.br: DNS; https://pmsantabranca.sp.gov",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4123402": {
    "consultado_em": "2026-11-12",
@@ -24737,12 +24889,13 @@
    "candidatos": 6
   },
   "2110302": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://santoantoniodoslopes.ma.gov.br: DNS; http://santoantoniodoslopes.ma.gov.br: DNS; https://www.santoantoniodoslopes.ma.gov.br: DNS; http://www.santoantoniodoslopes.ma.gov.br: DNS; https://prefeituradesantoantoniodoslopes.ma.gov.br: DNS; http://prefeituradesantoantoniodoslopes.ma.gov.br: DNS; https://prefeiturasantoantoniodoslopes.ma.gov.br: DNS; http://prefeiturasantoantoniodoslopes.ma.gov.b",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2411700": {
    "consultado_em": "2026-11-12",
@@ -24905,12 +25058,13 @@
    "candidatos": 6
   },
   "4125100": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://saojoaodotriunfo.pr.gov.br: DNS; http://saojoaodotriunfo.pr.gov.br: DNS; https://www.saojoaodotriunfo.pr.gov.br: DNS; http://www.saojoaodotriunfo.pr.gov.br: DNS; https://prefeituradesaojoaodotriunfo.pr.gov.br: DNS; http://prefeituradesaojoaodotriunfo.pr.gov.br: DNS; https://prefeiturasaojoaodotriunfo.pr.gov.br: DNS; http://prefeiturasaojoaodotriunfo.pr.gov.br: DNS; https://pmsaojoaodotriun",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4318499": {
    "consultado_em": "2026-11-07",
@@ -26241,12 +26395,13 @@
    "ponte_vista": true
   },
   "4100608": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "altoparana.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-04-13, anterior ao ciclo",
    "pistas": 1,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "5201702": {
    "consultado_em": "2026-11-12",
@@ -26417,7 +26572,7 @@
    "candidatos": 6
   },
   "2301851": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "banabuiu.ce.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-09-06, anterior ao ciclo",
@@ -26599,12 +26754,13 @@
    "candidatos": 7
   },
   "2903003": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "barradomendes.ba.gov.br: respondeu, mas não se identifica como a prefeitura de Barra do Mendes; www.barradomendes.ba.gov.br: respondeu, mas não se identifica como a prefeitura de Barra do Mendes; https://prefeituradebarradomendes.ba.gov.br: DNS; http://prefeituradebarradomendes.ba.gov.br: DNS; https://prefeiturabarradomendes.ba.gov.br: DNS; http://prefeiturabarradomendes.ba.gov.br: DNS; https://pm",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3106507": {
    "consultado_em": "2026-11-28",
@@ -26680,12 +26836,13 @@
    "candidatos": 6
   },
   "3506607": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "biritibamirim.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Biritiba-Mirim; www.biritibamirim.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Biritiba-Mirim; https://prefeituradebiritibamirim.sp.gov.br: DNS; http://prefeituradebiritibamirim.sp.gov.br: DNS; https://prefeiturabiritibamirim.sp.gov.br: DNS; http://prefeiturabiritibamirim.sp.gov.br: DNS; https://pmbi",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2101970": {
    "consultado_em": "2026-11-12",
@@ -27175,12 +27332,13 @@
    "candidatos": 6
   },
   "4104659": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "carambei.pr.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "2906857": {
    "consultado_em": "2026-11-12",
@@ -27288,12 +27446,13 @@
    "candidatos": 6
   },
   "4103453": {
-   "consultado_em": "2026-11-26",
-   "dominio": "cafelandia.pr.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": "www.cafelandia.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-04-15, anterior ao ciclo",
    "pistas": 6,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2303600": {
    "consultado_em": "2026-11-12",
@@ -28859,12 +29018,13 @@
    "candidatos": 6
   },
   "3523602": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "itirapina.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Itirapina; www.itirapina.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Itirapina; https://prefeituradeitirapina.sp.gov.br: DNS; http://prefeituradeitirapina.sp.gov.br: DNS; https://prefeituraitirapina.sp.gov.br: DNS; http://prefeituraitirapina.sp.gov.br: DNS; https://pmitirapina.sp.gov.br: DNS; http://pmi",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2916856": {
    "consultado_em": "2026-11-12",
@@ -30025,12 +30185,13 @@
    "candidatos": 6
   },
   "2107357": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://novaolindadomaranhao.ma.gov.br: DNS; http://novaolindadomaranhao.ma.gov.br: DNS; https://www.novaolindadomaranhao.ma.gov.br: DNS; http://www.novaolindadomaranhao.ma.gov.br: DNS; https://prefeituradenovaolindadomaranhao.ma.gov.br: DNS; http://prefeituradenovaolindadomaranhao.ma.gov.br: DNS; https://prefeituranovaolindadomaranhao.ma.gov.br: DNS; http://prefeituranovaolindadomaranhao.ma.gov.b",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4116505": {
    "consultado_em": "2026-11-12",
@@ -31333,12 +31494,13 @@
    "candidatos": 6
   },
   "2806305": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://santaluziadoitanhy.se.gov.br: DNS; http://santaluziadoitanhy.se.gov.br: DNS; https://www.santaluziadoitanhy.se.gov.br: DNS; http://www.santaluziadoitanhy.se.gov.br: DNS; https://prefeituradesantaluziadoitanhy.se.gov.br: DNS; http://prefeituradesantaluziadoitanhy.se.gov.br: DNS; https://prefeiturasantaluziadoitanhy.se.gov.br: DNS; http://prefeiturasantaluziadoitanhy.se.gov.br: DNS; https://",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2926657": {
    "consultado_em": "2026-11-12",
@@ -31381,12 +31543,13 @@
    "candidatos": 6
   },
   "3547601": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "www.santarosa.sp.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: saída do renderizador não é JSON; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4122503": {
    "consultado_em": "2026-11-12",
@@ -31429,12 +31592,13 @@
    "candidatos": 6
   },
   "4123808": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "santaizabeldooeste.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2005-03-13, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1718907": {
    "consultado_em": "2026-11-12",
@@ -31494,12 +31658,13 @@
    "candidatos": 6
   },
   "2110278": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://santoamarodomaranhao.ma.gov.br: DNS; http://santoamarodomaranhao.ma.gov.br: DNS; https://www.santoamarodomaranhao.ma.gov.br: DNS; http://www.santoamarodomaranhao.ma.gov.br: DNS; https://prefeituradesantoamarodomaranhao.ma.gov.br: DNS; http://prefeituradesantoamarodomaranhao.ma.gov.br: DNS; https://prefeiturasantoamarodomaranhao.ma.gov.br: DNS; http://prefeiturasantoamarodomaranhao.ma.gov.b",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3158409": {
    "consultado_em": "2026-11-12",
@@ -31608,12 +31773,13 @@
    "ponte_vista": true
   },
   "1101492": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://saofranciscodoguapore.ro.gov.br: DNS; http://saofranciscodoguapore.ro.gov.br: DNS; https://www.saofranciscodoguapore.ro.gov.br: DNS; http://www.saofranciscodoguapore.ro.gov.br: DNS; https://prefeituradesaofranciscodoguapore.ro.gov.br: DNS; http://prefeituradesaofranciscodoguapore.ro.gov.br: DNS; https://prefeiturasaofranciscodoguapore.ro.gov.br: DNS; http://prefeiturasaofranciscodoguapore.",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4317756": {
    "consultado_em": "2026-11-12",
@@ -31779,12 +31945,13 @@
    "candidatos": 7
   },
   "1507102": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "saocaetanodeodivelas.pa.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "https://saocaetanodeodivelas.pa.gov.br: timeout; http://saocaetanodeodivelas.pa.gov.br: timeout; https://www.saocaetanodeodivelas.pa.gov.br: timeout; http://www.saocaetanodeodivelas.pa.gov.br: timeout; https://prefeituradesaocaetanodeodivelas.pa.gov.br: DNS; http://prefeituradesaocaetanodeodivelas.pa.gov.br: DNS; https://prefeiturasaocaetanodeodivelas.pa.gov.br: DNS; http://prefeiturasaocaetanodeo",
+   "motivo": "cópia arquivada de 2025-02-12, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2210391": {
    "consultado_em": "2026-11-28",
@@ -32441,12 +32608,13 @@
    "candidatos": 6
   },
   "2932804": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "utinga.ba.gov.br",
-   "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2025-05-05, anterior ao ciclo",
+   "situacao": "recusa_de_fonte",
+   "motivo": "HTTP 403",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1101807": {
    "consultado_em": "2026-11-28",
@@ -32507,12 +32675,13 @@
    "candidatos": 6
   },
   "4127304": {
-   "consultado_em": "2026-11-26",
-   "dominio": "terrarica.pr.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2026-04-15, anterior ao ciclo",
-   "pistas": 4,
-   "candidatos": 7
+   "motivo": "a busca não respondeu",
+   "pistas": 0,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2211357": {
    "consultado_em": "2026-11-12",
@@ -32688,12 +32857,13 @@
    }
   },
   "4128500": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "wenceslaubraz.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-09-07, anterior ao ciclo",
    "pistas": 5,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "3500105": {
    "consultado_em": "2026-11-12",
@@ -34003,12 +34173,13 @@
    "candidatos": 6
   },
   "4104402": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "www.candidodeabreu.pr.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "https://candidodeabreu.pr.gov.br: timeout; http://candidodeabreu.pr.gov.br: timeout; https://www.candidodeabreu.pr.gov.br: timeout; http://www.candidodeabreu.pr.gov.br: timeout; https://prefeituradecandidodeabreu.pr.gov.br: DNS; http://prefeituradecandidodeabreu.pr.gov.br: DNS; https://prefeituracandidodeabreu.pr.gov.br: DNS; http://prefeituracandidodeabreu.pr.gov.br: DNS; https://pmcandidodeabreu",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2025-09-12, anterior ao ciclo",
+   "pistas": 14,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2303808": {
    "consultado_em": "2026-11-12",
@@ -34084,12 +34255,13 @@
    "candidatos": 6
   },
   "4104709": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "carlopolis.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-04-15, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2103257": {
    "consultado_em": "2026-11-12",
@@ -35287,12 +35459,13 @@
    "candidatos": 6
   },
   "3520103": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "igarapava.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Igarapava; www.igarapava.sp.gov.br: respondeu, mas não se identifica como a prefeitura de Igarapava; https://prefeituradeigarapava.sp.gov.br: DNS; http://prefeituradeigarapava.sp.gov.br: DNS; https://prefeituraigarapava.sp.gov.br: DNS; http://prefeituraigarapava.sp.gov.br: DNS; https://pmigarapava.sp.gov.br: DNS; http://pmi",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2606903": {
    "consultado_em": "2026-11-12",
@@ -35573,12 +35746,13 @@
    "candidatos": 7
   },
   "2916807": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "itarantim.ba.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "1711100": {
    "consultado_em": "2026-11-07",
@@ -36069,12 +36243,13 @@
    "candidatos": 6
   },
   "2919926": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "madrededeus.ba.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2026-01-16, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3528304": {
    "consultado_em": "2026-11-27",
@@ -36216,12 +36391,13 @@
    "candidatos": 6
   },
   "2920908": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "mascote.ba.gov.br",
-   "situacao": "portal_nao_verificado",
-   "motivo": "cópia arquivada de 2025-01-21, anterior ao ciclo",
+   "situacao": "recusa_de_fonte",
+   "motivo": "HTTP 403",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4115408": {
    "consultado_em": "2026-11-12",
@@ -36313,12 +36489,13 @@
    "candidatos": 6
   },
   "4114005": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "mambore.pr.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "5213087": {
    "consultado_em": "2026-11-12",
@@ -36430,12 +36607,13 @@
    "candidatos": 6
   },
   "1400308": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "mucajai.rr.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "4211256": {
    "consultado_em": "2026-11-28",
@@ -36516,12 +36694,13 @@
    "candidatos": 6
   },
   "2107209": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "ninarodrigues.ma.gov.br",
    "situacao": "nao_verificado",
    "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": true
   },
   "4312179": {
    "consultado_em": "2026-11-12",
@@ -36593,12 +36772,13 @@
    "candidatos": 6
   },
   "1100148": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://novabrasilandiadoeste.ro.gov.br: DNS; http://novabrasilandiadoeste.ro.gov.br: DNS; https://www.novabrasilandiadoeste.ro.gov.br: DNS; http://www.novabrasilandiadoeste.ro.gov.br: DNS; https://prefeituradenovabrasilandiadoeste.ro.gov.br: DNS; http://prefeituradenovabrasilandiadoeste.ro.gov.br: DNS; https://prefeituranovabrasilandiadoeste.ro.gov.br: DNS; http://prefeituranovabrasilandiadoeste.",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4116950": {
    "consultado_em": "2026-11-12",
@@ -37939,12 +38119,13 @@
    "candidatos": 6
   },
   "1506351": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://santabarbaradopara.pa.gov.br: DNS; http://santabarbaradopara.pa.gov.br: DNS; https://www.santabarbaradopara.pa.gov.br: DNS; http://www.santabarbaradopara.pa.gov.br: DNS; https://prefeituradesantabarbaradopara.pa.gov.br: DNS; http://prefeituradesantabarbaradopara.pa.gov.br: DNS; https://prefeiturasantabarbaradopara.pa.gov.br: DNS; http://prefeiturasantabarbaradopara.pa.gov.br: DNS; https://",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3157377": {
    "consultado_em": "2026-11-12",
@@ -38321,12 +38502,13 @@
    "ponte_vista": true
   },
   "1507151": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "saodomingosdoaraguaia.pa.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-10-10, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4123907": {
    "consultado_em": "2026-11-12",
@@ -38370,12 +38552,13 @@
    "ponte_vista": true
   },
   "2929107": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "saofelipe.ba.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: saída do renderizador não é JSON; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "5220058": {
    "consultado_em": "2026-11-12",
@@ -39162,12 +39345,13 @@
    "candidatos": 6
   },
   "2931608": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": "teolandia.ba.gov.br",
    "situacao": "nao_verificado",
-   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: Error: networkidle: Error | load: Error | domcontentloaded: Error; busca no domínio: 0 link(s)",
+   "motivo": "sem API; 0 link(s) candidato(s) no HTML; render: sem resposta; busca no domínio: 0 link(s)",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "1721257": {
    "consultado_em": "2026-11-12",
@@ -40583,12 +40767,13 @@
    "candidatos": 6
   },
   "5204904": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "camposbelos.go.gov.br: respondeu, mas não se identifica como a prefeitura de Campos Belos; www.camposbelos.go.gov.br: respondeu, mas não se identifica como a prefeitura de Campos Belos; https://prefeituradecamposbelos.go.gov.br: DNS; http://prefeituradecamposbelos.go.gov.br: DNS; https://prefeituracamposbelos.go.gov.br: DNS; http://prefeituracamposbelos.go.gov.br: DNS; https://pmcamposbelos.go.gov",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3509908": {
    "consultado_em": "2026-11-12",
@@ -42140,12 +42325,13 @@
    "candidatos": 6
   },
   "3521705": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "itabera.sp.gov.br",
    "situacao": "recusa_de_fonte",
    "motivo": "HTTP 403",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2914109": {
    "consultado_em": "2026-11-12",
@@ -42586,12 +42772,13 @@
    "candidatos": 6
   },
   "4112108": {
-   "consultado_em": "2026-11-26",
-   "dominio": "www.jandaiadosul.pr.gov.br",
+   "consultado_em": "2026-11-28",
+   "dominio": "jandaiadosul.pr.gov.br",
    "situacao": "portal_nao_verificado",
    "motivo": "cópia arquivada de 2025-09-18, anterior ao ciclo",
    "pistas": 2,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "2406403": {
    "consultado_em": "2026-11-12",
@@ -42957,12 +43144,13 @@
    "candidatos": 7
   },
   "4114500": {
-   "consultado_em": "2026-11-26",
-   "dominio": null,
+   "consultado_em": "2026-11-28",
+   "dominio": "manoelribas.pr.gov.br",
    "situacao": "portal_nao_verificado",
-   "motivo": "https://manoelribas.pr.gov.br: timeout; http://manoelribas.pr.gov.br: timeout; https://www.manoelribas.pr.gov.br: timeout; http://www.manoelribas.pr.gov.br: timeout; https://prefeiturademanoelribas.pr.gov.br: DNS; http://prefeiturademanoelribas.pr.gov.br: DNS; https://prefeituramanoelribas.pr.gov.br: DNS; http://prefeituramanoelribas.pr.gov.br: DNS; https://pmmanoelribas.pr.gov.br: DNS; http://pmm",
-   "pistas": 0,
-   "candidatos": 7
+   "motivo": "cópia arquivada de 2025-09-07, anterior ao ciclo",
+   "pistas": 4,
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3141306": {
    "consultado_em": "2026-11-12",
@@ -43427,12 +43615,13 @@
    "candidatos": 6
   },
   "3534906": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "pacaembu.sp.gov.br",
-   "situacao": "recusa_de_fonte",
-   "motivo": "HTTP 403",
+   "situacao": "portal_nao_verificado",
+   "motivo": "cópia arquivada de 2024-01-22, anterior ao ciclo",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4116703": {
    "consultado_em": "2026-11-26",
@@ -44338,12 +44527,13 @@
    "candidatos": 6
   },
   "3545001": {
-   "consultado_em": "2026-11-27",
+   "consultado_em": "2026-11-28",
    "dominio": "www.salesopolis.sp.gov.br",
    "situacao": "recusa_de_fonte",
    "motivo": "HTTP 403",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "4121356": {
    "consultado_em": "2026-11-12",
@@ -44729,12 +44919,13 @@
    "candidatos": 6
   },
   "5107800": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://www.santoantoniodeleverger.mt.gov.br: DNS; http://www.santoantoniodeleverger.mt.gov.br: DNS; https://santoantoniodoleverger.mt.gov.br: conexão recusada; santoantoniodoleverger.mt.gov.br: respondeu, mas não se identifica como a prefeitura de Santo Antônio do Leverger; https://www.santoantoniodoleverger.mt.gov.br: conexão recusada; www.santoantoniodoleverger.mt.gov.br: respondeu, mas não se ",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3161205": {
    "consultado_em": "2026-11-28",
@@ -45036,12 +45227,13 @@
    "candidatos": 6
   },
   "1100320": {
-   "consultado_em": "2026-11-26",
+   "consultado_em": "2026-11-28",
    "dominio": null,
    "situacao": "portal_nao_verificado",
-   "motivo": "https://saomigueldoguapore.ro.gov.br: DNS; http://saomigueldoguapore.ro.gov.br: DNS; https://www.saomigueldoguapore.ro.gov.br: DNS; http://www.saomigueldoguapore.ro.gov.br: DNS; https://prefeituradesaomigueldoguapore.ro.gov.br: DNS; http://prefeituradesaomigueldoguapore.ro.gov.br: DNS; https://prefeiturasaomigueldoguapore.ro.gov.br: DNS; http://prefeiturasaomigueldoguapore.ro.gov.br: DNS; https://",
+   "motivo": "a busca não respondeu",
    "pistas": 0,
-   "candidatos": 7
+   "candidatos": 7,
+   "ponte_vista": false
   },
   "3163904": {
    "consultado_em": "2026-11-12",
