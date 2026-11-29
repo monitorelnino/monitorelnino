@@ -2,7 +2,7 @@
  "acumulado": [
   {
    "id": "focos_desde_29_06",
-   "valor": 113925,
+   "valor": 114330,
    "unidade": "focos",
    "periodo_inicio": "2026-06-29",
    "periodo_fim": "2026-11-28",
@@ -29,18 +29,18 @@
   },
   {
    "id": "dias_alerta_laranja_vermelho",
-   "valor": 52,
+   "valor": 53,
    "unidade": "dias",
    "periodo_inicio": "2026-09-15",
-   "periodo_fim": "2026-11-28",
-   "n": 71,
+   "periodo_fim": "2026-11-29",
+   "n": 72,
    "fonte": "Inmet (avisos meteorológicos, consulta diária guardada pelo MARÉ)",
    "sem_coleta": false,
    "motivo": null,
    "periodo_molde": "imprensa.numeros.periodo.dias_observados",
    "periodo_vars": {
     "data": "15/09/2026",
-    "n": 71
+    "n": 72
    }
   },
   {
@@ -544,12 +544,12 @@
    "id": "focos_24h",
    "grupo": "risco_agora",
    "rotulo": "Focos de calor detectados nas últimas 24 horas",
-   "valor": 17322,
+   "valor": 19844,
    "sem_coleta": false,
    "periodo": null,
    "fonte": "Programa Queimadas (INPE)",
    "url_fonte": "https://terrabrasilis.dpi.inpe.br/queimadas/portal/",
-   "consultado_em": "28/11/2026",
+   "consultado_em": "29/11/2026",
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
@@ -558,67 +558,67 @@
    "lista": [
     {
      "uf": "PA",
-     "valor": 8193
+     "valor": 9238
     },
     {
      "uf": "MA",
-     "valor": 3427
+     "valor": 4235
     },
     {
      "uf": "AP",
-     "valor": 1662
+     "valor": 1749
     },
     {
      "uf": "PI",
-     "valor": 938
+     "valor": 1131
     },
     {
      "uf": "CE",
-     "valor": 900
+     "valor": 1043
     },
     {
      "uf": "BA",
-     "valor": 590
+     "valor": 636
     },
     {
      "uf": "TO",
-     "valor": 410
+     "valor": 433
     },
     {
      "uf": "PE",
-     "valor": 307
+     "valor": 343
     },
     {
      "uf": "PB",
-     "valor": 243
+     "valor": 268
     },
     {
      "uf": "RR",
-     "valor": 158
+     "valor": 183
     },
     {
      "uf": "AL",
-     "valor": 90
+     "valor": 150
     },
     {
      "uf": "RN",
-     "valor": 77
+     "valor": 83
     },
     {
      "uf": "MT",
-     "valor": 76
+     "valor": 79
     },
     {
      "uf": "MG",
-     "valor": 69
+     "valor": 77
     },
     {
      "uf": "AM",
-     "valor": 54
+     "valor": 63
     },
     {
      "uf": "SE",
-     "valor": 29
+     "valor": 30
     },
     {
      "uf": "RS",
@@ -638,7 +638,7 @@
     },
     {
      "uf": "AC",
-     "valor": 8
+     "valor": 12
     },
     {
      "uf": "SP",
