@@ -9,15 +9,13 @@ erra, o site publica um estado que não corresponde ao dado — reprova o portã
 fonte fora do ar é rotina, e uma falha isolada não é defeito do pipeline; erro em duas
 rodadas seguidas vira alerta, porque aí não é a fonte, é o coletor.
 
-Janela: 2026-11-21 a 2026-11-28 (1670 execução(ões) registrada(s), 7 dias de histórico).
+Janela: 2026-11-22 a 2026-11-29 (1475 execução(ões) registrada(s), 7 dias de histórico).
 
 ## Alertas
 
 - buscar_planos_fontes_abertas.py: erro em 7 rodadas seguidas — interrompido pelo prazo do elo
-- coletar_cadastro_prioritarios.py: erro em 3 rodadas seguidas — X nt2_2025: URLError: <urlopen error [Errno 104] Connection reset by peer> — nada foi gravado
-- coletar_pab_brasil.py: erro em 2 rodadas seguidas — urllib.error.URLError: <urlopen error [Errno 104] Connection reset by peer>
-- consultar_querido_diario.py: erro em 6 rodadas seguidas — portas tentadas: api.queridodiario.org.br: HTTPError HTTP Error 520: <none> | queridodiario.ok.org.br: HTTPError HTTP Error 520: <none> | api.queridodiario.ok.org.br: URLError <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail
-- verificar_links.py: erro em 4 rodadas seguidas — erro: https://xanxere.sc.gov.br/uploads/sites/92/2025/05/PLANO-DE-CONTINGENCIA-XXE.pdf
+- coletar_cadastro_prioritarios.py: erro em 2 rodadas seguidas — X nt2_2025: URLError: <urlopen error [Errno 104] Connection reset by peer> — nada foi gravado
+- verificar_links.py: erro em 3 rodadas seguidas — erro: https://xanxere.sc.gov.br/uploads/sites/92/2025/05/PLANO-DE-CONTINGENCIA-XXE.pdf
 
 ## Cobertura em 15 dias
 
@@ -37,7 +35,7 @@ cobertura 15d: 4808/5571 com verificação real até 2026-11-28 · por canal: we
 | `gerar_resposta.py` | essencial | 2026-11-22 07:29 | 1 s | — | ok | — |
 | `gerar_saude_municipio.py` | essencial | 2026-11-28 01:35 | 1 s | — | ok | — |
 | `gerar_selos.py` | essencial | 2026-11-22 07:27 | 1 s | — | ok | — |
-| `recalcular_mare.py` | essencial | 2026-11-28 02:22 | 6 s | — | ok | — |
+| `recalcular_mare.py` | essencial | 2026-11-29 03:02 | 5 s | — | ok | — |
 | `analisar_decretos.py` | coletor | 2026-11-22 06:54 | 501 s | — | ok | — |
 | `aplicar_promocoes_do_juiz.py` | coletor | 2026-11-28 02:18 | 3 s | 0 | ok | — |
 | `atualizar.py` | coletor | 2026-11-22 04:10 | 11930 s | 147 | ok | — |
@@ -57,15 +55,15 @@ cobertura 15d: 4808/5571 com verificação real até 2026-11-28 · por canal: we
 | `coletar_boletim_ms_dengue.py` | coletor | 2026-11-28 01:30 | 21 s | — | ok | — |
 | `coletar_boletim_pb_arboviroses.py` | coletor | 2026-11-28 01:33 | 3 s | — | ok | — |
 | `coletar_boletim_pe_arboviroses.py` | coletor | 2026-11-28 01:33 | 11 s | — | ok | — |
-| `coletar_cadastro_prioritarios.py` | coletor | 2026-11-24 09:20 | 62 s | — | **erro** (3 seguidas) | X nt2_2025: URLError: <urlopen error [Errno 104] Connection reset by peer> — nada foi gravado |
+| `coletar_cadastro_prioritarios.py` | coletor | 2026-11-24 09:20 | 62 s | — | **erro** (2 seguidas) | X nt2_2025: URLError: <urlopen error [Errno 104] Connection reset by peer> — nada foi gravado |
 | `coletar_cobertura_qd.py` | coletor | 2026-11-24 05:24 | 7587 s | — | **erro** | interrompido pelo prazo do elo |
 | `coletar_datasus_dbc.py` | coletor | 2026-11-28 07:13 | 40 s | — | ok | — |
 | `coletar_dda.py` | coletor | 2026-11-28 01:29 | 56 s | — | ok | — |
 | `coletar_declarado_nacional.py` | coletor | 2026-11-22 04:32 | 73 s | — | ok | — |
 | `coletar_desfechos_saude.py` | coletor | 2026-11-28 01:21 | 472 s | — | ok | — |
-| `coletar_diarios_consorciados.py` | coletor | 2026-11-27 01:15 | 4179 s | 147 | ok | — |
-| `coletar_diarios_municipais.py` | coletor | 2026-11-27 01:15 | 2 s | 0 | ok | — |
-| `coletar_doe.py` | coletor | 2026-11-27 02:24 | 2001 s | — | ok | — |
+| `coletar_diarios_consorciados.py` | coletor | 2026-11-28 01:29 | 2484 s | 140 | ok | — |
+| `coletar_diarios_municipais.py` | coletor | 2026-11-28 01:29 | 2 s | 0 | ok | — |
+| `coletar_doe.py` | coletor | 2026-11-28 02:10 | 1817 s | — | ok | — |
 | `coletar_edicoes_doe.py` | coletor | 2026-11-28 01:14 | 11 s | — | ok | — |
 | `coletar_espin.py` | coletor | 2026-11-28 01:12 | 44 s | — | ok | — |
 | `coletar_execucao_mps.py` | coletor | 2026-11-22 06:35 | 26 s | — | ok | — |
@@ -74,12 +72,12 @@ cobertura 15d: 4808/5571 com verificação real até 2026-11-28 · por canal: we
 | `coletar_normais_inmet.py` | coletor | 2026-11-24 05:19 | 4 s | — | ok | — |
 | `coletar_obitos.py` | coletor | 2026-11-28 07:16 | 5 s | — | ok | — |
 | `coletar_obitos_registro_civil.py` | coletor | 2026-11-28 01:34 | 47 s | — | ok | — |
-| `coletar_pab_brasil.py` | coletor | 2026-11-24 05:19 | 36 s | — | **erro** (2 seguidas) | urllib.error.URLError: <urlopen error [Errno 104] Connection reset by peer> |
+| `coletar_pab_brasil.py` | coletor | 2026-11-24 05:19 | 36 s | — | **erro** | urllib.error.URLError: <urlopen error [Errno 104] Connection reset by peer> |
 | `coletar_planos_arboviroses.py` | coletor | 2026-11-28 07:17 | 294 s | — | ok | — |
 | `coletar_prioritarios_mma.py` | coletor | 2026-11-24 05:19 | 3 s | — | ok | — |
 | `coletar_projecao_cil.py` | coletor | 2026-11-28 07:16 | 2 s | — | ok | — |
-| `coletar_recursos_resposta.py` | coletor | 2026-11-27 02:59 | 5 s | — | ok | — |
-| `coletar_s2id.py` | coletor | 2026-11-27 02:58 | 85 s | — | ok | — |
+| `coletar_recursos_resposta.py` | coletor | 2026-11-28 02:54 | 216 s | — | ok | — |
+| `coletar_s2id.py` | coletor | 2026-11-28 02:41 | 806 s | — | ok | — |
 | `coletar_saude.py` | coletor | 2026-11-28 01:12 | 85 s | — | ok | — |
 | `coletar_saude_estadual.py` | coletor | 2026-11-25 04:00 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `coletar_semiarido_sudene.py` | coletor | 2026-11-24 05:19 | 2 s | — | ok | — |
@@ -94,7 +92,7 @@ cobertura 15d: 4808/5571 com verificação real até 2026-11-28 · por canal: we
 | `coletar_transferegov.py` | coletor | 2026-11-22 06:35 | 2 s | — | ok | — |
 | `coletar_transferencias_municipais.py` | coletor | 2026-11-28 01:13 | 39 s | — | ok | — |
 | `conferir_emergencias_estaduais.py` | coletor | 2026-11-28 01:14 | 1 s | — | ok | — |
-| `consultar_querido_diario.py` | coletor | 2026-11-27 01:14 | 65 s | — | **erro** (6 seguidas) | portas tentadas: api.queridodiario.org.br: HTTPError HTTP Error 520: <none> \| queridodiario.ok.org.br: HTTPError HTTP E |
+| `consultar_querido_diario.py` | coletor | 2026-11-28 01:15 | 831 s | 29 | ok | — |
 | `descobrir_dominios.py` | coletor | 2026-11-24 07:31 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `descobrir_planos.py` | coletor | 2026-11-28 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `desfechos_sus.py` | coletor | 2026-11-28 07:16 | 1 s | — | ok | — |
@@ -139,13 +137,13 @@ cobertura 15d: 4808/5571 com verificação real até 2026-11-28 · por canal: we
 | `scripts/verificar_funil.py` | coletor | 2026-11-22 03:37 | 0 s | — | ok | — |
 | `scripts/verificar_leituras_paradas.py` | coletor | 2026-11-28 02:18 | 1 s | — | ok | — |
 | `seguir_pistas.py` | coletor | 2026-11-28 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `sondar_repositorios_estaduais.py` | coletor | 2026-11-27 02:28 | 1667 s | — | ok | — |
+| `sondar_repositorios_estaduais.py` | coletor | 2026-11-28 02:10 | 2108 s | — | ok | — |
 | `triar_confianca_pistas.py` | coletor | 2026-11-28 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `verificar_consistencia.py` | coletor | 2026-11-22 07:27 | 8 s | — | ok | — |
 | `verificar_contribuicoes.py` | coletor | 2026-11-22 06:35 | 1 s | — | ok | — |
 | `verificar_evidencias.py` | coletor | 2026-11-22 07:27 | 6 s | — | ok | — |
 | `verificar_financiamento.py` | coletor | 2026-11-22 07:27 | 1 s | — | ok | — |
-| `verificar_links.py` | coletor | 2026-11-28 01:27 | 532 s | — | **erro** (4 seguidas) | erro: https://xanxere.sc.gov.br/uploads/sites/92/2025/05/PLANO-DE-CONTINGENCIA-XXE.pdf |
+| `verificar_links.py` | coletor | 2026-11-28 01:27 | 532 s | — | **erro** (3 seguidas) | erro: https://xanxere.sc.gov.br/uploads/sites/92/2025/05/PLANO-DE-CONTINGENCIA-XXE.pdf |
 | `verificar_painel.py` | coletor | 2026-11-22 07:27 | 0 s | — | ok | — |
 | `verificar_pista_imprensa.py` | coletor | 2026-11-28 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `verificar_saude.py` | coletor | 2026-11-22 07:27 | 0 s | — | ok | — |
