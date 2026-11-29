@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-29 · #2205 · União: painel dos coletores de saúde é log que só cresce
+
+A semanal de sinais e links de 29/11 não comitou: a união recusou `data/saude_desfechos/coletores_painel.json`, arquivo de vários coletores sem resolução declarada. Entra em `LOGS_QUE_SO_CRESCEM` (chave `tentativas`), unido pela base comum, com autoteste.
+
 ## 2026-11-28 · #2199 · Redução: história do `verificar_consistencia.py` ao HISTORICO
 
 Comentários datados do portão de consistência viram uma linha de regra; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. Nenhuma mudança de comportamento (AST idêntica). Código +28/−93 (−65 líquidas).
