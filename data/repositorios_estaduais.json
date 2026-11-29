@@ -1,6 +1,6 @@
 {
  "_governanca": "Sondagem de repositórios estaduais de planos municipais (sondar_repositorios_estaduais.py, 13/11/2026). Uma entrada por UF, com a data da sondagem; UF sem página lida segue devida. `nota_de_origem` guarda o que a sondagem manual de 24/09/2026 anotou. Candidata não é repositório declarado: as pistas vão ao juiz, que lê cada documento.",
- "atualizado_em": "2026-11-27",
+ "atualizado_em": "2026-11-28",
  "ufs": {
   "AC": {
    "sondado_em": "2026-11-27",
@@ -200,8 +200,8 @@
    ]
   },
   "DF": {
-   "sondado_em": "2026-11-21",
-   "paginas_lidas": 6,
+   "sondado_em": "2026-11-28",
+   "paginas_lidas": 2,
    "busca_completa": true,
    "candidatos": [],
    "noticias": [
@@ -214,27 +214,31 @@
      "titulo": "análise dos planos de contingência das capitais brasileiras em ..."
     },
     {
-     "url": "https://defesacivil.es.gov.br/media/Plano%20de%20Conting%C3%AAncia%20atualizado/2026/GUA%C3%87U%C3%8D%20-%20PLANO%20DE%20CONTING%C3%8ANCIA%20-%202025%20-%202028.pdf",
-     "titulo": "PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL"
-    },
-    {
      "url": "https://revistaft.com.br/plano-de-contingencia-para-desastres-ambientais-uma-analise-da-publicidade-e-acesso-a-populacao-dos-municipios-da-regiao-metropolitana-do-vale-do-aco-rmva-e-do-seu-colar-metropolitano/",
      "titulo": "PLANO DE CONTINGÊNCIA PARA DESASTRES AMBIENTAIS"
     },
     {
      "url": "https://espigaodooeste.ro.gov.br/uploads/678686e2dd349.pdf",
      "titulo": "COMPDEC PLANO DE CONTINGÊNCIA DE SECA E ESTIAGEM"
+    },
+    {
+     "url": "https://santana.ap.gov.br/wp-content/uploads/2025/01/PLANO_DE_CONTINGENCIA_DE_PROTECAO_E_DEFESA_CIVIL.pdf",
+     "titulo": "PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL DO ..."
     }
    ],
    "falhas": [
-    "www.defesacivil.df.gov.br: Error: networkidle: TimeoutError | load: Error | domcontentloaded: Error; estático: URLError: <urlopen error _ssl.c:994: The handshake"
+    "www.defesacivil.df.gov.br: Error: networkidle: TimeoutError | load: Error | domcontentloaded: Error; estático: URLError: <urlopen error _ssl.c:994: The handshake",
+    "defesacivil.df.gov.br: Error: networkidle: TimeoutError | load: Error | domcontentloaded: Error; estático: URLError: <urlopen error _ssl.c:994: The handshake",
+    "www.saude.df.gov.br: Error: networkidle: TimeoutError | load: Error | domcontentloaded: Error; estático: URLError: <urlopen error _ssl.c:994: The handshake",
+    "www.sinj.df.gov.br: Error: networkidle: Error | load: Error | domcontentloaded: Error; estático: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_",
+    "www.seduh.df.gov.br: Error: networkidle: TimeoutError | load: Error | domcontentloaded: Error; estático: URLError: <urlopen error _ssl.c:994: The handshake"
    ],
    "paginas_conhecidas": [
     "https://www.defesacivil.df.gov.br/"
    ]
   },
   "ES": {
-   "sondado_em": "2026-11-21",
+   "sondado_em": "2026-11-28",
    "paginas_lidas": 12,
    "busca_completa": true,
    "candidatos": [
@@ -260,7 +264,7 @@
    ]
   },
   "GO": {
-   "sondado_em": "2026-11-21",
+   "sondado_em": "2026-11-28",
    "paginas_lidas": 7,
    "busca_completa": true,
    "candidatos": [],
@@ -270,16 +274,12 @@
      "titulo": "Planos de Contingência Municipais: o Olhar do MP - YouTube"
     },
     {
+     "url": "https://www.cbngoiania.com.br/tarde-cbn/goias-elabora-planos-de-contingencia-para-combater-impactos-do-super-el-ni-o-1.3427902",
+     "titulo": "Goiás elabora planos de contingência para combater impactos do ..."
+    },
+    {
      "url": "https://www.saude.ms.gov.br/wp-content/uploads/2025/06/Plano-de-Contingencia-Chuvas.pdf",
      "titulo": "Plano de Contingência para desastres provocados por chuvas ..."
-    },
-    {
-     "url": "https://www.jica.go.jp/brazil/portuguese/office/publications/c8h0vm000001w9k8-att/volume3.pdf",
-     "titulo": "MANUAL DE PLANOS DE CONTINGÊNCIA PARA DESASTRES DE ..."
-    },
-    {
-     "url": "https://www.dgrm.pt/documents/20143/646385/PCRE+3IBES+FACTORY.pdf/6b84ed7b-1be4-ec12-4044-65dfeab06c9b",
-     "titulo": "PLANO DE CONTINGÊNCIA E RESPOSTA DE EMERGÊNCIA DO ..."
     },
     {
      "url": "https://periodicos.ufsc.br/index.php/adm/article/view/84312",
@@ -294,30 +294,30 @@
    ]
   },
   "MA": {
-   "sondado_em": "2026-11-21",
+   "sondado_em": "2026-11-28",
    "paginas_lidas": 9,
    "busca_completa": true,
    "candidatos": [],
    "noticias": [
     {
-     "url": "https://www.portodoitaqui.com.br/arquivos/pcs-2026.pdf",
+     "url": "https://www.portodoitaqui.com.br/_files/arquivos/pcs-2026.pdf",
      "titulo": "PLANO DE CONTINGÊNCIA PARA EMERGÊNCIA EM SAÚDE ..."
-    },
-    {
-     "url": "https://www.scielo.br/j/rbso/a/GDbZD8x5kpq5kVG5QbDtLdQ/?lang=pt",
-     "titulo": "análise dos planos de contingência das capitais brasileiras em ..."
     },
     {
      "url": "https://defesacivil.es.gov.br/Media/Material%20Did%C3%A1tico/M%C3%B3dulos%20SEDEC/M%C3%B3dulo%20II%20-%20Plano%20de%20Conting%C3%AAncia%20-%20Livro%20Base.pdf",
      "titulo": "Elaboração de Plano de Contingencia"
     },
     {
+     "url": "https://revistas.ceeinter.com.br/revistadeestudosinterdisciplinar/pt_BR/article/view/943",
+     "titulo": "governança pública nos planos de contingência de defesa civil ..."
+    },
+    {
      "url": "https://4fdfdc7ecc7eac3fcdc8af2e4ed6ae07.cdn.bubble.io/f1778090742623x739114112712558800/PLANO%20DE%20CONTING%C3%8ANCIA%20_%20PUBLICA%C3%87%C3%83O.pdf",
      "titulo": "PLANO DE CONTINGÊNCIA - Bubble"
     },
     {
-     "url": "https://saude.es.gov.br/media/plano-de-contingencia-calor-extremo-sesa-2026-2.pdf",
-     "titulo": "plano de contingência da secretaria de estado da saúde - SESA"
+     "url": "https://www.scielo.br/j/rbso/a/GDbZD8x5kpq5kVG5QbDtLdQ/?lang=pt",
+     "titulo": "análise dos planos de contingência das capitais brasileiras em ..."
     }
    ],
    "falhas": [],
@@ -326,7 +326,7 @@
    ]
   },
   "MG": {
-   "sondado_em": "2026-11-21",
+   "sondado_em": "2026-11-28",
    "paginas_lidas": 9,
    "busca_completa": true,
    "candidatos": [],
@@ -344,12 +344,12 @@
      "titulo": "O plano de contingência da sua cidade funciona na prática? Na ..."
     },
     {
-     "url": "https://www.saude.ms.gov.br/wp-content/uploads/2025/06/Plano-de-Contingencia-Chuvas.pdf",
-     "titulo": "Plano de Contingência para desastres provocados por chuvas ..."
+     "url": "https://www.preventionweb.net/media/73057/download",
+     "titulo": "plano de contingência de proteção e defesa civil - PreventionWeb.net"
     },
     {
-     "url": "https://revistaft.com.br/plano-de-contingencia-para-desastres-ambientais-uma-analise-da-publicidade-e-acesso-a-populacao-dos-municipios-da-regiao-metropolitana-do-vale-do-aco-rmva-e-do-seu-colar-metropolitano/",
-     "titulo": "PLANO DE CONTINGÊNCIA PARA DESASTRES AMBIENTAIS"
+     "url": "https://defesacivil.es.gov.br/Media/DefesaCivil/Plano%20de%20Conting%C3%AAncia%20atualizado/2026/BARRA%20DE%20S%C3%83O%20FRANCISCO%20-%20PLANO%20DE%20CONTING%C3%8ANCIA%20-%202025%20-%202026.pdf",
+     "titulo": "PLANO DE CONTINGÊNCIA MUNICIPAL DE PROTEÇÃO E ..."
     }
    ],
    "falhas": [],
@@ -358,8 +358,8 @@
    ]
   },
   "MS": {
-   "sondado_em": "2026-11-21",
-   "paginas_lidas": 8,
+   "sondado_em": "2026-11-28",
+   "paginas_lidas": 12,
    "busca_completa": true,
    "candidatos": [],
    "noticias": [
@@ -368,16 +368,16 @@
      "titulo": "Elaboração de Plano de Contingencia"
     },
     {
-     "url": "https://dialnet.unirioja.es/descarga/articulo/8628803.pdf",
-     "titulo": "Planos de Contingência do SUS e do SUAS no contexto de pandemia"
+     "url": "https://tangaradaserra.mt.gov.br/wp-content/uploads/2025/07/PLANO-DE-CONTINGENCIA-MUNICIPAL-2025.pdf",
+     "titulo": "plano de contingência municipal - Tangará da Serra"
     },
     {
      "url": "https://espigaodooeste.ro.gov.br/uploads/678686e2dd349.pdf",
      "titulo": "COMPDEC PLANO DE CONTINGÊNCIA DE SECA E ESTIAGEM"
     },
     {
-     "url": "https://defesacivil.es.gov.br/Media/Plano%20de%20Conting%C3%AAncia%20atualizado/2026/ITARANA%20-%20PLANO%20DE%20CONTING%C3%8ANCIA%20-%202025.pdf",
-     "titulo": "PLANO MUNICIPAL DE CONTINGÊNCIA - Cepdec-ES"
+     "url": "https://www.pmav.es.gov.br/uploads/documento/6621768484005.pdf",
+     "titulo": "plano de contingência da secretaria municipal de saúde para ..."
     },
     {
      "url": "https://pedrasgrandes.sc.gov.br/uploads/sites/344/2025/11/PLANO-DE-CONTINGENCIA-PG-25_RV_01.pdf",
