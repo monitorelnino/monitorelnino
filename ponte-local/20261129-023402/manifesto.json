@@ -1,0 +1,44 @@
+{
+ "ponte_local": "4",
+ "cliente": "MonitorElNinoBrasil/2.2.4 (+https://monitorelnino.com.br; ponte no Brasil, programa local v4)",
+ "gerado_em": "2026-11-29T02:34:08+00:00",
+ "itens": [
+  {
+   "url": "https://www.sinj.df.gov.br/sinj/Diario/c1684a96-a84a-3ea4-8a50-f50e08588e94/visualizar-pdf%2010.pdf",
+   "em": "2026-11-29T02:34:02+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://terraboa.pr.gov.br/wp-content/uploads/2026/03/PLANO-MUNICIPAL-DE-DEFESA-CIVIL.pdf",
+   "em": "2026-11-29T02:34:02+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+   "url": "http://www.assischateaubriand.pr.gov.br/index.php?sessao=b054603368ixb0&id=1187",
+   "em": "2026-11-29T02:34:03+00:00",
+   "status": 200,
+   "tipo": "text/html; charset=UTF-8",
+   "final": "http://www.assischateaubriand.pr.gov.br/index.php?sessao=b054603368ixb0&id=1187",
+   "bytes": 65832,
+   "sha256": "2a0681b24fe71470652bfa63f0e9ebc98e915130485b0eeb2792050bb3977557"
+  },
+  {
+   "url": "https://www.santocristo.rs.gov.br/site/conteudos/1251-plano-municipal-de-educacao",
+   "em": "2026-11-29T02:34:03+00:00",
+   "status": 200,
+   "tipo": "text/html; charset=utf-8",
+   "final": "https://www.santocristo.rs.gov.br/site/conteudos/1251-plano-municipal-de-educacao",
+   "bytes": 114845,
+   "sha256": "22a68713a345dd3c4fca1f6de772a28f18aabd2ec763a79e25573afc80b658ad"
+  },
+  {
+   "url": "https://www.santocristo.rs.gov.br/site/conteudos/1250-plano-municipal-de-saneamento-basico",
+   "em": "2026-11-29T02:34:04+00:00",
+   "status": 200,
+   "tipo": "text/html; charset=utf-8",
+   "final": "https://www.santocristo.rs.gov.br/site/conteudos/1250-plano-municipal-de-saneamento-basico",
+   "bytes": 108828,
+   "sha256": "20c24dd589a9e04280453643ad3cba2cb0dc1fa1b423f9ab38db65201bf3c64f"
+  }
+ ]
+}
