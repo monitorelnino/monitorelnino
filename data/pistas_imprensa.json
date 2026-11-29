@@ -55819,7 +55819,7 @@
    "titulo": "Plano de Contingência: Chuvas Intensas - Prefeitura de Resende",
    "data": "2026-10-11",
    "origem": "imprensa",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — inacessivel_persistente: 6 tentativas sem leitura do documento; continua no registro, fora da fila",
    "pista_origem": "a691ddb18c",
    "id": "05cb6b0382",
    "origem_do_coletor": "seguimento",
@@ -55926,6 +55926,12 @@
      "classe": "tecnica",
      "motivo": "texto_nao_extraivel",
      "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
     }
    ],
    "repeticoes": 2,
@@ -55934,8 +55940,7 @@
     "2026-11-28"
    ],
    "status_anterior": "pista — inacessivel_persistente: 5 tentativas sem leitura do documento; continua no registro, fora da fila",
-   "retentar_buscador2_em": "2026-12-01",
-   "proxima_tentativa_em": "2026-11-28"
+   "retentar_buscador2_em": "2026-12-01"
   },
   {
    "municipio": "Itatiaia",
@@ -336859,7 +336864,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — inacessivel_persistente: 6 tentativas sem leitura do documento; continua no registro, fora da fila",
    "origem_do_coletor": "busca_web",
    "url_final": "https://novamamore.ro.gov.br/wp-content/uploads/2024/03/Plano-de-Contingencia-de-Protecao-e-Defesa-Civil-Nova-Mamore.pdf",
    "alvo": "1100338",
@@ -336923,12 +336928,17 @@
      "classe": "tecnica",
      "motivo": "texto_nao_extraivel",
      "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
     }
    ],
    "retentativas_buscador2": [
     "2026-11-28"
    ],
-   "proxima_tentativa_em": "2026-11-28",
    "retentar_buscador2_em": "2026-11-29"
   },
   {
@@ -377401,7 +377411,7 @@
    "autoridade": "indefinido",
    "objeto": "el_nino",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — inacessivel_persistente: 6 tentativas sem leitura do documento; continua no registro, fora da fila",
    "origem_do_coletor": "busca_web",
    "url_final": "https://resende.rj.gov.br/conteudo/downloads/defesa-civil/gestaos-de-riscos/planos-de-contigencia/PLANCON%20-%20FRIAGEM.pdf",
    "alvo": "3304201",
@@ -377472,6 +377482,12 @@
      "classe": "tecnica",
      "motivo": "texto_nao_extraivel",
      "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
     }
    ],
    "repeticoes": 2,
@@ -377479,7 +377495,6 @@
     "2026-11-28"
    ],
    "status_anterior": "pista — inacessivel_persistente: 5 tentativas sem leitura do documento; continua no registro, fora da fila",
-   "proxima_tentativa_em": "2026-11-28",
    "retentar_buscador2_em": "2026-11-29"
   },
   {
@@ -435865,7 +435880,7 @@
    "autoridade": "indefinido",
    "objeto": "el_nino",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — inacessivel_persistente: 6 tentativas sem leitura do documento; continua no registro, fora da fila",
    "origem_do_coletor": "busca_web",
    "url_final": "https://resende.rj.gov.br/conteudo/downloads/defesa-civil/gestaos-de-riscos/planos-de-contigencia/PLANCON%20-%20CHUVAS%20INTENSAS.pdf",
    "alvo": "3304201",
@@ -435927,12 +435942,17 @@
      "classe": "tecnica",
      "motivo": "texto_nao_extraivel",
      "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
     }
    ],
    "retentativas_buscador2": [
     "2026-11-28"
    ],
-   "proxima_tentativa_em": "2026-11-28",
    "retentar_buscador2_em": "2026-11-29"
   },
   {
@@ -730596,14 +730616,13 @@
     "leu_documento": true,
     "categoria": null,
     "data": "09/11/2026",
-    "julgado_em": "2026-11-19",
-    "hash_evidencia": "7ca7fabb9372d4565366bf2f1d31a00dedc45fc215abd71d0db1edb0b6f919db"
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "f1759dd16002381326dfe213cf685839950070bc9529312e29c09c1dc90d0732"
    },
    "nivel_confianca": "B",
-   "ultima_busca_em": "2026-11-19",
-   "tentativas_de_busca_dirigida": 1,
+   "ultima_busca_em": "2026-11-28",
+   "tentativas_de_busca_dirigida": 2,
    "buscador2_em": "2026-11-21",
-   "proxima_tentativa_em": "2026-11-29",
    "seguimento": {
     "data": "21/11/2026",
     "via": "B4",
@@ -730611,11 +730630,20 @@
     "pistas_novas": 0,
     "falhas": []
    },
+   "busca_dirigida": [
+    {
+     "em": "2026-11-28",
+     "fontes": [
+      "querido_diario"
+     ],
+     "encontrou": null
+    }
+   ],
    "juiz_tentativas": [
     {
      "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
+     "classe": "criterio",
+     "motivo": "citacao_incompleta",
      "codebook": "1.8 (30/10/2026)"
     }
    ]
@@ -771023,8 +771051,6 @@
    "uf": "MG",
    "ibge": "3112505",
    "url": "https://capimbranco.mg.gov.br/UpFiles/PLANODECONTIGENCIAMUNICIPIODECAPIMBRANCOMG2025.pdf",
-   "titulo": "Portal da prefeitura de Capim Branco/MG (capimbranco.mg.gov.br): Plano de Contingência - Defesa Civil 2025",
-   "trecho": "Plano de Contingência - Defesa Civil 2025",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -771038,20 +771064,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "titulo_nao_e_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "titulo_nao_e_plano",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771070,8 +771082,6 @@
    "uf": "RS",
    "ibge": "4316451",
    "url": "https://www.saltodojacui.rs.gov.br/categoria/covid-19/plano-de-acao-municipal-de-vacinacao/",
-   "titulo": "Portal da prefeitura de Salto do Jacuí/RS (saltodojacui.rs.gov.br): Plano de Ação Municipal de Vacinação",
-   "trecho": "Plano de Ação Municipal de Vacinação",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -771085,42 +771095,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771150,8 +771126,6 @@
    "uf": "RS",
    "ibge": "4316451",
    "url": "https://www.saltodojacui.rs.gov.br/categoria/plano-municipal-de-turismo/",
-   "titulo": "Portal da prefeitura de Salto do Jacuí/RS (saltodojacui.rs.gov.br): Plano Municipal de Turismo",
-   "trecho": "Plano Municipal de Turismo",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -771165,20 +771139,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771198,8 +771158,6 @@
    "uf": "RS",
    "ibge": "4316451",
    "url": "https://www.saltodojacui.rs.gov.br/categoria/plano-municipal-de-cultura/",
-   "titulo": "Portal da prefeitura de Salto do Jacuí/RS (saltodojacui.rs.gov.br): Plano Municipal de Cultura",
-   "trecho": "Plano Municipal de Cultura",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -771213,20 +771171,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "ente_nao_confirmado",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771246,8 +771190,6 @@
    "uf": "RS",
    "ibge": "4316451",
    "url": "https://www.saltodojacui.rs.gov.br/categoria/publicacoes/plano-municipal-de-educacao/",
-   "titulo": "Portal da prefeitura de Salto do Jacuí/RS (saltodojacui.rs.gov.br): Plano municipal de Educação",
-   "trecho": "Plano municipal de Educação",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -771261,20 +771203,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "ente_nao_confirmado",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771294,8 +771222,6 @@
    "uf": "RS",
    "ibge": "4316451",
    "url": "https://www.saltodojacui.rs.gov.br/categoria/publicacoes/plano-municipal-de-saude/",
-   "titulo": "Portal da prefeitura de Salto do Jacuí/RS (saltodojacui.rs.gov.br): Plano Municipal de Saúde",
-   "trecho": "Plano Municipal de Saúde",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -771309,20 +771235,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "ente_nao_confirmado",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771391,12 +771303,10 @@
    "uf": "RS",
    "ibge": "4308300",
    "url": "https://fontouraxavier.rs.gov.br/legislacao/id/1005/?plano-municipal.html",
-   "titulo": "Portal da prefeitura de Fontoura Xavier/RS (fontouraxavier.rs.gov.br): PLANO MUNICIPAL",
-   "trecho": "PLANO MUNICIPAL",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
-   "status": "pista — recusada pelo juiz: citacao_incompleta",
+   "status": "fechada — sem documento oficial localizado: 2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta",
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "origem_do_coletor": "descoberta",
@@ -771406,38 +771316,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771458,6 +771338,11 @@
      "pagina: MuroDeRobo"
     ],
     "tentativas": 1
+   },
+   "triagem": {
+    "em": "2026-11-29",
+    "desfecho": "sem documento oficial localizado",
+    "motivo": "2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta"
    }
   },
   {
@@ -771554,12 +771439,10 @@
    "uf": "SC",
    "ibge": "4201505",
    "url": "https://armazem.sc.gov.br/plano-municipal/",
-   "titulo": "Portal da prefeitura de Armazém/SC (armazem.sc.gov.br): Plano municipal",
-   "trecho": "Plano municipal",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
-   "status": "pista — recusada pelo juiz: citacao_incompleta",
+   "status": "fechada — sem documento oficial localizado: 2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta",
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "origem_do_coletor": "descoberta",
@@ -771569,38 +771452,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771621,6 +771474,11 @@
      "pagina: HTTPError 403"
     ],
     "tentativas": 1
+   },
+   "triagem": {
+    "em": "2026-11-29",
+    "desfecho": "sem documento oficial localizado",
+    "motivo": "2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta"
    }
   },
   {
@@ -771630,12 +771488,10 @@
    "uf": "SC",
    "ibge": "4201505",
    "url": "https://armazem.sc.gov.br/relatorio-de-avaliacao-do-plano-municipal-de-educacao-pme/",
-   "titulo": "Portal da prefeitura de Armazém/SC (armazem.sc.gov.br): Relatório de Avaliação do Plano Municipal de Educação – PME",
-   "trecho": "Relatório de Avaliação do Plano Municipal de Educação – PME",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
-   "status": "pista — recusada pelo juiz: citacao_incompleta",
+   "status": "fechada — sem documento oficial localizado: 2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta",
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "origem_do_coletor": "descoberta",
@@ -771645,38 +771501,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771697,6 +771523,11 @@
      "pagina: HTTPError 403"
     ],
     "tentativas": 1
+   },
+   "triagem": {
+    "em": "2026-11-29",
+    "desfecho": "sem documento oficial localizado",
+    "motivo": "2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta"
    }
   },
   {
@@ -771706,8 +771537,6 @@
    "uf": "SC",
    "ibge": "4201505",
    "url": "https://armazem.sc.gov.br/plano-municipal-de-educacao-de-armazem-2015-2024/",
-   "titulo": "Portal da prefeitura de Armazém/SC (armazem.sc.gov.br): PLANO MUNICIPAL DE EDUCAÇÃO DE ARMAZÉM 2015 &#8211; 2024",
-   "trecho": "PLANO MUNICIPAL DE EDUCAÇÃO DE ARMAZÉM 2015 &#8211; 2024",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -771721,20 +771550,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "autoridade_nao_confirmada",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "autoridade_nao_confirmada",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771813,12 +771628,10 @@
    "uf": "SC",
    "ibge": "4201703",
    "url": "https://ascurra.sc.gov.br/pagina-46420/",
-   "titulo": "Portal da prefeitura de Ascurra/SC (ascurra.sc.gov.br): Plano Municipal de Educação",
-   "trecho": "Plano Municipal de Educação",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
-   "status": "pista — recusada pelo juiz: citacao_incompleta",
+   "status": "fechada — sem documento oficial localizado: 2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta",
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "origem_do_coletor": "descoberta",
@@ -771828,38 +771641,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -771880,6 +771663,11 @@
      "pagina: HTTPError 403"
     ],
     "tentativas": 1
+   },
+   "triagem": {
+    "em": "2026-11-29",
+    "desfecho": "sem documento oficial localizado",
+    "motivo": "2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta"
    }
   },
   {
@@ -771889,8 +771677,6 @@
    "uf": "PR",
    "ibge": "4113734",
    "url": "https://luiziana.pr.gov.br/wp-content/uploads/2026/08/PLANO-DE-CONTIGENCIA-DEFESA-CIVIL-MUNICIPAL.pdf",
-   "titulo": "Portal da prefeitura de Luiziana/PR (luiziana.pr.gov.br): Plano de contingência Defesa Civil Municipal",
-   "trecho": "Plano de contingência Defesa Civil Municipal",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -771904,20 +771690,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "promocao",
-     "motivo": null,
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": true,
@@ -771936,8 +771708,6 @@
    "uf": "SC",
    "ibge": "4210308",
    "url": "https://majorvieira.sc.gov.br/pme-plano-municipal-de-educacao/",
-   "titulo": "Portal da prefeitura de Major Vieira/SC (majorvieira.sc.gov.br): PME – Plano Municipal de Educação",
-   "trecho": "PME – Plano Municipal de Educação",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -771951,31 +771721,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 1,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -772006,8 +771753,6 @@
    "uf": "SC",
    "ibge": "4212700",
    "url": "https://petrolandia.sc.gov.br/pagina-41038/",
-   "titulo": "Portal da prefeitura de Petrolândia/SC (petrolandia.sc.gov.br): Plano Municipal de Contingência para Volta às Aulas",
-   "trecho": "Plano Municipal de Contingência para Volta às Aulas",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -772021,33 +771766,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 1,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -772116,8 +771836,6 @@
    "uf": "SP",
    "ibge": "3552908",
    "url": "https://taciba.sp.gov.br/conteudo/Publicações/872",
-   "titulo": "Portal da prefeitura de Taciba/SP (taciba.sp.gov.br): Plano Municipal de Saúde, Pas e Outros",
-   "trecho": "Plano Municipal de Saúde, Pas e Outros",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -772131,38 +771849,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -772306,8 +771994,6 @@
    "uf": "SC",
    "ibge": "4202131",
    "url": "https://www.pmbvt.sc.gov.br/pagina-38921-2/pagina-36565/",
-   "titulo": "Portal da prefeitura de Bela Vista do Toldo/SC (pmbvt.sc.gov.br): Plano Municipal de Educação",
-   "trecho": "Plano Municipal de Educação",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -772321,20 +772007,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "documento_estadual",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "documento_estadual",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -772391,8 +772063,6 @@
    "uf": "RS",
    "ibge": "4320305",
    "url": "https://selbach.rs.gov.br/pt_BR/saude--programacao-anual-e-relatorio-de-gestao",
-   "titulo": "Portal da prefeitura de Selbach/RS (selbach.rs.gov.br): SAÚDE - PLANO DE AÇÃO, PROGRAMAÇÃO ANUAL E RELATÓRIO DE GESTÃO",
-   "trecho": "SAÚDE - PLANO DE AÇÃO, PROGRAMAÇÃO ANUAL E RELATÓRIO DE GESTÃO",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -772406,20 +772076,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -772612,12 +772268,10 @@
    "uf": "SC",
    "ibge": "4214904",
    "url": "https://riofortuna.sc.gov.br/galeria/pagina-34101/",
-   "titulo": "Portal da prefeitura de Rio Fortuna/SC (riofortuna.sc.gov.br): Plano Municipal de Educação",
-   "trecho": "Plano Municipal de Educação",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
-   "status": "pista — recusada pelo juiz: citacao_incompleta",
+   "status": "fechada — sem documento oficial localizado: 2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta",
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "origem_do_coletor": "descoberta",
@@ -772627,38 +772281,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -772668,6 +772292,11 @@
     "data": "22/08/2019",
     "julgado_em": "2026-11-28",
     "hash_evidencia": "dda628a0df5fb6acbd3edb81ebb34123f1e0b393039e2ed3b922b70b4e712d50"
+   },
+   "triagem": {
+    "em": "2026-11-29",
+    "desfecho": "sem documento oficial localizado",
+    "motivo": "2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta"
    }
   },
   {
@@ -772764,8 +772393,6 @@
    "uf": "MG",
    "ibge": "3120409",
    "url": "https://www.cristianootoni.mg.gov.br/noticia/1537/Plano-municipal-de-Educacao",
-   "titulo": "Portal da prefeitura de Cristiano Otoni/MG (cristianootoni.mg.gov.br): Educação Plano municipal de Educacao",
-   "trecho": "Educação Plano municipal de Educacao",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -772779,20 +772406,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_nao_e_documento",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -772849,12 +772462,10 @@
    "uf": "RS",
    "ibge": "4300851",
    "url": "https://arambare.rs.gov.br/pagina/view/8",
-   "titulo": "Portal da prefeitura de Arambaré/RS (arambare.rs.gov.br): Plano de ação municipal",
-   "trecho": "Plano de ação municipal",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
-   "status": "pista — recusada pelo juiz: citacao_incompleta",
+   "status": "fechada — sem documento oficial localizado: 2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta",
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "origem_do_coletor": "descoberta",
@@ -772864,42 +772475,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -772920,6 +772497,11 @@
      "pagina: MuroDeRobo"
     ],
     "tentativas": 1
+   },
+   "triagem": {
+    "em": "2026-11-29",
+    "desfecho": "sem documento oficial localizado",
+    "motivo": "2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta"
    }
   },
   {
@@ -772929,8 +772511,6 @@
    "uf": "RS",
    "ibge": "4305603",
    "url": "https://colorado.rs.gov.br/pt_BR/plano-de-acao-municipal",
-   "titulo": "Portal da prefeitura de Colorado/RS (colorado.rs.gov.br): PLANO DE AÇÃO MUNICIPAL",
-   "trecho": "PLANO DE AÇÃO MUNICIPAL",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -772944,20 +772524,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -772987,8 +772553,6 @@
    "uf": "RS",
    "ibge": "4305603",
    "url": "https://colorado.rs.gov.br/pt_BR/plano-municipal-de-saneamento-basico-",
-   "titulo": "Portal da prefeitura de Colorado/RS (colorado.rs.gov.br): PLANO MUNICIPAL DE SANEAMENTO BÁSICO",
-   "trecho": "PLANO MUNICIPAL DE SANEAMENTO BÁSICO",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773002,20 +772566,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773094,12 +772644,10 @@
    "uf": "SC",
    "ibge": "4219606",
    "url": "https://xavantina.sc.gov.br/plano-municipal-de-preparacao-e-resposta-a-emergencias-em-saude-publica-ppr-esp/",
-   "titulo": "Portal da prefeitura de Xavantina/SC (xavantina.sc.gov.br): Plano Municipal de Preparação e Resposta a Emergências em Saúde Pública (PPR-ESP)",
-   "trecho": "Plano Municipal de Preparação e Resposta a Emergências em Saúde Pública (PPR-ESP)",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
-   "status": "pista — recusada pelo juiz: citacao_incompleta",
+   "status": "fechada — sem documento oficial localizado: 2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta",
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "origem_do_coletor": "descoberta",
@@ -773109,38 +772657,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773150,6 +772668,11 @@
     "data": "05/10/2023",
     "julgado_em": "2026-11-28",
     "hash_evidencia": "eb7328c562b70dde8ea7b0de0a47aab085032b64916d5162ff5c98b40bb25114"
+   },
+   "triagem": {
+    "em": "2026-11-29",
+    "desfecho": "sem documento oficial localizado",
+    "motivo": "2 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta"
    }
   },
   {
@@ -773208,8 +772731,6 @@
    "uf": "SC",
    "ibge": "4209805",
    "url": "https://leobertoleal.sc.gov.br/pagina-49227/",
-   "titulo": "Portal da prefeitura de Leoberto Leal/SC (leobertoleal.sc.gov.br): Plano Municipal de Educação",
-   "trecho": "Plano Municipal de Educação",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773223,31 +772744,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 1,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773278,8 +772776,6 @@
    "uf": "SC",
    "ibge": "4205605",
    "url": "https://www.galvao.sc.gov.br/galeria/pagina-10344/",
-   "titulo": "Portal da prefeitura de Galvão/SC (galvao.sc.gov.br): PLANO MUNICIPAL DE EDUCAÇÃO",
-   "trecho": "PLANO MUNICIPAL DE EDUCAÇÃO",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773293,20 +772789,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "autoridade_nao_confirmada",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773326,8 +772808,6 @@
    "uf": "SC",
    "ibge": "4202081",
    "url": "https://bandeirante.sc.gov.br/galeria/pagina-38829/",
-   "titulo": "Portal da prefeitura de Bandeirante/SC (bandeirante.sc.gov.br): PLANO MUNICIPAL DE EDUCAÇÃO – PME",
-   "trecho": "PLANO MUNICIPAL DE EDUCAÇÃO – PME",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773341,20 +772821,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_nao_e_documento",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773385,8 +772851,6 @@
    "uf": "SC",
    "ibge": "4202081",
    "url": "https://bandeirante.sc.gov.br/galeria/pagina-39492/",
-   "titulo": "Portal da prefeitura de Bandeirante/SC (bandeirante.sc.gov.br): PLANO DE CONTINGÊNCIA BANDEIRANTE",
-   "trecho": "PLANO DE CONTINGÊNCIA BANDEIRANTE",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773400,42 +772864,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773465,8 +772895,6 @@
    "uf": "SC",
    "ibge": "4202081",
    "url": "https://bandeirante.sc.gov.br/pagina-145026/",
-   "titulo": "Portal da prefeitura de Bandeirante/SC (bandeirante.sc.gov.br): PLANO MUNICIPAL DE EDUCAÇÃO – PME",
-   "trecho": "PLANO MUNICIPAL DE EDUCAÇÃO – PME",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773480,20 +772908,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_nao_e_documento",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_nao_e_documento",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773523,8 +772937,6 @@
    "uf": "SC",
    "ibge": "4207577",
    "url": "https://iomere.sc.gov.br/pagina-33805/",
-   "titulo": "Portal da prefeitura de Iomerê/SC (iomere.sc.gov.br): Plano Municipal De Educação",
-   "trecho": "Plano Municipal De Educação",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773538,38 +772950,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773599,8 +772981,6 @@
    "uf": "RS",
    "ibge": "4306551",
    "url": "https://dompedrodealcantara.rs.gov.br/legislacao/id/1007/?plano-municipal-de-cultura.html",
-   "titulo": "Portal da prefeitura de Dom Pedro de Alcântara/RS (dompedrodealcantara.rs.gov.br): Plano Municipal de Cultura",
-   "trecho": "Plano Municipal de Cultura",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773614,20 +772994,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773657,8 +773023,6 @@
    "uf": "RS",
    "ibge": "4306551",
    "url": "https://dompedrodealcantara.rs.gov.br/legislacao/id/1004/?plano-municipal-de-educacao.html",
-   "titulo": "Portal da prefeitura de Dom Pedro de Alcântara/RS (dompedrodealcantara.rs.gov.br): Plano Municipal de Educação",
-   "trecho": "Plano Municipal de Educação",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773672,20 +773036,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773715,8 +773065,6 @@
    "uf": "RS",
    "ibge": "4306551",
    "url": "https://dompedrodealcantara.rs.gov.br/legislacao/id/1005/?plano-municipal-de-saude.html",
-   "titulo": "Portal da prefeitura de Dom Pedro de Alcântara/RS (dompedrodealcantara.rs.gov.br): Plano Municipal de Saúde",
-   "trecho": "Plano Municipal de Saúde",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773730,20 +773078,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773822,8 +773156,6 @@
    "uf": "RO",
    "ibge": "1101468",
    "url": "https://pimenteirasdooeste.ro.gov.br/plano-municipal/",
-   "titulo": "Portal da prefeitura de Pimenteiras do Oeste/RO (pimenteirasdooeste.ro.gov.br): PLANO MUNICIPAL",
-   "trecho": "PLANO MUNICIPAL",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773837,20 +773169,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -773945,8 +773263,6 @@
    "uf": "RS",
    "ibge": "4310876",
    "url": "https://www.jacuizinho.rs.gov.br/categoria/covid-19/plano-de-acao-municipal-de-vacinacao/",
-   "titulo": "Portal da prefeitura de Jacuizinho/RS (jacuizinho.rs.gov.br): Plano de Ação Municipal de Vacinação",
-   "trecho": "Plano de Ação Municipal de Vacinação",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -773960,33 +773276,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 1,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -774017,8 +773308,6 @@
    "uf": "RS",
    "ibge": "4306759",
    "url": "https://doutorricardo.rs.gov.br/legislacao/id/1004/?plano-municipal-de-saneamento-basico.html",
-   "titulo": "Portal da prefeitura de Doutor Ricardo/RS (doutorricardo.rs.gov.br): PLANO MUNICIPAL DE SANEAMENTO BÁSICO",
-   "trecho": "PLANO MUNICIPAL DE SANEAMENTO BÁSICO",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -774032,31 +773321,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 1,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -774087,8 +773353,6 @@
    "uf": "RS",
    "ibge": "4317251",
    "url": "https://santatereza.rs.gov.br/pagina/view/6/plano-de-acao-municipal-covid",
-   "titulo": "Portal da prefeitura de Santa Tereza/RS (santatereza.rs.gov.br): Plano de Ação Municipal",
-   "trecho": "Plano de Ação Municipal",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -774102,33 +773366,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 1,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "tecnica",
-     "motivo": "documento_inacessivel",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -774246,8 +773485,6 @@
    "uf": "RS",
    "ibge": "4320107",
    "url": "https://sarandi.rs.gov.br/plano-municipal-de-saude/",
-   "titulo": "Portal da prefeitura de Sarandi/RS (sarandi.rs.gov.br): Plano Municipal de Saúde",
-   "trecho": "Plano Municipal de Saúde",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -774261,20 +773498,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -774293,8 +773516,6 @@
    "uf": "RS",
    "ibge": "4312906",
    "url": "https://novabassano.rs.gov.br/documento/view/1/plano-de-acao-municipal-covid",
-   "titulo": "Portal da prefeitura de Nova Bassano/RS (novabassano.rs.gov.br): Plano de ação municipal",
-   "trecho": "Plano de ação municipal",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -774308,42 +773529,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario",
-      "sitio_oficial",
-      "busca_web"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -774422,8 +773609,6 @@
    "uf": "RS",
    "ibge": "4300877",
    "url": "https://www.ararica.rs.gov.br/legislacao/view/12",
-   "titulo": "Portal da prefeitura de Araricá/RS (ararica.rs.gov.br): auto_stories Plano Municipal de Educação Tudo sobre o PME 2014/2026",
-   "trecho": "auto_stories Plano Municipal de Educação Tudo sobre o PME 2014/2026",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -774437,38 +773622,8 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "busca_dirigida": [
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    },
-    {
-     "em": "2026-11-28",
-     "fontes": [
-      "querido_diario"
-     ],
-     "encontrou": null
-    }
-   ],
    "ultima_busca_em": "2026-11-28",
    "tentativas_de_busca_dirigida": 2,
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "citacao_incompleta",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -774574,8 +773729,6 @@
    "uf": "RS",
    "ibge": "4315354",
    "url": "https://quinzedenovembro.rs.gov.br/pagina/view/15",
-   "titulo": "Portal da prefeitura de Quinze de Novembro/RS (quinzedenovembro.rs.gov.br): Plano de ação municipal",
-   "trecho": "Plano de ação municipal",
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
@@ -774589,20 +773742,6 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "juiz_tentativas": [
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    },
-    {
-     "em": "2026-11-28",
-     "classe": "criterio",
-     "motivo": "noticia_institucional_nao_e_o_plano",
-     "codebook": "1.8 (30/10/2026)"
-    }
-   ],
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -774633,7 +773772,16 @@
    "tipo": "plano",
    "entrada": "municipio",
    "registrado_em": "2026-11-28",
-   "status": "pista — na fila, aguardando busca dirigida e juiz"
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-29"
   },
   {
    "documento_oficial_confirmado": null,
@@ -774656,7 +773804,16 @@
    "alvo": "4210100",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-29"
   },
   {
    "documento_oficial_confirmado": null,
@@ -774670,7 +773827,7 @@
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: citacao_incompleta",
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "origem_do_coletor": "descoberta",
@@ -774679,7 +773836,36 @@
    "alvo": "4102000",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "busca_dirigida": [
+    {
+     "em": "2026-11-28",
+     "fontes": [
+      "querido_diario"
+     ],
+     "encontrou": null
+    }
+   ],
+   "ultima_busca_em": "2026-11-28",
+   "tentativas_de_busca_dirigida": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "citacao_incompleta",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "citacao_incompleta",
+    "leu_documento": true,
+    "categoria": null,
+    "data": "08/01/2021",
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "f4d6639cb70808156527fe577f1c8c95fd0d2f6283d213288eb9b0ef5a788cde"
+   }
   },
   {
    "documento_oficial_confirmado": null,
@@ -774703,7 +773889,16 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "municipio",
-   "repeticoes": 1
+   "repeticoes": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-29"
   },
   {
    "documento_oficial_confirmado": null,
@@ -774726,7 +773921,16 @@
    "alvo": "3147402",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-29"
   },
   {
    "documento_oficial_confirmado": null,
@@ -774740,7 +773944,7 @@
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: natureza_duvidosa",
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "origem_do_coletor": "descoberta",
@@ -774749,7 +773953,25 @@
    "alvo": "4317905",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "natureza_duvidosa",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "natureza_duvidosa",
+    "leu_documento": true,
+    "categoria": null,
+    "data": "01/01/0001",
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "29e756bbbab32f8a8a396d8246275d1f3fea397b0d1821fa6bc3af3bf65391a1"
+   }
   },
   {
    "documento_oficial_confirmado": null,
@@ -774763,7 +773985,7 @@
    "data_publicacao": null,
    "origem": "descoberta",
    "hash_evidencia": null,
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: citacao_incompleta",
    "data": "2026-11-28",
    "registrado_em": "2026-11-28",
    "origem_do_coletor": "descoberta",
@@ -774772,7 +773994,36 @@
    "alvo": "4317905",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "busca_dirigida": [
+    {
+     "em": "2026-11-28",
+     "fontes": [
+      "querido_diario"
+     ],
+     "encontrou": null
+    }
+   ],
+   "ultima_busca_em": "2026-11-28",
+   "tentativas_de_busca_dirigida": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "citacao_incompleta",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "citacao_incompleta",
+    "leu_documento": true,
+    "categoria": null,
+    "data": "01/01/0001",
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "c2373c4614737057be8ada1d5a29777e6ea5dcca6d92b4e67c22372c7a339958"
+   }
   },
   {
    "municipio": "Muqui",
@@ -774788,14 +774039,32 @@
    "autoridade": "indefinido",
    "objeto": "el_nino",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "promovida — o juiz leu o documento e promoveu (plano_antigo)",
    "origem_do_coletor": "busca_web",
    "id": "44a163d601",
    "url_final": "https://defesacivil.es.gov.br/media/Plano%20de%20Conting%C3%AAncia%20atualizado/2026/ATILIO%20VIVACQUA%20-%20PLANO%20DE%20CONTINGENCIA%20%20-%202025.pdf",
    "alvo": "3203809",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "promocao",
+     "motivo": null,
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": true,
+    "motivo": null,
+    "leu_documento": true,
+    "categoria": "plano_antigo",
+    "data": "19/03/2025",
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "57ae3cf13d2044a5096efd06935c01b3b012026b3d453c28dcd8589636a74291"
+   }
   },
   {
    "municipio": "Muqui",
@@ -774811,14 +774080,32 @@
    "autoridade": "executivo",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: autoridade_nao_confirmada",
    "origem_do_coletor": "busca_web",
    "id": "8cd28fb9a5",
    "url_final": "https://www.pmav.es.gov.br/uploads/documento/9101779796365.pdf",
    "alvo": "3203809",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "autoridade_nao_confirmada",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "autoridade_nao_confirmada",
+    "leu_documento": true,
+    "categoria": null,
+    "data": "2025",
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "843bf1d2619a00f1656f7e2de9d45ec096d20b20a2bdb9ca4352306ee577d633"
+   }
   },
   {
    "municipio": "Vila Valério",
@@ -774841,7 +774128,16 @@
    "alvo": "3205176",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-29"
   },
   {
    "municipio": "Irupi",
@@ -774865,7 +774161,16 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf",
-   "repeticoes": 1
+   "repeticoes": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-29"
   },
   {
    "municipio": "Irupi",
@@ -774881,14 +774186,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: autoridade_nao_confirmada",
    "origem_do_coletor": "busca_web",
    "id": "8c25a14db5",
    "url_final": "https://saude.es.gov.br/media/sala-de-situacao-el-nino/Planos%20municipais/irupi-plano-de-preparacao.pdf",
    "alvo": "3202652",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "autoridade_nao_confirmada",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "autoridade_nao_confirmada",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "b1c910f91db23b5f355e318e2628093b3e342aaccb13f1b400573d64f578215a"
+   }
   },
   {
    "municipio": "Irupi",
@@ -774904,14 +774227,44 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "promovida — o juiz leu o documento e promoveu (plano_antigo)",
    "origem_do_coletor": "busca_web",
    "id": "a6dac86bfe",
    "url_final": "https://www.irupi.es.gov.br/conteudo/13",
    "alvo": "3202652",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "busca_dirigida": [
+    {
+     "em": "2026-11-28",
+     "fontes": [
+      "querido_diario",
+      "sitio_oficial"
+     ],
+     "encontrou": "https://defesacivil.es.gov.br/media/Plano%20de%20Conting%C3%AAncia%20atualizado/2026/IRUPI%20-%20PLANO%20DE%20CONTING%C3%8ANCIA%20-%202025-2026.pdf?v=1781718297000"
+    }
+   ],
+   "ultima_busca_em": "2026-11-28",
+   "tentativas_de_busca_dirigida": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "promocao",
+     "motivo": null,
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": true,
+    "motivo": null,
+    "leu_documento": true,
+    "categoria": "plano_antigo",
+    "data": "2025",
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "710027b583991143169743ed00f2228ff9662fabae3b7204f8d0f2955b8747f9"
+   }
   },
   {
    "municipio": "Iúna",
@@ -774927,7 +774280,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_nao_e_documento",
    "origem_do_coletor": "busca_web",
    "id": "878d91bb99",
    "url_final": "https://iuna.es.gov.br/noticia/703",
@@ -774942,7 +774295,25 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "noticia_nao_e_documento",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_nao_e_documento",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "8d04ac8270fb38a476bfcdce43118a8ca42b0e48a3c73cb4bc1ca1418dc8d46c"
+   }
   },
   {
    "municipio": "Presidente Kennedy",
@@ -774958,14 +774329,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_institucional_nao_e_o_plano",
    "origem_do_coletor": "busca_web",
    "id": "e15ea43a13",
    "url_final": "https://presidentekennedy.es.gov.br/",
    "alvo": "3204302",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "noticia_institucional_nao_e_o_plano",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_institucional_nao_e_o_plano",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "2d9335318191665facf6da8d0b3582b7a130f07a586653373ba040df50465562"
+   }
   },
   {
    "municipio": "João Neiva",
@@ -774981,7 +774370,7 @@
    "autoridade": "indefinido",
    "objeto": "el_nino",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_institucional_nao_e_o_plano",
    "origem_do_coletor": "busca_web",
    "id": "6cc678b879",
    "url_final": "https://www.joaoneiva.es.gov.br/secretaria/ler/5/controladoria-geral",
@@ -774996,7 +774385,25 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "noticia_institucional_nao_e_o_plano",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_institucional_nao_e_o_plano",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "9054b199b7d68d7a50a4327c0c6983e6cd4e9bb087b131dcb7a25c1cee2b1fec"
+   }
   },
   {
    "municipio": "Aracruz",
@@ -775012,7 +774419,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: citacao_incompleta",
    "origem_do_coletor": "busca_web",
    "id": "fabcd5f48b",
    "url_final": "https://aracruz.es.gov.br/storage/23960/Plano-Residuos-Solidos-PMA2014.pdf",
@@ -775027,7 +774434,37 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "busca_dirigida": [
+    {
+     "em": "2026-11-28",
+     "fontes": [
+      "querido_diario",
+      "sitio_oficial"
+     ],
+     "encontrou": "https://aracruz.es.gov.br/storage/23960/Plano-Residuos-Solidos-PMA2014.pdf"
+    }
+   ],
+   "ultima_busca_em": "2026-11-28",
+   "tentativas_de_busca_dirigida": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "citacao_incompleta",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "citacao_incompleta",
+    "leu_documento": true,
+    "categoria": null,
+    "data": "20/12/2012",
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "5f1714bda2b55dfa05a8affcd4bc4f66612be37a221166c3b61b377e7ebeaf0a"
+   }
   },
   {
    "municipio": "Itaguaçu",
@@ -775043,14 +774480,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_nao_e_documento",
    "origem_do_coletor": "busca_web",
    "id": "04efeaa131",
    "url_final": "https://saude.es.gov.br/Noticia/samu-passa-a-atender-em-itarana",
    "alvo": "3202702",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "noticia_nao_e_documento",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_nao_e_documento",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "496f7e42a9d023413e3d960960b814bbe9cc2ef9bd2a63e46c313f5713d1ea0f"
+   }
   },
   {
    "municipio": "Santa Leopoldina",
@@ -775066,14 +774521,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: titulo_nao_e_plano",
    "origem_do_coletor": "busca_web",
    "id": "e077285946",
    "url_final": "https://iema.es.gov.br/media/Downloads/RIMAS/2017.04.06%20-%20RIMA_PCH_ST_LEOPOLDINA.pdf",
    "alvo": "3204500",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "titulo_nao_e_plano",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "titulo_nao_e_plano",
+    "leu_documento": true,
+    "categoria": null,
+    "data": "05/2010",
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "4fe7a27a7c7ab2f7a80db8ded7b4bdc4381709fb7e1b1fe874695df2cf5db280"
+   }
   },
   {
    "municipio": "Santa Leopoldina",
@@ -775089,14 +774562,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "fc7b2506cf",
    "url_final": "https://saude.es.gov.br/visa/contatomunicipal?contato=santa-leopoldina",
    "alvo": "3204500",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-28",
+    "hash_evidencia": "c49ace3edf560d779ceefa49b6a732fc0f775fdcc7643be200f98ad594a959a1"
+   }
   },
   {
    "municipio": "Brejetuba",
@@ -775119,7 +774610,16 @@
    "alvo": "3201159",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-29"
   }
  ],
  "quarentena": {
