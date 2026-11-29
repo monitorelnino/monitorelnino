@@ -1356070,6 +1356070,978 @@
    "pista_id": "9cd439c41d",
    "origem": "descoberta",
    "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "148362 caracteres de fonte oficial"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "detalhe": "ato do excerto não localizado na edição com vários atos"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3202603",
+   "municipio": "Iconha",
+   "uf": "ES",
+   "url": "https://saude.es.gov.br/Media/sesa/CIB/RESOLU%C3%87%C3%83O%20N%C2%BA%20051-2022-CIR-SUL%20-%20PLANO%20DE%20CONTING%C3%8ANCIA%20MONKEYPOX%20-%20CACHOEIRO%20E%20ICONHA%20-%20RESOLU%C3%87%C3%83O%20CIB-SUS%20N%C2%BA%20280-2022.pdf",
+   "regras_18": [],
+   "pista_id": "fa54c2e93d",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "61d9aed7838fa4ab3b7a9690614d1a71a0a16a2096b326ce9d4edffbc4092e48",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://saude.es.gov.br/Media/sesa/CIB/RESOLU%C3%87%C3%83O%20N%C2%BA%20051-2022-CIR-SUL%20-%20PLANO%20DE%20CONTING%C3%8ANCIA%20MONKEYPOX%20-%20CACHOEIRO%20E%20ICONHA%20-%20RESOLU%C3%87%C3%83O%20CIB-SUS%20N%C2%BA%20280-2022.pdf",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "municipio_nao_identificado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "24652 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3202603",
+   "municipio": "Iconha",
+   "uf": "ES",
+   "url": "https://defesacivil.es.gov.br/media/Cursos%20CEPDEC/NPDC%20-%20Dia%203%20-%20Compilado%20-%203%20aulas.pdf?v=1742307719000",
+   "regras_18": [
+    "J19"
+   ],
+   "pista_id": "15a9401a51",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "727928316dfd9261fa50811cfb2db589225cf7b28aaeb483c1ad0eebd65ddf9d"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "22004 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3202603",
+   "municipio": "Iconha",
+   "uf": "ES",
+   "url": "https://seama.es.gov.br/Media/Seama/aguasepaisagensII/Boletim%20Informativo%20Bimestral%20-%20EDIC%CC%A7A%CC%83O%20010%20-%20OUTUBRO%20-%20NOVEMBRO%20-%202025.pdf",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "instrumento_estadual",
+   "pista_id": "05accd959b",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "6be30421f6bebcd54705d6d4a6c2c50b9d63a6a72b5ec578c6c58190961b5cd2"
+  },
+  {
+   "promove": false,
+   "motivo": "municipio_nao_identificado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "132418 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3202603",
+   "municipio": "Iconha",
+   "uf": "ES",
+   "url": "https://defesacivil.es.gov.br/Media/DefesaCivil/PEPDEC/PEPDEC%20-%20Abril_2022.pdf",
+   "regras_18": [
+    "J19"
+   ],
+   "pista_id": "d69e5fd6b3",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "83f9f56e338856609215572b3ee96331b599596e9af38abcd11a67b3943ed185"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "12705 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "dentekennedy.es.gov.br Endereço / Ouvidoria: Rua Átila Vivaqua, Nº 79 - Centro, Presidente Kennedy - ES, CEP: 29350-000 Todos Direitos Reservados ©: 2026 A.P.I"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "a página não é documento e traz 0 sinal(is) de estrutura de plano (mínimo 2)",
+      "estrutura": []
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3204302",
+   "municipio": "Presidente Kennedy",
+   "uf": "ES",
+   "url": "https://presidentekennedy.es.gov.br/plano-contingencia-municipal",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "6125e12c63",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "10ad4e0df679867aa206613ffde41362064f1f454fe117cfa539db6db336d46d",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://presidentekennedy.es.gov.br/plano-contingencia-municipal",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "36378 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203353",
+   "municipio": "Marilândia",
+   "uf": "ES",
+   "url": "https://saude.es.gov.br/visa/contatomunicipal?contato=marilandia",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "mare_saude",
+   "pista_id": "49eac0a95c",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "301d3b9e0ea328b246f5a122969bce4bc1410873c2817f4cd7e7d366efabddc2"
+  },
+  {
+   "promove": false,
+   "motivo": "municipio_nao_identificado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "228085 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203353",
+   "municipio": "Marilândia",
+   "uf": "ES",
+   "url": "https://defesacivil.es.gov.br/Media/DefesaCivil/Ata%20de%20Registro%20de%20Pre/PMPDEC%20VV_2025%20Final%20%281%29.pdf",
+   "regras_18": [
+    "J19"
+   ],
+   "pista_id": "210c2f8eaa",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "0d1856cda8fd4444c16dd7751a3f58936dc9488176bd71706f7b5d6fe0d52bf9"
+  },
+  {
+   "promove": true,
+   "motivo": null,
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "13733 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "PREFEITURA MUNICIPAL DE GOVERNADOR LINDENBERG COORDENADORIA MUNICIPAL DE PROTEÇÃO E DEFESA CIVIL PLANO MUNICIPAL DECONTINGÊNCIA DESLIZAMENTOS DE GRANDE IMPACT"
+    },
+    "2_citacao": {
+     "ok": true,
+     "trecho": "nasce na essa a nana 37 II. ATRIBUIÇÕES ESPECÍFICAS DOS ÓRGÃOS INTEGRANTES DO PLANO DE CONTINGÊNCIA 11.1 Coordenadoria Municipal de Proteção e Defesa Civil -",
+     "dados": {
+      "tipo": "plano publicado sem ato de aprovação localizado",
+      "numero": null,
+      "data": "08/2023",
+      "data_origem": "atualizacao",
+      "data_trecho": "Versão 2023 - Data da última atualização: Agosto de 2023",
+      "sem_ato_de_aprovacao": true,
+      "orgao": "PREFEITURA MUNICIPAL",
+      "titulo": "PLANO DE\nCONTINGÊNCIA",
+      "trecho": "nasce na essa a nana 37 II. ATRIBUIÇÕES ESPECÍFICAS DOS ÓRGÃOS INTEGRANTES DO PLANO DE CONTINGÊNCIA 11.1 Coordenadoria Municipal de Proteção e Defesa Civil -",
+      "prova_de_que_e_o_plano": "a URL é o documento publicado pelo ente"
+     }
+    },
+    "3_autoridade": {
+     "ok": true,
+     "trecho": "PREFEITURA MUNICIPAL DE GOVERNADOR LINDENBERG COORDENADORIA MUNICIPAL DE PROTEÇÃO E DEFESA CIVIL PLANO MUNICIPAL DECONTINGÊNCIA DESLIZAMENTOS DE GRANDE IMPACT"
+    },
+    "4_natureza": {
+     "ok": true,
+     "trecho": "nenhum padrão claro bateu — não classificar sozinho",
+     "objeto": "e/ou materiais de qualquer espécie. O Plano de Contingência poderá ser ativado pela(o) Após a decisão formal de ativar o Plano, as seguintes medidas serão desencadeadas: informará todas as instituições que possuem atribuições no Plano; As instituições mobilizados ativarão os protocolos internos definidos de acordo com o nível da ativação (alerta,",
+     "gatilho": "ção das condições necessárias ao desempenho das atividades e responsabilidades previstas neste Plano. ASSINATURAS 1 A Leonardo Prando Finco PREFEITO MUNICIPA",
+     "rota_do_recurso": "sem dependência de reconhecimento federal no texto"
+    },
+    "5_familia_de_risco": {
+     "ok": true,
+     "familia": "seca_estiagem_fogo",
+     "trecho": "S DE MASSAS, ENCHENTES E FALTA DE ABASTECIMENTO PÚBLICO DE ÁGUA DEVIDO PERIODOS ESTIAGEM mma DO 9.1 Setor de risco das áreas de inundação do Distrito de Moacir"
+    },
+    "6_categoria": {
+     "ok": true,
+     "trecho": "plano publicado de 2023, anterior ao ciclo; ato de aprovação não localizado"
+    }
+   },
+   "categoria": "plano_antigo",
+   "data": "08/2023",
+   "natureza": "EX_ANTE",
+   "ibge": "3202256",
+   "municipio": "Governador Lindenberg",
+   "uf": "ES",
+   "url": "https://governadorlindenberg.es.gov.br/wp-content/uploads/2024/06/PLANO-DE-CONTINGENCIA-DEFESA-CIVIL-2023.pdf",
+   "regras_18": [],
+   "data_origem": "atualizacao",
+   "sem_ato_de_aprovacao": true,
+   "vigencia_declarada_encerrada": null,
+   "familia_de_risco": "seca_estiagem_fogo",
+   "pista_id": "f2637ba0ba",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "341794cdf1dcea2813a7b4c93b5ee7f57b0f77ba73b0f690a3c1096a210c56b5",
+   "data_da_edicao": "2023-08-31",
+   "indicado_ao_cadastro_art3A": true,
+   "atualizacao_anual_localizada": false,
+   "rotulo_contagem": "sem atualização anual localizada (Lei 12.340, art. 3º-A, § 6º)",
+   "nao_aplicado": {
+    "em": "2026-11-29",
+    "motivo": "já consta no banco — mesmo documento, ou registro igual ou mais forte"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "38958 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3200169",
+   "municipio": "Água Doce do Norte",
+   "uf": "ES",
+   "url": "https://saude.es.gov.br/visa/pactuacao",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "mare_saude",
+   "pista_id": "eeaaf218d6",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "0dc83708f7a10b5f31c17435156171452b521c5d43b5d520f50405ab75d5adb9"
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3200169",
+   "municipio": "Água Doce do Norte",
+   "uf": "ES",
+   "url": "https://ouvidoria.es.gov.br/Media/Ouvidoria/Documentos/Pedidos%20e%20Respostas/Pedidos%20Mar%20e%20Abr%20-%202020.xlsx",
+   "regras_18": [],
+   "pista_id": "63bd7ce45c",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "39237 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3200169",
+   "municipio": "Água Doce do Norte",
+   "uf": "ES",
+   "url": "https://saude.es.gov.br/saude-recebe-28-ambulancias-para-reforcar-atendimento-de-saude-nos-municipios-capixabas",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "mare_saude",
+   "pista_id": "5c98416268",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "7a835aea66baea9873a67fae5b0a851ae5d7cf6cc6bb1f7b8e91ab132ae560dc"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "19101 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3200169",
+   "municipio": "Água Doce do Norte",
+   "uf": "ES",
+   "url": "https://setades.es.gov.br/programa-crianca-feliz-capixaba",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "instrumento_estadual",
+   "pista_id": "9eac82e919",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "68c2c2068279a1a1122a7cc6c0898411709746adf962d079d44a52ef5758e96a"
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "370 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3201704",
+   "municipio": "Conceição do Castelo",
+   "uf": "ES",
+   "url": "https://www.conceicaodocastelo.es.gov.br/licitacao",
+   "regras_18": [],
+   "pista_id": "5d1c115b4c",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "18486 caracteres de fonte oficial"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "detalhe": "ato do excerto não localizado na edição com vários atos"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203007",
+   "municipio": "Iúna",
+   "uf": "ES",
+   "url": "https://iuna.es.gov.br/plano-contingencia-municipal",
+   "regras_18": [],
+   "pista_id": "a8a83ec78a",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "07e8baffd16b79bb8a564005c41f7d54a6773382d2fb85a73def06bbdb2ac5d4",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://iuna.es.gov.br/plano-contingencia-municipal",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "39512 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3201704",
+   "municipio": "Conceição do Castelo",
+   "uf": "ES",
+   "url": "https://saude.es.gov.br/Noticia/samu-192-recebe-10-novas-ambulancias",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "c618c37271",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "81b2405bf091b3f4b5a905814f3754e1a901afdc284f5dd50d74a799c2587e32"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "39451 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3201704",
+   "municipio": "Conceição do Castelo",
+   "uf": "ES",
+   "url": "https://saude.es.gov.br/Noticia/programa-samu-para-todos-contempla-municipios-da-regiao-norte-de-saude",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "0843dc74ea",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "396c17ace58a41d38137a53448e590ac253137724fefc65fa73960bd57b510e1"
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "80 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3202504",
+   "municipio": "Ibiraçu",
+   "uf": "ES",
+   "url": "https://www.ibiracu.es.gov.br/agenda-prefeito",
+   "regras_18": [],
+   "pista_id": "b4bac8408a",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "80 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3202504",
+   "municipio": "Ibiraçu",
+   "uf": "ES",
+   "url": "https://www.ibiracu.es.gov.br/noticias",
+   "regras_18": [],
+   "pista_id": "dc0df782d1",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "36441 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3202504",
+   "municipio": "Ibiraçu",
+   "uf": "ES",
+   "url": "https://saude.es.gov.br/visa/contatomunicipal?contato=ibiracu",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "mare_saude",
+   "pista_id": "dd099ecc0e",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "41cef065bd4c651345e9dcb15881d6f2d5b7073ea7df9e66c2e6103226caa9de"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4881 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "cerias do MROSC Assistência Farmacêutica Toggle navigation &nbsp; &nbsp; &nbsp; JOÃO NEIVA História Hino Municipal Símbolos Municipais INSTITUCIONAL Prefeito e"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "prova": "unções e contatos Agenda oficial Portal do Meio Ambiente Acompanhe no Instagram REDES SOCIAIS BOLETIM INFORMATIVO Receba novidades por e-mail ou siga nossas red",
+      "detalhe": "página de notícia no domínio do ente: a notícia diz que o plano existe, mas não é o plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203130",
+   "municipio": "João Neiva",
+   "uf": "ES",
+   "url": "https://www.joaoneiva.es.gov.br/secretaria/ler/21/secretaria-municipal-de-meio-ambiente-e-desenvolvimento-sustentavel",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "42c165752c",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "71f80d3dff2e1e30b0769b4ffd36629351b9daa264e135662e3030783cf76f4a"
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "136 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203106",
+   "municipio": "Jerônimo Monteiro",
+   "uf": "ES",
+   "url": "https://jeronimomonteiro.es.gov.br/detalhe-da-materia/info/defesa-civil/6803",
+   "regras_18": [],
+   "pista_id": "32e549bb9f",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203106",
+   "municipio": "Jerônimo Monteiro",
+   "uf": "ES",
+   "url": "https://camarasempapel.cmv.es.gov.br/Arquivo/Documents/legislacao/html/L88052015.html",
+   "regras_18": [],
+   "pista_id": "d792dda7bc",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "29538 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203007",
+   "municipio": "Iúna",
+   "uf": "ES",
+   "url": "https://iuna.es.gov.br/noticia/1026",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "95e503af0f",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "6d66a27561f0a84eab58ffb714ab662e5870829ed83fdcdfe3e8742abea71913"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "28107 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203007",
+   "municipio": "Iúna",
+   "uf": "ES",
+   "url": "https://iuna.es.gov.br/noticia/914",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "e1dd7464b0",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "3626cb36adfaa8d31d5af78e817d14a882388e2ff15ce8140282a1d55be25196"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "39795 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203163",
+   "municipio": "Laranja da Terra",
+   "uf": "ES",
+   "url": "https://saude.es.gov.br/Noticia/duas-microrregioes-do-estado-ja-apresentam-dois-tercos-dos-criterios-completos-para-o-risco-muito-baixo-do-novo-mapa-de-risco",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "22dad2fac0",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "57e8b86da04dc77c6f741f75f0155fbe33112a7ef368b28b96fdea1e2c364669"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2607901",
+   "municipio": "Jaboatão dos Guararapes",
+   "uf": "PE",
+   "url": "https://data.queridodiario.ok.org.br/2607901/2020-03-20/5f58163a5f77b1851da02e2b0d6459e92844b6dd.pdf",
+   "regras_18": [],
+   "pista_id": "edabdeeb17",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2607901",
+   "municipio": "Jaboatão dos Guararapes",
+   "uf": "PE",
+   "url": "https://data.queridodiario.ok.org.br/2607901/2020-03-14/0c8343bf7e4810f498c29a27a6a80723d7318749.pdf",
+   "regras_18": [],
+   "pista_id": "9cd439c41d",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "118 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3205309",
+   "municipio": "Vitória",
+   "uf": "ES",
+   "url": "https://m.vitoria.es.gov.br/cidadao/defesa-civil-plano-de-contingencia-para-desastre-e-emergencia",
+   "regras_18": [],
+   "pista_id": "7168e66e84",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304201",
+   "municipio": "Resende",
+   "uf": "RJ",
+   "url": "https://resende.rj.gov.br/conteudo/boletim_oficial/2026/Boletim_6ab6f3b7d8c7c.pdf",
+   "regras_18": [],
+   "pista_id": "92180b807e",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4311130",
+   "municipio": "Jari",
+   "uf": "RS",
+   "url": "https://www.jari.rs.gov.br/arqs/33109.pdf",
+   "regras_18": [],
+   "pista_id": "4e3688352e",
+   "origem": "seguimento",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107206",
+   "municipio": "Rio Branco",
+   "uf": "MT",
+   "url": "https://riobranco.mt.gov.br/imprimir.php?id=4015&formato=pdf",
+   "regras_18": [],
+   "pista_id": "312db79540",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107206",
+   "municipio": "Rio Branco",
+   "uf": "MT",
+   "url": "https://riobranco.mt.gov.br/download-anexo.php?id=4061",
+   "regras_18": [],
+   "pista_id": "2592e74d06",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5005251",
+   "municipio": "Laguna Carapã",
+   "uf": "MS",
+   "url": "https://lagunacarapa.ms.gov.br/arquivo/1586/download",
+   "regras_18": [],
+   "pista_id": "f5631df225",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1508001",
+   "municipio": "Tomé-Açu",
+   "uf": "PA",
+   "url": "https://www.pm.pa.gov.br/images/PM1/catagola%C3%A7%C3%A3o_06_12_2023.pdf",
+   "regras_18": [],
+   "pista_id": "346efb04e1",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1503309",
+   "municipio": "Igarapé-Miri",
+   "uf": "PA",
+   "url": "https://www.pm.pa.gov.br/images/PM1/CATALOGA%C3%87%C3%83O_31_AGO_2023.pdf",
+   "regras_18": [],
+   "pista_id": "e94eb545ee",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3556206",
+   "municipio": "Valinhos",
+   "uf": "SP",
+   "url": "https://www.valinhos.sp.gov.br/portal/leis_decretos/20365/",
+   "regras_18": [],
+   "pista_id": "b35cabe16d",
+   "origem": "descoberta",
+   "leu_documento": false
   }
  ]
 }

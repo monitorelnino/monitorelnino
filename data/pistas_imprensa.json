@@ -13431,10 +13431,16 @@
     "desfecho": "sem documento oficial localizado",
     "motivo": "6 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta"
    },
-   "proxima_tentativa_em": "2026-12-02",
+   "proxima_tentativa_em": "2026-12-06",
    "juiz_tentativas": [
     {
      "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-29",
      "classe": "tecnica",
      "motivo": "texto_nao_extraivel",
      "codebook": "1.8 (30/10/2026)"
@@ -45869,7 +45875,7 @@
    },
    "reaplicada_em": "reaplicacao da noite",
    "repeticoes": 1,
-   "proxima_tentativa_em": "2026-12-02",
+   "proxima_tentativa_em": "2026-12-06",
    "triagem": {
     "em": "2026-11-22",
     "desfecho": "sem documento oficial localizado",
@@ -45878,6 +45884,12 @@
    "juiz_tentativas": [
     {
      "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-29",
      "classe": "tecnica",
      "motivo": "documento_inacessivel",
      "codebook": "1.8 (30/10/2026)"
@@ -47335,7 +47347,16 @@
     "desfecho": "sem documento oficial localizado",
     "motivo": "3 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta"
    },
-   "repeticoes": 2
+   "repeticoes": 2,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "resultado": "documento_nao_obtido",
+    "numero": null,
+    "data_ato": null,
+    "citacao_completa": false
+   }
   },
   {
    "municipio": "São Mateus",
@@ -47400,7 +47421,26 @@
     "hash_evidencia": "5794d1c523445b378d2c84767d6c83f24d6cd54ce3c5ce58c1e731bc0904c0d2"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "tentativas_de_busca_dirigida": 4
+   "tentativas_de_busca_dirigida": 4,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2020",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Nova Friburgo",
@@ -47445,7 +47485,26 @@
    },
    "reaplicada_em": "reaplicacao da noite",
    "tentativas_de_busca_dirigida": 4,
-   "repeticoes": 1
+   "repeticoes": 1,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2020",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Nova Friburgo",
@@ -47536,7 +47595,26 @@
     "hash_evidencia": "596cc842e44206845300b55ed4a604d1c5910338e6702c1bdaf7b0eb5a052bb8"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "tentativas_de_busca_dirigida": 6
+   "tentativas_de_busca_dirigida": 6,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "DECRETO 326",
+    "data_ato": "2022",
+    "citacao_completa": true,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Bom Jesus do Itabapoana",
@@ -47560,7 +47638,26 @@
     "hash_evidencia": "01f4a67396df39a08c9783c090dc90d2b23dcb76d6c1851f3e64c98ce2dddf04"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 11
+   "repeticoes": 11,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2006",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (2006)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (2006)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Bom Jesus do Itabapoana",
@@ -47584,7 +47681,26 @@
     "hash_evidencia": "2e19539e93141b12438c847ef2393f553df3621d44eba6d4748b8ab4ef2e9449"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 4
+   "repeticoes": 4,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "16/12/2024",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Aperibé",
@@ -47647,7 +47763,26 @@
     "hash_evidencia": "183245b9dbded0f21c7e3769f397deaef32765b763da290a4946d609f7045149"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 7
+   "repeticoes": 7,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2010",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (2010)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (2010)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Petrolina",
@@ -47798,7 +47933,26 @@
     "hash_evidencia": "1ce04abc7ea543874f96d053eee5cdb44db35bedf0d2251f544ecb917643243f"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 5
+   "repeticoes": 5,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "01/12/2010",
+    "citacao_completa": false,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "sinalizador 'calamidade pública' presente, mas sem dano nem disclaimer claro",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Itajaí",
@@ -47916,7 +48070,26 @@
     "hash_evidencia": "00f4126934eeed940309bfeb8e39023baae81b0eb0cd3b925eb33efc54cd0234"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 5
+   "repeticoes": 5,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2023",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (2023)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (2023)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Brusque",
@@ -47940,7 +48113,26 @@
     "hash_evidencia": "cd5cf6bb40398cf6f4f37707d06d89b725f6079263786d71d5d69614428b1445"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 22
+   "repeticoes": 22,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "18.4.04",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (18.4.04)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (18.4.04)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Brusque",
@@ -48091,7 +48283,26 @@
     "julgado_em": "2026-10-31",
     "hash_evidencia": "578c58543f5d5630ca874b741a17f0c9ca3f273d66135cc928940182d22db7f3"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2020",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Araranguá",
@@ -48210,7 +48421,26 @@
     "julgado_em": "2026-10-31",
     "hash_evidencia": "4454e8c4f8d16067b186ff0c4d9311e505c624cdaed2487b67f2fc40ddad52c6"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2025",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Papanduva",
@@ -48320,7 +48550,26 @@
     "julgado_em": "2026-11-20",
     "hash_evidencia": "89394eb210fad0896cfe458191462578ee60f1ed4904ea3ac4ed7965e178fab8"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2020",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (2020)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (2020)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Imperatriz",
@@ -48441,7 +48690,26 @@
     "julgado_em": "2026-11-20",
     "hash_evidencia": "e8d9b13f717086714bc4d09e4836f8b294b54e7918723a6cb4738c640cf72aec"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "21/05/2025",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2025 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2025 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Montenegro",
@@ -48465,7 +48733,26 @@
     "hash_evidencia": "31bf930dade2f90f1b196d51a0bafc2913e3424c2b4af4fc9f04e74220184152"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 1
+   "repeticoes": 1,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Resolução nº 087",
+    "data_ato": "09/04/2020",
+    "citacao_completa": true,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2020 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2020 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Montenegro",
@@ -48489,7 +48776,26 @@
     "hash_evidencia": "7cf9454149d458ecbfd64c14d4ecae51b0cce8cab45843f4e398cebda2873e82"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 30
+   "repeticoes": 30,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Decreto Nº 55.128",
+    "data_ato": "2020",
+    "citacao_completa": true,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "sinalizador 'estado de calamidade pública' presente, mas sem dano nem disclaimer claro",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Montenegro",
@@ -48514,7 +48820,26 @@
     "hash_evidencia": "811b6a5d7954a15089d836fa21dc4cd6771ef449ce114815ee4b4d6493e9aa3b"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "tentativas_de_busca_dirigida": 5
+   "tentativas_de_busca_dirigida": 5,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": null,
+    "citacao_completa": false,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "nenhum padrão claro bateu — não classificar sozinho",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "São Sebastião do Caí",
@@ -48538,7 +48863,26 @@
     "hash_evidencia": "200d793ff349b6fcdcea10bc74f2233cd84f90ca870fc4e9cc9f2b599412c6d1"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 32
+   "repeticoes": 32,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Decreto Nº 55.128",
+    "data_ato": "2020",
+    "citacao_completa": true,
+    "natureza": "RESPOSTA",
+    "motivo_natureza": "sinalizador 'estado de calamidade pública' + recital de dano ocorrido",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza RESPOSTA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza RESPOSTA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "São Sebastião do Caí",
@@ -48561,7 +48905,26 @@
     "julgado_em": "2026-11-01",
     "hash_evidencia": "8807664980551695a7e3cad816c9d26d5ca500592954ab98ff82592ba73cc77a"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": null,
+    "citacao_completa": false,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "nenhum padrão claro bateu — não classificar sozinho",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Canoas",
@@ -48620,7 +48983,26 @@
     "julgado_em": "2026-11-01",
     "hash_evidencia": "7a761c367d4d4ec4cac9cdcbc53b6eb9433bccdd164f3dc9d62e98ffb806a0a3"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2024",
+    "citacao_completa": false,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "nenhum padrão claro bateu — não classificar sozinho",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Encantado",
@@ -48747,7 +49129,26 @@
     "hash_evidencia": "f7523adbca95f51d7e95aadd1c09d654db6d1b892f4cf2f0825cb73fb7086a0a"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 12
+   "repeticoes": 12,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2013",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (2013)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (2013)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Tocantínia",
@@ -48814,7 +49215,26 @@
     "hash_evidencia": "905b83ced5f211ad21af746687ab783b121994f04e8bea58ebf5378c1889b0df"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 1
+   "repeticoes": 1,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "29/12/2019",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2019 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2019 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Belém",
@@ -48839,7 +49259,26 @@
     "hash_evidencia": "4cf92af802ea62b24906d6bc0b7bbfc058c93432f170bf82845a7f230040b7e2"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "tentativas_de_busca_dirigida": 6
+   "tentativas_de_busca_dirigida": 6,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2008",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Saúde",
@@ -49040,7 +49479,26 @@
     "hash_evidencia": "258d9d024bba7acd603164be473c1aa1ccdf998dc56f6e6ddd796bc0df0113cd"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 9
+   "repeticoes": 9,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "17/01/2025",
+    "citacao_completa": false,
+    "natureza": "RESPOSTA",
+    "motivo_natureza": "teste-fósforo: menciona rota de reconhecimento federal/FIDE",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza RESPOSTA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza RESPOSTA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Inconfidentes",
@@ -49064,7 +49522,26 @@
     "hash_evidencia": "994db06b749c4abc93da429a0e864698fba7c293fd7280cb56f423dc39236111"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 3
+   "repeticoes": 3,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2024",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (2024)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (2024)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Paulicéia",
@@ -49095,7 +49572,26 @@
     "julgado_em": "2026-11-20",
     "hash_evidencia": "2a81f0745be4373303a4ae267db5e86f70c08ac85fc03c01f9d62473d039ad0b"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Lei 13.979",
+    "data_ato": "20/03/2020",
+    "citacao_completa": true,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "sinalizador 'situação de emergência' presente, mas sem dano nem disclaimer claro",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Portalegre",
@@ -49148,7 +49644,26 @@
     "julgado_em": "2026-10-31",
     "hash_evidencia": "d7f3d14200d825d268f665ef61e679903c27ac1cd560d09de0b54c2e8163f681"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Lei 13.303",
+    "data_ato": "19/08/2024",
+    "citacao_completa": true,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2024 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2024 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Lagoa",
@@ -49172,7 +49687,26 @@
     "hash_evidencia": "a14f5c30e6d26d14acee531009a6af2bbc3b2ab8db5a3b0830640ce7dd834ba8"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 1
+   "repeticoes": 1,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "09/05/2026",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "sem texto normativo articulado (Art. 1º / fica instituído)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: sem texto normativo articulado (Art. 1º / fica instituído)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Lagoa",
@@ -49195,7 +49729,26 @@
     "julgado_em": "2026-11-26",
     "hash_evidencia": "fcb4231e231c4e422f81012ff0f233073e82a7b846468441f68ac27435fa4c31"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": null,
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (None)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (None)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Rio Tinto",
@@ -49228,7 +49781,26 @@
    },
    "reaplicada_em": "reaplicacao da noite",
    "ultima_busca_em": "2026-11-20",
-   "tentativas_de_busca_dirigida": 2
+   "tentativas_de_busca_dirigida": 2,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Decreto Municipal nº 014",
+    "data_ato": "18/05/2021",
+    "citacao_completa": true,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Parintins",
@@ -49313,7 +49885,26 @@
     "hash_evidencia": "8c6d29b8ec4c20d2e9468d2845b045611ae753d01f74ae2546bcd1e121ec85b5"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 113
+   "repeticoes": 113,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2020",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (2020)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (2020)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Parintins",
@@ -49337,7 +49928,26 @@
     "hash_evidencia": "a93a43e27cb1501f4fda83fb30f26a91f80d61bf294cc1d402060f631af88be0"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 95
+   "repeticoes": 95,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "18/12/2018",
+    "citacao_completa": false,
+    "natureza": "RESPOSTA",
+    "motivo_natureza": "sinalizador 'situação de emergência' + recital de dano ocorrido",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza RESPOSTA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza RESPOSTA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Caapiranga",
@@ -49360,7 +49970,26 @@
     "julgado_em": "2026-11-05",
     "hash_evidencia": "d76812b28a8b72c672a7c39e81766bd5ead9e6c5ab22da634e439177bfa84821"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "26/11/2024",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2024 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2024 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Caapiranga",
@@ -49384,7 +50013,26 @@
     "hash_evidencia": "d85fcb96558423eb7172fd6fa17e6ae07ef5ca62467794dfdfc6a39151ea14d7"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 1
+   "repeticoes": 1,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": null,
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (None)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (None)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Caapiranga",
@@ -49408,7 +50056,26 @@
     "hash_evidencia": "16db733ffd4abd57c1d60e32626ec6db4bd3c9c5ca152c9c811efbdade1d98be"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 103
+   "repeticoes": 103,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "07/07/2002",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2002 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2002 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Cotia",
@@ -49468,7 +50135,26 @@
     "julgado_em": "2026-11-20",
     "hash_evidencia": "07c70a59401f86d75451ec86169a4a163bac62ca29cb017c5fcd35ad00c5aada"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Portaria n.º 030",
+    "data_ato": "06/05/2026",
+    "citacao_completa": true,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "nenhum padrão claro bateu — não classificar sozinho",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Macaé",
@@ -49734,7 +50420,26 @@
    "reaplicada_em": "reaplicacao da noite",
    "repeticoes": 1,
    "ultima_busca_em": "2026-11-20",
-   "tentativas_de_busca_dirigida": 2
+   "tentativas_de_busca_dirigida": 2,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Resolução 496",
+    "data_ato": "03/01/2024",
+    "citacao_completa": true,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2024 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2024 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "São João da Barra",
@@ -49757,7 +50462,26 @@
     "julgado_em": "2026-10-31",
     "hash_evidencia": "32245fcc5562a47244a6b5ba8a1f467e559fa51dd534799c95af32620280ddf8"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2021",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (2021)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (2021)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "São João da Barra",
@@ -49780,7 +50504,26 @@
     "julgado_em": "2026-10-31",
     "hash_evidencia": "4ae3c9f8721bf9d9dccff903b2ae12dbdfbf8fcf96b9fbba172b65b9455cbbff"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": null,
+    "citacao_completa": false,
+    "natureza": "RESPOSTA",
+    "motivo_natureza": "sinalizador 'situação de emergência' + recital de dano ocorrido",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Bom Jesus do Itabapoana",
@@ -49805,7 +50548,26 @@
     "hash_evidencia": "3e912dbc0e59de8f3ec21fd8769d107a7cb76456d81ac5ff93b0ff53794f1556"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "tentativas_de_busca_dirigida": 2
+   "tentativas_de_busca_dirigida": 2,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Decreto Estadual nº 42.518",
+    "data_ato": "2010",
+    "citacao_completa": true,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Itajaí",
@@ -50042,7 +50804,26 @@
     "julgado_em": "2026-10-31",
     "hash_evidencia": "5ee75687f65692c9d3af8677bd3fd496c3493ddd9f0719c6c2af93e1bc66429b"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Lei 18.316",
+    "data_ato": "2021",
+    "citacao_completa": true,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "nenhum padrão claro bateu — não classificar sozinho",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Caçador",
@@ -50157,7 +50938,26 @@
     "desfecho": "sem documento oficial localizado",
     "motivo": "3 tentativas de busca dirigida sem documento; lida e recusada: citacao_incompleta"
    },
-   "repeticoes": 1
+   "repeticoes": 1,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": null,
+    "citacao_completa": false,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "nenhum padrão claro bateu — não classificar sozinho",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Ascurra",
@@ -50252,7 +51052,26 @@
     "hash_evidencia": "b4da7fcea2c0ee9c8bd13410d992ba7290dd2e0127643016d41a4142daf867e6"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 2
+   "repeticoes": 2,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Decreto nº 5.502",
+    "data_ato": "29/07/2005",
+    "citacao_completa": true,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "nenhum padrão claro bateu — não classificar sozinho",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Palma Sola",
@@ -50276,7 +51095,26 @@
     "hash_evidencia": "8c2cb5e1a4cfd2b0fcf5b97c32703301e2ba42f30b42d0478312e0d280648e86"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 49
+   "repeticoes": 49,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "DECRETONº 372",
+    "data_ato": "19/06/2007",
+    "citacao_completa": true,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'pae', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2007 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2007 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Ipuaçu",
@@ -50302,7 +51140,26 @@
    "reaplicada_em": "reaplicacao da noite",
    "repeticoes": 1,
    "ultima_busca_em": "2026-11-20",
-   "tentativas_de_busca_dirigida": 2
+   "tentativas_de_busca_dirigida": 2,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Lei 12.983",
+    "data_ato": "02/06/2014",
+    "citacao_completa": true,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "sinalizador 'calamidade pública' presente, mas sem dano nem disclaimer claro",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Descanso",
@@ -50334,7 +51191,26 @@
     "hash_evidencia": "58f93cb38b8ecfa52edcfa5c4f9a479b181fe1d937e8131bd2e9da3289e27028"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 2
+   "repeticoes": 2,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2023",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (2023)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (2023)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Major Vieira",
@@ -50380,7 +51256,26 @@
    },
    "reaplicada_em": "reaplicacao da noite",
    "tentativas_de_busca_dirigida": 1,
-   "repeticoes": 14
+   "repeticoes": 14,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "porTaria nº 215",
+    "data_ato": "18/12/2025",
+    "citacao_completa": true,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2025 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2025 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": null,
@@ -50486,7 +51381,26 @@
     "julgado_em": "2026-11-01",
     "hash_evidencia": "8ade24cf6be78c312e9697d2701f0a06ccb24228a01f66e8c7e2fa4ad192ac67"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": null,
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (None)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (None)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Bandeirantes",
@@ -50547,7 +51461,26 @@
     "julgado_em": "2026-11-01",
     "hash_evidencia": "e5123997d6eef2609540accaac61171b144a9a47ddc49929c47dc1563110b7f8"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "15.10.001",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (15.10.001)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (15.10.001)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Peritoró",
@@ -50570,7 +51503,26 @@
     "julgado_em": "2026-11-01",
     "hash_evidencia": "568e9bf970b4de702c63da5ad44026205c39ab4b37fc35aa4124447655acbeaf"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "26.03.2010",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "sem sinalizador de resposta, gatilho de previsão presente",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2010 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2010 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Peritoró",
@@ -50593,7 +51545,26 @@
     "julgado_em": "2026-11-01",
     "hash_evidencia": "5063f284f9d99e3bf3b4156a6928ad140d0c0eb48bbce7a2a1a17a24503890d4"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Lei nº 053",
+    "data_ato": "1993",
+    "citacao_completa": true,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "nenhum padrão claro bateu — não classificar sozinho",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Peritoró",
@@ -50616,7 +51587,26 @@
     "julgado_em": "2026-11-01",
     "hash_evidencia": "d3a9060c783f26e8b901c5231df5a5f5fce74cc0286b2edc34df6a46cad03d01"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Lei 8.080",
+    "data_ato": "1990",
+    "citacao_completa": true,
+    "natureza": "RESPOSTA",
+    "motivo_natureza": "teste-fósforo: menciona rota de reconhecimento federal/FIDE",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Peritoró",
@@ -50639,7 +51629,26 @@
     "julgado_em": "2026-11-13",
     "hash_evidencia": "3c32de3f6caae0cfa892dcc35ffa5ccccf6d0c33b9297dfc20c5f6e0bb23a9b6"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Portaria n° 253",
+    "data_ato": "24/04/2020",
+    "citacao_completa": true,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "nenhum padrão claro bateu — não classificar sozinho",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Apicum-Açu",
@@ -50662,7 +51671,16 @@
     "julgado_em": "2026-11-01",
     "hash_evidencia": "499177e27fb99f6b97c09764d50d1f0d0a6085e1f18dae0a0d7a32441eadca2b"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "resultado": "documento_nao_obtido",
+    "numero": null,
+    "data_ato": null,
+    "citacao_completa": false
+   }
   },
   {
    "municipio": "Apicum-Açu",
@@ -50686,7 +51704,26 @@
     "hash_evidencia": "7390490db96f37f962993fa03bf5532281b7bff8091b35a62da94982234f5e3d"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 3
+   "repeticoes": 3,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "28/12/2007",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "ato de 2007 — pode ser edição anterior; abstenção registrada"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: ato de 2007 — pode ser edição anterior; abstenção registrada"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Apicum-Açu",
@@ -50710,7 +51747,26 @@
     "hash_evidencia": "403b96f7e5529de89d7c997fdd199a7695e24d6c723b5c6a23de15c37d51140d"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 1
+   "repeticoes": 1,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "1923",
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (1923)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (1923)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Apicum-Açu",
@@ -50734,7 +51790,26 @@
     "hash_evidencia": "d95608dc827d784131a00a0dcce86ae2803efe7ef11bc8df68ddd8720d02fdf7"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 16
+   "repeticoes": 16,
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": null,
+    "citacao_completa": false,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (None)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (None)"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Taió",
@@ -50788,6 +51863,25 @@
     "data": null,
     "julgado_em": "2026-11-15",
     "hash_evidencia": "e8354a52623efe3f6633d5e16ffe466aa0a98afa1828a7e4214d940939eb0236"
+   },
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Lei nº 489",
+    "data_ato": "2024",
+    "citacao_completa": true,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de contingência', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "data do ato incompleta (2024)"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: data do ato incompleta (2024)"
+    },
+    "resultado": "preparada"
    }
   },
   {
@@ -50811,7 +51905,26 @@
     "julgado_em": "2026-11-01",
     "hash_evidencia": "a1d85aaef91cc77d02872ad3b36943182912e37e17653cb68de6a8b205f850b1"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": null,
+    "data_ato": "2007",
+    "citacao_completa": false,
+    "natureza": "DUVIDA",
+    "motivo_natureza": "nenhum padrão claro bateu — não classificar sozinho",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: natureza DUVIDA — só ex-ante é aplicado sozinho"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Santana do Ipanema",
@@ -50842,7 +51955,26 @@
     "julgado_em": "2026-11-20",
     "hash_evidencia": "19c416474d1032a4dcd16bac27e1fa92114a21208e49a7dd277cfade5d8e4886"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "preparacao": {
+    "data": "29/11/2026",
+    "versao": 2,
+    "fonte_oficial": true,
+    "numero": "Decreto 7.616",
+    "data_ato": "17/11/2011",
+    "citacao_completa": true,
+    "natureza": "EX_ANTE",
+    "motivo_natureza": "nomeia instrumento conhecido do dicionário: 'plano de enfrentamento', sem dano relatado",
+    "portao_automatico": {
+     "ok": false,
+     "motivo": "página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "juiz": {
+     "decisao": "ABSTENCAO",
+     "motivo": "portão automático: página oficial que não é o ato publicado (notícia em portal) — exige diário oficial ou PDF do ato"
+    },
+    "resultado": "preparada"
+   }
   },
   {
    "municipio": "Arapiraca",
@@ -55098,10 +56230,16 @@
     "julgado_em": "2026-11-01",
     "hash_evidencia": "c0ef2738129d2966fff30b3f75a6c6a4b28a2b8e93783b10ceefd9783652dbb4"
    },
-   "proxima_tentativa_em": "2026-12-02",
+   "proxima_tentativa_em": "2026-12-06",
    "juiz_tentativas": [
     {
      "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-29",
      "classe": "tecnica",
      "motivo": "documento_inacessivel",
      "codebook": "1.8 (30/10/2026)"
@@ -288384,10 +289522,16 @@
     "julgado_em": "2026-11-04",
     "hash_evidencia": "f7ab49ba2ab14fba2919816d2690830746451a27247a3166df08f4111500d86b"
    },
-   "proxima_tentativa_em": "2026-12-02",
+   "proxima_tentativa_em": "2026-12-06",
    "juiz_tentativas": [
     {
      "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-29",
      "classe": "tecnica",
      "motivo": "documento_inacessivel",
      "codebook": "1.8 (30/10/2026)"
@@ -288508,10 +289652,16 @@
     "julgado_em": "2026-11-04",
     "hash_evidencia": "c109a9c5c1729c7f4b8b2da1a1b55c0e8c2db83d8472cdb3c82ec199e162a8b6"
    },
-   "proxima_tentativa_em": "2026-12-02",
+   "proxima_tentativa_em": "2026-12-06",
    "juiz_tentativas": [
     {
      "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-29",
      "classe": "tecnica",
      "motivo": "documento_inacessivel",
      "codebook": "1.8 (30/10/2026)"
@@ -307647,10 +308797,16 @@
     "julgado_em": "2026-11-04",
     "hash_evidencia": "487ffbe3a7a0d6874c6d3d75e6e39d0e5b6ed21b069617d6e3c8edf201370ff5"
    },
-   "proxima_tentativa_em": "2026-12-02",
+   "proxima_tentativa_em": "2026-12-06",
    "juiz_tentativas": [
     {
      "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-29",
      "classe": "tecnica",
      "motivo": "texto_nao_extraivel",
      "codebook": "1.8 (30/10/2026)"
@@ -405015,10 +406171,16 @@
     "julgado_em": "2026-11-05",
     "hash_evidencia": "f1d469fcb3f643580aa5824e28a5051c235d13144e8e901f211e840561230c01"
    },
-   "proxima_tentativa_em": "2026-12-02",
+   "proxima_tentativa_em": "2026-12-06",
    "juiz_tentativas": [
     {
      "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-29",
      "classe": "tecnica",
      "motivo": "documento_inacessivel",
      "codebook": "1.8 (30/10/2026)"
@@ -405569,10 +406731,16 @@
     "julgado_em": "2026-11-05",
     "hash_evidencia": "ea64474a81482121401a7244caf96daf334e5d850a868ba2c5cc445cf43db6f0"
    },
-   "proxima_tentativa_em": "2026-12-02",
+   "proxima_tentativa_em": "2026-12-06",
    "juiz_tentativas": [
     {
      "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-29",
      "classe": "tecnica",
      "motivo": "documento_inacessivel",
      "codebook": "1.8 (30/10/2026)"
@@ -609046,8 +610214,14 @@
    },
    "tentativas_de_busca_dirigida": 1,
    "ultima_busca_em": "2026-11-06",
-   "proxima_tentativa_em": "2026-11-30",
+   "proxima_tentativa_em": "2026-12-02",
    "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
     {
      "em": "2026-11-29",
      "classe": "tecnica",
@@ -609087,8 +610261,14 @@
     "julgado_em": "2026-11-06",
     "hash_evidencia": "d2df0c82f972dc0abd146d6af16ce84784351fc09020be8560efc8fd663e8904"
    },
-   "proxima_tentativa_em": "2026-11-30",
+   "proxima_tentativa_em": "2026-12-02",
    "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
     {
      "em": "2026-11-29",
      "classe": "tecnica",
@@ -663201,10 +664381,16 @@
     "pistas_novas": 1,
     "falhas": []
    },
-   "proxima_tentativa_em": "2026-12-02",
+   "proxima_tentativa_em": "2026-12-06",
    "juiz_tentativas": [
     {
      "em": "2026-11-28",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    },
+    {
+     "em": "2026-11-29",
      "classe": "tecnica",
      "motivo": "documento_inacessivel",
      "codebook": "1.8 (30/10/2026)"
@@ -806419,7 +807605,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: citacao_incompleta",
    "origem_do_coletor": "busca_web",
    "id": "fa54c2e93d",
    "url_final": "https://saude.es.gov.br/Media/sesa/CIB/RESOLU%C3%87%C3%83O%20N%C2%BA%20051-2022-CIR-SUL%20-%20PLANO%20DE%20CONTING%C3%8ANCIA%20MONKEYPOX%20-%20CACHOEIRO%20E%20ICONHA%20-%20RESOLU%C3%87%C3%83O%20CIB-SUS%20N%C2%BA%20280-2022.pdf",
@@ -806427,7 +807613,37 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf",
-   "repeticoes": 1
+   "repeticoes": 1,
+   "busca_dirigida": [
+    {
+     "em": "2026-11-29",
+     "fontes": [
+      "querido_diario",
+      "sitio_oficial"
+     ],
+     "encontrou": "https://saude.es.gov.br/Media/sesa/CIB/RESOLU%C3%87%C3%83O%20N%C2%BA%20051-2022-CIR-SUL%20-%20PLANO%20DE%20CONTING%C3%8ANCIA%20MONKEYPOX%20-%20CACHOEIRO%20E%20ICONHA%20-%20RESOLU%C3%87%C3%83O%20CIB-SUS%20N%C2%BA%20280-2022.pdf"
+    }
+   ],
+   "ultima_busca_em": "2026-11-29",
+   "tentativas_de_busca_dirigida": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "citacao_incompleta",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "citacao_incompleta",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "61d9aed7838fa4ab3b7a9690614d1a71a0a16a2096b326ce9d4edffbc4092e48"
+   }
   },
   {
    "municipio": "Iconha",
@@ -806443,14 +807659,32 @@
    "autoridade": "indefinido",
    "objeto": "misto",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: municipio_nao_identificado",
    "origem_do_coletor": "busca_web",
    "id": "15a9401a51",
    "url_final": "https://defesacivil.es.gov.br/media/Cursos%20CEPDEC/NPDC%20-%20Dia%203%20-%20Compilado%20-%203%20aulas.pdf?v=1742307719000",
    "alvo": "3202603",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "municipio_nao_identificado",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "municipio_nao_identificado",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "727928316dfd9261fa50811cfb2db589225cf7b28aaeb483c1ad0eebd65ddf9d"
+   }
   },
   {
    "municipio": "Iconha",
@@ -806466,7 +807700,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "05accd959b",
    "url_final": "https://seama.es.gov.br/Media/Seama/aguasepaisagensII/Boletim%20Informativo%20Bimestral%20-%20EDIC%CC%A7A%CC%83O%20010%20-%20OUTUBRO%20-%20NOVEMBRO%20-%202025.pdf",
@@ -806474,7 +807708,25 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf",
-   "repeticoes": 1
+   "repeticoes": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "6be30421f6bebcd54705d6d4a6c2c50b9d63a6a72b5ec578c6c58190961b5cd2"
+   }
   },
   {
    "municipio": "Iconha",
@@ -806490,7 +807742,7 @@
    "autoridade": "indefinido",
    "objeto": "el_nino",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: municipio_nao_identificado",
    "origem_do_coletor": "busca_web",
    "id": "d69e5fd6b3",
    "url_final": "https://defesacivil.es.gov.br/Media/DefesaCivil/PEPDEC/PEPDEC%20-%20Abril_2022.pdf",
@@ -806498,7 +807750,25 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf",
-   "repeticoes": 1
+   "repeticoes": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "municipio_nao_identificado",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "municipio_nao_identificado",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "83f9f56e338856609215572b3ee96331b599596e9af38abcd11a67b3943ed185"
+   }
   },
   {
    "municipio": "Presidente Kennedy",
@@ -806514,7 +807784,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_institucional_nao_e_o_plano",
    "origem_do_coletor": "busca_web",
    "id": "6125e12c63",
    "url_final": "https://presidentekennedy.es.gov.br/secretarias/Secretaria+Municipal+de+Assist%C3%AAncia+Social",
@@ -806529,7 +807799,37 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "busca_dirigida": [
+    {
+     "em": "2026-11-29",
+     "fontes": [
+      "querido_diario",
+      "sitio_oficial"
+     ],
+     "encontrou": "https://presidentekennedy.es.gov.br/plano-contingencia-municipal"
+    }
+   ],
+   "ultima_busca_em": "2026-11-29",
+   "tentativas_de_busca_dirigida": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "noticia_institucional_nao_e_o_plano",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_institucional_nao_e_o_plano",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "10ad4e0df679867aa206613ffde41362064f1f454fe117cfa539db6db336d46d"
+   }
   },
   {
    "municipio": "Marilândia",
@@ -806545,14 +807845,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "49eac0a95c",
    "url_final": "https://saude.es.gov.br/visa/contatomunicipal?contato=marilandia",
    "alvo": "3203353",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "301d3b9e0ea328b246f5a122969bce4bc1410873c2817f4cd7e7d366efabddc2"
+   }
   },
   {
    "municipio": "Marilândia",
@@ -806568,14 +807886,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: municipio_nao_identificado",
    "origem_do_coletor": "busca_web",
    "id": "210c2f8eaa",
    "url_final": "https://defesacivil.es.gov.br/Media/DefesaCivil/Ata%20de%20Registro%20de%20Pre/PMPDEC%20VV_2025%20Final%20%281%29.pdf",
    "alvo": "3203353",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "municipio_nao_identificado",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "municipio_nao_identificado",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "0d1856cda8fd4444c16dd7751a3f58936dc9488176bd71706f7b5d6fe0d52bf9"
+   }
   },
   {
    "municipio": "Governador Lindenberg",
@@ -806591,7 +807927,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "promovida — o juiz leu o documento e promoveu (plano_antigo)",
    "origem_do_coletor": "busca_web",
    "id": "f2637ba0ba",
    "url_final": "https://governadorlindenberg.es.gov.br/wp-content/uploads/2024/06/PLANO-DE-CONTINGENCIA-DEFESA-CIVIL-2023.pdf",
@@ -806606,7 +807942,25 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "promocao",
+     "motivo": null,
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": true,
+    "motivo": null,
+    "leu_documento": true,
+    "categoria": "plano_antigo",
+    "data": "08/2023",
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "341794cdf1dcea2813a7b4c93b5ee7f57b0f77ba73b0f690a3c1096a210c56b5"
+   }
   },
   {
    "municipio": "Água Doce do Norte",
@@ -806622,14 +807976,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "eeaaf218d6",
    "url_final": "https://saude.es.gov.br/visa/pactuacao",
    "alvo": "3200169",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "0dc83708f7a10b5f31c17435156171452b521c5d43b5d520f50405ab75d5adb9"
+   }
   },
   {
    "municipio": "Água Doce do Norte",
@@ -806652,7 +808024,16 @@
    "alvo": "3200169",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-30"
   },
   {
    "municipio": "Água Doce do Norte",
@@ -806668,14 +808049,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "5c98416268",
    "url_final": "https://saude.es.gov.br/saude-recebe-28-ambulancias-para-reforcar-atendimento-de-saude-nos-municipios-capixabas",
    "alvo": "3200169",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "7a835aea66baea9873a67fae5b0a851ae5d7cf6cc6bb1f7b8e91ab132ae560dc"
+   }
   },
   {
    "municipio": "Água Doce do Norte",
@@ -806691,14 +808090,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "9eac82e919",
    "url_final": "https://setades.es.gov.br/programa-crianca-feliz-capixaba",
    "alvo": "3200169",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "68c2c2068279a1a1122a7cc6c0898411709746adf962d079d44a52ef5758e96a"
+   }
   },
   {
    "municipio": "Conceição do Castelo",
@@ -806721,7 +808138,16 @@
    "alvo": "3201704",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-30"
   },
   {
    "municipio": "Iúna",
@@ -806737,7 +808163,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: citacao_incompleta",
    "origem_do_coletor": "busca_web",
    "id": "a8a83ec78a",
    "url_final": "https://iuna.es.gov.br/comunicacao/e-sic",
@@ -806752,7 +808178,37 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "busca_dirigida": [
+    {
+     "em": "2026-11-29",
+     "fontes": [
+      "querido_diario",
+      "sitio_oficial"
+     ],
+     "encontrou": "https://iuna.es.gov.br/plano-contingencia-municipal"
+    }
+   ],
+   "ultima_busca_em": "2026-11-29",
+   "tentativas_de_busca_dirigida": 1,
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "citacao_incompleta",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "citacao_incompleta",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "07e8baffd16b79bb8a564005c41f7d54a6773382d2fb85a73def06bbdb2ac5d4"
+   }
   },
   {
    "municipio": "Conceição do Castelo",
@@ -806768,14 +808224,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_nao_e_documento",
    "origem_do_coletor": "busca_web",
    "id": "c618c37271",
    "url_final": "https://saude.es.gov.br/Noticia/samu-192-recebe-10-novas-ambulancias",
    "alvo": "3201704",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "noticia_nao_e_documento",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_nao_e_documento",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "81b2405bf091b3f4b5a905814f3754e1a901afdc284f5dd50d74a799c2587e32"
+   }
   },
   {
    "municipio": "Conceição do Castelo",
@@ -806791,14 +808265,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_nao_e_documento",
    "origem_do_coletor": "busca_web",
    "id": "0843dc74ea",
    "url_final": "https://saude.es.gov.br/Noticia/programa-samu-para-todos-contempla-municipios-da-regiao-norte-de-saude",
    "alvo": "3201704",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "noticia_nao_e_documento",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_nao_e_documento",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "396c17ace58a41d38137a53448e590ac253137724fefc65fa73960bd57b510e1"
+   }
   },
   {
    "municipio": "Ibiraçu",
@@ -806821,7 +808313,16 @@
    "alvo": "3202504",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-30"
   },
   {
    "municipio": "Ibiraçu",
@@ -806844,7 +808345,16 @@
    "alvo": "3202504",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-30"
   },
   {
    "municipio": "Ibiraçu",
@@ -806860,14 +808370,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "dd099ecc0e",
    "url_final": "https://saude.es.gov.br/visa/contatomunicipal?contato=ibiracu",
    "alvo": "3202504",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "41cef065bd4c651345e9dcb15881d6f2d5b7073ea7df9e66c2e6103226caa9de"
+   }
   },
   {
    "municipio": "João Neiva",
@@ -806883,7 +808411,7 @@
    "autoridade": "indefinido",
    "objeto": "el_nino",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_institucional_nao_e_o_plano",
    "origem_do_coletor": "busca_web",
    "id": "42c165752c",
    "url_final": "https://www.joaoneiva.es.gov.br/secretaria/ler/21/secretaria-municipal-de-meio-ambiente-e-desenvolvimento-sustentavel",
@@ -806898,7 +808426,25 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "noticia_institucional_nao_e_o_plano",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_institucional_nao_e_o_plano",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "71f80d3dff2e1e30b0769b4ffd36629351b9daa264e135662e3030783cf76f4a"
+   }
   },
   {
    "municipio": "Jerônimo Monteiro",
@@ -806921,7 +808467,16 @@
    "alvo": "3203106",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-30"
   },
   {
    "municipio": "Jerônimo Monteiro",
@@ -806944,7 +808499,16 @@
    "alvo": "3203106",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-30"
   },
   {
    "municipio": "Iúna",
@@ -806960,7 +808524,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_nao_e_documento",
    "origem_do_coletor": "busca_web",
    "id": "95e503af0f",
    "url_final": "https://iuna.es.gov.br/noticia/1026",
@@ -806975,7 +808539,25 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "noticia_nao_e_documento",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_nao_e_documento",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "6d66a27561f0a84eab58ffb714ab662e5870829ed83fdcdfe3e8742abea71913"
+   }
   },
   {
    "municipio": "Iúna",
@@ -806991,7 +808573,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_nao_e_documento",
    "origem_do_coletor": "busca_web",
    "id": "e1dd7464b0",
    "url_final": "https://iuna.es.gov.br/noticia/914",
@@ -807006,7 +808588,25 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "noticia_nao_e_documento",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_nao_e_documento",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "3626cb36adfaa8d31d5af78e817d14a882388e2ff15ce8140282a1d55be25196"
+   }
   },
   {
    "municipio": "Laranja da Terra",
@@ -807022,14 +808622,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_nao_e_documento",
    "origem_do_coletor": "busca_web",
    "id": "22dad2fac0",
    "url_final": "https://saude.es.gov.br/Noticia/duas-microrregioes-do-estado-ja-apresentam-dois-tercos-dos-criterios-completos-para-o-risco-muito-baixo-do-novo-mapa-de-risco",
    "alvo": "3203163",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "noticia_nao_e_documento",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_nao_e_documento",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "57e8b86da04dc77c6f741f75f0155fbe33112a7ef368b28b96fdea1e2c364669"
+   }
   }
  ],
  "quarentena": {
