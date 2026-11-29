@@ -13,6 +13,9 @@ não pontuados permanecem na versão corrente.
 
 A recuperação dos diários estaduais lia o atraso inteiro de cada UF antes de passar à seguinte: em 27/11, MS releu 103 edições e RO 46, o prazo acabou e o DF ficou sem edição lida desde 18/11. Agora a primeira passada lê os últimos 14 dias de toda UF e a segunda, o atraso. Falha F105.
 
+## 2026-11-28 · #2203 · Reconhecimentos federais lidos no S2iD (Diário Oficial fora do ar)
+
+O DOU responde 404 desde 16/11. O relatório oficial do S2iD (Reconhecimentos Vigentes, 28/11) passa a ser fonte de reconhecimento, canal `S2iD`, com evidência preservada: 344 reconhecimentos com ocorrência desde 29/06 que faltavam (343 emergências, 1 calamidade: Tupanciretã/RS). Municípios sob decreto ou reconhecimento: 1.539; com nível: 1.362.
 ## 2026-11-29 · #2204 · Buscador 2: rótulo correto para gov.br raiz
 
 O `www.gov.br` (raiz, sem caminho federal da lista) passa a cair como "domínio público fora da lista fechada", e não como "domínio não oficial". A decisão de descarte não muda; o motivo registrado, que o efeito do Buscador 2 reporta, passa a ser o certo (334 descartes). Autoteste do buscador: 30 casos.
