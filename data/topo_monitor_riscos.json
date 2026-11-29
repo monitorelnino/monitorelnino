@@ -4,22 +4,22 @@
  "cartoes": [
   {
    "id": "temperatura_desvio_capital",
-   "valor": 4.0,
-   "referencia": "28/11/2026",
+   "valor": 6.0,
+   "referencia": "29/11/2026",
    "rotulo": "a maior diferença de temperatura máxima em relação ao normal, em Brasília",
    "capital": "Brasília",
    "uf": "DF",
    "fonte": "Inmet (previsão para as capitais e normal de 1991 a 2020)",
    "sem_coleta": false,
-   "nota": "máxima prevista de 31.0 °C contra a média de 27.0 °C do mês; 24 capital(is) com normal publicada",
+   "nota": "máxima prevista de 33.0 °C contra a média de 27.0 °C do mês; 24 capital(is) com normal publicada",
    "anterior": {
-    "valor": 3.6,
-    "referencia": "27/11/2026"
+    "valor": 4.0,
+    "referencia": "28/11/2026"
    }
   },
   {
    "id": "fogo_focos_24h",
-   "valor": 17322,
+   "valor": 19844,
    "referencia": "Focos do dia — focos_diario_br_20261128.csv",
    "uf_com_mais_focos": "PA",
    "fonte": "Inpe",
@@ -42,26 +42,26 @@
   },
   {
    "id": "avisos_inmet_distintos",
-   "valor": 2,
-   "perigo_ou_maior": 0,
-   "referencia": "28/11/2026 22:12",
+   "valor": 3,
+   "perigo_ou_maior": 1,
+   "referencia": "29/11/2026 05:07",
    "fonte": "Inmet",
    "sem_coleta": false,
    "anterior": {
-    "valor": 3,
-    "referencia": "27/11/2026 22:13"
+    "valor": 2,
+    "referencia": "28/11/2026 22:12"
    }
   },
   {
    "id": "probabilidade_el_nino",
    "valor": 100,
    "trimestre": "OND 2026",
-   "referencia": "28/11/2026",
+   "referencia": "29/11/2026",
    "fonte": "IRI/CPC",
    "sem_coleta": false,
    "anterior": {
     "valor": 100,
-    "referencia": "27/11/2026"
+    "referencia": "28/11/2026"
    }
   }
  ]
