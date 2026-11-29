@@ -9,9 +9,15 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+<<<<<<< HEAD
 ## 2026-11-29 · #2205 · União: painel dos coletores de saúde é log que só cresce
 
 A semanal de sinais e links de 29/11 não comitou: a união recusou `data/saude_desfechos/coletores_painel.json`, arquivo de vários coletores sem resolução declarada. Entra em `LOGS_QUE_SO_CRESCEM` (chave `tentativas`), unido pela base comum, com autoteste.
+=======
+## 2026-11-29 · #2204 · Buscador 2: rótulo correto para gov.br raiz
+
+O `www.gov.br` (raiz, sem caminho federal da lista) passa a cair como "domínio público fora da lista fechada", e não como "domínio não oficial". A decisão de descarte não muda; o motivo registrado, que o efeito do Buscador 2 reporta, passa a ser o certo (334 descartes). Autoteste do buscador: 30 casos.
+>>>>>>> origin/main
 
 ## 2026-11-28 · #2199 · Redução: história do `verificar_consistencia.py` ao HISTORICO
 

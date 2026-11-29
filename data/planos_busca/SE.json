@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-23",
+ "gerado_em": "2026-11-28",
  "municipios": {
   "2800308": {
    "S16": {
@@ -80,10 +80,10 @@
     "dominio": null
    },
    "S22": {
-    "consultado_em": "2026-10-29",
-    "situacao": "erro",
-    "consulta": null,
-    "motivo": "HTTP 503",
+    "consultado_em": "2026-11-28",
+    "situacao": "lido",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2800308&pagina=1&tamanhoPagina=500",
+    "motivo": null,
     "dominio": null
    },
    "S17": {
@@ -180,10 +180,10 @@
     "dominio": null
    },
    "S22": {
-    "consultado_em": "2026-10-29",
-    "situacao": "erro",
-    "consulta": null,
-    "motivo": "HTTP 503",
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2800605&pagina=1&tamanhoPagina=500",
+    "motivo": "816 contratação(ões) lida(s) em 44 consulta(s), nenhuma cita plano",
     "dominio": null
    },
    "S27": {
@@ -266,10 +266,10 @@
     "dominio": null
    },
    "S22": {
-    "consultado_em": "2026-10-29",
-    "situacao": "erro",
-    "consulta": null,
-    "motivo": "HTTP 503",
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2801207&pagina=1&tamanhoPagina=500",
+    "motivo": "478 contratação(ões) lida(s) em 37 consulta(s), nenhuma cita plano",
     "dominio": null
    },
    "S27": {
@@ -352,10 +352,10 @@
     "dominio": null
    },
    "S22": {
-    "consultado_em": "2026-10-29",
-    "situacao": "erro",
-    "consulta": null,
-    "motivo": "HTTP 503",
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2801306&pagina=1&tamanhoPagina=500",
+    "motivo": "475 contratação(ões) lida(s) em 35 consulta(s), nenhuma cita plano",
     "dominio": null
    },
    "S27": {
@@ -438,10 +438,10 @@
     "dominio": null
    },
    "S22": {
-    "consultado_em": "2026-10-29",
-    "situacao": "erro",
-    "consulta": null,
-    "motivo": "HTTP 503",
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2802106&pagina=1&tamanhoPagina=500",
+    "motivo": "933 contratação(ões) lida(s) em 44 consulta(s), nenhuma cita plano",
     "dominio": null
    },
    "S27": {
@@ -508,6 +508,13 @@
     "consulta": "\"Itabaiana\" SE (\"redução de riscos\" OR PMRR OR \"saneamento básico\" OR \"plano municipal de saúde\" OR consórcio OR \"comitê de bacia\") \"plano de contingência\"",
     "motivo": "ValueError: metabuscador sem cobertura completa, não vale como ausência; motores: [['google cse', 'Suspended: too many requests']]",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2802908&pagina=1&tamanhoPagina=500",
+    "motivo": "675 contratação(ões) lida(s) em 39 consulta(s), nenhuma cita plano",
+    "dominio": null
    }
   },
   "2803005": {
@@ -558,6 +565,13 @@
     "situacao": "erro",
     "consulta": "\"Itabaianinha\" SE (\"redução de riscos\" OR PMRR OR \"saneamento básico\" OR \"plano municipal de saúde\" OR consórcio OR \"comitê de bacia\") \"plano de contingência\"",
     "motivo": "ValueError: metabuscador sem cobertura completa, não vale como ausência; motores: [['google cse', 'Suspended: too many requests']]",
+    "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2803005&pagina=1&tamanhoPagina=500",
+    "motivo": "811 contratação(ões) lida(s) em 42 consulta(s), nenhuma cita plano",
     "dominio": null
    }
   },
@@ -610,6 +624,13 @@
     "consulta": "\"Itaporanga d'Ajuda\" SE (\"redução de riscos\" OR PMRR OR \"saneamento básico\" OR \"plano municipal de saúde\" OR consórcio OR \"comitê de bacia\") \"plano de contingência\"",
     "motivo": "ValueError: metabuscador sem cobertura completa, não vale como ausência; motores: [['google cse', 'Suspended: too many requests']]",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2803203&pagina=1&tamanhoPagina=500",
+    "motivo": "452 contratação(ões) lida(s) em 35 consulta(s), nenhuma cita plano",
+    "dominio": null
    }
   },
   "2803500": {
@@ -660,6 +681,13 @@
     "situacao": "erro",
     "consulta": "\"Lagarto\" SE (\"redução de riscos\" OR PMRR OR \"saneamento básico\" OR \"plano municipal de saúde\" OR consórcio OR \"comitê de bacia\") \"plano de contingência\"",
     "motivo": "ValueError: metabuscador sem cobertura completa, não vale como ausência; motores: [['google cse', 'Suspended: too many requests']]",
+    "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "lido",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2803500&pagina=1&tamanhoPagina=500",
+    "motivo": null,
     "dominio": null
    }
   },
@@ -712,6 +740,13 @@
     "consulta": "\"Nossa Senhora da Glória\" SE (\"redução de riscos\" OR PMRR OR \"saneamento básico\" OR \"plano municipal de saúde\" OR consórcio OR \"comitê de bacia\") \"plano de contingência\"",
     "motivo": "ValueError: metabuscador sem cobertura completa, não vale como ausência; motores: [['google cse', 'Suspended: too many requests']]",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2804508&pagina=1&tamanhoPagina=500",
+    "motivo": "666 contratação(ões) lida(s) em 39 consulta(s), nenhuma cita plano",
+    "dominio": null
    }
   },
   "2804805": {
@@ -763,6 +798,13 @@
     "consulta": "\"Nossa Senhora do Socorro\" SE (\"redução de riscos\" OR PMRR OR \"saneamento básico\" OR \"plano municipal de saúde\" OR consórcio OR \"comitê de bacia\") \"plano de contingência\"",
     "motivo": "ValueError: metabuscador sem cobertura completa, não vale como ausência; motores: [['google cse', 'Suspended: too many requests']]",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2804805&pagina=1&tamanhoPagina=500",
+    "motivo": "954 contratação(ões) lida(s) em 45 consulta(s), nenhuma cita plano",
+    "dominio": null
    }
   },
   "2805604": {
@@ -799,6 +841,13 @@
     "situacao": "sem_resultado",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2805604&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
+    "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2805604&pagina=1&tamanhoPagina=500",
+    "motivo": "289 contratação(ões) lida(s) em 35 consulta(s), nenhuma cita plano",
     "dominio": null
    }
   },
@@ -837,6 +886,13 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2805406&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2805406&pagina=1&tamanhoPagina=500",
+    "motivo": "284 contratação(ões) lida(s) em 34 consulta(s), nenhuma cita plano",
+    "dominio": null
    }
   },
   "2805703": {
@@ -874,6 +930,13 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2805703&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2805703&pagina=1&tamanhoPagina=500",
+    "motivo": "346 contratação(ões) lida(s) em 34 consulta(s), nenhuma cita plano",
+    "dominio": null
    }
   },
   "2807105": {
@@ -909,6 +972,13 @@
     "consultado_em": "2026-10-28",
     "situacao": "lido",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2807105&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
+    "motivo": null,
+    "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "lido",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2807105&pagina=1&tamanhoPagina=500",
     "motivo": null,
     "dominio": null
    }
@@ -948,6 +1018,13 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2806701&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2806701&pagina=1&tamanhoPagina=500",
+    "motivo": "1280 contratação(ões) lida(s) em 51 consulta(s), nenhuma cita plano",
+    "dominio": null
    }
   },
   "2807402": {
@@ -984,6 +1061,13 @@
     "situacao": "sem_resultado",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2807402&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
+    "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-11-28",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2807402&pagina=1&tamanhoPagina=500",
+    "motivo": "314 contratação(ões) lida(s) em 34 consulta(s), nenhuma cita plano",
     "dominio": null
    }
   },
