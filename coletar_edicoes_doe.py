@@ -54,6 +54,7 @@ INICIO_DO_CICLO = "2026-06-29"
 UFS = "SP MG RJ BA PR RS PE CE PA SC GO MA AM ES PB MT RN AL PI DF MS SE RO TO AC AP RR".split()
 # Teto por execução, para que uma recuperação não vire uma rodada de doze horas sem aviso.
 TETO_EDICOES = 400
+JANELA_RECENTE = 14         # dias: na recuperação, o recente de toda UF vem antes do atraso de qualquer uma
 
 MESES = {1: "janeiro", 2: "fevereiro", 3: "março", 4: "abril", 5: "maio", 6: "junho",
          7: "julho", 8: "agosto", 9: "setembro", 10: "outubro", 11: "novembro", 12: "dezembro"}
@@ -299,6 +300,15 @@ def ultima_edicao_lida(registro: dict) -> str:
     elo e o painel leem para dizer que a rota parou (central e A1, 30/10/2026)."""
     return max((k[:10] for k, e in ((registro or {}).get("edicoes") or {}).items()
                 if isinstance(e, dict) and e.get("decisao") == "lida"), default="")
+
+
+def passadas_da_recuperacao(alvos: list, tipos: dict, desde: str, ate: str, janela: int = JANELA_RECENTE) -> list:
+    """[(uf, desde)] na ordem da recuperação. Função pura. Primeira passada: o recente (`janela` dias) de toda
+    UF; segunda: o atraso das UFs por edição. 29/11/2026: MS releu 103 edições antigas e RO 46, o prazo de
+    80 min acabou e o DF, sem edição lida desde 18/11, nunca chegou (run 45921002386)."""
+    recente = max(desde, (dt.date.fromisoformat(ate) - dt.timedelta(days=janela)).isoformat())
+    primeira = [(uf, desde if tipos.get(uf) == "busca" else recente) for uf in alvos]
+    return primeira + ([(uf, desde) for uf in alvos if tipos.get(uf) != "busca"] if recente > desde else [])
 
 
 def pagina_do_trecho(paginas: list, trecho: str) -> int:
@@ -1202,6 +1212,12 @@ def _autoteste() -> int:
        ultima_edicao_lida({"edicoes": {"2026-10-01": {"decisao": "lida"}, "2026-10-09#2": {"decisao": "lida"},
                                        "2026-10-20": {"decisao": "sem_edicao_na_data"}}}) == "2026-10-09"
        and ultima_edicao_lida({}) == "")
+    pas = passadas_da_recuperacao(["SP", "MS", "DF"], {"SP": "busca", "MS": "edicao", "DF": "edicao"},
+                                  "2026-06-29", "2026-11-29")
+    ok("recuperação: o recente de toda UF antes do atraso de qualquer uma; a busca roda uma vez",
+       pas == [("SP", "2026-06-29"), ("MS", "2026-11-15"), ("DF", "2026-11-15"), ("MS", "2026-06-29"),
+               ("DF", "2026-06-29")]
+       and passadas_da_recuperacao(["DF"], {"DF": "edicao"}, "2026-11-20", "2026-11-29") == [("DF", "2026-11-20")])
     sem = {"decisao": "sem_texto_extraivel", "termos_versao": VERSAO_DOS_TERMOS}
     ok("sem texto extraível é relida uma vez por versão do leitor",
        a_reler(sem) and not a_reler(dict(sem, leitor=VERSAO_DO_LEITOR)))
@@ -1342,14 +1358,17 @@ def main() -> int:
     from coletores_base import desde_de
     desde = desde_de(sys.argv, INICIO_DO_CICLO)
     ate = arg("--ate", hoje_editorial().isoformat())
+    passadas = None
     if "--recuperacao" in sys.argv:
         # Toda UF com rota: a busca primeiro (minutos), as edições inteiras depois (o grosso do tempo), e entre
         # estas a de leitura mais velha primeiro. 23/11/2026: na ordem fixa por população o prazo cortava em PI,
         # e MS, RO e RR ficaram sem edição lida desde 11–12/11 enquanto AL relia 167 edições.
         from coletores_base import ler
         fontes = (ler("fontes_doe.json", {}) or {}).get("ufs") or {}
-        alvos = sorted((uf for uf in UFS if rota_da_uf(uf, fontes)["tipo"]),
-                       key=lambda uf: (rota_da_uf(uf, fontes)["tipo"] != "busca", ultima_edicao_lida(ler(f"{PASTA}/{uf}.json", {}))))
+        tipos = {uf: rota_da_uf(uf, fontes)["tipo"] for uf in UFS}
+        alvos = sorted((uf for uf in UFS if tipos[uf]),
+                       key=lambda uf: (tipos[uf] != "busca", ultima_edicao_lida(ler(f"{PASTA}/{uf}.json", {}))))
+        passadas = passadas_da_recuperacao(alvos, tipos, desde, ate)
     elif "--emergencias" in sys.argv:
         # Toda noite, só os estados com emergência estadual perto do vencimento (a prorrogação sai aí).
         from coletores_base import ler
@@ -1363,8 +1382,8 @@ def main() -> int:
         alvos = [uf.upper()]
 
     print(f"canal 2 · {len(alvos)} UF(s) de {desde} a {ate}")
-    for uf in alvos:
-        coletar_uf(uf, desde, ate)
+    for uf, inicio in passadas or [(uf, desde) for uf in alvos]:
+        coletar_uf(uf, inicio, ate)
     return 0
 
 

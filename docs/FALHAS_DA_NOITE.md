@@ -2,7 +2,7 @@
 
 Gerado por `scripts/catalogo_de_falhas.py --gerar-doc` a partir de `config/falhas_da_noite.json`. Não editar à mão.
 
-Atualizado em 2026-11-27. 104 falhas; 96 com caso de teste que as reproduz; 8 sem, com o que falta dito.
+Atualizado em 2026-11-29. 106 falhas; 98 com caso de teste que as reproduz; 8 sem, com o que falta dito.
 
 Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 
@@ -941,3 +941,21 @@ Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 - **Prova:** run 45992794523 (Publicar dados, head 6afebaa9): `Successfully rebased`, `88ca0839..e7655e17 HEAD -> main`, sem regeneração; 88ca0839 é o #2161
 - **Correção:** publicar_dados.yml: regenerar e emendar o commit sempre que a base do rebase mudou, limpo ou unido; a união só fica com a versão de cima do derivado.
 - **Caso de teste:** `scripts/ensaio_da_noite.py::ensaio_publicador_segue_o_rebase`
+
+## F105 · Semanal de sinais e links perde o commit: painel dos coletores de saúde sem resolução declarada
+
+- **Noite:** 2026-11-28→2026-11-29
+- **Sintoma:** Run 46209863114 (semanal_sinais_e_links, dispatch 01:09 UTC): 'RECUSADO data/saude_desfechos/coletores_painel.json: caminho sem resolução conhecida'; a rodada não comitou e o trabalho foi para o artefato.
+- **Causa:** `coletores_painel.json` é append-only por declaração do produtor (`coletores_base.registrar_tentativa_coletor`, uma linha por tentativa) e tem vários escritores (`coletar_sg_esus`, `coletar_srag_sivep`, `coletar_transferegov`, `coletar_cadastro_prioritarios`), mas não constava de `LOGS_QUE_SO_CRESCEM` em `scripts/unir_conflito_de_rodada.py`.
+- **Prova:** log do run 46209863114, passo 'Commit com rebase-e-push': CONFLICT em 9 caminhos, um só RECUSADO (coletores_painel.json)
+- **Correção:** #2205 (+6 linhas): entrada em `LOGS_QUE_SO_CRESCEM` com a chave `tentativas`, unida por multiconjunto pela base comum.
+- **Caso de teste:** `scripts/unir_conflito_de_rodada.py --autoteste: painel dos coletores: tentativas dos dois lados somam pela base`
+
+## F106 · Atraso de uma UF come o prazo do canal 2 e o recente das outras não é lido
+
+- **Noite:** 2026-11-26→2026-11-27
+- **Sintoma:** Diário do DF sem edição lida desde 18/11 (Issue "Leitura parada", 29/11); AL, CE, PB, PE, RJ, RN, RS e SC sem tentativa desde 22/11.
+- **Causa:** A recuperação lia o atraso inteiro de cada UF (até 400 datas desde 29/06) antes de passar à seguinte; MS releu 103 edições e RO 46, e o prazo de 80 min acabou antes do DF.
+- **Prova:** run 45921002386 (DOE incremental, 27/11): `MS: 103 edição(ões) lida(s)`, `RO: interrompido pelo prazo do elo`; DF ausente da saída
+- **Correção:** coletar_edicoes_doe.passadas_da_recuperacao: primeira passada com os últimos 14 dias de toda UF, segunda com o atraso.
+- **Caso de teste:** `coletar_edicoes_doe.py --autoteste (caso "recuperação: o recente de toda UF antes do atraso de qualquer uma")`

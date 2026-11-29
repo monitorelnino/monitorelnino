@@ -1970,6 +1970,9 @@ def casos_18() -> list:
          and _v(plano_2015 + " Plano revisado em 2024.", "Taió", "SC", URL_PDF_DE_PLANO,
                 propostas=("J8",))["categoria"] == "plano_antigo"
          and _v(plano_2015, "Taió", "SC", URL_PDF_DE_PLANO)["categoria"] == "plano_antigo"),
+        ("J17 (proposta) é o J8 remedido: plano de 2017 e de 2020 sem prova de vigência é recorrente (Ajuricaba, Tijucas)",
+         all(_v(plano_2015.replace("2015", ano), "Taió", "SC", URL_PDF_DE_PLANO, propostas=("J8",))["categoria"]
+             == "plano_recorrente" for ano in ("2017", "2020"))),
         ("J9 (proposta) ato da Secretaria de Educação é plano setorial (Toledo/PR)",
          _v(toledo, "Toledo", "PR", "https://www.toledo.pr.gov.br/in-17-2026.pdf", propostas=("J9",))["motivo"]
          == "plano_setorial"),
