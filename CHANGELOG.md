@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-29 · #2204 · Buscador 2: rótulo correto para gov.br raiz
+
+O `www.gov.br` (raiz, sem caminho federal da lista) passa a cair como "domínio público fora da lista fechada", e não como "domínio não oficial". A decisão de descarte não muda; o motivo registrado, que o efeito do Buscador 2 reporta, passa a ser o certo (334 descartes). Autoteste do buscador: 30 casos.
+
 ## 2026-11-28 · #2199 · Redução: história do `verificar_consistencia.py` ao HISTORICO
 
 Comentários datados do portão de consistência viram uma linha de regra; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. Nenhuma mudança de comportamento (AST idêntica). Código +28/−93 (−65 líquidas).
