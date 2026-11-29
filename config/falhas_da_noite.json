@@ -1415,6 +1415,18 @@
    ],
    "correcao": "publicar_dados.yml: regenerar e emendar o commit sempre que a base do rebase mudou, limpo ou unido; a união só fica com a versão de cima do derivado.",
    "caso_de_teste": "scripts/ensaio_da_noite.py::ensaio_publicador_segue_o_rebase"
+  },
+  {
+   "id": "F105",
+   "noite": "2026-11-26→2026-11-27",
+   "titulo": "Atraso de uma UF come o prazo do canal 2 e o recente das outras não é lido",
+   "sintoma": "Diário do DF sem edição lida desde 18/11 (Issue \"Leitura parada\", 29/11); AL, CE, PB, PE, RJ, RN, RS e SC sem tentativa desde 22/11.",
+   "causa": "A recuperação lia o atraso inteiro de cada UF (até 400 datas desde 29/06) antes de passar à seguinte; MS releu 103 edições e RO 46, e o prazo de 80 min acabou antes do DF.",
+   "prova": [
+    "run 45921002386 (DOE incremental, 27/11): `MS: 103 edição(ões) lida(s)`, `RO: interrompido pelo prazo do elo`; DF ausente da saída"
+   ],
+   "correcao": "coletar_edicoes_doe.passadas_da_recuperacao: primeira passada com os últimos 14 dias de toda UF, segunda com o atraso.",
+   "caso_de_teste": "coletar_edicoes_doe.py --autoteste (caso \"recuperação: o recente de toda UF antes do atraso de qualquer uma\")"
   }
  ]
 }
