@@ -72,6 +72,7 @@ LOGS_QUE_SO_CRESCEM = {
     "data/pistas_rejeitadas.json": "rejeitadas",   # a mesma pista recusada de novo é outra linha
     "data/ponte_pedidos.json": "pedidos",
     "data/promocoes_automaticas.json": "decisoes",
+    "data/saude_desfechos/coletores_painel.json": "tentativas",   # registrar_tentativa_coletor
 }
 
 
@@ -928,6 +929,11 @@ def autoteste() -> int:
            len(_mesclar_pista({"busca_dirigida": _b}, {"busca_dirigida": _b + [{"em": "2026-11-16", "a": 1}]},
                               {"busca_dirigida": _b + [{"em": "2026-11-16", "a": 2}]})["busca_dirigida"]) == 3)
     checar("promocoes_automaticas.json é log que só cresce", LOGS_QUE_SO_CRESCEM.get("data/promocoes_automaticas.json") == "decisoes")
+    _g, _t = {"_governanca": "g"}, lambda *c: [{"coletor": x, "em": "2026-11-29"} for x in c]
+    checar("painel dos coletores: tentativas dos dois lados somam pela base",
+           unir_log("data/saude_desfechos/coletores_painel.json", LOGS_QUE_SO_CRESCEM["data/saude_desfechos/coletores_painel.json"],
+                    json.dumps({**_g, "tentativas": _t("a")}), json.dumps({**_g, "tentativas": _t("a", "b")}),
+                    json.dumps({**_g, "tentativas": _t("a", "c")}))[3] == 3)
 
     # 1. o caso que acontece toda rodada: os dois lados acrescentaram
     with tempfile.TemporaryDirectory() as t:

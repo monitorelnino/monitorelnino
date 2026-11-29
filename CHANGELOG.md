@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-29 · #2205 · União: painel dos coletores de saúde é log que só cresce
+
+A semanal de sinais e links de 29/11 não comitou: a união recusou `data/saude_desfechos/coletores_painel.json`, arquivo de vários coletores sem resolução declarada. Entra em `LOGS_QUE_SO_CRESCEM` (chave `tentativas`), unido pela base comum, com autoteste.
+
 ## 2026-11-28 · #2203 · Reconhecimentos federais lidos no S2iD (Diário Oficial fora do ar)
 
 O DOU responde 404 desde 16/11. O relatório oficial do S2iD (Reconhecimentos Vigentes, 28/11) passa a ser fonte de reconhecimento, canal `S2iD`, com evidência preservada: 344 reconhecimentos com ocorrência desde 29/06 que faltavam (343 emergências, 1 calamidade: Tupanciretã/RS). Municípios sob decreto ou reconhecimento: 1.539; com nível: 1.362.
