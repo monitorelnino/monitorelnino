@@ -12,6 +12,9 @@ não pontuados permanecem na versão corrente.
 ## 2026-11-29 · #2206 · Canal 2: o recente de toda UF antes do atraso
 
 A recuperação dos diários estaduais lia o atraso inteiro de cada UF antes de passar à seguinte: em 27/11, MS releu 103 edições e RO 46, o prazo acabou e o DF ficou sem edição lida desde 18/11. Agora a primeira passada lê os últimos 14 dias de toda UF e a segunda, o atraso. Falha F106.
+## 2026-11-29 · #2208 · Juiz 1.8: cada regra J1–J20 com caso de teste
+
+O autoteste do juiz (codebook 1.8, modo da rodada paralela J18) passa a ter ao menos um caso para cada regra das tabelas do handover de 26/10. A J17 (plano de 2017 ou 2020 sem prova de vigência) ganhou caso próprio. Nenhuma decisão, índice ou página muda: o 1.7 segue em produção.
 
 ## 2026-11-29 · #2207 · Catálogo de falhas: F105
 
