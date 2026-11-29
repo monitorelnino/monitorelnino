@@ -216,7 +216,7 @@ def classe_de_entrada(url: str, ibge: str = "", uf: str = "", nome: str = "") ->
         if nome and slug(dono["nome"]) == slug(nome):
             return "municipio", ""
         return "", f"domínio de outro ente ({dono['nome']}/{dono['uf']}: {host})"
-    if host.endswith((".gov.br", ".leg.br")):
+    if host.endswith((".gov.br", ".leg.br")) or host in ("gov.br", "leg.br"):
         return "", f"domínio público fora da lista fechada ({host})"
     return "", f"domínio não oficial ({host})"
 
@@ -482,6 +482,9 @@ def autoteste() -> int:
        classe_de_entrada("https://pesquisa.anvisa.gov.br/x", "", "SC", "")[0] == ""
        and classe_de_entrada("https://www.gov.br/mdr/pt-br/x.pdf", "", "SC", "")[0] == "federal"
        and classe_de_entrada("https://www.in.gov.br/web/dou/-/x", "", "SC", "")[0] == "federal")
+    ok("B3: gov.br raiz sem caminho federal cai como fora da lista fechada, não como não oficial",
+       classe_de_entrada("https://www.gov.br/outro/x.pdf", "", "SC", "")[1]
+       == "domínio público fora da lista fechada (gov.br)")
     ok("B3: domínio do município, da UF e diário oficial entram",
        classe_de_entrada("https://taio.sc.gov.br/plano.pdf", "4217808", "SC", "Taió")[0] == "municipio"
        and classe_de_entrada("https://www.pmtaio.sc.gov.br/a", "4217808", "SC", "Taió")[0] == "municipio"
