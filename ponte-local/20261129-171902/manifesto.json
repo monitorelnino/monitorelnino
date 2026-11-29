@@ -1,0 +1,22 @@
+{
+ "ponte_local": "4",
+ "cliente": "MonitorElNinoBrasil/2.2.4 (+https://monitorelnino.com.br; ponte no Brasil, programa local v4)",
+ "gerado_em": "2026-11-29T17:19:04+00:00",
+ "itens": [
+  {
+   "url": "http://www.rubiacea.sp.gov.br/arquivos_cliente/Plano Municipal de Imunização.pdf",
+   "em": "2026-11-29T17:19:02+00:00",
+   "erro": "InvalidURL: URL can't contain control characters. '/arquivos_cliente/Plano Municipal de Imunização.pdf' (found at least ' ')"
+  },
+  {
+   "url": "https://juquitiba.sp.gov.br/wp-content/uploads/2021/05/PLANO-DE-AÇÃO-DURANTE-A-PANDEMIA-COVID-2021.pdf",
+   "em": "2026-11-29T17:19:02+00:00",
+   "erro": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 42-43: ordinal not in range(128)"
+  },
+  {
+   "url": "https://bombeiros.rn.gov.br/",
+   "em": "2026-11-29T17:19:04+00:00",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  }
+ ]
+}
