@@ -1,6 +1,6 @@
 {
  "_governanca": "Cobertura declarada por UF e por canal (§166, 23/09/2026). DERIVADO de data/log_buscas.json — não editar à mão; rode gerar_cobertura_declarada.py. Serve para que 'não localizamos até o corte' passe a ter escopo explícito: o leitor vê em que canais se procurou e quando. Canal com verificado=false NUNCA pode ser apresentado como ausência de plano. O canal 'lai' guarda só data e status, jamais texto ou registro de pedido (regra editorial). A ficha do estado (index) lê os canais verificados; a frase vive no catálogo (A3-18, 13/10/2026).",
- "gerado_em": "2026-11-28",
+ "gerado_em": "2026-11-29",
  "fonte": "data/log_buscas.json (log v2)",
  "nota_publica": null,
  "canais": [
@@ -17,10 +17,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 390,
-     "verificacoes": 268,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 401,
+     "verificacoes": 279,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -28,10 +28,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 334,
-     "verificacoes": 86,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 345,
+     "verificacoes": 89,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -77,10 +77,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 724,
-     "verificacoes": 651,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 726,
+     "verificacoes": 653,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -97,10 +97,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1950,
-     "verificacoes": 1770,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 1951,
+     "verificacoes": 1771,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -108,10 +108,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 577,
-     "verificacoes": 422,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 581,
+     "verificacoes": 425,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -159,8 +159,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-28",
      "ultima_tentativa": "2026-11-28",
-     "execucoes": 1520,
-     "verificacoes": 1384,
+     "execucoes": 1522,
+     "verificacoes": 1386,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -179,10 +179,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 361,
-     "verificacoes": 194,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 367,
+     "verificacoes": 195,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -190,10 +190,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 236,
-     "verificacoes": 135,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 239,
+     "verificacoes": 137,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -239,10 +239,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
+     "ultima_verificacao": "2026-11-28",
      "ultima_tentativa": "2026-11-28",
-     "execucoes": 396,
-     "verificacoes": 266,
+     "execucoes": 398,
+     "verificacoes": 268,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -259,10 +259,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 2765,
-     "verificacoes": 2496,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 2828,
+     "verificacoes": 2558,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -270,10 +270,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 480,
-     "verificacoes": 259,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 489,
+     "verificacoes": 261,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -320,10 +320,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 1307,
-     "verificacoes": 1093,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1315,
+     "verificacoes": 1101,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -341,10 +341,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 2574,
-     "verificacoes": 2422,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 2575,
+     "verificacoes": 2423,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -353,8 +353,8 @@
     "sitio_do_orgao": {
      "verificado": true,
      "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 1859,
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1875,
      "verificacoes": 1297,
      "canais_do_log": [
       "orgao_estadual",
@@ -401,10 +401,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 7815,
-     "verificacoes": 7341,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 7825,
+     "verificacoes": 7345,
      "canais_do_log": [
       "busca ativa de domínio",
       "fontes abertas",
@@ -421,10 +421,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 998,
-     "verificacoes": 850,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 999,
+     "verificacoes": 851,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -432,10 +432,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 821,
-     "verificacoes": 717,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 824,
+     "verificacoes": 719,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -481,10 +481,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 4437,
-     "verificacoes": 4114,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 4439,
+     "verificacoes": 4116,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -503,10 +503,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 114,
-     "verificacoes": 94,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 115,
+     "verificacoes": 95,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -514,10 +514,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 157,
-     "verificacoes": 58,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 159,
+     "verificacoes": 59,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -563,10 +563,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 270,
-     "verificacoes": 183,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 272,
+     "verificacoes": 185,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -583,10 +583,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1292,
-     "verificacoes": 990,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1371,
+     "verificacoes": 1068,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -594,10 +594,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 2046,
-     "verificacoes": 269,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 2052,
+     "verificacoes": 271,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -624,10 +624,10 @@
     },
     "busca_web": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 700,
-     "verificacoes": 204,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 720,
+     "verificacoes": 220,
      "canais_do_log": [
       "busca_web",
       "motor_de_busca"
@@ -643,10 +643,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 2386,
-     "verificacoes": 1927,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 2460,
+     "verificacoes": 1999,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -663,10 +663,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1143,
-     "verificacoes": 1107,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 1144,
+     "verificacoes": 1108,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -674,10 +674,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 971,
-     "verificacoes": 858,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 974,
+     "verificacoes": 860,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -723,10 +723,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 1758,
-     "verificacoes": 1574,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1799,
+     "verificacoes": 1615,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -745,10 +745,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1641,
-     "verificacoes": 1105,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 1642,
+     "verificacoes": 1106,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -757,8 +757,8 @@
     "sitio_do_orgao": {
      "verificado": true,
      "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 1098,
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1112,
      "verificacoes": 720,
      "canais_do_log": [
       "orgao_estadual",
@@ -805,10 +805,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-26",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 2594,
-     "verificacoes": 2212,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 2596,
+     "verificacoes": 2214,
      "canais_do_log": [
       "busca ativa de domínio",
       "fontes abertas",
@@ -825,10 +825,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 724,
-     "verificacoes": 670,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 725,
+     "verificacoes": 671,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -836,10 +836,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 694,
-     "verificacoes": 524,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 698,
+     "verificacoes": 526,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -885,10 +885,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 1463,
-     "verificacoes": 1234,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1545,
+     "verificacoes": 1316,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -907,10 +907,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 568,
-     "verificacoes": 513,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 569,
+     "verificacoes": 514,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -919,8 +919,8 @@
     "sitio_do_orgao": {
      "verificado": true,
      "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 467,
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 469,
      "verificacoes": 261,
      "canais_do_log": [
       "orgao_estadual",
@@ -967,10 +967,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 1367,
-     "verificacoes": 1180,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1372,
+     "verificacoes": 1185,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -988,10 +988,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 3966,
-     "verificacoes": 3816,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 3967,
+     "verificacoes": 3817,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -999,10 +999,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 3965,
-     "verificacoes": 2139,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 3988,
+     "verificacoes": 2143,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -1049,10 +1049,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 4970,
-     "verificacoes": 3045,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 4993,
+     "verificacoes": 3058,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1070,10 +1070,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1585,
-     "verificacoes": 1101,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 1586,
+     "verificacoes": 1102,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1082,8 +1082,8 @@
     "sitio_do_orgao": {
      "verificado": true,
      "ultima_verificacao": "2026-11-24",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 734,
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 739,
      "verificacoes": 516,
      "canais_do_log": [
       "orgao_estadual",
@@ -1130,10 +1130,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 1710,
-     "verificacoes": 1322,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1730,
+     "verificacoes": 1342,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1152,10 +1152,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1253,
-     "verificacoes": 1031,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 1254,
+     "verificacoes": 1032,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1163,10 +1163,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 951,
-     "verificacoes": 723,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 955,
+     "verificacoes": 725,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -1212,10 +1212,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-26",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1249,
-     "verificacoes": 1043,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1250,
+     "verificacoes": 1044,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1233,10 +1233,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 2434,
-     "verificacoes": 2077,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 2435,
+     "verificacoes": 2078,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1244,10 +1244,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 1860,
-     "verificacoes": 915,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1890,
+     "verificacoes": 917,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -1293,10 +1293,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 3156,
-     "verificacoes": 2497,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 3165,
+     "verificacoes": 2504,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1315,10 +1315,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1589,
-     "verificacoes": 941,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 1590,
+     "verificacoes": 942,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1327,8 +1327,8 @@
     "sitio_do_orgao": {
      "verificado": true,
      "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 883,
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 885,
      "verificacoes": 648,
      "canais_do_log": [
       "orgao_estadual",
@@ -1375,10 +1375,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 2118,
-     "verificacoes": 1693,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 2133,
+     "verificacoes": 1708,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1396,10 +1396,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1061,
-     "verificacoes": 1044,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 1062,
+     "verificacoes": 1045,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1408,8 +1408,8 @@
     "sitio_do_orgao": {
      "verificado": true,
      "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 967,
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 973,
      "verificacoes": 638,
      "canais_do_log": [
       "orgao_estadual",
@@ -1476,10 +1476,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1233,
-     "verificacoes": 831,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 1234,
+     "verificacoes": 832,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1487,10 +1487,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 724,
-     "verificacoes": 391,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 732,
+     "verificacoes": 394,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -1536,10 +1536,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 3600,
-     "verificacoes": 3244,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 3684,
+     "verificacoes": 3328,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1558,10 +1558,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1123,
-     "verificacoes": 984,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 1124,
+     "verificacoes": 985,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1570,8 +1570,8 @@
     "sitio_do_orgao": {
      "verificado": true,
      "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 737,
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 739,
      "verificacoes": 495,
      "canais_do_log": [
       "orgao_estadual",
@@ -1639,10 +1639,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 2797,
-     "verificacoes": 2540,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 2798,
+     "verificacoes": 2541,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1650,10 +1650,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 2451,
-     "verificacoes": 1195,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 2472,
+     "verificacoes": 1198,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -1699,10 +1699,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 7556,
-     "verificacoes": 6484,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 7586,
+     "verificacoes": 6512,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1720,10 +1720,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 419,
-     "verificacoes": 371,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 420,
+     "verificacoes": 372,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1732,8 +1732,8 @@
     "sitio_do_orgao": {
      "verificado": true,
      "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 405,
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 414,
      "verificacoes": 92,
      "canais_do_log": [
       "orgao_estadual",
@@ -1780,10 +1780,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 568,
-     "verificacoes": 287,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 571,
+     "verificacoes": 290,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1801,10 +1801,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 347,
-     "verificacoes": 162,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 353,
+     "verificacoes": 163,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1813,8 +1813,8 @@
     "sitio_do_orgao": {
      "verificado": true,
      "ultima_verificacao": "2026-11-26",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 207,
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 210,
      "verificacoes": 48,
      "canais_do_log": [
       "orgao_estadual",
@@ -1861,10 +1861,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
+     "ultima_verificacao": "2026-11-28",
      "ultima_tentativa": "2026-11-28",
-     "execucoes": 169,
-     "verificacoes": 57,
+     "execucoes": 171,
+     "verificacoes": 59,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1882,10 +1882,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 2367,
-     "verificacoes": 1655,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 2368,
+     "verificacoes": 1656,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1893,10 +1893,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 2385,
-     "verificacoes": 246,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 2436,
+     "verificacoes": 248,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -1942,10 +1942,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 7268,
-     "verificacoes": 5777,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 7365,
+     "verificacoes": 5837,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -1962,10 +1962,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 4341,
-     "verificacoes": 3956,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 4342,
+     "verificacoes": 3957,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1973,10 +1973,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 2805,
-     "verificacoes": 1784,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 2821,
+     "verificacoes": 1787,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -2022,10 +2022,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 4908,
-     "verificacoes": 3597,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 4956,
+     "verificacoes": 3640,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -2043,10 +2043,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 808,
-     "verificacoes": 709,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 809,
+     "verificacoes": 710,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -2054,10 +2054,10 @@
     },
     "sitio_do_orgao": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 412,
-     "verificacoes": 272,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 415,
+     "verificacoes": 274,
      "canais_do_log": [
       "orgao_estadual",
       "repositorio_estadual",
@@ -2103,10 +2103,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-28",
-     "ultima_tentativa": "2026-11-28",
-     "execucoes": 569,
-     "verificacoes": 463,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 575,
+     "verificacoes": 469,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -2123,10 +2123,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1089,
-     "verificacoes": 660,
+     "ultima_verificacao": "2026-11-28",
+     "ultima_tentativa": "2026-11-28",
+     "execucoes": 1090,
+     "verificacoes": 661,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -2135,8 +2135,8 @@
     "sitio_do_orgao": {
      "verificado": true,
      "ultima_verificacao": "2026-11-24",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 627,
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 629,
      "verificacoes": 424,
      "canais_do_log": [
       "orgao_estadual",
@@ -2183,10 +2183,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-27",
-     "ultima_tentativa": "2026-11-27",
-     "execucoes": 1045,
-     "verificacoes": 938,
+     "ultima_verificacao": "2026-11-29",
+     "ultima_tentativa": "2026-11-29",
+     "execucoes": 1049,
+     "verificacoes": 942,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
