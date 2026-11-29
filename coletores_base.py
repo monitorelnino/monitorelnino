@@ -104,7 +104,7 @@ EXECUTOR = "robo" if os.environ.get("GITHUB_ACTIONS") else "claude"
 # município; no segundo é um diário de associação, onde a atribuição do município é heurística de
 # proximidade no PDF. Mesma origem legal, força probatória diferente — e quem lê o dado precisa
 # saber qual dos dois é.
-CANAIS_ATO = ("DOM", "DOM-consorciado", "DOU", "repositorio_estadual", "orgao_estadual",
+CANAIS_ATO = ("DOM", "DOM-consorciado", "DOU", "S2iD", "repositorio_estadual", "orgao_estadual",
               "site_municipal", "imprensa", "\u2014")
 
 

@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-28 · #2203 · Reconhecimentos federais lidos no S2iD (Diário Oficial fora do ar)
+
+O DOU responde 404 desde 16/11. O relatório oficial do S2iD (Reconhecimentos Vigentes, 28/11) passa a ser fonte de reconhecimento, canal `S2iD`, com evidência preservada: 344 reconhecimentos com ocorrência desde 29/06 que faltavam (343 emergências, 1 calamidade: Tupanciretã/RS). Municípios sob decreto ou reconhecimento: 1.539; com nível: 1.362.
 ## 2026-11-29 · #2204 · Buscador 2: rótulo correto para gov.br raiz
 
 O `www.gov.br` (raiz, sem caminho federal da lista) passa a cair como "domínio público fora da lista fechada", e não como "domínio não oficial". A decisão de descarte não muda; o motivo registrado, que o efeito do Buscador 2 reporta, passa a ser o certo (334 descartes). Autoteste do buscador: 30 casos.
