@@ -1,6 +1,6 @@
 {
  "_governanca": "Catálogo interno das falhas da corrente noturna de 04/10 a 10/10/2026, montado das notas do robo-registro e dos comentários datados do código; toda falha nova vira linha nova, com causa, prova e o caso de teste que a reproduz.",
- "atualizado_em": "2026-11-27",
+ "atualizado_em": "2026-11-29",
  "falhas": [
   {
    "id": "F01",
@@ -1415,6 +1415,18 @@
    ],
    "correcao": "publicar_dados.yml: regenerar e emendar o commit sempre que a base do rebase mudou, limpo ou unido; a união só fica com a versão de cima do derivado.",
    "caso_de_teste": "scripts/ensaio_da_noite.py::ensaio_publicador_segue_o_rebase"
+  },
+  {
+   "id": "F105",
+   "noite": "2026-11-28→2026-11-29",
+   "titulo": "Semanal de sinais e links perde o commit: painel dos coletores de saúde sem resolução declarada",
+   "sintoma": "Run 46209863114 (semanal_sinais_e_links, dispatch 01:09 UTC): 'RECUSADO data/saude_desfechos/coletores_painel.json: caminho sem resolução conhecida'; a rodada não comitou e o trabalho foi para o artefato.",
+   "causa": "`coletores_painel.json` é append-only por declaração do produtor (`coletores_base.registrar_tentativa_coletor`, uma linha por tentativa) e tem vários escritores (`coletar_sg_esus`, `coletar_srag_sivep`, `coletar_transferegov`, `coletar_cadastro_prioritarios`), mas não constava de `LOGS_QUE_SO_CRESCEM` em `scripts/unir_conflito_de_rodada.py`.",
+   "prova": [
+    "log do run 46209863114, passo 'Commit com rebase-e-push': CONFLICT em 9 caminhos, um só RECUSADO (coletores_painel.json)"
+   ],
+   "correcao": "#2205 (+6 linhas): entrada em `LOGS_QUE_SO_CRESCEM` com a chave `tentativas`, unida por multiconjunto pela base comum.",
+   "caso_de_teste": "scripts/unir_conflito_de_rodada.py --autoteste: painel dos coletores: tentativas dos dois lados somam pela base"
   }
  ]
 }
