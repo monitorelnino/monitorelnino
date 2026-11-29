@@ -11,7 +11,15 @@ não pontuados permanecem na versão corrente.
 
 ## 2026-11-29 · #2206 · Canal 2: o recente de toda UF antes do atraso
 
-A recuperação dos diários estaduais lia o atraso inteiro de cada UF antes de passar à seguinte: em 27/11, MS releu 103 edições e RO 46, o prazo acabou e o DF ficou sem edição lida desde 18/11. Agora a primeira passada lê os últimos 14 dias de toda UF e a segunda, o atraso. Falha F105.
+A recuperação dos diários estaduais lia o atraso inteiro de cada UF antes de passar à seguinte: em 27/11, MS releu 103 edições e RO 46, o prazo acabou e o DF ficou sem edição lida desde 18/11. Agora a primeira passada lê os últimos 14 dias de toda UF e a segunda, o atraso. Falha F106.
+
+## 2026-11-29 · #2207 · Catálogo de falhas: F105
+
+Registro da falha da semanal de sinais e links de 29/11 (painel dos coletores de saúde sem resolução declarada na união), corrigida no #2205, com o caso de teste do autoteste da união.
+
+## 2026-11-29 · #2205 · União: painel dos coletores de saúde é log que só cresce
+
+A semanal de sinais e links de 29/11 não comitou: a união recusou `data/saude_desfechos/coletores_painel.json`, arquivo de vários coletores sem resolução declarada. Entra em `LOGS_QUE_SO_CRESCEM` (chave `tentativas`), unido pela base comum, com autoteste.
 
 ## 2026-11-28 · #2203 · Reconhecimentos federais lidos no S2iD (Diário Oficial fora do ar)
 
