@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8"/> 
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+	
+	<meta property='og:title' content='PREFEITURA DE LÁBREA DEFINE PLANO DE AÇÃO INTEGRADO PARA ENFRENTAR AS QUEIMADAS NO MUNICÍPIO'>
+<meta property='og:description' content='A Secretaria Municipal de Meio Ambiente realizou, nesta ter&ccedil;a-feira (04), uma reuni&atilde;o para definir um plano de a&ccedil;&atilde;o voltado ao enfrentamento das queimadas em L&aacute;brea.' />
+<meta property='og:image' content='file.php?file=../noticias/176/17859440790.png'>
+<meta property='og:url' content='noticias_ver.php?id_noticia=176'>    
+
+    <link rel="shortcut icon" href="assets/imagens/favicon.ico">   
+
+    <!-- css -->
+    <link href="assets/css/kryztyles.css" rel="stylesheet">
+    <link href="assets/css/tema.css" rel="stylesheet"> 
+    <!-- /css -->
+
+    <!-- google analytics -->
+
+</head>
+<body class="pg-home" onscroll="stickyMenu()"><!-- pg-interna -->
+
+<div class="barratopo">
+        <div class="container">
+            <div class="row">
+                
+                <div class="col-xs-6">
+                    <a href="#conteudo"><img src="assets/imagens/1.png" height="16" width="16" alt="Ir para o conteúdo" />Ir para o conte&uacute;do</a>
+                    <a href="#nav"><img src="assets/imagens/2.png" height="16" width="16" alt="Ir para o menu" />Ir para o menu </a>
+                    <a href="#busca"><img src="assets/imagens/3.png" height="16" width="16" alt="Ir para a busca" />Ir para a busca</a>
+                    <a href="#rodape"><img src="assets/imagens/4.png" height="16" width="16" alt="Ir para o rodapé" />Ir para o rodap&eacute;</a>
+                </div><!-- /.col-xs-6 -->
+
+                <div class="col-xs-6 text-right">
+
+                    <a href="#" data-toggle="modal" data-target="#modalAcessibilidade">Acessibilidade</a>
+                    |  
+                    <a href="javascript: altoContraste();">Alto Contraste</a>
+                    |  
+                    <a href="#mapa-do-site">Mapa do Site</a>
+                    |  
+                    <a href="#" data-toggle="modal" data-target="#modalLibras">Libras</a>
+                    |
+                    <span class="xtz1">Tamanho da </span>Fonte: 
+                    <a href="javascript: diminuirFont()">A-</a>  
+                    |
+                    <a href="javascript: aumentarFont()">A+</a>
+                    
+                </div><!-- /.col-xs-6 -->
+
+            </div><!-- /.row -->
+        </div><!-- /.container -->
+        </div><!-- /.barratopo -->
+
+    <!-- Modal -->
+    <div class="modal fade" id="modalAcessibilidade" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+            <h4 class="modal-title" id="myModalLabel">Acessibilidade</h4>
+          </div>
+          <div class="modal-body">
+
+            <div class="editor">
+                 
+                <p>ALT + 1: IR para o Conte&uacute;do</p>
+                <p>ALT + 2: IR para o Menu</p>
+                <p>ALT + 3: IR para a Busca</p>
+                <p>ALT + 4: IR para o Rodap&eacute;</p>
+                <p>ALT + 5: Alto Contraste</p>
+                <p>ALT + 6: Aumentar a Fonte</p>
+                <p>ALT + 7: Diminuir a Fonte</p>
+                
+            
+            </div>
+            <!-- /.editor -->
+            <div class="clearfix"></div>
+
+          </div>                              
+        </div>
+      </div>
+    </div>
+    <!-- Modal -->
+    <div class="modal fade" id="modalLibras" tabindex="-1" role="dialog" aria-labelledby="myModalLibras" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+            <h4 class="modal-title" id="myModalLabel">Acessibilidade</h4>
+          </div>
+          <div class="modal-body">
+
+            <div class="editor">
+                 
+                 <p>Para acessar o conteúdo do site em libras baixe o <a href="https://www.vlibras.gov.br/" target="_blank">VLIBRAS</a>!</p>
+            
+            </div>
+            <!-- /.editor -->
+            <div class="clearfix"></div>
+
+          </div>                              
+        </div>
+      </div>
+    </div>
+
+
+    <style>.header{ background-image: url('assets/imagens/fundo-cidade.jpg'); }</style>
+    <style>.header{height: 198px;} </style>
+    <header class="header" id="header">
+
+             
+
+        <div class="header1">
+            <div class="container">
+                <div class="row">
+                    
+                    <div class="col-xs-12 col-sm-4 col-md-6">
+                        <a href="index.php" class="logo">
+                            <img src="assets/imagens/logo-municipio.png" height="107"   alt="Logo do Município" />
+                        </a>
+                    </div><!-- /.col-xs-3 -->
+
+                    <div class="col-xs-12 col-sm-8 col-md-6 header-right">
+                       
+                      
+<style>
+.climatempo {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: inherit;
+}
+
+.climatempo * {
+    color: inherit;
+}
+
+.temperatura {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    align-items: center;
+}
+
+.minmax {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    line-height: 1.3;
+}
+
+.tempo-resumo {
+    font-size: 12px;
+    font-weight: normal;
+    margin-bottom: 2px;
+}
+
+.tempo-linha {
+    font-size: 13px;
+}
+
+.tempo-linha b {
+    font-size: 15px;
+}
+
+.tempo-extra {
+    font-size: 11px;
+    opacity: 0.9;
+    margin-top: 2px;
+}
+
+.tempo-fallback {
+    font-size: 10px;
+    opacity: 0.8;
+    margin-top: 2px;
+}
+
+.tempo-icone {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+#erroTempo {
+    color: red !important;
+    font-size: 13px;
+}
+</style>
+
+<div class="climatempo">
+
+    
+        <!-- PRIMEIRO CARREGAMENTO: busca via navegador e grava tempo_cache.json no servidor -->
+        <div class="temperatura" id="tempoJsBox" style="display:none;">
+
+            <div class="minmax">
+
+                <div class="tempo-resumo" id="tempoJsResumo"></div>
+
+                <div class="tempo-linha">
+                    Máx. <b><span id="tempoJsMax"></span>°</b>
+                </div>
+
+                <div class="tempo-linha">
+                    Mín. <b><span id="tempoJsMin"></span>°</b>
+                </div>
+
+                <div class="tempo-extra">
+                    Chuva: <span id="tempoJsChuva"></span>mm
+                </div>
+
+                <div class="tempo-extra">
+                    Vento: <span id="tempoJsVento"></span> km/h
+                </div>
+
+                <div class="tempo-fallback" id="tempoJsCidade"></div>
+
+            </div>
+
+            <img src=""
+                 width="55"
+                 height="55"
+                 class="tempo-icone"
+                 id="tempoJsIcone"
+                 alt="Previsão do tempo">
+
+        </div>
+
+        <div id="erroTempo">Carregando previsão...</div>
+
+        <script>
+        (function () {
+            var baseUrl = "https://labrea.am.gov.br";
+            var salvarUrl = "https://labrea.am.gov.br/tempo.php?salvar_cache=1";
+
+            /*
+               Cache local também ajuda no mesmo navegador,
+               caso o servidor não consiga gravar o JSON.
+            */
+            var cacheKey = "tempo_labrea_am_cache_v1";
+            var cacheHoras = 3;
+            var agora = new Date().getTime();
+
+            var cidades = [
+                {
+                    cidade: "Lábrea",
+                    uf: "AM",
+                    lat: -7.2594,
+                    lon: -64.7980,
+                    fallback: false
+                },
+                {
+                    cidade: "Manaus",
+                    uf: "AM",
+                    lat: -3.1190,
+                    lon: -60.0217,
+                    fallback: true
+                }
+            ];
+
+            function mapaClima(code) {
+                var mapa = {
+                    0:  ["Céu limpo", "sun.svg"],
+                    1:  ["Pouco nublado", "cloud.svg"],
+                    2:  ["Parcialmente nublado", "cloudy.svg"],
+                    3:  ["Nublado", "cloudy.svg"],
+
+                    45: ["Neblina", "fog.svg"],
+                    48: ["Neblina", "fog.svg"],
+
+                    51: ["Garoa fraca", "rain.svg"],
+                    53: ["Garoa moderada", "rain.svg"],
+                    55: ["Garoa forte", "rain.svg"],
+
+                    61: ["Chuva fraca", "rain.svg"],
+                    63: ["Chuva moderada", "rain.svg"],
+                    65: ["Chuva forte", "rain.svg"],
+
+                    71: ["Neve fraca", "snow.svg"],
+                    73: ["Neve moderada", "snow.svg"],
+                    75: ["Neve forte", "snow.svg"],
+
+                    80: ["Pancadas de chuva", "rain.svg"],
+                    81: ["Pancadas de chuva", "rain.svg"],
+                    82: ["Pancadas fortes", "rain.svg"],
+
+                    95: ["Tempestade", "storm.svg"],
+                    96: ["Tempestade com granizo", "storm.svg"],
+                    99: ["Tempestade forte", "storm.svg"]
+                };
+
+                if (mapa[code]) {
+                    return mapa[code];
+                }
+
+                return ["Tempo instável", "cloudy.svg"];
+            }
+
+            function formatarNumero(valor) {
+                valor = parseFloat(valor || 0);
+                return valor.toFixed(1).replace(".", ",");
+            }
+
+            function mostrar(dados) {
+                document.getElementById("tempoJsResumo").textContent = dados.resumo;
+                document.getElementById("tempoJsMax").textContent = dados.max;
+                document.getElementById("tempoJsMin").textContent = dados.min;
+                document.getElementById("tempoJsChuva").textContent = formatarNumero(dados.chuva);
+                document.getElementById("tempoJsVento").textContent = dados.vento;
+                document.getElementById("tempoJsIcone").src = dados.icone;
+                document.getElementById("tempoJsIcone").alt = dados.resumo;
+
+                if (dados.fallback) {
+                    document.getElementById("tempoJsCidade").textContent = "Ref.: " + dados.cidade + "/" + dados.uf;
+                } else {
+                    document.getElementById("tempoJsCidade").textContent = "";
+                }
+
+                document.getElementById("erroTempo").style.display = "none";
+                document.getElementById("tempoJsBox").style.display = "flex";
+            }
+
+            function salvarCacheLocal(dados) {
+                try {
+                    var pacote = {
+                        criado_em: agora,
+                        expira_em: agora + (cacheHoras * 60 * 60 * 1000),
+                        dados: dados
+                    };
+
+                    localStorage.setItem(cacheKey, JSON.stringify(pacote));
+                } catch (e) {}
+            }
+
+            function carregarCacheLocal() {
+                try {
+                    var bruto = localStorage.getItem(cacheKey);
+
+                    if (!bruto) {
+                        return null;
+                    }
+
+                    var pacote = JSON.parse(bruto);
+
+                    if (!pacote || !pacote.expira_em || !pacote.dados) {
+                        return null;
+                    }
+
+                    if (agora > pacote.expira_em) {
+                        localStorage.removeItem(cacheKey);
+                        return null;
+                    }
+
+                    return pacote.dados;
+
+                } catch (e) {
+                    return null;
+                }
+            }
+
+            function salvarCacheServidor(dados) {
+                try {
+                    fetch(salvarUrl, {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+                        body: JSON.stringify(dados),
+                        cache: "no-store"
+                    }).catch(function () {});
+                } catch (e) {}
+            }
+
+            function fetchComTimeout(url, tempo) {
+                return new Promise(function (resolve, reject) {
+                    var terminou = false;
+
+                    var timer = setTimeout(function () {
+                        if (!terminou) {
+                            terminou = true;
+                            reject(new Error("timeout"));
+                        }
+                    }, tempo);
+
+                    fetch(url, {
+                        cache: "no-store"
+                    }).then(function (resposta) {
+                        if (terminou) {
+                            return;
+                        }
+
+                        terminou = true;
+                        clearTimeout(timer);
+
+                        if (!resposta.ok) {
+                            reject(new Error("HTTP " + resposta.status));
+                            return;
+                        }
+
+                        resolve(resposta);
+
+                    }).catch(function (erro) {
+                        if (terminou) {
+                            return;
+                        }
+
+                        terminou = true;
+                        clearTimeout(timer);
+                        reject(erro);
+                    });
+                });
+            }
+
+            function consultarCidade(item) {
+                var url = "https://api.open-meteo.com/v1/forecast"
+                    + "?latitude=" + encodeURIComponent(item.lat)
+                    + "&longitude=" + encodeURIComponent(item.lon)
+                    + "&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,weather_code,wind_speed_10m_max"
+                    + "&timezone=America%2FSao_Paulo"
+                    + "&forecast_days=1";
+
+                return fetchComTimeout(url, 6000).then(function (resposta) {
+                    return resposta.json();
+                }).then(function (json) {
+                    if (
+                        !json ||
+                        !json.daily ||
+                        !json.daily.temperature_2m_max ||
+                        !json.daily.temperature_2m_min
+                    ) {
+                        throw new Error("JSON sem dados diários");
+                    }
+
+                    var code = 0;
+
+                    if (json.daily.weather_code && json.daily.weather_code.length) {
+                        code = parseInt(json.daily.weather_code[0], 10);
+                    }
+
+                    var clima = mapaClima(code);
+
+                    return {
+                        cidade: item.cidade,
+                        uf: item.uf,
+                        lat: item.lat,
+                        lon: item.lon,
+                        fallback: item.fallback ? 1 : 0,
+                        resumo: clima[0],
+                        icone: baseUrl + "/imagens/clima/" + clima[1],
+                        max: Math.round(parseFloat(json.daily.temperature_2m_max[0] || 0)),
+                        min: Math.round(parseFloat(json.daily.temperature_2m_min[0] || 0)),
+                        chuva: json.daily.precipitation_sum ? json.daily.precipitation_sum[0] : 0,
+                        vento: json.daily.wind_speed_10m_max ? Math.round(parseFloat(json.daily.wind_speed_10m_max[0] || 0)) : 0
+                    };
+                });
+            }
+
+            function tentarIndice(i) {
+                if (!cidades[i]) {
+                    document.getElementById("erroTempo").textContent = "Previsão indisponível no momento.";
+                    return;
+                }
+
+                consultarCidade(cidades[i]).then(function (dados) {
+                    salvarCacheLocal(dados);
+                    salvarCacheServidor(dados);
+                    mostrar(dados);
+                }).catch(function () {
+                    tentarIndice(i + 1);
+                });
+            }
+
+            /*
+               1) Tenta cache local do navegador.
+               2) Se não tiver, consulta API.
+               3) Depois grava no servidor como tempo_cache.json.
+            */
+            var cache = carregarCacheLocal();
+
+            if (cache) {
+                mostrar(cache);
+                salvarCacheServidor(cache);
+            } else {
+                document.getElementById("erroTempo").textContent = "Carregando previsão...";
+                tentarIndice(0);
+            }
+
+        })();
+        </script>
+
+    
+</div>                       
+                       
+                        </div><!-- /.col-xs-6 -->
+
+                </div><!-- /.row -->
+            </div><!-- /.container -->
+        </div><!-- /.header1 -->
+
+        <nav class="nav" id="nav">
+            <span class="navbtn" id="navbtn">
+                <span></span>        
+                <span></span>        
+                <span></span>
+            </span>      
+            <meta charset="UTF-8"/> 
+<div id="menu">
+<ul class="menu">
+                <li>
+                    <a href="index.php"><img src="assets/imagens/icone-home.png" height="22" width="24" alt="Menu - Início" /></a>
+                </li>
+                <li>
+                    <a href="pg.php?area=HISTORIA"><b>MUNICÍPIO</b></a>
+
+                    <ul class="submenu">                            
+                        <li><a href="pg.php?area=HISTORIA">História</a></li> 
+                        <li><a href="pg.php?area=EVENTOS">Eventos</a> </li>
+                        <li><a href="pg.php?area=SIMBOLOS">Símbolos</a></li>
+                        <li><a href="pg.php?area=MAPAS">Mapas</a></li>
+                        <li><a href="pg.php?area=FOTOS">Fotos</a></li>
+                        <li><a href="pg.php?area=VIDEOS">Vídeos</a></li>
+                        <li><a href="pg.php?area=PROGRAMAS">Programas</a></li>
+                    </ul>
+
+                </li>
+                <li>
+                    <a href="pg.php?area=ADMINISTRACAO"><b>PREFEITURA</b></a>
+
+                    <ul class="submenu">  
+                   
+						
+						<li><a href='pg.php?area=ADMINISTRACAO'>Administração e Finanças</a></li> <li><a href='pg.php?area=AGRICULTURA'>Agricultura e Meio Ambiente</a></li> <li><a href='pg.php?area=CONSELHOSMUNICIPAIS'>Conselhos Municipais</a></li> <li><a href='pg.php?area=DEFESACIVIL'>Coordenadoria Municipal de Defesa Civil</a></li> <li><a href='pg.php?area=DESENVOLVIMENTO'>Desenvolvimento e Inclusão Social</a></li> <li><a href='pg.php?area=EDUCACAO'>Educação, Cultura, Esporte e Lazer</a></li> <li><a href='pg.php?area=GABINETE'>Gabinete do Prefeito</a></li> <li><a href='pg.php?area=JUNTAMILITAR'>Junta Militar</a></li> <li><a href='pg.php?area=OBRAS'>Obras, Trânsito e Serviços Urbanos</a></li> <li><a href='pg.php?area=PLANEJAMENTO'>Planejamento, Desenvolvimento Econômico e Turismo</a></li> <li><a href='pg.php?area=SAUDE'>Saúde</a></li> <li><a href='pg.php?area=CONTROLEINTERNO'>Sistema de Controle Interno - SCI</a></li> <li><a href='pg.php?area=VIGILANCIASANITARIA'>Vigilância Sanitária</a></li>                   
+						
+                        <li><a href="pg.php?area=CONSELHOTUTELAR">Conselho Tutelar</a></li>
+                   
+                        <li><a href="https://www.facebook.com/camaramunicipallabrea/" target="_blank">Poder Legislativo</a></li>
+                    </ul>
+                    
+                
+                </li>
+                <li>
+                    <a href="pg.php?area=CIDADAO"><b>CIDAD&Atilde;O</b></a>
+
+                </li>
+                <li>
+                    <a href="pg.php?area=LICITACOES"><b>LICITA&Ccedil;&Otilde;ES</b></a>
+
+                    <ul class="submenu">                            
+                         
+						 
+						 <li><a href="pg.php?area=PUBLICACOES&subarea=0&ano=2026"><b>Plano Anual de Contratação</b></a></li> 
+<li><a href="#" target="_blank"><b>Sancionados</b></a></li> 
+<li><a href="#" target="_blank"><b>Portal de Compras Públicas</b></a></li> 
+						 
+               <li><a href='pg.php?area=PUBLICACOES&subarea=22&ano=2026'>Licitações - Chamada Pública</a></li>                        
+                    </ul>
+                    
+                
+                </li>
+                <li>
+                    <a href="https://www.diariomunicipal.com.br/aam/pesquisar" target="_blank" ><b>LEGISLAÇÃO</b></a>
+                </li>
+                <li>
+                    <a href="pg.php?area=CONCURSOS"><b>CONCURSOS</b></a>
+
+                    <ul class="submenu">                            
+                        <li><a href='pg.php?area=PUBLICACOES&subarea=91&ano=2026'>Concurso Público</a></li> <li><a href='pg.php?area=PUBLICACOES&subarea=92&ano=2026'>Processo Seletivo Simplificado</a></li>                     </ul>
+                    
+                
+                </li>
+                <li>
+                    <a href="pg.php?area=PUBLICACOES"><b>PUBLICA&Ccedil;&Otilde;ES</b></a>
+
+                    <ul class="submenu">   
+                    <b><font color='#FFF'>Últimas: </font></b> 
+						
+						<li><a href='pg.php?area=PUBLICACOES&subarea=94&ano=2026#119' title='PREFEITURA DE LÁBREA DIVULGA RESULTADO PRELIMINAR DO EDITAL DE APOIO À PRODUÇÃO CULTURAL – PNAB 2026 RESULTADO FINALEDITAL N&deg; 01/2026 | PNAB - L&Aacute;BREA/AMA Prefeitura Municipal de L&aacute;brea, por meio da Secretaria Municipal de Cultura, Turismo e Empreendedorismo, torna p&uacute;blica a classifica&ccedil;&atilde;o final das propostas inscritas no 1&ordm; Edital de Apoio &agrave; Produ&ccedil;&atilde;o Cultural, realizado com recursos da Pol&iacute;tica Nacional Aldir Blanc (PNAB).'>PREFEITURA DE LÁBREA DIVULGA RESULTADO PRELIMINAR DO EDITAL DE APOIO À PRODUÇÃO CULTURAL – PNAB 2026</a></li> <li><a href='pg.php?area=PUBLICACOES&subarea=94&ano=2026#118' title='EDITAL Nº 01/2026 - PNAB ALDIR BLANC Selecionar projetos culturais para receber apoio financeiro destinado &agrave; realiza&ccedil;&atilde;o de a&ccedil;&otilde;es culturais no Munic&iacute;pio de L&aacute;brea/AM, com recursos da Pol&iacute;tica Nacional Aldir Blanc de Fomento &agrave; Cultura &ndash; PNAB.'>EDITAL Nº 01/2026 - PNAB ALDIR BLANC</a></li> <li><a href='pg.php?area=PUBLICACOES&subarea=22&ano=2021#117' title='Edital 001/2021 Edital da Chamada Pública 001/2021, para Aquisição de Gêneros Alimentício da Agricultura Familiar'>Edital 001/2021</a></li> <li><a href='pg.php?area=PUBLICACOES&subarea=89&ano=2021#101' title=' Relação de pessoas vacinadas para à COVID-19, registradas até 15/05/2021 às 17h 2021-05-15'> Relação de pessoas vacinadas para à COVID-19, registradas até 15/05/2021 às 17h</a></li> <li><a href='pg.php?area=PUBLICACOES&subarea=89&ano=2021#102' title='Relação de pessoas vacinadas para à COVID-19, registradas até 17/05/2021 às 17h 2021-05-17'>Relação de pessoas vacinadas para à COVID-19, registradas até 17/05/2021 às 17h</a></li>          
+                       
+                        <li><a href="pg.php?area=PUBLICACOES"><b>Ver Todas Publicações</b></a></li>
+                        <li><a href='https://transparenciamunicipalaam.org.br/p/labrea' title='Portal da Transparência' target='_blank'><b>Ver Portal da Transparência</b></a></li>
+                    </ul>
+                    
+                
+                </li>
+                <li>
+                    <a href="pg.php?area=CONTATO"><b>CONTATO</b></a>
+                </li>
+            </ul>
+            </div>          </nav>
+        
+    </header>
+
+
+    <div class="fxm" id="area-aumentavel">
+        <div class="container">
+			
+			<h2>Notícias
+                <a href='javascript:history.back()'>Voltar</a>
+            </h2>
+
+           
+      <p align='center'><h1><title>PREFEITURA DE LÁBREA DEFINE PLANO DE AÇÃO INTEGRADO PARA ENFRENTAR AS QUEIMADAS NO MUNICÍPIO</title>PREFEITURA DE LÁBREA DEFINE PLANO DE AÇÃO INTEGRADO PARA ENFRENTAR AS QUEIMADAS NO MUNICÍPIO</h1></p>
+   
+
+  <font size=1><b>05/08/2026</b> Assessoria de Comunicação<br></font>
+  <br>
+
+<font size=4><p><span style="font-size:18px">A Secretaria Municipal de Meio Ambiente realizou, nesta ter&ccedil;a-feira (04), uma reuni&atilde;o para definir um plano de a&ccedil;&atilde;o voltado ao enfrentamento das queimadas em L&aacute;brea. O encontro foi coordenado pela secret&aacute;ria adjunta de Meio Ambiente, Adalgiza Oliveira, e contou com a participa&ccedil;&atilde;o de diversas secretarias municipais e institui&ccedil;&otilde;es parceiras.</span></p>
+
+<p><span style="font-size:18px">A iniciativa foi motivada pelo aumento dos focos de inc&ecirc;ndio e pela intensa fuma&ccedil;a que atingiu o munic&iacute;pio nos &uacute;ltimos dias, causando impactos &agrave; qualidade do ar e &agrave; sa&uacute;de da popula&ccedil;&atilde;o.</span></p>
+
+<p><span style="font-size:18px">Participaram da reuni&atilde;o o coordenador local da Defesa Civil, Emerson Rodrigues; a Gerente Regional da defesa civil, H&eacute;lida Maria Maia da Silva; o secret&aacute;rio municipal de Sa&uacute;de, Deivedy Lima; o major Catanhede, representando a Pol&iacute;cia Militar; o secret&aacute;rio municipal de Infraestrutura, Senny Brito; Corpo de bombeiros e brigada de inc&ecirc;ndios, al&eacute;m de demais representantes de institui&ccedil;&otilde;es ligadas &agrave; prote&ccedil;&atilde;o do meio ambiente.</span></p>
+
+<p><span style="font-size:18px">Durante o encontro, foram discutidas estrat&eacute;gias emergenciais para prevenir e combater as queimadas tanto na &aacute;rea urbana quanto na zona rural. Entre as medidas debatidas est&atilde;o o fortalecimento da fiscaliza&ccedil;&atilde;o, a&ccedil;&otilde;es de conscientiza&ccedil;&atilde;o da popula&ccedil;&atilde;o e a atua&ccedil;&atilde;o integrada entre os &oacute;rg&atilde;os envolvidos para garantir uma resposta mais r&aacute;pida e eficiente &agrave;s ocorr&ecirc;ncias.</span></p>
+
+<p><span style="font-size:18px">A Prefeitura de L&aacute;brea refor&ccedil;a que o combate &agrave;s queimadas &eacute; uma responsabilidade de todos e destaca a import&acirc;ncia da colabora&ccedil;&atilde;o da popula&ccedil;&atilde;o para evitar novos focos de inc&ecirc;ndio, contribuindo para a preserva&ccedil;&atilde;o do meio ambiente, a prote&ccedil;&atilde;o da sa&uacute;de da popula&ccedil;&atilde;o e a melhoria da qualidade do ar no munic&iacute;pio.</span></p>
+ </font>
+    
+			
+	  
+			
+			
+			
+	    <style>
+				 
+
+#demo {
+  height:100%;
+  position:relative;
+  overflow:hidden;
+}
+
+
+.green{
+  background-color:#6fb936;
+}
+        .thumb{
+            margin-bottom: 30px;
+        }
+        
+        .page-top{
+            margin-top:85px;
+        }
+
+   
+img.zoom {
+    width: 100%;
+    height: 170px;
+    border-radius:5px;
+    object-fit:cover;
+    -webkit-transition: all .3s ease-in-out;
+    -moz-transition: all .3s ease-in-out;
+    -o-transition: all .3s ease-in-out;
+    -ms-transition: all .3s ease-in-out;
+}
+        
+ 
+.transition {
+    -webkit-transform: scale(1.2); 
+    -moz-transform: scale(1.2);
+    -o-transform: scale(1.2);
+    transform: scale(1.2);
+}
+    .modal-header {
+   
+     border-bottom: none;
+}
+    .modal-title {
+        color:#000;
+    }
+    .modal-footer{
+      display:none;  
+    }
+</style>
+				  
+				  
+ 
+
+
+    <br>   <br>
+
+
+
+        <div class="row">
+				
+
+					   
+   
+   <div class='col-lg-3 col-md-4 col-xs-6 thumb'>
+                    <a href='file.php?thumbs&w=650&file=../noticias/176/17859440790.png' data-lightbox='roadtrip' class='fancybox noticia' rel='ligthbox'>
+                    <img  src='file.php?thumbs&w=550&file=../noticias/176/17859440790.png' class='zoom img-fluid'  alt='Foto ../noticias/176/17859440790.png'>
+                </a>
+               
+            </div>
+                			</div>
+                        <br />
+                        <br />
+Compartilhar: <div class="fb-share-button" 
+    data-href="noticias_ver.php?id_noticia=176" 
+    data-layout="button_count">
+  </div> |  <a href="noticias_ver.php?id_noticia=176" id="whatsapp-share-btt" rel="nofollow" target="_blank">WhatsApp</a>
+        
+        <!-- /Conteúdo -->   
+ 
+              </div>
+            </div><!-- /.row -->				 
+
+         
+            
+        </div><!-- /.container -->
+    </div><!-- /.fx2 -->
+
+    <footer class="footer" id="rodape">
+        <div class="container footer1">
+            <div class="row">
+                
+                <div class="col-xs-12 col-sm-8" id="mapa-do-site">
+                    
+                   <meta charset="UTF-8"/>  
+<h4>MAPA DO SITE</h4>
+
+                    <div class="row">
+                        
+                        <div class="col-xxs-6 col-xs-4">
+
+                            <a href="index.php"><b>HOME</b></a> 
+
+                            <a href="pg.php?area=HISTORIA"><b>MUNICÍPIO</b></a> 
+                            <a href="pg.php?area=HISTORIA">História</a>
+                            <a href="pg.php?area=EVENTOS">Eventos</a>  
+                            <a href="pg.php?area=SIMBOLOS">Símbolos</a> 
+                            <a href="pg.php?area=MAPAS">Mapas</a> 
+                            <a href="pg.php?area=FOTOS">Fotos</a> 
+                            <a href="pg.php?area=VIDEOS">Vídeos</a> 
+                            <a href="pg.php?area=PROGRAMAS">Programas</a> 
+
+                            <a href="pg.php?area=ADMINISTRACAO"><b>PREFEITURA</b></a> 
+                           
+                        <a href='pg.php?area=ADMINISTRACAO'>Administração e Finanças</a> <a href='pg.php?area=AGRICULTURA'>Agricultura e Meio Ambiente</a> <a href='pg.php?area=CONSELHOSMUNICIPAIS'>Conselhos Municipais</a> <a href='pg.php?area=DEFESACIVIL'>Coordenadoria Municipal de Defesa Civil</a> <a href='pg.php?area=DESENVOLVIMENTO'>Desenvolvimento e Inclusão Social</a> <a href='pg.php?area=EDUCACAO'>Educação, Cultura, Esporte e Lazer</a> <a href='pg.php?area=GABINETE'>Gabinete do Prefeito</a> <a href='pg.php?area=JUNTAMILITAR'>Junta Militar</a> <a href='pg.php?area=OBRAS'>Obras, Trânsito e Serviços Urbanos</a> <a href='pg.php?area=PLANEJAMENTO'>Planejamento, Desenvolvimento Econômico e Turismo</a> <a href='pg.php?area=SAUDE'>Saúde</a> <a href='pg.php?area=CONTROLEINTERNO'>Sistema de Controle Interno - SCI</a> <a href='pg.php?area=VIGILANCIASANITARIA'>Vigilância Sanitária</a>                   
+						
+                       <a href="pg.php?area=CONSELHOTUTELAR">Conselho Tutelar</a>
+                     
+                       <a href="https://www.facebook.com/camaramunicipallabrea/" target="_blank">Poder Legislativo</a>
+                            
+                        </div><!-- /.col-xs-4 -->
+
+                        <div class="col-xxs-6 col-xs-5 xxstop">
+                            
+                            <a href="pg.php?area=CIDADAO"><b>CIDAD&Atilde;O</b></a>
+                      
+							
+
+                            <a href="pg.php?area=LICITACOES"><b>LICITA&Ccedil;&Otilde;ES</b></a>
+                     
+					 <a href="pg.php?area=PUBLICACOES&subarea=0&ano=2026">Plano Anual de Contratação</a> 
+                     <a href="#" target="_blank">Sancionados</a>
+                     <a href="#" target="_blank">Portal de Compras Públicas</a> 
+
+               <a href='pg.php?area=PUBLICACOES&subarea=22&ano=2026'>Licitações - Chamada Pública</a> 
+       <a href="https://www.diariomunicipal.com.br/aam/pesquisar" target="_blank" ><b>LEGISLAÇÃO</b></a>
+
+
+                            <a href="pg.php?area=CONCURSOS"><b>CONCURSOS</b></a>
+                                                       
+                        <a href='pg.php?area=PUBLICACOES&subarea=91&ano=2026'>Concurso Público</a> <a href='pg.php?area=PUBLICACOES&subarea=92&ano=2026'>Processo Seletivo Simplificado</a> 
+                            <a href="pg.php?area=PUBLICACOES"><b>PUBLICAÇÕES</b></a>
+
+                            
+                            
+                            <a href="pg.php?area=CONTATO"><b>CONTATO</b></a>
+
+
+                        </div><!-- /.col-xs-4 -->
+
+                        <div class="col-xxs-12 col-xs-3 xxstop">
+                            
+                                        
+
+                        </div><!-- /.col-xs-4 -->
+
+                    </div><!-- /.row -->
+                </div><!-- /.col-xs-8 -->
+
+                <div class="col-xs-12 col-sm-4 xstop">
+                    
+                    <div class="row">
+                        
+                        <div class="col-xxs-12 col-xs-8">
+
+                            <h4>CONTATO</h4>
+							
+							<p><b>Prefeitura Municipal de <br>Lábrea/AM</b></p>
+
+                            <p>
+                                <b>Endereço:</b> <br>
+                                Rua 22 de Outubro, n°1888<br>
+Centro, Lábrea/AM<br>
+CEP: 69.830.000
+                                
+                            </p>
+						  <p><b>Telefone:</b> <br>
+						    <a href="tel:09733311998">(97)3331-1998</a>
+						     
+					      </p>
+							
+						  <p><b>E-mail:</b><br>
+							  -
+</p>
+                            <p>
+                                <b>Atendimento Prefeitura:</b> <br />
+                                08h &agrave;s 17h<br><br>
+
+ <div align="left">
+<a href="https://www.facebook.com/prefeituralabrea/" target="_blank">
+                        <img src="assets/imagens/facebook.png" height="35" alt="Facebook">
+                    </a>
+                    <br>
+                    <a href="https://www.instagram.com/prefeituradelabrea/" target="_blank">
+                        <img src="assets/imagens/instagram.png" height="35" alt="Instagram">
+                    </a>
+                    <br>
+                     
+                    </div>
+
+                            </p>
+							
+							<p><img src="assets/imagens/gestao.png" height="150" alt="" /></p>
+                            
+                        </div><!-- /.col-xs-7 -->
+
+                        <div class="col-xxs-12 col-xs-4 selos">
+
+                            
+                                <img src="assets/imagens/brasao.png" height="100" alt="" />
+                            
+
+                            <div class="spacer"></div><!-- /.spacer -->
+
+                            <a href="pg.php?area=LAI">
+                                <img src="assets/imagens/acesso-informacao.png" height="109" width="82" />
+                            </a>
+                            
+                        </div><!-- /.col-xs-5 -->
+
+                    </div><!-- /.row -->
+
+                </div><!-- /.col-xs-4 -->
+
+            </div><!-- /.row -->
+        </div><!-- /.container -->        
+
+        <div class="footer2">       
+            <div class="container">
+                
+                <div class="row">
+                    <div class="col-xs-12 col-sm-8 copyright">                        
+                        <p>
+                            <img src="assets/imagens/logo-municipio-2.png" height="60" width="283" alt="Logo do Município" /> &nbsp;&nbsp;&nbsp;
+                            Prefeitura Municipal de Lábrea/AM &copy; Todos os direitos reservados
+                        </p>                     
+                    </div>
+                    <div class="col-xs-12 col-sm-4 areadev">
+                        <a href="http://www.slah.com.br/" target="_blank">
+                            Cria&ccedil;&atilde;o de Sites: Slah Inform&aacute;tica <img src="assets/imagens/logo-slah.png" height="22" width="36" alt="Logo Slah Informática" />
+                        </a> 
+                    </div>
+                </div>
+                <!-- /.row -->
+
+            </div><!-- /.container -->
+        </div>
+        <!-- /.footer2 -->
+
+    </footer>
+
+    <!-- scripts -->        
+        <!--[if lt IE 9]>
+        <script src="assets/js/html5.js"></script>
+        <![endif]-->
+        <script src="assets/js/kryzcripts.js"></script>
+        <script src="assets/js/tema.js"></script>
+        
+         <script>
+fetch('tempo.php', { cache: 'no-store' })
+  .then(r => r.json())
+  .then(d => {
+    if (!d || d.erro) return;
+
+    document.getElementById('resumo').innerText = d.resumo ?? '';
+    document.getElementById('weather-high').innerText = d.max ?? '';
+    document.getElementById('weather-low').innerText  = d.min ?? '';
+
+    const iconUrl = d.icone ?? '';
+    if (!iconUrl) return;
+
+    let img = document.getElementById('icone-tempo');
+    if (!img) {
+      img = document.createElement('img');
+      img.id = 'icone-tempo';
+      // ✅ coloca no final do container (lado direito)
+      document.querySelector('.climatempo').appendChild(img);
+    }
+
+    img.src = iconUrl;
+    img.alt = d.resumo ?? 'Previsão do tempo';
+  })
+  .catch(() => {});
+</script>
+	<div id="fb-root"></div>
+  <script>(function(d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) return;
+    js = d.createElement(s); js.id = id;
+    js.src = "https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v3.0";
+    fjs.parentNode.insertBefore(js, fjs);
+  }(document, 'script', 'facebook-jssdk'));</script>
+  
+   <script> //Constrói a URL depois que o DOM estiver pronto
+document.addEventListener("DOMContentLoaded", function() {
+    //conteúdo que será compartilhado: Título da página + URL
+    var conteudo = encodeURIComponent(document.title + " " + window.location.href);
+    //altera a URL do botão
+    document.getElementById("whatsapp-share-btt").href = "https://api.whatsapp.com/send?text=" + conteudo;
+}, false);</script>
+	
+	
+   	<!-- vlibras -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script> 
+	<script async src="https://gspeech.io/widget/f49b4530266abe3ce816659dcb626919"></script>
+	<!-- /scripts -->
+	
+
+
+</body>
+</html>
