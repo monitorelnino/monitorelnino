@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>29/11/2026 · Catálogo de falhas: F105</dt>
+      <dd>Registro da falha da semanal de sinais e links de 29/11 (painel dos coletores de saúde sem resolução declarada na união), corrigida no #2205, com o caso de teste do autoteste da união.</dd>
       <dt>29/11/2026 · União: painel dos coletores de saúde é log que só cresce</dt>
       <dd>A semanal de sinais e links de 29/11 não comitou: a união recusou `data/saude_desfechos/coletores_painel.json`, arquivo de vários coletores sem resolução declarada. Entra em `LOGS_QUE_SO_CRESCEM` (chave `tentativas`), unido pela base comum, com autoteste.</dd>
       <dt>28/11/2026 · Reconhecimentos federais lidos no S2iD (Diário Oficial fora do ar)</dt>
@@ -162,8 +164,6 @@
       <dd>As válvulas de planos de MG e RJ pediram S24 e S27 sem a chave do metabuscador e gravaram recusa de conexão em todo município. `coleta_de_dia.yml` passa a inferir a chave do comando (S24, S27, seguidor e busca web), como já fazia com o Node e o OCR.</dd>
       <dt>24/11/2026 · MapBiomas: o job da soma baixa o que a gravação usa</dt>
       <dd>A coleta do MapBiomas caiu ao gravar a data da consulta porque o job que soma os mapas baixava só parte do repositório e não tinha o módulo da data. O módulo entra na lista, e o autoteste passa a reprovar quando o coletor usa um módulo que o job não baixa.</dd>
-      <dt>24/11/2026 · Legendas do MapBiomas: a amostra reproduz o traço</dt>
-      <dd>Monitor de riscos, três figuras do MapBiomas. A amostra tracejada da legenda aparecia contínua (o fundo inline da amostra anulava o desenho) e a mediana mudava de traço entre fogo e água. Agora a amostra reproduz o traço da série e a codificação é uma só: mediana contínua escura, 2024 cinza pontilhado (barra cinza na água) e ano em destaque laranja. Nenhum texto novo; capturas a 375 e 1280 px conferidas.</dd>
     </dl>
   </section>
 </main>
