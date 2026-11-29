@@ -4,9 +4,9 @@
  "cartoes": [
   {
    "id": "dengue_casos_se",
-   "valor": 6677,
-   "referencia": "2026-39",
-   "rotulo": "notificações de dengue na semana de 27 de setembro a 3 de outubro de 2026",
+   "valor": 7531,
+   "referencia": "2026-42",
+   "rotulo": "notificações de dengue na semana de 18 a 24 de outubro de 2026",
    "fonte": "Ministério da Saúde (Sinan)",
    "sem_coleta": false,
    "nota": "notificações, não casos confirmados; as últimas semanas são parciais e sobem com as notificações atrasadas; este número não indica relação com o El Niño"
@@ -61,22 +61,22 @@
  ],
  "desfechos": {
   "dengue": {
-   "ufs_acima_faixa": 11,
-   "ufs_comparadas": 27,
-   "periodo": "2026-39",
-   "semana_inicio": "2026-09-27",
-   "semana_fim": "2026-10-03",
-   "valor_br": 6677,
-   "consultado_em": "2026-11-27"
-  },
-  "chikungunya": {
    "ufs_acima_faixa": 9,
    "ufs_comparadas": 27,
-   "periodo": "2026-39",
-   "semana_inicio": "2026-09-27",
-   "semana_fim": "2026-10-03",
-   "valor_br": 1389,
-   "consultado_em": "2026-11-27"
+   "periodo": "2026-42",
+   "semana_inicio": "2026-10-18",
+   "semana_fim": "2026-10-24",
+   "valor_br": 7531,
+   "consultado_em": "2026-11-28"
+  },
+  "chikungunya": {
+   "ufs_acima_faixa": 4,
+   "ufs_comparadas": 27,
+   "periodo": "2026-42",
+   "semana_inicio": "2026-10-18",
+   "semana_fim": "2026-10-24",
+   "valor_br": 1557,
+   "consultado_em": "2026-11-28"
   },
   "srag": {
    "ufs_acima_faixa": 0,
@@ -85,7 +85,7 @@
    "semana_inicio": "2026-11-01",
    "semana_fim": "2026-11-07",
    "valor_br": 3373,
-   "consultado_em": "2026-11-27"
+   "consultado_em": "2026-11-28"
   }
  },
  "definicao_dos_indices": {
