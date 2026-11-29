@@ -1,14 +1,14 @@
 ibge,uf,regiao,municipio,populacao,porte,marcadores,controle,nivel_verificacao,instrumento_localizado,natureza,decreto_reconhecido
 1200104,AC,Norte,Brasiléia,26000,pequeno_II,geo_hidrologico,False,municipal_completo,decreto,resposta,True
-1200203,AC,Norte,Cruzeiro do Sul,91888,medio,geo_hidrologico,False,estadual,decreto,resposta,True
+1200203,AC,Norte,Cruzeiro do Sul,91888,medio,geo_hidrologico,False,municipal_completo,decreto,resposta,True
 1200252,AC,Norte,Epitaciolândia,18757,pequeno_I,geo_hidrologico,False,estadual,decreto,resposta,True
 1200302,AC,Norte,Feijó,35426,pequeno_II,geo_hidrologico,False,estadual,decreto,resposta,True
 1200328,AC,Norte,Jordão,9222,pequeno_I,geo_hidrologico,False,estadual,decreto,resposta,True
 1200336,AC,Norte,Mâncio Lima,19300,pequeno_I,geo_hidrologico,False,estadual,decreto,resposta,True
 1200351,AC,Norte,Marechal Thaumaturgo,17093,pequeno_I,geo_hidrologico,False,municipal_completo,decreto,resposta,True
 1200393,AC,Norte,Porto Walter,10735,pequeno_I,,True,estadual,decreto,resposta,True
-1200427,AC,Norte,Rodrigues Alves,14938,pequeno_I,geo_hidrologico,False,estadual,decreto,resposta,True
-1200609,AC,Norte,Tarauacá,43464,pequeno_II,geo_hidrologico,False,estadual,decreto,resposta,True
+1200427,AC,Norte,Rodrigues Alves,14938,pequeno_I,geo_hidrologico,False,municipal_completo,decreto,resposta,True
+1200609,AC,Norte,Tarauacá,43464,pequeno_II,geo_hidrologico,False,municipal_completo,decreto,resposta,True
 1200708,AC,Norte,Xapuri,18243,pequeno_I,geo_hidrologico,False,estadual,decreto,resposta,True
 1200807,AC,Norte,Porto Acre,16693,pequeno_I,geo_hidrologico,False,estadual,decreto,resposta,True
 2700300,AL,Nordeste,Arapiraca,234696,grande,,True,municipal_completo,nao_verificado,,False
@@ -44,15 +44,15 @@ ibge,uf,regiao,municipio,populacao,porte,marcadores,controle,nivel_verificacao,i
 1600402,AP,Norte,Mazagão,21918,pequeno_II,,True,municipal_completo,nao_el_nino,,True
 1600501,AP,Norte,Oiapoque,27482,pequeno_II,geo_hidrologico,False,estadual,nao_el_nino,,True
 1600550,AP,Norte,Pracuúba,3803,pequeno_I,geo_hidrologico,False,municipal_completo,,,True
-1600600,AP,Norte,Santana,107373,grande,geo_hidrologico,False,estadual,plano_antigo,ex_ante,True
+1600600,AP,Norte,Santana,107373,grande,geo_hidrologico,False,municipal_completo,plano_antigo,ex_ante,True
 1600709,AP,Norte,Tartarugalzinho,12945,pequeno_I,geo_hidrologico,False,municipal_completo,,,True
 1600808,AP,Norte,Vitória do Jari,11291,pequeno_I,geo_hidrologico,False,municipal_completo,,,True
 2902658,BA,Nordeste,Banzaê,11958,pequeno_I,,True,municipal_completo,,,False
-2904605,BA,Nordeste,Brumado,70512,medio,,True,nacional,,,True
+2904605,BA,Nordeste,Brumado,70512,medio,,True,municipal_completo,,,True
 2905156,BA,Nordeste,Caetanos,11266,pequeno_I,,True,municipal_completo,,,False
 2909703,BA,Nordeste,Cristópolis,13993,pequeno_I,,True,municipal_completo,,,False
 2910859,BA,Nordeste,Filadélfia,17897,pequeno_I,geo_hidrologico,False,municipal_completo,,,False
-2911303,BA,Nordeste,Gentio do Ouro,10884,pequeno_I,,True,municipal_completo,,,False
+2911303,BA,Nordeste,Gentio do Ouro,10884,pequeno_I,,True,municipal_completo,,,True
 2913804,BA,Nordeste,Ipecaetá,13709,pequeno_I,,True,municipal_completo,,,False
 2914901,BA,Nordeste,Itacaré,27725,pequeno_II,geo_hidrologico,False,municipal_completo,,,False
 2918001,BA,Nordeste,Jequié,158812,grande,geo_hidrologico,False,municipal_completo,,,False
@@ -92,7 +92,7 @@ ibge,uf,regiao,municipio,populacao,porte,marcadores,controle,nivel_verificacao,i
 5210406,GO,Centro-Oeste,Itaberaí,44734,pequeno_II,,True,municipal_completo,,,False
 5210604,GO,Centro-Oeste,Itaguaru,4904,pequeno_I,,True,municipal_completo,,,False
 5210802,GO,Centro-Oeste,Itajá,4380,pequeno_I,,True,municipal_completo,,,False
-5212501,GO,Centro-Oeste,Luziânia,208725,grande,geo_hidrologico,False,estadual,,,False
+5212501,GO,Centro-Oeste,Luziânia,208725,grande,geo_hidrologico,False,municipal_completo,,,True
 5218052,GO,Centro-Oeste,Porteirão,4070,pequeno_I,,True,municipal_completo,,,False
 5219902,GO,Centro-Oeste,São Francisco de Goiás,6378,pequeno_I,,True,municipal_completo,,,False
 5222054,GO,Centro-Oeste,Vicentinópolis,8768,pequeno_I,,True,municipal_completo,,,False
@@ -178,7 +178,7 @@ ibge,uf,regiao,municipio,populacao,porte,marcadores,controle,nivel_verificacao,i
 2609154,PE,Nordeste,Manari,23763,pequeno_II,,True,municipal_completo,,,False
 2613107,PE,Nordeste,São Caetano,37126,pequeno_II,geo_hidrologico,False,municipal_completo,,,True
 2613404,PE,Nordeste,São José da Coroa Grande,18825,pequeno_I,geo_hidrologico,False,municipal_completo,,,False
-2615409,PE,Nordeste,Toritama,41137,pequeno_II,,True,estadual,,,True
+2615409,PE,Nordeste,Toritama,41137,pequeno_II,,True,municipal_completo,,,True
 2616183,PE,Nordeste,Vertente do Lério,7558,pequeno_I,,True,municipal_completo,,,True
 2200301,PI,Nordeste,Alto Longá,13479,pequeno_I,geo_hidrologico,False,municipal_completo,,,False
 2202026,PI,Nordeste,Buriti dos Montes,7434,pequeno_I,,True,municipal_completo,,,False
@@ -226,20 +226,20 @@ ibge,uf,regiao,municipio,populacao,porte,marcadores,controle,nivel_verificacao,i
 2407500,RN,Nordeste,Maxaranguape,10255,pequeno_I,,True,municipal_completo,,,True
 2408003,RN,Nordeste,Mossoró,264577,grande,geo_hidrologico,False,municipal_completo,nao_verificado,,False
 2412708,RN,Nordeste,São Pedro,5776,pequeno_I,,True,municipal_completo,,,False
-2414753,RN,Nordeste,Venha-Ver,3014,pequeno_I,geo_hidrologico,False,estadual,,,False
+2414753,RN,Nordeste,Venha-Ver,3014,pequeno_I,geo_hidrologico,False,municipal_completo,,,False
 2414902,RN,Nordeste,Viçosa,1822,pequeno_I,,True,municipal_completo,,,False
 1100015,RO,Norte,Alta Floresta D'Oeste,21495,pequeno_II,,True,municipal_completo,plano,ex_ante,False
 1100122,RO,Norte,Ji-Paraná,124333,grande,geo_hidrologico,False,municipal_completo,,,False
 1100148,RO,Norte,Nova Brasilândia D'Oeste,15679,pequeno_I,,True,estadual,,,False
 1100288,RO,Norte,Rolim de Moura,56406,medio,geo_hidrologico,False,municipal_completo,,,False
 1100296,RO,Norte,Santa Luzia D'Oeste,7419,pequeno_I,,True,estadual,,,False
-1100403,RO,Norte,Alto Paraíso,16320,pequeno_I,,True,estadual,,,False
+1100403,RO,Norte,Alto Paraíso,16320,pequeno_I,,True,municipal_completo,,,False
 1100601,RO,Norte,Cacaulândia,4150,pequeno_I,,True,municipal_completo,,,False
 1100809,RO,Norte,Candeias do Jamari,22238,pequeno_II,geo_hidrologico,False,municipal_completo,,,False
 1100924,RO,Norte,Chupinguaia,9324,pequeno_I,,True,estadual,,,False
 1101435,RO,Norte,Nova União,6200,pequeno_I,,True,estadual,,,False
 1101450,RO,Norte,Parecis,4125,pequeno_I,,True,municipal_completo,,,False
-1101807,RO,Norte,Vale do Paraíso,6479,pequeno_I,,True,estadual,,,False
+1101807,RO,Norte,Vale do Paraíso,6479,pequeno_I,,True,municipal_completo,,,False
 1400027,RR,Norte,Amajari,13927,pequeno_I,geo_hidrologico,False,municipal_completo,decreto,resposta,False
 1400050,RR,Norte,Alto Alegre,21066,pequeno_II,,True,municipal_completo,decreto,resposta,True
 1400159,RR,Norte,Bonfim,13897,pequeno_I,,True,municipal_completo,plano_nomeado,,False
@@ -260,7 +260,7 @@ ibge,uf,regiao,municipio,populacao,porte,marcadores,controle,nivel_verificacao,i
 4313375,RS,Sul,Nova Santa Rita,29024,pequeno_II,geo_hidrologico,False,municipal_completo,plano_antigo,ex_ante,True
 4315008,RS,Sul,Porto Lucena,4360,pequeno_I,geo_hidrologico,False,estadual,,,True
 4320909,RS,Sul,Tapejara,24557,pequeno_II,,True,municipal_completo,plano_antigo,ex_ante,False
-4321832,RS,Sul,Três Forquilhas,2760,pequeno_I,geo_hidrologico,False,estadual,plano_antigo,ex_ante,False
+4321832,RS,Sul,Três Forquilhas,2760,pequeno_I,geo_hidrologico,False,municipal_completo,plano_antigo,ex_ante,False
 4322558,RS,Sul,Vanini,2004,pequeno_I,,True,municipal_completo,plano_antigo,ex_ante,False
 4323002,RS,Sul,Viamão,224116,grande,geo_hidrologico,False,municipal_completo,plano,ex_ante,False
 4323705,RS,Sul,Vista Gaúcha,2783,pequeno_I,,True,municipal_completo,plano_antigo,ex_ante,False
@@ -284,7 +284,7 @@ ibge,uf,regiao,municipio,populacao,porte,marcadores,controle,nivel_verificacao,i
 2804201,SE,Nordeste,Monte Alegre de Sergipe,14336,pequeno_I,geo_hidrologico,False,municipal_completo,decreto,resposta,True
 2804607,SE,Nordeste,Nossa Senhora das Dores,24996,pequeno_II,,True,municipal_completo,,,False
 2805000,SE,Nordeste,Pedra Mole,2778,pequeno_I,,True,municipal_completo,,,False
-2805604,SE,Nordeste,Porto da Folha,26576,pequeno_II,,True,municipal_completo,decreto,resposta,False
+2805604,SE,Nordeste,Porto da Folha,26576,pequeno_II,,True,municipal_completo,decreto,resposta,True
 2805703,SE,Nordeste,Propriá,26618,pequeno_II,,True,municipal_completo,,,False
 2806107,SE,Nordeste,Rosário do Catete,9295,pequeno_I,,True,municipal_completo,,,False
 2806701,SE,Nordeste,São Cristóvão,95612,medio,geo_hidrologico,False,municipal_completo,plano,ex_ante,False
