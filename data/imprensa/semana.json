@@ -2,18 +2,18 @@
  "acumulado": [
   {
    "id": "focos_desde_29_06",
-   "valor": 113653,
+   "valor": 114330,
    "unidade": "focos",
    "periodo_inicio": "2026-06-29",
-   "periodo_fim": "2026-11-27",
-   "n": 150,
+   "periodo_fim": "2026-11-28",
+   "n": 151,
    "fonte": "INPE — Programa Queimadas (série diária, satélite de referência)",
    "sem_coleta": false,
    "motivo": null,
    "periodo_molde": "imprensa.numeros.periodo.desde_dias",
    "periodo_vars": {
     "data": "29/06/2026",
-    "n": 150
+    "n": 151
    }
   },
   {
@@ -21,7 +21,7 @@
    "valor": 199,
    "unidade": "municípios",
    "periodo_inicio": null,
-   "periodo_fim": "2026-11-28",
+   "periodo_fim": "2026-11-29",
    "n": 199,
    "fonte": "MARÉ Legal (planos municipais localizados)",
    "sem_coleta": false,
@@ -29,18 +29,18 @@
   },
   {
    "id": "dias_alerta_laranja_vermelho",
-   "valor": 52,
+   "valor": 53,
    "unidade": "dias",
    "periodo_inicio": "2026-09-15",
-   "periodo_fim": "2026-11-27",
-   "n": 70,
+   "periodo_fim": "2026-11-29",
+   "n": 72,
    "fonte": "Inmet (avisos meteorológicos, consulta diária guardada pelo MARÉ)",
    "sem_coleta": false,
    "motivo": null,
    "periodo_molde": "imprensa.numeros.periodo.dias_observados",
    "periodo_vars": {
     "data": "15/09/2026",
-    "n": 70
+    "n": 72
    }
   },
   {
@@ -48,7 +48,7 @@
    "valor": 11,
    "unidade": "estados",
    "periodo_inicio": null,
-   "periodo_fim": "2026-11-28",
+   "periodo_fim": "2026-11-29",
    "n": 27,
    "fonte": "MARÉ Saúde (instrumento estadual novo para o ciclo, por UF)",
    "sem_coleta": false,
@@ -60,7 +60,7 @@
    "valor": 0,
    "unidade": "cidades",
    "periodo_inicio": null,
-   "periodo_fim": "2026-11-27",
+   "periodo_fim": "2026-11-28",
    "n": 1,
    "fonte": "OpenAQ (monitores de referência das capitais), limite de 24 h da OMS",
    "sem_coleta": false,
@@ -68,7 +68,7 @@
    "denominador": 1,
    "periodo_molde": "imprensa.numeros.periodo.capitais_medidas",
    "periodo_vars": {
-    "data": "27/11/2026",
+    "data": "28/11/2026",
     "n": 1
    }
   },
@@ -156,7 +156,7 @@
   },
   {
    "id": "desembolsado",
-   "valor": 632613126.41,
+   "valor": 691329576.11,
    "unidade": "reais",
    "periodo_inicio": "2026-06-29",
    "periodo_fim": null,
@@ -192,22 +192,22 @@
   },
   {
    "id": "dengue",
-   "valor": 99337,
+   "valor": 115289,
    "unidade": "notificações",
    "periodo_inicio": "2026-06-28",
-   "periodo_fim": "2026-10-03",
-   "n": 14,
+   "periodo_fim": "2026-10-24",
+   "n": 17,
    "fonte": "Ministério da Saúde (Sinan), semanas fechadas",
    "sem_coleta": false,
    "motivo": null
   },
   {
    "id": "chikungunya",
-   "valor": 29698,
+   "valor": 34940,
    "unidade": "notificações",
    "periodo_inicio": "2026-06-28",
-   "periodo_fim": "2026-10-03",
-   "n": 14,
+   "periodo_fim": "2026-10-24",
+   "n": 17,
    "fonte": "Ministério da Saúde (Sinan), semanas fechadas",
    "sem_coleta": false,
    "motivo": null
@@ -225,7 +225,7 @@
   },
   {
    "id": "diarreia",
-   "valor": 429806,
+   "valor": 429864,
    "unidade": "atendimentos",
    "periodo_inicio": "2026-07-01",
    "periodo_fim": "2026-08-31",
@@ -252,15 +252,15 @@
   },
   {
    "id": "estados_acima_da_faixa_dengue",
-   "valor": 11,
+   "valor": 9,
    "unidade": "estados",
-   "periodo_inicio": "2026-09-27",
-   "periodo_fim": "2026-10-03",
+   "periodo_inicio": "2026-10-18",
+   "periodo_fim": "2026-10-24",
    "n": 27,
    "fonte": "MARÉ Saúde (última semana fechada de cada UF, contra a faixa habitual da própria UF)",
    "sem_coleta": false,
    "motivo": null,
-   "periodo": "2026-39"
+   "periodo": "2026-42"
   },
   {
    "id": "estados_acima_da_faixa_srag",
@@ -276,15 +276,15 @@
   },
   {
    "id": "estados_acima_da_faixa_chikungunya",
-   "valor": 9,
+   "valor": 4,
    "unidade": "estados",
-   "periodo_inicio": "2026-09-27",
-   "periodo_fim": "2026-10-03",
+   "periodo_inicio": "2026-10-18",
+   "periodo_fim": "2026-10-24",
    "n": 27,
    "fonte": "MARÉ Saúde (última semana fechada de cada UF, contra a faixa habitual da própria UF)",
    "sem_coleta": false,
    "motivo": null,
-   "periodo": "2026-39"
+   "periodo": "2026-42"
   },
   {
    "id": "estados_acima_da_faixa_diarreia",
@@ -312,10 +312,10 @@
   }
  ],
  "_governanca": "Cartões 'Esta semana em números' da página Imprensa. Peso ZERO nos índices. 02/10/2026 (handover do redesenho): a Imprensa NÃO recalcula número que outra página publica — ela lê o instantâneo do topo de cada página (Financiamento, MARÉ Saúde, Defesa civil, Monitor de riscos), e cada cartão declara a sua `pagina_de_origem`. Zero só quando a coleta rodou; sem coleta é `sem_coleta: true`, o cartão SAI da grade e o rótulo entra na linha 'Sem dado nesta edição'. Derivado de gerar_imprensa_semana.py — não se edita à mão.",
- "gerado_em": "2026-11-28",
+ "gerado_em": "2026-11-29",
  "janela_dias": 7,
  "indices": {
-  "edicao": "28/11/2026",
+  "edicao": "29/11/2026",
   "mare_legal": 42.6,
   "mare_saude": 65.2,
   "saude_verificadas": 27,
@@ -329,8 +329,8 @@
    "valor": 0,
    "sem_coleta": false,
    "periodo": {
-    "ini": "2026-11-21",
-    "fim": "2026-11-28"
+    "ini": "2026-11-22",
+    "fim": "2026-11-29"
    },
    "fonte": "Diários oficiais municipais e sítios das prefeituras (via MARÉ)",
    "url_fonte": null,
@@ -358,7 +358,7 @@
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
-   "nota": "entre as edições de 2026-11-27 e 2026-11-28, nos dois índices",
+   "nota": "entre as edições de 2026-11-28 e 2026-11-29, nos dois índices",
    "secundaria": null,
    "lista": [],
    "pagina_de_origem": null,
@@ -504,14 +504,14 @@
    "id": "municipios_alerta_cemaden",
    "grupo": "risco_agora",
    "rotulo": "Municípios sob alerta do Cemaden",
-   "valor": 20,
+   "valor": 14,
    "unidade": null,
    "sem_coleta": false,
    "periodo": null,
-   "referencia": "27/11/2026 22:13",
+   "referencia": "29/11/2026 05:07",
    "fonte": "Cemaden",
    "url_fonte": "https://www.gov.br/cemaden/pt-br",
-   "consultado_em": "27/11/2026 22:13",
+   "consultado_em": "29/11/2026 05:07",
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
@@ -524,14 +524,14 @@
    "id": "municipios_aviso_inmet",
    "grupo": "risco_agora",
    "rotulo": "Municípios sob aviso do Inmet",
-   "valor": 2412,
+   "valor": 1936,
    "unidade": null,
    "sem_coleta": false,
    "periodo": null,
-   "referencia": "27/11/2026 22:13",
+   "referencia": "29/11/2026 05:07",
    "fonte": "Inmet",
    "url_fonte": "https://portal.inmet.gov.br/",
-   "consultado_em": "27/11/2026 22:13",
+   "consultado_em": "29/11/2026 05:07",
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
@@ -544,105 +544,109 @@
    "id": "focos_24h",
    "grupo": "risco_agora",
    "rotulo": "Focos de calor detectados nas últimas 24 horas",
-   "valor": 24511,
+   "valor": 19844,
    "sem_coleta": false,
    "periodo": null,
    "fonte": "Programa Queimadas (INPE)",
    "url_fonte": "https://terrabrasilis.dpi.inpe.br/queimadas/portal/",
-   "consultado_em": "28/11/2026",
+   "consultado_em": "29/11/2026",
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
-   "nota": "Focos do dia — focos_diario_br_20261127.csv",
+   "nota": "Focos do dia — focos_diario_br_20261128.csv",
    "secundaria": null,
    "lista": [
     {
      "uf": "PA",
-     "valor": 9525
+     "valor": 9238
     },
     {
      "uf": "MA",
-     "valor": 7416
+     "valor": 4235
     },
     {
      "uf": "AP",
-     "valor": 2264
+     "valor": 1749
     },
     {
      "uf": "PI",
-     "valor": 1409
+     "valor": 1131
     },
     {
      "uf": "CE",
-     "valor": 1123
-    },
-    {
-     "uf": "TO",
-     "valor": 847
+     "valor": 1043
     },
     {
      "uf": "BA",
-     "valor": 780
+     "valor": 636
     },
     {
-     "uf": "AM",
-     "valor": 298
+     "uf": "TO",
+     "valor": 433
     },
     {
      "uf": "PE",
-     "valor": 156
-    },
-    {
-     "uf": "MG",
-     "valor": 149
+     "valor": 343
     },
     {
      "uf": "PB",
-     "valor": 121
+     "valor": 268
     },
     {
      "uf": "RR",
-     "valor": 113
+     "valor": 183
     },
     {
      "uf": "AL",
-     "valor": 75
-    },
-    {
-     "uf": "MT",
-     "valor": 59
+     "valor": 150
     },
     {
      "uf": "RN",
-     "valor": 49
+     "valor": 83
     },
     {
-     "uf": "GO",
-     "valor": 48
+     "uf": "MT",
+     "valor": 79
+    },
+    {
+     "uf": "MG",
+     "valor": 77
+    },
+    {
+     "uf": "AM",
+     "valor": 63
     },
     {
      "uf": "SE",
-     "valor": 48
+     "valor": 30
     },
     {
      "uf": "RS",
-     "valor": 13
-    },
-    {
-     "uf": "MS",
-     "valor": 12
-    },
-    {
-     "uf": "PR",
-     "valor": 3
-    },
-    {
-     "uf": "SC",
-     "valor": 2
+     "valor": 26
     },
     {
      "uf": "RO",
-     "valor": 1
+     "valor": 25
+    },
+    {
+     "uf": "GO",
+     "valor": 22
+    },
+    {
+     "uf": "MS",
+     "valor": 13
+    },
+    {
+     "uf": "AC",
+     "valor": 12
+    },
+    {
+     "uf": "SP",
+     "valor": 3
+    },
+    {
+     "uf": "ES",
+     "valor": 2
     }
    ],
    "pagina_de_origem": null,
@@ -653,18 +657,18 @@
    "id": "temperatura_desvio_capital",
    "grupo": "risco_agora",
    "rotulo": "A maior diferença de temperatura máxima em relação ao normal, em grau Celsius",
-   "valor": 3.6,
+   "valor": 6.0,
    "unidade": "°C",
    "sem_coleta": false,
    "periodo": null,
-   "referencia": "27/11/2026",
+   "referencia": "29/11/2026",
    "fonte": "Inmet (previsão para as capitais e normal de 1991 a 2020)",
    "url_fonte": null,
-   "consultado_em": "27/11/2026",
+   "consultado_em": "29/11/2026",
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
-   "nota": "máxima prevista de 40.0 °C contra a média de 36.4 °C do mês; 24 capital(is) com normal publicada",
+   "nota": "máxima prevista de 33.0 °C contra a média de 27.0 °C do mês; 24 capital(is) com normal publicada",
    "secundaria": null,
    "lista": [],
    "pagina_de_origem": "monitor-de-riscos.html"
@@ -732,15 +736,15 @@
   {
    "id": "dengue_casos_se",
    "grupo": "saude",
-   "rotulo": "Casos prováveis de dengue na semana de 27 de setembro a 3 de outubro de 2026",
-   "valor": 6677,
+   "rotulo": "Casos prováveis de dengue na semana de 18 a 24 de outubro de 2026",
+   "valor": 7531,
    "unidade": null,
    "sem_coleta": false,
    "periodo": null,
-   "referencia": "2026-39",
+   "referencia": "2026-42",
    "fonte": "Ministério da Saúde (Sinan)",
    "url_fonte": null,
-   "consultado_em": "2026-39",
+   "consultado_em": "2026-42",
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
@@ -817,5 +821,5 @@
    "o plano para os riscos deste El Niño (arboviroses, calor, água, fumaça)"
   ]
  },
- "texto_pronto": "Edição de 28/11/2026. O MARÉ Legal, índice que acompanha a preparação publicada por estados e municípios para o El Niño 2026/2027, está em 42,6 de 100; o MARÉ Saúde, em 65,2 de 100. Na semana, nenhum município publicou plano para o El Niño e 12 municípios decretaram situação de emergência ou calamidade; 486.340 pessoas vivem nos municípios que decretaram. Nenhum estado mudou de faixa.\n\nDesde 29 de junho, 9 de 27 capitais têm plano localizado e 1323 municípios decretaram emergência ou calamidade. Cada registro, com documento, data e fonte, está em monitorelnino.com.br. O MARÉ é uma criação do Futura Evidence Lab."
+ "texto_pronto": "Edição de 29/11/2026. O MARÉ Legal, índice que acompanha a preparação publicada por estados e municípios para o El Niño 2026/2027, está em 42,6 de 100; o MARÉ Saúde, em 65,2 de 100. Na semana, nenhum município publicou plano para o El Niño e 12 municípios decretaram situação de emergência ou calamidade; 486.340 pessoas vivem nos municípios que decretaram. Nenhum estado mudou de faixa.\n\nDesde 29 de junho, 9 de 27 capitais têm plano localizado e 1323 municípios decretaram emergência ou calamidade. Cada registro, com documento, data e fonte, está em monitorelnino.com.br. O MARÉ é uma criação do Futura Evidence Lab."
 }

@@ -1,6 +1,6 @@
 {
  "_governanca": "Planos municipais de contingência de arboviroses julgados pela régua da camada de saúde, aplicada ao município (julgar_saude_municipal.py). Peso zero: não entra no índice. `municipios` guarda, por código IBGE, o plano mais forte promovido; município sem linha não teve plano promovido até o corte, o que não afirma que não haja plano.",
- "atualizado_em": "2026-11-28",
+ "atualizado_em": "2026-11-29",
  "municipios": {
   "2100303": {
    "municipio": "Aldeias Altas",
@@ -627,7 +627,9 @@
   "1600600": "nao_localizado",
   "1600709": "nao_localizado",
   "1700301": "nao_localizado",
+  "1701101": "citado",
   "1702109": "citado",
+  "1703909": "nao_localizado",
   "1704105": "nao_localizado",
   "1709500": "citado",
   "1714302": "nao_localizado",
@@ -653,7 +655,10 @@
   "2312908": "citado",
   "2408003": "nao_localizado",
   "2413805": "nao_localizado",
+  "2511707": "nao_localizado",
   "2512747": "nao_localizado",
+  "2515906": "nao_localizado",
+  "2515930": "nao_localizado",
   "2607901": "nao_localizado",
   "2611101": "nao_localizado",
   "2611606": "nao_localizado",
@@ -661,6 +666,7 @@
   "2700102": "nao_localizado",
   "2700201": "nao_localizado",
   "2700300": "nao_localizado",
+  "2700805": "nao_localizado",
   "2701001": "nao_localizado",
   "2701506": "nao_localizado",
   "2702355": "nao_localizado",
@@ -668,6 +674,8 @@
   "2703007": "nao_localizado",
   "2703106": "nao_localizado",
   "2703205": "nao_localizado",
+  "2703403": "nao_localizado",
+  "2703700": "nao_localizado",
   "2704005": "nao_localizado",
   "2704203": "nao_localizado",
   "2704302": "nao_localizado",
@@ -675,6 +683,7 @@
   "2704906": "nao_localizado",
   "2705002": "nao_localizado",
   "2705101": "nao_localizado",
+  "2705309": "nao_localizado",
   "2705507": "nao_localizado",
   "2705705": "nao_localizado",
   "2705903": "nao_localizado",
@@ -707,6 +716,7 @@
   "2900355": "nao_localizado",
   "2900702": "citado",
   "2900801": "nao_localizado",
+  "2900900": "nao_localizado",
   "2901205": "nao_localizado",
   "2901403": "nao_localizado",
   "2903201": "nao_localizado",
@@ -775,6 +785,8 @@
   "3525607": "nao_localizado",
   "3525904": "nao_localizado",
   "3526001": "nao_localizado",
+  "3526308": "nao_localizado",
+  "3527702": "nao_localizado",
   "3530003": "nao_localizado",
   "3530706": "citado",
   "3532868": "nao_localizado",
@@ -786,7 +798,9 @@
   "3536505": "nao_localizado",
   "3539608": "nao_localizado",
   "3540309": "nao_localizado",
+  "3541059": "nao_localizado",
   "3545209": "nao_localizado",
+  "3547007": "nao_localizado",
   "3547809": "nao_localizado",
   "3548708": "nao_localizado",
   "3549904": "nao_localizado",
@@ -808,6 +822,7 @@
   "4114005": "nao_localizado",
   "4119152": "nao_localizado",
   "4124301": "nao_localizado",
+  "4126702": "nao_localizado",
   "4302105": "nao_localizado",
   "4304200": "nao_localizado",
   "4305108": "nao_localizado",
@@ -6340,6 +6355,25 @@
    },
    "numero": "358/2026",
    "julgado_em": "2026-11-28"
+  },
+  "https://storage.maringa.pr.gov.br/1/df293a72-9c1e-4624-8edb-c1740f92930a.pdf": {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "categoria": null,
+   "data": "07/07/2020",
+   "ibge": "4115200",
+   "municipio": "Maringá",
+   "uf": "PR",
+   "url": "https://storage.maringa.pr.gov.br/1/df293a72-9c1e-4624-8edb-c1740f92930a.pdf",
+   "criterios": {
+    "2_citacao": {
+     "ok": false,
+     "trecho": ""
+    }
+   },
+   "numero": "871",
+   "julgado_em": "2026-11-29"
   }
  }
 }
