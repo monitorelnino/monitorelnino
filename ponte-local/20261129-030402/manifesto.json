@@ -1,0 +1,81 @@
+{
+ "ponte_local": "4",
+ "cliente": "MonitorElNinoBrasil/2.2.4 (+https://monitorelnino.com.br; ponte no Brasil, programa local v4)",
+ "gerado_em": "2026-11-29T03:04:37+00:00",
+ "itens": [
+  {
+   "url": "https://www.sinj.df.gov.br/sinj/Diario/c1684a96-a84a-3ea4-8a50-f50e08588e94/visualizar-pdf%2010.pdf",
+   "em": "2026-11-29T03:04:02+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://terraboa.pr.gov.br/wp-content/uploads/2026/03/PLANO-MUNICIPAL-DE-DEFESA-CIVIL.pdf",
+   "em": "2026-11-29T03:04:02+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://diariooficial.to.gov.br/busca?por=texto&texto=situa%C3%A7%C3%A3o+de+emerg%C3%AAncia&data-inicial=2026-06-29&data-final=2026-11-28",
+   "em": "2026-11-29T03:04:03+00:00",
+   "status": 200,
+   "tipo": "text/html; charset=UTF-8",
+   "final": "https://diariooficial.to.gov.br/busca?por=texto&texto=situa%C3%A7%C3%A3o+de+emerg%C3%AAncia&data-inicial=2026-06-29&data-final=2026-11-28",
+   "bytes": 16906,
+   "sha256": "68c858f1befd4bc08409c04d6b226186c5a3ad6cb9989e7c5dbb11d4ed8319e2"
+  },
+  {
+   "url": "https://www.sinj.df.gov.br/sinj/ashx/Datatable/ResultadoDePesquisaDiarioDatatable.ashx?tipo_pesquisa=diario&bbusca=sinj_diario&sEcho=1&iDisplayStart=0&iDisplayLength=100",
+   "em": "2026-11-29T03:04:06+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22reconhece%20a%20situa%C3%A7%C3%A3o%20de%20emerg%C3%AAncia%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=29-06-2026&publishTo=28-11-2026&delta=50",
+   "em": "2026-11-29T03:04:06+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://www.in.gov.br/leiturajornal?data=28-11-2026&secao=do1",
+   "em": "2026-11-29T03:04:07+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://www.in.gov.br/leiturajornal?data=28-11-2026&secao=do1e",
+   "em": "2026-11-29T03:04:10+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22reconhece%20o%20estado%20de%20calamidade%20p%C3%BAblica%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=29-06-2026&publishTo=28-11-2026&delta=50",
+   "em": "2026-11-29T03:04:13+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Autoriza%20a%20transfer%C3%AAncia%20de%20recursos%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=18-11-2026&publishTo=26-11-2026&delta=50",
+   "em": "2026-11-29T03:04:17+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Autoriza%20o%20empenho%20e%20a%20transfer%C3%AAncia%20de%20recursos%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=18-11-2026&publishTo=26-11-2026&delta=50",
+   "em": "2026-11-29T03:04:20+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Autoriza%20a%20transfer%C3%AAncia%20de%20recursos%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=19-11-2026&publishTo=27-11-2026&delta=50",
+   "em": "2026-11-29T03:04:24+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Autoriza%20o%20empenho%20e%20a%20transfer%C3%AAncia%20de%20recursos%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=19-11-2026&publishTo=27-11-2026&delta=50",
+   "em": "2026-11-29T03:04:27+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Autoriza%20a%20transfer%C3%AAncia%20de%20recursos%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=20-11-2026&publishTo=28-11-2026&delta=50",
+   "em": "2026-11-29T03:04:30+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Autoriza%20o%20empenho%20e%20a%20transfer%C3%AAncia%20de%20recursos%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=20-11-2026&publishTo=28-11-2026&delta=50",
+   "em": "2026-11-29T03:04:33+00:00",
+   "status": 404
+  }
+ ]
+}
