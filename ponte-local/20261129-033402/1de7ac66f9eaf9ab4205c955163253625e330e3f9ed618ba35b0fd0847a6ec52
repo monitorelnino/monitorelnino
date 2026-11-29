@@ -1,0 +1,1161 @@
+
+<!-- HTML do Layout do Template -->
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+
+<head>
+        <meta charset="utf-8">
+	<meta name="rights" content="CBMSC">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Portal do Corpo de Bombeiros Militar de Santa Catarina">
+	<meta name="twitter:description" content="Corpo de Bombeiros Militar de Santa Catarina">
+	<meta name="twitter:image" content="https://cbm.sc.gov.br/media/templates/site/portal_cbmsc/images/Logo.png">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta property="og:url" content="https://cbm.sc.gov.br/">
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="pt_BR">
+	<meta property="og:site_name" content="Portal CBMSC">
+	<meta property="og:title" content="Portal do Corpo de Bombeiros Militar de Santa Catarina">
+	<meta property="og:description" content="Corpo de Bombeiros Militar de Santa Catarina">
+	<meta property="og:image" content="https://cbm.sc.gov.br/media/templates/site/portal_cbmsc/images/Logo.png">
+	<meta name="description" content="Corpo de Bombeiros Militar de Santa Catarina">
+	<meta name="generator" content="Joomla! - Open Source Content Management">
+	<title>Portal do Corpo de Bombeiros Militar de Santa Catarina</title>
+	<link href="/media/templates/site/portal_cbmsc/images/favicon.png" rel="icon" type="image/png">
+	<link href="/media/templates/site/portal_cbmsc/images/favicon.ico" rel="alternate icon" type="image/vnd.microsoft.icon">
+	<link href="https://cbm.sc.gov.br/index.php/pesquisa-busca-inteligente?format=opensearch" rel="search" title="OpenSearch Portal CBMSC" type="application/opensearchdescription+xml">
+
+    <link href="/media/system/css/joomla-fontawesome.min.css?1f6d55" rel="lazy-stylesheet"><noscript><link href="/media/system/css/joomla-fontawesome.min.css?1f6d55" rel="stylesheet"></noscript>
+	<link href="/media/templates/site/cassiopeia/css/template.min.css?1f6d55" rel="stylesheet">
+	<link href="/media/templates/site/cassiopeia/css/global/colors_standard.min.css?1f6d55" rel="stylesheet">
+	<link href="/media/vendor/awesomplete/css/awesomplete.css?1.1.7" rel="stylesheet">
+	<link href="/media/templates/site/portal_cbmsc/css/portal.css?1f6d55" rel="stylesheet">
+	<link href="/media/com_icagenda/icicons/style.css?1f6d55" rel="stylesheet">
+	<link href="/modules/mod_carousel_banner/assets/css/style.min.css?v=3.0.0" rel="stylesheet">
+	<style>:root {
+		--hue: 214;
+		--template-bg-light: #f0f4fb;
+		--template-text-dark: #495057;
+		--template-text-light: #ffffff;
+		--template-link-color: var(--link-color);
+		--template-special-color: #001b4c;
+
+		/* Identidade Visual CBMSC */
+		--cbmsc-vermelho: #9b0e0e;
+		--cbmsc-vermelho-vivo: #ce0e2d;
+		--cbmsc-amarelo: #ffe300;
+		--cbmsc-azul: #001b4c;
+		--cbmsc-preto: #333333;
+		--cbmsc-branco: #ffffff;
+		--cbmsc-header-bg-image: url('https://cbm.sc.gov.br/images/logo_marcas/Faixas.png#joomlaImage://local-images/logo_marcas/Faixas.png?width=4000&amp;height=404');
+		--cbmsc-footer-bg-image: url('https://cbm.sc.gov.br/images/logo_marcas/Faixas.png#joomlaImage://local-images/logo_marcas/Faixas.png?width=4000&amp;height=404');
+
+		/* Sobrepõe as cores base herdadas do Cassiopeia com a identidade do CBMSC */
+		--cassiopeia-color-primary: #9b0e0e;
+		--cassiopeia-color-hover: #ce0e2d;
+		--link-color: #9b0e0e;
+		--link-color-rgb: 155, 14, 14;
+		--link-hover-color: #ce0e2d;
+		--link-hover-color-rgb: 206, 14, 45;
+		
+		--cbmsc-typo-body-family: 'Open Sans', Arial, sans-serif;
+--cbmsc-typo-body-weight: 400;
+--cbmsc-typo-body-size: 14px;
+--cbmsc-typo-h1-family: 'Roboto', Arial, sans-serif;
+--cbmsc-typo-h1-weight: 500;
+--cbmsc-typo-h1-size: 30px;
+--cbmsc-typo-h2-family: 'Roboto', Arial, sans-serif;
+--cbmsc-typo-h2-weight: 500;
+--cbmsc-typo-h2-size: 26px;
+--cbmsc-typo-h3-family: 'Roboto', Arial, sans-serif;
+--cbmsc-typo-h3-weight: 500;
+--cbmsc-typo-h3-size: 22px;
+--cbmsc-typo-h4-family: 'Roboto', Arial, sans-serif;
+--cbmsc-typo-h4-weight: 500;
+--cbmsc-typo-h4-size: 18px;
+--cbmsc-typo-h5-family: 'Roboto', Arial, sans-serif;
+--cbmsc-typo-h5-weight: 500;
+--cbmsc-typo-h5-size: 16px;
+--cbmsc-typo-h6-family: 'Roboto', Arial, sans-serif;
+--cbmsc-typo-h6-weight: 500;
+--cbmsc-typo-h6-size: 14px;
+
+	}</style>
+	<style>#carouselbanner-wrp-110 .banneritem .banneritem-inner {border-radius:15px!important;overflow: hidden!important;}</style>
+
+        <style>/* ========================================================
+1. LISTAGEM DE NOTÍCIAS (CARDS NO BLOG)
+   ======================================================== */
+
+.com-content-category-blog .blog-items .blog-item,
+.com-content-category-blog .blog-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 24px 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    display: grid;
+    grid-template-columns: 440px 1fr;
+    grid-template-areas:
+        "image   title"
+        "image   info"
+        "image   content";
+    column-gap: 28px;
+    row-gap: 10px;
+    align-items: start;
+}
+
+.com-content-category-blog .blog-item .item-image,
+.com-content-category-blog .blog-item .intro-image,
+.com-content-category-blog .blog-item figure,
+.com-content-category-blog .blog-item p:has(img) {
+    grid-area: image;
+    margin: 0 !important;
+    width: 100%;
+}
+
+.com-content-category-blog .blog-item .item-image img,
+.com-content-category-blog .blog-item .intro-image img,
+.com-content-category-blog .blog-item figure img,
+.com-content-category-blog .blog-item p img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+.com-content-category-blog .blog-item .page-header,
+.com-content-category-blog .blog-item h2 {
+    grid-area: title;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.com-content-category-blog .blog-item .page-header h2,
+.com-content-category-blog .blog-item h2 a {
+    font-size: 19px;
+    font-weight: 700;
+    color: #1e293b !important;
+    text-decoration: none !important;
+    line-height: 1.4;
+    display: block;
+}
+
+.com-content-category-blog .blog-item h2 a:hover {
+    color: #991b1b !important;
+}
+
+.com-content-category-blog .blog-item .article-info,
+.com-content-category-blog .blog-item [class*="article-info"] {
+    grid-area: info;
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.com-content-category-blog .blog-item p:not(:has(img)),
+.com-content-category-blog .blog-item .intro-text {
+    grid-area: content;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #475569;
+    margin: 0 0 12px 0;
+}
+
+.com-content-category-blog .blog-item .readmore {
+    grid-area: content;
+    align-self: end;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.com-content-category-blog .blog-item .readmore .btn {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    color: #334155;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 6px 16px;
+    border-radius: 4px;
+}
+
+.com-content-category-blog .blog-item .readmore .btn:hover {
+    background-color: #0f3a57;
+    border-color: #0f3a57;
+    color: #ffffff;
+}
+
+@media (max-width: 900px) {
+    .com-content-category-blog .blog-items .blog-item,
+    .com-content-category-blog .blog-item {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "title"
+            "info"
+            "image"
+            "content";
+    }
+
+    .com-content-category-blog .blog-item img {
+        height: auto;
+    }
+}
+
+
+/* ========================================================
+2. PÁGINA INTERNA DA NOTÍCIA (ARTIGO COMPLETO)
+   ======================================================== */
+
+/* Enquadramento centralizado a 900px */
+.com-content-article #content,
+.com-content-article main,
+.com-content-article .container,
+.com-content-article .com-content-article {
+    max-width: 900px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    box-sizing: border-box !important;
+    clear: both !important;
+}
+
+.com-content-article .item-page {
+    margin-top: 35px !important;
+    margin-bottom: 60px !important;
+    display: block !important;
+    clear: both !important;
+}
+
+/* Título */
+.com-content-article h1,
+.com-content-article .page-header h1,
+.com-content-article .page-header h2 {
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    color: #0f172a !important;
+    margin-bottom: 8px !important;
+    clear: both !important;
+}
+
+/* Data */
+.com-content-article .article-info {
+    font-size: 13px !important;
+    color: #64748b !important;
+    margin-bottom: 24px !important;
+    padding-bottom: 12px !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    clear: both !important;
+}
+
+/* Anula qualquer flutuação de imagem */
+.com-content-article .item-image,
+.com-content-article .article-image,
+.com-content-article .pull-left,
+.com-content-article .float-start,
+.com-content-article .float-left {
+    float: none !important;
+    margin: 0 0 25px 0 !important;
+    width: 100% !important;
+    clear: both !important;
+    display: block !important;
+}
+
+/* Imagem de Abertura Oficial */
+.com-content-article .item-image img,
+.com-content-article .article-image img {
+    width: 100% !important;
+    max-height: 520px !important;
+    object-fit: cover !important;
+    border-radius: 6px !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+/* Fotos inseridas no meio do texto (sem cortes) */
+.com-content-article p img,
+.com-content-article figure img {
+    max-width: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    max-height: 520px !important;
+    object-fit: contain !important;
+    border-radius: 6px !important;
+    display: block !important;
+    margin: 30px auto !important;
+    clear: both !important;
+}
+
+/* Texto dos parágrafos */
+.com-content-article p {
+    font-size: 16px !important;
+    line-height: 1.75 !important;
+    color: #334155 !important;
+    margin-bottom: 18px !important;
+    clear: both !important;
+    text-align: justify;
+}
+
+/* Caixa de créditos e hiperligações no final */
+.com-content-article p:has(a[href*="drive.google"]),
+.com-content-article p:has(strong:contains("Créditos")) {
+    background: #f8fafc !important;
+    border-left: 4px solid #b91c1c !important;
+    padding: 18px 22px !important;
+    border-radius: 0 6px 6px 0 !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    color: #475569 !important;
+    margin-top: 35px !important;
+    clear: both !important;
+    text-align: left !important;
+}
+
+.com-content-article a {
+    color: #0369a1 !important;
+    text-decoration: underline !important;
+}
+
+.com-content-article a:hover {
+    color: #b91c1c !important;
+}
+
+
+/* ========================================================
+3. OCULTAÇÃO GLOBAL DE BOTÕES DESABILITADOS (VAZIO)
+   ======================================================== */
+
+.com-content-article .btn_desabilitado,
+.com-content-article a.btn.btn_desabilitado,
+.item-page .btn_desabilitado,
+.item-page a.btn.btn_desabilitado,
+.pai_lista a.btn_desabilitado,
+.pai_lista_sci a.btn_desabilitado {
+    display: none !important;
+}
+
+
+/* ========================================================
+4. ÁREA DO BOMBEIRO - BOTÕES VERMELHOS DE SISTEMAS
+   ======================================================== */
+
+/* Transforma o texto de links em tabelas antigas em branco */
+.com-content-article table a,
+.com-content-article td a,
+.item-page table a,
+.item-page td a {
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: 13px !important;
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+.com-content-article table a:hover,
+.com-content-article td a:hover,
+.item-page table a:hover,
+.item-page td a:hover {
+    color: #f1f5f9 !important;
+    text-decoration: none !important;
+}
+
+/* Botões ativos da grade da Área do Bombeiro (exclui os desabilitados) */
+.com-content-article .pai_lista a.btn_sistemas:not(.btn_desabilitado),
+.item-page .pai_lista a.btn_sistemas:not(.btn_desabilitado) {
+    background-color: #b91c1c !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    padding: 12px 10px !important;
+    min-height: 48px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    line-height: 1.25 !important;
+    border-radius: 5px !important;
+}
+
+.com-content-article .pai_lista a.btn_sistemas:not(.btn_desabilitado):hover,
+.item-page .pai_lista a.btn_sistemas:not(.btn_desabilitado):hover {
+    background-color: #991b1b !important;
+    color: #f1f5f9 !important;
+}
+
+
+/* ========================================================
+5. BOTÕES DE ACESSO ÀS GALERIAS (CMT, SUBCMT, CHEFE EM)
+   ======================================================== */
+
+.com-content-article a[href*="galeria"]:not(.btn_sistemas):not(.btn_sistemas_sci),
+.item-page a[href*="galeria"]:not(.btn_sistemas):not(.btn_sistemas_sci) {
+    background-color: #b91c1c !important;
+    border: 1px solid #991b1b !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-weight: 700 !important;
+    padding: 10px 20px !important;
+    border-radius: 5px !important;
+    display: inline-block !important;
+    transition: background-color 0.2s ease, transform 0.1s ease !important;
+}
+
+.com-content-article a[href*="galeria"]:not(.btn_sistemas):not(.btn_sistemas_sci) *,
+.item-page a[href*="galeria"]:not(.btn_sistemas):not(.btn_sistemas_sci) * {
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.com-content-article a[href*="galeria"]:not(.btn_sistemas):not(.btn_sistemas_sci):hover,
+.item-page a[href*="galeria"]:not(.btn_sistemas):not(.btn_sistemas_sci):hover {
+    background-color: #991b1b !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    transform: translateY(-1px) !important;
+}
+
+
+/* ========================================================
+6. GALERIA DE COMANDANTES (MOLDURAS E PLACAS)
+   ======================================================== */
+
+/* Títulos das seções (Força Pública, PM, CBMSC) */
+.com-content-article div[style*="text-align: center"] strong,
+.galeria strong {
+    display: block;
+    font-size: 16px;
+    color: #0f172a;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Grade responsiva de 4 colunas no desktop, 2 no telemóvel */
+.com-content-article .galeria:has(a),
+.item-page .galeria:has(a) {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)) !important;
+    gap: 28px 20px !important;
+    margin: 25px 0 40px 0 !important;
+    align-items: start !important;
+}
+
+/* Card individual de cada Comandante */
+.com-content-article .galeria a,
+.item-page .galeria a {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-decoration: none !important;
+    color: #1e293b !important;
+    transition: transform 0.2s ease !important;
+    width: 100% !important;
+}
+
+.com-content-article .galeria a:hover,
+.item-page .galeria a:hover {
+    transform: translateY(-4px) !important;
+}
+
+/* Moldura prateada em relevo ao redor da fotografia */
+.com-content-article .galeria a img,
+.item-page .galeria a img {
+    width: 100% !important;
+    max-width: 230px !important;
+    height: 290px !important;
+    object-fit: cover !important;
+    object-position: top center !important;
+    margin: 0 0 10px 0 !important;
+    padding: 5px !important;
+    background: linear-gradient(145deg, #ffffff, #cbd5e1) !important;
+    border: 2px solid #94a3b8 !important;
+    border-radius: 2px !important;
+    box-shadow: 
+        inset 0 0 0 2px #f8fafc,
+        inset 0 0 0 4px #64748b,
+        0 4px 10px rgba(0, 0, 0, 0.18) !important;
+    box-sizing: border-box !important;
+}
+
+/* Placas metálicas cinzas para Posto/Nome (1º <p>) e Período (2º <p>) */
+.com-content-article .galeria a p,
+.item-page .galeria a p {
+    width: 100% !important;
+    max-width: 230px !important;
+    margin: 0 0 6px 0 !important;
+    padding: 8px 6px !important;
+    background: linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 50%, #94a3b8 100%) !important;
+    border: 1px solid #94a3b8 !important;
+    border-top-color: #f8fafc !important;
+    border-left-color: #f1f5f9 !important;
+    border-radius: 2px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15) !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
+    color: #0f172a !important;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8) !important;
+    box-sizing: border-box !important;
+    line-height: 1.35 !important;
+    min-height: 44px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Placa 1: Posto e Nome (negrito) */
+.com-content-article .galeria a p:first-of-type,
+.item-page .galeria a p:first-of-type {
+    font-size: 11.5px !important;
+    font-weight: 700 !important;
+}
+
+/* Placa 2: Datas / Períodos de comando */
+.com-content-article .galeria a p:last-of-type,
+.item-page .galeria a p:last-of-type {
+    font-size: 10.5px !important;
+    font-weight: 600 !important;
+    color: #1e293b !important;
+}
+
+/* Mobile: exatamente 2 colunas lado a lado igual ao print antigo */
+@media (max-width: 600px) {
+    .com-content-article .galeria:has(a),
+    .item-page .galeria:has(a) {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 18px 12px !important;
+    }
+
+    .com-content-article .galeria a img,
+    .item-page .galeria a img {
+        height: 220px !important;
+    }
+
+    .com-content-article .galeria a p:first-of-type {
+        font-size: 10px !important;
+    }
+
+    .com-content-article .galeria a p:last-of-type {
+        font-size: 9.5px !important;
+    }
+}
+
+
+/* ========================================================
+7. SISTEMAS SCI - RESTAURAÇÃO DOS CARTÕES BRANCOS
+   ======================================================== */
+
+/* Grade de 3 colunas bem espaçadas */
+.pai_lista_sci {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 18px !important;
+    margin-top: 25px !important;
+}
+
+/* Estilo individual de cada cartão SCI (sobrescreve o vermelho global) */
+.com-content-article .pai_lista_sci a.btn_sistemas_sci:not(.btn_desabilitado),
+.item-page .pai_lista_sci a.btn_sistemas_sci:not(.btn_desabilitado) {
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 6px !important;
+    padding: 16px 18px !important;
+    height: auto !important;
+    min-height: 76px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 16px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03) !important;
+    text-align: left !important;
+    transition: all 0.2s ease !important;
+}
+
+/* Ícone vermelho à esquerda */
+.com-content-article .pai_lista_sci a.btn_sistemas_sci i,
+.item-page .pai_lista_sci a.btn_sistemas_sci i {
+    color: #b91c1c !important;
+    font-size: 28px !important;
+    width: 36px !important;
+    text-align: center !important;
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+}
+
+/* Texto azul escuro / institucional visível à direita */
+.com-content-article .pai_lista_sci a.btn_sistemas_sci div,
+.com-content-article .pai_lista_sci a.btn_sistemas_sci span,
+.item-page .pai_lista_sci a.btn_sistemas_sci div {
+    color: #0369a1 !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    text-decoration: underline !important;
+    margin: 0 !important;
+    position: static !important;
+}
+
+/* Efeito ao passar o rato (hover) */
+.com-content-article .pai_lista_sci a.btn_sistemas_sci:hover,
+.item-page .pai_lista_sci a.btn_sistemas_sci:hover {
+    background-color: #f8fafc !important;
+    border-color: #94a3b8 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08) !important;
+}
+
+.com-content-article .pai_lista_sci a.btn_sistemas_sci:hover div {
+    color: #b91c1c !important;
+}
+
+/* Oculta rigorosamente os botões desabilitados na grade SCI */
+.com-content-article .pai_lista_sci a.btn_sistemas_sci.btn_desabilitado,
+.item-page .pai_lista_sci a.btn_sistemas_sci.btn_desabilitado,
+.pai_lista_sci a.btn_desabilitado {
+    display: none !important;
+}
+
+/* Responsividade para ecrãs menores */
+@media (max-width: 900px) {
+    .pai_lista_sci {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .pai_lista_sci {
+        grid-template-columns: 1fr !important;
+    }
+}</style>
+        <!-- <link href="/joomla/Joomla6_Teste/media/templates/site/portal_cbmsc/css/custom.css" rel="stylesheet"/> -->
+    <script type="application/json" class="joomla-script-options new">{"joomla.jtext":{"MOD_FINDER_SEARCH_VALUE":"Pesquisar &hellip;","COM_FINDER_SEARCH_FORM_LIST_LABEL":"Resultados da busca","JLIB_JS_AJAX_ERROR_OTHER":"Ocorreu um erro ao buscar os dados JSON: código de status HTTP %s.","JLIB_JS_AJAX_ERROR_PARSE":"Ocorreu um erro de execução ao processar os seguintes dados JSON:<br><code style=\"color:inherit;white-space:pre-wrap;padding:0;margin:0;border:0;background:inherit;\">%s<\/code>"},"finder-search":{"url":"\/index.php\/component\/finder?task=suggestions.suggest&format=json&tmpl=component"},"system.paths":{"root":"","rootFull":"https:\/\/cbm.sc.gov.br\/","base":"","baseFull":"https:\/\/cbm.sc.gov.br\/"},"csrf.token":"a141c570cdb51a24ca1d77375f260b3e"}</script>
+	<script src="/media/system/js/core.min.js?1f6d55"></script>
+	<script src="/media/templates/site/cassiopeia/js/template.min.js?1f6d55" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/offcanvas.min.js?5.3.8" type="module"></script>
+	<script src="/media/templates/site/portal_cbmsc/js/portal.js?1f6d55"></script>
+	<script src="/media/vendor/awesomplete/js/awesomplete.min.js?1.1.7" defer></script>
+	<script src="/media/com_finder/js/finder.min.js?1f6d55" type="module"></script>
+	<script src="/modules/mod_carousel_banner/assets/js/tiny-slider.min.js?v=3.0.0"></script>
+	<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://cbm.sc.gov.br/#/schema/Organization/base","name":"Portal CBMSC","url":"https://cbm.sc.gov.br/"},{"@type":"WebSite","@id":"https://cbm.sc.gov.br/#/schema/WebSite/base","url":"https://cbm.sc.gov.br/","name":"Portal CBMSC","publisher":{"@id":"https://cbm.sc.gov.br/#/schema/Organization/base"},"potentialAction":{"@type":"SearchAction","target":"https://cbm.sc.gov.br/index.php/pesquisa-busca-inteligente?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://cbm.sc.gov.br/#/schema/WebPage/base","url":"https://cbm.sc.gov.br/","name":"Portal do Corpo de Bombeiros Militar de Santa Catarina","description":"Corpo de Bombeiros Militar de Santa Catarina","isPartOf":{"@id":"https://cbm.sc.gov.br/#/schema/WebSite/base"},"about":{"@id":"https://cbm.sc.gov.br/#/schema/Organization/base"},"inLanguage":"pt-BR"}]}</script>
+	<script>document.addEventListener('DOMContentLoaded', function(event) { 
+	document.getElementById('carouselbanner-wrp-110').style.display = 'block'; // show
+});</script>
+
+    <link rel="stylesheet" type="text/css" href="/media/smartslider3/src/SmartSlider3/Application/Frontend/Assets/dist/smartslider.min.css?ver=25b00e2c" media="all">
+<link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?display=swap&amp;family=Roboto%3A300%2C400" media="all">
+<style data-related="n2-ss-3">div#n2-ss-3 .n2-ss-slider-1{display:grid;position:relative;}div#n2-ss-3 .n2-ss-slider-2{display:grid;position:relative;overflow:hidden;padding:0px 0px 0px 0px;border:0px solid RGBA(62,62,62,1);border-radius:0px;background-clip:padding-box;background-repeat:repeat;background-position:50% 50%;background-size:cover;background-attachment:scroll;z-index:1;}div#n2-ss-3:not(.n2-ss-loaded) .n2-ss-slider-2{background-image:none !important;}div#n2-ss-3 .n2-ss-slider-3{display:grid;grid-template-areas:'cover';position:relative;overflow:hidden;z-index:10;}div#n2-ss-3 .n2-ss-slider-3 > *{grid-area:cover;}div#n2-ss-3 .n2-ss-slide-backgrounds,div#n2-ss-3 .n2-ss-slider-3 > .n2-ss-divider{position:relative;}div#n2-ss-3 .n2-ss-slide-backgrounds{z-index:10;}div#n2-ss-3 .n2-ss-slide-backgrounds > *{overflow:hidden;}div#n2-ss-3 .n2-ss-slide-background{transform:translateX(-100000px);}div#n2-ss-3 .n2-ss-slider-4{place-self:center;position:relative;width:100%;height:100%;z-index:20;display:grid;grid-template-areas:'slide';}div#n2-ss-3 .n2-ss-slider-4 > *{grid-area:slide;}div#n2-ss-3.n2-ss-full-page--constrain-ratio .n2-ss-slider-4{height:auto;}div#n2-ss-3 .n2-ss-slide{display:grid;place-items:center;grid-auto-columns:100%;position:relative;z-index:20;-webkit-backface-visibility:hidden;transform:translateX(-100000px);}div#n2-ss-3 .n2-ss-slide{perspective:1500px;}div#n2-ss-3 .n2-ss-slide-active{z-index:21;}.n2-ss-background-animation{position:absolute;top:0;left:0;width:100%;height:100%;z-index:3;}div#n2-ss-3 .n2-ss-button-container,div#n2-ss-3 .n2-ss-button-container a{display:block;}div#n2-ss-3 .n2-ss-button-container--non-full-width,div#n2-ss-3 .n2-ss-button-container--non-full-width a{display:inline-block;}div#n2-ss-3 .n2-ss-button-container.n2-ss-nowrap{white-space:nowrap;}div#n2-ss-3 .n2-ss-button-container a div{display:inline;font-size:inherit;text-decoration:inherit;color:inherit;line-height:inherit;font-family:inherit;font-weight:inherit;}div#n2-ss-3 .n2-ss-button-container a > div{display:inline-flex;align-items:center;vertical-align:top;}div#n2-ss-3 .n2-ss-button-container span{font-size:100%;vertical-align:baseline;}div#n2-ss-3 .n2-ss-button-container a[data-iconplacement="left"] span{margin-right:0.3em;}div#n2-ss-3 .n2-ss-button-container a[data-iconplacement="right"] span{margin-left:0.3em;}div#n2-ss-3 .nextend-arrow{cursor:pointer;overflow:hidden;line-height:0 !important;z-index:18;-webkit-user-select:none;}div#n2-ss-3 .nextend-arrow img{position:relative;display:block;}div#n2-ss-3 .nextend-arrow img.n2-arrow-hover-img{display:none;}div#n2-ss-3 .nextend-arrow:FOCUS img.n2-arrow-hover-img,div#n2-ss-3 .nextend-arrow:HOVER img.n2-arrow-hover-img{display:inline;}div#n2-ss-3 .nextend-arrow:FOCUS img.n2-arrow-normal-img,div#n2-ss-3 .nextend-arrow:HOVER img.n2-arrow-normal-img{display:none;}div#n2-ss-3 .nextend-arrow-animated{overflow:hidden;}div#n2-ss-3 .nextend-arrow-animated > div{position:relative;}div#n2-ss-3 .nextend-arrow-animated .n2-active{position:absolute;}div#n2-ss-3 .nextend-arrow-animated-fade{transition:background 0.3s, opacity 0.4s;}div#n2-ss-3 .nextend-arrow-animated-horizontal > div{transition:all 0.4s;transform:none;}div#n2-ss-3 .nextend-arrow-animated-horizontal .n2-active{top:0;}div#n2-ss-3 .nextend-arrow-previous.nextend-arrow-animated-horizontal .n2-active{left:100%;}div#n2-ss-3 .nextend-arrow-next.nextend-arrow-animated-horizontal .n2-active{right:100%;}div#n2-ss-3 .nextend-arrow-previous.nextend-arrow-animated-horizontal:HOVER > div,div#n2-ss-3 .nextend-arrow-previous.nextend-arrow-animated-horizontal:FOCUS > div{transform:translateX(-100%);}div#n2-ss-3 .nextend-arrow-next.nextend-arrow-animated-horizontal:HOVER > div,div#n2-ss-3 .nextend-arrow-next.nextend-arrow-animated-horizontal:FOCUS > div{transform:translateX(100%);}div#n2-ss-3 .nextend-arrow-animated-vertical > div{transition:all 0.4s;transform:none;}div#n2-ss-3 .nextend-arrow-animated-vertical .n2-active{left:0;}div#n2-ss-3 .nextend-arrow-previous.nextend-arrow-animated-vertical .n2-active{top:100%;}div#n2-ss-3 .nextend-arrow-next.nextend-arrow-animated-vertical .n2-active{bottom:100%;}div#n2-ss-3 .nextend-arrow-previous.nextend-arrow-animated-vertical:HOVER > div,div#n2-ss-3 .nextend-arrow-previous.nextend-arrow-animated-vertical:FOCUS > div{transform:translateY(-100%);}div#n2-ss-3 .nextend-arrow-next.nextend-arrow-animated-vertical:HOVER > div,div#n2-ss-3 .nextend-arrow-next.nextend-arrow-animated-vertical:FOCUS > div{transform:translateY(100%);}div#n2-ss-3 .n2-ss-control-bullet{visibility:hidden;text-align:center;justify-content:center;z-index:14;}div#n2-ss-3 .n2-ss-control-bullet--calculate-size{left:0 !important;}div#n2-ss-3 .n2-ss-control-bullet-horizontal.n2-ss-control-bullet-fullsize{width:100%;}div#n2-ss-3 .n2-ss-control-bullet-vertical.n2-ss-control-bullet-fullsize{height:100%;flex-flow:column;}div#n2-ss-3 .nextend-bullet-bar{display:inline-flex;vertical-align:top;visibility:visible;align-items:center;flex-wrap:wrap;}div#n2-ss-3 .n2-bar-justify-content-left{justify-content:flex-start;}div#n2-ss-3 .n2-bar-justify-content-center{justify-content:center;}div#n2-ss-3 .n2-bar-justify-content-right{justify-content:flex-end;}div#n2-ss-3 .n2-ss-control-bullet-vertical > .nextend-bullet-bar{flex-flow:column;}div#n2-ss-3 .n2-ss-control-bullet-fullsize > .nextend-bullet-bar{display:flex;}div#n2-ss-3 .n2-ss-control-bullet-horizontal.n2-ss-control-bullet-fullsize > .nextend-bullet-bar{flex:1 1 auto;}div#n2-ss-3 .n2-ss-control-bullet-vertical.n2-ss-control-bullet-fullsize > .nextend-bullet-bar{height:100%;}div#n2-ss-3 .nextend-bullet-bar .n2-bullet{cursor:pointer;transition:background-color 0.4s;}div#n2-ss-3 .nextend-bullet-bar .n2-bullet.n2-active{cursor:default;}div#n2-ss-3 div.n2-ss-bullet-thumbnail-container{position:absolute;z-index:10000000;}div#n2-ss-3 .n2-ss-bullet-thumbnail-container .n2-ss-bullet-thumbnail{background-size:cover;background-repeat:no-repeat;background-position:center;}div#n2-ss-3 .n-uc-15296985c907c-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover{font-family: 'Roboto','Arial';color: #ffffff;font-size:225%;text-shadow: none;line-height: 1.5;font-weight: normal;font-style: normal;text-decoration: none;text-align: inherit;letter-spacing: normal;word-spacing: normal;text-transform: none;font-weight: 400;}div#n2-ss-3 .n2-style-654fb965c533036469fbf99fa08e4336-heading{background: RGBA(255,255,255,0);opacity:1;padding:0px 0px 0px 0px ;box-shadow: none;border: 0px solid RGBA(0,0,0,1);border-radius:0px;}div#n2-ss-3 .n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link a{font-family: 'Roboto','Arial';color: #000000;font-size:87.5%;text-shadow: none;line-height: 1.5;font-weight: normal;font-style: normal;text-decoration: none;text-align: center;letter-spacing: normal;word-spacing: normal;text-transform: none;font-weight: 400;}div#n2-ss-3 .n2-style-5bf1babe47d039d5e964f32ac069838a-heading{background: #ffd700;opacity:1;padding:10px 30px 10px 30px ;box-shadow: none;border: 0px solid RGBA(0,0,0,1);border-radius:4px;}div#n2-ss-3 .n-uc-42NrdblprXJH-inner{--n2bgimage:URL("/images/2026/Mês_11/CONABOM/IMG-20261125-WA0103.jpg");background-position:50% 50%,40% 44%;}div#n2-ss-3 .n-uc-IvWLL7A4FDTe-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-G38whsq0W1rw-inner{--n2bgimage:URL("/images/2026/Mês_11/IMG_0108.JPG%201.jpeg");background-position:50% 50%,44% 60%;}div#n2-ss-3 .n-uc-aRJTYdIPJ1t4-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-zJ9yEkSpOkYZ-inner{--n2bgimage:URL("/images/2026/Mês_11/WhatsApp%20Image%202026-11-17%20at%2022.08.543.jpeg");background-position:50% 50%,53% 93%;}div#n2-ss-3 .n-uc-w1uEGVK4feWX-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-cP88uw2tY8rd-inner{--n2bgimage:URL("/images/2026/Mês_11/WhatsAppImage2026-11-13at190552.jpeg");background-position:50% 50%,36% 83%;}div#n2-ss-3 .n-uc-5seSVpDBlOHf-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-caYtkdBc0BcY-inner{--n2bgimage:URL("/images/2026/WhatsApp_Image_2026-11-05_at_13.03.13.jpeg");background-position:50% 50%,42% 42%;}div#n2-ss-3 .n-uc-c3kjRJG6jR0i-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-6ZAl0p1A3kt1-inner{--n2bgimage:URL("/images/2026/Mês_11/WhatsApp%20Image%202026-11-11%20at%2019.20.29%201%201.jpeg");background-position:50% 50%,34% 57%;}div#n2-ss-3 .n-uc-3l4GUT0SpCRI-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-arDubXga5xLW-inner{--n2bgimage:URL("/images/2026/Mês_11/WhatsApp%20Image%202026-11-11%20at%2018.30.58.jpeg");background-position:50% 50%,42% 42%;}div#n2-ss-3 .n-uc-fbEVB9sdBYmd-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-bcriVmz6KoRR-inner{--n2bgimage:URL("/images/2026/WhatsApp_Image_2026-11-04_at_18.36.16.jpeg");background-position:50% 50%,47% 49%;}div#n2-ss-3 .n-uc-xuMswVlSs1NK-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-zPoPYSPzOcKF-inner{--n2bgimage:URL("/images/2026/WhatsApp_Image_2026-11-04_at_13.21.18.jpeg");background-position:50% 50%,53% 32%;}div#n2-ss-3 .n-uc-6vVivK6qt6xl-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-9UeAQrBUmSyD-inner{--n2bgimage:URL("/images/2026/IMG_9387.jpg");background-position:50% 50%,44% 64%;}div#n2-ss-3 .n-uc-mNE6NfoCbyME-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-XMYz6xQaxD1Z-inner{--n2bgimage:URL("/images/sliders/SugestodeImagem.png");background-position:50% 50%,26% 2%;}div#n2-ss-3 .n-uc-T2vqfkRVNX6Z-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-E4gyfluGfyzC-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n-uc-9onCod3UXYzi-inner{background-color:RGBA(0,0,0,0.67);}div#n2-ss-3 .n2-style-56e12a53d3cf1bc6b8e13b23228f8267-heading{background: RGBA(255,255,255,0);opacity:1;padding:30px 10px 30px 10px ;box-shadow: none;border: 1px none RGBA(0,0,0,1);border-radius:10px;}div#n2-ss-3 .n2-style-56e12a53d3cf1bc6b8e13b23228f8267-heading:Hover, div#n2-ss-3 .n2-style-56e12a53d3cf1bc6b8e13b23228f8267-heading:ACTIVE, div#n2-ss-3 .n2-style-56e12a53d3cf1bc6b8e13b23228f8267-heading:FOCUS{border: 1px none RGBA(170,17,17,1);}div#n2-ss-3 .n2-style-4a5919d2abf818925387554a69d7834a-dot{background: RGBA(0,0,0,0.67);opacity:1;padding:5px 5px 5px 5px ;box-shadow: none;border: 0px solid RGBA(0,0,0,1);border-radius:50px;margin:4px;}div#n2-ss-3 .n2-style-4a5919d2abf818925387554a69d7834a-dot.n2-active, div#n2-ss-3 .n2-style-4a5919d2abf818925387554a69d7834a-dot:HOVER, div#n2-ss-3 .n2-style-4a5919d2abf818925387554a69d7834a-dot:FOCUS{background: #aa1111;}div#n2-ss-3 .n2-style-903fe6238e839b1f207ceb23fad2e55d-simple{background: RGBA(0,0,0,0.5);opacity:1;padding:3px 3px 3px 3px ;box-shadow: none;border: 0px solid RGBA(0,0,0,1);border-radius:3px;margin:5px;}div#n2-ss-3 .n2-ss-slide-limiter{max-width:1400px;}div#n2-ss-3 .n-uc-mJf77B4VUYqU{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-c3rC92la5avK-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-c3rC92la5avK{align-self:center;}div#n2-ss-3 .n-uc-15296985c907c-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-15296985c907c-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-15296985c907c-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-1502d7b4b0a06-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-1502d7b4b0a06{width:50%}div#n2-ss-3 .n-uc-12396b91bbffc{height:autopx}div#n2-ss-3 .n-uc-15d1afaf5704b-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-15d1afaf5704b{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-a0kKvqlrIrJu{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-42NrdblprXJH-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-42NrdblprXJH{align-self:center;}div#n2-ss-3 .n-uc-IvWLL7A4FDTe-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-IvWLL7A4FDTe-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-IvWLL7A4FDTe-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-P4aPXnLcWFgt-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-P4aPXnLcWFgt{width:50%}div#n2-ss-3 .n-uc-aC4oFaVCKPp2{height:autopx}div#n2-ss-3 .n-uc-fCjpgdelV6xl-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-fCjpgdelV6xl{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-FohiLDk9ozaW{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-G38whsq0W1rw-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-G38whsq0W1rw{align-self:center;}div#n2-ss-3 .n-uc-aRJTYdIPJ1t4-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-aRJTYdIPJ1t4-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-aRJTYdIPJ1t4-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-OSpqm35wdPAY-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-OSpqm35wdPAY{width:50%}div#n2-ss-3 .n-uc-kbgqpjPUJdjs{height:autopx}div#n2-ss-3 .n-uc-IVX3mYwDPIB5-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-IVX3mYwDPIB5{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-IbqjTBYM2zEF{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-zJ9yEkSpOkYZ-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-zJ9yEkSpOkYZ{align-self:center;}div#n2-ss-3 .n-uc-w1uEGVK4feWX-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-w1uEGVK4feWX-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-w1uEGVK4feWX-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-DHsOqxDaev1y-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-DHsOqxDaev1y{width:50%}div#n2-ss-3 .n-uc-4xew9joe8OZd{height:autopx}div#n2-ss-3 .n-uc-mepow4hPvZzR-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-mepow4hPvZzR{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-H2eimyj5goNz{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-cP88uw2tY8rd-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-cP88uw2tY8rd{align-self:center;}div#n2-ss-3 .n-uc-5seSVpDBlOHf-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-5seSVpDBlOHf-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-5seSVpDBlOHf-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-ti0NkwISWJQS-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-ti0NkwISWJQS{width:50%}div#n2-ss-3 .n-uc-WGgEcaTLxY5M{height:autopx}div#n2-ss-3 .n-uc-mYzeN1ARSfvk-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-mYzeN1ARSfvk{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-sqjdopZfn9OS{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-caYtkdBc0BcY-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-caYtkdBc0BcY{align-self:center;}div#n2-ss-3 .n-uc-c3kjRJG6jR0i-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-c3kjRJG6jR0i-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-c3kjRJG6jR0i-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-TuRoON01w1Ls-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-TuRoON01w1Ls{width:50%}div#n2-ss-3 .n-uc-EdKkt5evBiNP{height:autopx}div#n2-ss-3 .n-uc-oWALwRvMNE5u-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-oWALwRvMNE5u{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-UKQe4r8T9nDP{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-6ZAl0p1A3kt1-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-6ZAl0p1A3kt1{align-self:center;}div#n2-ss-3 .n-uc-3l4GUT0SpCRI-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-3l4GUT0SpCRI-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-3l4GUT0SpCRI-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-dQMqASltDcDg-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-dQMqASltDcDg{width:50%}div#n2-ss-3 .n-uc-MA48KsB3OAaX{height:autopx}div#n2-ss-3 .n-uc-QucCTl3zmvzv-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-QucCTl3zmvzv{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-PdBKpr7CyBd9{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-arDubXga5xLW-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-arDubXga5xLW{align-self:center;}div#n2-ss-3 .n-uc-fbEVB9sdBYmd-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-fbEVB9sdBYmd-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-fbEVB9sdBYmd-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-6HTjXv7S849y-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-6HTjXv7S849y{width:50%}div#n2-ss-3 .n-uc-tWi3bAebdoZB{height:autopx}div#n2-ss-3 .n-uc-DCuPUNRc4TqS-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-DCuPUNRc4TqS{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-8QSSs16ubzj8{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-bcriVmz6KoRR-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-bcriVmz6KoRR{align-self:center;}div#n2-ss-3 .n-uc-xuMswVlSs1NK-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-xuMswVlSs1NK-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-xuMswVlSs1NK-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-yU6TOHMqVzjq-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-yU6TOHMqVzjq{width:50%}div#n2-ss-3 .n-uc-llI1LQ58pJqN{height:autopx}div#n2-ss-3 .n-uc-0KBXdqa9vlBr-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-0KBXdqa9vlBr{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-ZmeCtYYM0gQo{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-zPoPYSPzOcKF-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-zPoPYSPzOcKF{align-self:center;}div#n2-ss-3 .n-uc-6vVivK6qt6xl-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-6vVivK6qt6xl-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-6vVivK6qt6xl-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-Yj5q48dU4kEm-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-Yj5q48dU4kEm{width:50%}div#n2-ss-3 .n-uc-LMYDOBu1bi8A{height:autopx}div#n2-ss-3 .n-uc-B5QtXrGgVEnz-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-B5QtXrGgVEnz{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-Xdui4Ak07mJ2{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-9UeAQrBUmSyD-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-9UeAQrBUmSyD{align-self:center;}div#n2-ss-3 .n-uc-mNE6NfoCbyME-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-mNE6NfoCbyME-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-mNE6NfoCbyME-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-6BxlpG85c8ZJ-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-6BxlpG85c8ZJ{width:50%}div#n2-ss-3 .n-uc-kss1N1wGTlpw{height:autopx}div#n2-ss-3 .n-uc-wyWqe0rPTymv-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-wyWqe0rPTymv{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-JwRr5OSGt3ZZ{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-XMYz6xQaxD1Z-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-XMYz6xQaxD1Z{align-self:center;}div#n2-ss-3 .n-uc-T2vqfkRVNX6Z-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-T2vqfkRVNX6Z-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-T2vqfkRVNX6Z-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-xqVJVS5NJOSL-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-xqVJVS5NJOSL{width:50%}div#n2-ss-3 .n-uc-TOADGiIBfNfK{height:autopx}div#n2-ss-3 .n-uc-o3cvDDJ7fgK7-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-o3cvDDJ7fgK7{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-zUGv3vjYuMl0{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-LuFO4Agmx2Lh-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-LuFO4Agmx2Lh{align-self:center;}div#n2-ss-3 .n-uc-E4gyfluGfyzC-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-E4gyfluGfyzC-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-E4gyfluGfyzC-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-pX3iO2Yn8gee-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-pX3iO2Yn8gee{width:50%}div#n2-ss-3 .n-uc-BGC8ZQlnFmSv{height:autopx}div#n2-ss-3 .n-uc-qApIqB8OWaEI-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-qApIqB8OWaEI{max-width: 160px;width:50%}div#n2-ss-3 .n-uc-AL0Lka6SunfN{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-Ypir9P14HurC-inner{padding:0px 0px 0px 0px;justify-content:flex-end}div#n2-ss-3 .n-uc-Ypir9P14HurC{align-self:center;}div#n2-ss-3 .n-uc-9onCod3UXYzi-inner{padding:10px 10px 10px 10px}div#n2-ss-3 .n-uc-9onCod3UXYzi-inner > .n2-ss-layer-row-inner{width:calc(100% + 21px);margin:-10px;flex-wrap:nowrap;}div#n2-ss-3 .n-uc-9onCod3UXYzi-inner > .n2-ss-layer-row-inner > .n2-ss-layer[data-sstype="col"]{margin:10px}div#n2-ss-3 .n-uc-SL15CG6yefPQ-inner{padding:10px 10px 10px 10px;text-align:left;--ssselfalign:var(--ss-fs);;justify-content:flex-start}div#n2-ss-3 .n-uc-SL15CG6yefPQ{width:50%}div#n2-ss-3 .n-uc-ghvGEHP73Ukf{height:autopx}div#n2-ss-3 .n-uc-TgCma1VdQ0cV-inner{padding:0px 0px 0px 0px;text-align:center;--ssselfalign:center;;justify-content:center}div#n2-ss-3 .n-uc-TgCma1VdQ0cV{max-width: 160px;width:50%}div#n2-ss-3 .n2-ss-slider-1{min-height:200px;}div#n2-ss-3 .nextend-arrow img{width: 32px}@media (min-width: 1200px){div#n2-ss-3 [data-hide-desktopportrait="1"]{display: none !important;}}@media (orientation: landscape) and (max-width: 1199px) and (min-width: 901px),(orientation: portrait) and (max-width: 1199px) and (min-width: 701px){div#n2-ss-3 .n2-ss-slide-limiter{max-width:980px;}div#n2-ss-3 .n-uc-15296985c907c-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-1502d7b4b0a06{width:50%}div#n2-ss-3 .n-uc-15d1afaf5704b{width:50%}div#n2-ss-3 .n-uc-IvWLL7A4FDTe-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-P4aPXnLcWFgt{width:50%}div#n2-ss-3 .n-uc-fCjpgdelV6xl{width:50%}div#n2-ss-3 .n-uc-aRJTYdIPJ1t4-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-OSpqm35wdPAY{width:50%}div#n2-ss-3 .n-uc-IVX3mYwDPIB5{width:50%}div#n2-ss-3 .n-uc-w1uEGVK4feWX-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-DHsOqxDaev1y{width:50%}div#n2-ss-3 .n-uc-mepow4hPvZzR{width:50%}div#n2-ss-3 .n-uc-5seSVpDBlOHf-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-ti0NkwISWJQS{width:50%}div#n2-ss-3 .n-uc-mYzeN1ARSfvk{width:50%}div#n2-ss-3 .n-uc-c3kjRJG6jR0i-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-TuRoON01w1Ls{width:50%}div#n2-ss-3 .n-uc-oWALwRvMNE5u{width:50%}div#n2-ss-3 .n-uc-3l4GUT0SpCRI-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-dQMqASltDcDg{width:50%}div#n2-ss-3 .n-uc-QucCTl3zmvzv{width:50%}div#n2-ss-3 .n-uc-fbEVB9sdBYmd-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-6HTjXv7S849y{width:50%}div#n2-ss-3 .n-uc-DCuPUNRc4TqS{width:50%}div#n2-ss-3 .n-uc-xuMswVlSs1NK-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-yU6TOHMqVzjq{width:50%}div#n2-ss-3 .n-uc-0KBXdqa9vlBr{width:50%}div#n2-ss-3 .n-uc-6vVivK6qt6xl-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-Yj5q48dU4kEm{width:50%}div#n2-ss-3 .n-uc-B5QtXrGgVEnz{width:50%}div#n2-ss-3 .n-uc-mNE6NfoCbyME-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-6BxlpG85c8ZJ{width:50%}div#n2-ss-3 .n-uc-wyWqe0rPTymv{width:50%}div#n2-ss-3 .n-uc-T2vqfkRVNX6Z-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-xqVJVS5NJOSL{width:50%}div#n2-ss-3 .n-uc-o3cvDDJ7fgK7{width:50%}div#n2-ss-3 .n-uc-E4gyfluGfyzC-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-pX3iO2Yn8gee{width:50%}div#n2-ss-3 .n-uc-qApIqB8OWaEI{width:50%}div#n2-ss-3 .n-uc-9onCod3UXYzi-inner > .n2-ss-layer-row-inner{flex-wrap:nowrap;}div#n2-ss-3 .n-uc-SL15CG6yefPQ{width:50%}div#n2-ss-3 .n-uc-TgCma1VdQ0cV{width:50%}div#n2-ss-3 [data-hide-tabletportrait="1"]{display: none !important;}}@media (orientation: landscape) and (max-width: 900px),(orientation: portrait) and (max-width: 700px){div#n2-ss-3 .n2-ss-slide-limiter{max-width:480px;}div#n2-ss-3 .n-uc-15296985c907c-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-1502d7b4b0a06{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-15d1afaf5704b{display:none}div#n2-ss-3 .n-uc-IvWLL7A4FDTe-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-P4aPXnLcWFgt{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-fCjpgdelV6xl{display:none}div#n2-ss-3 .n-uc-aRJTYdIPJ1t4-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-OSpqm35wdPAY{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-IVX3mYwDPIB5{display:none}div#n2-ss-3 .n-uc-w1uEGVK4feWX-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-DHsOqxDaev1y{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-mepow4hPvZzR{display:none}div#n2-ss-3 .n-uc-5seSVpDBlOHf-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-ti0NkwISWJQS{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-mYzeN1ARSfvk{display:none}div#n2-ss-3 .n-uc-c3kjRJG6jR0i-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-TuRoON01w1Ls{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-oWALwRvMNE5u{display:none}div#n2-ss-3 .n-uc-3l4GUT0SpCRI-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-dQMqASltDcDg{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-QucCTl3zmvzv{display:none}div#n2-ss-3 .n-uc-fbEVB9sdBYmd-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-6HTjXv7S849y{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-DCuPUNRc4TqS{display:none}div#n2-ss-3 .n-uc-xuMswVlSs1NK-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-yU6TOHMqVzjq{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-0KBXdqa9vlBr{display:none}div#n2-ss-3 .n-uc-6vVivK6qt6xl-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-Yj5q48dU4kEm{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-B5QtXrGgVEnz{display:none}div#n2-ss-3 .n-uc-mNE6NfoCbyME-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-6BxlpG85c8ZJ{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-wyWqe0rPTymv{display:none}div#n2-ss-3 .n-uc-T2vqfkRVNX6Z-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-xqVJVS5NJOSL{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-o3cvDDJ7fgK7{display:none}div#n2-ss-3 .n-uc-E4gyfluGfyzC-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-pX3iO2Yn8gee{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-qApIqB8OWaEI{display:none}div#n2-ss-3 .n-uc-9onCod3UXYzi-inner > .n2-ss-layer-row-inner{flex-wrap:wrap;}div#n2-ss-3 .n-uc-SL15CG6yefPQ{width:calc(100% - 20px)}div#n2-ss-3 .n-uc-TgCma1VdQ0cV{display:none}div#n2-ss-3 [data-hide-mobileportrait="1"]{display: none !important;}div#n2-ss-3 .nextend-arrow img{width: 16px}}</style>
+<script>(function(){this._N2=this._N2||{_r:[],_d:[],r:function(){this._r.push(arguments)},d:function(){this._d.push(arguments)}}}).call(window);</script><script src="/media/smartslider3/src/SmartSlider3/Application/Frontend/Assets/dist/n2.min.js?ver=25b00e2c" defer async></script>
+<script src="/media/smartslider3/src/SmartSlider3/Application/Frontend/Assets/dist/smartslider-frontend.min.js?ver=25b00e2c" defer async></script>
+<script src="/media/smartslider3/src/SmartSlider3/Slider/SliderType/Simple/Assets/dist/ss-simple.min.js?ver=25b00e2c" defer async></script>
+<script src="/media/smartslider3/src/SmartSlider3/Widget/Arrow/ArrowImage/Assets/dist/w-arrow-image.min.js?ver=25b00e2c" defer async></script>
+<script src="/media/smartslider3/src/SmartSlider3/Widget/Bullet/Assets/dist/w-bullet.min.js?ver=25b00e2c" defer async></script>
+<script>_N2.r('documentReady',function(){n2const.prefersReducedMotion=false;_N2.r(["documentReady","smartslider-frontend","SmartSliderWidgetArrowImage","SmartSliderWidgetBulletTransition","ss-simple"],function(){new _N2.SmartSliderSimple('n2-ss-3',{"admin":false,"background.video.mobile":1,"loadingTime":2000,"callbacks":"","alias":{"id":0,"smoothScroll":0,"slideSwitch":0,"scroll":1},"align":"normal","isDelayed":0,"responsive":{"mediaQueries":{"all":false,"desktopportrait":["(min-width: 1200px)"],"tabletportrait":["(orientation: landscape) and (max-width: 1199px) and (min-width: 901px)","(orientation: portrait) and (max-width: 1199px) and (min-width: 701px)"],"mobileportrait":["(orientation: landscape) and (max-width: 900px)","(orientation: portrait) and (max-width: 700px)"]},"base":{"slideOuterWidth":1400,"slideOuterHeight":500,"sliderWidth":1400,"sliderHeight":500,"slideWidth":1400,"slideHeight":500},"hideOn":{"desktopLandscape":false,"desktopPortrait":false,"tabletLandscape":false,"tabletPortrait":false,"mobileLandscape":false,"mobilePortrait":false},"onResizeEnabled":true,"type":"auto","sliderHeightBasedOn":"real","focusUser":1,"focusEdge":"auto","breakpoints":[{"device":"tabletPortrait","type":"max-screen-width","portraitWidth":1199,"landscapeWidth":1199},{"device":"mobilePortrait","type":"max-screen-width","portraitWidth":700,"landscapeWidth":900}],"enabledDevices":{"desktopLandscape":0,"desktopPortrait":1,"tabletLandscape":0,"tabletPortrait":1,"mobileLandscape":0,"mobilePortrait":1},"sizes":{"desktopPortrait":{"width":1400,"height":500,"max":3000,"min":1200},"tabletPortrait":{"width":701,"height":250,"customHeight":false,"max":1199,"min":701},"mobilePortrait":{"width":320,"height":114,"customHeight":false,"max":900,"min":320}},"overflowHiddenPage":0,"focus":{"offsetTop":"","offsetBottom":""}},"controls":{"mousewheel":0,"touch":"horizontal","keyboard":1,"blockCarouselInteraction":1},"playWhenVisible":1,"playWhenVisibleAt":0.5,"lazyLoad":0,"lazyLoadNeighbor":0,"blockrightclick":0,"maintainSession":0,"autoplay":{"enabled":1,"start":1,"duration":5000,"autoplayLoop":1,"allowReStart":0,"reverse":0,"pause":{"click":1,"mouse":"0","mediaStarted":1},"resume":{"click":0,"mouse":"0","mediaEnded":1,"slidechanged":0},"interval":1,"intervalModifier":"loop","intervalSlide":"current"},"perspective":1500,"layerMode":{"playOnce":0,"playFirstLayer":1,"mode":"skippable","inAnimation":"mainInEnd"},"bgAnimations":0,"mainanimation":{"type":"fade","duration":800,"delay":0,"ease":"easeOutQuad","shiftedBackgroundAnimation":0},"carousel":1,"initCallbacks":function(){new _N2.SmartSliderWidgetArrowImage(this);new _N2.SmartSliderWidgetBulletTransition(this,{"area":10,"dotClasses":"n2-style-4a5919d2abf818925387554a69d7834a-dot ","mode":"","action":"click","thumbnail":1,"thumbnailWidth":100,"thumbnailHeight":100,"thumbnailStyle":"n2-style-903fe6238e839b1f207ceb23fad2e55d-simple ","thumbnailPosition":"top"})}})})});</script></head>
+
+<body id="top" class="site com_content wrapper-fluid view-article no-layout no-task itemid-101">
+
+    <a class="visually-hidden-focusable skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <!-- Offcanvas Menu -->
+    <div id="offcanvas" class="offcanvas offcanvas-end" tabindex="-1" aria-label="Menu principal">
+        <div class="offcanvas-header">
+            <button type="button" class="offcanvas-close" data-bs-dismiss="offcanvas" aria-label="Fechar">
+                <i class="fa fa-remove" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="portal-module"><ul id="mod-menu1" class="pcbm-menu ">
+<li class="pcbm-menu__item item-101 default current active"><a href="/index.php" aria-current="page">Portal CBMSC</a></li><li class="pcbm-menu__item item-118 deeper parent"><span class="mod-menu__heading nav-header ">Institucional</span>
+<button class="pcbm-menu__toggle" aria-expanded="false"><span class="icon-chevron-down" aria-hidden="true"></span><span class="visually-hidden">Mais sobre: Institucional</span></button><ul class="pcbm-menu__sub"><li class="pcbm-menu__item item-131"><a href="/index.php/sobre-o-cbmsc/apresentacao" >Sobre o CBMSC</a></li><li class="pcbm-menu__item item-132"><a href="/index.php/comando-geral/apresentacao-cgcbm" >Comando-Geral</a></li><li class="pcbm-menu__item item-133"><a href="/index.php/estrutura/organograma/organograma-cbmsc" >Estrutura</a></li><li class="pcbm-menu__item item-134"><a href="/index.php/institucional/enderecos-e-contatos" >Endereços e contatos</a></li><li class="pcbm-menu__item item-135"><a href="/index.php/eventos/calendario-de-eventos" >Eventos</a></li></ul></li><li class="pcbm-menu__item item-119 deeper parent"><span class="mod-menu__heading nav-header ">Cidadão</span>
+<button class="pcbm-menu__toggle" aria-expanded="false"><span class="icon-chevron-down" aria-hidden="true"></span><span class="visually-hidden">Mais sobre: Cidadão</span></button><ul class="pcbm-menu__sub"><li class="pcbm-menu__item item-345"><a href="/index.php/cidadao/cidadao-geral" >Cidadão - Página Geral</a></li><li class="pcbm-menu__item item-136"><a href="/index.php/cidadao/a-carreira-do-militar" >Como ser Bombeiro Militar</a></li><li class="pcbm-menu__item item-138"><a href="/index.php/cidadao/como-ser-bombeiro-comunitario" >Como ser Bombeiro Comunitário</a></li><li class="pcbm-menu__item item-137"><a href="/index.php/cidadao/como-ser-guarda-vidas-civil-voluntario" >Como ser Guarda-Vidas Civil Voluntário</a></li><li class="pcbm-menu__item item-139"><a href="/index.php/cidadao/projetos-sociais" >Projetos sociais</a></li><li class="pcbm-menu__item item-140"><a href="/index.php/cidadao/aplicativos" >Aplicativos</a></li><li class="pcbm-menu__item item-141"><a href="/index.php/dicas-de-prevencao/numeros-emergencia" >Dicas de prevenção</a></li><li class="pcbm-menu__item item-142"><a href="https://documentoscbmsc.cbm.sc.gov.br/relatorio_documentos/editais_cursos_ao_cidadao" target="_blank" rel="noopener noreferrer">Cursos ao cidadão</a></li><li class="pcbm-menu__item item-143"><a href="/index.php/cidadao/processos-seletivos" >Processos Seletivos</a></li><li class="pcbm-menu__item item-144"><a href="/index.php/cidadao/concursos" >Concursos</a></li></ul></li><li class="pcbm-menu__item item-120"><a href="/index.php/sci/sci-cidadao" >Segurança Contra Incêndio</a></li><li class="pcbm-menu__item item-121"><a href="/index.php/divulgacao" >Instrução e Ensino</a></li><li class="pcbm-menu__item item-123 deeper parent"><span class="mod-menu__heading nav-header ">Transparência</span>
+<button class="pcbm-menu__toggle" aria-expanded="false"><span class="icon-chevron-down" aria-hidden="true"></span><span class="visually-hidden">Mais sobre: Transparência</span></button><ul class="pcbm-menu__sub"><li class="pcbm-menu__item item-145"><a href="http://www.portaldecompras.sc.gov.br/?lstOrgaos=1685" target="_blank" rel="noopener noreferrer">Licitações</a></li><li class="pcbm-menu__item item-147"><a href="https://documentoscbmsc.cbm.sc.gov.br/relatorio_documentos_transparencia/contrato" target="_blank" rel="noopener noreferrer">Contratos</a></li><li class="pcbm-menu__item item-148"><a href="https://documentoscbmsc.cbm.sc.gov.br/relatorio_documentos_transparencia/ata_de_registro_de_precos" target="_blank" rel="noopener noreferrer">Ata de Registro de Preços</a></li><li class="pcbm-menu__item item-157"><a href="/index.php/transparencia/ordem-de-pagamentos" >Ordem de Pagamentos</a></li><li class="pcbm-menu__item item-149"><a href="https://documentoscbmsc.cbm.sc.gov.br/relatorio_documentos/consulta_publica" target="_blank" rel="noopener noreferrer">Consulta Pública</a></li><li class="pcbm-menu__item item-151"><a href="http://www.projeta.sc.gov.br/" target="_blank" rel="noopener noreferrer">Projeta SC</a></li><li class="pcbm-menu__item item-152"><a href="/index.php/transparencia/credenciamento-de-empresas" >Credenciamento de Empresas</a></li><li class="pcbm-menu__item item-153"><a href="/index.php/protecao-de-dados-pessoais" >Proteção de Dados Pessoais</a></li><li class="pcbm-menu__item item-154"><a href="https://documentoscbmsc.cbm.sc.gov.br/relatorio_documentos/boletim_eletronico" target="_blank" rel="noopener noreferrer">Boletim Oficial Eletrônico</a></li><li class="pcbm-menu__item item-155"><a href="http://www.transparencia.sc.gov.br/" target="_blank" rel="noopener noreferrer">Transparência SC</a></li><li class="pcbm-menu__item item-156"><a href="https://www.coronavirus.sc.gov.br/" target="_blank" rel="noopener noreferrer">Coronavírus</a></li></ul></li><li class="pcbm-menu__item item-124"><a href="/index.php/comunicacaosocial/contatos-ccs" >Comunicação Social</a></li><li class="pcbm-menu__item item-125"><a href="/index.php/area-noticias-geral" >Notícias</a></li><li class="pcbm-menu__item item-126"><a href="/index.php/ouvidoria" >Ouvidoria</a></li><li class="pcbm-menu__item item-127"><a href="https://docs.google.com/forms/d/e/1FAIpQLSd7658IjaDLH4DUqakWGIkOOUX3wCNcnMGAKJdL2WhK8QdNyw/viewform" target="_blank" rel="noopener noreferrer">Cadastro CTISP</a></li><li class="pcbm-menu__item item-128"><a href="/index.php/area-do-bombeiro-acesso" >Área do Bombeiro - Login</a></li></ul>
+</div>
+        </div>
+    </div>
+
+    <!-- Offsearch: painel único de busca, compartilhado entre o botão mobile
+         (cabecalho-esq) e o botão desktop (cabecalho-dir) — ver portal.css.
+         Sem backdrop/scroll-lock: é busca, não menu, não precisa escurecer
+         nem travar a rolagem da página inteira; fecha ao clicar fora via
+         portal.js (sem backdrop, o Bootstrap não fecha sozinho no clique fora). -->
+    <div id="offsearch" class="offcanvas offcanvas-top" tabindex="-1" aria-hidden="true" data-bs-backdrop="false" data-bs-scroll="true">
+        <div class="offcanvas-body">
+            <div class="portal-module">
+<search>
+    <form class="mod-finder js-finder-searchform form-search" action="/index.php/pesquisa-busca-inteligente" method="get" aria-label="search">
+        <label for="mod-finder-searchword130" class="visually-hidden finder">Busca</label><div class="mod-finder__search input-group"><input type="text" name="q" id="mod-finder-searchword130" class="js-finder-search-query form-control" value="" placeholder="Pesquisar &hellip;"><button class="btn btn-primary" type="submit"><span class="icon-search icon-white" aria-hidden="true"></span> Busca</button></div>
+                            </form>
+</search>
+</div>
+        </div>
+    </div>
+
+    <!-- Cabeçalho -->
+    <header class="header container-header full-width position-sticky sticky-top">
+
+        
+        
+        
+               
+        
+        
+        
+                <!-- Cabeçalho principal -->
+        <div id="cabecalho" class="container">
+            <div class="row align-items-center text-center text-lg-start">
+
+                <div class="col-4" id="cabecalho-esq">
+                                            <div class="portal-module">
+<div id="mod-custom120" class="mod-custom custom">
+    <p><button type="button" class="btn btn-link" data-bs-toggle="offcanvas" data-bs-target="#offsearch" aria-controls="offsearch" aria-label="Pesquisar"><span class="icon-search" aria-hidden="true"></span><span>Pesquisar</span></button></p></div>
+</div>
+                                    </div>
+
+                <div class="col-4 text-center" id="cabecalho-cent">
+                                            <div class="portal-module">
+<div id="mod-custom117" class="mod-custom custom">
+    <p style="display: flex; justify-content: center;"><a href="/index.php"> <img src="/images/logo_marcas/Logo.png" alt="Logo CBMSC" height="150px" /> </a> <a href="/100anos"> <img src="/images/logo_marcas/Logo_Centenário.png" alt="Logo Centenário" height="150" class="logo-centenario" /> </a></p></div>
+</div>
+                                    </div>
+
+                <div class="col-4 text-end" id="cabecalho-dir">
+                                            <div class="portal-module">
+<div id="mod-custom119" class="mod-custom custom">
+    <p><button type="button" class="btn btn-link" data-bs-toggle="offcanvas" data-bs-target="#offcanvas" aria-controls="offcanvas"><span class="icon-menu" aria-hidden="true"></span>MENU</button></p></div>
+</div><div class="portal-module">
+<div id="mod-custom144" class="mod-custom custom">
+    <p><button type="button" class="btn btn-link" data-bs-toggle="offcanvas" data-bs-target="#offsearch" aria-controls="offsearch" aria-label="Pesquisar"><span class="icon-search" aria-hidden="true"></span><span>Pesquisar</span></button></p></div>
+</div>
+                                    </div>
+
+            </div>
+        </div>
+            </header>
+
+    
+        <!-- Slider Principal -->
+    <section id="slider1" aria-label="Slider principal">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 position-relative">
+                    <div class="portal-module"><div><div class="n2-section-smartslider fitvidsignore  n2_clear" data-ssid="3" data-alias="slider-principal"><div id="n2-ss-3-align" class="n2-ss-align"><div class="n2-padding"><div id="n2-ss-3" data-creator="Smart Slider 3" data-responsive="auto" class="n2-ss-slider n2-ow n2-has-hover n2notransition slider-principal ">
+
+
+
+
+
+
+
+
+
+<div class="n2-ss-slider-wrapper-inside">
+        <div class="n2-ss-slider-1 n2_ss__touch_element n2-ow">
+            <div class="n2-ss-slider-2 n2-ow">
+                                                <div class="n2-ss-slider-3 n2-ow">
+
+                    <div class="n2-ss-slide-backgrounds n2-ow-all"><div class="n2-ss-slide-background" data-public-id="1" data-mode="fill"><div class="n2-ss-slide-background-image" data-blur="0" data-opacity="100" data-x="56" data-y="15" data-alt="" data-title="" style="--ss-o-pos-x:56%;--ss-o-pos-y:15%"><picture class="skip-lazy" data-skip-lazy="1"><img src="/images/2026/Mês_11/CONABOM/WhatsApp Image 2026-11-25 at 06.29.48.jpeg" alt="" title="" loading="lazy" class="skip-lazy" data-skip-lazy="1"></picture></div><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="2" data-mode="fill" aria-hidden="true"><div class="n2-ss-slide-background-image" data-blur="0" data-opacity="100" data-x="28" data-y="75" data-alt="" data-title="" style="--ss-o-pos-x:28%;--ss-o-pos-y:75%"><picture class="skip-lazy" data-skip-lazy="1"><img src="/images/2026/Mês_11/CONABOM/IMG-20261125-WA0103.jpg" alt="" title="" loading="lazy" class="skip-lazy" data-skip-lazy="1"></picture></div><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="3" data-mode="fill" aria-hidden="true"><div class="n2-ss-slide-background-image" data-blur="0" data-opacity="100" data-x="28" data-y="75" data-alt="" data-title="" style="--ss-o-pos-x:28%;--ss-o-pos-y:75%"><picture class="skip-lazy" data-skip-lazy="1"><img src="/images/2026/Mês_11/IMG_0108.JPG 1.jpeg" alt="" title="" loading="lazy" class="skip-lazy" data-skip-lazy="1"></picture></div><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="4" data-mode="fill" aria-hidden="true"><div class="n2-ss-slide-background-image" data-blur="0" data-opacity="100" data-x="28" data-y="75" data-alt="" data-title="" style="--ss-o-pos-x:28%;--ss-o-pos-y:75%"><picture class="skip-lazy" data-skip-lazy="1"><img src="/images/2026/Mês_11/WhatsApp Image 2026-11-17 at 22.08.543.jpeg" alt="" title="" loading="lazy" class="skip-lazy" data-skip-lazy="1"></picture></div><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="5" data-mode="fill" aria-hidden="true"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="6" data-mode="fill" aria-hidden="true"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="7" data-mode="fill" aria-hidden="true"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="8" data-mode="fill" aria-hidden="true"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="9" data-mode="fill" aria-hidden="true"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="10" data-mode="fill" aria-hidden="true"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="11" data-mode="fill" aria-hidden="true"><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="12" data-mode="fill" aria-hidden="true"><div class="n2-ss-slide-background-image" data-blur="0" data-opacity="100" data-x="36" data-y="100" data-alt="" data-title="" style="--ss-o-pos-x:36%;--ss-o-pos-y:100%"><picture class="skip-lazy" data-skip-lazy="1"><img src="/images/slider3/bannercbaeeleilucas_bannersiteleilucas-1138x519.jpeg" alt="" title="" loading="lazy" class="skip-lazy" data-skip-lazy="1"></picture></div><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="13" data-mode="fill" aria-hidden="true"><div class="n2-ss-slide-background-image" data-blur="0" data-opacity="100" data-x="36" data-y="100" data-alt="" data-title="" style="--ss-o-pos-x:36%;--ss-o-pos-y:100%"><picture class="skip-lazy" data-skip-lazy="1"><img src="/images/slider3/bannercbaeeleilucas_bannersiteleilucas-1138x519.jpeg" alt="" title="" loading="lazy" class="skip-lazy" data-skip-lazy="1"></picture></div><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div><div class="n2-ss-slide-background" data-public-id="14" data-mode="fill" aria-hidden="true"><div class="n2-ss-slide-background-image" data-blur="0" data-opacity="100" data-x="30" data-y="58" data-alt="" data-title="" style="--ss-o-pos-x:30%;--ss-o-pos-y:58%"><picture class="skip-lazy" data-skip-lazy="1"><img src="/images/slider3/bannercbaeeleilucas_bannersitecbae-1138x519.jpeg" alt="" title="" loading="lazy" class="skip-lazy" data-skip-lazy="1"></picture></div><div data-color="RGBA(255,255,255,0)" style="background-color: RGBA(255,255,255,0);" class="n2-ss-slide-background-color"></div></div></div>                    <div class="n2-ss-slider-4 n2-ow">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 500" data-related-device="desktopPortrait" class="n2-ow n2-ss-preserve-size n2-ss-preserve-size--slider n2-ss-slide-limiter"></svg><div data-first="1" data-slide-duration="0" data-id="47" data-slide-public-id="1" data-title="CBMSC abre o II Congresso Nacional de Bombeiros com milhares de inscritos, feira tecnológica, fóruns, olimpíadas, prova Bombeiro de Aço e certificação nacional de cães de busca" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-abre-o-ii-congresso-nacional-de-bombeiros-com-milhares-de-inscritos-feira-tecnologica-foruns-olimpiadas-prova-bombeiro-de-aco-e-certificacao-nacional-de-caes-de-busca" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-47"><div role="note" class="n2-ss-slide--focus">CBMSC abre o II Congresso Nacional de Bombeiros com milhares de inscritos, feira tecnológica, fóruns, olimpíadas, prova Bombeiro de Aço e certificação nacional de cães de busca</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-mJf77B4VUYqU" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-c3rC92la5avK" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-c3rC92la5avK-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-15296985c907c" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-15296985c907c-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-1502d7b4b0a06" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-1502d7b4b0a06-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-12396b91bbffc" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item1" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-abre-o-ii-congresso-nacional-de-bombeiros-com-milhares-de-inscritos-feira-tecnologica-foruns-olimpiadas-prova-bombeiro-de-aco-e-certificacao-nacional-de-caes-de-busca">CBMSC abre o II Congresso Nacional de Bombeiros com milhares de inscritos, feira tecnológica, fóruns, olimpíadas, prova Bombeiro de Aço e certificação nacional de cães de busca</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-15d1afaf5704b" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-15d1afaf5704b-inner"><div class="n2-ss-layer n2-ow n-uc-1af6464e4e2a6 n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/Mês_11/CONABOM/WhatsApp Image 2026-11-25 at 06.29.48.jpeg" alt="CBMSC abre o II Congresso Nacional de Bombeiros com milhares de inscritos, feira tecnológica, fóruns, olimpíadas, prova Bombeiro de Aço e certificação nacional de cães de busca"></div><div data-slide-duration="0" data-id="54" data-slide-public-id="2" aria-hidden="true" data-title="CBMSC recebe reunião do Conselho Nacional dos Corpos de Bombeiros Militares durante o CONABOM" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-recebe-reuniao-do-conselho-nacional-dos-corpos-de-bombeiros-militares-durante-o-conabom" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-54"><div role="note" class="n2-ss-slide--focus">CBMSC recebe reunião do Conselho Nacional dos Corpos de Bombeiros Militares durante o CONABOM</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-a0kKvqlrIrJu" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-42NrdblprXJH" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-42NrdblprXJH-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-IvWLL7A4FDTe" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-IvWLL7A4FDTe-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-P4aPXnLcWFgt" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-P4aPXnLcWFgt-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-aC4oFaVCKPp2" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item3" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-recebe-reuniao-do-conselho-nacional-dos-corpos-de-bombeiros-militares-durante-o-conabom">CBMSC recebe reunião do Conselho Nacional dos Corpos de Bombeiros Militares durante o CONABOM</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-fCjpgdelV6xl" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-fCjpgdelV6xl-inner"><div class="n2-ss-layer n2-ow n-uc-oAbo14VCWqVb n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/Mês_11/CONABOM/IMG-20261125-WA0103.jpg" alt="CBMSC recebe reunião do Conselho Nacional dos Corpos de Bombeiros Militares durante o CONABOM"></div><div data-slide-duration="0" data-id="55" data-slide-public-id="3" aria-hidden="true" data-title="CBMSC recebe novos equipamentos e viaturas, promove bombeiros militares, forma sargentos e assina ordem de serviço da nova sede" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-recebe-novos-equipamentos-e-viaturas-promove-bombeiros-militares-forma-sargentos-e-assina-ordem-de-servico-da-nova-sede" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-55"><div role="note" class="n2-ss-slide--focus">CBMSC recebe novos equipamentos e viaturas, promove bombeiros militares, forma sargentos e assina ordem de serviço da nova sede</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-FohiLDk9ozaW" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-G38whsq0W1rw" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-G38whsq0W1rw-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-aRJTYdIPJ1t4" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-aRJTYdIPJ1t4-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-OSpqm35wdPAY" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-OSpqm35wdPAY-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-kbgqpjPUJdjs" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item5" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-recebe-novos-equipamentos-e-viaturas-promove-bombeiros-militares-forma-sargentos-e-assina-ordem-de-servico-da-nova-sede">CBMSC recebe novos equipamentos e viaturas, promove bombeiros militares, forma sargentos e assina ordem de serviço da nova sede</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-IVX3mYwDPIB5" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-IVX3mYwDPIB5-inner"><div class="n2-ss-layer n2-ow n-uc-5mUU5AW1owmH n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/Mês_11/IMG_0108.JPG 1.jpeg" alt="CBMSC recebe novos equipamentos e viaturas, promove bombeiros militares, forma sargentos e assina ordem de serviço da nova sede"></div><div data-slide-duration="0" data-id="51" data-slide-public-id="4" aria-hidden="true" data-title="CBMSC apresenta trabalhos em congresso internacional e conhece estruturas de combate a incêndios florestais na Europa" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-reforca-a-seguranca-das-equipes-de-mergulho-em-treinamento" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-51"><div role="note" class="n2-ss-slide--focus">CBMSC apresenta trabalhos em congresso internacional e conhece estruturas de combate a incêndios florestais na Europa</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-IbqjTBYM2zEF" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-zJ9yEkSpOkYZ" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-zJ9yEkSpOkYZ-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-w1uEGVK4feWX" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-w1uEGVK4feWX-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-DHsOqxDaev1y" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-DHsOqxDaev1y-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-4xew9joe8OZd" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item7" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-reforca-a-seguranca-das-equipes-de-mergulho-em-treinamento">CBMSC reforça a segurança das equipes de mergulho em treinamento</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-mepow4hPvZzR" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-mepow4hPvZzR-inner"><div class="n2-ss-layer n2-ow n-uc-kZp2IrgI3lsH n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/Mês_11/WhatsApp Image 2026-11-17 at 22.08.543.jpeg" alt="CBMSC apresenta trabalhos em congresso internacional e conhece estruturas de combate a incêndios florestais na Europa"></div><div data-slide-duration="0" data-id="53" data-slide-public-id="5" aria-hidden="true" data-title="CBMSC apresenta trabalhos em congresso internacional e conhece estruturas de combate a incêndios florestais na Europa" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-inicia-estacao-verao-2026-2027" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-53"><div role="note" class="n2-ss-slide--focus">CBMSC apresenta trabalhos em congresso internacional e conhece estruturas de combate a incêndios florestais na Europa</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-H2eimyj5goNz" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-cP88uw2tY8rd" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-cP88uw2tY8rd-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-5seSVpDBlOHf" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-5seSVpDBlOHf-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-ti0NkwISWJQS" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-ti0NkwISWJQS-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-WGgEcaTLxY5M" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item9" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-inicia-estacao-verao-2026-2027">CBMSC inicia Estação Verão 2026/2027</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-mYzeN1ARSfvk" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-mYzeN1ARSfvk-inner"><div class="n2-ss-layer n2-ow n-uc-jwlLOCnq0zEL n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/Mês_11/WhatsApp Image 2026-11-13 at 17.54.06 1.jpeg" alt="CBMSC apresenta trabalhos em congresso internacional e conhece estruturas de combate a incêndios florestais na Europa"></div><div data-slide-duration="0" data-id="48" data-slide-public-id="6" aria-hidden="true" data-title="CHUVAS EM SC: CBMSC atende mais de 670 ocorrências em 76 municípios catarinenses durante o temporal" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-operacionais/chuvas-em-sc-cbmsc-atende-mais-de-670-ocorrencias-em-76-municipios-catarinenses-durante-o-temporal" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-48"><div role="note" class="n2-ss-slide--focus">CHUVAS EM SC: CBMSC atende mais de 670 ocorrências em 76 municípios catarinenses durante o temporal</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-sqjdopZfn9OS" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-caYtkdBc0BcY" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-caYtkdBc0BcY-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-c3kjRJG6jR0i" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-c3kjRJG6jR0i-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-TuRoON01w1Ls" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-TuRoON01w1Ls-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-EdKkt5evBiNP" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item11" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-operacionais/chuvas-em-sc-cbmsc-atende-mais-de-670-ocorrencias-em-76-municipios-catarinenses-durante-o-temporal">CHUVAS EM SC: CBMSC atende mais de 670 ocorrências em 76 municípios catarinenses durante o temporal</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-oWALwRvMNE5u" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-oWALwRvMNE5u-inner"><div class="n2-ss-layer n2-ow n-uc-3JTEmpvCI35x n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/WhatsApp_Image_2026-11-05_at_13.03.13.jpeg" alt="CHUVAS EM SC: CBMSC atende mais de 670 ocorrências em 76 municípios catarinenses durante o temporal"></div><div data-slide-duration="0" data-id="49" data-slide-public-id="7" aria-hidden="true" data-title="Bombeiros militares de Santa Catarina participam de seletiva do Bombeiro de Aço em Laguna" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/bombeiros-militares-de-santa-catarina-participam-de-seletiva-do-bombeiro-de-aco-em-laguna" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-49"><div role="note" class="n2-ss-slide--focus">Bombeiros militares de Santa Catarina participam de seletiva do Bombeiro de Aço em Laguna</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-UKQe4r8T9nDP" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-6ZAl0p1A3kt1" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-6ZAl0p1A3kt1-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-3l4GUT0SpCRI" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-3l4GUT0SpCRI-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-dQMqASltDcDg" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-dQMqASltDcDg-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-MA48KsB3OAaX" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item13" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/bombeiros-militares-de-santa-catarina-participam-de-seletiva-do-bombeiro-de-aco-em-laguna">Bombeiros militares de Santa Catarina participam de seletiva do Bombeiro de Aço em Laguna</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-QucCTl3zmvzv" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-QucCTl3zmvzv-inner"><div class="n2-ss-layer n2-ow n-uc-Q3Ls8tYHDsYN n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/Mês_11/WhatsApp Image 2026-11-11 at 19.20.29 1 1.jpeg" alt="Bombeiros militares de Santa Catarina participam de seletiva do Bombeiro de Aço em Laguna"></div><div data-slide-duration="0" data-id="50" data-slide-public-id="8" aria-hidden="true" data-title="CBMSC apresenta trabalhos em congresso internacional e conhece estruturas de combate a incêndios florestais na Europa" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-apresenta-trabalhos-em-congresso-internacional-e-conhece-estruturas-de-combate-a-incendios-florestais-na-europa" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-50"><div role="note" class="n2-ss-slide--focus">CBMSC apresenta trabalhos em congresso internacional e conhece estruturas de combate a incêndios florestais na Europa</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-PdBKpr7CyBd9" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-arDubXga5xLW" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-arDubXga5xLW-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-fbEVB9sdBYmd" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-fbEVB9sdBYmd-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-6HTjXv7S849y" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-6HTjXv7S849y-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-tWi3bAebdoZB" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item15" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-apresenta-trabalhos-em-congresso-internacional-e-conhece-estruturas-de-combate-a-incendios-florestais-na-europa">CBMSC apresenta trabalhos em congresso internacional e conhece estruturas de combate a incêndios florestais na Europa</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-DCuPUNRc4TqS" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-DCuPUNRc4TqS-inner"><div class="n2-ss-layer n2-ow n-uc-XI33JUCTvdlZ n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/Mês_11/WhatsApp Image 2026-11-11 at 18.30.58.jpeg" alt="CBMSC apresenta trabalhos em congresso internacional e conhece estruturas de combate a incêndios florestais na Europa"></div><div data-slide-duration="0" data-id="45" data-slide-public-id="9" aria-hidden="true" data-title="Chuvas em SC: CBMSC divulga balanço de atendimentos pelo Estado" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-operacionais/chuvas-em-sc-cbmsc-divulga-balanco-de-atendimentos-pelo-estado" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-45"><div role="note" class="n2-ss-slide--focus">Chuvas em SC: CBMSC divulga balanço de atendimentos pelo Estado</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-8QSSs16ubzj8" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-bcriVmz6KoRR" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-bcriVmz6KoRR-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-xuMswVlSs1NK" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-xuMswVlSs1NK-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-yU6TOHMqVzjq" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-yU6TOHMqVzjq-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-llI1LQ58pJqN" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item17" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-operacionais/chuvas-em-sc-cbmsc-divulga-balanco-de-atendimentos-pelo-estado">Chuvas em SC: CBMSC divulga balanço de atendimentos pelo Estado</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-0KBXdqa9vlBr" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-0KBXdqa9vlBr-inner"><div class="n2-ss-layer n2-ow n-uc-obz52a5sWFFF n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/WhatsApp_Image_2026-11-04_at_18.36.16.jpeg" alt="Chuvas em SC: CBMSC divulga balanço de atendimentos pelo Estado"></div><div data-slide-duration="0" data-id="44" data-slide-public-id="10" aria-hidden="true" data-title="CBMSC trabalha por todo Estado em razão das chuvas e estabelece sobreaviso para todos os Grupos de Respostas a Desastres da corporação." data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-operacionais/cbmsc-trabalha-por-todo-estado-em-razao-das-chuvas-e-estabelece-sobreaviso-para-todos-os-grupos-de-respostas-a-desastres-da-corporacao-2" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-44"><div role="note" class="n2-ss-slide--focus">CBMSC trabalha por todo Estado em razão das chuvas e estabelece sobreaviso para todos os Grupos de Respostas a Desastres da corporação.</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-ZmeCtYYM0gQo" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-zPoPYSPzOcKF" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-zPoPYSPzOcKF-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-6vVivK6qt6xl" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-6vVivK6qt6xl-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-Yj5q48dU4kEm" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-Yj5q48dU4kEm-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-LMYDOBu1bi8A" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item19" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-operacionais/cbmsc-trabalha-por-todo-estado-em-razao-das-chuvas-e-estabelece-sobreaviso-para-todos-os-grupos-de-respostas-a-desastres-da-corporacao-2">CBMSC trabalha por todo Estado em razão das chuvas e estabelece sobreaviso para todos os Grupos de Respostas a Desastres da corporação</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-B5QtXrGgVEnz" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-B5QtXrGgVEnz-inner"><div class="n2-ss-layer n2-ow n-uc-KT76NXMpl6sF n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/WhatsApp_Image_2026-11-04_at_13.21.18.jpeg" alt="CBMSC trabalha por todo Estado em razão das chuvas e estabelece sobreaviso para todos os Grupos de Respostas a Desastres da corporação."></div><div data-slide-duration="0" data-id="41" data-slide-public-id="11" aria-hidden="true" data-title="CBMSC recebe mais de 100 novos alunos-soldados para o Curso de Formação de Praças" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-operacionais/cbmsc-recebe-mais-de-100-novos-alunos-soldados-para-o-curso-de-formacao-de-pracas" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-41"><div role="note" class="n2-ss-slide--focus">CBMSC recebe mais de 100 novos alunos-soldados para o Curso de Formação de Praças</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-Xdui4Ak07mJ2" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-9UeAQrBUmSyD" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-9UeAQrBUmSyD-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-mNE6NfoCbyME" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-mNE6NfoCbyME-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-6BxlpG85c8ZJ" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-6BxlpG85c8ZJ-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-kss1N1wGTlpw" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item21" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-operacionais/cbmsc-recebe-mais-de-100-novos-alunos-soldados-para-o-curso-de-formacao-de-pracas">CBMSC recebe mais de 100 novos alunos-soldados para o Curso de Formação de Praças</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-wyWqe0rPTymv" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-wyWqe0rPTymv-inner"><div class="n2-ss-layer n2-ow n-uc-MJMi3XF8dDKv n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/2026/IMG_9387.jpg" alt="CBMSC recebe mais de 100 novos alunos-soldados para o Curso de Formação de Praças"></div><div data-slide-duration="0" data-id="29" data-slide-public-id="12" aria-hidden="true" data-title="CBMSC inicia novo momento de modernização e segurança de seu site institucional" data-haslink="1" data-href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-inicia-novo-momento-de-modernizacao-e-seguranca-de-seu-site-institucional" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-29"><div role="note" class="n2-ss-slide--focus">CBMSC inicia novo momento de modernização e segurança de seu site institucional</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-JwRr5OSGt3ZZ" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-XMYz6xQaxD1Z" data-pm="default" data-sstype="content" data-hasbackground="1"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-XMYz6xQaxD1Z-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-T2vqfkRVNX6Z" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-T2vqfkRVNX6Z-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-xqVJVS5NJOSL" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-xqVJVS5NJOSL-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-TOADGiIBfNfK" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item23" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://www.cbm.sc.gov.br/index.php/area-noticias-geral/noticias-institucionais/cbmsc-inicia-novo-momento-de-modernizacao-e-seguranca-de-seu-site-institucional">CBMSC inicia novo momento de modernização e segurança de seu site institucional</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-o3cvDDJ7fgK7" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-o3cvDDJ7fgK7-inner"><div class="n2-ss-layer n2-ow n-uc-13f758e3db8f9 n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/sliders/SugestodeImagem.png" alt="CBMSC inicia novo momento de modernização e segurança de seu site institucional"></div><div data-slide-duration="0" data-id="46" data-slide-public-id="13" aria-hidden="true" data-title="Curso de Noções de Primeiros Socorros para Profissionais da Educação do CBMSC abre inscrições" data-haslink="1" data-href="https://ead.cbm.sc.gov.br/course/view.php?id=51" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-46"><div role="note" class="n2-ss-slide--focus">Curso de Noções de Primeiros Socorros para Profissionais da Educação do CBMSC abre inscrições</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-zUGv3vjYuMl0" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-LuFO4Agmx2Lh" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-LuFO4Agmx2Lh-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-E4gyfluGfyzC" data-pm="normal" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-E4gyfluGfyzC-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-pX3iO2Yn8gee" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-pX3iO2Yn8gee-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-BGC8ZQlnFmSv" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item25" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://ead.cbm.sc.gov.br/course/view.php?id=51">Curso de Noções de Primeiros Socorros para Profissionais da Educação do CBMSC abre inscrições</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-qApIqB8OWaEI" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-qApIqB8OWaEI-inner"><div class="n2-ss-layer n2-ow n-uc-mNYOmJADGbJS n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/slider3/bannercbaeeleilucas_bannersiteleilucas-1138x519.jpeg" alt="Curso de Noções de Primeiros Socorros para Profissionais da Educação do CBMSC abre inscrições"></div><div data-slide-duration="0" data-id="30" data-slide-public-id="14" aria-hidden="true" data-title="CBMSC abre inscrições para o Curso Básico De Atendimento A Emergências - CBAE" data-haslink="1" data-href="https://ead.cbm.sc.gov.br/course/view.php?id=49" tabindex="0" role="button" data-n2click="url" data-force-pointer="" class="n2-ss-slide n2-ow  n2-ss-slide-30"><div role="note" class="n2-ss-slide--focus">CBMSC abre inscrições para o Curso Básico De Atendimento A Emergências - CBAE</div><div class="n2-ss-layers-container n2-ss-slide-limiter n2-ow"><div class="n2-ss-layer n2-ow n-uc-AL0Lka6SunfN" data-sstype="slide" data-pm="default"><div class="n2-ss-layer n2-ow n-uc-Ypir9P14HurC" data-pm="default" data-sstype="content" data-hasbackground="0"><div class="n2-ss-section-main-content n2-ss-layer-with-background n2-ss-layer-content n2-ow n-uc-Ypir9P14HurC-inner"><div class="n2-ss-layer n2-ow n2-ss-layer--block n2-ss-has-self-align n-uc-9onCod3UXYzi" data-pm="normal" data-href="https://www.cbm.sc.gov.br/index.php/blog-de-noticias/caes-de-busca-do-cbmsc-promovem-alegria-no-hemosc-em-acao-pelo-dia-nacional-do-doador-de-sangue" tabindex="0" role="button" data-n2click="url" data-force-pointer="" data-sstype="row"><div class="n2-ss-layer-row n2-ss-layer-with-background n-uc-9onCod3UXYzi-inner"><div class="n2-ss-layer-row-inner "><div class="n2-ss-layer n2-ow n-uc-SL15CG6yefPQ" data-pm="default" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-SL15CG6yefPQ-inner"><div class="n2-ss-layer n2-ow titulo-responsivo n-uc-ghvGEHP73Ukf" data-pm="normal" data-sstype="layer"><div id="n2-ss-3item27" class="  n2-ss-item-content n2-ss-text n2-ow" style="display:block;"><a class="n2-ow n2-font-745e90fc2310c85013da2bf7c9fd0a33-hover n2-style-654fb965c533036469fbf99fa08e4336-heading " style="display:block;" href="https://ead.cbm.sc.gov.br/course/view.php?id=49">CBMSC abre inscrições para o Curso Básico De Atendimento A Emergências - CBAE</a></div></div></div></div><div class="n2-ss-layer n2-ow n-uc-TgCma1VdQ0cV" data-pm="default" data-hidemobileportrait="1" data-sstype="col"><div class="n2-ss-layer-col n2-ss-layer-with-background n2-ss-layer-content n-uc-TgCma1VdQ0cV-inner"><div class="n2-ss-layer n2-ow n-uc-mJoDw0bGJmI6 n2-ss-layer--auto" data-pm="normal" data-sstype="layer"><div class="n2-ss-button-container n2-ss-item-content n2-ow n2-font-768bcf9d2c2bf2ecfc4f8af8b4a77839-link  n2-ss-nowrap n2-ss-button-container--non-full-width"><a class="n2-style-5bf1babe47d039d5e964f32ac069838a-heading  n2-ow " href="/area-noticias-geral"><div><div>MAIS NOTÍCIAS</div></div></a></div></div></div></div></div></div></div></div></div></div></div><img loading="lazy" class="n2-ss-slide-thumbnail skip-lazy" data-skip-lazy="1" src="/images/slider3/bannercbaeeleilucas_bannersitecbae-1138x519.jpeg" alt="CBMSC abre inscrições para o Curso Básico De Atendimento A Emergências - CBAE"></div>                    </div>
+
+                                    </div>
+            </div>
+        </div>
+        <div class="n2-ss-slider-controls n2-ss-slider-controls-absolute-left-center"><div style="--widget-offset:15px;" class="n2-ss-widget n2-style-56e12a53d3cf1bc6b8e13b23228f8267-heading nextend-arrow n2-ow-all nextend-arrow-previous  nextend-arrow-animated-fade" data-hide-mobileportrait="1" id="n2-ss-3-arrow-previous" role="button" aria-label="seta anterior" tabindex="0"><img width="32" height="32" class="n2-arrow-normal-img skip-lazy" data-skip-lazy="1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxwYXRoIGQ9Ik0yMS41OCAyMy41OGwtNy45NjItNy41ODMgNy44Ni03LjQ4NWMuMzItLjI2Mi41MjItLjY1LjUyMi0xLjA4M0MyMiA2LjY0IDIxLjMyOCA2IDIwLjUgNmMtLjQwMyAwLS43NjguMTUtMS4wMzguMzk4bC0uMDA0LS4wMDQtOSA4LjU3di4wMDJjLS4yODIuMjYtLjQ1OC42MjQtLjQ1OCAxLjAyOFYxNmMwIC40MDQuMTc2Ljc3LjQ2IDEuMDNoLS4wMDJsOSA4LjU3Yy4yNy4yNDcuNjM4LjQgMS4wNDIuNC44MyAwIDEuNS0uNjQgMS41LTEuNDMgMC0uMzg0LS4xNi0uNzMzLS40Mi0uOTl6IgogICAgICAgICAgZmlsbD0iIzAwMDAwMCIgb3BhY2l0eT0iMSIgZmlsbC1ydWxlPSJldmVub2RkIi8+Cjwvc3ZnPg==" alt="seta anterior"><img width="32" height="32" class="n2-arrow-hover-img skip-lazy" data-skip-lazy="1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxwYXRoIGQ9Ik0yMS41OCAyMy41OGwtNy45NjItNy41ODMgNy44Ni03LjQ4NWMuMzItLjI2Mi41MjItLjY1LjUyMi0xLjA4M0MyMiA2LjY0IDIxLjMyOCA2IDIwLjUgNmMtLjQwMyAwLS43NjguMTUtMS4wMzguMzk4bC0uMDA0LS4wMDQtOSA4LjU3di4wMDJjLS4yODIuMjYtLjQ1OC42MjQtLjQ1OCAxLjAyOFYxNmMwIC40MDQuMTc2Ljc3LjQ2IDEuMDNoLS4wMDJsOSA4LjU3Yy4yNy4yNDcuNjM4LjQgMS4wNDIuNC44MyAwIDEuNS0uNjQgMS41LTEuNDMgMC0uMzg0LS4xNi0uNzMzLS40Mi0uOTl6IgogICAgICAgICAgZmlsbD0iI2FhMTExMSIgb3BhY2l0eT0iMSIgZmlsbC1ydWxlPSJldmVub2RkIi8+Cjwvc3ZnPg==" alt="seta anterior"></div></div><div class="n2-ss-slider-controls n2-ss-slider-controls-absolute-right-center"><div style="--widget-offset:15px;" class="n2-ss-widget n2-style-56e12a53d3cf1bc6b8e13b23228f8267-heading nextend-arrow n2-ow-all nextend-arrow-next  nextend-arrow-animated-fade" data-hide-mobileportrait="1" id="n2-ss-3-arrow-next" role="button" aria-label="seta proxima" tabindex="0"><img width="32" height="32" class="n2-arrow-normal-img skip-lazy" data-skip-lazy="1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxwYXRoIGQ9Ik0yMiAxNS45OTd2LS4wMDNjMC0uNDA0LS4xNzYtLjc2OC0uNDYtMS4wMjhoLjAwMmwtOS04LjU3Mi0uMDA0LjAwNEMxMi4yNjggNi4xNSAxMS45MDIgNiAxMS41IDZjLS44MyAwLTEuNS42NC0xLjUgMS40MyAwIC40MzIuMjAzLjgyLjUyMyAxLjA4Mmw3Ljg2IDcuNDg1LTcuOTYzIDcuNTgzYy0uMjYuMjU3LS40Mi42MDYtLjQyLjk5IDAgLjc5LjY3IDEuNDMgMS41IDEuNDMuNDA0IDAgLjc3LS4xNTMgMS4wNC0uNGw5LjAwMi04LjU3di0uMDAyYy4yODItLjI2LjQ1OC0uNjI0LjQ1OC0xLjAyOHYtLjAwM3oiCiAgICAgICAgICBmaWxsPSIjMDAwMDAwIiBvcGFjaXR5PSIxIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz4KPC9zdmc+" alt="seta proxima"><img width="32" height="32" class="n2-arrow-hover-img skip-lazy" data-skip-lazy="1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxwYXRoIGQ9Ik0yMiAxNS45OTd2LS4wMDNjMC0uNDA0LS4xNzYtLjc2OC0uNDYtMS4wMjhoLjAwMmwtOS04LjU3Mi0uMDA0LjAwNEMxMi4yNjggNi4xNSAxMS45MDIgNiAxMS41IDZjLS44MyAwLTEuNS42NC0xLjUgMS40MyAwIC40MzIuMjAzLjgyLjUyMyAxLjA4Mmw3Ljg2IDcuNDg1LTcuOTYzIDcuNTgzYy0uMjYuMjU3LS40Mi42MDYtLjQyLjk5IDAgLjc5LjY3IDEuNDMgMS41IDEuNDMuNDA0IDAgLjc3LS4xNTMgMS4wNC0uNGw5LjAwMi04LjU3di0uMDAyYy4yODItLjI2LjQ1OC0uNjI0LjQ1OC0xLjAyOHYtLjAwM3oiCiAgICAgICAgICBmaWxsPSIjYWExMTExIiBvcGFjaXR5PSIxIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz4KPC9zdmc+" alt="seta proxima"></div></div><div class="n2-ss-slider-controls n2-ss-slider-controls-absolute-center-bottom"><div style="--widget-offset:10px;" class="n2-ss-widget n2-ss-control-bullet n2-ow-all n2-ss-control-bullet-horizontal"><div class=" nextend-bullet-bar n2-bar-justify-content-center" role="group" aria-label="Choose slide to display."><div class="n2-bullet n2-style-4a5919d2abf818925387554a69d7834a-dot " style="visibility:hidden;"></div></div></div></div></div></div><ss3-loader></ss3-loader></div></div><div class="n2_clear"></div></div></div></div>
+
+                                    </div>
+            </div>
+        </div>
+    </section>
+    
+    
+    
+        <!-- Mapa do Site -->
+    <section id="mapa-do-site" aria-label="Mapa do site">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="portal-module">
+<div id="mod-custom122" class="mod-custom custom">
+    <div id="mapa-do-site" class="row area-botoes"><a href="https://193.cbm.sc.gov.br/193web/" class="col-12 col-sm-6 col-xl-3 area-botao"> <i class="fa fa-phone fa-3x" aria-hidden="true"></i>
+<h4><b>LIGAR 193</b> VIA INTERNET</h4>
+<p>Está em situação de <b>emergência</b> e sem sinal de celular? Fale agora com o CBMSC mais próximo. <b>Clique aqui.</b></p>
+</a> <a href="/index.php/institucional/enderecos-e-contatos" class="col-12 col-sm-6 col-xl-3 area-botao"> <i class="fa fa-map-o fa-3x" aria-hidden="true"></i>
+<h4>ENDEREÇOS E CONTATOS</h4>
+<p>Encontre os endereços e contatos de nossos quartéis, comando-geral, diretorias, centro de ensino, etc.</p>
+</a> <a href="/index.php/sci/sci-cidadao" class="col-12 col-sm-6 col-xl-3 area-botao"> <span class="area-botao-texto-icone">e-SCI</span>
+<h4>SEGURANÇA CONTRA INCÊNDIO</h4>
+<p>Solicitação de funcionamento (“alvará”), habite-se, análise de projetos, autos de fiscalização e de infração, verificação da veracidade de atestados ou consulta de instruções normativas.</p>
+</a> <a href="/index.php/cidadao-geral" class="col-12 col-sm-6 col-xl-3 area-botao"> <i class="fa fa-child fa-3x" aria-hidden="true"></i>
+<h4>CIDADÃO</h4>
+<p>Conheça nossos aplicativos, projetos sociais, cursos ofertados à população e saiba como se tornar um bombeiro militar, bombeiro comunitário ou guarda-vidas civil.</p>
+</a></div></div>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+            <!-- Banner Linha 2 (2 colunas) -->
+    <section id="banner2" aria-label="Banners">
+        <div class="container">
+            <div class="row">
+                                                        <div class="col-12 col-md-6">
+                        <div class="portal-module"><div class="mod-banners bannergroup">
+
+    <div class="mod-banners__item banneritem">
+                                                                                                                                                                                                                                                                                                                                                                <a
+                            href="/index.php/component/banners/click/9" target="_blank" rel="noopener noreferrer"
+                            title="Espaço do Veterano">
+                            <img src="https://cbm.sc.gov.br/images/banners/2026/banner%20veterano%202.png" alt="Banner Espaço do Veterano">                        </a>
+                                                            </div>
+
+</div>
+</div>
+                    </div>
+                                                                            <div class="col-12 col-md-6">
+                        <div class="portal-module"><div class="mod-banners bannergroup">
+
+    <div class="mod-banners__item banneritem">
+                                                                                                                                                                                                                                                                                                                                                                <a
+                            href="/index.php/component/banners/click/7" target="_blank" rel="noopener noreferrer"
+                            title="Banner Bombeiro Mirim">
+                            <img src="https://cbm.sc.gov.br/images/banners/Banner_Bombeiro_mirim.png" alt="Banner Bombeiro Mirim">                        </a>
+                                                            </div>
+
+</div>
+</div>
+                    </div>
+                                                </div>
+        </div>
+    </section>
+    
+        
+        <!-- Painel 1 (banner 193 em largura cheia) -->
+    <section id="painel1" class="painel" aria-label="Painel de destaque">
+        <div class="portal-module">
+<div id="mod-custom124" class="mod-custom custom">
+    <div id="banner-emergencia-193">
+<p id="logo_faixa_193"><img src="/images/banners/2021/emergencia-193-ext.png" alt="EMERGENCIA 193" width="4000" height="785" style="display: block; margin-top: 12px; margin-left: auto; margin-right: auto; max-height: 55px; width: auto;" /></p>
+<p id="logo_faixa_193_mobile"><img src="/images/banners/2021/EMERGENCIA-193.png" alt="EMERGENCIA 193" width="72" height="64" style="display: block; margin-top: 8px; margin-left: auto; margin-right: auto; max-height: 60px; width: auto;" /></p>
+</div>
+<style>
+#banner-emergencia-193 {
+  background-image: url("/images/banners/2021/faixa-193.png");
+  background-repeat: no-repeat;  
+  background-attachment: scroll;
+  background-position: 50% 50%;
+  background-size: 100% 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#logo_faixa_193 { display: block; }
+#logo_faixa_193_mobile { display: none; }
+
+@media (max-width: 767.98px) {
+  #banner-emergencia-193 {
+    background-image: url("/images/banners/2021/faixa-193-mobile.png");
+  }
+  #logo_faixa_193 { display: none; }
+  #logo_faixa_193_mobile { display: block; }
+}
+</style></div>
+</div>
+    </section>
+    
+    <!-- Área principal da página -->
+    
+        <div id="principal" class="container">
+        
+            
+            <main id="conteudo-principal" class="">
+                
+                
+                <div class="com-content-article item-page">
+    <meta itemprop="inLanguage" content="pt-BR">
+    
+    
+        
+        
+    
+    
+        
+                                                <div class="com-content-article__body">
+        <div id="artigo-home"></div>    </div>
+
+        
+                                        </div>
+
+                
+            </main>
+
+            
+            </div>
+
+        <!-- Painel 2 (histórias de bombeiros) -->
+    <section id="painel2" class="painel" aria-label="Histórias de bombeiros">
+        <div class="portal-module">
+<div id="mod-custom125" class="mod-custom custom">
+    <div id="historias">
+<div class="container">
+<div class="row">
+<div class="col-sm-6 col-md-6"><iframe src="https://www.youtube.com/embed/d29MTyPtsmE" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" frameborder="0" title="Histórias de Bombeiros - Sargento PM RR Alécio Leontino Pereira e o orgulho em ser bombeiro" id="video-historias"></iframe></div>
+<div class="col-sm-6 col-md-6">
+<h4>HISTÓRIAS DE BOMBEIROS</h4>
+<p>Em 2026, o Corpo de Bombeiros Militar de Santa Catarina completa 100 anos de atuação. Uma trajetória marcada por conquistas e desafios, que só puderam ser alcançados e superados através da dedicação daqueles que optaram por dedicar as suas vidas a salvar outras vidas e patrimônios. Reviver essas histórias é o objetivo do Projeto Histórias de Bombeiros que busca resgatar memórias daqueles que são a base da corporação.</p>
+<p>Conheça a história do 3º sargento da reserva remunerada Alécio Leontino Pereira</p>
+<p style="text-align: center;"><a href="/index.php/sobre-o-cbmsc/historias-de-bombeiros"> <button class="btn btn-portal">CONHEÇA MAIS HISTÓRIAS</button> </a></p>
+</div>
+</div>
+</div>
+</div>
+<style>
+#historias {
+  background-color: #eeeeee;
+  padding: 50px 0px 50px 0px;
+}
+#video-historias {
+  width: 100%;
+  height: 400px;
+}
+
+@media (max-width: 479.98px) {
+  #video-institucional {
+    height: 300px;
+  }
+}
+</style></div>
+</div>
+    </section>
+    
+        <!-- Painel 3 (carrossel dicas prevenção) -->
+    <section id="painel3" class="painel" aria-label="Dicas de prevenção">
+        <div class="portal-module">
+<div id="mod-custom126" class="mod-custom custom">
+    <div class="container">
+<h2 id="titulo-dicas" style="text-align: center; margin-bottom: 20px;">DICAS DE PREVENÇÃO</h2>
+</div></div>
+</div><div class="portal-module container ZZZZZ">
+<div id="carouselbanner-wrp-110" class="carouselbanner-wrp">
+	<div class="carouselbanner-110 carouselbanner">
+					<div class="banneritem">
+				<div class="banneritem-inner">
+																																																																																																																						<a
+										href="/index.php/component/banners/click/1" target="_blank" rel="noopener noreferrer"
+										title="Água doce">
+										<img
+											src="https://cbm.sc.gov.br/images/banners/dicas/guadoce.jpg#joomlaImage://local-images/banners/dicas/guadoce.jpg?width=300&height=149"
+											alt="Água doce"
+											 width="350"											 height="175"										/>
+									</a>
+																															<div class="clr"></div>	
+				</div>
+			</div>
+					<div class="banneritem">
+				<div class="banneritem-inner">
+																																																																																																																						<a
+										href="/index.php/component/banners/click/2" target="_blank" rel="noopener noreferrer"
+										title="Incêndio em edificação">
+										<img
+											src="https://cbm.sc.gov.br/images/banners/dicas/incendio-banner.jpg#joomlaImage://local-images/banners/dicas/incendio-banner.jpg?width=1016&height=508"
+											alt="Incêndio em edificação"
+											 width="350"											 height="175"										/>
+									</a>
+																															<div class="clr"></div>	
+				</div>
+			</div>
+					<div class="banneritem">
+				<div class="banneritem-inner">
+																																																																																																																						<a
+										href="/index.php/component/banners/click/3" target="_blank" rel="noopener noreferrer"
+										title="Números de emergência">
+										<img
+											src="https://cbm.sc.gov.br/images/banners/dicas/Nmeros_de_emergncia.jpg#joomlaImage://local-images/banners/dicas/Nmeros_de_emergncia.jpg?width=298&height=147"
+											alt="Números de emergência"
+											 width="350"											 height="175"										/>
+									</a>
+																															<div class="clr"></div>	
+				</div>
+			</div>
+					<div class="banneritem">
+				<div class="banneritem-inner">
+																																																																																																																						<a
+										href="/index.php/component/banners/click/4" target="_blank" rel="noopener noreferrer"
+										title="Piscina">
+										<img
+											src="https://cbm.sc.gov.br/images/Cidadão/Dicas_de_Prevenção/prevencao-piscina.jpg#joomlaImage://local-images/Cidadão/Dicas_de_Prevenção/prevencao-piscina.jpg?width=1013&height=510"
+											alt="Piscina"
+											 width="350"											 height="175"										/>
+									</a>
+																															<div class="clr"></div>	
+				</div>
+			</div>
+					<div class="banneritem">
+				<div class="banneritem-inner">
+																																																																																																																						<a
+										href="/index.php/component/banners/click/5" target="_blank" rel="noopener noreferrer"
+										title="Praia">
+										<img
+											src="https://cbm.sc.gov.br/images/Cidadão/Dicas_de_Prevenção/Praia.jpg#joomlaImage://local-images/Cidadão/Dicas_de_Prevenção/Praia.jpg?width=300&height=150"
+											alt="Praia"
+											 width="350"											 height="175"										/>
+									</a>
+																															<div class="clr"></div>	
+				</div>
+			</div>
+					<div class="banneritem">
+				<div class="banneritem-inner">
+																																																																																																																						<a
+										href="/index.php/component/banners/click/6" target="_blank" rel="noopener noreferrer"
+										title="Incêndio florestal">
+										<img
+											src="https://cbm.sc.gov.br/images/banners/dicas/Incndio-florestal.jpg#joomlaImage://local-images/banners/dicas/Incndio-florestal.jpg?width=1019&height=509"
+											alt="Incêndio florestal"
+											 width="350"											 height="175"										/>
+									</a>
+																															<div class="clr"></div>	
+				</div>
+			</div>
+			</div>
+	<ul class="controls-container controls-container-110">
+		<li></li>
+		<li></li>
+	</ul>
+</div>
+
+<script>var slider110 = tns({container: '.carouselbanner-110',
+	items: 1,
+	autoplay: false,
+	autoplayTimeout: 3000,
+	autoplayHoverPause:true,
+	nav: false,
+	autoplayButtonOutput: false,
+	mode : 'carousel',
+	animateIn: 'tns-fadeIn',
+	animateOut: 'tns-fadeOut',
+	speed: 1000,
+	swipeAngle: false,
+	edgePadding : 0,
+	controlsContainer: '.controls-container-110',
+	responsive: {0:{gutter:10, items:1, edgePadding:0},481:{gutter:10, items:2, edgePadding:0},720:{gutter:40, items:2, edgePadding:0},768:{gutter:20, items:2, edgePadding:0},992:{gutter:20, items:3, edgePadding:0},1200:{gutter:45, items:3, edgePadding:0},}
+});</script>
+
+</div><div class="portal-module XXXXX">
+<div id="mod-custom127" class="mod-custom custom">
+    <p style="text-align: center;"><a href="/index.php/dicas-de-prevencao/numeros-emergencia"> <button class="btn btn-portal">MAIS DICAS</button> </a></p></div>
+</div>
+    </section>
+    
+    
+        
+        <!-- Painel 6 (redes sociais) -->
+    <section id="painel6" class="painel redes-sociais" aria-label="Redes sociais">
+        <div class="portal-module">
+<div id="mod-custom128" class="mod-custom custom">
+    <div id="redes-sociais">
+<div class="container">
+<p>CORAGEM QUE FAZ HISTÓRIA,<br />DEDICAÇÃO QUE CONSTRÓI FUTURO.</p>
+<h2>Siga-nos nas <span style="display: inline-block;">Redes Sociais</span></h2>
+<div id="redes-sociais-btns">
+<div id="btn-instagram" class="btn-redes-sociais"><a href="https://www.instagram.com/cbmscoficial/" target="_blank" rel="noopener" class="btn btn-lg btn_social"> <img src="/images/logo_marcas/Instagram.png" alt="Instagram" width="80" /> </a></div>
+<div id="btn-facebook" class="btn-redes-sociais"><a href="https://www.facebook.com/cbmscoficial" target="_blank" rel="noopener" class="btn btn-lg btn_social"> <img src="/images/logo_marcas/Facebook.png" alt="Facebook" width="80" /> </a></div>
+<div id="btn-youtube" class="btn-redes-sociais"><a href="https://www.youtube.com/channel/UC2M3_hxYAlLRPhkzkZgeiNw" target="_blank" rel="noopener" class="btn btn-lg btn_social"> <img src="/images/logo_marcas/Youtube.png" alt="Youtube" width="80" /> </a></div>
+</div>
+</div>
+</div>
+<style>
+#redes-sociais {
+  background-image: url("/images/imagens/IMG_4760-2.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: 50% 50%;
+  margin-block: -2.5rem;   /* cancela o padding-block do .painel para o fundo ocupar tudo */
+  padding-block: 150px;    /* respiro próprio do conteúdo, mantém o miolo espaçado */
+}
+#redes-sociais p,
+#redes-sociais h2 {
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 4px #000;
+}
+#redes-sociais p {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 50px;
+  padding: 20px;
+}
+#redes-sociais h2 { font-size: 44px; padding: 20px; }
+#redes-sociais-btns { 
+  display: flex; 
+  justify-content: space-evenly; 
+  flex-wrap: nowrap;
+  text-shadow: 2px 2px 4px #000000;
+}
+#redes-sociais-btns a { color: #fff; }
+#redes-sociais-btns a:hover { color: grey; }
+
+@media (max-width: 767.98px) {
+  #redes-sociais { padding-block: 120px; }
+  #redes-sociais p { font-size: 36px; line-height: 42px; }
+  #redes-sociais h2 { font-size: 36px; }
+  .btn-redes-sociais { margin-inline: -10px; }
+}
+@media (max-width: 479.98px) {
+  #redes-sociais p { font-size: 28px; line-height: 34px; }
+  #redes-sociais h2 { font-size: 32px; }
+}
+</style></div>
+</div>
+    </section>
+    
+    <!-- Rodapé -->
+    <footer class="container-footer footer full-width">
+
+        <div id="assinaturas">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-12 col-md-3">
+                        <div class="portal-module">
+<div id="mod-custom113" class="mod-custom custom">
+    <div><img src="/images/logo_marcas/Logo_Centenario_CBMSC_Selo-Transparente.png" alt="emergencia193" width="3075" height="3000" class="logo100anos" /></div></div>
+</div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <div class="portal-module">
+<div id="mod-custom115" class="mod-custom custom">
+    <address style="text-align: center; font-size: 14px; color: white; font-weight: 500;"><strong>QUARTEL DO COMANDO-GERAL</strong> <br />Centro Administrativo da SSP - Av. Gov. Ivo Silveira, 1521 - Bloco A - Capoeiras, Florianópolis - SC, 88085-000</address><address id="assinatura4" style="text-align: center; font-size: 14px; color: white; font-weight: 500;"><br /><span>Desenvolvimento: <strong>DTI</strong> | Gestão de Conteúdo: <strong>CCS</strong> | Tecnologia Open-Source</span></address></div>
+</div>
+                    </div>
+
+                    <div class="col-12 col-md-3">
+                        
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+            </footer>
+
+    <!-- Elementos fixos, fora do fluxo de rolagem da página -->
+    
+    
+    
+    
+    
+    
+
+        <script>if (window.location.href.indexOf('enderecos-e-contatos') !== -1) {
+    window.location.replace('https://enderecos.cbm.sc.gov.br/');
+}</script>
+        </body>
+
+</html>
