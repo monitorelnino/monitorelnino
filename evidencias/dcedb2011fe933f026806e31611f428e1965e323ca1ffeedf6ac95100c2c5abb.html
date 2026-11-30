@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Diário Oficial</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <script type="text/javascript"
+            src="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.js"></script>
+    <link rel="stylesheet" type="text/css"
+          href="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.15/jquery.mask.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/date-time/moment.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrap.min.js"></script>
+    <!--<script src=""></script>-->
+
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/js/bootstrap-datepicker.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/locales/bootstrap-datepicker.pt-BR.min.js"></script>
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/bootstrap.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/style.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/custom.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/build.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/dataTables.bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
+          integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/datepicker/css/bootstrap-datepicker.min.css"
+          rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/css/bootstrapValidator.min.css" rel="stylesheet">
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/js/bootstrapValidator.min.js"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700" rel="stylesheet">
+    <link rel="shortcut icon" href="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-azul.png"
+          type="image/png">
+</head>
+<body>
+<section id="head">
+    <div class="barra-topo"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 col-md-offset-2">
+                <div class="col-md-3 logo">
+                                            <img src="https://painel.siganet.net.br/upload/0000000002/cms/images/thumbs/500x153_logo.jpg"
+                             alt="logo">
+                                    </div>
+
+                <div class="col-md-9 logo">
+                                            <p>Federação dos Municípios do Estado do Maranhão</p>
+                                    </div>
+            </div>
+        </div>
+        <div class="row">
+
+
+            <!--div class="col-md-3 vlibras">
+              <span id="brasil-vlibras">
+                <img class="img-responsive" src="img/libras.png" alt="Prefeitura de Araucária" />
+                <a href="http://www.vlibras.gov.br"><span class="link-vlibras">
+                  <img src="http://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras
+                </span></a>
+              </span>
+              <div class="header-accessibility">
+                <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
+                <a href="#altocontraste" id="altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+            </div>
+            </div-->
+
+        </div>
+    </div>
+</section>
+<section class="menu_flutuante" style="position: absolute; top: 160px;">
+    <nav>
+
+        <ul>
+            <a href="https://diariooficial.famem.org.br/acessibilidade/acessibilidade/">
+                <li class="flutuante_libras" data-href="#home">
+                    <div class="barra-vlibras">
+                        <img src="https://diariooficial.famem.org.br/assets/000000/images/libras.png" alt="">
+                        <span>VLibras</span>
+                        <span id="barra-brasil-vlibras">
+                                <span class="barra-link-vlibras">
+                                    <img src="https://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras.
+                                </span>
+                            </span>
+                    </div>
+                </li>
+            </a>
+
+            <!-- <li  class="flutuante_servicos iconflutfw-sistema">
+                 <i class="fas fa-adjust"></i>
+                 <span><a href="#altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+                     </span>
+             </li>-->
+            <a href="https://diariooficial.famem.org.br/">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </li>
+            </a>
+            <a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fa fa-book" aria-hidden="true"></i>
+                    <span>Todas as edições</span>
+                </li>
+            </a>
+
+                            <a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                        <span>Publicações</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/calendario">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-calendar" aria-hidden="true"></i>
+                        <span>Calendário</span>
+                    </li>
+                </a>
+            
+                            <a href="https://diariooficial.famem.org.br/dom/dom/adesao">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-user" aria-hidden="true"></i>
+                        <span>Adesão municipal</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/normas">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-upload" aria-hidden="true"></i>
+                        <span>Normas de envio</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fas fa-pencil-alt"></i>
+                        <span>O que e onde publicar</span>
+                    </li>
+                </a>
+                        <a target="_blank" href="https://painel.siganet.net.br">
+                <li class="flutuante_servicos iconflutfw-sistema" data-href="#home">
+                    <i class="fa fa-lock" aria-hidden="true"></i>
+                    <span>Sistema</span>
+                </li>
+            </a>
+        </ul>
+    </nav>
+</section>
+<section id="internas-baixar-bg">
+</section>
+<section id="interna-baixar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--<div class="col-md-4">
+                <ol class="breadcrumb">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Library</a></li>
+                    <li class="active">Data</li>
+                </ol>
+            </div>-->
+            <div class="col-md-4 col-md-offset-2 btn-baixar">
+    <div>
+        <img src="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-branco.png" alt="">
+        <h2 style="font-size: small" ><b>Vol. 20, Nº. 3988/2026</b><br>30 de novembro de 2026</h2>
+        <a target="_blank" href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3988-assinado.pdf">
+            <button type="button" class="btn btn-default btn-lg">Baixar<span class="glyphicon glyphicon-download-alt" aria-hidden="true"></span>
+            </button>
+        </a>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section id="sidebar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--menu lateral-->
+                        <div class="col-md-offset-2 col-md-9 row tabela-resultados">
+                <div class="alert alert-info">
+                    <p>
+                        <span class="glyphicon glyphicon-map-marker"></span> Prefeitura Municipal de Arame                    </p>
+                    <p><span class="glyphicon glyphicon-info-sign"></span>
+                        <strong>ANO XX Nº 3890                            :</strong>
+                                                <a target="_blank"
+                           href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3890-assinado.pdf">(Download) </a>
+                    <p><span class="glyphicon glyphicon-calendar"></span> <strong>Data de publicação:</strong>
+                        <time datetime="00:00">09 de julho de 2026</time>
+                    </p>
+                    <p><span class="glyphicon glyphicon-barcode"></span> <strong>Código Identificador:</strong>
+                        b8bf5cb472bb2ecc43e61185ab96bb30                    </p>
+                </div>
+                                <h4>LEI MUNICIPAL Nº 13/2026</h4>
+                <p><p><strong>LEI MUNICIPAL N&ordm; 13/2026</strong></p><p>&nbsp;</p><p>ALTERA A REDA&Ccedil;&Atilde;O DA LEI MUNICIPAL N&ordm; 16/2022, E D&Aacute; OUTRAS PROVID&Ecirc;NCIAS.</p><p>&nbsp;</p><p><strong>O PREFEITO MUNICIPAL DE ARAME</strong>, Estado do Maranh&atilde;o, no uso de suas atribui&ccedil;&otilde;es legais, faz saber que a C&acirc;mara Municipal aprovou, e eu sanciono a seguinte Lei:</p><p>&nbsp;</p><p>Art. 1&ordm; - A Lei Municipal n&ordm; 16/2022 passa a vigorar com as seguintes altera&ccedil;&otilde;es:</p><p>&nbsp;</p><p><strong>Art. 2&ordm;</strong>&nbsp;Para os fins desta Lei, considera-se necessidade tempor&aacute;ria de excepcional interesse p&uacute;blico as situa&ccedil;&otilde;es de fato que, por sua natureza transit&oacute;ria ou emergencial, justifiquem a contrata&ccedil;&atilde;o de pessoal sem a realiza&ccedil;&atilde;o de concurso p&uacute;blico, observados os princ&iacute;pios da legalidade, impessoalidade, moralidade, publicidade e efici&ecirc;ncia.</p><p>&nbsp;</p><p>&sect; 1&ordm; - A contrata&ccedil;&atilde;o de pessoal por tempo determinado ser&aacute; autorizada mediante justificativa da autoridade competente, <strong>exclusivamente nas seguintes circunst&acirc;ncias f&aacute;ticas emergenciais e singulares:</strong></p><p>&nbsp;</p><p><strong>I - Situa&ccedil;&otilde;es de emerg&ecirc;ncia ou calamidade p&uacute;blica</strong>, assim reconhecidas por Decreto do Chefe do Poder Executivo, tais como enchentes, secas severas, inc&ecirc;ndios de grande propor&ccedil;&atilde;o, epidemias ou pandemias, que exijam atua&ccedil;&atilde;o imediata do poder p&uacute;blico municipal;</p><p>&nbsp;</p><p><strong>II &ndash; Programas tempor&aacute;rios de sa&uacute;de p&uacute;blica</strong>, para atender campanhas de vacina&ccedil;&atilde;o, combate a endemias (como dengue, mal&aacute;ria ou leishmaniose), mutir&otilde;es de consultas e exames, ou outras a&ccedil;&otilde;es sazonais do Sistema &Uacute;nico de Sa&uacute;de (SUS);</p><p>&nbsp;</p><p><strong>III - Atividades educacionais pontuais e sazonais</strong>, para admiss&atilde;o de professores substitutos visando suprir licen&ccedil;as, afastamentos ou demanda espec&iacute;fica e excepcional do calend&aacute;rio letivo, especialmente em zonas rurais e comunidades distantes da sede;</p><p>&nbsp;</p><p><strong>IV - Demandas sociais imprevistas ou emergenciais&nbsp;relacionadas &agrave; assist&ecirc;ncia social</strong>, como o enfrentamento de situa&ccedil;&otilde;es de vulnerabilidade tempor&aacute;ria decorrentes de for&ccedil;a maior, como desastres naturais ou per&iacute;odos de estiagem que afetem a popula&ccedil;&atilde;o local;</p><p>&nbsp;</p><p><strong>V - Atendimento a projetos especiais financiados por conv&ecirc;nios, contratos de repasse ou opera&ccedil;&otilde;es de cr&eacute;dito</strong>, com prazo de execu&ccedil;&atilde;o determinado, cuja continuidade n&atilde;o justifique a cria&ccedil;&atilde;o de cargo permanente e efetivo;</p><p>&nbsp;</p><p><strong>VI - Manuten&ccedil;&atilde;o de servi&ccedil;os p&uacute;blicos essenciais</strong>, em car&aacute;ter emergencial e por prazo estritamente necess&aacute;rio para a realiza&ccedil;&atilde;o de concurso p&uacute;blico constante de cronograma oficial, quando houver interrup&ccedil;&atilde;o ou grave risco de paralisa&ccedil;&atilde;o no atendimento por aus&ecirc;ncia de pessoal efetivo apto a remanejamento interno ou candidatos aprovados em concurso p&uacute;blico e aptos &agrave; convoca&ccedil;&atilde;o.</p><p>&nbsp;</p><p><strong>&sect; 2&ordm;</strong>&nbsp;As hip&oacute;teses previstas no&nbsp;<strong><em>caput</em></strong>&nbsp;deste artigo dever&atilde;o ser devidamente motivadas, com demonstra&ccedil;&atilde;o da transitoriedade, excepcionalidade e compatibilidade com o interesse p&uacute;blico.</p><p>&nbsp;</p><p><strong>&sect; 3&ordm;&nbsp;&Eacute; vedada a contrata&ccedil;&atilde;o tempor&aacute;ria que resulte em contrata&ccedil;&atilde;o de car&aacute;ter permanente para servi&ccedil;os ordin&aacute;rios que estejam sob o espectro das conting&ecirc;ncias normais da Administra&ccedil;&atilde;o, bem como para fun&ccedil;&otilde;es que possam ser supridas mediante remanejamento de servidores efetivos ou convoca&ccedil;&atilde;o de candidatos aprovados em concurso p&uacute;blico.</strong></p><p>&nbsp;</p><p><strong>Art. 2&deg;-A</strong> - Justifica-se a excepcionalidade do interesse p&uacute;blico quando a necessidade da contrata&ccedil;&atilde;o de servi&ccedil;os estabelecidos nessa Lei decorrer de situa&ccedil;&otilde;es de emerg&ecirc;ncia por caso fortuito e for&ccedil;a maior.</p><p>&nbsp;</p><p>Par&aacute;grafo Primeiro &ndash; Considera-se situa&ccedil;&atilde;o de emerg&ecirc;ncia por caso fortuito, para o efeito desta lei, aquela decorrente de fato ou evento tempor&aacute;rio imprevis&iacute;vel ou de dif&iacute;cil previs&atilde;o;</p><p>&nbsp;</p><p>Par&aacute;grafo Segundo &ndash; Considera-se situa&ccedil;&atilde;o de emerg&ecirc;ncia por for&ccedil;a maior, para o efeito desta lei, aquela decorrente de fato ou circunst&acirc;ncia tempor&aacute;ria previs&iacute;vel, mas inevit&aacute;vel.</p><p>&nbsp;</p><p><strong>Art. 3&ordm;</strong> - As contrata&ccedil;&otilde;es ser&atilde;o realizadas por tempo determinado, pelo prazo de 12 (doze) meses, observadas as hip&oacute;teses previstas nesta Lei.</p><p>&nbsp;</p><p><strong>&sect;1&ordm;</strong>&nbsp;Os contratos poder&atilde;o ser prorrogados, desde que:</p><p>&nbsp;</p><p>a) Persista a situa&ccedil;&atilde;o f&aacute;tica que originou a contrata&ccedil;&atilde;o;</p><p>&nbsp;</p><p>b) Haja dota&ccedil;&atilde;o or&ccedil;ament&aacute;ria suficiente;</p><p>&nbsp;</p><p>c) Esteja em andamento concurso p&uacute;blico para provimento de cargos nas respectivas &aacute;reas, ou seja demonstrada a impossibilidade de realiza&ccedil;&atilde;o imediata do certame.</p><p>&nbsp;</p><p>(...)</p><p>&nbsp;</p><p><strong>Art. 6&ordm;.</strong>&nbsp;A contrata&ccedil;&atilde;o de pessoal nos termos desta Lei ser&aacute; precedida de&nbsp;Processo Seletivo Simplificado (PSS) de car&aacute;ter eliminat&oacute;rio e classificat&oacute;rio, sob a responsabilidade do &oacute;rg&atilde;o de gest&atilde;o de pessoas do Munic&iacute;pio, garantidas a publicidade, transpar&ecirc;ncia e a igualdade de oportunidades.</p><p>&nbsp;</p><p><strong>&sect;1&ordm;</strong>&nbsp;O edital do Processo Seletivo Simplificado estabelecer&aacute; as fases, os crit&eacute;rios de pontua&ccedil;&atilde;o, o cronograma, as atribui&ccedil;&otilde;es das fun&ccedil;&otilde;es, a remunera&ccedil;&atilde;o e o prazo do contrato.</p><p>&nbsp;</p><p><strong>&sect;2&ordm;</strong>&nbsp;Excepcionalmente, nas hip&oacute;teses de calamidade p&uacute;blica, emerg&ecirc;ncia socioambiental ou surto epid&ecirc;mico devidamente declarados, dispensar-se-&aacute; o Processo Seletivo, devendo a contrata&ccedil;&atilde;o ser realizada em car&aacute;ter de urg&ecirc;ncia e amplamente justificada, com posterior homologa&ccedil;&atilde;o pela autoridade competente.</p><p>&nbsp;</p><p><strong>&sect; 3&ordm;</strong>&nbsp;A contrata&ccedil;&atilde;o de pessoal, nos casos de not&oacute;ria capacidade t&eacute;cnica ou cient&iacute;fica do profissional &mdash; especialmente para atividades especializadas de sa&uacute;de ou projetos de coopera&ccedil;&atilde;o t&eacute;cnica &mdash; poder&aacute; ser efetivada mediante an&aacute;lise do&nbsp;<em>curriculum vitae</em>, dispensadas as demais fases do processo seletivo.</p><p>&nbsp;</p><p><strong>&sect; 4&ordm;</strong> Excepcionalmente, poder&aacute; ser dispensada a realiza&ccedil;&atilde;o de Processo Seletivo Simplificado completo quando a contrata&ccedil;&atilde;o tempor&aacute;ria for pontual, individualizada e indispens&aacute;vel ao atendimento de necessidade p&uacute;blica imediata, espec&iacute;fica e de curta dura&ccedil;&atilde;o, cuja demora na abertura de edital possa comprometer a continuidade, a efici&ecirc;ncia ou a seguran&ccedil;a de servi&ccedil;o p&uacute;blico essencial.</p><p>&nbsp;</p><p><strong>&sect; 5&ordm;</strong> A contrata&ccedil;&atilde;o prevista no &sect; 4&ordm; deste artigo depender&aacute; de justificativa formal da autoridade competente, com indica&ccedil;&atilde;o expressa da situa&ccedil;&atilde;o f&aacute;tica excepcional, da fun&ccedil;&atilde;o a ser desempenhada, da impossibilidade de aguardar o procedimento seletivo ordin&aacute;rio, da inexist&ecirc;ncia de servidor efetivo apto ao remanejamento e do prazo estritamente necess&aacute;rio para atendimento da necessidade administrativa.</p><p>&nbsp;</p><p><strong>Art. 14&ordm;-B</strong> - Aplica-se aos casos omissos na presente lei, em car&aacute;ter subsidi&aacute;rio, as disposi&ccedil;&otilde;es an&aacute;logas contidas na Lei n&ordm; 6.915/1972, que disciplina o tema em &acirc;mbito estadual, bem como, na Lei n&ordm; 8.745/1993, que disciplina o tema em &acirc;mbito federal.</p><p>&nbsp;</p><p>Art. 2&ordm; - A presente Lei entra em vigor na data de sua publica&ccedil;&atilde;o.</p><p>&nbsp;</p><p>REGISTRE-SE, PUBLIQUE-SE, CUMPRA-SE E ARQUIVE-SE.</p><p>&nbsp;</p><p>GABINETE DO PREFEITO MUNICIPAL DE ARAME/MA, em 08 de julho de 2026.</p><p>&nbsp;</p><p><strong>PEDRO FERNANDES RIBEIRO</strong><br />Prefeito Municipal</p></p>
+
+            </div>
+        </div>
+    </div>
+</section>
+<section id="rodape">
+    <div class="container-fluid barra-rodape">
+        <div class="container copyright">
+            <div class="row">
+                <div class="col-md-12">
+                    	<!--<span class="icon">
+							<img src="" alt="">
+						</span>-->
+                    <span class="glyphicon glyphicon-lock" aria-hidden="true"></span>
+                                            <span>Certificado Digitalmente e com Carimbo de Tempo</span>
+                                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid" style="background: #f2f2f2">
+                <div class="container menu-rodape">
+            <div class="row">
+                <!--<div class="col-md-4">
+                    <ul>
+                        <span>Busca por categoria</span>
+                        <li><a href="#">Portaria de Nomeação de Servidor</a></li>
+                        <li><a href="#">Concurso Público</a></li>
+                        <li><a href="#">Circular</a></li>
+                        <li><a href="#">Relatórios de Gestão Fiscal</a></li>
+                        <li><a href="#">Errata</a></li>
+                    </ul>
+                </div>-->
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Diário Oficial</span>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/adesao">Adesão Municipal</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/calendario">Calendário de Publicações</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">Edições</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/normas">Normas de Publicação</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">O que e onde publicar?</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/perguntasfrequentes">Perguntas Frequentes</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">Publicações</a></li>
+
+
+                    </ul>
+                </div>
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Links Úteis</span>
+                        <!--<li><a target="_blank" href="#">Atualize seu navegador</a></li>-->
+                        <li><a target="_blank" href="https://www.certisign.com.br/">ICP-BRASIL - Website</a></li>
+                        <li><a target="_blank" href="https://acrobat.adobe.com/br/pt/acrobat/pdf-reader.html">Leitor de PDF</a></li>
+                        <li><a target="_blank" href="http://www.ma.gov.br">Governo do Maranhão</a></li>
+
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <ul>
+                        <span>Endereço</span>
+                        <p>Avenida dos Holandeses, Nº 6, Quadra 08, Calhau<br> SÃO LUÍS - MA<br> CEP: 65071380<br>Fone: 9821095400</p>
+                    </ul>
+
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="logo-rodape">
+                    <a target="_blank" href="http://www.siganet.net.br">
+                        <img src='https://www.siganet.net.br/assets/images/logo.png' alt="Logo" class="img-responsive">
+                    </a>
+                </div>
+            </div>
+        </div>
+            </div>
+
+</section>
+<script>(function(d){var s = d.createElement("script");s.setAttribute("data-account", "FQxOaHJ4IP");s.setAttribute("src", "https://cdn.userway.org/widget.js");(d.body || d.head).appendChild(s);})(document)</script><noscript>Please ensure Javascript is enabled for purposes of <a href="https://userway.org">website accessibility</a></noscript>
+</body>
+</html>
