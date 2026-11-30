@@ -28,13 +28,14 @@ for doc, mun in (("emerg", "Picos##@@Picos"), ("decreto", "Acaua##@@Acaua")):
     print("  JSNAV", sorted(set(re.findall(r"(?i)(nm_gp_\w+\([^)]{0,120}\)|window\.open\([^)]{0,200}\)|ConPublicacaoGeral_\w+\.php[^\"' ]*)", r)))[:30])
     print("  BRUTO", r[:1500].replace("\n", " "))
     print("  TEXTO", limpo(r)[:5000])
-    for alvo in re.findall(r"(?:location(?:\.href)?\s*=\s*|replace\()['\"]([^'\"]+)", r)[:2]:
+    for alvo in re.findall(r"(?:location(?:\.href)?\s*=\s*|replace\(|\.src\s*=\s*)['\"]([^'\"]+)", r)[:2]:
         u = alvo if alvo.startswith("http") else BASE + alvo.lstrip("./")
         g = sessao_get(opener, u).decode("latin-1", "replace")
         print(f"  ----- SEGUE {u}: {len(g)} caracteres")
         print("  LINKS", sorted(set(re.findall(r'(?i)(?:href|src)=["\']([^"\'#]+)', g)))[:60])
         print("  JSNAV", sorted(set(re.findall(r"(?i)(nm_gp_\w+\([^)]{0,160}\)|window\.open\([^)]{0,200}\)|\w+\.php\?[^\"' ]{0,160})", g)))[:40])
         print("  TEXTO", limpo(g)[:6000])
+        i = g.find("scGridFieldOdd"); print("  GRADE", g[max(0, i - 300):i + 3500].replace("\n", " "))
     # a grade costuma vir de outra página da mesma aplicação, na sessão
     for alvo in sorted(set(re.findall(r"(ConPublicacaoGeral(?:_\w+)?\.php)", r)) - {"ConPublicacaoGeral.php"})[:3]:
         g = sessao_get(opener, BASE + alvo).decode("latin-1", "replace")
