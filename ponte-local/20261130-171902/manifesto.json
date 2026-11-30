@@ -1,0 +1,33 @@
+{
+ "ponte_local": "4",
+ "cliente": "MonitorElNinoBrasil/2.2.4 (+https://monitorelnino.com.br; ponte no Brasil, programa local v4)",
+ "gerado_em": "2026-11-30T17:20:17+00:00",
+ "itens": [
+  {
+   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3303302&querystring=%22plano+de+conting%C3%AAncia%22+OR+plancon+OR+%22plano+municipal+de+prote%C3%A7%C3%A3o+e+defesa+civil%22&published_since=2025-10-01&excerpt_size=500&number_of_excerpts=1&size=4",
+   "em": "2026-11-30T17:19:02+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rubiacea.sp.gov.br/arquivos_cliente/Plano Municipal de Imunização.pdf",
+   "em": "2026-11-30T17:19:02+00:00",
+   "erro": "InvalidURL: URL can't contain control characters. '/arquivos_cliente/Plano Municipal de Imunização.pdf' (found at least ' ')"
+  },
+  {
+   "url": "https://juquitiba.sp.gov.br/wp-content/uploads/2021/05/PLANO-DE-AÇÃO-DURANTE-A-PANDEMIA-COVID-2021.pdf",
+   "em": "2026-11-30T17:19:02+00:00",
+   "erro": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 42-43: ordinal not in range(128)"
+  },
+  {
+   "url": "https://defesacivil.rn.gov.br/",
+   "em": "2026-11-30T17:19:04+00:00",
+   "erro": "URLError: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  },
+  {
+   "url": "https://www.defesacivil.rn.gov.br/",
+   "em": "2026-11-30T17:19:40+00:00",
+   "erro": "URLError: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+  }
+ ]
+}
