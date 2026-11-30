@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2231 · Leitor do diário dos municípios do ES
+
+Novo `coletar_diarios_amunes.py` lê o Diário Oficial dos Municípios do Espírito Santo (AMUNES) pela busca pública da Imprensa Oficial do ES, que traz o texto de cada página. Decreto de emergência vai a `atos_resposta` com o município do cabeçalho ou do próprio ato; sem município, não entra. Plano de contingência vira pista.
+
 ## 2026-11-30 · #2229 · Decreto com sigla e citação datada
 
 Os leitores de diário municipal voltam a reconhecer decreto com a sigla do órgão depois do número (comum no Pará) e ementa com "decreta". A citação do próprio decreto conta quando traz a data dele, dentro do ciclo; sem data, revogação, Covid ou SRAG ficam fora. Os três leitores gravam a data do próprio decreto.
