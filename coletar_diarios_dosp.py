@@ -214,8 +214,17 @@ def autoteste() -> int:
                   "Conforme a Prefeitura de Ribeirão Preto, o Decreto Municipal nº 143/2026 declarou Situação de Emergência naquele município",
                   "prorroga o Decreto nº 12/2026, que declara situação de emergência",
                   "DECRETO Nº 11, DE 20 DE OUTUBRO DE 2026. Declara estado de calamidade pública decorrente da pandemia da Covid-19"]
-        d, _ = classificar_trechos([{"data": "2026-09-11", "url": "u", "trechos": [ato] + falsos}])
-        return len(d) == 1 and d[0]["decreto"] == "Decreto municipal nº 878" and d[0]["data_ato"] == "31/08/2026"
+        com_sigla = ["DECRETO Nº 824/2026 – GAP/PMS, DE 09 DE NOVEMBRO DE 2026. DECLARA SITUAÇÃO DE EMERGÊNCIA EM ÁREAS "
+                     "DO MUNICÍPIO DE SANTARÉM AFETADAS POR INCÊNDIOS FLORESTAIS",
+                     "DECRETO Nº 0068/2026GAB/PMI DECLARA SITUAÇÃO DE EMERGÊNCIA NAS ÁREAS RURAL, RIBEIRINHA E URBANA",
+                     "CONSIDERANDO que o Decreto Municipal nº 774/2026 – GAP/PMS disciplina a situação de emergência por estiagem"]
+        d, _ = classificar_trechos([{"data": "2026-09-11", "url": "u", "trechos": [ato] + falsos + com_sigla}])
+        # a citação datada do 878 (falsos[0]) conta, com a data do próprio decreto: na gravação vira o mesmo evento
+        por = {}
+        for x in d:
+            por.setdefault(x["decreto"], set()).add(x["data_ato"])
+        return por == {"Decreto municipal nº 878": {"31/08/2026"}, "Decreto municipal nº 824/2026": {"09/11/2026"},
+                       "Decreto municipal nº 0068/2026": {""}}
     def t4():  # rodada inteira com rede e banco falsos: decreto vai ao ato, plano vai à porta, nada em data/
         banco = {"atos_resposta.json": {"eventos": []}, "pistas_imprensa.json": {"pistas": []}}
         texto = ("DECRETO Nº 77/2026 Declara situação de emergência nas áreas afetadas pela estiagem. "
@@ -242,7 +251,7 @@ def autoteste() -> int:
         return not re.search(r"gravar\w*\(\s*[\"'](municipios|estados|indice|saude_uf|monitor_saude)\.json", fonte)
     return rodar_autoteste({"o dado var dioe da busca vira edição, data e link": t1, "busca vazia é lista vazia": t2,
                             "trecho em volta da menção classifica decreto e plano": t3,
-                            "citação, revogação, outro município e Covid não viram decreto": t3b,
+                            "citação sem data, revogação, outro município e Covid não viram decreto; sigla após o número e citação datada viram": t3b,
                             "rodada falsa: decreto ao ato, plano à porta única": t4,
                             "não escreve nos bancos do índice": t5})
 
