@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2247 · Leitor do diário dos municípios do Maranhão
+
+Novo `coletar_diarios_famem.py` lê o Diário Oficial dos Municípios do Maranhão (FAMEM) pela pesquisa pública do portal, que traz a prefeitura dona de cada publicação. A regra única de decreto passa a recusar emergência econômica, que não é ato de defesa civil, e a aceitar "Nº." com ponto.
+
 ## 2026-11-30 · #2245 · Regra de mesclagem dos atos de resposta
 
 O resolvedor de conflitos da rodada passa a unir `data/atos_resposta.json` ato por ato, pela base comum: ato novo de qualquer lado entra, campo mudado por um lado só entra, e mudança dos dois lados no mesmo campo, remoção contra mudança ou ato repetido são recusados.
