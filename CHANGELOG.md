@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2221 · Leitor do diário DiOE
+
+Novo `coletar_diarios_dosp.py` lê o diário oficial das 137 prefeituras que publicam na plataforma DiOE (136 em SP, uma em MG), pelo link do site de cada prefeitura. Busca situação de emergência, calamidade e plano de contingência desde 29/06/2026: decreto vai a `atos_resposta`, plano vira pista pela porta única, falha vira lacuna.
+
 ## 2026-11-30 · #2215 · Buscador 2: tranche do reprocessamento só sem título
 
 O reprocessamento das pistas antigas passa a ter a flag `--sem-titulo`: a tranche de 1.456 pistas sem título roda sem busca no veículo, que precisa do título. As 162 com título seguem suspensas até haver rota de busca.
