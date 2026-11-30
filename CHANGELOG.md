@@ -12,6 +12,8 @@ não pontuados permanecem na versão corrente.
 ## 2026-11-30 · #2264 · Válvula: o PR de dado não leva o manifesto
 
 A válvula de dia deixa de comitar `docs/MANIFEST_SHA256.txt`, que é selo do publicador e mudava a cada publicação, fazendo o PR de dado conflitar no GitHub. O publicador sela depois do merge. Falha F108 no catálogo, com o caso 32 do ensaio da noite estendido.
+## 2026-11-30 · #2259 · Juiz e fechamento da saúde
+Pista recusada por muro de robô voltava ao juiz de saúde toda semana como se fosse queda de rede; agora fica com o veredito. O fechamento da saúde lia só o log do mês corrente e, na virada do mês, contaria as 27 UFs como não verificadas; passa a ler também o mês anterior.
 
 ## 2026-11-30 · #2258 · Leitor do diário das prefeituras no DIOENET
 Novo `coletar_diarios_dioenet.py` lê o diário oficial das 14 prefeituras, em sete estados, que publicam no DIOENET, pelo link do site de cada uma. A cidade é conferida na página; a busca do próprio portal acha as edições com emergência, calamidade ou contingência, e o PDF de cada uma passa pela regra única de decreto.
