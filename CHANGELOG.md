@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2260 · Redução: história do coletar_edicoes_doe.py ao HISTORICO
+
+Comentários datados do leitor de edições dos diários estaduais (medições, runs, handovers) viram uma linha de regra cada; o relato foi para `docs/HISTORICO_DE_REGIMES.md`. Sem mudança de comportamento (AST idêntica fora uma docstring; autoteste de 80 casos verde). Código −49 líquidas; medida 109.449 linhas.
+
 ## 2026-11-30 · #2252 · Internações por asma e DPOC no lugar de T59
 Por decisão da editoria, o SIH deixa de contar T59 (efeito tóxico de gases, de 0 a 3 internações por UF ao mês) e passa a contar asma, DPOC e outras doenças crônicas das vias aéreas inferiores (J40 a J47). Desnutrição (E40 a E46) também passa a ser contada. O histórico desde 2019 é relido nas próximas noites; o cartão novo entra com a série completa.
 ## 2026-11-30 · #2250 · Funil de saúde estadual volta a cobrir os 27 estados
