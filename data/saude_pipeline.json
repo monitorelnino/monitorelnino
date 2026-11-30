@@ -7763,7 +7763,15 @@
   {"data": "2026-11-30", "script": "coletar_transferencias_municipais.py", "inicio": "2026-11-30T08:38:42", "duracao_s": 67.3, "itens": null, "status": "ok", "erro": ""},
   {"data": "2026-11-30", "script": "scripts/sondar_credenciais.py", "inicio": "2026-11-30T08:39:49", "duracao_s": 2.1, "itens": null, "status": "ok", "erro": ""},
   {"data": "2026-11-30", "script": "coletar_edicoes_doe.py", "inicio": "2026-11-30T08:39:51", "duracao_s": 13.3, "itens": null, "status": "ok", "erro": ""},
-  {"data": "2026-11-30", "script": "conferir_emergencias_estaduais.py", "inicio": "2026-11-30T08:40:04", "duracao_s": 0.9, "itens": null, "status": "ok", "erro": ""}
+  {"data": "2026-11-30", "script": "conferir_emergencias_estaduais.py", "inicio": "2026-11-30T08:40:04", "duracao_s": 0.9, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-11-30", "script": "scripts/ponte_brasil.py", "inicio": "2026-11-30T08:36:11", "duracao_s": 1.2, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-11-30", "script": "processar_contribuicoes.py", "inicio": "2026-11-30T08:36:12", "duracao_s": 1.1, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-11-30", "script": "scripts/corrigir_atribuicao_por_dominio.py", "inicio": "2026-11-30T08:36:13", "duracao_s": 1.4, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-11-30", "script": "revisar_pistas.py", "inicio": "2026-11-30T08:36:14", "duracao_s": 526.9, "itens": null, "status": "erro", "erro": "interrompido pelo prazo do elo"},
+  {"data": "2026-11-30", "script": "julgar_filas.py", "inicio": "2026-11-30T08:45:01", "duracao_s": 0.0, "itens": null, "status": "pulado", "erro": "prazo do elo esgotado antes de começar"},
+  {"data": "2026-11-30", "script": "julgar_e_aplicar_descobertas.py", "inicio": "2026-11-30T08:45:01", "duracao_s": 0.0, "itens": null, "status": "pulado", "erro": "prazo do elo esgotado antes de começar"},
+  {"data": "2026-11-30", "script": "aplicar_promocoes_do_juiz.py", "inicio": "2026-11-30T08:45:01", "duracao_s": 0.0, "itens": null, "status": "pulado", "erro": "prazo do elo esgotado antes de começar"},
+  {"data": "2026-11-30", "script": "scripts/amostra_auditoria_semanal.py", "inicio": "2026-11-30T08:45:01", "duracao_s": 0.0, "itens": null, "status": "pulado", "erro": "prazo do elo esgotado antes de começar"}
  ],
- "atualizado_em": "2026-11-30T08:40:04"
+ "atualizado_em": "2026-11-30T08:45:01"
 }
