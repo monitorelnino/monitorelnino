@@ -361,12 +361,17 @@ def sessao_get(opener, url: str, timeout: int = 40, dormir=None) -> bytes:
     return _pela_porta_da_rede(url, uma_vez, dormir=dormir)
 
 
-def sessao_post(opener, url: str, campos: dict, timeout: int = 40, dormir=None) -> bytes:
-    corpo = urllib.parse.urlencode(campos).encode("utf-8")
+def sessao_post(opener, url: str, campos: dict, timeout: int = 40, dormir=None, como_json: bool = False,
+                cabecalhos: dict = None) -> bytes:
+    """POST pela mesma porta (espera e muro). `como_json`: a API que só aceita JSON; `cabecalhos`: a origem do
+    portal público que a API exige, como o navegador a envia (diof.io.org.br, 30/11/2026). O cliente continua
+    identificado: o User-Agent do projeto não é substituído."""
+    corpo = (json.dumps(campos) if como_json else urllib.parse.urlencode(campos)).encode("utf-8")
+    tipo = "application/json" if como_json else "application/x-www-form-urlencoded"
 
     def uma_vez():
         req = urllib.request.Request(url, data=corpo, headers={
-            "User-Agent": UA, "Accept": "*/*", "Content-Type": "application/x-www-form-urlencoded",
+            **(cabecalhos or {}), "User-Agent": UA, "Accept": "*/*", "Content-Type": tipo,
             "X-Requested-With": "XMLHttpRequest"})
         with opener.open(req, timeout=timeout) as r:
             return r.read()

@@ -12,6 +12,9 @@ não pontuados permanecem na versão corrente.
 ## 2026-11-30 · #2242 · Leitor do diário da plataforma Ágape
 
 Novo `coletar_diarios_agape.py` lê o diário oficial das 22 prefeituras (21 em Sergipe, uma em Alagoas) que publicam no AgDiario, pelo link do site de cada prefeitura, com o endereço conferido pelo nome da entidade. Dia com emergência, calamidade ou contingência no resumo dos atos leva ao PDF da edição: decreto vai a `atos_resposta`, plano vira pista.
+## 2026-11-30 · #2238 · Leitor do diário da plataforma IO
+
+Novo `coletar_diarios_io.py` lê o diário oficial das 23 prefeituras (22 na Bahia, uma em Alagoas) que publicam na plataforma do IO, pelo link do site de cada prefeitura. Procura emergência, calamidade e plano de contingência no sumário das edições desde 29/06/2026 e lê o PDF de cada edição achada: decreto vai a `atos_resposta`, plano vira pista.
 
 ## 2026-11-30 · #2231 · Leitor do diário dos municípios do ES
 
