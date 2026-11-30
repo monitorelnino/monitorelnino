@@ -310,7 +310,8 @@ def classificar_trechos_consorciado(texto: str, candidatos_uf: dict) -> tuple:
         numero, tipo, pos = d["numero"], d["tipo"], d["pos"]
         nome_mun, ibge = localizar_municipio(texto, pos, candidatos_uf)
         decretos.append({"decreto": f"Decreto nº {numero}", "tipo": tipo.lower(),
-                         "municipio": nome_mun, "ibge": ibge, "trecho": texto[max(0, pos - 60):pos + 240]})
+                         "municipio": nome_mun, "ibge": ibge, "trecho": texto[max(0, pos - 60):pos + 240],
+                         "data_ato_lida": d["data"]})
     for m in PAD_PLANO.finditer(texto):
         nome_mun, ibge = localizar_municipio(texto, m.start(), candidatos_uf)
         pistas.append({"municipio": nome_mun, "ibge": ibge, "trecho": texto[max(0, m.start() - 100):m.end() + 160]})
@@ -360,12 +361,17 @@ def sessao_get(opener, url: str, timeout: int = 40, dormir=None) -> bytes:
     return _pela_porta_da_rede(url, uma_vez, dormir=dormir)
 
 
-def sessao_post(opener, url: str, campos: dict, timeout: int = 40, dormir=None) -> bytes:
-    corpo = urllib.parse.urlencode(campos).encode("utf-8")
+def sessao_post(opener, url: str, campos: dict, timeout: int = 40, dormir=None, como_json: bool = False,
+                cabecalhos: dict = None) -> bytes:
+    """POST pela mesma porta (espera e muro). `como_json`: a API que só aceita JSON; `cabecalhos`: a origem do
+    portal público que a API exige, como o navegador a envia (diof.io.org.br, 30/11/2026). O cliente continua
+    identificado: o User-Agent do projeto não é substituído."""
+    corpo = (json.dumps(campos) if como_json else urllib.parse.urlencode(campos)).encode("utf-8")
+    tipo = "application/json" if como_json else "application/x-www-form-urlencoded"
 
     def uma_vez():
         req = urllib.request.Request(url, data=corpo, headers={
-            "User-Agent": UA, "Accept": "*/*", "Content-Type": "application/x-www-form-urlencoded",
+            **(cabecalhos or {}), "User-Agent": UA, "Accept": "*/*", "Content-Type": tipo,
             "X-Requested-With": "XMLHttpRequest"})
         with opener.open(req, timeout=timeout) as r:
             return r.read()
@@ -523,7 +529,7 @@ def coletar_fonte(uf: str, slug: str, nome_fonte: str, desde_iso: str, ate_iso: 
                 d.update({"data": data_br_de(dia), "data_publicacao": data_br_de(dia),
                           "url": ed["url_pdf"], "hash_evidencia": h,
                           "fonte": nome_fonte, "uf": uf})
-                ato = data_do_ato_no_trecho(d.get("trecho"), dia)
+                ato = d.pop("data_ato_lida", "") or data_do_ato_no_trecho(d.get("trecho"), dia)
                 if ato:
                     d["data_ato"] = ato
                 decretos_todos.append(d)
