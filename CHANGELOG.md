@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-11-30 · #NNNN · Relógio da nuvem mudo vira aviso
+## 2026-11-30 · #2214 · Relógio da nuvem mudo vira aviso
 
 O relógio da nuvem ficou mudo 13 h (29→30/11) e ninguém soube: a função que mede o silêncio existia, com teste, sem chamador. O despacho que não vem do relógio passa a chamá-la e abre a Issue "Relógio da nuvem silencioso" no repositório privado, fechada no primeiro tique; o alarme de temporizador atrasado passa a usar `avisos.py` (uma Issue por causa). Falha F107.
 
