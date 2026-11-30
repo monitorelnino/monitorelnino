@@ -2,16 +2,16 @@
 
 Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolidação (meta: ≤ 50 mil linhas de .py/.js, mesma proteção).
 
-- **109.137 linhas** em **310 arquivos** .py/.js; **42 workflows**.
+- **109.449 linhas** em **311 arquivos** .py/.js; **42 workflows**.
 - **65 comandos de portão**: dados/portão 19, paginas/autoteste 2, paginas/portão 44.
-- **166 nomes de função** definidos em mais de um arquivo.
+- **167 nomes de função** definidos em mais de um arquivo.
 
 ## Por pasta
 
 | pasta | linhas |
 |---|---:|
-| `(raiz)` | 63874 |
-| `scripts` | 38274 |
+| `(raiz)` | 64181 |
+| `scripts` | 38279 |
 | `assets` | 6721 |
 | `.claude` | 268 |
 
@@ -21,12 +21,12 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 |---|---:|
 | `coletar_sinais_risco.py` | 3252 |
 | `juiz.py` | 2721 |
-| `coletores_base.py` | 2608 |
+| `coletores_base.py` | 2611 |
 | `verificar_pista_imprensa.py` | 1705 |
 | `coletar_doe.py` | 1661 |
 | `scripts/unir_conflito_de_rodada.py` | 1629 |
-| `julgar_saude.py` | 1602 |
-| `scripts/ensaio_da_noite.py` | 1450 |
+| `julgar_saude.py` | 1604 |
+| `scripts/ensaio_da_noite.py` | 1453 |
 | `assets/js/monitor-de-riscos.js` | 1443 |
 | `descobrir_planos.py` | 1439 |
 | `scripts/verificar_regras_de_dado.py` | 1400 |
@@ -41,7 +41,7 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | `aplicar_promocoes_do_juiz.py` | 1027 |
 | `gerar_pacote_blog.py` | 913 |
 | `coletar_s2id.py` | 876 |
-| `scripts/pistas.py` | 871 |
+| `scripts/pistas.py` | 872 |
 | `seguir_pistas.py` | 871 |
 | `assets/js/saude.js` | 785 |
 
@@ -49,7 +49,7 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 
 | função | arquivos | onde |
 |---|---:|---|
-| `coletar` | 32 | `buscar_protocolo_calor.py`, `coletar_boletim_df_arboviroses.py`, `coletar_boletim_ms_dengue.py`, `coletar_boletim_pb_arboviroses.py` … |
+| `coletar` | 33 | `buscar_protocolo_calor.py`, `coletar_boletim_df_arboviroses.py`, `coletar_boletim_ms_dengue.py`, `coletar_boletim_pb_arboviroses.py` … |
 | `problemas` | 20 | `coletar_cadastro_prioritarios.py`, `coletar_normais_inmet.py`, `coletar_pab_brasil.py`, `coletar_prioritarios_mma.py` … |
 | `self_test` | 14 | `classificador_natureza.py`, `detectar_marcos_federais.py`, `gerar_dados_abertos.py`, `gerar_feeds.py` … |
 | `gerar` | 13 | `classificar_planos_municipais.py`, `gerar_card_municipios.py`, `gerar_contadores_financiamento.py`, `gerar_dados_abertos.py` … |
@@ -63,12 +63,12 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | `_data` | 6 | `gerar_financiamento_semana.py`, `scripts/janela_de_deploy.py`, `scripts/verificar_frescor.py`, `scripts/verificar_leituras_paradas.py` … |
 | `_norm` | 6 | `coletar_boletim_pe_arboviroses.py`, `coletar_painel_am.py`, `coletar_s2id.py`, `scripts/municipio_do_dominio.py` … |
 | `_plano` | 6 | `classificar_saude_no_plano.py`, `coletar_dda.py`, `coletar_srag_gripe.py`, `coletar_transferegov.py` … |
+| `br` | 6 | `coletar_diarios_agape.py`, `coletar_diarios_amunes.py`, `coletar_diarios_dosp.py`, `coletar_diarios_famem.py` … |
 | `carregar` | 6 | `aplicar_revisao.py`, `scripts/testar_ordem_prioridade_ufs.py`, `scripts/validar_dicionario.py`, `verificar_financiamento.py` … |
 | `decidir` | 6 | `buscar_financiamento_preventivo.py`, `coletar_saude_estadual.py`, `coletar_sg_esus.py`, `monitorar_busca_web.py` … |
 | `_host` | 5 | `buscar_planos_fontes_abertas.py`, `gerar_card_municipios.py`, `scripts/municipio_do_dominio.py`, `scripts/ponte_brasil.py` … |
 | `agregar` | 5 | `coletar_datasus_dbc.py`, `coletar_execucao_mps.py`, `coletar_sih.py`, `coletar_sim.py` … |
 | `avisar` | 5 | `conferir_emergencias_estaduais.py`, `scripts/avisos.py`, `scripts/checagem_pre_noite.py`, `scripts/selo_da_main.py` … |
-| `br` | 5 | `coletar_diarios_agape.py`, `coletar_diarios_amunes.py`, `coletar_diarios_dosp.py`, `coletar_diarios_io.py` … |
 | `carregar_fila` | 5 | `descobrir_planos.py`, `monitorar_imprensa_regional.py`, `monitorar_imprensa_saude.py`, `monitorar_sinais_federais.py` … |
 | `fundir` | 5 | `coletar_pab_brasil.py`, `coletar_prioritarios_mma.py`, `coletar_recursos_resposta.py`, `coletar_semiarido_sudene.py` … |
 | `medir` | 5 | `scripts/cobertura_docstrings.py`, `scripts/diagnostico_fontes_saude.py`, `scripts/medir_codigo.py`, `scripts/medir_revocacao_das_consultas.py` … |
