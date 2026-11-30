@@ -117,8 +117,14 @@
    "comprometimento": "segurança alimentar",
    "sistema": "SISVAN / SIH",
    "periodicidade": "mensal",
-   "fonte_aberta": "SISVAN estado nutricional publica CSV por ano no portal, mas o último é 2023 — três anos de defasagem para um ciclo que começou em 2026.",
-   "status_coleta": "fonte_desatualizada"
+   "fonte_aberta": "SISVAN estado nutricional publica CSV por ano no portal, mas o último é 2023 — três anos de defasagem para um ciclo que começou em 2026. Internações por desnutrição (E40 a E46) no SIH/SUS: o coletor `coletar_sih.py` lê o grupo desde 30/11/2026; a série entra quando a releitura do histórico terminar.",
+   "status_coleta": "candidato",
+   "rota": {
+    "sistema": "SIH/SUS (AIH reduzida, .dbc no FTP do DATASUS)",
+    "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/200801_/Dados/",
+    "arquivos": "RD<UF><AAMM>.DBC, diagnóstico principal E40 a E46",
+    "coletor": "coletar_sih.py"
+   }
   },
   {
    "id": "sg",
@@ -160,22 +166,19 @@
    "arquivo": "internacoes_respiratorias.json"
   },
   {
-   "id": "intox_fumaca",
-   "nome": "Intoxicação exógena por fumaça (CO)",
-   "comprometimento": "fumaça",
-   "sistema": "Sinan (intoxicação exógena) / CIATox",
-   "periodicidade": "semanal",
-   "fonte_aberta": "SIH/SUS: arquivos mensais de internações (AIH reduzida, .dbc) no FTP público do DATASUS, por UF e mês de processamento; leitura por máquina provada em 17/10/2026, com uma célula conferida no TabNet. Defasagem de 2 a 3 meses; coletor `coletar_sih.py`, série em `saude_desfechos/internacoes_fumaca.json` (primeira leitura em 19/10/2026).",
-   "status_coleta": "coletado",
+   "id": "asma_dpoc",
+   "nome": "Asma, DPOC e outras doenças crônicas das vias aéreas inferiores (internações)",
+   "comprometimento": "fumaça; ar",
+   "sistema": "SIH/SUS (CID J40 a J47)",
+   "periodicidade": "mensal",
+   "fonte_aberta": "SIH/SUS: arquivos mensais de internações (AIH reduzida, .dbc) no FTP público do DATASUS, por UF e mês de processamento. Substitui, desde 30/11/2026, a contagem de T59 (efeito tóxico de gases, fumaças e vapores), que somava de 0 a 3 internações por UF ao mês. O coletor `coletar_sih.py` lê o grupo; a série entra quando a releitura do histórico (desde jan/2019) terminar.",
+   "status_coleta": "candidato",
    "rota": {
     "sistema": "SIH/SUS (AIH reduzida, .dbc no FTP do DATASUS)",
     "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/200801_/Dados/",
-    "arquivos": "RD<UF><AAMM>.DBC, diagnóstico principal T59",
-    "provado_em": "19/10/2026",
-    "prova": "RD<UF><AAMM>.dbc lidos pelo leitor da E1: 92 meses (jan/2019 a ago/2026) nas 27 UFs, em três rodadas de 19 e 21/10/2026 no executor; soma do Brasil e taxa por 100 mil; TabNet conferido em 17/10/2026 em jul/2026: AP igual, CE 2,0% abaixo (METODOLOGIA §110). Faixa habitual e cortes do mapa sobre 2019 a 2025; último mês publicado parcial.",
+    "arquivos": "RD<UF><AAMM>.DBC, diagnóstico principal J40 a J47",
     "coletor": "coletar_sih.py"
-   },
-   "arquivo": "internacoes_fumaca.json"
+   }
   },
   {
    "id": "cardio",

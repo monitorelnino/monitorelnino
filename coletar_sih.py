@@ -26,7 +26,8 @@ recalculados; completa a leitura, congelam (§108).
 
 DESFECHOS (um arquivo por grupo, na forma comum de `desfechos_sus.py`)
 `internacoes_respiratorias`, `internacoes_cardio`, `internacoes_renal`, `internacoes_desidratacao`,
-`internacoes_fumaca`, `internacoes_calor`, `hepatite_a` (internações com diagnóstico principal B15:
+`internacoes_asma_dpoc` (J40 a J47, no lugar de T59 desde 30/11/2026), `internacoes_desnutricao`
+(E40 a E46), `internacoes_calor`, `hepatite_a` (internações com diagnóstico principal B15:
 internações, não casos notificados; o SINAN de hepatite A no FTP parou em 2023),
 `internacoes_saude_mental` (F00 a F99; suicídio e violência autoprovocada ficam fora: não são F) e
 `internacoes_icsap` (Lista Brasileira de ICSAP, Portaria SAS/MS 221/2008, ver `GRUPOS`). Grupo novo
@@ -35,7 +36,7 @@ sem série força a releitura de todo o histórico (um mês só está lido quand
 USO
   python3 coletar_sih.py --autoteste
   python3 coletar_sih.py --sondar          # só mede e imprime; não grava nada
-  python3 coletar_sih.py [--orcamento S]   # lê o FTP por até S segundos e grava os nove arquivos comuns
+  python3 coletar_sih.py [--orcamento S]   # lê o FTP por até S segundos e grava os arquivos comuns
 """
 import datetime
 import pathlib
@@ -62,7 +63,10 @@ GRUPOS = {
     "cardio": [("I20", "I25"), ("I60", "I64")],
     "renal": [("N17", "N19")],
     "desidratacao": [("E86", "E86")],
-    "fumaca": [("T59", "T59")],
+    # 30/11/2026 (editoria): T59 (gases, na prática CO) dava 0 a 3 internações por UF e não mede fumaça de
+    # queimada; no lugar dele, as doenças crônicas das vias aéreas inferiores (asma, DPOC), J40 a J47.
+    "asma_dpoc": [("J40", "J47")],
+    "desnutricao": [("E40", "E46")],
     "calor": [("T67", "T67")],
     "hepatite_a": [("B15", "B15")],
     "saude_mental": [("F00", "F99")],
@@ -88,7 +92,8 @@ DESFECHOS = {
     "cardio": ("internacoes_cardio", "Internações por doença isquêmica do coração e cerebrovascular (CID-10 I20 a I25 e I60 a I64)"),
     "renal": ("internacoes_renal", "Internações por insuficiência renal (CID-10 N17 a N19)"),
     "desidratacao": ("internacoes_desidratacao", "Internações por desidratação (CID-10 E86)"),
-    "fumaca": ("internacoes_fumaca", "Internações por efeito tóxico de gases, fumaças e vapores (CID-10 T59)"),
+    "asma_dpoc": ("internacoes_asma_dpoc", "Internações por asma, DPOC e outras doenças crônicas das vias aéreas inferiores (CID-10 J40 a J47)"),
+    "desnutricao": ("internacoes_desnutricao", "Internações por desnutrição (CID-10 E40 a E46)"),
     "calor": ("internacoes_calor", "Internações por efeitos do calor e da luz (CID-10 T67)"),
     "hepatite_a": ("hepatite_a", "Internações por hepatite aguda A (CID-10 B15)"),
     "saude_mental": ("internacoes_saude_mental", "Internações por transtornos mentais e comportamentais (CID-10 F00 a F99)"),
@@ -100,6 +105,9 @@ INICIO = "2019-01"
 # 100 mil habitantes ou mais (o mesmo recorte do SRAG). Contagem por arquivo de UF e mês, para que o
 # arquivo relido substitua a sua parte; a série e a faixa saem de `serie_municipal_mensal`.
 MUNICIPAIS = ("respiratorias", "calor", "desidratacao")
+# Contado por município desde já, exibido quando a releitura do histórico terminar: arquivo lido antes de
+# 30/11/2026 não tem o grupo, e a ficha leria a falta como zero.
+MUNICIPAIS_CONTADOS = MUNICIPAIS + ("asma_dpoc",)
 SAIDA_MUN = "saude_desfechos/sih_por_municipio.json"
 ORCAMENTO_S = 3000   # tempo de leitura por rodada (medido: 4,5 s por arquivo com três downloads à frente)
 REPEDIR = 3          # meses mais recentes relidos quando o arquivo mudou de tamanho
@@ -157,7 +165,7 @@ def agregar_municipios(registros, acompanhados, comp: str) -> dict:
         if cod not in acompanhados or str(r.get("IDENT") or "").strip() == "5":
             continue
         for g in grupo_do_cid(r.get("DIAG_PRINC")):
-            if g in MUNICIPAIS:
+            if g in MUNICIPAIS_CONTADOS:
                 d = out.setdefault(g, {}).setdefault(cod, {})
                 d[comp] = d.get(comp, 0) + 1
     return {"meses": [comp], "contagens": out}
@@ -253,7 +261,7 @@ def espacar(baixar, pausa: float, dormir=time.sleep, agora=time.monotonic):
 
 def coletar(listar=None, baixar=None, ler_fn=None, gravar_fn=None, hoje=None, decodificar=None,
             orcamento_s: int = ORCAMENTO_S, relogio=None, pausa: float = None) -> bool:
-    """Lê o que falta no FTP e grava os nove arquivos comuns. Sem nenhum arquivo lido, nada é regravado."""
+    """Lê o que falta no FTP e grava um arquivo comum por grupo. Sem nenhum arquivo lido, nada é regravado."""
     import desfechos_sus as ds
     from coletar_datasus_dbc import PAUSA, baixar_ftp, ler_dbc, listar_ftp
     from coletores_base import SEM_NOVIDADE, gravar, hoje_editorial, ler
@@ -413,7 +421,10 @@ def autoteste() -> int:
     casos.append(("I21 e I63 são cardio", grupo_do_cid("I219") == ["cardio"] and grupo_do_cid("I64") == ["cardio", "icsap"]))
     casos.append(("I26 não é cardio deste recorte", grupo_do_cid("I26") == []))
     casos.append(("E86, T59, T67 e N18", [grupo_do_cid(c) for c in ("E86", "T590", "T671", "N189")]
-                  == [["desidratacao", "icsap"], ["fumaca"], ["calor"], ["renal"]]))
+                  == [["desidratacao", "icsap"], [], ["calor"], ["renal"]]))
+    casos.append(("J45 e J44 são asma e DPOC; E43 é desnutrição; J22 e J48 não entram no grupo",
+                  [grupo_do_cid(c) for c in ("J459", "J441", "E43", "J22", "J48")]
+                  == [["asma_dpoc", "icsap"], ["asma_dpoc", "icsap"], ["desnutricao", "icsap"], ["respiratorias"], []]))
     casos.append(("CID ilegível não entra em grupo", grupo_do_cid("") == grupo_do_cid("9XX") == []))
     casos.append(("F00 a F99 é saúde mental; suicídio (X60) não", grupo_do_cid("F200") == ["saude_mental"] == grupo_do_cid("F99")
                   and grupo_do_cid("X600") == []))
@@ -484,7 +495,7 @@ def autoteste() -> int:
 
     ok1 = coletar(lambda c: listagem, fake_baixar, fake_ler, fake_gravar, datetime.date(2026, 10, 19), fake_decod, pausa=0)
     o = gravados.get("saude_desfechos/internacoes_respiratorias.json", {})
-    casos.append(("1ª rodada grava os nove arquivos comuns e o municipal", ok1 and len(gravados) == 10
+    casos.append(("1ª rodada grava um arquivo comum por grupo e o municipal", ok1 and len(gravados) == len(DESFECHOS) + 1
                   and set(gravados[SAIDA_MUN]["arquivos"]) == {f"{u}|{m}" for u in UFS for m in meses} - {"AC|2025-07"}))
     casos.append(("grupo conta só o seu CID; BR soma só onde as 27 UFs têm valor",
                   o["serie"]["SP"]["2025-08"] == 2 and o["serie"]["BR"]["2025-08"] == 54 and o["serie"]["BR"].get("2025-07") is None))
