@@ -21663,21 +21663,34 @@
    "ibge": "3508900",
    "nome": "Caiabu",
    "uf": "SP",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "09/10/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DiOE / imprensaoficialmunicipal.com.br)",
+     "url": "https://www.dosp.com.br/exibe_do.php?i=ODkyNzUx&v=situa%C3%A7%C3%A3o%20de%20emerg%C3%AAncia",
+     "data": "09/10/2026",
+     "decreto": "Decreto municipal nº 076/2026",
+     "hash": "5dfe96d2645befc5c650096fc6d7f5db178a197e6a465b29ac04ef389fbcbe9e"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 52
   },
   "3110103": {
    "ibge": "3110103",
@@ -59060,10 +59073,11 @@
    "primeiro_decreto": "30/08/2026",
    "primeiro_reconhecimento": "30/08/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -59078,9 +59092,17 @@
      "data": "30/08/2026",
      "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
      "hash": "ba2282c059dc8ab061d4f54381741dd661bb0277eaa647ea4bbb4c13ea9ba1ba"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DiOE / imprensaoficialmunicipal.com.br)",
+     "url": "https://www.dosp.com.br/exibe_do.php?i=ODcyOTkz&v=situa%C3%A7%C3%A3o%20de%20emerg%C3%AAncia",
+     "data": "31/08/2026",
+     "decreto": "Decreto municipal nº 878",
+     "hash": "d6a907f433be0b2699399cd286b576045819f8f682fc3d7f11ac7a90654e528a"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
