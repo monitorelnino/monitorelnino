@@ -72,6 +72,7 @@ ORIGEM_CANONICA = {
     "diarios_municipais": "diario",
     "diarios_consorciados": "diario",
     "coletar_diarios_dosp": "diario",
+    "coletar_diarios_agape": "diario",
     "coletar_diarios_io": "diario",
     "coletar_diarios_amunes": "diario",
     # 09/10/2026: as origens que a fila ATIVA realmente tem, medidas pista por pista. Faltavam
