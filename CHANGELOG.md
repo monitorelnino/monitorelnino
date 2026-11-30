@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2242 · Leitor do diário da plataforma Ágape
+
+Novo `coletar_diarios_agape.py` lê o diário oficial das 22 prefeituras (21 em Sergipe, uma em Alagoas) que publicam no AgDiario, pelo link do site de cada prefeitura, com o endereço conferido pelo nome da entidade. Dia com emergência, calamidade ou contingência no resumo dos atos leva ao PDF da edição: decreto vai a `atos_resposta`, plano vira pista.
+
 ## 2026-11-30 · #2231 · Leitor do diário dos municípios do ES
 
 Novo `coletar_diarios_amunes.py` lê o Diário Oficial dos Municípios do Espírito Santo (AMUNES) pela busca pública da Imprensa Oficial do ES, que traz o texto de cada página. Decreto de emergência vai a `atos_resposta` com o município do cabeçalho ou do próprio ato; sem município, não entra. Plano de contingência vira pista.
