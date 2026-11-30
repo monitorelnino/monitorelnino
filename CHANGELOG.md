@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-11-30 · #PRN · Leitor do diário da plataforma IO
+## 2026-11-30 · #2238 · Leitor do diário da plataforma IO
 
 Novo `coletar_diarios_io.py` lê o diário oficial das 23 prefeituras (22 na Bahia, uma em Alagoas) que publicam na plataforma do IO, pelo link do site de cada prefeitura. Procura emergência, calamidade e plano de contingência no sumário das edições desde 29/06/2026 e lê o PDF de cada edição achada: decreto vai a `atos_resposta`, plano vira pista.
 
