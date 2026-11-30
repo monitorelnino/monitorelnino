@@ -215,18 +215,20 @@ RE_DATA_EXTENSO = re.compile(
 # Citação no passado, "que declara", revogação, prorrogação e pandemia ficam de fora (na dúvida, não
 # classifica). Um padrão só, para os leitores de diário municipal, consorciado e DiOE.
 PAD_DECRETO_DECLARATORIO = re.compile(
-    r"decreto\s+(?:municipal\s+)?n[ºo°.]?\s*(\d[\d./-]*\d|\d)"
+    r"decreto\s+(?:municipal\s+)?n[ºo°.]{0,2}\s*(\d[\d./-]*\d|\d)"
     r"(?:\s*[-–—]?\s*[a-zç]{2,6}(?:/[a-zç]{2,6}){0,2})?"   # sigla do órgão: "– GAP/PMS", "GAB/PMI" (30/11/2026)
     r"(?:\s*,?\s*de\s+(\d{1,2})\s*º?\s*de\s+([a-zçãé]+)\s+de\s+(\d{4}))?"
     r"[\s,.:;\-–—\"“”'(]{0,12}(?:declara|decreta)\b[^.]{0,160}?"
     r"(situa[çc][ãa]o de emerg[êe]ncia|estado de calamidade p[úu]blica)", re.I)
 _NAO_DECLARA = re.compile(r"revog|prorrog|covid|pandemia|coronav|srag", re.I)
+# 30/11/2026 (FAMEM): "situação de emergência ECONÔMICA no setor agropecuário" não é ato de defesa civil.
+_NAO_DEFESA_CIVIL = re.compile(r"\s*(?:econ[ôo]mica|financeira|administrativa|fiscal)\b", re.I)
 # 30/11/2026 (releitura de 148 atos de diário): a citação do próprio decreto, COM a data dele, prova que o
 # decreto existe — "o Decreto Municipal nº 1318, de 30 de setembro de 2026, que declarou situação de
 # emergência" (Coari). Conta, com a data do decreto citado, só dentro do ciclo. Citação sem data ("o Decreto
 # nº 143/2026 declarou ... naquele município") não conta: não se sabe de quem é nem quando foi.
 PAD_DECRETO_CITADO = re.compile(
-    r"decreto\s+(?:municipal\s+)?n[ºo°.]?\s*(\d[\d./-]*\d|\d)"
+    r"decreto\s+(?:municipal\s+)?n[ºo°.]{0,2}\s*(\d[\d./-]*\d|\d)"
     r"(?:\s*[-–—]?\s*[a-zç]{2,6}(?:/[a-zç]{2,6}){0,2})?"
     r"\s*,?\s*de\s+(\d{1,2})\s*º?\s*de\s+([a-zçãé]+)\s+de\s+(\d{4})"
     r"[^.;]{0,200}?\bque\s*[―\"“']?\s*(?:declarou|declara|decretou|decreta)\b[^;]{0,160}?"
@@ -239,7 +241,7 @@ def decretos_declaratorios(texto: str) -> list:
     ou calamidade: o próprio ato, ou a citação dele com a data, dentro do ciclo (`citado: True`). Função pura."""
     saida = []
     for m in PAD_DECRETO_DECLARATORIO.finditer(texto or ""):
-        if _NAO_DECLARA.search(texto[m.start():m.end() + 120]):   # a causa vem depois: "... decorrente da pandemia"
+        if _NAO_DECLARA.search(texto[m.start():m.end() + 120]) or _NAO_DEFESA_CIVIL.match(texto, m.end()):
             continue
         data = ""
         if m.group(2) and MESES_PT.get(m.group(3).lower()):
@@ -252,6 +254,7 @@ def decretos_declaratorios(texto: str) -> list:
             continue
         iso = f"{m.group(4)}-{mes:02d}-{int(m.group(2)):02d}"
         if iso < INICIO_DO_CICLO or _REVOGA_ANTES.search(texto[max(0, m.start() - 80):m.start()]) \
+                or _NAO_DEFESA_CIVIL.match(texto, m.end()) \
                 or _NAO_DECLARA.search(texto[m.start():m.end() + 120].replace("prorrog", "")):
             continue
         vistos.add(m.group(1))

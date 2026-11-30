@@ -23,7 +23,7 @@ USO
   python3 coletar_diarios_famem.py --autoteste
   python3 coletar_diarios_famem.py [--desde 2026-06-29]
 """
-import json, re, sys, time
+import html, json, re, sys, time
 
 from coletores_base import (carimbar_atos, preservar_evidencia, log_busca, registrar_lacuna, referencia_ibge, ler,
                             gravar, rodar_autoteste, hoje_editorial, normalizar_nome, INICIO_DO_CICLO, RAIZ)
@@ -117,6 +117,10 @@ def coletar(desde: str = INICIO_DO_CICLO, pesquisar_fn=None, detalhe_fn=None, le
         balanco["publicacoes"] += 1
         ref = por_cod[cod]
         texto = texto_do_documento(bruto, url, "text/html") or ""
+        # 30/11/2026 (1ª rodada: 20 publicações, zero decretos): o portal codifica o texto duas vezes
+        # ("SITUA&Ccedil;&Atilde;O"); desfaz-se até o texto parar de mudar.
+        while html.unescape(texto) != texto:
+            texto = html.unescape(texto)
         h = preservar_evidencia(bruto, url, "html", "coletar_diarios_famem")
         decretos, planos = classificar_trechos([{"data": p["data"], "url": url,
                                                  "trechos": trechos_do_texto(texto) + [p["titulo"]]}])
@@ -177,11 +181,13 @@ def autoteste() -> int:
         g["preservar_evidencia"] = lambda *a, **k: "h"
         g["log_busca"] = g["registrar_lacuna"] = lambda *a, **k: None
         mem = {"atos_resposta.json": {"eventos": []}, "pistas_imprensa.json": {"pistas": []}}
-        html = ("<html><body>" + "x " * 100 + "DECRETO Nº 162, DE 18 DE NOVEMBRO DE 2026 Declara SITUAÇÃO DE EMERGÊNCIA "
-                "na área urbana, ribeirinha e rural do Município de Lago Verde." + "</body></html>").encode()
+        pagina = ("<html><body>" + "x " * 100 + "DECRETO N&amp;ordm; 162, DE 18 DE NOVEMBRO DE 2026 DECLARA SITUA&amp;Ccedil;"
+                  "&amp;Atilde;O DE EMERG&amp;Ecirc;NCIA na área urbana, ribeirinha e rural do Município de Lago Verde. "
+                  "DECRETO Nº 20/2026, DE 27 DE OUTUBRO DE 2026. DECLARA SITUAÇÃO DE EMERGÊNCIA ECONÔMICA NO SETOR "
+                  "AGROPECUÁRIO." + "</body></html>").encode()   # texto real da 1ª rodada, codificado duas vezes
         try:
             b = coletar(pesquisar_fn=lambda t, d, a: publicacoes(GRADE)[1] if "emergência" in t else [],
-                        detalhe_fn=lambda pid: html,
+                        detalhe_fn=lambda pid: pagina,
                         ler_fn=lambda n, p=None: mem.get(n, p), gravar_fn=lambda n, d: mem.__setitem__(n, d))
         finally:
             g.update(salvos)
