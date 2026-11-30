@@ -95457,21 +95457,42 @@
    "ibge": "3539707",
    "nome": "Platina",
    "uf": "SP",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "23/09/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DIOENET)",
+     "url": "https://www.govbrdioenet.com.br/uploads/view/35498?utm_edicao=1279",
+     "data": "23/09/2026",
+     "decreto": "Decreto municipal nº 2213",
+     "hash": "70683bcc9a9263c8aea2303d5011814a915c70c7d8514cdbcb399011354a8eb2"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DIOENET)",
+     "url": "https://www.govbrdioenet.com.br/uploads/view/35800?utm_edicao=1300",
+     "data": "06/11/2026",
+     "decreto": "Decreto municipal nº 2220",
+     "hash": "2db331d89b38318cf275b1d46ee4031a48f020d91cdadd05886e2ad223d91420"
+    }
+   ],
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 68
   },
   "3539806": {
    "ibge": "3539806",
