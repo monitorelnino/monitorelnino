@@ -19,7 +19,7 @@ print("ocultos:", {k: v for k, v in ocultos.items() if not k.startswith("data_")
 for doc, mun in (("emerg", "Picos##@@Picos"), ("decreto", "Acaua##@@Acaua")):
     campos = dict(ocultos)
     campos.update({"nmgp_opcao": "busca", "nomedoc": doc, "nomedoc_cond": "qp", "nomeentidade": "Prefeitura##@@Prefeitura", "nomemunicipio": mun,
-                   "data_cond": "bw", "data_dia_de": "29/06/2026", "data_dia_ate": "30/11/2026", "numedicao": "", "codigo": "",
+                   "data_cond": "bw", "data_dia_de": "29/06/2026", "data_dia_ate": "30/11/2026", "data_dia": "29", "data_mes": "06", "data_ano": "2026", "data_input_2_dia": "30", "data_input_2_mes": "11", "data_input_2_ano": "2026", "numedicao": "", "codigo": "",
                    "bprocessa": "pesq", "form_condicao": "3"})
     r = sessao_post(opener, BASE + "ConPublicacaoGeral.php", campos).decode("latin-1", "replace")
     print(f"===== POST nomedoc={doc} {mun}: {len(r)} caracteres")
@@ -42,4 +42,5 @@ for doc, mun in (("emerg", "Picos##@@Picos"), ("decreto", "Acaua##@@Acaua")):
         print("  LINKS", sorted(set(re.findall(r'(?i)(?:href|src)=["\']([^"\'#]+)', g)))[:40])
         print("  TEXTO", limpo(g)[:4000])
 
-print("MUNICIPIOS", re.findall(r'<OPTION value="([^"#]+)##@@', f[f.find('name="nomemunicipio"'):f.find('</SELECT>', f.find('name="nomemunicipio"'))]))
+print("MUNICIPIOS_N", len(re.findall(r"##@@", f))) if False else None
+#print("MUNICIPIOS", re.findall(r'<OPTION value="([^"#]+)##@@', f[f.find('name="nomemunicipio"'):f.find('</SELECT>', f.find('name="nomemunicipio"'))]))
