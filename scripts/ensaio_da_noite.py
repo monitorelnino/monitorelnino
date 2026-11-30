@@ -1108,12 +1108,15 @@ def ensaio_busca_web_pelo_coletor(diz) -> bool:
                       if any(l.strip().startswith(cmd) for l in w.read_text(encoding="utf-8").splitlines()))
         um_dono = um_dono and quem == esperado
         diz(f"  {'✓' if quem == esperado else '✗'} quem roda {cmd.split()[0]}: {quem} (F61/F66)")
-    # F62 (15/10/2026): o juiz de saúde era o último comando e o prazo o pulava toda semana.
-    saude = yaml.safe_load((raiz / ".github/workflows/noturno_saude_estadual.yml").read_text(encoding="utf-8"))
-    primeiro = [l for l in saude["jobs"]["saude-estadual"]["with"]["comandos"].splitlines()
-                if l.strip() and not l.strip().startswith("#")][0].strip()
-    diz(f"  {'✓' if primeiro.startswith('julgar_saude.py') else '✗'} primeiro comando da saúde estadual: {primeiro} (F62)")
-    return ok and um_dono and primeiro.startswith("julgar_saude.py")
+    # F62 (15/10 e 30/11/2026): na saúde estadual um comando comia o prazo dos outros, qualquer que
+    # fosse a ordem. Todo comando longo tem prazo próprio e a soma cabe no teto menos a margem (15).
+    com = yaml.safe_load((raiz / ".github/workflows/noturno_saude_estadual.yml").read_text(encoding="utf-8"))["jobs"]["saude-estadual"]["with"]
+    linhas = [l.strip() for l in com["comandos"].splitlines() if l.strip() and not l.strip().startswith("#")]
+    import re  # noqa: PLC0415
+    prazos = [re.match(r"prazo=(\d+)min ", l) for l in linhas]
+    cabe = all(prazos[:-1]) and sum(int(m.group(1)) for m in prazos if m) <= com["timeout_minutos"] - 15
+    diz(f"  {'✓' if cabe else '✗'} saúde estadual: {sum(1 for m in prazos if m)} de {len(linhas)} comando(s) com prazo próprio, dentro do teto (F62)")
+    return ok and um_dono and cabe
 
 
 def ensaio_fila_maior_que_o_prazo(diz) -> bool:
