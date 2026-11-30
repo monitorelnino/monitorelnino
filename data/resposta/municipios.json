@@ -46472,21 +46472,34 @@
    "ibge": "2802403",
    "nome": "Gararu",
    "uf": "SE",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "12/11/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (AgDiario / Ágape Sistemas)",
+     "url": "https://agdiarioapiprd.agapesistemas.com.br/216/agdiario/publico/diarios/2026-11-12/pdf",
+     "data": "12/11/2026",
+     "decreto": "Decreto municipal nº 130/2026",
+     "hash": "22a41d1e85c3b204b5f41da8d678c25eacadf64e741bf472832397b59eac4ed2"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 18
   },
   "3516705": {
    "ibge": "3516705",
@@ -119004,10 +119017,11 @@
    "primeiro_decreto": "10/09/2026",
    "primeiro_reconhecimento": "29/09/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -119022,9 +119036,17 @@
      "data": "29/09/2026",
      "decreto": "Portaria SEDEC/MIDR nº 3.299",
      "hash": "5081fede9de8a1c7917647d7a541573f972c1a82e331add8ac123b50c46c705e"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (AgDiario / Ágape Sistemas)",
+     "url": "https://agdiarioapiprd.agapesistemas.com.br/261/agdiario/publico/diarios/2026-09-10/pdf",
+     "data": "10/09/2026",
+     "decreto": "Decreto municipal nº 60/2026",
+     "hash": "dbb1a7c8f45e08698eff6dc4c3d1b18a0145a733425a36c87e33d4a8065f3b45"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
