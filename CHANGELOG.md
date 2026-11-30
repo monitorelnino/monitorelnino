@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2258 · Leitor do diário das prefeituras no DIOENET
+Novo `coletar_diarios_dioenet.py` lê o diário oficial das 14 prefeituras, em sete estados, que publicam no DIOENET, pelo link do site de cada uma. A cidade é conferida na página; a busca do próprio portal acha as edições com emergência, calamidade ou contingência, e o PDF de cada uma passa pela regra única de decreto.
+
 ## 2026-11-30 · #2255 · Série diária do excesso de calor desde 29/06
 O coletor de saúde guardava só o dia do Painel Nacional de Excesso de Calor e apagava o anterior. Agora grava a série diária desde o início do ciclo, lida do painel por data: totais por estado e do país, municípios fora de Normal e dias por município e classe. Só entra dia fechado e com a data pedida; até 40 dias por noite.
 ## 2026-11-30 · #2252 · Internações por asma e DPOC no lugar de T59
