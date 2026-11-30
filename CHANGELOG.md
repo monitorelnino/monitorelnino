@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2265 · Boletins estaduais de arboviroses aposentados
+Os coletores dos boletins de MS, DF, PE e PB não alimentavam nenhuma página, repetiam o que o SINAN nacional já traz por estado e município e estavam quebrados com o status ok. Saem os quatro coletores, as linhas do elo de saúde e as verificações deles.
+
 ## 2026-11-30 · #2259 · Juiz e fechamento da saúde
 Pista recusada por muro de robô voltava ao juiz de saúde toda semana como se fosse queda de rede; agora fica com o veredito. O fechamento da saúde lia só o log do mês corrente e, na virada do mês, contaria as 27 UFs como não verificadas; passa a ler também o mês anterior.
 
