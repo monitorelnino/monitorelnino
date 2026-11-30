@@ -16,13 +16,13 @@ opener, jar = nova_sessao()
 f = sessao_get(opener, BASE + "ConPublicacaoGeral.php").decode("latin-1", "replace")
 ocultos = dict(re.findall(r'(?i)<input[^>]*type="hidden"[^>]*name="(\w+)"[^>]*value="([^"]*)"', f))
 print("ocultos:", {k: v for k, v in ocultos.items() if not k.startswith("data_")})
-for doc, ate in (("emerg", "30/11/2026"), ("calamidade", "30/11/2026")):
+for doc, mun in (("emerg", "Picos##@@Picos"), ("decreto", "Acaua##@@Acaua")):
     campos = dict(ocultos)
-    campos.update({"nmgp_opcao": "busca", "nomedoc": doc, "nomedoc_cond": "qp", "nomeentidade": "Prefeitura##@@Prefeitura", "nomemunicipio": "",
-                   "data_cond": "bw", "data_dia_de": "29/06/2026", "data_dia_ate": ate, "numedicao": "", "codigo": "",
+    campos.update({"nmgp_opcao": "busca", "nomedoc": doc, "nomedoc_cond": "qp", "nomeentidade": "Prefeitura##@@Prefeitura", "nomemunicipio": mun,
+                   "data_cond": "bw", "data_dia_de": "29/06/2026", "data_dia_ate": "30/11/2026", "numedicao": "", "codigo": "",
                    "bprocessa": "pesq", "form_condicao": "3"})
     r = sessao_post(opener, BASE + "ConPublicacaoGeral.php", campos).decode("latin-1", "replace")
-    print(f"===== POST nomedoc={doc}: {len(r)} caracteres")
+    print(f"===== POST nomedoc={doc} {mun}: {len(r)} caracteres")
     print("  FORMS", re.findall(r"(?i)<form[^>]*>", r)[:5])
     print("  LINKS", sorted(set(re.findall(r'(?i)(?:href|src|action)=["\']([^"\'#]+)', r)))[:40])
     print("  JSNAV", sorted(set(re.findall(r"(?i)(nm_gp_\w+\([^)]{0,120}\)|window\.open\([^)]{0,200}\)|ConPublicacaoGeral_\w+\.php[^\"' ]*)", r)))[:30])
@@ -41,3 +41,5 @@ for doc, ate in (("emerg", "30/11/2026"), ("calamidade", "30/11/2026")):
         print(f"  ----- GET {alvo}: {len(g)} caracteres")
         print("  LINKS", sorted(set(re.findall(r'(?i)(?:href|src)=["\']([^"\'#]+)', g)))[:40])
         print("  TEXTO", limpo(g)[:4000])
+
+print("MUNICIPIOS", re.findall(r'<OPTION value="([^"#]+)##@@', f[f.find('name="nomemunicipio"'):f.find('</SELECT>', f.find('name="nomemunicipio"'))]))
