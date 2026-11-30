@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Sonda (ramo de válvula, nunca mesclado): a busca pública do diário dos municípios do Piauí (ScriptCase).
+Só lê e imprime; cliente identificado; recusa encerra."""
+import re
+from coletar_diarios_consorciados import nova_sessao, sessao_get, sessao_post
+
+BASE = "https://www.diarioficialdosmunicipios.org/consulta/ConPublicacaoGeral/"
+
+
+def limpo(h):
+    h = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", h)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h)).strip()
+
+
+opener, jar = nova_sessao()
+f = sessao_get(opener, BASE + "ConPublicacaoGeral.php").decode("latin-1", "replace")
+ocultos = dict(re.findall(r'(?i)<input[^>]*type="hidden"[^>]*name="(\w+)"[^>]*value="([^"]*)"', f))
+print("ocultos:", {k: v for k, v in ocultos.items() if not k.startswith("data_")})
+for doc, ate in (("emerg", "30/11/2026"), ("calamidade", "30/11/2026")):
+    campos = dict(ocultos)
+    campos.update({"nmgp_opcao": "busca", "nomedoc": doc, "nomedoc_cond": "qp", "nomeentidade": "", "nomemunicipio": "",
+                   "data_cond": "bw", "data_dia_de": "29/06/2026", "data_dia_ate": ate, "numedicao": "", "codigo": "",
+                   "bprocessa": "pesq", "form_condicao": "3"})
+    r = sessao_post(opener, BASE + "ConPublicacaoGeral.php", campos).decode("latin-1", "replace")
+    print(f"===== POST nomedoc={doc}: {len(r)} caracteres")
+    print("  FORMS", re.findall(r"(?i)<form[^>]*>", r)[:5])
+    print("  LINKS", sorted(set(re.findall(r'(?i)(?:href|src|action)=["\']([^"\'#]+)', r)))[:40])
+    print("  JSNAV", sorted(set(re.findall(r"(?i)(nm_gp_\w+\([^)]{0,120}\)|window\.open\([^)]{0,200}\)|ConPublicacaoGeral_\w+\.php[^\"' ]*)", r)))[:30])
+    print("  TEXTO", limpo(r)[:5000])
+    # a grade costuma vir de outra página da mesma aplicação, na sessão
+    for alvo in sorted(set(re.findall(r"(ConPublicacaoGeral(?:_\w+)?\.php)", r)) - {"ConPublicacaoGeral.php"})[:3]:
+        g = sessao_get(opener, BASE + alvo).decode("latin-1", "replace")
+        print(f"  ----- GET {alvo}: {len(g)} caracteres")
+        print("  LINKS", sorted(set(re.findall(r'(?i)(?:href|src)=["\']([^"\'#]+)', g)))[:40])
+        print("  TEXTO", limpo(g)[:4000])
