@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #NNNN · Relógio da nuvem mudo vira aviso
+
+O relógio da nuvem ficou mudo 13 h (29→30/11) e ninguém soube: a função que mede o silêncio existia, com teste, sem chamador. O despacho que não vem do relógio passa a chamá-la e abre a Issue "Relógio da nuvem silencioso" no repositório privado, fechada no primeiro tique; o alarme de temporizador atrasado passa a usar `avisos.py` (uma Issue por causa). Falha F107.
+
 ## 2026-11-29 · #2206 · Canal 2: o recente de toda UF antes do atraso
 
 A recuperação dos diários estaduais lia o atraso inteiro de cada UF antes de passar à seguinte: em 27/11, MS releu 103 edições e RO 46, o prazo acabou e o DF ficou sem edição lida desde 18/11. Agora a primeira passada lê os últimos 14 dias de toda UF e a segunda, o atraso. Falha F106.
