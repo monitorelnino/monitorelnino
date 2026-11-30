@@ -55,7 +55,9 @@ que cada modo registra a sua própria decisão no log.
 """
 import json
 import re
+import datetime
 import sys
+import time
 import urllib.parse
 import urllib.request
 
@@ -63,6 +65,8 @@ import funil
 import motores_busca
 from coletores_base import (buscar, fonte_do_coletor, grava_no_banco, gravar, hoje_editorial, ler, log_busca, preservar_evidencia,
                             registrar_lacuna, rodar_autoteste, ua_de)
+from monitorar_busca_web import BACKOFF, espera_do_ritmo, sinal_de_limite_de_taxa
+from scripts.fechar_saude import DECISOES_SAUDAVEIS, canal_do_texto, linhas_do_log, mes_do_log
 
 UFS = ("AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO").split()
 UF_NOME = {
@@ -330,24 +334,62 @@ def pista_de(resultado: dict, uf: str, ident: str, query: str) -> dict:
             "status": "pendente_confirmacao_documento"}
 
 
-def bateria(uf: str) -> dict:
-    """Roda a busca aberta para uma UF e devolve o resumo. Precisa de SearXNG."""
+def ordem_por_antiguidade(ufs: list, linhas: list, canal: str) -> list:
+    """As UFs na ordem em que o canal as deve: primeiro a que está há mais tempo sem execução saudável
+    dele (nunca teve = primeira). Função pura; `linhas` é o log v2 em ordem de escrita.
+
+    30/11/2026: os quatro modos varriam sempre de AC a TO. Na busca aberta o motor emudecia depois de
+    ~80 consultas e MG…TO ficaram em `erro` em todas as oito baterias de 13/10 a 25/11; nos outros,
+    quem o prazo do elo cortava era sempre o fim do alfabeto."""
+    ultima = {}
+    for i, e in enumerate(linhas):
+        if (canal_do_texto(e.get("resultados")) == canal
+                and (e.get("decisao") or e.get("decisão")) in DECISOES_SAUDAVEIS):
+            ultima[e.get("uf")] = i
+    return sorted(ufs, key=lambda uf: ultima.get(uf, -1))
+
+
+def log_do_funil(hoje) -> list:
+    """As linhas do funil no log do mês passado e deste: na virada do mês o log novo nasce vazio."""
+    marcas = ("funil_saude/", "canal 2 em")
+    return (linhas_do_log(mes_do_log(hoje.replace(day=1) - datetime.timedelta(days=1)), marcas)
+            + linhas_do_log(mes_do_log(hoje), marcas))
+
+
+def consultar(uf: str, backoff: list, buscar_fn=None, dormir=time.sleep) -> tuple:
+    """As consultas da busca aberta de uma UF, no ritmo da busca municipal (`espera_do_ritmo`,
+    `sinal_de_limite_de_taxa`). Devolve (brutos, achadas, falhas, mudo); não grava nada.
+
+    `backoff` atravessa as UFs: motor que recusou a escada inteira (10, 30, 90 s) está mudo, e
+    insistir só gasta o prazo do elo. Sem pausa, as 216 consultas saíam em 26 s."""
+    buscar_fn = buscar_fn or buscar_searxng
     ativos = list(motores_busca.MOTORES)
-    brutos, achadas = 0, []
+    brutos, achadas, falhas = 0, [], []
     for ident, query in consultas_de(uf):
+        if backoff[0] > len(BACKOFF):
+            break
+        dormir(espera_do_ritmo(backoff[0]))
         try:
-            dados = buscar_searxng(query, motores=ativos or None)
-        except Exception as e:
-            registrar_lacuna(f"funil_saude/{uf}", f"{type(e).__name__}: {e}",
-                             canal="orgao_estadual", camada=4, uf=uf, nivel="estadual",
-                             strings=[query])
+            dados = buscar_fn(query, motores=ativos or None)
+        except Exception as e:  # noqa: BLE001 — falha de uma string não derruba as outras
+            backoff[0] += 1 if sinal_de_limite_de_taxa(erro=e) else 0
+            falhas.append((query, f"{type(e).__name__}: {e}"))
             continue
         resultados = dados.get("results") or []
+        backoff[0] = backoff[0] + 1 if sinal_de_limite_de_taxa(dados=dados) else 0
         brutos += len(resultados)
-        for r in resultados:
-            if relevante(r, uf):
-                achadas.append(pista_de(r, uf, ident, query))
-    decisao = decidir(brutos, len(achadas))
+        achadas += [pista_de(r, uf, ident, query) for r in resultados if relevante(r, uf)]
+    return brutos, achadas, falhas, backoff[0] > len(BACKOFF)
+
+
+def bateria(uf: str, backoff: list = None) -> dict:
+    """Roda a busca aberta para uma UF e devolve o resumo. Precisa de SearXNG."""
+    brutos, achadas, falhas, mudo = consultar(uf, [0] if backoff is None else backoff)
+    for query, erro in falhas:
+        registrar_lacuna(f"funil_saude/{uf}", erro, canal="orgao_estadual", camada=4, uf=uf,
+                         nivel="estadual", strings=[query])
+    # Motor que emudeceu no meio da UF não completou a bateria: sem pista, a UF segue não verificada.
+    decisao = "motor_sem_resposta" if mudo and not achadas else decidir(brutos, len(achadas))
     fila, entraram = fundir_pistas(ler(PISTAS) or {}, achadas)
     if entraram:
         gravar(PISTAS, fila)
@@ -546,7 +588,29 @@ def autoteste() -> int:
               "<a href='mailto:sala@y'>sala de situação</a>"
               "</body></html>")
     achados = links_de_interesse(pagina, "https://saude.ac.gov.br/")
+    sau = lambda uf, d="consultado sem achado": {"uf": uf, "decisao": d,  # noqa: E731
+                                                  "resultados": f"funil_saude/{uf}: 3 resultado(s) bruto(s)"}
+    esperas, pedidas = [], []
+
+    def motor_que_emudece(q, motores=None):
+        pedidas.append(q)
+        return {"results": [dict(r_ok)] if len(pedidas) <= 2 else []}
+    bo = [0]
+    brutos_t, achadas_t, _f, mudo_t = consultar("AC", bo, motor_que_emudece, esperas.append)
     casos = {
+        "ordem da bateria: quem nunca teve execução saudável vem primeiro, depois a mais antiga":
+            lambda: ordem_por_antiguidade(["AC", "AL", "MG", "TO"],
+                                          [sau("AL"), sau("AC"), sau("MG", "erro"), sau("AL", "erro")],
+                                          "aberta") == ["MG", "TO", "AL", "AC"],
+        "ordem da bateria: execução de outro canal não conta":
+            lambda: ordem_por_antiguidade(["AC", "AL"], [sau("AC"), sau("AL")], "doe") == ["AC", "AL"],
+        "motor mudo: a escada 10, 30, 90 s roda uma vez e as consultas param":
+            lambda: mudo_t and len(pedidas) == 2 + len(BACKOFF) + 1 and esperas[-3:] == list(BACKOFF)
+                    and brutos_t == 2 and len(achadas_t) == 2,
+        "motor mudo: a UF seguinte não é consultada":
+            lambda: consultar("AL", bo, motor_que_emudece, esperas.append)[3] and len(pedidas) == 2 + len(BACKOFF) + 1,
+        "toda consulta espera o ritmo do projeto antes de sair":
+            lambda: len(esperas) == len(pedidas) and min(esperas) >= 0.5,
         "domínio oficial reconhecido":
             lambda: oficial("https://www.saude.mt.gov.br/x.pdf") and oficial("https://doe.pb.gov.br/a"),
         "domínio de notícia não é oficial":
@@ -669,6 +733,10 @@ def main() -> int:
     if "--uf" in args:
         alvo = args[args.index("--uf") + 1].upper()
     ufs = [alvo] if alvo else list(UFS)
+    canal = next((c for m, c in (("--canais", "canais"), ("--doe", "doe"), ("--fontes", "fontes"),
+                                 ("--bateria", "aberta")) if m in args), None)
+    if canal and not alvo:
+        ufs = ordem_por_antiguidade(ufs, log_do_funil(hoje_editorial()), canal)
 
     if "--canais" in args:
         for uf in ufs:
@@ -691,8 +759,13 @@ def main() -> int:
                   f"na Action, que sobe a instância no próprio job. Nada foi gravado — silêncio de "
                   f"motor ausente não entra no banco como ausência de plano.")
             return 1
-        for uf in ufs:
-            print(bateria(uf))
+        backoff = [0]
+        for n, uf in enumerate(ufs):
+            if backoff[0] > len(BACKOFF):
+                print(f"motor mudo depois da escada de espera — bateria encerrada em {n} de {len(ufs)} UF(s); "
+                      f"as demais abrem a próxima rodada", flush=True)
+                break
+            print(bateria(uf, backoff), flush=True)
         return 0
     print(__doc__)
     return 2
