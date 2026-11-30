@@ -416,19 +416,19 @@ const DESFECHOS_DA_SECAO = ['dengue', 'chikungunya', 'srag', 'obitos', 'diarreia
    e sem detalhe, na ordem em que o dado nasceu. Os demais do catálogo (pele e olhos, saúde mental,
    ICSAP, tuberculose, desnutrição, malária) ficam no catálogo até a editoria pedir cartão. */
 const SEGUNDA_CAMADA = ['internacoes_respiratorias', 'internacoes_cardio', 'internacoes_renal',
-                        'internacoes_desidratacao', 'hepatite_a', 'internacoes_fumaca', 'internacoes_calor'];
+                        'internacoes_desidratacao', 'hepatite_a', 'internacoes_calor'];
 const NO_CATALOGO = {dengue: 'dengue', chikungunya: 'chik', srag: 'srag', obitos: 'obitos',
                      diarreias: 'dda', leptospirose: 'lepto', internacoes_respiratorias: 'ira',
                      internacoes_cardio: 'cardio', internacoes_renal: 'renal',
                      internacoes_desidratacao: 'desidratacao', hepatite_a: 'hepatite_a',
-                     internacoes_fumaca: 'intox_fumaca', internacoes_calor: 'calor_agravo'};
+                     internacoes_calor: 'calor_agravo'};
 const EM_EVIDENCIA = d => DESFECHOS_DA_SECAO.indexOf(d.desfecho) >= 0;
 const FAIXA_COR = {acima: MonitorMapas.PALETA.serie_habitual.acima, dentro: MonitorMapas.cor('vazio')};
 /* A faixa habitual leva a cor da família de risco a que o desfecho pertence, bem clara, para não
    disputar com a linha do valor observado. Só as famílias que a paleta já tem; desfecho sem família
    (óbitos em geral) fica no tom da faixa habitual de sempre. */
 const FAMILIA_DO_DESFECHO = {dengue: 'calor', chikungunya: 'calor', internacoes_cardio: 'calor', internacoes_renal: 'calor',
-  internacoes_calor: 'calor', srag: 'fogo', internacoes_respiratorias: 'fogo', internacoes_fumaca: 'fogo',
+  internacoes_calor: 'calor', srag: 'fogo', internacoes_respiratorias: 'fogo',
   diarreias: 'chuva', leptospirose: 'chuva', hepatite_a: 'chuva', internacoes_desidratacao: 'chuva'};
 const corDaFaixa = d => MonitorMapas.PALETA.familia[FAMILIA_DO_DESFECHO[d.desfecho]] || MonitorMapas.PALETA.serie_habitual.faixa;
 let DESFECHOS_LIDOS = [], DESFECHO_ESCOLHIDO = null, DESF_CATALOGO = null;
