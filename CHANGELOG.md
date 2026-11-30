@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2215 · Buscador 2: tranche do reprocessamento só sem título
+
+O reprocessamento das pistas antigas passa a ter a flag `--sem-titulo`: a tranche de 1.456 pistas sem título roda sem busca no veículo, que precisa do título. As 162 com título seguem suspensas até haver rota de busca.
+
 ## 2026-11-29 · #2206 · Canal 2: o recente de toda UF antes do atraso
 
 A recuperação dos diários estaduais lia o atraso inteiro de cada UF antes de passar à seguinte: em 27/11, MS releu 103 edições e RO 46, o prazo acabou e o DF ficou sem edição lida desde 18/11. Agora a primeira passada lê os últimos 14 dias de toda UF e a segunda, o atraso. Falha F106.
