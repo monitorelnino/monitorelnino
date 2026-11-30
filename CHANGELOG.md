@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2252 · Internações por asma e DPOC no lugar de T59
+Por decisão da editoria, o SIH deixa de contar T59 (efeito tóxico de gases, de 0 a 3 internações por UF ao mês) e passa a contar asma, DPOC e outras doenças crônicas das vias aéreas inferiores (J40 a J47). Desnutrição (E40 a E46) também passa a ser contada. O histórico desde 2019 é relido nas próximas noites; o cartão novo entra com a série completa.
+
 ## 2026-11-30 · #2247 · Leitor do diário dos municípios do Maranhão
 
 Novo `coletar_diarios_famem.py` lê o Diário Oficial dos Municípios do Maranhão (FAMEM) pela pesquisa pública do portal, que traz a prefeitura dona de cada publicação. A regra única de decreto passa a recusar emergência econômica, que não é ato de defesa civil, e a aceitar "Nº." com ponto.
