@@ -201,13 +201,14 @@ def mes_do_log(hoje: datetime.date) -> pathlib.Path:
     return DATA / "log_buscas" / f"{hoje.year}-{hoje.month:02d}.jsonl"
 
 
-def linhas_do_log(caminho: pathlib.Path):
+def linhas_do_log(caminho: pathlib.Path, contendo: tuple = ()):
+    """As linhas do log v2; com `contendo`, só as que trazem uma das marcas (o mês passa de 30 MB)."""
     if not caminho.exists():
         return []
     saida = []
     for linha in caminho.read_text(encoding="utf-8").splitlines():
         linha = linha.strip()
-        if not linha:
+        if not linha or (contendo and not any(m in linha for m in contendo)):
             continue
         try:
             saida.append(json.loads(linha))

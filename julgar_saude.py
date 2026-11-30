@@ -1538,6 +1538,8 @@ def main() -> int:
                        or PAD_FALHA_DE_REDE.match(str((p.get("juiz") or {}).get("motivo") or "")))
                   and (rejulgar or not (p.get("juiz") or {}).get("promove"))
                   and (alvo is None or p.get("uf") == alvo)]
+    # 30/11/2026: com prazo próprio no elo, a pista nunca julgada vem antes da re-tentativa de rede.
+    candidatas.sort(key=lambda p: bool(p.get("juiz")))
     if "--limite" in args:
         candidatas = candidatas[:int(args[args.index("--limite") + 1])]
     print(f"{len(candidatas)} pista(s) oficial(is) a julgar"
