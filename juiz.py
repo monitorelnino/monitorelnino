@@ -2295,6 +2295,14 @@ def autoteste() -> int:
              {"id": "c", "url": "https://x.gov.br/a.pdf"}]
     checagens.append(("fila paralela: só pista com documento lido entra; o `hash` solto não conta",
                       [d["pista_id"] for d in decisoes_da_fila_18(_fila)] == ["a"]))
+    _fila_url = [{"id": "d", "url": "https://x.gov.br/p.pdf", "municipio": "A", "uf": "RS"},
+                 {"id": "e", "url": "https://x.gov.br/p.pdf", "municipio": "A", "uf": "RS"},
+                 {"id": "f", "url": "https://x.gov.br/q.pdf", "hash_evidencia": "k" * 64, "municipio": "B", "uf": "SC"},
+                 {"id": "g", "municipio": "C", "uf": "PR"}]
+    checagens.append(("fila paralela: pista só-URL (sem hash, nunca lida) entra no lote, uma por URL",
+                      [a["pista_id"] for a in alvos_da_fila_18(_fila_url)] == ["d", "f"]))
+    checagens.append(("fila paralela: pista só-URL não vira decisão antes da leitura (só a lida, f, é decisão)",
+                      [d["pista_id"] for d in decisoes_da_fila_18(_fila_url)] == ["f"]))
     for nome_check, ok in checagens:
         print(f"  {'OK  ' if ok else 'FALHA'} {nome_check}")
         if not ok:
@@ -2410,6 +2418,7 @@ def casos_lote_18() -> list:
     alvos = [{"hash": "1" * 64, "url": "https://x.gov.br/plano.html", "municipio": "Teste", "uf": "RS", "ibge": None},
              {"hash": "2" * 64, "url": "https://y.gov.br/caiu.html", "municipio": "Teste", "uf": "RS", "ibge": None},
              {"hash": "3" * 64, "url": "https://z.gov.br/curto.html", "municipio": "Teste", "uf": "RS", "ibge": None}]
+    so_url = [{"hash": None, "url": "https://x.gov.br/so-url-plano.html", "municipio": "Teste", "uf": "RS", "ibge": None}]
 
     def transporte(url, timeout=40):
         if "caiu" in url:
@@ -2424,6 +2433,11 @@ def casos_lote_18() -> list:
         b = _ler_paralelo_18(destino)
         gravar_paralelo_18([], destino, "teste")
         c = _ler_paralelo_18(destino)
+        destino_u = pathlib.Path(tmp) / "paralelo_so_url.json"
+        lote_paralelo_18(so_url, destino_u, "teste", limite=10, buscar_fn=transporte)
+        u1 = _ler_paralelo_18(destino_u)
+        lote_paralelo_18(so_url, destino_u, "teste", limite=10, buscar_fn=transporte)
+        u2 = _ler_paralelo_18(destino_u)
         sem_lote = {"hash_evidencia": "9" * 64, "uf": "RS", "municipio": "Outro", "promove": True, "lote": False}
         _escrever_paralelo_18(destino, "teste", [sem_lote], [], {})
         gravar_paralelo_18([], destino, "teste")
@@ -2440,6 +2454,9 @@ def casos_lote_18() -> list:
              motivos.get("2" * 64, "").startswith("fonte: URLError")),
             ("J12: repetição do mesmo documento e município colapsa numa decisão só",
              sum(1 for r in e["decisoes"] if r["hash_evidencia"] == "8" * 64) == 1),
+            ("lote: pista só-URL é lida uma vez; o hash nasce na leitura e a segunda passada não relê",
+             len(u1["decisoes"]) == 1 and len(u2["decisoes"]) == 1
+             and u1["decisoes"][0]["hash_evidencia"] == __import__("hashlib").sha256(plano).hexdigest()),
             ("lote: texto curto não é julgado e fica como texto_nao_extraivel",
              motivos.get("3" * 64) == "texto_nao_extraivel"),
             ("lote: segunda passada não relê o que já foi julgado",
@@ -2518,24 +2535,43 @@ def tem_copia_local_18(hash_: str) -> bool:
     return any((RAIZ / "evidencias" / f"{hash_}{s}").is_file() for s in (".txt", ".ocr.txt", ".html", ".pdf"))
 
 
+def alvos_da_fila_18(pistas: list) -> list:
+    """Pistas da fila a ler: com hash e sem cópia local, ou só com URL (nunca lidas: o hash nasce na leitura).
+    Uma por hash; pista só-URL, uma por URL. Pista sem URL não é lida."""
+    alvos, vistos = [], set()
+    for p in pistas:
+        url = p.get("url")
+        if not url or any(f in url for f in LOTE_FORA_18):
+            continue
+        h = p.get("hash_evidencia")
+        if h:
+            if h in vistos or tem_copia_local_18(h):
+                continue
+            vistos.add(h)
+            alvos.append({**decisoes_da_fila_18([p])[0], "hash": h})
+        elif url not in vistos:
+            vistos.add(url)
+            alvos.append({"pista_id": p.get("id"), "origem": p.get("origem"), "municipio": p.get("municipio"),
+                          "uf": p.get("uf"), "ibge": p.get("ibge"), "url": url, "hash": None,
+                          "promove": None, "motivo": None, "codebook": None, "categoria": None, "data": p.get("data")})
+    return alvos
+
+
 def alvos_do_lote_18(fonte: str) -> list:
-    """Decisões de `producao` (fora de 1.8) ou pistas de `fila` com hash e URL, sem cópia local e fora de
-    LOTE_FORA_18, uma por hash. Ordem estável: as que nunca foram lidas vêm antes do que falhou."""
+    """Decisões de `producao` (fora de 1.8) ou pistas de `fila` a ler, sem cópia local e fora de LOTE_FORA_18.
+    Ordem estável: as que nunca foram lidas vêm antes do que falhou."""
     if fonte == "producao":
         base = json.loads((RAIZ / "data" / "promocoes_automaticas.json").read_text(encoding="utf-8"))["decisoes"]
         base = [d for d in base if (d.get("codebook") or "")[:3] != "1.8"]
-    else:
-        base = decisoes_da_fila_18(json.loads((RAIZ / "data" / "pistas_imprensa.json").read_text(encoding="utf-8"))["pistas"])
-    alvos, vistos = [], set()
-    for d in base:
-        h, url = d.get("hash_evidencia"), d.get("url")
-        if not h or not url or h in vistos or tem_copia_local_18(h):
-            continue
-        if any(f in url for f in LOTE_FORA_18):
-            continue
-        vistos.add(h)
-        alvos.append({**d, "hash": h})
-    return alvos
+        alvos, vistos = [], set()
+        for d in base:
+            h, url = d.get("hash_evidencia"), d.get("url")
+            if not h or not url or h in vistos or tem_copia_local_18(h) or any(f in url for f in LOTE_FORA_18):
+                continue
+            vistos.add(h)
+            alvos.append({**d, "hash": h})
+        return alvos
+    return alvos_da_fila_18(json.loads((RAIZ / "data" / "pistas_imprensa.json").read_text(encoding="utf-8"))["pistas"])
 
 
 def lote_paralelo_18(alvos: list, destino: pathlib.Path, fonte: str, limite: int = 300, buscar_fn=None,
@@ -2549,14 +2585,18 @@ def lote_paralelo_18(alvos: list, destino: pathlib.Path, fonte: str, limite: int
     from julgar_e_aplicar_descobertas import com_ocr, obter_documento, texto_do_documento
     atual = _ler_paralelo_18(destino)
     julgados = {r["hash_evidencia"] for r in atual["decisoes"]}
+    julgados_urls = {r.get("url") for r in atual["decisoes"]}   # pista só-URL: a decisão já tomada vale pela URL
     falhados = {r["hash_evidencia"] for r in atual.get("sem_leitura", [])}
-    pendentes = [a for a in alvos if a["hash"] not in julgados]
-    pendentes.sort(key=lambda a: a["hash"] in falhados)   # nunca lidos primeiro; falhas de rodadas anteriores depois
+    chave = lambda a: a.get("hash") or "url:" + a["url"]        # só-URL não tem hash até a leitura
+    pendentes = [a for a in alvos if (a["hash"] not in julgados if a.get("hash") else a["url"] not in julgados_urls)]
+    pendentes.sort(key=lambda a: chave(a) in falhados)   # nunca lidos primeiro; falhas de rodadas anteriores depois
     novos, falhas = [], []
 
     def consolidar() -> dict:
         ids_refeitos = {x["hash_evidencia"] for x in falhas} | {r["hash_evidencia"] for r in novos}
-        sem_leitura = [f for f in atual.get("sem_leitura", []) if f["hash_evidencia"] not in ids_refeitos] + falhas
+        lidas_url = {r.get("url") for r in novos}
+        sem_leitura = [f for f in atual.get("sem_leitura", [])
+                       if f["hash_evidencia"] not in ids_refeitos and f.get("url") not in lidas_url] + falhas
         registros = atual["decisoes"] + novos
         regras = {}
         for r in registros:
@@ -2572,23 +2612,23 @@ def lote_paralelo_18(alvos: list, destino: pathlib.Path, fonte: str, limite: int
         try:
             raw = obter_documento(a["url"], timeout=40, origem="rodada paralela J18", buscar_fn=buscar_fn)
         except Exception as e:  # noqa: BLE001 — a causa vai para o registro, nunca para "mantida"
-            falhas.append({"hash_evidencia": a["hash"], "url": a["url"], "motivo": f"fonte: {type(e).__name__}"})
+            falhas.append({"hash_evidencia": chave(a), "url": a["url"], "motivo": f"fonte: {type(e).__name__}"})
             continue
         try:
             texto = com_ocr(raw, texto_do_documento(raw, a["url"]))
         except Exception as e:  # noqa: BLE001 — PDF quebrado não derruba o lote (26/11: pdfplumber parou a produção)
-            falhas.append({"hash_evidencia": a["hash"], "url": a["url"], "motivo": f"extracao: {type(e).__name__}"})
+            falhas.append({"hash_evidencia": chave(a), "url": a["url"], "motivo": f"extracao: {type(e).__name__}"})
             continue
         if sum(c.isalpha() for c in re.sub(r"=== página \d+ ===", " ", texto or "")) < 300:
-            falhas.append({"hash_evidencia": a["hash"], "url": a["url"], "motivo": "texto_nao_extraivel"})
+            falhas.append({"hash_evidencia": chave(a), "url": a["url"], "motivo": "texto_nao_extraivel"})
             continue
         try:
             v = julgar(texto, nome=a.get("municipio") or "", uf=a.get("uf") or "", ibge=a.get("ibge"),
                        url=a["url"], propostas=PROPOSTAS_MEDIDAS_18)
         except Exception as e:  # noqa: BLE001
-            falhas.append({"hash_evidencia": a["hash"], "url": a["url"], "motivo": f"juiz: {type(e).__name__}"})
+            falhas.append({"hash_evidencia": chave(a), "url": a["url"], "motivo": f"juiz: {type(e).__name__}"})
             continue
-        novos.append({**v, "pista_id": a.get("pista_id"), "origem": a.get("origem"), "hash_evidencia": a["hash"],
+        novos.append({**v, "pista_id": a.get("pista_id"), "origem": a.get("origem"), "hash_evidencia": a.get("hash") or hashlib.sha256(raw).hexdigest(),
                       "hash_lido": hashlib.sha256(raw).hexdigest(), "leu_documento": True, "lote": True,
                       "prod": {"promove": a.get("promove"), "motivo": a.get("motivo"),
                                "codebook": a.get("codebook"), "categoria": a.get("categoria"), "data": a.get("data")}})

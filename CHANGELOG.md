@@ -9,6 +9,14 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2232 · Fila paralela J18: pista só-URL entra no lote
+
+Causa raiz: `decisoes_da_fila_18` e `alvos_do_lote_18("fila")` só aceitavam pista com `hash_evidencia`, e o
+hash só existe depois da leitura. Resultado: 649 pistas com URL nunca foram lidas pelo juiz 1.8. Correção
+na seleção: pista só-URL entra no lote, uma por URL; o hash nasce na leitura (SHA-256 do documento lido) e a
+URL já julgada não é relida. Nada do índice publicado muda; grava só em `data/paralelo_*`. Autoteste do juiz:
+143 verificações, incluindo o caso da pista só-URL.
+
 ## 2026-11-30 · #2229 · Decreto com sigla e citação datada
 
 Os leitores de diário municipal voltam a reconhecer decreto com a sigla do órgão depois do número (comum no Pará) e ementa com "decreta". A citação do próprio decreto conta quando traz a data dele, dentro do ciclo; sem data, revogação, Covid ou SRAG ficam fora. Os três leitores gravam a data do próprio decreto.
