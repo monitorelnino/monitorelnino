@@ -497,6 +497,49 @@ def unir_indice(caminho, base_txt, nosso_txt, deles_txt):
     return {**deles, **nosso, **extra, chave: uniao}, len(a), len(b), len(uniao)
 
 
+# 30/11/2026 (editoria: "estabeleça uma regra de mesclagem"): `data/atos_resposta.json` é
+# `{…, eventos: [ato]}` e recebe atos de vários coletores e válvulas no mesmo dia (#2240 e #2241 conflitaram).
+# O ato é identificado por (nome, uf, data, causa, decreto, canal). Ato novo de qualquer lado entra; ato que só
+# um lado mudou entra com a mudança; os dois mudaram o mesmo campo para valores diferentes, recusa (a regra da
+# pista, `_mesclar_pista`); ato removido de um lado e intocado do outro sai; removido de um lado e mudado do
+# outro, recusa. Identidade repetida num lado é recusa: o arquivo não se comportou como registro de atos.
+ATOS = "data/atos_resposta.json"
+_CHAVE_DO_ATO = ("nome", "uf", "data", "causa", "decreto", "canal")
+
+
+def _por_ato(eventos, lado: str) -> dict:
+    saida = {}
+    for e in eventos or []:
+        k = tuple(str((e or {}).get(c) or "") for c in _CHAVE_DO_ATO)
+        if k in saida:
+            raise Recusa(f"o ato {k[0]}/{k[1]} de {k[2]} ({k[4] or 'sem número'}) aparece duas vezes do lado {lado}")
+        saida[k] = e
+    return saida
+
+
+def unir_atos(base_txt, nosso_txt, deles_txt):
+    """(doc, n_nosso, n_deles, n_uniao) de `data/atos_resposta.json`, pela base comum. Levanta `Recusa`."""
+    if nosso_txt is None or deles_txt is None:
+        raise Recusa("um dos lados não tem o arquivo; isto não é acréscimo dos dois lados")
+    nosso, deles = json.loads(nosso_txt), json.loads(deles_txt)
+    base = _por_ato((json.loads(base_txt) if base_txt is not None else {}).get("eventos"), "da base")
+    a, b = _por_ato(nosso.get("eventos"), "de cima"), _por_ato(deles.get("eventos"), "de baixo")
+    uniao = []
+    for k, ev in list(a.items()) + [(k, v) for k, v in b.items() if k not in a]:
+        if k in a and k in b:
+            x, y = a[k], b[k]
+            uniao.append(x if x == y else y if x == base.get(k) else x if y == base.get(k)
+                         else _mesclar_pista(base.get(k), x, y))
+        elif k in base:                      # um lado removeu
+            if ev != base[k]:
+                raise Recusa(f"o ato {k[0]}/{k[1]} de {k[2]} foi removido de um lado e mudado no outro")
+        else:
+            uniao.append(ev)                 # ato novo de um lado só
+    recente = max((deles, nosso), key=lambda d: str(d.get("atualizado_em") or d.get("gerado_em") or ""))
+    extra = {c: recente[c] for c in ("atualizado_em", "gerado_em") if c in recente}
+    return {**deles, **nosso, **extra, "eventos": uniao}, len(a), len(b), len(uniao)
+
+
 class _Ausente:
     """O campo não existe neste lado — distinto de existir com valor nulo."""
     def __repr__(self):
@@ -784,6 +827,10 @@ def unir_e_gravar(norm, base_txt, nosso_txt, deles_txt, destino) -> str:
         _escrever(destino, _json_indentado(doc))
         return (f"{a} + {b} → {t} pista(s), {m} mesclada(s) "
                 f"(união pela base comum, política de scripts/pistas.py)")
+    if norm == ATOS:
+        doc, a, b, t = unir_atos(base_txt, nosso_txt, deles_txt)
+        gravar_no_formato_do_produtor(destino, doc)
+        return f"{a} + {b} → {t} ato(s) (união pela base comum, ato por ato)"
     if chave_do_indice(norm):
         doc, a, b, t = unir_indice(norm, base_txt, nosso_txt, deles_txt)
         gravar_no_formato_do_produtor(destino, doc)
@@ -934,6 +981,29 @@ def autoteste() -> int:
            unir_log("data/saude_desfechos/coletores_painel.json", LOGS_QUE_SO_CRESCEM["data/saude_desfechos/coletores_painel.json"],
                     json.dumps({**_g, "tentativas": _t("a")}), json.dumps({**_g, "tentativas": _t("a", "b")}),
                     json.dumps({**_g, "tentativas": _t("a", "c")}))[3] == 3)
+
+    # 0b. 30/11/2026: atos_resposta, ato por ato
+    _at = lambda n, **x: {"nome": n, "uf": "BA", "data": "01/10/2026", "causa": "situação de emergência",
+                          "decreto": f"Decreto nº {n}", "canal": "DOM", **x}
+    _doc = lambda *ev, **x: json.dumps({"_governanca": "g", **x, "eventos": list(ev)})
+    _u = unir_atos(_doc(_at("A"), _at("B")), _doc(_at("A"), _at("B"), _at("C")), _doc(_at("A"), _at("B"), _at("D")))
+    checar("atos: novos dos dois lados entram, nenhum some (2 + C + D = 4)",
+           _u[3] == 4 and [e["nome"] for e in _u[0]["eventos"]] == ["A", "B", "C", "D"])
+    _u = unir_atos(_doc(_at("A")), _doc(_at("A", declaracao="II")), _doc(_at("A"), _at("E")))
+    checar("atos: campo que só um lado mudou entra (declaração do DOU) junto do ato novo do outro",
+           _u[0]["eventos"][0].get("declaracao") == "II" and _u[3] == 2)
+    _u = unir_atos(_doc(_at("A"), _at("B")), _doc(_at("A")), _doc(_at("A"), _at("B"), _at("F")))
+    checar("atos: removido de um lado e intocado do outro sai", [e["nome"] for e in _u[0]["eventos"]] == ["A", "F"])
+    for _nome, _args in (("mesmo campo mudado para valores diferentes",
+                          (_doc(_at("A")), _doc(_at("A", declaracao="II")), _doc(_at("A", declaracao="III")))),
+                         ("removido de um lado e mudado do outro",
+                          (_doc(_at("A")), _doc(), _doc(_at("A", declaracao="II")))),
+                         ("ato repetido num lado", (_doc(_at("A")), _doc(_at("A"), _at("A")), _doc(_at("A"))))):
+        try:
+            unir_atos(*_args); _ok = False
+        except Recusa:
+            _ok = True
+        checar(f"atos: {_nome} é recusa", _ok)
 
     # 1. o caso que acontece toda rodada: os dois lados acrescentaram
     with tempfile.TemporaryDirectory() as t:
