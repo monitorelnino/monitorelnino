@@ -72,6 +72,7 @@ ORIGEM_CANONICA = {
     "diarios_municipais": "diario",
     "diarios_consorciados": "diario",
     "coletar_diarios_dosp": "diario",
+    "coletar_diarios_famem": "diario",
     "coletar_diarios_agape": "diario",
     "coletar_diarios_io": "diario",
     "coletar_diarios_amunes": "diario",

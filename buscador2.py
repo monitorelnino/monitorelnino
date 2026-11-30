@@ -142,7 +142,7 @@ def consultas_do_municipio(nome: str, uf: str) -> list:
 FEDERAIS = (("gov.br", "/mdr"), ("s2id.mi.gov.br", ""), ("s2id.mdr.gov.br", ""),
             ("in.gov.br", ""), ("pesquisa.in.gov.br", ""))
 # Plataformas oficiais de diário municipal (as mesmas do juiz, etapa 0): publicação oficial do ente.
-PLATAFORMAS_DE_DIARIO = ("diariomunicipal.com.br", "sigpub.com.br", "dosp.com.br", "agdiarioapiprd.agapesistemas.com.br", "diof.io.org.br", "diario.io.org.br")
+PLATAFORMAS_DE_DIARIO = ("diariomunicipal.com.br", "sigpub.com.br", "dosp.com.br", "agdiarioapiprd.agapesistemas.com.br", "diof.io.org.br", "diario.io.org.br", "diariooficial.famem.org.br", "painel.siganet.net.br")
 QUERIDO_DIARIO = ("queridodiario.ok.org.br", "data.queridodiario.ok.org.br")
 # Repositório estadual de planos municipais (J19): o arquivo é do município, a pasta é da UF.
 REPOSITORIOS_ESTADUAIS = {
