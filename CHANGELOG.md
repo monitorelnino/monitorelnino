@@ -13,6 +13,9 @@ não pontuados permanecem na versão corrente.
 
 Novo `coletar_diarios_io.py` lê o diário oficial das 23 prefeituras (22 na Bahia, uma em Alagoas) que publicam na plataforma do IO, pelo link do site de cada prefeitura. Procura emergência, calamidade e plano de contingência no sumário das edições desde 29/06/2026 e lê o PDF de cada edição achada: decreto vai a `atos_resposta`, plano vira pista.
 
+## 2026-11-30 · #2231 · Leitor do diário dos municípios do ES
+
+Novo `coletar_diarios_amunes.py` lê o Diário Oficial dos Municípios do Espírito Santo (AMUNES) pela busca pública da Imprensa Oficial do ES, que traz o texto de cada página. Decreto de emergência vai a `atos_resposta` com o município do cabeçalho ou do próprio ato; sem município, não entra. Plano de contingência vira pista.
 ## 2026-11-30 · #2232 · Fila paralela J18: pista só-URL entra no lote
 
 Causa raiz: `decisoes_da_fila_18` e `alvos_do_lote_18("fila")` só aceitavam pista com `hash_evidencia`, e o
