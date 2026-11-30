@@ -4321,6 +4321,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "2101400": {
+   "ibge": "2101400",
+   "nome": "Balsas",
+   "uf": "MA",
+   "decreto": true,
+   "primeiro_decreto": "17/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário Oficial dos Municípios do Maranhão (FAMEM)",
+     "url": "https://diariooficial.famem.org.br/dom/dom/publicacoesDetalhes/716629",
+     "data": "17/11/2026",
+     "decreto": "Decreto municipal nº 033",
+     "hash": "3f92adbe136aaca2b3dd78a9303afce625130e70bba46c61db3e0407581ab803"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 13
+  },
   "3105202": {
    "ibge": "3105202",
    "nome": "Bandeira",
@@ -19828,10 +19861,11 @@
    "primeiro_decreto": "02/07/2026",
    "primeiro_reconhecimento": "08/07/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -19846,9 +19880,17 @@
      "data": "08/07/2026",
      "decreto": "Portaria SEDEC/MIDR nº 2.252",
      "hash": "dd44a759177a8ebdc880a43cf03cca3832f7116a93429bf0d1e2dab8551fc99f"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário Oficial dos Municípios do Maranhão (FAMEM)",
+     "url": "https://diariooficial.famem.org.br/dom/dom/publicacoesDetalhes/704496",
+     "data": "03/07/2026",
+     "decreto": "Decreto municipal nº 039/2026",
+     "hash": "e2c2c6996fceb26c6c4a831560e2e7ff316aabd591f13ec184aca2dbb7984cc4"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -26837,6 +26879,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
+  },
+  "2105906": {
+   "ibge": "2105906",
+   "nome": "Lago Verde",
+   "uf": "MA",
+   "decreto": true,
+   "primeiro_decreto": "28/10/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário Oficial dos Municípios do Maranhão (FAMEM)",
+     "url": "https://diariooficial.famem.org.br/dom/dom/publicacoesDetalhes/714952",
+     "data": "28/10/2026",
+     "decreto": "Decreto municipal nº 127",
+     "hash": "c14cea8922c31e2be2a8883af1d0005aa02c6546fe9162d5483e0b4f8c3fb151"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 33
   },
   "2406205": {
    "ibge": "2406205",
