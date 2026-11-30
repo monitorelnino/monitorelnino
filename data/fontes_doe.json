@@ -479,7 +479,7 @@
    "adaptador": null,
    "url": "https://www.diariooficial.rn.gov.br",
    "status": "sem adaptador de busca",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "sondagem": {
     "plataforma": null,
     "formularios_de_busca": [],
@@ -506,7 +506,7 @@
    "adaptador": "apifront",
    "url": "https://iose.se.gov.br",
    "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "sondagem": {
     "plataforma": "apifront",
     "formularios_de_busca": [
@@ -547,8 +547,8 @@
   "DF": {
    "adaptador": "edicao_df",
    "url": "https://www.sinj.df.gov.br/sinj",
-   "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "status": "erro: URLError",
+   "ultima_tentativa": "2026-11-30",
    "medido_em": "19/10/2026",
    "caminho": "o dodf.df.gov.br estoura tempo no runner; o SINJ-DF lista os diários (ashx/Datatable/ResultadoDePesquisaDiarioDatatable.ashx, ordem de data decrescente, o filtro de data do servidor não age; varredura de até 60 páginas de 100, e se não alcançar a data vira erro de tentativa, nunca dia sem edição) e serve o PDF em BaixarArquivoDiario.aspx?id_file= (DODF 194 de 19/10 = 2,7 MB; run 39272209875 e seguintes)",
    "lidas": {
@@ -575,7 +575,7 @@
    "adaptador": "apifront",
    "url": "https://diariooficial.abc.go.gov.br",
    "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "reconferencia": {
     "em": "05/11/2026",
     "rotas": [
@@ -593,7 +593,7 @@
    "adaptador": "edicao_ms",
    "url": "https://www.spdo.ms.gov.br/diariodoe/",
    "status": "erro: URLError",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "sondagem": {
     "plataforma": null,
     "formularios_de_busca": [],
@@ -626,7 +626,7 @@
    "adaptador": "apifront",
    "url": "https://www.iomat.mt.gov.br",
    "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "reconferencia": {
     "em": "05/11/2026",
     "rotas": [
@@ -644,7 +644,7 @@
    "adaptador": "apifront",
    "url": "https://ioes.dio.es.gov.br",
    "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "reconferencia": {
     "em": "05/11/2026",
     "rotas": [
@@ -662,7 +662,7 @@
    "adaptador": "edicao_mg",
    "url": "https://www.jornalminasgerais.mg.gov.br",
    "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "sondagem": {
     "plataforma": "angular",
     "formularios_de_busca": [],
@@ -695,7 +695,7 @@
    "adaptador": "edicao_rj",
    "url": "https://www.ioerj.com.br",
    "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "sondagem": {
     "plataforma": "wordpress",
     "formularios_de_busca": [],
@@ -729,7 +729,7 @@
    "adaptador": "busca_sp",
    "url": "https://doe.sp.gov.br",
    "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "sondagem": {
     "plataforma": null,
     "formularios_de_busca": [],
@@ -756,7 +756,7 @@
    "adaptador": "apifront",
    "url": "https://www.dioe.pr.gov.br",
    "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "reconferencia": {
     "em": "05/11/2026",
     "rotas": [
@@ -774,7 +774,7 @@
    "adaptador": "edicao_rs",
    "url": "https://doe-backend.pro.rs.gov.br",
    "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "sondagem": {
     "plataforma": "angular",
     "formularios_de_busca": [],
@@ -815,7 +815,7 @@
    "adaptador": "edicao_sc",
    "url": "https://portal.doe.sea.sc.gov.br/apis",
    "status": "ok",
-   "ultima_tentativa": "2026-11-29",
+   "ultima_tentativa": "2026-11-30",
    "sondagem": {
     "plataforma": null,
     "formularios_de_busca": [],

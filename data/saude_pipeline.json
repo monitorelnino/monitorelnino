@@ -7670,7 +7670,13 @@
   {"data": "2026-11-29", "script": "sondar_repositorios_estaduais.py", "inicio": "2026-11-30T02:21:36", "duracao_s": 1874.5, "itens": null, "status": "ok", "erro": ""},
   {"data": "2026-11-30", "script": "coletar_edicoes_doe.py", "inicio": "2026-11-30T02:16:02", "duracao_s": 4362.3, "itens": null, "status": "ok", "erro": ""},
   {"data": "2026-11-30", "script": "coletar_espin.py", "inicio": "2026-11-30T03:28:44", "duracao_s": 2.5, "itens": null, "status": "ok", "erro": ""},
-  {"data": "2026-11-30", "script": "scripts/proveniencia_estadual.py", "inicio": "2026-11-30T03:28:46", "duracao_s": 0.9, "itens": null, "status": "ok", "erro": ""}
+  {"data": "2026-11-30", "script": "scripts/proveniencia_estadual.py", "inicio": "2026-11-30T03:28:46", "duracao_s": 0.9, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-11-29", "script": "consultar_querido_diario.py", "inicio": "2026-11-30T01:35:18", "duracao_s": 321.1, "itens": null, "status": "erro", "erro": "portas tentadas: api.queridodiario.org.br: HTTPError HTTP Error 520: <none> | queridodiario.ok.org.br: TimeoutError The read operation timed out | api.queridodiario.ok.org.br: URLError <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail"},
+  {"data": "2026-11-29", "script": "coletar_diarios_municipais.py", "inicio": "2026-11-30T01:40:39", "duracao_s": 2.2, "itens": 0, "status": "ok", "erro": ""},
+  {"data": "2026-11-29", "script": "coletar_diarios_consorciados.py", "inicio": "2026-11-30T01:40:41", "duracao_s": 3052.2, "itens": 140, "status": "ok", "erro": ""},
+  {"data": "2026-11-30", "script": "coletar_doe.py", "inicio": "2026-11-30T02:31:33", "duracao_s": 2418.4, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-11-30", "script": "coletar_s2id.py", "inicio": "2026-11-30T03:11:51", "duracao_s": 1259.3, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-11-30", "script": "coletar_recursos_resposta.py", "inicio": "2026-11-30T03:32:50", "duracao_s": 452.7, "itens": null, "status": "ok", "erro": ""}
  ],
- "atualizado_em": "2026-11-30T03:28:46"
+ "atualizado_em": "2026-11-30T03:32:50"
 }
