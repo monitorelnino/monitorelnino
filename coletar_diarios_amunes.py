@@ -39,7 +39,12 @@ TERMOS = ('"situação de emergência"', '"estado de calamidade pública"', '"pl
 UF = "ES"
 POR_PAGINA = 10
 MAX_PAGINAS = 60   # 600 páginas de diário por termo; acima disso a rodada registra lacuna, não trunca calada
-_NO_ATO = re.compile(r"Munic[íi]pio\s+de\s+([A-ZÀ-Úa-zà-ú][A-ZÀ-Úa-zà-ú\s']{2,40}?)\s*[/\-–]\s*ES\b")
+# 30/11/2026 (1ª rodada, válvula 46455251641: 2 decretos atribuídos, 6 sem município): no DOM/ES o ato vem
+# depois do rótulo da seção, "Protocolo 1904828 Jaguaré Decreto DECRETO Nº 440…" ou "Atos Prefeituras Alegre
+# Decreto DECRETO N° 14.496…", e o cabeçalho "PREFEITURA MUNICIPAL DE X" perde a quebra de linha que a regra do
+# consorciado espera. O rótulo é o primeiro critério; o nome escrito no ato, o segundo.
+_ROTULO = re.compile(r"(?:Protocolo\s+\d+|Atos\s+Prefeituras)\s+((?:\S+\s+){0,4}?\S+)\s+Decreto\s*$", re.I)
+_NO_ATO = re.compile(r"(?:munic[íi]pio|municipal)\s+de\s+((?:[A-ZÀ-Úa-zà-ú']+\s*){1,5})", re.I)
 
 
 def paginas_da_busca(corpo: bytes) -> tuple:
@@ -81,15 +86,29 @@ def por_edicao(paginas: list) -> dict:
     return {ed: (g["data"], " ".join(g["paginas"][n] for n in sorted(g["paginas"]))) for ed, g in grupos.items()}
 
 
-def municipio_do_ato(texto: str, pos: int, candidatos: dict) -> tuple:
-    """Cabeçalho da prefeitura antes do ato; sem ele, o "Município de <nome>/ES" do próprio ato. Função pura."""
-    nome, cod = localizar_municipio(texto, pos, candidatos)
-    if cod:
-        return nome, cod
-    m = _NO_ATO.search(texto, pos, pos + 1800)
-    if m and normalizar_nome(m.group(1)) in candidatos:
-        return m.group(1).strip(), candidatos[normalizar_nome(m.group(1))]
+def _nome_em(trecho: str, candidatos: dict):
+    """O nome de município mais longo, das 5 primeiras palavras do trecho, que existe na UF. Função pura."""
+    palavras = re.sub(r"[/\-–,.;:]", " ", trecho).split()[:5]
+    for n in range(len(palavras), 0, -1):
+        cod = candidatos.get(normalizar_nome(" ".join(palavras[:n])))
+        if cod:
+            return " ".join(palavras[:n]), cod
     return None, None
+
+
+def municipio_do_ato(texto: str, pos: int, candidatos: dict) -> tuple:
+    """Rótulo da seção antes do ato; senão, o "Município de <nome>" escrito no ato; senão, o cabeçalho da
+    prefeitura mais próximo antes dele. Função pura."""
+    r = _ROTULO.search(texto[max(0, pos - 160):pos])
+    if r:
+        nome, cod = _nome_em(r.group(1), candidatos)
+        if cod:
+            return nome, cod
+    for m in _NO_ATO.finditer(texto, pos, pos + 2500):
+        nome, cod = _nome_em(m.group(1), candidatos)
+        if cod:
+            return nome, cod
+    return localizar_municipio(texto, pos, candidatos)
 
 
 def br(iso: str) -> str:
@@ -188,7 +207,20 @@ def autoteste() -> int:
         return (g == {"1": ("2026-11-30", "A B")}
                 and municipio_do_ato(P273, P273.find("DECRETO"), cand) == ("LARANJA DA TERRA", "3203106")
                 and municipio_do_ato("x " + P274, 2, cand) == ("Laranja da Terra", "3203106")
-                and municipio_do_ato(SEM, 0, cand) == (None, None))
+                and municipio_do_ato(SEM, 0, cand) == (None, None)
+                and rotulo_ok())
+    def rotulo_ok():  # textos reais da 1ª rodada (30/11/2026)
+        c = {normalizar_nome(n): str(i) for i, n in enumerate(["Jaguaré", "Itarana", "Alegre", "Santa Leopoldina",
+                                                                  "Laranja da Terra", "Itaguaçu"])}
+        casos = [("assinam o presente. Itarana/ES, 13 de novembro de 2026. CONTRATANTE: MUNICÍPIO DE ITARANA Protocolo "
+                  "1904828 Jaguaré Decreto PREFEITURA MUNICIPAL DE JAGUARÉ DECRETO Nº 440, DE 13 DE NOVEMBRO DE 2026", "0"),
+                 ("Itaguaçu/ES, 27 de novembro de 2026 DARLY DETTMANN Prefeito Municipal Protocolo 1913425 Itarana Decreto "
+                  "DECRETO Nº 2.455/2026 DECLARA SITUAÇÃO DE EMERGÊNCIA", "1"),
+                 ("Atos Prefeituras Alegre Decreto DECRETO N° 14.496/2026 Declara Situação de Emergência em Alegre/ES", "2"),
+                 ("Protocolo 1896570 Santa Leopoldina Decreto DECRETO Nº 614, de 21 de outubro de 2026.", "3"),
+                 ("Código de Autenticação: 9ebb4356 DOM/ES - Edição Nº3.135 295 DECRETO Nº 0904/2026 DECLARA SITUAÇÃO DE "
+                  "EMERGÊNCIA EM TODO TERRITÓRIO. O PREFEITO MUNICIPAL DE LARANJA DA TERRA/ES, no uso", "4")]
+        return all(municipio_do_ato(tx, tx.find("DECRETO N"), c)[1] == esperado for tx, esperado in casos)
     def t5():  # rodada falsa: decreto ao ato com a data do decreto, sem município não entra, plano à porta
         mem = {"atos_resposta.json": {"eventos": []}, "pistas_imprensa.json": {"pistas": []}}
         def falso(url, **kw):
