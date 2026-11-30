@@ -790428,14 +790428,32 @@
    "autoridade": "indefinido",
    "objeto": "misto",
    "destino": "camada_saude",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: titulo_nao_e_plano",
    "origem_do_coletor": "busca_web",
    "id": "99ef373187",
    "url_final": "https://saude.es.gov.br/media/sala-de-situacao-el-nino/Planos%20municipais/rio-novo-do-sul-plano-de-acao-el-nino-2026-semus.pdf",
    "alvo": "3204401",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "titulo_nao_e_plano",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "titulo_nao_e_plano",
+    "leu_documento": true,
+    "categoria": null,
+    "data": "2026",
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "440b80ca0b9dc319c3feb3cb28d5598e8bcda8773125883da799bd3e72f9faa3"
+   }
   },
   {
    "municipio": "Governador Lindenberg",
@@ -790458,7 +790476,16 @@
    "alvo": "3202256",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-30"
   },
   {
    "municipio": "Governador Lindenberg",
@@ -790474,14 +790501,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: natureza_duvidosa",
    "origem_do_coletor": "busca_web",
    "id": "6baeabda9c",
    "url_final": "https://governadorlindenberg.es.gov.br/wp-content/uploads/2017/07/PLANO-MUNICIPAL-DE-SAUDE.pdf",
    "alvo": "3202256",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "natureza_duvidosa",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "natureza_duvidosa",
+    "leu_documento": true,
+    "categoria": null,
+    "data": "19/09/1990",
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "16886eb423e796198f0c387749a27d47f8766f2a7eec191fa53d956b7c53a340"
+   }
   },
   {
    "municipio": "São Roque do Canaã",
@@ -790504,7 +790549,16 @@
    "alvo": "3204955",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "texto_nao_extraivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-30"
   },
   {
    "municipio": "São Roque do Canaã",
@@ -790520,14 +790574,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_nao_e_documento",
    "origem_do_coletor": "busca_web",
    "id": "da3033aec5",
    "url_final": "https://saude.es.gov.br/Noticia/samu-192-mais-sete-municipios-da-regiao-central-sao-contemplados-com-o-servico",
    "alvo": "3204955",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "noticia_nao_e_documento",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_nao_e_documento",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "35971fcff6ccc80476af89c64d1fa242734adc44e6bac606a9ff637da98d5001"
+   }
   },
   {
    "municipio": "São Roque do Canaã",
@@ -790543,14 +790615,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: noticia_nao_e_documento",
    "origem_do_coletor": "busca_web",
    "id": "92f5c5141f",
    "url_final": "https://saude.es.gov.br/Noticia/rede-cuidar-em-santa-teresa-completa-um-mes-com-mais-de-mil-consultas-e-exames-realizados",
    "alvo": "3204955",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "noticia_nao_e_documento",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "noticia_nao_e_documento",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "bfa8ff075efc7fea3968ba5036deef90bf9da90669bbc239e7b3a5870a11fe42"
+   }
   },
   {
    "municipio": "São José do Calçado",
@@ -790566,14 +790656,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "25161adf48",
    "url_final": "https://saude.es.gov.br/hospital-sao-jose-do-calcado-hsjc",
    "alvo": "3204807",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "cc7db7e81ee3be0231746fd67c42effe0e31f3317e5967fa8881b7e0be9c182c"
+   }
   },
   {
    "municipio": "São José do Calçado",
@@ -790589,14 +790697,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: plano_sem_identificacao",
    "origem_do_coletor": "busca_web",
    "id": "d4d194e550",
    "url_final": "https://saude.es.gov.br/Media/sesa/Credenciamento/EDITAL%20DE%20CREDENCIAMENTO%20DE%20PJ%20PARA%20EXAMES%20LABORATORIAIS.doc.pdf",
    "alvo": "3204807",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "plano_sem_identificacao",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "plano_sem_identificacao",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "14d545eaa9d1058f4269a5f426b897c5f9366ce8e1ca22f185409babaae1bfca"
+   }
   },
   {
    "municipio": "Cachoeiro de Itapemirim",
@@ -790612,7 +790738,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: executivo_pendente",
    "origem_do_coletor": "busca_web",
    "id": "03dfaba78f",
    "url_final": "https://transparencia.cachoeiro.es.gov.br/uploads/documento/1461760565959.pdf",
@@ -790627,7 +790753,25 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "municipio"
+   "entrada": "municipio",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "executivo_pendente",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "executivo_pendente",
+    "leu_documento": true,
+    "categoria": null,
+    "data": "24/09/2025",
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "8651be67f73a85c13fa2ecee9cb16718b9fb4ed35710ca331d7f9f3847779aab"
+   }
   },
   {
    "municipio": "São José do Calçado",
@@ -790643,14 +790787,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "6507184e5d",
    "url_final": "https://saude.es.gov.br/GrupodeArquivos/hospital-sao-jose-do-calcado-hsjc",
    "alvo": "3204807",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "3f0d4b10a17806e8767703e7e82c1c49009cafb5921dc176c96a801dde0c114e"
+   }
   },
   {
    "municipio": "Atilio Vivacqua",
@@ -790673,7 +790835,16 @@
    "alvo": "3200706",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "tecnica",
+     "motivo": "documento_inacessivel",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "proxima_tentativa_em": "2026-11-30"
   },
   {
    "municipio": "Bom Jesus do Norte",
@@ -790689,14 +790860,32 @@
    "autoridade": "indefinido",
    "objeto": "el_nino",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "promovida — o juiz leu o documento e promoveu (plano_antigo)",
    "origem_do_coletor": "busca_web",
    "id": "c3520b4328",
    "url_final": "https://defesacivil.es.gov.br/media/Plano%20de%20Conting%C3%AAncia%20atualizado/2026/BOM%20JESUS%20DO%20NORTE%20-%20PLANO%20DE%20CONTING%C3%8ANCIA%20-%202025.pdf",
    "alvo": "3201100",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "promocao",
+     "motivo": null,
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": true,
+    "motivo": null,
+    "leu_documento": true,
+    "categoria": "plano_antigo",
+    "data": "2025",
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "2f027573b0ad37d25efaef4549da42926771e83bbdbf0fcafd5105f9e37ed60b"
+   }
   },
   {
    "municipio": "Bom Jesus do Norte",
@@ -790712,14 +790901,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "c7637cdc8d",
    "url_final": "https://saude.es.gov.br/visa/quem-somos?contato=nucleo-de-vigilancia-em-saude-superintendencia-de-cachoeiro-de-itapemirim-regiao-sul",
    "alvo": "3201100",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "5068b3619f89bb7b9bae594d049d6395b2001f66fef1c0a7b772a9b27c1f12a0"
+   }
   },
   {
    "municipio": "Águia Branca",
@@ -790735,14 +790942,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: ente_nao_confirmado",
    "origem_do_coletor": "busca_web",
    "id": "43dc236f5b",
    "url_final": "https://iema.es.gov.br/media/Downloads/RIMAS/RIMAS_2012/2017.04.06%20-%20RIMA_CPORT_LOGISTICA_OFFSHORE_56222432.pdf",
    "alvo": "3200136",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "ente_nao_confirmado",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "ente_nao_confirmado",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "308d0ebca7c1d44b532cf4a23cb599c3367c27d4fd30ec9a0a4bbec737b255c5"
+   }
   },
   {
    "municipio": "Águia Branca",
@@ -790758,14 +790983,32 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "status": "pista — recusada pelo juiz: documento_estadual",
    "origem_do_coletor": "busca_web",
    "id": "43c726d55f",
    "url_final": "https://saude.es.gov.br/visa/quem-somos",
    "alvo": "3200136",
    "nivel": "C",
    "tipo": "plano",
-   "entrada": "uf"
+   "entrada": "uf",
+   "juiz_tentativas": [
+    {
+     "em": "2026-11-29",
+     "classe": "criterio",
+     "motivo": "documento_estadual",
+     "codebook": "1.8 (30/10/2026)"
+    }
+   ],
+   "juiz": {
+    "codebook": "1.8 (30/10/2026)",
+    "promove": false,
+    "motivo": "documento_estadual",
+    "leu_documento": true,
+    "categoria": null,
+    "data": null,
+    "julgado_em": "2026-11-29",
+    "hash_evidencia": "2a681cfef812b67a6b8bdf231a8ec668c3632bb997244e7d067052871b8b881e"
+   }
   }
  ],
  "quarentena": {
