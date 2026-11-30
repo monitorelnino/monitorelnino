@@ -135,6 +135,12 @@ def sem_titulo(pistas, titulos_arquivados=None) -> list:
     return [p for p in pistas if not titulo_de(p, titulos_arquivados)]
 
 
+def da_tranche(fila: dict, ligada: bool, titulos_arquivados=None) -> dict:
+    """Filtro da tranche aplicado a cada bloco. O loop relê a fila do disco depois do primeiro bloco; sem
+    este filtro ali, os blocos seguintes voltavam a pistas com título e faziam busca no veículo (30/11)."""
+    return {"pistas": sem_titulo(fila["pistas"], titulos_arquivados)} if ligada else fila
+
+
 BUSCA_CEGA_ATE = "2026-11-24"   # buscas no veículo gravadas até esta data usaram o dict do SearXNG (bug de 24/11): zero resultado
 
 
@@ -534,6 +540,14 @@ def autoteste():
                 and not a_seguir(dict(g, busca_veiculo_em="2026-10-25"), d, reprocessar=True,
                                  titulos_arquivados={"x": "Plano"}))
 
+    def t_tranche_se_aplica_a_cada_releitura_do_bloco():
+        com = {"id": "c", "titulo": "Plano de Taió"}
+        sem = {"id": "s", "titulo": ""}
+        rel = da_tranche({"pistas": [com, sem]}, True)
+        return ([p["id"] for p in rel["pistas"]] == ["s"]
+                and da_tranche({"pistas": [com, sem]}, False)["pistas"] == [com, sem]
+                and [p["id"] for p in da_tranche(rel, True)["pistas"]] == ["s"])
+
     def t_tranche_sem_titulo_nao_busca_no_veiculo():
         com = {"id": "c", "titulo": "Plano de Taió"}
         sem = {"id": "s", "titulo": ""}
@@ -752,6 +766,7 @@ def autoteste():
             "B2: o teto vale para a rodada inteira, somado entre blocos": t_b2_teto_vale_entre_blocos,
             "B2: o reprocessamento reabre só o que tem título e veículo, uma vez": t_b2_reprocesso_so_reabre_o_que_tem_titulo_e_veiculo_e_nao_repete,
             "B2: tranche sem título nunca vai à busca no veículo (A1, 30/11)": t_tranche_sem_titulo_nao_busca_no_veiculo,
+            "B2: o filtro da tranche vale em cada releitura do bloco (30/11)": t_tranche_se_aplica_a_cada_releitura_do_bloco,
             "B2: busca de 24/11 (bug do dict) reabre uma vez; o que já foi buscado de novo não reabre":
                 t_reabre_buscas_cegas_uma_vez,
             "B2: a busca tentada fica marcada, para a fila não a reabrir a cada rodada": t_b2_marca_a_busca_ao_tentar,
@@ -832,7 +847,7 @@ if __name__ == "__main__":
         sys.exit(0)
     titulos = titulos_do_arquivo() if a.reprocessar else None
     if a.sem_titulo:
-        fila = {"pistas": sem_titulo(fila["pistas"], titulos)}
+        fila = da_tranche(fila, True, titulos)
     elif a.reprocessar:
         print(f"Buscador 2: {reabrir_buscas_cegas(fila, hoje_editorial().isoformat(), titulos)} pista(s) reaberta(s) "
               f"(busca de até {BUSCA_CEGA_ATE} feita sem resultado)", flush=True)
@@ -853,4 +868,4 @@ if __name__ == "__main__":
           f"SearXNG={'sim' if web else 'não'} · QD={'sim' if qd else 'não'}", flush=True)
         if parar[0] or orcamento <= 0 or e["rede"] == 0 or not a.reprocessar:
             break
-        fila = ler("pistas_imprensa.json") or {"pistas": []}
+        fila = da_tranche(ler("pistas_imprensa.json") or {"pistas": []}, a.sem_titulo, titulos)
