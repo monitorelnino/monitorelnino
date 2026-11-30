@@ -26,7 +26,7 @@ USO
   python3 coletar_diarios_dosp.py --autoteste
   python3 coletar_diarios_dosp.py [--desde 2026-06-29] [--limite N]
 """
-import json, re, sys, html
+import base64, json, re, sys, urllib.parse
 from datetime import date
 
 from coletores_base import (carimbar_atos, buscar, preservar_evidencia, log_busca, registrar_lacuna,
@@ -43,19 +43,31 @@ TERMOS = ("situação de emergência", "estado de calamidade pública", "plano d
 INICIO_CICLO = "2026-06-29"
 JANELA = 260   # caracteres de cada lado da menção, no trecho levado ao classificador
 
-_CARD = re.compile(r'<div class="res-card">(.*?)</a>\s*</div>', re.S)
-_EDICAO = re.compile(r"Edi[çc][ãa]o n[ºo°]\s*([\w.-]+)", re.I)
-_DATA = re.compile(r"Data:</b>\s*(\d{2}/\d{2}/\d{4})")
-_LINK = re.compile(r'href="(https?://[^"]*exibe_do\.php\?[^"]+)"')
+# 30/11/2026 (válvula 46411824084, 137 cidades, zero edições): a busca NÃO devolve cartões em HTML. A página
+# traz os resultados como dado, `var dioe = [{iddo, flag_extra, data, ano_do, edicao_do}]`, e o navegador
+# desenha os cartões; o link da edição é `exibe_do.php?i=<base64(iddo)>&v=<termo>` (ou `link`, se vier).
+_DIOE = re.compile(r"var dioe = (\[.*?\]);", re.S)
+EXIBE = "https://www.dosp.com.br/exibe_do.php?i={i}&v={v}"
 
 
-def parse_resultados(pagina: str) -> list:
-    """[{edicao, data (dd/mm/aaaa), url}] dos cartões de resultado da busca. Função pura."""
+def parse_resultados(pagina: str, termo: str = "") -> list:
+    """[{edicao, data (dd/mm/aaaa), url}] do dado `var dioe` da página de busca. Função pura."""
     saida = []
-    for bloco in _CARD.findall(pagina or ""):
-        ed, dt, ln = _EDICAO.search(bloco), _DATA.search(bloco), _LINK.search(bloco + '</a>')
-        if ed and dt and ln:
-            saida.append({"edicao": ed.group(1), "data": dt.group(1), "url": html.unescape(ln.group(1))})
+    for bloco in _DIOE.findall(pagina or ""):
+        try:
+            itens = json.loads(bloco)
+        except ValueError:
+            continue
+        for d in itens if isinstance(itens, list) else []:
+            if not isinstance(d, dict) or not d.get("iddo") or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(d.get("data", ""))):
+                continue
+            a, m, dia = str(d["data"]).split("-")
+            ed = str(d.get("edicao_do") or "") + (" (extra)" if str(d.get("flag_extra")) == "1" else "")
+            url = d.get("link") or EXIBE.format(i=base64.b64encode(str(d["iddo"]).encode()).decode(),
+                                                v=urllib.parse.quote(termo))
+            item = {"edicao": ed, "data": f"{dia}/{m}/{a}", "url": url}
+            if item not in saida:
+                saida.append(item)
     return saida
 
 
@@ -84,7 +96,7 @@ def buscar_edicoes(slug: str, termo: str, desde: str, ate: str, get_fn=None, pos
     get_fn(opener, url)
     corpo = post_fn(opener, url, {"termo": termo, "secao": "", "subsecao": "", "datai": br(desde),
                                   "dataf": br(ate), "btnSubmitsrc": "Pesquisar"})
-    return parse_resultados(corpo.decode("utf-8", "replace"))
+    return parse_resultados(corpo.decode("utf-8", "replace"), termo)
 
 
 def ler_edicao(url: str, buscar_fn=None) -> tuple:
@@ -172,20 +184,21 @@ def iso_de(dbr: str) -> str:
     d, m, a = dbr.split("/"); return f"{a}-{m}-{d}"
 
 
-CARTAO = ('<div class="res-card"><div class="res-num"><span>1837</span><small>edição</small></div><div class="res-info">'
-          '<h3>Edição nº 1837</h3><p><b>Data:</b> 29/06/2026 &nbsp;&nbsp; <b>Ano:</b> X</p><p class="res-term">Termo '
-          'pesquisado: <mark>situação de emergência</mark></p></div><a class="res-open" href="https://www.dosp.com.br/'
-          'exibe_do.php?i=ODQwMDU2&amp;v=situação de emergência" target="_blank">Abrir edição »</a></div>')
+PAGINA = ("<script>function pageselectCallback(){ var dioe = null; }\n var dioe = [\n {\n \"iddo\": 840056,\n"
+          " \"flag_extra\": 0,\n \"data\": \"2026-06-29\",\n \"ano_do\": 10,\n \"edicao_do\": \"1837\"\n },"
+          " {\"iddo\": 840099, \"flag_extra\": 1, \"data\": \"2026-06-30\", \"ano_do\": 10, \"edicao_do\": \"1838\"}\n];"
+          "\n var optInit = 1;</script>")
 
 
 def autoteste() -> int:
-    def t1():
-        r = parse_resultados("<html>" + CARTAO + CARTAO.replace("1837", "1838A").replace("29/06", "30/06") + "</html>")
-        return (len(r) == 2 and r[0] == {"edicao": "1837", "data": "29/06/2026",
-                                         "url": "https://www.dosp.com.br/exibe_do.php?i=ODQwMDU2&v=situação de emergência"}
-                and r[1]["edicao"] == "1838A")
-    def t2():  # página sem resultado: lista vazia, nunca exceção
-        return parse_resultados("<p>Nenhum resultado</p>") == [] and parse_resultados("") == []
+    def t1():  # o dado `var dioe`, como a página real o traz (30/11/2026)
+        r = parse_resultados(PAGINA, "situação de emergência")
+        return (len(r) == 2 and r[0] == {"edicao": "1837", "data": "29/06/2026", "url":
+                "https://www.dosp.com.br/exibe_do.php?i=ODQwMDU2&v=situa%C3%A7%C3%A3o%20de%20emerg%C3%AAncia"}
+                and r[1]["edicao"] == "1838 (extra)")
+    def t2():  # página sem resultado (`var dioe = []`) ou só com o `null` da função: lista vazia, nunca exceção
+        return (parse_resultados("var dioe = null; var dioe = [];") == [] and parse_resultados("") == []
+                and parse_resultados("var dioe = [{oops];") == [])
     def t3():
         t = ("x " * 300 + "DECRETO Nº 4.120/2026 Declara situação de emergência no Município em razão da estiagem. "
              + "y " * 300 + "Aprova o Plano Municipal de Contingência de Proteção e Defesa Civil.")
@@ -216,7 +229,7 @@ def autoteste() -> int:
     def t5():  # trava estrutural: o fonte não escreve nos bancos do índice
         fonte = (RAIZ / "coletar_diarios_dosp.py").read_text(encoding="utf-8").split("def autoteste")[0]
         return not re.search(r"gravar\w*\(\s*[\"'](municipios|estados|indice|saude_uf|monitor_saude)\.json", fonte)
-    return rodar_autoteste({"cartões de resultado viram edição, data e link": t1, "busca vazia é lista vazia": t2,
+    return rodar_autoteste({"o dado var dioe da busca vira edição, data e link": t1, "busca vazia é lista vazia": t2,
                             "trecho em volta da menção classifica decreto e plano": t3,
                             "rodada falsa: decreto ao ato, plano à porta única": t4,
                             "não escreve nos bancos do índice": t5})
