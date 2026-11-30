@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2250 · Funil de saúde estadual volta a cobrir os 27 estados
+A busca aberta de saúde disparava 216 consultas em 26 s e o motor emudecia: MG a TO ficaram em erro em todas as baterias de 13/10 a 25/11. Agora usa o ritmo da busca municipal, começa pela UF há mais tempo sem execução saudável e cada comando do elo tem prazo próprio. O ensaio F62 confere a soma dos prazos.
+
 ## 2026-11-30 · #2247 · Leitor do diário dos municípios do Maranhão
 
 Novo `coletar_diarios_famem.py` lê o Diário Oficial dos Municípios do Maranhão (FAMEM) pela pesquisa pública do portal, que traz a prefeitura dona de cada publicação. A regra única de decreto passa a recusar emergência econômica, que não é ato de defesa civil, e a aceitar "Nº." com ponto.
