@@ -9,6 +9,16 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2258 · Leitor do diário das prefeituras no DIOENET
+Novo `coletar_diarios_dioenet.py` lê o diário oficial das 14 prefeituras, em sete estados, que publicam no DIOENET, pelo link do site de cada uma. A cidade é conferida na página; a busca do próprio portal acha as edições com emergência, calamidade ou contingência, e o PDF de cada uma passa pela regra única de decreto.
+
+## 2026-11-30 · #2255 · Série diária do excesso de calor desde 29/06
+O coletor de saúde guardava só o dia do Painel Nacional de Excesso de Calor e apagava o anterior. Agora grava a série diária desde o início do ciclo, lida do painel por data: totais por estado e do país, municípios fora de Normal e dias por município e classe. Só entra dia fechado e com a data pedida; até 40 dias por noite.
+## 2026-11-30 · #2252 · Internações por asma e DPOC no lugar de T59
+Por decisão da editoria, o SIH deixa de contar T59 (efeito tóxico de gases, de 0 a 3 internações por UF ao mês) e passa a contar asma, DPOC e outras doenças crônicas das vias aéreas inferiores (J40 a J47). Desnutrição (E40 a E46) também passa a ser contada. O histórico desde 2019 é relido nas próximas noites; o cartão novo entra com a série completa.
+## 2026-11-30 · #2250 · Funil de saúde estadual volta a cobrir os 27 estados
+A busca aberta de saúde disparava 216 consultas em 26 s e o motor emudecia: MG a TO ficaram em erro em todas as baterias de 13/10 a 25/11. Agora usa o ritmo da busca municipal, começa pela UF há mais tempo sem execução saudável e cada comando do elo tem prazo próprio. O ensaio F62 confere a soma dos prazos.
+
 ## 2026-11-30 · #2247 · Leitor do diário dos municípios do Maranhão
 
 Novo `coletar_diarios_famem.py` lê o Diário Oficial dos Municípios do Maranhão (FAMEM) pela pesquisa pública do portal, que traz a prefeitura dona de cada publicação. A regra única de decreto passa a recusar emergência econômica, que não é ato de defesa civil, e a aceitar "Nº." com ponto.

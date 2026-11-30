@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Diário Oficial</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <script type="text/javascript"
+            src="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.js"></script>
+    <link rel="stylesheet" type="text/css"
+          href="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.15/jquery.mask.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/date-time/moment.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrap.min.js"></script>
+    <!--<script src=""></script>-->
+
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/js/bootstrap-datepicker.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/locales/bootstrap-datepicker.pt-BR.min.js"></script>
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/bootstrap.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/style.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/custom.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/build.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/dataTables.bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
+          integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/datepicker/css/bootstrap-datepicker.min.css"
+          rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/css/bootstrapValidator.min.css" rel="stylesheet">
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/js/bootstrapValidator.min.js"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700" rel="stylesheet">
+    <link rel="shortcut icon" href="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-azul.png"
+          type="image/png">
+</head>
+<body>
+<section id="head">
+    <div class="barra-topo"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 col-md-offset-2">
+                <div class="col-md-3 logo">
+                                            <img src="https://painel.siganet.net.br/upload/0000000002/cms/images/thumbs/500x153_logo.jpg"
+                             alt="logo">
+                                    </div>
+
+                <div class="col-md-9 logo">
+                                            <p>Federação dos Municípios do Estado do Maranhão</p>
+                                    </div>
+            </div>
+        </div>
+        <div class="row">
+
+
+            <!--div class="col-md-3 vlibras">
+              <span id="brasil-vlibras">
+                <img class="img-responsive" src="img/libras.png" alt="Prefeitura de Araucária" />
+                <a href="http://www.vlibras.gov.br"><span class="link-vlibras">
+                  <img src="http://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras
+                </span></a>
+              </span>
+              <div class="header-accessibility">
+                <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
+                <a href="#altocontraste" id="altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+            </div>
+            </div-->
+
+        </div>
+    </div>
+</section>
+<section class="menu_flutuante" style="position: absolute; top: 160px;">
+    <nav>
+
+        <ul>
+            <a href="https://diariooficial.famem.org.br/acessibilidade/acessibilidade/">
+                <li class="flutuante_libras" data-href="#home">
+                    <div class="barra-vlibras">
+                        <img src="https://diariooficial.famem.org.br/assets/000000/images/libras.png" alt="">
+                        <span>VLibras</span>
+                        <span id="barra-brasil-vlibras">
+                                <span class="barra-link-vlibras">
+                                    <img src="https://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras.
+                                </span>
+                            </span>
+                    </div>
+                </li>
+            </a>
+
+            <!-- <li  class="flutuante_servicos iconflutfw-sistema">
+                 <i class="fas fa-adjust"></i>
+                 <span><a href="#altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+                     </span>
+             </li>-->
+            <a href="https://diariooficial.famem.org.br/">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </li>
+            </a>
+            <a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fa fa-book" aria-hidden="true"></i>
+                    <span>Todas as edições</span>
+                </li>
+            </a>
+
+                            <a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                        <span>Publicações</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/calendario">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-calendar" aria-hidden="true"></i>
+                        <span>Calendário</span>
+                    </li>
+                </a>
+            
+                            <a href="https://diariooficial.famem.org.br/dom/dom/adesao">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-user" aria-hidden="true"></i>
+                        <span>Adesão municipal</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/normas">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-upload" aria-hidden="true"></i>
+                        <span>Normas de envio</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fas fa-pencil-alt"></i>
+                        <span>O que e onde publicar</span>
+                    </li>
+                </a>
+                        <a target="_blank" href="https://painel.siganet.net.br">
+                <li class="flutuante_servicos iconflutfw-sistema" data-href="#home">
+                    <i class="fa fa-lock" aria-hidden="true"></i>
+                    <span>Sistema</span>
+                </li>
+            </a>
+        </ul>
+    </nav>
+</section>
+<section id="internas-baixar-bg">
+</section>
+<section id="interna-baixar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--<div class="col-md-4">
+                <ol class="breadcrumb">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Library</a></li>
+                    <li class="active">Data</li>
+                </ol>
+            </div>-->
+            <div class="col-md-4 col-md-offset-2 btn-baixar">
+    <div>
+        <img src="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-branco.png" alt="">
+        <h2 style="font-size: small" ><b>Vol. 20, Nº. 3988/2026</b><br>30 de novembro de 2026</h2>
+        <a target="_blank" href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3988-assinado.pdf">
+            <button type="button" class="btn btn-default btn-lg">Baixar<span class="glyphicon glyphicon-download-alt" aria-hidden="true"></span>
+            </button>
+        </a>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section id="sidebar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--menu lateral-->
+                        <div class="col-md-offset-2 col-md-9 row tabela-resultados">
+                <div class="alert alert-info">
+                    <p>
+                        <span class="glyphicon glyphicon-map-marker"></span> Prefeitura Municipal de Lago Verde                    </p>
+                    <p><span class="glyphicon glyphicon-info-sign"></span>
+                        <strong>ANO XX Nº 3968                            :</strong>
+                                                <a target="_blank"
+                           href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3968-assinado.pdf">(Download) </a>
+                    <p><span class="glyphicon glyphicon-calendar"></span> <strong>Data de publicação:</strong>
+                        <time datetime="00:00">29 de outubro de 2026</time>
+                    </p>
+                    <p><span class="glyphicon glyphicon-barcode"></span> <strong>Código Identificador:</strong>
+                        2ff2431605340c24d7e00e73d7b205ff                    </p>
+                </div>
+                                <h4>DECRETO Nº 127 DE 28 DE OUTUBRO DE 2026</h4>
+                <p><p>&ldquo;Declara Situa&ccedil;&atilde;o de Emerg&ecirc;ncia nas &aacute;reas do Munic&iacute;pio de Lago Verde afetadas por Estiagem &ndash; COBRADE 1.4.1.1.0, conforme a Portaria n&ordm; 260, de 02 de fevereiro de 2022&rdquo;</p><p>&nbsp;</p><p>O Prefeito Municipal de LAGO VERDE &ndash; MA, o Senhor Alex Cruz Almeida, no uso de suas atribui&ccedil;&otilde;es legais e constitucionais e atendendo ao que consta na Lei Org&acirc;nica Municipal;</p><p>&nbsp;</p><p><strong>CONSIDERANDO</strong> que, em raz&atilde;o do prolongado per&iacute;odo de estiagem que atinge o Munic&iacute;pio de Lago Verde/MA, verificou-se significativa redu&ccedil;&atilde;o da disponibilidade h&iacute;drica, com diminui&ccedil;&atilde;o dos n&iacute;veis dos mananciais, a&ccedil;udes, po&ccedil;os artesianos e po&ccedil;os tipo cacimb&atilde;o, al&eacute;m do ressecamento do solo e comprometimento das fontes utilizadas para o abastecimento humano e animal, afetando diretamente fam&iacute;lias residentes tanto na sede quanto na zona rural do Munic&iacute;pio, com agravamento progressivo do cen&aacute;rio e sem perspectiva imediata de retorno &agrave; normalidade;</p><p><strong>CONSIDERANDO </strong>que os efeitos da estiagem v&ecirc;m provocando impactos diretos sobre a popula&ccedil;&atilde;o, especialmente nas comunidades mais vulner&aacute;veis, comprometendo o abastecimento de &aacute;gua para consumo humano, dessedenta&ccedil;&atilde;o animal e demais necessidades essenciais, al&eacute;m de ocasionar preju&iacute;zos &agrave;s atividades de agricultura e pecu&aacute;ria, com redu&ccedil;&atilde;o ou perda da produ&ccedil;&atilde;o e aumento da vulnerabilidade das fam&iacute;lias atingidas;</p><p><strong>CONSIDERANDO </strong>que o Munic&iacute;pio de Lago Verde/MA possui baixa capacidade de arrecada&ccedil;&atilde;o pr&oacute;pria e enfrenta limita&ccedil;&otilde;es or&ccedil;ament&aacute;rias e financeiras que dificultam a ado&ccedil;&atilde;o, com recursos exclusivamente municipais, das medidas necess&aacute;rias ao enfrentamento do desastre, especialmente quanto &agrave;s manuten&ccedil;&otilde;es preventivas e corretivas do sistema de abastecimento de &aacute;gua, incluindo bombas, motores, po&ccedil;os e demais equipamentos essenciais, situa&ccedil;&atilde;o agravada pela diminui&ccedil;&atilde;o das receitas municipais e pelo aumento das demandas decorrentes da estiagem;</p><p><strong>CONSIDERANDO</strong> que a continuidade e o agravamento da estiagem demandam a ado&ccedil;&atilde;o de medidas emergenciais destinadas a assegurar o abastecimento de &aacute;gua e a assist&ecirc;ncia &agrave;s fam&iacute;lias atingidas, bem como a recupera&ccedil;&atilde;o e manuten&ccedil;&atilde;o dos sistemas e equipamentos essenciais, diante da insufici&ecirc;ncia da capacidade municipal para restabelecer, por meios pr&oacute;prios, a normalidade;</p><p><strong>CONSIDERANDO</strong> que a Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil de Lago Verde/MA, ap&oacute;s avalia&ccedil;&atilde;o dos danos e das condi&ccedil;&otilde;es verificadas nas &aacute;reas afetadas, emitiu parecer t&eacute;cnico confirmando a ocorr&ecirc;ncia do desastre e manifestando-se favoravelmente &agrave; decreta&ccedil;&atilde;o da Situa&ccedil;&atilde;o de Emerg&ecirc;ncia no Munic&iacute;pio;</p><p><strong>CONSIDERANO </strong>que a situa&ccedil;&atilde;o de estiagem prolongada atinge de forma significativa diversas comunidades urbanas e rurais do Munic&iacute;pio de Lago Verde/MA, especialmente na Sede e nos povoados da Zona Rural, onde se verifica redu&ccedil;&atilde;o da disponibilidade h&iacute;drica, comprometimento das fontes de abastecimento de &aacute;gua e impactos diretos &agrave;s fam&iacute;lias residentes nessas localidades, caracterizando situa&ccedil;&atilde;o de anormalidade que demanda a ado&ccedil;&atilde;o de medidas emergenciais pelo Poder P&uacute;blico Municipal.</p><p>&nbsp;</p><p><strong>DECRETA:</strong></p><p>&nbsp;</p><p><strong>Art. 1&ordm;.</strong> Fica declarada situa&ccedil;&atilde;o de emerg&ecirc;ncia nas &aacute;reas do munic&iacute;pio contidas no Formul&aacute;rio de Informa&ccedil;&otilde;es do Desastre &ndash; FIDE e demais documentos anexos a este Decreto, em virtude do desastre classificado e codificado como ESTIAGEM &ndash; COBRADE 1.4.1.1.0, conforme Portaria n&ordm; 260 de 02 de fevereiro de 2022.</p><p>&nbsp;</p><p><strong>Art. 2&ordm;.</strong> Autoriza-se a mobiliza&ccedil;&atilde;o de todos os &oacute;rg&atilde;os municipais para atuarem sob a coordena&ccedil;&atilde;o da COORDENADORIA MUNICIPAL DE PROTEC&Atilde;O E DEFESA CIVIL, nas a&ccedil;&otilde;es de resposta ao desastre e reabilita&ccedil;&atilde;o do cen&aacute;rio e reconstru&ccedil;&atilde;o.</p><p>&nbsp;</p><p><strong>Art. 3&ordm;.</strong> Autoriza-se a convoca&ccedil;&atilde;o de volunt&aacute;rios para refor&ccedil;ar as a&ccedil;&otilde;es de resposta ao desastre e realiza&ccedil;&atilde;o de campanhas de arrecada&ccedil;&atilde;o de recursos junto &agrave; comunidade, com o objetivo de facilitar as a&ccedil;&otilde;es de assist&ecirc;ncia &agrave; popula&ccedil;&atilde;o afetada pelo desastre, sob a coordena&ccedil;&atilde;o da COORDENADORIA MUNICIPAL DE PROTEC&Atilde;O E DEFESA CIVIL.</p><p>&nbsp;</p><p><strong>Art. 4&ordm;.</strong> De acordo com o estabelecido nos incisos XI e XXV do artigo 5&ordm; da Constitui&ccedil;&atilde;o Federal, autorizam-se as autoridades administrativas e os agentes de defesa civil, diretamente respons&aacute;veis pelas a&ccedil;&otilde;es de resposta aos desastres, em caso de risco iminente, a:</p><p>&nbsp;</p><p>I &ndash; Penetrar nas casas, para prestar socorro ou para determinar a pronta evacua&ccedil;&atilde;o;</p><p>II &ndash; Usar de propriedade particular, no caso de iminente perigo p&uacute;blico, assegurada ao propriet&aacute;rio indeniza&ccedil;&atilde;o ulterior, se houver dano.</p><p>&nbsp;</p><p><strong>Par&aacute;grafo &uacute;nico.</strong> Ser&aacute; responsabilizado o agente da defesa civil ou autoridade administrativa que se omitir de suas obriga&ccedil;&otilde;es, relacionadas com a seguran&ccedil;a global da popula&ccedil;&atilde;o.</p><p>&nbsp;</p><p><strong>Art. 5&ordm;.</strong> De acordo com o estabelecido no Art. 5&ordm; do Decreto-Lei n&ordm; 3.365, de 21 de junho de 1941, autoriza-se o in&iacute;cio de processos de desapropria&ccedil;&atilde;o, por utilidade p&uacute;blica, de propriedades particulares comprovadamente localizadas em &aacute;reas de risco intensificado de desastre.</p><p>&nbsp;</p><p><strong>&sect; 1&ordm;.</strong> No processo de desapropria&ccedil;&atilde;o, dever&atilde;o ser consideradas a deprecia&ccedil;&atilde;o e a desvaloriza&ccedil;&atilde;o que ocorrem em propriedades localizadas em &aacute;reas inseguras.</p><p>&nbsp;</p><p><strong>&sect; 2&ordm;.</strong> Sempre que poss&iacute;vel essas propriedades ser&atilde;o trocadas por outras situadas em &aacute;reas seguras, e o processo de desmontagem e de reconstru&ccedil;&atilde;o das edifica&ccedil;&otilde;es, em locais seguros, ser&aacute; apoiado pela comunidade.</p><p>&nbsp;</p><p><strong>Art. 6&ordm;.</strong> Com base na Lei n&ordm; 14.133/2021, sem preju&iacute;zo das restri&ccedil;&otilde;es da Lei de Responsabilidade Fiscal (LC 101/2000), ficam dispensados de licita&ccedil;&atilde;o os contratos de aquisi&ccedil;&atilde;o de bens necess&aacute;rios &agrave;s atividades de resposta ao desastre, de presta&ccedil;&atilde;o de servi&ccedil;os e de obras relacionadas com a reabilita&ccedil;&atilde;o dos cen&aacute;rios dos desastres, desde que possam ser conclu&iacute;das no prazo m&aacute;ximo de cento e oitenta dias consecutivos e ininterruptos, contados a partir da caracteriza&ccedil;&atilde;o do desastre, vedados a prorroga&ccedil;&atilde;o dos contratos.</p><p>&nbsp;</p><p><strong>Art. 7&deg;</strong><strong>.</strong> Este Decreto entra em vigor na data de sua publica&ccedil;&atilde;o.</p><p>&nbsp;</p><p><strong>PUBLIQUE-SE. COMUNIQUE-SE. CUMPRA-SE.</strong></p><p>&nbsp;</p><p>Lago Verde &ndash; MA, 28 de Outubro de 2026.</p><p>&nbsp;</p><p><strong>ALEX CRUZ ALMEIDA</strong></p><p><em>Prefeito Municipal</em></p></p>
+
+            </div>
+        </div>
+    </div>
+</section>
+<section id="rodape">
+    <div class="container-fluid barra-rodape">
+        <div class="container copyright">
+            <div class="row">
+                <div class="col-md-12">
+                    	<!--<span class="icon">
+							<img src="" alt="">
+						</span>-->
+                    <span class="glyphicon glyphicon-lock" aria-hidden="true"></span>
+                                            <span>Certificado Digitalmente e com Carimbo de Tempo</span>
+                                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid" style="background: #f2f2f2">
+                <div class="container menu-rodape">
+            <div class="row">
+                <!--<div class="col-md-4">
+                    <ul>
+                        <span>Busca por categoria</span>
+                        <li><a href="#">Portaria de Nomeação de Servidor</a></li>
+                        <li><a href="#">Concurso Público</a></li>
+                        <li><a href="#">Circular</a></li>
+                        <li><a href="#">Relatórios de Gestão Fiscal</a></li>
+                        <li><a href="#">Errata</a></li>
+                    </ul>
+                </div>-->
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Diário Oficial</span>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/adesao">Adesão Municipal</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/calendario">Calendário de Publicações</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">Edições</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/normas">Normas de Publicação</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">O que e onde publicar?</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/perguntasfrequentes">Perguntas Frequentes</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">Publicações</a></li>
+
+
+                    </ul>
+                </div>
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Links Úteis</span>
+                        <!--<li><a target="_blank" href="#">Atualize seu navegador</a></li>-->
+                        <li><a target="_blank" href="https://www.certisign.com.br/">ICP-BRASIL - Website</a></li>
+                        <li><a target="_blank" href="https://acrobat.adobe.com/br/pt/acrobat/pdf-reader.html">Leitor de PDF</a></li>
+                        <li><a target="_blank" href="http://www.ma.gov.br">Governo do Maranhão</a></li>
+
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <ul>
+                        <span>Endereço</span>
+                        <p>Avenida dos Holandeses, Nº 6, Quadra 08, Calhau<br> SÃO LUÍS - MA<br> CEP: 65071380<br>Fone: 9821095400</p>
+                    </ul>
+
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="logo-rodape">
+                    <a target="_blank" href="http://www.siganet.net.br">
+                        <img src='https://www.siganet.net.br/assets/images/logo.png' alt="Logo" class="img-responsive">
+                    </a>
+                </div>
+            </div>
+        </div>
+            </div>
+
+</section>
+<script>(function(d){var s = d.createElement("script");s.setAttribute("data-account", "FQxOaHJ4IP");s.setAttribute("src", "https://cdn.userway.org/widget.js");(d.body || d.head).appendChild(s);})(document)</script><noscript>Please ensure Javascript is enabled for purposes of <a href="https://userway.org">website accessibility</a></noscript>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Diário Oficial</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <script type="text/javascript"
+            src="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.js"></script>
+    <link rel="stylesheet" type="text/css"
+          href="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.15/jquery.mask.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/date-time/moment.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrap.min.js"></script>
+    <!--<script src=""></script>-->
+
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/js/bootstrap-datepicker.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/locales/bootstrap-datepicker.pt-BR.min.js"></script>
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/bootstrap.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/style.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/custom.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/build.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/dataTables.bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
+          integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/datepicker/css/bootstrap-datepicker.min.css"
+          rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/css/bootstrapValidator.min.css" rel="stylesheet">
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/js/bootstrapValidator.min.js"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700" rel="stylesheet">
+    <link rel="shortcut icon" href="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-azul.png"
+          type="image/png">
+</head>
+<body>
+<section id="head">
+    <div class="barra-topo"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 col-md-offset-2">
+                <div class="col-md-3 logo">
+                                            <img src="https://painel.siganet.net.br/upload/0000000002/cms/images/thumbs/500x153_logo.jpg"
+                             alt="logo">
+                                    </div>
+
+                <div class="col-md-9 logo">
+                                            <p>Federação dos Municípios do Estado do Maranhão</p>
+                                    </div>
+            </div>
+        </div>
+        <div class="row">
+
+
+            <!--div class="col-md-3 vlibras">
+              <span id="brasil-vlibras">
+                <img class="img-responsive" src="img/libras.png" alt="Prefeitura de Araucária" />
+                <a href="http://www.vlibras.gov.br"><span class="link-vlibras">
+                  <img src="http://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras
+                </span></a>
+              </span>
+              <div class="header-accessibility">
+                <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
+                <a href="#altocontraste" id="altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+            </div>
+            </div-->
+
+        </div>
+    </div>
+</section>
+<section class="menu_flutuante" style="position: absolute; top: 160px;">
+    <nav>
+
+        <ul>
+            <a href="https://diariooficial.famem.org.br/acessibilidade/acessibilidade/">
+                <li class="flutuante_libras" data-href="#home">
+                    <div class="barra-vlibras">
+                        <img src="https://diariooficial.famem.org.br/assets/000000/images/libras.png" alt="">
+                        <span>VLibras</span>
+                        <span id="barra-brasil-vlibras">
+                                <span class="barra-link-vlibras">
+                                    <img src="https://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras.
+                                </span>
+                            </span>
+                    </div>
+                </li>
+            </a>
+
+            <!-- <li  class="flutuante_servicos iconflutfw-sistema">
+                 <i class="fas fa-adjust"></i>
+                 <span><a href="#altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+                     </span>
+             </li>-->
+            <a href="https://diariooficial.famem.org.br/">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </li>
+            </a>
+            <a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fa fa-book" aria-hidden="true"></i>
+                    <span>Todas as edições</span>
+                </li>
+            </a>
+
+                            <a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                        <span>Publicações</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/calendario">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-calendar" aria-hidden="true"></i>
+                        <span>Calendário</span>
+                    </li>
+                </a>
+            
+                            <a href="https://diariooficial.famem.org.br/dom/dom/adesao">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-user" aria-hidden="true"></i>
+                        <span>Adesão municipal</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/normas">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-upload" aria-hidden="true"></i>
+                        <span>Normas de envio</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fas fa-pencil-alt"></i>
+                        <span>O que e onde publicar</span>
+                    </li>
+                </a>
+                        <a target="_blank" href="https://painel.siganet.net.br">
+                <li class="flutuante_servicos iconflutfw-sistema" data-href="#home">
+                    <i class="fa fa-lock" aria-hidden="true"></i>
+                    <span>Sistema</span>
+                </li>
+            </a>
+        </ul>
+    </nav>
+</section>
+<section id="internas-baixar-bg">
+</section>
+<section id="interna-baixar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--<div class="col-md-4">
+                <ol class="breadcrumb">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Library</a></li>
+                    <li class="active">Data</li>
+                </ol>
+            </div>-->
+            <div class="col-md-4 col-md-offset-2 btn-baixar">
+    <div>
+        <img src="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-branco.png" alt="">
+        <h2 style="font-size: small" ><b>Vol. 20, Nº. 3988/2026</b><br>30 de novembro de 2026</h2>
+        <a target="_blank" href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3988-assinado.pdf">
+            <button type="button" class="btn btn-default btn-lg">Baixar<span class="glyphicon glyphicon-download-alt" aria-hidden="true"></span>
+            </button>
+        </a>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section id="sidebar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--menu lateral-->
+                        <div class="col-md-offset-2 col-md-9 row tabela-resultados">
+                <div class="alert alert-info">
+                    <p>
+                        <span class="glyphicon glyphicon-map-marker"></span> Prefeitura Municipal de Balsas                    </p>
+                    <p><span class="glyphicon glyphicon-info-sign"></span>
+                        <strong>ANO XX Nº 3981                            :</strong>
+                                                <a target="_blank"
+                           href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3981-assinado.pdf">(Download) </a>
+                    <p><span class="glyphicon glyphicon-calendar"></span> <strong>Data de publicação:</strong>
+                        <time datetime="00:00">18 de novembro de 2026</time>
+                    </p>
+                    <p><span class="glyphicon glyphicon-barcode"></span> <strong>Código Identificador:</strong>
+                        95fa8e8a7cef93210e8d72e8a6c0efaf                    </p>
+                </div>
+                                <h4>DECRETO MUNICIPAL Nº 033, DE 17 DE NOVEMBRO DE 2026</h4>
+                <p><p>DECLARA SITUA&Ccedil;&Atilde;O DE EMERG&Ecirc;NCIA NAS &Aacute;REAS DO MUNIC&Iacute;PIO DE BALSAS, ESTADO DO MARANH&Atilde;O, AFETADAS POR ESTIAGEM (COBRADE 1.4.1.1.0), DESASTRE DE N&Iacute;VEL II AGRAVADO PELO FEN&Ocirc;MENO EL NI&Ntilde;O 2026-2027, E D&Aacute; OUTRAS PROVID&Ecirc;NCIAS.</p><p>O PREFEITO MUNICIPAL DE BALSAS, ESTADO DO MARANH&Atilde;O, no uso das atribui&ccedil;&otilde;es que lhe conferem o art. 73 e o art. 74, incisos II e VII, da Lei Org&acirc;nica do Munic&iacute;pio de Balsas, e tendo em vista o disposto no art. 8&ordm;, inciso VI, da Lei Federal n&ordm; 12.608, de 10 de abril de 2012, no Decreto Federal n&ordm; 10.593, de 24 de dezembro de 2020, e na Portaria MDR n&ordm; 260, de 2 de fevereiro de 2022, com as altera&ccedil;&otilde;es da Portaria MDR n&ordm; 3.646, de 20 de dezembro de 2022, do Minist&eacute;rio do Desenvolvimento Regional, atual Minist&eacute;rio da Integra&ccedil;&atilde;o e do Desenvolvimento Regional,</p><p>CONSIDERANDO que o Munic&iacute;pio de Balsas atravessa desastre de evolu&ccedil;&atilde;o gradual, caracterizado por estiagem prolongada iniciada em agosto de 2026 e ainda em curso, conforme registrado no Parecer T&eacute;cnico n&ordm; 01/2026 da Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil, de 13 de novembro de 2026;</p><p>CONSIDERANDO que as primeiras chuvas do per&iacute;odo, j&aacute; registradas na regi&atilde;o, ocorreram de forma irregular e em volume insuficiente para recompor os mananciais e restabelecer a normalidade, de modo que persistem o rebaixamento ou a seca completa de rios, riachos, c&oacute;rregos, barragens, a&ccedil;udes e po&ccedil;os, o comprometimento do abastecimento de &aacute;gua para consumo humano, higiene, dessedenta&ccedil;&atilde;o animal e atividades produtivas e a depend&ecirc;ncia de diversas comunidades rurais do fornecimento por carro-pipa;</p><p>CONSIDERANDO que o quadro &eacute; agravado pelo fen&ocirc;meno El Ni&ntilde;o no Oceano Pac&iacute;fico Equatorial, cujo estabelecimento foi declarado em 11 de junho de 2026 pela Administra&ccedil;&atilde;o Nacional Oce&acirc;nica e Atmosf&eacute;rica dos Estados Unidos (NOAA), comunicado na mesma data pelo Instituto Nacional de Meteorologia (INMET) e confirmado no Boletim Mensal n&ordm; 01, de junho de 2026, do Painel El Ni&ntilde;o 2026-2027, mantido pelo INMET, pelo Instituto Nacional de Pesquisas Espaciais (INPE), pela Ag&ecirc;ncia Nacional de &Aacute;guas e Saneamento B&aacute;sico (ANA), pelo Centro Nacional de Monitoramento e Alertas de Desastres Naturais (CEMADEN), pelo Servi&ccedil;o Geol&oacute;gico do Brasil (SGB), pela Secretaria Nacional de Prote&ccedil;&atilde;o e Defesa Civil (SEDEC) e pelo Centro Gestor e Operacional do Sistema de Prote&ccedil;&atilde;o da Amaz&ocirc;nia (CENSIPAM);</p><p>CONSIDERANDO que, segundo o Boletim Mensal n&ordm; 05 do Painel El Ni&ntilde;o 2026-2027, de outubro de 2026, o fen&ocirc;meno passou da categoria forte para a categoria muito forte entre agosto e setembro de 2026, deve permanecer ativo ao menos at&eacute; o primeiro trimestre de 2027 e, para o trimestre novembro de 2026 a janeiro de 2027, aponta chuvas abaixo da faixa normal em grande parte da Regi&atilde;o Norte e em &aacute;reas da Regi&atilde;o Nordeste, previs&atilde;o de chuvas abaixo da m&eacute;dia no Estado do Maranh&atilde;o, temperaturas acima do normal em quase todo o Pa&iacute;s, intensifica&ccedil;&atilde;o dos eventos de fogo no Maranh&atilde;o em outubro de 2026, n&iacute;veis baixos em trechos da bacia do rio Parna&iacute;ba, &agrave; qual pertence o rio Balsas, e recupera&ccedil;&atilde;o apenas gradual da umidade do solo no sul do Maranh&atilde;o ao longo de dezembro e janeiro;</p><p>CONSIDERANDO que o Governo Federal, ao anunciar em novembro de 2026 medidas de preven&ccedil;&atilde;o e resposta aos efeitos do El Ni&ntilde;o, alertou para o risco de agravamento da estiagem e de aumento dos inc&ecirc;ndios florestais no Maranh&atilde;o nos pr&oacute;ximos meses, especialmente na regi&atilde;o Sul do Estado, na qual se insere o Munic&iacute;pio de Balsas;</p><p>CONSIDERANDO que, segundo o Relat&oacute;rio Informativo Social da Secretaria Municipal de Desenvolvimento Social, Trabalho e Emprego, de 13 de novembro de 2026, aproximadamente 1.550 (mil quinhentas e cinquenta) fam&iacute;lias, correspondentes a cerca de 6.200 (seis mil e duzentas) pessoas, foram atingidas direta ou indiretamente pela estiagem, com perda de planta&ccedil;&otilde;es, ressecamento de pastagens, queda da produ&ccedil;&atilde;o leiteira e redu&ccedil;&atilde;o da renda das fam&iacute;lias que dependem da agropecu&aacute;ria e da agricultura familiar;</p><p>CONSIDERANDO que, segundo o Relat&oacute;rio T&eacute;cnico da Secretaria Municipal de Meio Ambiente e Recursos H&iacute;dricos, de 13 de novembro de 2026, houve aumento dos focos de queimadas e inc&ecirc;ndios em &aacute;reas de Cerrado, mata e campo, com perda de cobertura vegetal, redu&ccedil;&atilde;o da capacidade de recarga das nascentes, impacto sobre a biodiversidade e a fauna, mortandade de animais por falta de &aacute;gua, risco de o fogo alcan&ccedil;ar propriedades vizinhas e piora da qualidade do ar, com eleva&ccedil;&atilde;o do risco de doen&ccedil;as respirat&oacute;rias, de veicula&ccedil;&atilde;o h&iacute;drica e transmitidas por vetores;</p><p>CONSIDERANDO que os preju&iacute;zos estimados at&eacute; o momento somam R$ 2.709.000,00 (dois milh&otilde;es, setecentos e nove mil reais), assim discriminados no Parecer T&eacute;cnico n&ordm; 01/2026 e no Relat&oacute;rio T&eacute;cnico da Secretaria Municipal de Meio Ambiente e Recursos H&iacute;dricos: R$ 413.000,00 (quatrocentos e treze mil reais) com perda de produ&ccedil;&atilde;o agr&iacute;cola familiar; R$ 1.540.000,00 (um milh&atilde;o, quinhentos e quarenta mil reais) em preju&iacute;zos ambientais; R$ 252.000,00 (duzentos e cinquenta e dois mil reais) na cria&ccedil;&atilde;o de animais; e R$ 504.000,00 (quinhentos e quatro mil reais) com a falta de &aacute;gua pot&aacute;vel;</p><p>CONSIDERANDO que, segundo o Relat&oacute;rio T&eacute;cnico em Educa&ccedil;&atilde;o da Secretaria Municipal de Educa&ccedil;&atilde;o, de 11 de novembro de 2026, a estiagem exigiu o refor&ccedil;o do abastecimento de &aacute;gua de unidades escolares da zona rural, a aquisi&ccedil;&atilde;o de &aacute;gua mineral e insumos, a reposi&ccedil;&atilde;o de g&ecirc;neros aliment&iacute;cios e a reorganiza&ccedil;&atilde;o das atividades ao ar livre, com despesas adicionais estimadas em valor superior a R$ 168.000,00 (cento e sessenta e oito mil reais);</p><p>CONSIDERANDO que o Munic&iacute;pio, com recursos pr&oacute;prios, j&aacute; empregou servidores, 6 (seis) ve&iacute;culos e 300 (trezentas) cestas b&aacute;sicas nas a&ccedil;&otilde;es de levantamento, cadastro e assist&ecirc;ncia &agrave;s fam&iacute;lias atingidas, com gastos que somam aproximadamente R$ 110.000,00 (cento e dez mil reais), e que tais recursos s&atilde;o insuficientes para restabelecer a normalidade;</p><p>CONSIDERANDO que, nos termos do art. 5&ordm;, inciso II, da Portaria MDR n&ordm; 260/2022, o desastre se enquadra no N&iacute;vel II, de m&eacute;dia intensidade, por depender o restabelecimento da normalidade da complementa&ccedil;&atilde;o dos recursos locais com recursos estaduais e federais, o que caracteriza Situa&ccedil;&atilde;o de Emerg&ecirc;ncia;</p><p>CONSIDERANDO que o Parecer T&eacute;cnico n&ordm; 01/2026 da Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil concluiu pela caracteriza&ccedil;&atilde;o da situa&ccedil;&atilde;o de anormalidade e manifestou-se favoravelmente &agrave; declara&ccedil;&atilde;o de Situa&ccedil;&atilde;o de Emerg&ecirc;ncia e &agrave; solicita&ccedil;&atilde;o de reconhecimento federal por meio do Sistema Integrado de Informa&ccedil;&otilde;es sobre Desastres (S2iD),</p><p>DECRETA:</p><p>Art. 1&ordm; Fica declarada Situa&ccedil;&atilde;o de Emerg&ecirc;ncia nas &aacute;reas do Munic&iacute;pio de Balsas, Estado do Maranh&atilde;o, comprovadamente afetadas e indicadas no Formul&aacute;rio de Informa&ccedil;&otilde;es do Desastre (FIDE) e nos documentos que fundamentam este Decreto, em virtude do desastre classificado e codificado como Estiagem, COBRADE 1.4.1.1.0, de N&iacute;vel II, agravado pela atua&ccedil;&atilde;o do fen&ocirc;meno El Ni&ntilde;o 2026-2027, conforme a Portaria MDR n&ordm; 260, de 2 de fevereiro de 2022, com as altera&ccedil;&otilde;es da Portaria MDR n&ordm; 3.646, de 20 de dezembro de 2022.</p><p>&sect; 1&ordm; A Situa&ccedil;&atilde;o de Emerg&ecirc;ncia abrange a zona rural do Munic&iacute;pio, compreendendo os povoados, as comunidades ribeirinhas do rio Balsas, as &aacute;reas de produ&ccedil;&atilde;o de gr&atilde;os e de agricultura familiar e as estradas vicinais de acesso &agrave;s propriedades rurais, especialmente os Povoados S&atilde;o Cardoso, Cocos, Jenipapo, Angelim, Novo Horizonte, S&atilde;o Jos&eacute;, Correios, Batavo, Passagem da Ponte e Porto do Isidoro.</p><p>&sect; 2&ordm; Para todos os efeitos legais, considera-se agosto de 2026 como o in&iacute;cio da ocorr&ecirc;ncia do desastre, nos termos do Parecer T&eacute;cnico n&ordm; 01/2026 da Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil.</p><p>&sect; 3&ordm; O in&iacute;cio das chuvas na regi&atilde;o n&atilde;o afasta a Situa&ccedil;&atilde;o de Emerg&ecirc;ncia enquanto persistirem os efeitos do desastre, atestados pela Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil com base nos dados oficiais de monitoramento.</p><p>Art. 2&ordm; Integram este Decreto, como fundamenta&ccedil;&atilde;o t&eacute;cnica, os seguintes documentos:</p><p>I &ndash; Parecer T&eacute;cnico n&ordm; 01/2026 da Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil, de 13 de novembro de 2026;</p><p>II &ndash; Relat&oacute;rio Informativo Social da Secretaria Municipal de Desenvolvimento Social, Trabalho e Emprego, de 13 de novembro de 2026, com relat&oacute;rio fotogr&aacute;fico;</p><p>III &ndash; Relat&oacute;rio T&eacute;cnico da Secretaria Municipal de Meio Ambiente e Recursos H&iacute;dricos, de 13 de novembro de 2026, com registro fotogr&aacute;fico;</p><p>IV &ndash; Relat&oacute;rio T&eacute;cnico em Educa&ccedil;&atilde;o da Secretaria Municipal de Educa&ccedil;&atilde;o, de 11 de novembro de 2026.</p><p>Art. 3&ordm; Fica autorizada a mobiliza&ccedil;&atilde;o de todos os &oacute;rg&atilde;os e entidades da Administra&ccedil;&atilde;o P&uacute;blica Municipal para atuarem sob a coordena&ccedil;&atilde;o da Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil nas a&ccedil;&otilde;es de resposta ao desastre e de reabilita&ccedil;&atilde;o das &aacute;reas afetadas, em especial:</p><p>I &ndash; abastecimento emergencial de &aacute;gua pot&aacute;vel &agrave; popula&ccedil;&atilde;o atingida, inclusive por carro-pipa;</p><p>II &ndash; assist&ecirc;ncia humanit&aacute;ria &agrave;s fam&iacute;lias atingidas, com fornecimento de alimentos, &aacute;gua e itens de primeira necessidade;</p><p>III &ndash; apoio aos agricultores familiares e aos criadores afetados, inclusive quanto &agrave; dessedenta&ccedil;&atilde;o animal;</p><p>IV &ndash; preven&ccedil;&atilde;o e combate a queimadas e inc&ecirc;ndios em vegeta&ccedil;&atilde;o, em articula&ccedil;&atilde;o com os &oacute;rg&atilde;os estaduais competentes;</p><p>V &ndash; vigil&acirc;ncia e aten&ccedil;&atilde;o &agrave; sa&uacute;de da popula&ccedil;&atilde;o exposta &agrave; &aacute;gua de qualidade inadequada, &agrave; fuma&ccedil;a e ao calor excessivo;</p><p>VI &ndash; manuten&ccedil;&atilde;o do abastecimento de &aacute;gua e da alimenta&ccedil;&atilde;o escolar nas unidades da rede municipal de ensino.</p><p>Art. 4&ordm; A assist&ecirc;ncia humanit&aacute;ria de que trata o inciso II do art. 3&ordm; ser&aacute; prestada &agrave;s fam&iacute;lias atingidas cadastradas pela Secretaria Municipal de Desenvolvimento Social, Trabalho e Emprego, segundo crit&eacute;rios objetivos de vulnerabilidade definidos em conjunto com a Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil, com registro nominal dos benefici&aacute;rios, das localidades e dos itens entregues.</p><p>Art. 5&ordm; Fica autorizada a convoca&ccedil;&atilde;o de volunt&aacute;rios para refor&ccedil;ar as a&ccedil;&otilde;es de resposta ao desastre e a realiza&ccedil;&atilde;o de campanhas de arrecada&ccedil;&atilde;o de recursos junto &agrave; comunidade, sob a coordena&ccedil;&atilde;o da Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil, em articula&ccedil;&atilde;o com a Secretaria Municipal de Desenvolvimento Social, Trabalho e Emprego, com registro e presta&ccedil;&atilde;o de contas dos bens e valores arrecadados.</p><p>Art. 6&ordm; Com fundamento no art. 5&ordm;, inciso XXV, da Constitui&ccedil;&atilde;o Federal, no caso de iminente perigo p&uacute;blico, as autoridades administrativas e os agentes de prote&ccedil;&atilde;o e defesa civil diretamente respons&aacute;veis pelas a&ccedil;&otilde;es de resposta poder&atilde;o requisitar o uso tempor&aacute;rio de bens particulares indispens&aacute;veis ao atendimento da popula&ccedil;&atilde;o atingida, tais como ve&iacute;culos-pipa, po&ccedil;os, reservat&oacute;rios, m&aacute;quinas e equipamentos, assegurada ao propriet&aacute;rio indeniza&ccedil;&atilde;o ulterior, se houver dano.</p><p>Par&aacute;grafo &uacute;nico. A requisi&ccedil;&atilde;o ser&aacute; formalizada em termo pr&oacute;prio, com a identifica&ccedil;&atilde;o do bem, do propriet&aacute;rio, da finalidade, do per&iacute;odo de uso e do estado de conserva&ccedil;&atilde;o do bem no momento da requisi&ccedil;&atilde;o e da devolu&ccedil;&atilde;o.</p><p>Art. 7&ordm; A Situa&ccedil;&atilde;o de Emerg&ecirc;ncia declarada neste Decreto poder&aacute; fundamentar a contrata&ccedil;&atilde;o direta, com dispensa de licita&ccedil;&atilde;o, nos termos do art. 75, inciso VIII, da Lei Federal n&ordm; 14.133, de 1&ordm; de abril de 2021, exclusivamente para a aquisi&ccedil;&atilde;o dos bens necess&aacute;rios ao atendimento da situa&ccedil;&atilde;o emergencial e para as parcelas de obras e servi&ccedil;os que possam ser conclu&iacute;das no prazo m&aacute;ximo de 1 (um) ano, contado da data de ocorr&ecirc;ncia da emerg&ecirc;ncia, vedadas a prorroga&ccedil;&atilde;o dos respectivos contratos e a recontrata&ccedil;&atilde;o de empresa j&aacute; contratada com base no mesmo dispositivo, observados os limites fixados pelo Supremo Tribunal Federal no julgamento da ADI 6.890.</p><p>&sect; 1&ordm; Cada contrata&ccedil;&atilde;o direta ser&aacute; instru&iacute;da na forma do art. 72 da Lei Federal n&ordm; 14.133/2021, com a demonstra&ccedil;&atilde;o do nexo entre o objeto e o atendimento da situa&ccedil;&atilde;o emergencial declarada neste Decreto, a justificativa de pre&ccedil;o, a raz&atilde;o da escolha do contratado e a indica&ccedil;&atilde;o dos recursos or&ccedil;ament&aacute;rios, e ser&aacute; divulgada no Portal Nacional de Contrata&ccedil;&otilde;es P&uacute;blicas (PNCP).</p><p>&sect; 2&ordm; O disposto neste artigo n&atilde;o afasta a observ&acirc;ncia da Lei Complementar Federal n&ordm; 101, de 4 de maio de 2000, nem o controle interno e externo das contrata&ccedil;&otilde;es.</p><p>Art. 8&ordm; Compete &agrave; Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil:</p><p>I &ndash; registrar o desastre no Sistema Integrado de Informa&ccedil;&otilde;es sobre Desastres (S2iD) e formalizar o requerimento de reconhecimento federal da Situa&ccedil;&atilde;o de Emerg&ecirc;ncia perante a Secretaria Nacional de Prote&ccedil;&atilde;o e Defesa Civil, no prazo de 10 (dez) dias contados da publica&ccedil;&atilde;o deste Decreto, nos termos do art. 8&ordm; da Portaria MDR n&ordm; 260/2022;</p><p>II &ndash; solicitar o apoio complementar do &oacute;rg&atilde;o estadual de prote&ccedil;&atilde;o e defesa civil;</p><p>III &ndash; acompanhar a evolu&ccedil;&atilde;o do desastre com base nos dados de precipita&ccedil;&atilde;o e nos boletins oficiais de monitoramento, inclusive os do Painel El Ni&ntilde;o 2026-2027 e do Monitor de Secas, e manter atualizados o levantamento de danos e o cadastro das &aacute;reas e fam&iacute;lias atingidas;</p><p>IV &ndash; propor ao Chefe do Poder Executivo o encerramento antecipado da Situa&ccedil;&atilde;o de Emerg&ecirc;ncia, quando restabelecida a normalidade, ou a ado&ccedil;&atilde;o das provid&ecirc;ncias para sua prorroga&ccedil;&atilde;o, quando persistirem os efeitos do desastre.</p><p>Art. 9&ordm; A Secretaria Municipal de Finan&ccedil;as, Planejamento e Gest&atilde;o Tribut&aacute;ria adotar&aacute; as medidas or&ccedil;ament&aacute;rias e financeiras necess&aacute;rias &agrave; execu&ccedil;&atilde;o das a&ccedil;&otilde;es previstas neste Decreto, na forma da legisla&ccedil;&atilde;o aplic&aacute;vel.</p><p>Art. 10. A Situa&ccedil;&atilde;o de Emerg&ecirc;ncia declarada por este Decreto vigorar&aacute; pelo prazo de 180 (cento e oitenta) dias, contados da data de sua publica&ccedil;&atilde;o.</p><p>Art. 11. Este Decreto entra em vigor na data de sua publica&ccedil;&atilde;o.</p><p>GABINETE DO PREFEITO MUNICIPAL DE BALSAS, ESTADO DO MARANH&Atilde;O, em 17 de novembro de 2026.</p><p>ALAN DOUGLAS DE OLIVEIRA</p><p>PREFEITO MUNICIPAL</p></p>
+
+            </div>
+        </div>
+    </div>
+</section>
+<section id="rodape">
+    <div class="container-fluid barra-rodape">
+        <div class="container copyright">
+            <div class="row">
+                <div class="col-md-12">
+                    	<!--<span class="icon">
+							<img src="" alt="">
+						</span>-->
+                    <span class="glyphicon glyphicon-lock" aria-hidden="true"></span>
+                                            <span>Certificado Digitalmente e com Carimbo de Tempo</span>
+                                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid" style="background: #f2f2f2">
+                <div class="container menu-rodape">
+            <div class="row">
+                <!--<div class="col-md-4">
+                    <ul>
+                        <span>Busca por categoria</span>
+                        <li><a href="#">Portaria de Nomeação de Servidor</a></li>
+                        <li><a href="#">Concurso Público</a></li>
+                        <li><a href="#">Circular</a></li>
+                        <li><a href="#">Relatórios de Gestão Fiscal</a></li>
+                        <li><a href="#">Errata</a></li>
+                    </ul>
+                </div>-->
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Diário Oficial</span>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/adesao">Adesão Municipal</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/calendario">Calendário de Publicações</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">Edições</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/normas">Normas de Publicação</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">O que e onde publicar?</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/perguntasfrequentes">Perguntas Frequentes</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">Publicações</a></li>
+
+
+                    </ul>
+                </div>
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Links Úteis</span>
+                        <!--<li><a target="_blank" href="#">Atualize seu navegador</a></li>-->
+                        <li><a target="_blank" href="https://www.certisign.com.br/">ICP-BRASIL - Website</a></li>
+                        <li><a target="_blank" href="https://acrobat.adobe.com/br/pt/acrobat/pdf-reader.html">Leitor de PDF</a></li>
+                        <li><a target="_blank" href="http://www.ma.gov.br">Governo do Maranhão</a></li>
+
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <ul>
+                        <span>Endereço</span>
+                        <p>Avenida dos Holandeses, Nº 6, Quadra 08, Calhau<br> SÃO LUÍS - MA<br> CEP: 65071380<br>Fone: 9821095400</p>
+                    </ul>
+
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="logo-rodape">
+                    <a target="_blank" href="http://www.siganet.net.br">
+                        <img src='https://www.siganet.net.br/assets/images/logo.png' alt="Logo" class="img-responsive">
+                    </a>
+                </div>
+            </div>
+        </div>
+            </div>
+
+</section>
+<script>(function(d){var s = d.createElement("script");s.setAttribute("data-account", "FQxOaHJ4IP");s.setAttribute("src", "https://cdn.userway.org/widget.js");(d.body || d.head).appendChild(s);})(document)</script><noscript>Please ensure Javascript is enabled for purposes of <a href="https://userway.org">website accessibility</a></noscript>
+</body>
+</html>
