@@ -2,9 +2,9 @@
  "_governanca": "Canal 2 desta unidade. Rota de edição não achada é `rota_nao_descoberta` (palpite de endereço errado, a descobrir); só recusa real da fonte (401, 403, 429, 451, muro de robô) é `sem_acesso_automatico`. As duas são lacuna declarada, que não conta como consultado (A5-08, 10/10/2026; 17/10/2026).",
  "canal2": {
   "modo": "padrao_por_data",
-  "em": "24/11/2026",
+  "em": "29/11/2026",
   "conta_como_consultado": true,
-  "ultima_edicao_lida": "2026-11-23"
+  "ultima_edicao_lida": "2026-11-26"
  },
  "edicoes": {
   "2026-06-29": {
@@ -1399,9 +1399,18 @@
    ]
   },
   "2026-11-24": {
-   "decisao": "sem_edicao_na_data",
-   "em": "24/11/2026",
-   "motivo": "HTTPError: HTTP Error 404: Not Found"
+   "decisao": "lida",
+   "em": "29/11/2026",
+   "bytes": 8326093,
+   "paginas": 180,
+   "paginas_com_texto": 180,
+   "url": "https://www.imprensaoficial.rr.gov.br/_edicoes/2026/11/doe-20261124.pdf",
+   "impressao": "d78ab6f965a94bd2ebeced4cf0c0684a253c6535c409d1ffe6f1cd6bcfd16fef",
+   "termos_versao": "2026-10-17",
+   "leitor": "2026-10-20",
+   "legal_versao": "2026-10-30",
+   "emergencia_versao": "2026-11-15",
+   "termos_achados": []
   },
   "2026-11-23": {
    "decisao": "lida",
@@ -1422,7 +1431,7 @@
   },
   "2026-11-20": {
    "decisao": "sem_edicao_na_data",
-   "em": "24/11/2026",
+   "em": "29/11/2026",
    "motivo": "HTTPError: HTTP Error 404: Not Found"
   },
   "2026-11-19": {
@@ -1483,8 +1492,46 @@
    "legal_versao": "2026-10-30",
    "emergencia_versao": "2026-11-15",
    "termos_achados": []
+  },
+  "2026-11-27": {
+   "decisao": "sem_edicao_na_data",
+   "em": "29/11/2026",
+   "motivo": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "2026-11-26": {
+   "decisao": "lida",
+   "em": "29/11/2026",
+   "bytes": 4319969,
+   "paginas": 110,
+   "paginas_com_texto": 110,
+   "url": "https://www.imprensaoficial.rr.gov.br/_edicoes/2026/11/doe-20261126.pdf",
+   "impressao": "9d80057aeca6549aae41459867de5fa344bbc88dd6ef9f8d67f6682150e1da82",
+   "termos_versao": "2026-10-17",
+   "leitor": "2026-10-20",
+   "legal_versao": "2026-10-30",
+   "emergencia_versao": "2026-11-15",
+   "termos_achados": []
+  },
+  "2026-11-25": {
+   "decisao": "lida",
+   "em": "29/11/2026",
+   "bytes": 2917227,
+   "paginas": 184,
+   "paginas_com_texto": 184,
+   "url": "https://www.imprensaoficial.rr.gov.br/_edicoes/2026/11/doe-20261125.pdf",
+   "impressao": "3a26a51bde8df249b1a987af2f8a8418629d2a4f4ca7e58e0e3f22f4990cfbc3",
+   "termos_versao": "2026-10-17",
+   "leitor": "2026-10-20",
+   "legal_versao": "2026-10-30",
+   "hash_evidencia": "3a26a51bde8df249b1a987af2f8a8418629d2a4f4ca7e58e0e3f22f4990cfbc3",
+   "emergencia_versao": "2026-11-15",
+   "termos_achados": [
+    "sala de situação",
+    "plano de contingência",
+    "El Niño"
+   ]
   }
  },
- "atualizado_em": "24/11/2026",
+ "atualizado_em": "29/11/2026",
  "declaracoes_estaduais": {}
 }
