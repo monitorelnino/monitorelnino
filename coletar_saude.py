@@ -24,7 +24,7 @@ USO
   python coletar_saude.py               # coleta a camada observada (rede)
 """
 import json, re, sys, urllib.parse
-from coletores_base import (buscar, preservar_evidencia, log_busca, registrar_lacuna, ler, gravar,
+from coletores_base import (INICIO_DO_CICLO, buscar, preservar_evidencia, log_busca, registrar_lacuna, ler, gravar,
                             rodar_autoteste, referencia_ibge, hoje_editorial)
 
 UFS = "AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO".split()
@@ -194,6 +194,95 @@ def parse_calor_ms(pagina: str) -> dict:
             "municipios_lidos": int(tot.group(6))}
 
 
+# Série diária do excesso de calor (30/11/2026). A página guardava só o dia, e cada noite apagava a anterior:
+# não havia como contar dias de calor severo no ciclo. O painel aceita `?data=AAAA-MM-DD` (sonda do runner, run
+# 46503798527: 29/06 respondeu com a data pedida). Só entra dia FECHADO, anterior ao mais recente do painel, e só
+# com a data que se pediu; o que falta é lido do mais recente ao mais antigo, até o limite da rodada.
+SERIE_CALOR = "saude_desfechos/calor_excesso_serie.json"
+LIMITE_DIAS_CALOR = 40
+
+
+def dia_da_serie(lido: dict) -> dict:
+    """O dia na forma da série: totais por UF e do país e os municípios fora de Normal. Função pura."""
+    return {"por_uf": lido["por_uf"], "resumo": lido["resumo"],
+            "municipios": {c: m["classe"] for c, m in sorted(lido["municipios"].items()) if m["classe"] != "Normal"}}
+
+
+def dias_a_ler(dias: dict, ultimo_disponivel: str, inicio: str = INICIO_DO_CICLO) -> list:
+    """Dias fechados (de `inicio` à véspera de `ultimo_disponivel`) ainda fora da série, do mais recente ao
+    mais antigo. Função pura."""
+    from datetime import date, timedelta
+    fim = date.fromisoformat(ultimo_disponivel) - timedelta(days=1)
+    d, saida = date.fromisoformat(inicio), []
+    while d <= fim:
+        if d.isoformat() not in dias:
+            saida.append(d.isoformat())
+        d += timedelta(days=1)
+    return saida[::-1]
+
+
+def contar_dias(dias: dict) -> dict:
+    """{código IBGE: {classe: dias}} sobre os dias lidos. Município ausente de um dia lido esteve em Normal. Função pura."""
+    conta = {}
+    for d in dias.values():
+        for cod, classe in d["municipios"].items():
+            c = conta.setdefault(cod, {})
+            c[classe] = c.get(classe, 0) + 1
+    return dict(sorted(conta.items()))
+
+
+def completar_serie_calor(serie: dict, ultimo_disponivel: str, ler_dia, limite: int = LIMITE_DIAS_CALOR) -> tuple:
+    """Lê até `limite` dias que faltam e devolve (série, lidos, falhas). `ler_dia(dia) -> (lido, bruto)`.
+    Dia cuja resposta não traz a data pedida não entra: o painel devolveria o dia corrente."""
+    dias = serie.setdefault("dias", {})
+    lidos, falhas = [], []
+    for dia in dias_a_ler(dias, ultimo_disponivel)[:limite]:
+        try:
+            lido, _bruto = ler_dia(dia)
+            if not lido or lido.get("data") != dia:
+                raise ValueError(f"o painel respondeu com o dia {lido.get('data') if lido else 'nenhum'}")
+        except Exception as e:  # noqa: BLE001
+            falhas.append((dia, f"{type(e).__name__}: {e}"[:200]))
+            continue
+        dias[dia] = dia_da_serie(lido)
+        lidos.append(dia)
+    serie["dias"] = dict(sorted(dias.items()))
+    serie["dias_por_municipio"] = contar_dias(serie["dias"])
+    serie["faltam"] = len(dias_a_ler(serie["dias"], ultimo_disponivel))
+    return serie, lidos, falhas
+
+
+def ler_dia_do_painel(dia: str) -> tuple:
+    """O agregado de um dia do painel do MS, com a página preservada como evidência."""
+    url = f"{CALOR_MS_SITIO}?data={dia}"
+    bruto = buscar(url, origem="painel_calor_ms")
+    preservar_evidencia(bruto, url, "html", "coletar_saude")
+    return parse_calor_ms(bruto.decode("utf-8", errors="replace")), bruto
+
+
+def atualizar_serie_calor(ultimo_disponivel: str, limite: int = LIMITE_DIAS_CALOR, ler_dia=None) -> dict:
+    """Completa e grava a série diária. Falha de um dia é lacuna declarada; a série guarda o que leu."""
+    vazia = {"_governanca": ("Série diária do Painel Nacional de Excesso de Calor (Ministério da Saúde), desde o início "
+                             "do ciclo (29/06/2026): por dia, os totais por UF e do país e os municípios fora de Normal, "
+                             "no vocabulário do MS (Normal, Baixo, Severo, Extremo; índice EHF). Município ausente de um "
+                             "dia lido esteve em Normal; dia ausente não foi lido. Só entra dia anterior ao mais recente "
+                             "do painel. Peso zero; nunca lido pelo motor."),
+             "fonte": {"nome": "Painel Nacional de Excesso de Calor", "orgao": "Ministério da Saúde",
+                       "url": CALOR_MS_SITIO, "consulta_por_dia": f"{CALOR_MS_SITIO}?data=AAAA-MM-DD"},
+             "vocabulario": list(CALOR_MS_CLASSES), "dias": {}}
+    serie, lidos, falhas = completar_serie_calor(ler(SERIE_CALOR) or vazia, ultimo_disponivel,
+                                                 ler_dia or ler_dia_do_painel, limite)
+    for dia, motivo in falhas:
+        registrar_lacuna(f"Painel de Excesso de Calor (MS), dia {dia}", motivo, canal="DOU", camada=1,
+                         strings=[f"{CALOR_MS_SITIO}?data={dia}"])
+    if lidos:
+        serie["atualizado_em"] = hoje_editorial().isoformat()
+        gravar(SERIE_CALOR, serie, compacto=True)
+    print(f"Excesso de calor (MS), série diária: {len(lidos)} dia(s) lido(s), {len(falhas)} falha(s), "
+          f"{len(serie['dias'])} no arquivo, {serie['faltam']} por ler")
+    return serie
+
+
 def parse_infodengue(dados) -> dict:
     """Última semana epidemiológica disponível: {se, casos_est, casos, nivel, data}. Função pura.
     Níveis do InfoDengue: 1 verde, 2 amarelo, 3 laranja, 4 vermelho (vocabulário DA FONTE)."""
@@ -354,6 +443,7 @@ def coletar():
         fonte_calor.pop("ultima_tentativa_falhou", None)
         fonte_calor.pop("motivo_da_falha", None)
         print(f"Excesso de calor (MS): {len(lido['por_uf'])} UFs, {len(lido['municipios'])} municípios")
+        atualizar_serie_calor(lido["data"])
     except Exception as e:  # noqa: BLE001
         motivo = f"{type(e).__name__}: {e}"
         fonte_calor["consultado_em"] = hoje_br
@@ -474,6 +564,28 @@ def autoteste():
                 and ss["calor_excesso_anterior"]["coletado_em"] == "25/09/2026" and "calor_excesso" not in ss
                 and g["status"] == "lacuna" and sg["calor_excesso_anterior"]["coletado_em"] == "25/09/2026"
                 and n["status"] == "aguardando_primeira_coleta" and "calor_excesso_anterior" not in nunca)
+    def t17():
+        lido = parse_calor_ms(_FIX_CALOR)
+        d = dia_da_serie(lido)
+        return d["municipios"] == {"1500602": "Severo"} and d["resumo"]["severo"] == 6 and "MG" in d["por_uf"]
+
+    def t18():
+        falta = dias_a_ler({"2026-06-30": {}}, "2026-07-03")
+        return falta == ["2026-07-02", "2026-07-01", "2026-06-29"] and dias_a_ler({}, "2026-06-29") == []
+
+    def t19():
+        lido = parse_calor_ms(_FIX_CALOR)
+        pedidos = []
+
+        def ler_dia(dia):
+            pedidos.append(dia)
+            if dia == "2026-07-01":
+                raise OSError("timed out")
+            return ({**lido, "data": "2026-10-13" if dia == "2026-06-30" else dia}, b"")
+        s, lidos, falhas = completar_serie_calor({}, "2026-07-03", ler_dia, limite=3)
+        return (pedidos == ["2026-07-02", "2026-07-01", "2026-06-30"] and lidos == ["2026-07-02"]
+                and [f[0] for f in falhas] == ["2026-07-01", "2026-06-30"] and list(s["dias"]) == ["2026-07-02"]
+                and s["faltam"] == 3 and s["dias_por_municipio"] == {"1500602": {"Severo": 1}})
     import coletores_base as cb
     _SNAP = (cb.DATA / "saude_sinais.json").read_bytes() if (cb.DATA / "saude_sinais.json").exists() else b""
     return rodar_autoteste({"parser InfoDengue: última SE": t1, "negativo: resposta vazia/malformada": t2,
@@ -485,10 +597,18 @@ def autoteste():
                             "MS calor negativo: UF inválida e código IBGE inválido não entram": t11,
                             "fonte sem coletor vira lacuna declarada com motivo": t14,
                             "calor parado há mais de 9 dias vira lacuna, não 'consulta mais recente'": t15,
-                            "F46: 2ª falha seguida mantém a lacuna com a última coleta boa": t16})
+                            "F46: 2ª falha seguida mantém a lacuna com a última coleta boa": t16,
+                            "série de calor: o dia guarda os totais e só os municípios fora de Normal": t17,
+                            "série de calor: lê os dias fechados que faltam, do mais recente ao mais antigo": t18,
+                            "série de calor: falha e dia trocado pelo painel não entram; o resto entra e conta": t19})
 
 
 if __name__ == "__main__":
     if "--autoteste" in sys.argv: sys.exit(autoteste())
     if "--semear" in sys.argv: semear(); sys.exit(0)
+    if "--serie-calor" in sys.argv:   # só a série diária (válvula de dia): --serie-calor [--limite N]
+        _lim = int(sys.argv[sys.argv.index("--limite") + 1]) if "--limite" in sys.argv else LIMITE_DIAS_CALOR
+        _pag = buscar(CALOR_MS_SITIO, origem="painel_calor_ms").decode("utf-8", errors="replace")
+        _hoje = parse_calor_ms(_pag).get("data")
+        sys.exit(0 if _hoje and atualizar_serie_calor(_hoje, _lim) else 1)
     sys.exit(coletar())
