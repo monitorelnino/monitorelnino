@@ -1,0 +1,230 @@
+#!/usr/bin/env python3
+"""
+coletar_diarios_dosp.py
+=======================
+Diários oficiais municipais publicados no DiOE (P&P Colibri): `imprensaoficialmunicipal.com.br/<cidade>`,
+com as edições em PDF em `dosp.com.br/diario/<uf>/<cidade>/…`.
+
+POR QUE EXISTE (editoria, 28–30/11/2026): 3.352 municípios não têm o diário lido pelo MARÉ — nem o
+Querido Diário os indexa nem eles publicam em diário de associação. A medição de 29/11 (válvula
+46262923687) leu a página inicial dos sites dessas prefeituras: o sistema que mais aparece no link do
+"Diário Oficial" é este, em 143 delas. Um leitor por sistema cobre todas as cidades que o usam.
+
+COMO LÊ: a lista de cidades é a que as próprias prefeituras apontam (`config/diarios_dosp.json`: o link
+do diário no site oficial, nunca um nome adivinhado). Para cada cidade, a busca por frase exata da
+plataforma (`pesquisar.php?c=<cidade>`, a mesma do formulário público, que procura na íntegra da
+edição) devolve as edições do período com "situação de emergência", "estado de calamidade pública" ou
+"plano de contingência". De cada edição achada, o PDF é baixado, preservado e lido: decreto com número
+(`classificar_trechos`, o mesmo critério do Querido Diário) entra em `atos_resposta.json`; menção a plano
+de contingência vira pista pela porta única (`scripts.pistas.gravar_lote`), para o juiz.
+
+O que nunca faz: atribuir por proximidade (a edição é da própria prefeitura), gravar em municipios.json,
+estados.json, indice.json ou saude; contornar recusa (a sessão passa por `_pela_porta_da_rede`, que
+espera, detecta muro de robô e respeita 401/403/429/451).
+
+USO
+  python3 coletar_diarios_dosp.py --autoteste
+  python3 coletar_diarios_dosp.py [--desde 2026-06-29] [--limite N]
+"""
+import json, re, sys, html
+from datetime import date
+
+from coletores_base import (carimbar_atos, buscar, preservar_evidencia, log_busca, registrar_lacuna,
+                            marcar_fonte_consultada, referencia_ibge, ler, gravar, rodar_autoteste,
+                            hoje_editorial, iso_para_br, RAIZ)
+from coletar_diarios_consorciados import nova_sessao, sessao_get, sessao_post
+from coletar_diarios_municipais import classificar_trechos
+from scripts.pistas import gravar_lote
+
+FONTE = "Diário oficial municipal (DiOE / imprensaoficialmunicipal.com.br)"
+BASE = "https://www.imprensaoficialmunicipal.com.br"
+CONFIG = RAIZ / "config" / "diarios_dosp.json"
+TERMOS = ("situação de emergência", "estado de calamidade pública", "plano de contingência")
+INICIO_CICLO = "2026-06-29"
+JANELA = 260   # caracteres de cada lado da menção, no trecho levado ao classificador
+
+_CARD = re.compile(r'<div class="res-card">(.*?)</a>\s*</div>', re.S)
+_EDICAO = re.compile(r"Edi[çc][ãa]o n[ºo°]\s*([\w.-]+)", re.I)
+_DATA = re.compile(r"Data:</b>\s*(\d{2}/\d{2}/\d{4})")
+_LINK = re.compile(r'href="(https?://[^"]*exibe_do\.php\?[^"]+)"')
+
+
+def parse_resultados(pagina: str) -> list:
+    """[{edicao, data (dd/mm/aaaa), url}] dos cartões de resultado da busca. Função pura."""
+    saida = []
+    for bloco in _CARD.findall(pagina or ""):
+        ed, dt, ln = _EDICAO.search(bloco), _DATA.search(bloco), _LINK.search(bloco + '</a>')
+        if ed and dt and ln:
+            saida.append({"edicao": ed.group(1), "data": dt.group(1), "url": html.unescape(ln.group(1))})
+    return saida
+
+
+def trechos_do_texto(texto: str) -> list:
+    """Os trechos em volta de cada menção a um dos termos, para o classificador. Função pura."""
+    t = " ".join((texto or "").split())
+    alvo = re.compile("|".join(re.escape(x) for x in TERMOS) + r"|plano\s+municipal\s+de\s+conting", re.I)
+    vistos, saida = set(), []
+    for m in alvo.finditer(t):
+        a, b = max(0, m.start() - JANELA), min(len(t), m.end() + JANELA)
+        if any(abs(a - v) < JANELA for v in vistos):
+            continue
+        vistos.add(a); saida.append(t[a:b])
+    return saida
+
+
+def br(iso: str) -> str:
+    a, m, d = iso.split("-"); return f"{d}.{m}.{a}"
+
+
+def buscar_edicoes(slug: str, termo: str, desde: str, ate: str, get_fn=None, post_fn=None) -> list:
+    """Edições da cidade com a frase exata no período. A sessão (cookie) vem da página do formulário."""
+    get_fn, post_fn = get_fn or sessao_get, post_fn or sessao_post
+    opener, _ = nova_sessao()
+    url = f"{BASE}/pesquisar.php?c={slug}"
+    get_fn(opener, url)
+    corpo = post_fn(opener, url, {"termo": termo, "secao": "", "subsecao": "", "datai": br(desde),
+                                  "dataf": br(ate), "btnSubmitsrc": "Pesquisar"})
+    return parse_resultados(corpo.decode("utf-8", "replace"))
+
+
+def ler_edicao(url: str, buscar_fn=None) -> tuple:
+    """(bytes do PDF, texto). O link `exibe_do.php` redireciona ao PDF da edição."""
+    from julgar_e_aplicar_descobertas import texto_do_documento
+    bruto = (buscar_fn or buscar)(url, timeout=90, origem="coletar_diarios_dosp")
+    return bruto, texto_do_documento(bruto, url) or ""
+
+
+def coletar(desde: str = INICIO_CICLO, limite: int = None, municipios: list = None, buscar_edicoes_fn=None,
+            ler_edicao_fn=None, ler_fn=None, gravar_fn=None) -> dict:
+    ler_ = ler_fn or ler
+    gravar_ = gravar_fn or gravar
+    buscar_edicoes_fn = buscar_edicoes_fn or buscar_edicoes
+    ler_edicao_fn = ler_edicao_fn or ler_edicao
+    if municipios is None:
+        municipios = json.loads(CONFIG.read_text(encoding="utf-8"))["municipios"]
+    por_cod, _ = referencia_ibge()
+    ate = hoje_editorial().isoformat()
+    atos = ler_("atos_resposta.json", {"eventos": []})
+    vistos = {(e.get("nome"), e.get("uf"), e.get("data"), e.get("causa")) for e in atos.get("eventos", [])}
+    pistas, balanco = [], {"cidades": 0, "edicoes": 0, "decretos": 0, "pistas": 0, "lacunas": 0}
+    lidas = set()
+    for m in (municipios[:limite] if limite else municipios):
+        ref = por_cod.get(str(m["ibge"]).zfill(7))
+        if not ref:
+            continue
+        cod, slug = str(m["ibge"]).zfill(7), m["slug"]
+        achadas = []
+        try:
+            for termo in TERMOS:
+                achadas += buscar_edicoes_fn(slug, termo, desde, ate)
+        except Exception as e:  # noqa: BLE001 — cidade que não abre é lacuna dela, nunca a queda da rodada
+            registrar_lacuna(f"{FONTE}/{ref['nome']}-{ref['uf']}", f"{type(e).__name__}: {str(e)[:120]}", canal="DOM",
+                             camada=1, uf=ref["uf"], municipio=ref["nome"], ibge=cod, strings=[f"{BASE}/{slug}"])
+            balanco["lacunas"] += 1
+            continue
+        balanco["cidades"] += 1
+        decretos_c = pistas_c = 0
+        for ed in {e["url"]: e for e in achadas}.values():
+            if ed["url"] in lidas:
+                continue
+            lidas.add(ed["url"])
+            try:
+                bruto, texto = ler_edicao_fn(ed["url"])
+            except Exception as e:  # noqa: BLE001
+                registrar_lacuna(f"{FONTE}/{ref['nome']}-{ref['uf']}", f"edição {ed['edicao']} de {ed['data']} não lida: "
+                                 f"{type(e).__name__}", canal="DOM", camada=1, uf=ref["uf"], municipio=ref["nome"],
+                                 ibge=cod, strings=[ed["url"]])
+                balanco["lacunas"] += 1
+                continue
+            balanco["edicoes"] += 1
+            h = preservar_evidencia(bruto, ed["url"], "pdf", "coletar_diarios_dosp")
+            decretos, planos = classificar_trechos([{"data": iso_de(ed["data"]), "url": ed["url"],
+                                                     "trechos": trechos_do_texto(texto)}])
+            for d in decretos:
+                chave = (ref["nome"], ref["uf"], ed["data"], d["tipo"])
+                if chave in vistos:
+                    continue
+                atos["eventos"].append({"nome": ref["nome"], "uf": ref["uf"], "ibge": cod, "data": ed["data"],
+                                        "causa": d["tipo"], "decreto": d["decreto"], "fonte": FONTE, "url": ed["url"],
+                                        "lat": ref["lat"], "lon": ref["lon"], "canal": "DOM", "hash_evidencia": h,
+                                        "data_publicacao": ed["data"]})
+                vistos.add(chave); decretos_c += 1
+            for p in planos:
+                pistas.append({"url_final": ed["url"], "tipo": "plano", "alvo": cod, "nivel": "B",
+                               "data": iso_de(ed["data"]), "origem": "coletar_diarios_dosp",
+                               "titulo": f"Diário oficial de {ref['nome']}, edição {ed['edicao']}",
+                               "trecho": p["trecho"], "hash_evidencia": h})
+                pistas_c += 1
+        balanco["decretos"] += decretos_c; balanco["pistas"] += pistas_c
+        resultado = f"{len(achadas)} edição(ões) com os termos; {decretos_c} decreto(s), {pistas_c} pista(s)"
+        marcar_fonte_consultada([cod], FONTE, "nao_verificado", resultado=resultado)
+        log_busca("DOM", 1, list(TERMOS), "registro" if decretos_c else ("com_excerto" if achadas else "coberto_sem_mencao"),
+                  uf=ref["uf"], municipio=ref["nome"], ibge=cod, n_resultados=len(achadas), resultados=resultado)
+    gravar_("atos_resposta.json", carimbar_atos(atos))
+    if pistas:
+        r = gravar_lote(pistas, origem="coletar_diarios_dosp", ler_fn=ler_, gravar_fn=gravar_)
+        balanco["porta"] = {k: r.get(k) for k in ("gravadas", "recusadas", "motivos")}
+    print(f"DiOE: {balanco}")
+    return balanco
+
+
+def iso_de(dbr: str) -> str:
+    d, m, a = dbr.split("/"); return f"{a}-{m}-{d}"
+
+
+CARTAO = ('<div class="res-card"><div class="res-num"><span>1837</span><small>edição</small></div><div class="res-info">'
+          '<h3>Edição nº 1837</h3><p><b>Data:</b> 29/06/2026 &nbsp;&nbsp; <b>Ano:</b> X</p><p class="res-term">Termo '
+          'pesquisado: <mark>situação de emergência</mark></p></div><a class="res-open" href="https://www.dosp.com.br/'
+          'exibe_do.php?i=ODQwMDU2&amp;v=situação de emergência" target="_blank">Abrir edição »</a></div>')
+
+
+def autoteste() -> int:
+    def t1():
+        r = parse_resultados("<html>" + CARTAO + CARTAO.replace("1837", "1838A").replace("29/06", "30/06") + "</html>")
+        return (len(r) == 2 and r[0] == {"edicao": "1837", "data": "29/06/2026",
+                                         "url": "https://www.dosp.com.br/exibe_do.php?i=ODQwMDU2&v=situação de emergência"}
+                and r[1]["edicao"] == "1838A")
+    def t2():  # página sem resultado: lista vazia, nunca exceção
+        return parse_resultados("<p>Nenhum resultado</p>") == [] and parse_resultados("") == []
+    def t3():
+        t = ("x " * 300 + "DECRETO Nº 4.120/2026 Declara situação de emergência no Município em razão da estiagem. "
+             + "y " * 300 + "Aprova o Plano Municipal de Contingência de Proteção e Defesa Civil.")
+        tr = trechos_do_texto(t)
+        d, p = classificar_trechos([{"data": "2026-07-02", "url": "u", "trechos": tr}])
+        return len(tr) == 2 and len(d) == 1 and d[0]["decreto"] == "Decreto municipal nº 4.120/2026" and len(p) == 1
+    def t4():  # rodada inteira com rede e banco falsos: decreto vai ao ato, plano vai à porta, nada em data/
+        banco = {"atos_resposta.json": {"eventos": []}, "pistas_imprensa.json": {"pistas": []}}
+        texto = ("DECRETO Nº 77/2026 Declara situação de emergência nas áreas afetadas pela estiagem. "
+                 "Institui o Plano de Contingência municipal para a estiagem 2026.")
+        import coletores_base as cb
+        orig = (cb.preservar_evidencia, cb.marcar_fonte_consultada, cb.log_busca, cb.registrar_lacuna)
+        g = globals()
+        salvos = {k: g[k] for k in ("preservar_evidencia", "marcar_fonte_consultada", "log_busca", "registrar_lacuna")}
+        g["preservar_evidencia"] = lambda *a, **k: "h" * 64
+        g["marcar_fonte_consultada"] = g["log_busca"] = g["registrar_lacuna"] = lambda *a, **k: None
+        try:
+            b = coletar(municipios=[{"ibge": "3504800", "slug": "balsamo"}],
+                        buscar_edicoes_fn=lambda slug, termo, d, a: [{"edicao": "1837", "data": "29/06/2026", "url": "https://www.dosp.com.br/exibe_do.php?i=ODQwMDU2"}],
+                        ler_edicao_fn=lambda u: (b"%PDF-", texto),
+                        ler_fn=lambda n, padrao=None: banco.get(n, padrao), gravar_fn=lambda n, d: banco.__setitem__(n, d))
+        finally:
+            g.update(salvos)
+        ev = banco["atos_resposta.json"]["eventos"]
+        return (b["decretos"] == 1 and len(ev) == 1 and ev[0]["canal"] == "DOM" and ev[0]["data"] == "29/06/2026"
+                and ev[0]["decreto"] == "Decreto municipal nº 77/2026" and b["pistas"] == 1
+                and len(banco["pistas_imprensa.json"]["pistas"]) == 1)
+    def t5():  # trava estrutural: o fonte não escreve nos bancos do índice
+        fonte = (RAIZ / "coletar_diarios_dosp.py").read_text(encoding="utf-8").split("def autoteste")[0]
+        return not re.search(r"gravar\w*\(\s*[\"'](municipios|estados|indice|saude_uf|monitor_saude)\.json", fonte)
+    return rodar_autoteste({"cartões de resultado viram edição, data e link": t1, "busca vazia é lista vazia": t2,
+                            "trecho em volta da menção classifica decreto e plano": t3,
+                            "rodada falsa: decreto ao ato, plano à porta única": t4,
+                            "não escreve nos bancos do índice": t5})
+
+
+if __name__ == "__main__":
+    if "--autoteste" in sys.argv:
+        sys.exit(autoteste())
+    desde = sys.argv[sys.argv.index("--desde") + 1] if "--desde" in sys.argv else INICIO_CICLO
+    limite = int(sys.argv[sys.argv.index("--limite") + 1]) if "--limite" in sys.argv else None
+    coletar(desde, limite)
