@@ -50,7 +50,6 @@ sys.path.insert(0, str(RAIZ / "scripts"))
 from janela_da_noite import elo_suspenso   # o regime de prioridade tem um dono só (22/10/2026)
 ORIGENS = ("github-cron", "relogio-claude", "oportunista", "vigia", "manual")
 SILENCIO_DO_RELOGIO_MIN = 130
-REPOSITORIO_PRIVADO = "monitorelnino/robo-registro"
 
 
 # ---------------------------------------------------------------- funções puras
@@ -394,22 +393,29 @@ def disparar(item: dict, origem: str) -> bool:
 
 
 def abrir_issue(item: dict) -> None:
-    """Abre Issue no repositório privado — o GitHub avisa a editoria por e-mail, sem credencial
-    nova. A Issue é sobre a RECUPERAÇÃO ter falhado, não sobre o atraso."""
-    titulo = f"Temporizador atrasado: {item['id']}"
-    corpo = (f"O temporizador `{item['id']}` ({item['workflow']}) está atrasado "
-             f"{item['atraso_min']} minutos e a recuperação automática não produziu execução.\n\n"
-             f"- gravidade: {item.get('gravidade')}\n"
-             f"- janela: {item.get('chave')}\n\n"
-             f"Recuperação à mão: `gh workflow run {item['workflow']}`.\n")
-    existentes = _gh(["issue", "list", "--repo", REPOSITORIO_PRIVADO, "--label", "temporizador",
-                      "--state", "open", "--search", item["id"], "--json", "number"])
-    if existentes.strip() and existentes.strip() != "[]":
-        print(f"  [alarme] Issue já aberta para {item['id']}")
-        return
-    _gh(["issue", "create", "--repo", REPOSITORIO_PRIVADO, "--title", titulo, "--body", corpo,
-         "--label", "temporizador"])
-    print(f"  [alarme] Issue aberta: {titulo}")
+    """A Issue é sobre a RECUPERAÇÃO ter falhado, não sobre o atraso; uma por causa (`avisos.py`)."""
+    from avisos import avisar
+    print("  [alarme]", avisar(f"Temporizador atrasado: {item['id']}", (
+        f"O temporizador `{item['id']}` ({item['workflow']}) está atrasado {item['atraso_min']} "
+        f"minutos e a recuperação automática não produziu execução.\n\n- gravidade: "
+        f"{item.get('gravidade')}\n- janela: {item.get('chave')}\n\n"
+        f"Recuperação à mão: `gh workflow run {item['workflow']}`.\n")))
+
+
+def vigiar_relogio(agora: dt.datetime) -> None:
+    """F107 (29–30/11/2026): o relógio da nuvem ficou mudo 13 h e ninguém soube. Visto por outro
+    observador, o silêncio abre UMA Issue, que fecha sozinha no primeiro tique (`avisos.py`)."""
+    from avisos import avisar
+    saida = _gh(["run", "list", "--workflow", "relogio.yml", "--limit", "1", "--json", "createdAt"])
+    try:
+        ultimo = (json.loads(saida) or [{}])[0].get("createdAt", "")
+    except (json.JSONDecodeError, IndexError):
+        return   # API fora do ar não é silêncio do relógio
+    mudo = relogio_silencioso(ultimo, agora)
+    print("  [relógio]", ultimo or "sem tique", "·", avisar("Relógio da nuvem silencioso", (
+        f"Último tique de `relogio.yml`: {ultimo or 'nenhum'} (há mais de {SILENCIO_DO_RELOGIO_MIN} "
+        "min). Só o cron do GitHub observa os temporizadores. Conferir a rotina \"Relógio do "
+        "MARÉ\" (pausada, falha ou cota da conta).") if mudo else ""))
 
 
 def _autoteste() -> int:
@@ -557,6 +563,8 @@ def _autoteste() -> int:
        not relogio_silencioso("2026-10-04T02:30:00", agora))
     ok("tique de três horas é silêncio", relogio_silencioso("2026-10-03T23:00:00", agora))
     ok("tique ilegível é tratado como silêncio", relogio_silencioso("ontem", agora))
+    ok("F107: o despacho dos outros observadores vigia o silêncio do relógio",
+       "vigiar_relogio" in despachar.__code__.co_names)
 
     ok("última execução com falha e zero jobs é rejeição",
        workflow_rejeitado([{"conclusion": "failure", "jobs": 0}]))
@@ -582,7 +590,7 @@ def _autoteste() -> int:
     nomes = set()
     for nome_obj, obj in list(globals().items()):
         if nome_obj in ("_autoteste", "main", "disparar", "abrir_issue", "execucoes_de", "_gh",
-                        "despachar", "elos_feitos"):
+                        "despachar", "elos_feitos", "vigiar_relogio"):
             continue
         codigo = getattr(obj, "__code__", None)
         if codigo is not None:
@@ -645,6 +653,8 @@ def despachar(origem: str, relatorio: bool = False, silencioso: bool = False) ->
         aceito = disparar(item, origem) and not item["rejeitado"]
         if precisa_alarmar(item, aceito):
             abrir_issue(item)
+    if origem != "relogio-claude":   # o próprio relógio chamando prova que ele está vivo
+        vigiar_relogio(agora)
     return 0
 
 

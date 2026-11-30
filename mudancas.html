@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>30/11/2026 · Relógio da nuvem mudo vira aviso</dt>
+      <dd>O relógio da nuvem ficou mudo 13 h (29→30/11) e ninguém soube: a função que mede o silêncio existia, com teste, sem chamador. O despacho que não vem do relógio passa a chamá-la e abre a Issue &quot;Relógio da nuvem silencioso&quot; no repositório privado, fechada no primeiro tique; o alarme de temporizador atrasado passa a usar `avisos.py` (uma Issue por causa). Falha F107.</dd>
       <dt>29/11/2026 · Canal 2: o recente de toda UF antes do atraso</dt>
       <dd>A recuperação dos diários estaduais lia o atraso inteiro de cada UF antes de passar à seguinte: em 27/11, MS releu 103 edições e RO 46, o prazo acabou e o DF ficou sem edição lida desde 18/11. Agora a primeira passada lê os últimos 14 dias de toda UF e a segunda, o atraso. Falha F106.</dd>
       <dt>29/11/2026 · Juiz 1.8: cada regra J1–J20 com caso de teste</dt>
@@ -162,8 +164,6 @@
       <dd>Na noite 24→25 o publicador perdeu o commit nas cinco tentativas: depois de unir o conflito e regenerar os derivados, punha no índice só os caminhos com escritor declarado, e o cartão, as páginas e os PDFs regenerados travavam o rebase. O laço passa a pôr no índice todo arquivo rastreado que a regeneração mudou. Falha F101; ensaio 31.</dd>
       <dt>25/11/2026 · Busca de planos: um ramo e um PR de dado por grupo de UF</dt>
       <dd>Os seis grupos da matriz empurravam no mesmo ramo e o grupo que terminava junto com os irmãos perdia as cinco tentativas de push (CO, 23/11). Agora cada grupo coleta e empurra no próprio ramo `&lt;ramo&gt;-&lt;grupo&gt;` e abre o próprio PR de dado.</dd>
-      <dt>25/11/2026 · Reaplicação lê a base de noite antiga no clone raso</dt>
-      <dd>A reaplicação recusava o artefato de uma noite antiga porque a base dele não estava no clone raso do runner. Agora busca a base pelo sha antes de desistir.</dd>
     </dl>
   </section>
 </main>

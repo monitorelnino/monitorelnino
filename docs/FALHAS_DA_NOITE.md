@@ -2,7 +2,7 @@
 
 Gerado por `scripts/catalogo_de_falhas.py --gerar-doc` a partir de `config/falhas_da_noite.json`. Não editar à mão.
 
-Atualizado em 2026-11-29. 106 falhas; 98 com caso de teste que as reproduz; 8 sem, com o que falta dito.
+Atualizado em 2026-11-30. 107 falhas; 99 com caso de teste que as reproduz; 8 sem, com o que falta dito.
 
 Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 
@@ -959,3 +959,12 @@ Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 - **Prova:** run 45921002386 (DOE incremental, 27/11): `MS: 103 edição(ões) lida(s)`, `RO: interrompido pelo prazo do elo`; DF ausente da saída
 - **Correção:** coletar_edicoes_doe.passadas_da_recuperacao: primeira passada com os últimos 14 dias de toda UF, segunda com o atraso.
 - **Caso de teste:** `coletar_edicoes_doe.py --autoteste (caso "recuperação: o recente de toda UF antes do atraso de qualquer uma")`
+
+## F107 · Relógio da nuvem mudo 13 h sem alarme; a noite abriu com 29 min de atraso
+
+- **Noite:** 2026-11-29→2026-11-30
+- **Sintoma:** `relogio.yml` sem run de 29/11 12:08 a 30/11 02:08 UTC; o cron do despachante teve vão de 6 h (19:07→01:28) e a checagem pré-noite das 22:53 só rodou às 03:46, com o relógio já de volta.
+- **Causa:** `relogio_silencioso` existia com autoteste e sem chamador: nenhum observador transformava o silêncio do relógio em aviso. O silêncio coincidiu com a cota da conta (rotinas com USAGE_LIMIT_REACHED de 13:33 a 20:43 de 29/11).
+- **Prova:** Central, abertura da noite 29→30/11 (robo-registro LOTES); list_triggers 30/11: "Relógio do MARÉ" ativa, último run 05:08 SUCCEEDED; B2, B3, Redução e caixa falharam por USAGE_LIMIT_REACHED em 29/11
+- **Correção:** despachar_temporizadores.vigiar_relogio: o despacho que não vem do relógio abre a Issue "Relógio da nuvem silencioso" pelo `avisos.py` e a fecha no primeiro tique; `abrir_issue` passa a usar `avisos.avisar`.
+- **Caso de teste:** `scripts/despachar_temporizadores.py --autoteste: F107: o despacho dos outros observadores vigia o silêncio do relógio`

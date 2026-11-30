@@ -2,7 +2,7 @@
  "acumulado": [
   {
    "id": "focos_desde_29_06",
-   "valor": 115356,
+   "valor": 115359,
    "unidade": "focos",
    "periodo_inicio": "2026-06-29",
    "periodo_fim": "2026-11-29",
@@ -29,18 +29,18 @@
   },
   {
    "id": "dias_alerta_laranja_vermelho",
-   "valor": 53,
+   "valor": 54,
    "unidade": "dias",
    "periodo_inicio": "2026-09-15",
-   "periodo_fim": "2026-11-29",
-   "n": 72,
+   "periodo_fim": "2026-11-30",
+   "n": 73,
    "fonte": "Inmet (avisos meteorológicos, consulta diária guardada pelo MARÉ)",
    "sem_coleta": false,
    "motivo": null,
    "periodo_molde": "imprensa.numeros.periodo.dias_observados",
    "periodo_vars": {
     "data": "15/09/2026",
-    "n": 72
+    "n": 73
    }
   },
   {
@@ -225,7 +225,7 @@
   },
   {
    "id": "diarreia",
-   "valor": 429864,
+   "valor": 429892,
    "unidade": "atendimentos",
    "periodo_inicio": "2026-07-01",
    "periodo_fim": "2026-08-31",
@@ -504,14 +504,14 @@
    "id": "municipios_alerta_cemaden",
    "grupo": "risco_agora",
    "rotulo": "Municípios sob alerta do Cemaden",
-   "valor": 16,
+   "valor": 18,
    "unidade": null,
    "sem_coleta": false,
    "periodo": null,
-   "referencia": "29/11/2026 22:35",
+   "referencia": "30/11/2026 05:50",
    "fonte": "Cemaden",
    "url_fonte": "https://www.gov.br/cemaden/pt-br",
-   "consultado_em": "29/11/2026 22:35",
+   "consultado_em": "30/11/2026 05:50",
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
@@ -524,14 +524,14 @@
    "id": "municipios_aviso_inmet",
    "grupo": "risco_agora",
    "rotulo": "Municípios sob aviso do Inmet",
-   "valor": 1487,
+   "valor": 2737,
    "unidade": null,
    "sem_coleta": false,
    "periodo": null,
-   "referencia": "29/11/2026 22:35",
+   "referencia": "30/11/2026 05:50",
    "fonte": "Inmet",
    "url_fonte": "https://portal.inmet.gov.br/",
-   "consultado_em": "29/11/2026 22:35",
+   "consultado_em": "30/11/2026 05:50",
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
@@ -544,12 +544,12 @@
    "id": "focos_24h",
    "grupo": "risco_agora",
    "rotulo": "Focos de calor detectados nas últimas 24 horas",
-   "valor": 14366,
+   "valor": 15270,
    "sem_coleta": false,
    "periodo": null,
    "fonte": "Programa Queimadas (INPE)",
    "url_fonte": "https://terrabrasilis.dpi.inpe.br/queimadas/portal/",
-   "consultado_em": "29/11/2026",
+   "consultado_em": "30/11/2026",
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
@@ -558,67 +558,67 @@
    "lista": [
     {
      "uf": "PA",
-     "valor": 7863
+     "valor": 8152
     },
     {
      "uf": "MA",
-     "valor": 2284
+     "valor": 2468
     },
     {
      "uf": "AP",
-     "valor": 1435
+     "valor": 1599
     },
     {
      "uf": "PI",
-     "valor": 686
+     "valor": 802
     },
     {
      "uf": "CE",
-     "valor": 564
+     "valor": 628
     },
     {
      "uf": "BA",
-     "valor": 531
+     "valor": 544
     },
     {
      "uf": "TO",
-     "valor": 266
+     "valor": 283
     },
     {
      "uf": "PE",
-     "valor": 211
+     "valor": 219
     },
     {
      "uf": "MG",
-     "valor": 96
-    },
-    {
-     "uf": "GO",
-     "valor": 80
-    },
-    {
-     "uf": "PB",
-     "valor": 78
+     "valor": 98
     },
     {
      "uf": "AL",
-     "valor": 65
+     "valor": 92
+    },
+    {
+     "uf": "PB",
+     "valor": 85
+    },
+    {
+     "uf": "GO",
+     "valor": 83
     },
     {
      "uf": "SE",
-     "valor": 52
+     "valor": 53
     },
     {
      "uf": "AM",
-     "valor": 46
+     "valor": 52
     },
     {
      "uf": "RN",
-     "valor": 27
+     "valor": 29
     },
     {
      "uf": "RS",
-     "valor": 23
+     "valor": 24
     },
     {
      "uf": "MT",
@@ -657,18 +657,18 @@
    "id": "temperatura_desvio_capital",
    "grupo": "risco_agora",
    "rotulo": "A maior diferença de temperatura máxima em relação ao normal, em grau Celsius",
-   "valor": 4.3,
+   "valor": 4.9,
    "unidade": "°C",
    "sem_coleta": false,
    "periodo": null,
-   "referencia": "29/11/2026",
+   "referencia": "30/11/2026",
    "fonte": "Inmet (previsão para as capitais e normal de 1991 a 2020)",
    "url_fonte": null,
-   "consultado_em": "29/11/2026",
+   "consultado_em": "30/11/2026",
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
-   "nota": "máxima prevista de 32.0 °C contra a média de 27.7 °C do mês; 24 capital(is) com normal publicada",
+   "nota": "máxima prevista de 38.0 °C contra a média de 33.1 °C do mês; 24 capital(is) com normal publicada",
    "secundaria": null,
    "lista": [],
    "pagina_de_origem": "monitor-de-riscos.html"
