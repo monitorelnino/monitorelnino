@@ -310,7 +310,8 @@ def classificar_trechos_consorciado(texto: str, candidatos_uf: dict) -> tuple:
         numero, tipo, pos = d["numero"], d["tipo"], d["pos"]
         nome_mun, ibge = localizar_municipio(texto, pos, candidatos_uf)
         decretos.append({"decreto": f"Decreto nº {numero}", "tipo": tipo.lower(),
-                         "municipio": nome_mun, "ibge": ibge, "trecho": texto[max(0, pos - 60):pos + 240]})
+                         "municipio": nome_mun, "ibge": ibge, "trecho": texto[max(0, pos - 60):pos + 240],
+                         "data_ato_lida": d["data"]})
     for m in PAD_PLANO.finditer(texto):
         nome_mun, ibge = localizar_municipio(texto, m.start(), candidatos_uf)
         pistas.append({"municipio": nome_mun, "ibge": ibge, "trecho": texto[max(0, m.start() - 100):m.end() + 160]})
@@ -523,7 +524,7 @@ def coletar_fonte(uf: str, slug: str, nome_fonte: str, desde_iso: str, ate_iso: 
                 d.update({"data": data_br_de(dia), "data_publicacao": data_br_de(dia),
                           "url": ed["url_pdf"], "hash_evidencia": h,
                           "fonte": nome_fonte, "uf": uf})
-                ato = data_do_ato_no_trecho(d.get("trecho"), dia)
+                ato = d.pop("data_ato_lida", "") or data_do_ato_no_trecho(d.get("trecho"), dia)
                 if ato:
                     d["data_ato"] = ato
                 decretos_todos.append(d)

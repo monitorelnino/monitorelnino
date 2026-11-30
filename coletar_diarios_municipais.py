@@ -335,7 +335,8 @@ def _varrer(alvo, por_cod, desde, atos, pistas, vistos, vistos_pistas):
         preservar_texto_integral(h, (dados or {}).get("gazettes", []), "coletar_diarios_municipais")
         decretos, pist = classificar_trechos(parse_qd(dados))
         for d in decretos:
-            dbr = iso_para_br(d["data"]); chave = (ref["nome"], ref["uf"], dbr, d["tipo"])
+            dbr = d.get("data_ato") or iso_para_br(d["data"])   # a data do próprio decreto, quando o texto a traz (30/11/2026)
+            chave = (ref["nome"], ref["uf"], dbr, d["tipo"])
             if chave in vistos:
                 continue
             atos["eventos"].append({"nome": ref["nome"], "uf": ref["uf"], "ibge": cod, "data": dbr, "causa": d["tipo"],
