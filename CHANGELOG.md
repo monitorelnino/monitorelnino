@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2245 · Regra de mesclagem dos atos de resposta
+
+O resolvedor de conflitos da rodada passa a unir `data/atos_resposta.json` ato por ato, pela base comum: ato novo de qualquer lado entra, campo mudado por um lado só entra, e mudança dos dois lados no mesmo campo, remoção contra mudança ou ato repetido são recusados.
+
 ## 2026-11-30 · #2243 · Buscador 2: a tranche sem título passa a filtrar em todo bloco
 
 A tranche de reprocessamento só tirava as pistas com título na primeira leitura da fila; a releitura entre blocos voltava a elas e fazia busca no veículo sem resultado. O filtro agora vale em cada leitura.
