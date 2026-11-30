@@ -93919,21 +93919,34 @@
    "ibge": "3538303",
    "nome": "Piquerobi",
    "uf": "SP",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "29/10/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DIOENET)",
+     "url": "https://www.dioenet.com.br/uploads/diarios/138d3c470002c5ca398da839760fb705?utm_edicao=907",
+     "data": "29/10/2026",
+     "decreto": "Decreto municipal nº 062/2026",
+     "hash": "f27d5568876c314bebe656e6bd2e8162d2c19cfe4ff21cde0060a91378c83e9a"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 32
   },
   "2310902": {
    "ibge": "2310902",
@@ -95457,21 +95470,42 @@
    "ibge": "3539707",
    "nome": "Platina",
    "uf": "SP",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "23/09/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DIOENET)",
+     "url": "https://www.govbrdioenet.com.br/uploads/view/35498?utm_edicao=1279",
+     "data": "23/09/2026",
+     "decreto": "Decreto municipal nº 2213",
+     "hash": "c0ed6db5c762f75e14185a8a8908e87907d37f59709c1bbb3dd127a5390a9e59"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DIOENET)",
+     "url": "https://www.govbrdioenet.com.br/uploads/view/35800?utm_edicao=1300",
+     "data": "06/11/2026",
+     "decreto": "Decreto municipal nº 2220",
+     "hash": "71e65af55f915641870042669ca569f5e33383c721492fdf61b0543f213f025a"
+    }
+   ],
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 68
   },
   "3539806": {
    "ibge": "3539806",
