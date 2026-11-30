@@ -120,7 +120,7 @@ import funil
 from coletores_base import (carimbar_atos, UA, preservar_evidencia, log_busca, registrar_lacuna,
                             marcar_fonte_consultada, referencia_ibge, ler, gravar, rodar_autoteste,
                             CANAIS_ATO, hoje_editorial, normalizar_nome, data_br_de,
-                            data_do_ato_no_trecho)
+                            data_do_ato_no_trecho, decretos_declaratorios)
 from scripts.pistas import sincronizar as sincronizar_pistas  # 05/10/2026: a fila tem UMA porta
 from classificar_pista_civil import triagem_completa
 
@@ -189,7 +189,6 @@ URL_CALENDARIO = "https://www.diariomunicipal.com.br/{slug}/materia/calendario"
 URL_CALENDARIO_EXTRA = "https://www.diariomunicipal.com.br/{slug}/materia/calendario/extra"
 TERMOS_RESPOSTA = ['"situação de emergência"', '"estado de calamidade pública"']
 TERMOS_PISTA = ['"plano de contingência"', '"El Niño"', '"plano de ação"']
-PAD_DECRETO = re.compile(r"decreto\s+(?:municipal\s+)?n[ºo°\.]?\s*([\d\.\/-]+)[^.]{0,200}?(situa[çc][ãa]o de emerg[êe]ncia|estado de calamidade p[úu]blica)", re.I)
 PAD_PLANO = re.compile(r"plano\s+(?:municipal\s+)?de\s+conting[êe]ncia[^.]{0,160}", re.I)
 # 25/09/2026: um diário de associação municipal publica em dia útil. Zero edições em cinco dias
 # úteis é fonte fora do ar ou slug mudado — não "não publicaram".
@@ -307,9 +306,8 @@ def classificar_trechos_consorciado(texto: str, candidatos_uf: dict) -> tuple:
     # no diário inteiro — "31" está num CNPJ, "633" numa data, "011" em outra portaria —, e o
     # cabeçalho mais próximo antes daquela posição falsa é de outro município. `finditer` dá a
     # posição do PRÓPRIO decreto, que é o que a atribuição precisa.
-    for m in PAD_DECRETO.finditer(texto):
-        numero, tipo = m.group(1), m.group(2)
-        pos = m.start()
+    for d in decretos_declaratorios(texto):
+        numero, tipo, pos = d["numero"], d["tipo"], d["pos"]
         nome_mun, ibge = localizar_municipio(texto, pos, candidatos_uf)
         decretos.append({"decreto": f"Decreto nº {numero}", "tipo": tipo.lower(),
                          "municipio": nome_mun, "ibge": ibge, "trecho": texto[max(0, pos - 60):pos + 240]})
