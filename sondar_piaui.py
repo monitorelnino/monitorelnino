@@ -18,7 +18,7 @@ ocultos = dict(re.findall(r'(?i)<input[^>]*type="hidden"[^>]*name="(\w+)"[^>]*va
 print("ocultos:", {k: v for k, v in ocultos.items() if not k.startswith("data_")})
 for doc, ate in (("emerg", "30/11/2026"), ("calamidade", "30/11/2026")):
     campos = dict(ocultos)
-    campos.update({"nmgp_opcao": "busca", "nomedoc": doc, "nomedoc_cond": "qp", "nomeentidade": "", "nomemunicipio": "",
+    campos.update({"nmgp_opcao": "busca", "nomedoc": doc, "nomedoc_cond": "qp", "nomeentidade": "Prefeitura##@@Prefeitura", "nomemunicipio": "",
                    "data_cond": "bw", "data_dia_de": "29/06/2026", "data_dia_ate": ate, "numedicao": "", "codigo": "",
                    "bprocessa": "pesq", "form_condicao": "3"})
     r = sessao_post(opener, BASE + "ConPublicacaoGeral.php", campos).decode("latin-1", "replace")
