@@ -217,6 +217,14 @@ def linhas_do_log(caminho: pathlib.Path, contendo: tuple = ()):
     return saida
 
 
+def linhas_do_funil(hoje: datetime.date) -> list:
+    """As linhas do funil no log do mês passado e deste. Na virada do mês o log novo nasce vazio, e ler só ele
+    zerava os quatro canais de todas as UFs até a bateria seguinte (30/11/2026)."""
+    marcas = ("funil_saude/", "canal 2 em")
+    return (linhas_do_log(mes_do_log(hoje.replace(day=1) - datetime.timedelta(days=1)), marcas)
+            + linhas_do_log(mes_do_log(hoje), marcas))
+
+
 def main() -> int:
     if "--autoteste" in sys.argv:
         return autoteste()
@@ -229,7 +237,7 @@ def main() -> int:
     registros = {}
     for f in sorted((DATA / "doe_edicoes").glob("*.json")) if (DATA / "doe_edicoes").exists() else []:
         registros[f.stem] = ler(f, {}) or {}
-    canais = unir_canais(canais_por_uf(linhas_do_log(mes_do_log(hoje))),
+    canais = unir_canais(canais_por_uf(linhas_do_funil(hoje)),
                          canal2_do_localizador(registros))
     quadro = estado_das_ufs(monitor, canais)
     for linha in relatorio(quadro):

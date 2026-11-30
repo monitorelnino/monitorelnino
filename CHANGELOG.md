@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2259 · Juiz e fechamento da saúde
+Pista recusada por muro de robô voltava ao juiz de saúde toda semana como se fosse queda de rede; agora fica com o veredito. O fechamento da saúde lia só o log do mês corrente e, na virada do mês, contaria as 27 UFs como não verificadas; passa a ler também o mês anterior.
+
 ## 2026-11-30 · #2258 · Leitor do diário das prefeituras no DIOENET
 Novo `coletar_diarios_dioenet.py` lê o diário oficial das 14 prefeituras, em sete estados, que publicam no DIOENET, pelo link do site de cada uma. A cidade é conferida na página; a busca do próprio portal acha as edições com emergência, calamidade ou contingência, e o PDF de cada uma passa pela regra única de decreto.
 

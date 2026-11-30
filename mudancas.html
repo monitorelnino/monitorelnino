@@ -44,6 +44,10 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>30/11/2026 · Leitor do diário das prefeituras no DIOENET</dt>
+      <dd>Novo `coletar_diarios_dioenet.py` lê o diário oficial das 14 prefeituras, em sete estados, que publicam no DIOENET, pelo link do site de cada uma. A cidade é conferida na página; a busca do próprio portal acha as edições com emergência, calamidade ou contingência, e o PDF de cada uma passa pela regra única de decreto.</dd>
+      <dt>30/11/2026 · Série diária do excesso de calor desde 29/06</dt>
+      <dd>O coletor de saúde guardava só o dia do Painel Nacional de Excesso de Calor e apagava o anterior. Agora grava a série diária desde o início do ciclo, lida do painel por data: totais por estado e do país, municípios fora de Normal e dias por município e classe. Só entra dia fechado e com a data pedida; até 40 dias por noite.</dd>
       <dt>30/11/2026 · Internações por asma e DPOC no lugar de T59</dt>
       <dd>Por decisão da editoria, o SIH deixa de contar T59 (efeito tóxico de gases, de 0 a 3 internações por UF ao mês) e passa a contar asma, DPOC e outras doenças crônicas das vias aéreas inferiores (J40 a J47). Desnutrição (E40 a E46) também passa a ser contada. O histórico desde 2019 é relido nas próximas noites; o cartão novo entra com a série completa.</dd>
       <dt>30/11/2026 · Funil de saúde estadual volta a cobrir os 27 estados</dt>
@@ -160,10 +164,6 @@
       <dd>A busca de contratações no PNCP passa a ter teto de 20 minutos por município. Na válvula de Pernambuco, Recife consumiu os 120 minutos e nenhum município foi lido. Passado o teto, sem achado é erro (não ausência) e o município vai ao fim da fila; com achado, vale o que foi lido.</dd>
       <dt>25/11/2026 · Cartão do município: linhas de autodeclaração</dt>
       <dd>O cartão do município, na página inicial e em Prefeituras, mostra o que ele declarou ao Indicador de Capacidade Municipal da Defesa Civil Nacional (2026), à pesquisa MUNIC do IBGE (2020) e ao S2iD, com a fonte do indicador em link. Quando o município declarou ter plano e o documento não foi localizado, a linha diz isso até o corte. Uma função só monta as linhas; os moldes vivem no catálogo.</dd>
-      <dt>25/11/2026 · Cartão do município: autodeclaração de plano</dt>
-      <dd>O arquivo do cartão passa a trazer o que cada município declarou sobre ter plano de contingência: ICM/Sedec de 2026 (sim ou não), MUNIC/IBGE de 2020 (quando sim) e a data do plano registrado no S2iD, com nome e edição das fontes. São 2.573 os que declaram ter; em 2.060 deles o plano não foi localizado até o corte. Declarar não muda a categoria do município. A frase na página entra em seguida.</dd>
-      <dt>25/11/2026 · Juiz: a data do plano é a que o documento informa</dt>
-      <dd>O juiz dava ao plano sem ato o primeiro ano do texto: nos 452 planos do RS, 198 ficavam só com o ano e 22 ganhavam ano de evento, de censo ou de lei citada. `data_do_plano.py` lê a data onde o documento se data (atualização, versão, capa, fecho, assinatura), para o MARÉ Legal e o Saúde. Registro já publicado não é redatado: o efeito é medido à parte, para decisão da editoria. METODOLOGIA §129.</dd>
     </dl>
   </section>
 </main>
