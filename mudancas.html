@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>30/11/2026 · Leitor do diário DiOE</dt>
+      <dd>Novo `coletar_diarios_dosp.py` lê o diário oficial das 137 prefeituras que publicam na plataforma DiOE (136 em SP, uma em MG), pelo link do site de cada prefeitura. Busca situação de emergência, calamidade e plano de contingência desde 29/06/2026: decreto vai a `atos_resposta`, plano vira pista, falha vira lacuna. Os três leitores de diário passam a contar só o próprio decreto que declara emergência; citação, revogação e Covid ficam fora.</dd>
       <dt>30/11/2026 · Buscador 2: tranche do reprocessamento só sem título</dt>
       <dd>O reprocessamento das pistas antigas passa a ter a flag `--sem-titulo`: a tranche de 1.456 pistas sem título roda sem busca no veículo, que precisa do título. As 162 com título seguem suspensas até haver rota de busca.</dd>
       <dt>30/11/2026 · Relógio da nuvem mudo vira aviso</dt>
@@ -162,8 +164,6 @@
       <dd>Na abertura de 25/11 o relógio e o tique oportunista da válvula montaram o plano antes de qualquer disparo e dispararam a noite inteira duas vezes; a segunda cópia do DOE incremental perdeu o commit em `saude_sinais.json`. Agora cada item é reconferido contra as execuções do seu workflow logo antes do disparo, e o que outro observador já disparou é pulado.</dd>
       <dt>25/11/2026 · Juiz 1.8 (rodada J18): ano partido pelo OCR lê-se inteiro</dt>
       <dd>A leitura da versão do plano junta dígitos separados pelo OCR (&quot;Versão 201 8&quot; lê-se 2018). Antes, a versão sumia e o ano vinha de outro trecho do documento (2067, Tobias Barreto/SE). Trava nova no autoteste do juiz: 117 travas. Produção (codebook 1.7) não muda; a rodada paralela rejulga depois do merge.</dd>
-      <dt>25/11/2026 · Publicador segue o rebase depois de unir e regenerar</dt>
-      <dd>Na noite 24→25 o publicador perdeu o commit nas cinco tentativas: depois de unir o conflito e regenerar os derivados, punha no índice só os caminhos com escritor declarado, e o cartão, as páginas e os PDFs regenerados travavam o rebase. O laço passa a pôr no índice todo arquivo rastreado que a regeneração mudou. Falha F101; ensaio 31.</dd>
     </dl>
   </section>
 </main>
