@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2243 · Buscador 2: a tranche sem título passa a filtrar em todo bloco
+
+A tranche de reprocessamento só tirava as pistas com título na primeira leitura da fila; a releitura entre blocos voltava a elas e fazia busca no veículo sem resultado. O filtro agora vale em cada leitura.
+
 ## 2026-11-30 · #2242 · Leitor do diário da plataforma Ágape
 
 Novo `coletar_diarios_agape.py` lê o diário oficial das 22 prefeituras (21 em Sergipe, uma em Alagoas) que publicam no AgDiario, pelo link do site de cada prefeitura, com o endereço conferido pelo nome da entidade. Dia com emergência, calamidade ou contingência no resumo dos atos leva ao PDF da edição: decreto vai a `atos_resposta`, plano vira pista.

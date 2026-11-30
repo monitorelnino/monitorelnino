@@ -44,6 +44,10 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>30/11/2026 · Buscador 2: a tranche sem título passa a filtrar em todo bloco</dt>
+      <dd>A tranche de reprocessamento só tirava as pistas com título na primeira leitura da fila; a releitura entre blocos voltava a elas e fazia busca no veículo sem resultado. O filtro agora vale em cada leitura.</dd>
+      <dt>30/11/2026 · Leitor do diário da plataforma Ágape</dt>
+      <dd>Novo `coletar_diarios_agape.py` lê o diário oficial das 22 prefeituras (21 em Sergipe, uma em Alagoas) que publicam no AgDiario, pelo link do site de cada prefeitura, com o endereço conferido pelo nome da entidade. Dia com emergência, calamidade ou contingência no resumo dos atos leva ao PDF da edição: decreto vai a `atos_resposta`, plano vira pista.</dd>
       <dt>30/11/2026 · Leitor do diário da plataforma IO</dt>
       <dd>Novo `coletar_diarios_io.py` lê o diário oficial das 23 prefeituras (22 na Bahia, uma em Alagoas) que publicam na plataforma do IO, pelo link do site de cada prefeitura. Procura emergência, calamidade e plano de contingência no sumário das edições desde 29/06/2026 e lê o PDF de cada edição achada: decreto vai a `atos_resposta`, plano vira pista.</dd>
       <dt>30/11/2026 · Leitor do diário dos municípios do ES</dt>
@@ -160,10 +164,6 @@
       <dd>O reprocessamento do Buscador 2 tratava como vista a pista cuja busca caiu na rede, porque a marca do dia era gravada antes do resultado. Agora só a busca que termina (achado, nada ou recusa da fonte) conta como vista; a queda volta ao reprocessamento. Autoteste com caso novo.</dd>
       <dt>25/11/2026 · Portarias de recursos: resposta, art. 1º e retificação</dt>
       <dd>O coletor só consultava &quot;Autoriza a transferência de recursos&quot; e perdia as portarias de resposta (&quot;Autoriza o empenho e a transferência&quot;): 745 atos contra 624 de 26/04 a 23/11. Passa a ler as duas redações, o município e o valor do art. 1º, a retificação como correção do ato citado e um ato por número e processo. Não casado deixa de acumular; Segredo/RS deixa de contar duas vezes. Janela ou ato que falha é relido na rodada seguinte.</dd>
-      <dt>25/11/2026 · A `main` se sela sozinha</dt>
-      <dd>O publicador passa a regenerar e commitar o mapa do código junto com o manifesto e a página de mudanças. No push da `main`, entre o merge de um PR e a publicação seguinte, derivado velho passa com aviso; depois da publicação volta a reprovar. Ensaio 33 e falha F103.</dd>
-      <dt>25/11/2026 · Prévia: o relatório lê o código de saída do deploy</dt>
-      <dd>Em `publicar_previa.yml` o redirecionamento estava no `rm` depois do deploy: `codigo_saida` era o do `rm` (sempre 0) e o filtro lia arquivo vazio. A saída do deploy volta ao arquivo e o código é o dele. O veredito (&quot;Deploy is live&quot;) não muda. Item 6 do handover de erros do GitHub: o &quot;Site not found&quot; de 18/11 foi 1 em 4.073 prévias, sem corrida com a renomeação.</dd>
     </dl>
   </section>
 </main>
