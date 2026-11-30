@@ -26,7 +26,7 @@ USO
 """
 import json, re, sys, urllib.parse
 
-from coletores_base import (carimbar_atos, buscar, preservar_evidencia, log_busca, registrar_lacuna,
+from coletores_base import (desde_de, carimbar_atos, buscar, preservar_evidencia, log_busca, registrar_lacuna,
                             referencia_ibge, ler, gravar, rodar_autoteste, hoje_editorial, normalizar_nome,
                             decretos_declaratorios, INICIO_DO_CICLO, RAIZ)
 from coletar_diarios_consorciados import localizar_municipio, candidatos_da_uf, PAD_PLANO
@@ -255,5 +255,5 @@ def autoteste() -> int:
 if __name__ == "__main__":
     if "--autoteste" in sys.argv:
         sys.exit(autoteste())
-    desde = sys.argv[sys.argv.index("--desde") + 1] if "--desde" in sys.argv else INICIO_DO_CICLO
+    desde = desde_de(sys.argv, INICIO_DO_CICLO)   # --desde AAAA-MM-DD ou --ultimos-dias N (elo da noite)
     coletar(desde)
