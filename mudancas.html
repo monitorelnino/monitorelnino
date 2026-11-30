@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>30/11/2026 · Leitor do diário da plataforma IO</dt>
+      <dd>Novo `coletar_diarios_io.py` lê o diário oficial das 23 prefeituras (22 na Bahia, uma em Alagoas) que publicam na plataforma do IO, pelo link do site de cada prefeitura. Procura emergência, calamidade e plano de contingência no sumário das edições desde 29/06/2026 e lê o PDF de cada edição achada: decreto vai a `atos_resposta`, plano vira pista.</dd>
       <dt>30/11/2026 · Leitor do diário dos municípios do ES</dt>
       <dd>Novo `coletar_diarios_amunes.py` lê o Diário Oficial dos Municípios do Espírito Santo (AMUNES) pela busca pública da Imprensa Oficial do ES, que traz o texto de cada página. Decreto de emergência vai a `atos_resposta` com o município do cabeçalho ou do próprio ato; sem município, não entra. Plano de contingência vira pista.</dd>
       <dt>30/11/2026 · Fila paralela J18: pista só-URL entra no lote</dt>
@@ -162,8 +164,6 @@
       <dd>O publicador passa a regenerar e commitar o mapa do código junto com o manifesto e a página de mudanças. No push da `main`, entre o merge de um PR e a publicação seguinte, derivado velho passa com aviso; depois da publicação volta a reprovar. Ensaio 33 e falha F103.</dd>
       <dt>25/11/2026 · Prévia: o relatório lê o código de saída do deploy</dt>
       <dd>Em `publicar_previa.yml` o redirecionamento estava no `rm` depois do deploy: `codigo_saida` era o do `rm` (sempre 0) e o filtro lia arquivo vazio. A saída do deploy volta ao arquivo e o código é o dele. O veredito (&quot;Deploy is live&quot;) não muda. Item 6 do handover de erros do GitHub: o &quot;Site not found&quot; de 18/11 foi 1 em 4.073 prévias, sem corrida com a renomeação.</dd>
-      <dt>25/11/2026 · Válvula não comita o log da corrente</dt>
-      <dd>O PR de dado da válvula levava as próprias linhas de `data/saude_pipeline.json`; de dia a publicação anexa ao mesmo log a cada run e o #2078 conflitou três vezes no GitHub. No commit do `_coletor.yml`, o ramo `coleta-dia/*` devolve o log à base; as linhas da válvula ficam no resumo do job. F102 no catálogo; ensaio 32.</dd>
     </dl>
   </section>
 </main>
