@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Diário Oficial</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <script type="text/javascript"
+            src="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.js"></script>
+    <link rel="stylesheet" type="text/css"
+          href="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.15/jquery.mask.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/date-time/moment.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrap.min.js"></script>
+    <!--<script src=""></script>-->
+
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/js/bootstrap-datepicker.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/locales/bootstrap-datepicker.pt-BR.min.js"></script>
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/bootstrap.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/style.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/custom.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/build.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/dataTables.bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
+          integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/datepicker/css/bootstrap-datepicker.min.css"
+          rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/css/bootstrapValidator.min.css" rel="stylesheet">
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/js/bootstrapValidator.min.js"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700" rel="stylesheet">
+    <link rel="shortcut icon" href="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-azul.png"
+          type="image/png">
+</head>
+<body>
+<section id="head">
+    <div class="barra-topo"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 col-md-offset-2">
+                <div class="col-md-3 logo">
+                                            <img src="https://painel.siganet.net.br/upload/0000000002/cms/images/thumbs/500x153_logo.jpg"
+                             alt="logo">
+                                    </div>
+
+                <div class="col-md-9 logo">
+                                            <p>Federação dos Municípios do Estado do Maranhão</p>
+                                    </div>
+            </div>
+        </div>
+        <div class="row">
+
+
+            <!--div class="col-md-3 vlibras">
+              <span id="brasil-vlibras">
+                <img class="img-responsive" src="img/libras.png" alt="Prefeitura de Araucária" />
+                <a href="http://www.vlibras.gov.br"><span class="link-vlibras">
+                  <img src="http://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras
+                </span></a>
+              </span>
+              <div class="header-accessibility">
+                <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
+                <a href="#altocontraste" id="altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+            </div>
+            </div-->
+
+        </div>
+    </div>
+</section>
+<section class="menu_flutuante" style="position: absolute; top: 160px;">
+    <nav>
+
+        <ul>
+            <a href="https://diariooficial.famem.org.br/acessibilidade/acessibilidade/">
+                <li class="flutuante_libras" data-href="#home">
+                    <div class="barra-vlibras">
+                        <img src="https://diariooficial.famem.org.br/assets/000000/images/libras.png" alt="">
+                        <span>VLibras</span>
+                        <span id="barra-brasil-vlibras">
+                                <span class="barra-link-vlibras">
+                                    <img src="https://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras.
+                                </span>
+                            </span>
+                    </div>
+                </li>
+            </a>
+
+            <!-- <li  class="flutuante_servicos iconflutfw-sistema">
+                 <i class="fas fa-adjust"></i>
+                 <span><a href="#altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+                     </span>
+             </li>-->
+            <a href="https://diariooficial.famem.org.br/">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </li>
+            </a>
+            <a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fa fa-book" aria-hidden="true"></i>
+                    <span>Todas as edições</span>
+                </li>
+            </a>
+
+                            <a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                        <span>Publicações</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/calendario">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-calendar" aria-hidden="true"></i>
+                        <span>Calendário</span>
+                    </li>
+                </a>
+            
+                            <a href="https://diariooficial.famem.org.br/dom/dom/adesao">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-user" aria-hidden="true"></i>
+                        <span>Adesão municipal</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/normas">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-upload" aria-hidden="true"></i>
+                        <span>Normas de envio</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fas fa-pencil-alt"></i>
+                        <span>O que e onde publicar</span>
+                    </li>
+                </a>
+                        <a target="_blank" href="https://painel.siganet.net.br">
+                <li class="flutuante_servicos iconflutfw-sistema" data-href="#home">
+                    <i class="fa fa-lock" aria-hidden="true"></i>
+                    <span>Sistema</span>
+                </li>
+            </a>
+        </ul>
+    </nav>
+</section>
+<section id="internas-baixar-bg">
+</section>
+<section id="interna-baixar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--<div class="col-md-4">
+                <ol class="breadcrumb">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Library</a></li>
+                    <li class="active">Data</li>
+                </ol>
+            </div>-->
+            <div class="col-md-4 col-md-offset-2 btn-baixar">
+    <div>
+        <img src="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-branco.png" alt="">
+        <h2 style="font-size: small" ><b>Vol. 20, Nº. 3988/2026</b><br>30 de novembro de 2026</h2>
+        <a target="_blank" href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3988-assinado.pdf">
+            <button type="button" class="btn btn-default btn-lg">Baixar<span class="glyphicon glyphicon-download-alt" aria-hidden="true"></span>
+            </button>
+        </a>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section id="sidebar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--menu lateral-->
+                        <div class="col-md-offset-2 col-md-9 row tabela-resultados">
+                <div class="alert alert-info">
+                    <p>
+                        <span class="glyphicon glyphicon-map-marker"></span> Prefeitura Municipal de Balsas                    </p>
+                    <p><span class="glyphicon glyphicon-info-sign"></span>
+                        <strong>ANO XX Nº 3965                            :</strong>
+                                                <a target="_blank"
+                           href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3965-assinado.pdf">(Download) </a>
+                    <p><span class="glyphicon glyphicon-calendar"></span> <strong>Data de publicação:</strong>
+                        <time datetime="00:00">26 de outubro de 2026</time>
+                    </p>
+                    <p><span class="glyphicon glyphicon-barcode"></span> <strong>Código Identificador:</strong>
+                        7aaee487870a2138884adbb6c43d2ac8                    </p>
+                </div>
+                                <h4>MINUTA DO TERMO DE CONVÊNIO DE COOPERAÇÃO ADMINISTRATIVA, TÉCNICA E OPERACIONAL Nº 001/2026</h4>
+                <p><p>CONV&Ecirc;NIO QUE ENTRE SI CELEBRAM O DEPARTAMENTO MUNICIPAL DE TR&Acirc;NSITO &ndash; DMT E A GUARDA MUNICIPAL DE BALSAS, OBJETIVANDO A DELEGA&Ccedil;&Atilde;O DE COMPET&Ecirc;NCIAS MUNICIPAIS DE FISCALIZA&Ccedil;&Atilde;O E OPERACIONALIZA&Ccedil;&Atilde;O DO TR&Acirc;NSITO, NOS TERMOS DA LEGISLA&Ccedil;&Atilde;O FEDERAL VIGENTE.</p><p>O DEPARTAMENTO MUNICIPAL DE TR&Acirc;NSITO DE BALSAS, doravante denominado &ldquo;DMT&rdquo;, neste ato representado por seu Diretor Geral, e a GUARDA MUNICIPAL DE BALSAS, doravante denominada &ldquo;GM&rdquo;, neste ato representada por seu Comandante, considerando o que consta do Processo n&ordm; 7786 (Comunica&ccedil;&atilde;o Interna n&ordm; 034/2025), com fundamento no art. 184 da Lei Federal n&ordm; 14.133/2021 (Lei de Licita&ccedil;&otilde;es e Contratos Administrativos), no Artigo 5&ordm;, inciso VI, da Lei Federal n&ordm; 13.022/2014 (Estatuto Geral das Guardas Municipais no Brasil), nos Artigos 23, inciso III, e 25 da Lei Federal n&ordm; 9.503/1997 (C&oacute;digo de Tr&acirc;nsito Brasileiro - CTB), e demais ditames constitucionais e legais, celebram o presente Conv&ecirc;nio mediante as cl&aacute;usulas e condi&ccedil;&otilde;es seguintes.</p><p>CL&Aacute;USULA PRIMEIRA - DO OBJETO</p><p>Este Conv&ecirc;nio tem por objeto a delega&ccedil;&atilde;o &agrave; Guarda Municipal das atividades de fiscaliza&ccedil;&atilde;o e operacionaliza&ccedil;&atilde;o do tr&acirc;nsito, que s&atilde;o de compet&ecirc;ncia do Munic&iacute;pio, conforme o disposto no Artigo 24 do C&oacute;digo de Tr&acirc;nsito Brasileiro. A delega&ccedil;&atilde;o busca o aprimoramento da fiscaliza&ccedil;&atilde;o, da organiza&ccedil;&atilde;o vi&aacute;ria e da seguran&ccedil;a dos mun&iacute;cipes, mediante a coopera&ccedil;&atilde;o t&eacute;cnica e material entre o DMT e a GM.</p><p>CL&Aacute;USULA SEGUNDA - DAS COMPET&Ecirc;NCIAS DELEGADAS</p><p>Para a execu&ccedil;&atilde;o deste ajuste, o DMT delega &agrave; GM o exerc&iacute;cio das atribui&ccedil;&otilde;es constantes no Artigo 24, inciso VI e XVII, da Lei Federal n&ordm; 9.503, de 23 de setembro de 1997, cujas atribui&ccedil;&otilde;es compreendem a execu&ccedil;&atilde;o da fiscaliza&ccedil;&atilde;o de tr&acirc;nsito, a autua&ccedil;&atilde;o e a aplica&ccedil;&atilde;o das medidas administrativas cab&iacute;veis por infra&ccedil;&otilde;es de circula&ccedil;&atilde;o, estacionamento e parada, no exerc&iacute;cio regular do Poder de Pol&iacute;cia de Tr&acirc;nsito.</p><p>Par&aacute;grafo &uacute;nico &ndash; A GM fica autorizada a aplicar penalidade por escrito de multas por infra&ccedil;&atilde;o de circula&ccedil;&atilde;o, estacionamento e parada, devendo o Guarda Municipal atuar na circunscri&ccedil;&atilde;o do Munic&iacute;pio de Balsas e em hor&aacute;rio de trabalho, salvo em casos excepcionais de interesse p&uacute;blico, quando sua a&ccedil;&atilde;o ser&aacute; no sentido de informar a eventual ocorr&ecirc;ncia &agrave; Guarda Municipal, na pessoa de seu Comandante.</p><p>CL&Aacute;USULA TERCEIRA - DAS OBRIGA&Ccedil;&Otilde;ES DOS PART&Iacute;CIPES</p><p>Para a execu&ccedil;&atilde;o do presente Conv&ecirc;nio, os part&iacute;cipes assumem as seguintes obriga&ccedil;&otilde;es, em coopera&ccedil;&atilde;o ou de forma espec&iacute;fica, conforme detalhado nos incisos a seguir.</p><p>I - Caber&aacute; &agrave; GM e ao DMT, em coopera&ccedil;&atilde;o:</p><p>a) Desenvolver as atribui&ccedil;&otilde;es estabelecidas na legisla&ccedil;&atilde;o vigente, com &ecirc;nfase na fiscaliza&ccedil;&atilde;o e operacionaliza&ccedil;&atilde;o do tr&acirc;nsito, por meio da atua&ccedil;&atilde;o dos guardas municipais e dos agentes vinculados ao DMT, nos termos deste conv&ecirc;nio;</p><p>b) Coletar, registrar, analisar e compartilhar mensalmente os dados obtidos durante as atividades de policiamento e fiscaliza&ccedil;&atilde;o de tr&acirc;nsito, incluindo os Boletins de Ocorr&ecirc;ncia de acidentes de tr&acirc;nsito lavrados pela Guarda Municipal, visando manter atualizadas as estat&iacute;sticas de acidentes e aplica&ccedil;&atilde;o de multas, com o objetivo de reduzir os &iacute;ndices de sinistros vi&aacute;rios;</p><p>c) Estabelecer procedimentos para o controle dos tal&otilde;es de AIT (Auto de Infra&ccedil;&atilde;o de Tr&acirc;nsito), fornecidos pelo Departamento Municipal de Tr&acirc;nsito;</p><p>d) Planejar a execu&ccedil;&atilde;o de fiscaliza&ccedil;&atilde;o e opera&ccedil;&atilde;o de grandes eventos realizados nas vias municipais ou que nelas interfiram, onde haja necessidade do emprego concomitante de guardas civis e agentes de tr&acirc;nsito, com anteced&ecirc;ncia m&iacute;nima de 48 horas, exceto para casos emergenciais.</p><p>II - Caber&aacute; &agrave; Guarda Municipal:</p><p>a) Encaminhar ao DMT, por meio de Comunica&ccedil;&atilde;o Interna, no prazo m&aacute;ximo de 3 (tr&ecirc;s) dias &uacute;teis, os recibos dos novos talon&aacute;rios retirados pelos Guardas Municipais, para o devido controle e rastreabilidade;</p><p>b) Restituir ao DMT os talon&aacute;rios finalizados ou em desuso, mesmo que contenham folhas remanescentes, para fins de inutiliza&ccedil;&atilde;o, prevenindo poss&iacute;veis inconsist&ecirc;ncias nas autua&ccedil;&otilde;es decorrentes da utiliza&ccedil;&atilde;o indevida por agentes distintos;</p><p>c) Encaminhar ao DMT, por meio de Comunica&ccedil;&atilde;o Interna, no prazo m&aacute;ximo de 3 (tr&ecirc;s) dias &uacute;teis ap&oacute;s a data de lavratura, os Autos de Infra&ccedil;&atilde;o de Tr&acirc;nsito emitidos pelos Guardas Municipais, para o devido processamento e emiss&atilde;o de notifica&ccedil;&otilde;es aos infratores, conforme os prazos estabelecidos pelo CTB;</p><p>d) Apoiar a fiscaliza&ccedil;&atilde;o do transporte irregular de pessoas, no exerc&iacute;cio das compet&ecirc;ncias delegadas por este conv&ecirc;nio, sempre que for solicitada com anteced&ecirc;ncia suficiente para o planejamento e a mobiliza&ccedil;&atilde;o dos recursos necess&aacute;rios;</p><p>e) Fornecer as informa&ccedil;&otilde;es solicitadas pelas Juntas Administrativas de Recursos de Infra&ccedil;&otilde;es &ndash; JARI e pelo Conselho Estadual de Tr&acirc;nsito &ndash; CETRAN para a instru&ccedil;&atilde;o dos recursos administrativos interpostos contra a aplica&ccedil;&atilde;o de penalidades de tr&acirc;nsito.</p><p>III - Caber&aacute; ao Departamento Municipal de Tr&acirc;nsito (DMT):</p><p>a) Fornecer os talon&aacute;rios para a lavratura dos autos de infra&ccedil;&atilde;o e para a aplica&ccedil;&atilde;o das medidas administrativas previstas no CTB, bem como receb&ecirc;-los preenchidos para processamento conforme a legisla&ccedil;&atilde;o vigente;</p><p>b) Estabelecer normas para as atividades de seus agentes, pertencentes &agrave; sua estrutura organizacional, de modo a evitar conflitos com os integrantes da Guarda Municipal nas atividades conveniadas ou na fiscaliza&ccedil;&atilde;o de tr&acirc;nsito;</p><p>c) Fornecer &agrave; Guarda Municipal as normas t&eacute;cnicas das atividades de fiscaliza&ccedil;&atilde;o e opera&ccedil;&atilde;o de tr&acirc;nsito, elaboradas pelo &oacute;rg&atilde;o executivo municipal de tr&acirc;nsito, contendo informa&ccedil;&otilde;es e elementos que possibilitem a uniformiza&ccedil;&atilde;o dos procedimentos;</p><p>d) Disponibilizar os servi&ccedil;os de infraestrutura de guincho e p&aacute;tio de reten&ccedil;&atilde;o, ou outro local seguro enquanto este n&atilde;o for disponibilizado, para ve&iacute;culos infratores ou em situa&ccedil;&atilde;o de emerg&ecirc;ncia;</p><p>d) Possibilitar a participa&ccedil;&atilde;o de Guardas Municipais em cursos, est&aacute;gios ou outras formas de instru&ccedil;&atilde;o ou treinamento, que se mostrem recomend&aacute;veis ou necess&aacute;rios para o adequado desempenho das atividades previstas neste Conv&ecirc;nio;</p><p>e) Disponibilizar recursos para aprimorar a execu&ccedil;&atilde;o da fiscaliza&ccedil;&atilde;o de tr&acirc;nsito urbano, permitindo o uso do sistema eletr&ocirc;nico de leitura de placas veiculares, bem como providenciar a substitui&ccedil;&atilde;o gradual em caso de ado&ccedil;&atilde;o de novas tecnologias que superem a qualidade do sistema atual, de forma a manter modernos meios de fiscaliza&ccedil;&atilde;o &agrave; disposi&ccedil;&atilde;o da Guarda Municipal.</p><p>CL&Aacute;USULA QUARTA - DA FORMA&Ccedil;&Atilde;O E HABILITA&Ccedil;&Atilde;O</p><p>&Eacute; obrigat&oacute;rio que o Guarda Municipal, ao qual forem conferidas as compet&ecirc;ncias de tr&acirc;nsito, possua o Curso de Forma&ccedil;&atilde;o de Agentes de Tr&acirc;nsito com certifica&ccedil;&atilde;o reconhecida, cuja forma&ccedil;&atilde;o deve incluir aspectos te&oacute;ricos e pr&aacute;ticos relacionados &agrave; fiscaliza&ccedil;&atilde;o, sinaliza&ccedil;&atilde;o, seguran&ccedil;a vi&aacute;ria e procedimentos de abordagem.</p><p>O DMT dever&aacute; disponibilizar acesso ao sistema operacional utilizado para consultas e lavratura de autos de infra&ccedil;&atilde;o exclusivamente aos guardas municipais que forem aprovados no Curso de Forma&ccedil;&atilde;o de Agentes de Tr&acirc;nsito. O acesso ser&aacute; concedido e mantido sob controle do DMT, garantindo a conformidade das atividades com as normas vigentes.</p><p>O DMT dever&aacute; disponibilizar treinamento espec&iacute;fico no aplicativo de lavratura de infra&ccedil;&otilde;es aos guardas municipais alocados na Guarda Municipal ou cedidos ao DMT, visando o correto manuseio da ferramenta e a adequada lavratura das infra&ccedil;&otilde;es de tr&acirc;nsito.</p><p>CL&Aacute;USULA QUINTA - DA GEST&Atilde;O OPERACIONAL E DA AVALIA&Ccedil;&Atilde;O</p><p>O lan&ccedil;amento das infra&ccedil;&otilde;es dever&aacute; ser realizado no sistema em at&eacute; 24 (vinte e quatro) horas ap&oacute;s a ocorr&ecirc;ncia do fato, sendo expressamente vedada a inser&ccedil;&atilde;o de registros com datas retroativas, a fim de garantir a regularidade, a transpar&ecirc;ncia e a rastreabilidade dos procedimentos efetuados.</p><p>Os Guardas Municipais que tiverem 03 (tr&ecirc;s) recursos de infra&ccedil;&atilde;o deferidos pela JARI ou por meio de defesa pr&eacute;via dever&atilde;o, obrigatoriamente, passar por processo de reciclagem para corre&ccedil;&atilde;o de eventuais falhas na lavratura dos autos.</p><p>Caso haja reincid&ecirc;ncia de infra&ccedil;&otilde;es com v&iacute;cios formais ap&oacute;s a reciclagem, o acesso ao sistema de lavratura de infra&ccedil;&otilde;es poder&aacute; ser suspenso ou removido, conforme avalia&ccedil;&atilde;o fundamentada do Diretor Geral do Departamento Municipal de Tr&acirc;nsito.</p><p>A avalia&ccedil;&atilde;o de desempenho referente &agrave;s atividades desenvolvidas no &acirc;mbito do DMT pelos servidores cedidos dever&aacute; ser realizada pelo Diretor-Geral do Departamento Municipal de Tr&acirc;nsito, seguindo o padr&atilde;o estabelecido pela Guarda Municipal para mensura&ccedil;&atilde;o e acompanhamento das atribui&ccedil;&otilde;es.</p><p>CL&Aacute;USULA SEXTA - DA CESS&Atilde;O DE SERVIDORES</p><p>Os guardas municipais que forem cedidos ao DMT, nos termos do Artigo 19 do Estatuto da Guarda Municipal (Lei n&ordm; 13.022/2014), para exercerem suas fun&ccedil;&otilde;es neste Departamento, dever&atilde;o atuar em plena concord&acirc;ncia com as diretrizes e orienta&ccedil;&otilde;es do DMT. O retorno desses servidores &agrave; Guarda Municipal somente ocorrer&aacute; mediante concord&acirc;ncia m&uacute;tua entre o DMT e o comando da Guarda Municipal, para garantir o alinhamento institucional e a continuidade das atividades.</p><p>CL&Aacute;USULA S&Eacute;TIMA - DA ARRECADA&Ccedil;&Atilde;O E DOS VALORES</p><p>Ao DMT competir&aacute;, privativamente, como receita pr&oacute;pria, a arrecada&ccedil;&atilde;o do valor das multas por infra&ccedil;&otilde;es de tr&acirc;nsito de sua compet&ecirc;ncia, bem como as taxas e demais encargos decorrentes.</p><p>O presente Conv&ecirc;nio n&atilde;o implicar&aacute; repasse de recursos financeiros entre as partes envolvidas, sendo que as despesas dele decorrentes onerar&atilde;o as dota&ccedil;&otilde;es or&ccedil;ament&aacute;rias pr&oacute;prias das pastas participantes.</p><p>CL&Aacute;USULA OITAVA - DO CONTROLE E DA FISCALIZA&Ccedil;&Atilde;O</p><p>Os part&iacute;cipes ter&atilde;o os seguintes representantes, encarregados do controle e fiscaliza&ccedil;&atilde;o da execu&ccedil;&atilde;o do presente Conv&ecirc;nio:</p><p>&nbsp;I &ndash; da GM - O Comandante da Guarda Municipal;</p><p>&nbsp;II &ndash; do DMT &ndash;&nbsp;O Diretor do Departamento Municipal de Tr&acirc;nsito;</p><p>Par&aacute;grafo &uacute;nico &ndash; Os representantes dos part&iacute;cipes dever&atilde;o:</p><p>a) responsabilizar-se pelo acompanhamento da execu&ccedil;&atilde;o deste Conv&ecirc;nio, mantendo-se permanentemente dispon&iacute;veis como elementos de liga&ccedil;&atilde;o entre os part&iacute;cipes, adotando todas as provid&ecirc;ncias necess&aacute;rias &agrave; articula&ccedil;&atilde;o e &agrave; resolu&ccedil;&atilde;o de intercorr&ecirc;ncias, de modo a assegurar o &ecirc;xito das opera&ccedil;&otilde;es e a continuidade da parceria;</p><p>b) anotar em registro pr&oacute;prio todas as ocorr&ecirc;ncias relacionadas com a execu&ccedil;&atilde;o deste Conv&ecirc;nio, determinando, ou solicitando a quem de direito, o que for necess&aacute;rio &agrave; regulariza&ccedil;&atilde;o das faltas ou defeitos observados;</p><p>c) adotar as provid&ecirc;ncias para a prorroga&ccedil;&atilde;o ou renova&ccedil;&atilde;o deste Conv&ecirc;nio;</p><p>d) instruir procedimento, na hip&oacute;tese de den&uacute;ncia ou rescis&atilde;o deste Conv&ecirc;nio.</p><p>CL&Aacute;USULA NONA - DA VIG&Ecirc;NCIA, DA RESCIS&Atilde;O E DA DEN&Uacute;NCIA</p><p>O presente Conv&ecirc;nio ter&aacute; vig&ecirc;ncia por um prazo de 5 (cinco) anos, contados a partir da data de sua assinatura, podendo ser renovado por igual per&iacute;odo.</p><p>Par&aacute;grafo &uacute;nico - Este Conv&ecirc;nio ser&aacute; rescindido por infra&ccedil;&atilde;o legal ou descumprimento de suas cl&aacute;usulas e poder&aacute; ser denunciado, por desist&ecirc;ncia unilateral ou consensual, mediante aviso escrito, com anteced&ecirc;ncia m&iacute;nima de 90 (noventa) dias.</p><p>CL&Aacute;USULA D&Eacute;CIMA - DA REVIS&Atilde;O E DO ADITAMENTO</p><p>Havendo legisla&ccedil;&atilde;o superveniente ou interesse dos part&iacute;cipes, mediante solicita&ccedil;&atilde;o escrita e justificada, este Conv&ecirc;nio poder&aacute; ser revisto ou aditado, por meio da celebra&ccedil;&atilde;o de Termo Aditivo.</p><p>CL&Aacute;USULA D&Eacute;CIMA PRIMEIRA - DO FORO</p><p>As d&uacute;vidas que eventualmente surgirem na execu&ccedil;&atilde;o do presente Conv&ecirc;nio, assim como as diverg&ecirc;ncias e casos omissos, ser&atilde;o dirimidas por via de entendimento entre os part&iacute;cipes, ouvidos os respectivos &oacute;rg&atilde;os t&eacute;cnicos.</p><p>E, por estarem certos e ajustados, firmam o presente instrumento em 2 (duas) vias de igual teor e forma, na presen&ccedil;a de 2 (duas) testemunhas, para que surta seus legais e jur&iacute;dicos efeitos.</p><p>Balsas, 19 de outubro de 2026.</p><p>________________________________________________</p><p>Edwin Ara&uacute;jo Fonseca</p><p>Diretor do Departamento Municipal de Tr&acirc;nsito (DMT)</p><p>________________________________________________</p><p>Alex Lobato Melo</p><p>Comandante da Guarda Municipal de Balsas (GM)</p><p>&nbsp;</p><p>TESTEMUNHAS:</p><ol>	<li>&nbsp;</li></ol><p>Nome: ________________________________________</p><p>CPF: ________________________________</p><p>&nbsp;</p><ol>	<li>&nbsp;</li></ol><p>Nome: ________________________________________</p><p>CPF: ________________________________</p><p>&nbsp;</p></p>
+
+            </div>
+        </div>
+    </div>
+</section>
+<section id="rodape">
+    <div class="container-fluid barra-rodape">
+        <div class="container copyright">
+            <div class="row">
+                <div class="col-md-12">
+                    	<!--<span class="icon">
+							<img src="" alt="">
+						</span>-->
+                    <span class="glyphicon glyphicon-lock" aria-hidden="true"></span>
+                                            <span>Certificado Digitalmente e com Carimbo de Tempo</span>
+                                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid" style="background: #f2f2f2">
+                <div class="container menu-rodape">
+            <div class="row">
+                <!--<div class="col-md-4">
+                    <ul>
+                        <span>Busca por categoria</span>
+                        <li><a href="#">Portaria de Nomeação de Servidor</a></li>
+                        <li><a href="#">Concurso Público</a></li>
+                        <li><a href="#">Circular</a></li>
+                        <li><a href="#">Relatórios de Gestão Fiscal</a></li>
+                        <li><a href="#">Errata</a></li>
+                    </ul>
+                </div>-->
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Diário Oficial</span>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/adesao">Adesão Municipal</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/calendario">Calendário de Publicações</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">Edições</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/normas">Normas de Publicação</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">O que e onde publicar?</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/perguntasfrequentes">Perguntas Frequentes</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">Publicações</a></li>
+
+
+                    </ul>
+                </div>
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Links Úteis</span>
+                        <!--<li><a target="_blank" href="#">Atualize seu navegador</a></li>-->
+                        <li><a target="_blank" href="https://www.certisign.com.br/">ICP-BRASIL - Website</a></li>
+                        <li><a target="_blank" href="https://acrobat.adobe.com/br/pt/acrobat/pdf-reader.html">Leitor de PDF</a></li>
+                        <li><a target="_blank" href="http://www.ma.gov.br">Governo do Maranhão</a></li>
+
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <ul>
+                        <span>Endereço</span>
+                        <p>Avenida dos Holandeses, Nº 6, Quadra 08, Calhau<br> SÃO LUÍS - MA<br> CEP: 65071380<br>Fone: 9821095400</p>
+                    </ul>
+
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="logo-rodape">
+                    <a target="_blank" href="http://www.siganet.net.br">
+                        <img src='https://www.siganet.net.br/assets/images/logo.png' alt="Logo" class="img-responsive">
+                    </a>
+                </div>
+            </div>
+        </div>
+            </div>
+
+</section>
+<script>(function(d){var s = d.createElement("script");s.setAttribute("data-account", "FQxOaHJ4IP");s.setAttribute("src", "https://cdn.userway.org/widget.js");(d.body || d.head).appendChild(s);})(document)</script><noscript>Please ensure Javascript is enabled for purposes of <a href="https://userway.org">website accessibility</a></noscript>
+</body>
+</html>
