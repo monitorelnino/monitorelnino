@@ -129,7 +129,7 @@
    "papel": "Focos ativos nas últimas 24 h por UF (contagem publicada pelo INPE).",
    "status": "coletado",
    "consultado_em": "29/11/2026",
-   "documento": "Focos do dia — focos_diario_br_20261128.csv",
+   "documento": "Focos do dia — focos_diario_br_20261129.csv",
    "detalhe": "Focos ativos nas últimas 24 h por UF (contagem publicada pelo INPE)."
   },
   "cemaden_alertas": {
@@ -11666,7 +11666,7 @@
    },
    "fonte": "noaa_nino34_semanal",
    "documento": "Niño 3.4 semanal, semana de 2026-11-18",
-   "consultado_em": "29/11/2026 05:50"
+   "consultado_em": "29/11/2026 22:35"
   }
  },
  "uf": {
@@ -11720,12 +11720,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 12,
+    "focos_24h": 6,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -11734,14 +11734,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Rio Branco",
     "data": "29/11/2026",
     "tmax": 35.0,
     "tmin": 24.0,
-    "resumo": "Claro",
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -11758,16 +11758,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.3,
-     "tmin": 24.1,
-     "umin_pct": 83.0,
-     "pmax_mm": null,
+     "tmax": 32.2,
+     "tmin": 23.7,
+     "umin_pct": 58.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -11811,21 +11811,17 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 150,
+    "focos_24h": 65,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -11834,14 +11830,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Maceió",
     "data": "29/11/2026",
     "tmax": 32.0,
     "tmin": 24.0,
-    "resumo": "Encoberto",
+    "resumo": "Poucas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -11858,16 +11854,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 24.0,
-     "tmin": 21.9,
-     "umin_pct": 91.0,
-     "pmax_mm": null,
+     "tmax": 32.9,
+     "tmin": 21.8,
+     "umin_pct": 52.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -11921,12 +11917,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 63,
+    "focos_24h": 46,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -11935,14 +11931,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Manaus",
     "data": "29/11/2026",
     "tmax": 34.0,
     "tmin": 25.0,
-    "resumo": "Encoberto com chuvisco",
+    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -11959,16 +11955,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.9,
-     "tmin": 25.9,
-     "umin_pct": 83.0,
-     "pmax_mm": null,
+     "tmax": 30.0,
+     "tmin": 24.3,
+     "umin_pct": 67.0,
+     "pmax_mm": 2.8,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -12017,12 +12013,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 1749,
+    "focos_24h": 1435,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -12031,14 +12027,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Macapá",
     "data": "29/11/2026",
     "tmax": 36.0,
     "tmin": 25.0,
-    "resumo": "Encoberto com chuvisco",
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12055,16 +12051,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 28.7,
-     "tmin": 26.6,
-     "umin_pct": 78.0,
-     "pmax_mm": null,
+     "tmax": 34.2,
+     "tmin": 26.2,
+     "umin_pct": 46.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -12109,21 +12105,17 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 636,
+    "focos_24h": 531,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -12132,14 +12124,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Salvador",
     "data": "29/11/2026",
     "tmax": 32.0,
     "tmin": 24.0,
-    "resumo": "Encoberto",
+    "resumo": "Poucas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12156,16 +12148,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.4,
-     "tmin": 24.8,
-     "umin_pct": 77.0,
-     "pmax_mm": null,
+     "tmax": 33.2,
+     "tmin": 24.6,
+     "umin_pct": 47.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -12209,21 +12201,17 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 1043,
+    "focos_24h": 564,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -12232,14 +12220,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Fortaleza",
     "data": "29/11/2026",
     "tmax": 32.0,
     "tmin": 26.0,
-    "resumo": "Muitas nuvens",
+    "resumo": "Poucas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12293,12 +12281,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 0,
+    "focos_24h": 1,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -12307,14 +12295,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Brasília",
     "data": "29/11/2026",
-    "tmax": 33.0,
-    "tmin": 20.0,
-    "resumo": "Encoberto",
+    "tmax": 30.0,
+    "tmin": 19.0,
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12331,16 +12319,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 22.4,
-     "tmin": 19.7,
-     "umin_pct": 77.0,
-     "pmax_mm": null,
-     "marcado_pela_fonte": true,
+     "tmax": 31.6,
+     "tmin": 19.6,
+     "umin_pct": 41.0,
+     "pmax_mm": 0.0,
+     "marcado_pela_fonte": false,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -12382,17 +12370,21 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 0,
-    "graus": {},
-    "exemplos": [],
+    "total": 1,
+    "graus": {
+     "Perigo Potencial": 1
+    },
+    "exemplos": [
+     "Chuvas Intensas"
+    ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
     "focos_24h": 2,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -12401,14 +12393,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Vitória",
     "data": "29/11/2026",
     "tmax": 31.0,
     "tmin": 23.0,
-    "resumo": "Encoberto com chuvisco",
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12425,16 +12417,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 23.5,
+     "tmax": 31.7,
      "tmin": 22.5,
-     "umin_pct": 97.0,
-     "pmax_mm": null,
+     "umin_pct": 63.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -12488,12 +12480,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 22,
+    "focos_24h": 80,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -12502,14 +12494,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Goiânia",
     "data": "29/11/2026",
     "tmax": 31.0,
     "tmin": 22.0,
-    "resumo": "Encoberto com chuvisco",
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12526,16 +12518,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 22.1,
-     "tmin": 20.1,
-     "umin_pct": 87.0,
+     "tmax": 33.4,
+     "tmin": 19.6,
+     "umin_pct": 40.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -12580,21 +12572,17 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 4235,
+    "focos_24h": 2284,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -12603,14 +12591,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "São Luís",
     "data": "29/11/2026",
     "tmax": 35.0,
     "tmin": 26.0,
-    "resumo": "Encoberto",
+    "resumo": "Poucas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12670,34 +12658,42 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 77,
+    "focos_24h": 96,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
-    "total": 4,
+    "total": 14,
     "niveis": {
-     "Moderado": 2,
-     "Alto": 2
+     "Moderado": 11,
+     "Alto": 3
     },
     "municipios": [
+     "CIPOTÂNEA",
+     "CONGONHAS",
+     "EWBANK DA CÂMARA",
      "JUIZ DE FORA",
-     "MATIAS BARBOSA"
+     "MATIAS BARBOSA",
+     "PIAU",
+     "SANTOS DUMONT",
+     "SENADOR FIRMINO",
+     "SÃO JOÃO NEPOMUCENO",
+     "UBÁ"
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Belo Horizonte",
     "data": "29/11/2026",
     "tmax": 32.0,
     "tmin": 21.0,
-    "resumo": "Encoberto com chuvisco",
+    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12714,16 +12710,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 23.1,
-     "tmin": 21.1,
-     "umin_pct": 76.0,
-     "pmax_mm": null,
-     "marcado_pela_fonte": true,
+     "tmax": 31.0,
+     "tmin": 22.6,
+     "umin_pct": 54.0,
+     "pmax_mm": 0.0,
+     "marcado_pela_fonte": false,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -12777,12 +12773,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 13,
+    "focos_24h": 3,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -12791,14 +12787,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Campo Grande",
     "data": "29/11/2026",
     "tmax": 32.0,
     "tmin": 23.0,
-    "resumo": "Encoberto com chuva isolada",
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12815,16 +12811,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.1,
+     "tmax": 30.6,
      "tmin": 20.2,
-     "umin_pct": 78.0,
-     "pmax_mm": null,
+     "umin_pct": 56.0,
+     "pmax_mm": 9.2,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -12877,32 +12873,28 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 79,
+    "focos_24h": 17,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
-    "total": 1,
-    "niveis": {
-     "Moderado": 1
-    },
-    "municipios": [
-     "CUIABÁ"
-    ],
+    "total": 0,
+    "niveis": {},
+    "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Cuiabá",
     "data": "29/11/2026",
     "tmax": 35.0,
     "tmin": 23.0,
-    "resumo": "Encoberto com chuvisco",
+    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12919,16 +12911,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.1,
-     "tmin": 25.4,
-     "umin_pct": 75.0,
-     "pmax_mm": null,
+     "tmax": 35.0,
+     "tmin": 25.2,
+     "umin_pct": 45.0,
+     "pmax_mm": 18.4,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -12973,17 +12965,21 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 0,
-    "graus": {},
-    "exemplos": [],
+    "total": 1,
+    "graus": {
+     "Perigo Potencial": 1
+    },
+    "exemplos": [
+     "Chuvas Intensas"
+    ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 9238,
+    "focos_24h": 7863,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -12992,14 +12988,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Belém",
     "data": "29/11/2026",
     "tmax": 35.0,
     "tmin": 24.0,
-    "resumo": "Nublado",
+    "resumo": "Poucas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13016,16 +13012,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.2,
+     "tmax": 36.1,
      "tmin": 25.4,
-     "umin_pct": 85.0,
+     "umin_pct": 48.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -13069,21 +13065,17 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 268,
+    "focos_24h": 78,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -13092,14 +13084,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "João Pessoa",
     "data": "29/11/2026",
     "tmax": 32.0,
     "tmin": 23.0,
-    "resumo": "Nublado",
+    "resumo": "Poucas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13116,16 +13108,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.5,
-     "tmin": 24.4,
-     "umin_pct": 70.0,
-     "pmax_mm": null,
+     "tmax": 32.2,
+     "tmin": 24.3,
+     "umin_pct": 55.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -13169,21 +13161,17 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 343,
+    "focos_24h": 211,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -13192,14 +13180,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Recife",
     "data": "29/11/2026",
     "tmax": 32.0,
     "tmin": 23.0,
-    "resumo": "Nublado",
+    "resumo": "Poucas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13216,16 +13204,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.3,
+     "tmax": 32.7,
      "tmin": 23.6,
-     "umin_pct": 69.0,
-     "pmax_mm": null,
+     "umin_pct": 49.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -13270,21 +13258,17 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 1131,
+    "focos_24h": 686,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -13293,14 +13277,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Teresina",
     "data": "29/11/2026",
     "tmax": 39.0,
     "tmin": 27.0,
-    "resumo": "Encoberto",
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13317,16 +13301,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 29.7,
+     "tmax": 38.7,
      "tmin": 26.6,
-     "umin_pct": 58.0,
-     "pmax_mm": null,
+     "umin_pct": 25.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -13375,12 +13359,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
     "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -13389,14 +13373,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Curitiba",
     "data": "29/11/2026",
     "tmax": 22.0,
     "tmin": 15.0,
-    "resumo": "Encoberto com chuvisco",
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13413,16 +13397,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 16.0,
+     "tmax": 23.2,
      "tmin": 15.5,
-     "umin_pct": 94.0,
-     "pmax_mm": null,
+     "umin_pct": 71.0,
+     "pmax_mm": 4.2,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -13475,38 +13459,38 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
     "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
-    "total": 6,
+    "total": 5,
     "niveis": {
-     "Moderado": 5,
-     "Alto": 1
+     "Moderado": 1,
+     "Alto": 1,
+     "Cessar": 3
     },
     "municipios": [
      "BARRA DO PIRAÍ",
      "MARICÁ",
-     "PARATY",
      "PETRÓPOLIS",
      "RIO DE JANEIRO",
      "TERESÓPOLIS"
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Rio de Janeiro",
     "data": "29/11/2026",
     "tmax": 24.0,
     "tmin": 21.0,
-    "resumo": "Encoberto com pancadas de chuva isoladas",
+    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13523,16 +13507,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 22.4,
+     "tmax": 26.0,
      "tmin": 21.3,
-     "umin_pct": 93.0,
-     "pmax_mm": null,
+     "umin_pct": 76.0,
+     "pmax_mm": 29.2,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": {
     "id": 5110511,
@@ -13546,7 +13530,7 @@
     "natureza": "medição",
     "fonte": "openaq",
     "documento": "OpenAQ — 2 capital(is) com monitor de PM2,5",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    }
   },
   "RN": {
@@ -13589,21 +13573,17 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 83,
+    "focos_24h": 27,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -13612,14 +13592,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Natal",
     "data": "29/11/2026",
     "tmax": 31.0,
     "tmin": 26.0,
-    "resumo": "Encoberto",
+    "resumo": "Poucas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13636,16 +13616,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.2,
-     "tmin": 26.6,
-     "umin_pct": 75.0,
-     "pmax_mm": null,
+     "tmax": 31.7,
+     "tmin": 26.5,
+     "umin_pct": 72.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -13699,12 +13679,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 25,
+    "focos_24h": 13,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -13713,14 +13693,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Porto Velho",
     "data": "29/11/2026",
     "tmax": 34.0,
     "tmin": 25.0,
-    "resumo": "Encoberto com chuvisco",
+    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13737,16 +13717,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.2,
+     "tmax": 32.1,
      "tmin": 25.2,
-     "umin_pct": 90.0,
+     "umin_pct": 64.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -13795,12 +13775,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 183,
+    "focos_24h": 17,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -13809,14 +13789,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Boa Vista",
     "data": "29/11/2026",
     "tmax": 36.0,
     "tmin": 26.0,
-    "resumo": "Encoberto com chuvisco",
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13870,12 +13850,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 26,
+    "focos_24h": 23,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -13891,14 +13871,14 @@
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Porto Alegre",
     "data": "29/11/2026",
     "tmax": 31.0,
     "tmin": 17.0,
-    "resumo": "Claro",
+    "resumo": "Poucas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13915,16 +13895,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 20.9,
-     "tmin": 19.0,
-     "umin_pct": 77.0,
-     "pmax_mm": null,
+     "tmax": 30.9,
+     "tmin": 18.9,
+     "umin_pct": 45.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -13973,12 +13953,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
     "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -13987,14 +13967,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Florianópolis",
     "data": "29/11/2026",
     "tmax": 23.0,
     "tmin": 19.0,
-    "resumo": "Encoberto",
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -14011,16 +13991,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 20.0,
+     "tmax": 25.2,
      "tmin": 19.3,
-     "umin_pct": 89.0,
-     "pmax_mm": null,
+     "umin_pct": 61.0,
+     "pmax_mm": 1.6,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -14064,21 +14044,17 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 30,
+    "focos_24h": 52,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -14087,14 +14063,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Aracaju",
     "data": "29/11/2026",
     "tmax": 31.0,
     "tmin": 25.0,
-    "resumo": "Encoberto",
+    "resumo": "Poucas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -14111,16 +14087,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.0,
+     "tmax": 30.6,
      "tmin": 26.4,
-     "umin_pct": 65.0,
-     "pmax_mm": null,
+     "umin_pct": 52.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   },
@@ -14164,44 +14140,41 @@
     "consultado_em": "29/11/2026"
    },
    "avisos_inmet": {
-    "total": 2,
+    "total": 1,
     "graus": {
-     "Perigo Potencial": 1,
-     "Perigo": 1
+     "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas",
-     "Acumulado de Chuva"
+     "Chuvas Intensas"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 3,
+    "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
-    "total": 3,
+    "total": 1,
     "niveis": {
-     "Moderado": 3
+     "Moderado": 1
     },
     "municipios": [
-     "SÃO LUÍS DO PARAITINGA",
      "UBATUBA"
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "São Paulo",
     "data": "29/11/2026",
     "tmax": 22.0,
     "tmin": 18.0,
-    "resumo": "Encoberto",
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -14219,7 +14192,7 @@
     "natureza": "medição",
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": {
     "id": 5282,
@@ -14233,7 +14206,7 @@
     "natureza": "medição",
     "fonte": "openaq",
     "documento": "OpenAQ — 2 capital(is) com monitor de PM2,5",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    }
   },
   "TO": {
@@ -14282,12 +14255,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "29/11/2026 05:49"
+    "consultado_em": "29/11/2026 22:35"
    },
    "fogo": {
-    "focos_24h": 433,
+    "focos_24h": 266,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261128.csv",
+    "documento": "Focos do dia — focos_diario_br_20261129.csv",
     "consultado_em": "29/11/2026"
    },
    "alertas_cemaden": {
@@ -14296,14 +14269,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "temperatura": {
     "capital": "Palmas",
     "data": "29/11/2026",
     "tmax": 34.0,
     "tmin": 23.0,
-    "resumo": "Nublado com chuvisco",
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -14320,16 +14293,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 24.5,
+     "tmax": 35.2,
      "tmin": 23.0,
-     "umin_pct": 94.0,
+     "umin_pct": 47.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-11-29"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-29",
-    "consultado_em": "29/11/2026 05:50"
+    "consultado_em": "29/11/2026 22:35"
    },
    "ar_medido": null
   }
