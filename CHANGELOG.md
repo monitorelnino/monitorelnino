@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2229 · Decreto com sigla e citação datada
+
+Os leitores de diário municipal voltam a reconhecer decreto com a sigla do órgão depois do número (comum no Pará) e ementa com "decreta". A citação do próprio decreto conta quando traz a data dele, dentro do ciclo; sem data, revogação, Covid ou SRAG ficam fora. Os três leitores gravam a data do próprio decreto.
+
 ## 2026-11-30 · #2221 · Leitor do diário DiOE
 
 Novo `coletar_diarios_dosp.py` lê o diário oficial das 137 prefeituras que publicam na plataforma DiOE (136 em SP, uma em MG), pelo link do site de cada prefeitura. Busca situação de emergência, calamidade e plano de contingência desde 29/06/2026: decreto vai a `atos_resposta`, plano vira pista, falha vira lacuna. Os três leitores de diário passam a contar só o próprio decreto que declara emergência; citação, revogação e Covid ficam fora.
