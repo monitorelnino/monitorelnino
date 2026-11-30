@@ -26,7 +26,7 @@ from datetime import date, timedelta
 import funil
 from coletores_base import (carimbar_atos, buscar, preservar_evidencia, preservar_texto_integral, log_busca,
                             registrar_lacuna, marcar_fonte_consultada, referencia_ibge, ler, gravar,
-                            DECISOES_LOG,
+                            DECISOES_LOG, decretos_declaratorios,
                             abrir_lote_log, fechar_lote_log, descarregar_lote_log,
                             abrir_lote_livro, fechar_lote_livro, descarregar_lote_livro,
                             rodar_autoteste, hoje_editorial, pendentes_na_janela, iso_para_br)
@@ -59,7 +59,6 @@ TERMOS_RESPOSTA = ['"situação de emergência"', '"estado de calamidade públic
 TERMOS_PISTA = ['"plano de contingência"', '"El Niño"', '"plano de ação"',
                 '"PLANCON"', '"PLAMCON"', '"PLACON"',
                 '"plano operacional"', '"plano preventivo"', '"plano de enfrentamento"']
-PAD_DECRETO = re.compile(r"decreto\s+(?:municipal\s+)?n[ºo°\.]?\s*([\d\.\/-]+)[^.]{0,200}?(situa[çc][ãa]o de emerg[êe]ncia|estado de calamidade p[úu]blica)", re.I)
 PAD_PLANO = re.compile(r"plano\s+(?:municipal\s+)?de\s+conting[êe]ncia[^.]{0,160}", re.I)
 
 
@@ -211,12 +210,13 @@ def parse_qd(dados) -> list:
 
 
 def classificar_trechos(itens: list) -> tuple:
-    """(decretos, pistas). Decreto só com número (citação completa); plano vira pista."""
+    """(decretos, pistas). Decreto só o próprio ato declaratório (`decretos_declaratorios`); plano vira pista."""
     decretos, pistas = [], []
     for it in itens:
         for tr in it["trechos"]:
-            for numero, tipo in PAD_DECRETO.findall(tr):
-                decretos.append({"decreto": f"Decreto municipal nº {numero}", "tipo": tipo.lower(), "data": it["data"], "url": it["url"], "trecho": tr[:300]})
+            for d in decretos_declaratorios(tr):
+                decretos.append({"decreto": f"Decreto municipal nº {d['numero']}", "tipo": d["tipo"], "data": it["data"],
+                                 "data_ato": d["data"], "url": it["url"], "trecho": tr[:300]})
             if PAD_PLANO.search(tr):
                 pistas.append({"data": it["data"], "url": it["url"], "trecho": tr[:300]})
     return decretos, pistas
