@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>30/11/2026 · Buscador 2: tranche do reprocessamento só sem título</dt>
+      <dd>O reprocessamento das pistas antigas passa a ter a flag `--sem-titulo`: a tranche de 1.456 pistas sem título roda sem busca no veículo, que precisa do título. As 162 com título seguem suspensas até haver rota de busca.</dd>
       <dt>30/11/2026 · Relógio da nuvem mudo vira aviso</dt>
       <dd>O relógio da nuvem ficou mudo 13 h (29→30/11) e ninguém soube: a função que mede o silêncio existia, com teste, sem chamador. O despacho que não vem do relógio passa a chamá-la e abre a Issue &quot;Relógio da nuvem silencioso&quot; no repositório privado, fechada no primeiro tique; o alarme de temporizador atrasado passa a usar `avisos.py` (uma Issue por causa). Falha F107.</dd>
       <dt>29/11/2026 · Canal 2: o recente de toda UF antes do atraso</dt>
@@ -162,8 +164,6 @@
       <dd>A leitura da versão do plano junta dígitos separados pelo OCR (&quot;Versão 201 8&quot; lê-se 2018). Antes, a versão sumia e o ano vinha de outro trecho do documento (2067, Tobias Barreto/SE). Trava nova no autoteste do juiz: 117 travas. Produção (codebook 1.7) não muda; a rodada paralela rejulga depois do merge.</dd>
       <dt>25/11/2026 · Publicador segue o rebase depois de unir e regenerar</dt>
       <dd>Na noite 24→25 o publicador perdeu o commit nas cinco tentativas: depois de unir o conflito e regenerar os derivados, punha no índice só os caminhos com escritor declarado, e o cartão, as páginas e os PDFs regenerados travavam o rebase. O laço passa a pôr no índice todo arquivo rastreado que a regeneração mudou. Falha F101; ensaio 31.</dd>
-      <dt>25/11/2026 · Busca de planos: um ramo e um PR de dado por grupo de UF</dt>
-      <dd>Os seis grupos da matriz empurravam no mesmo ramo e o grupo que terminava junto com os irmãos perdia as cinco tentativas de push (CO, 23/11). Agora cada grupo coleta e empurra no próprio ramo `&lt;ramo&gt;-&lt;grupo&gt;` e abre o próprio PR de dado.</dd>
     </dl>
   </section>
 </main>

@@ -129,6 +129,12 @@ def e_b2_sem_busca(p: dict, titulos_arquivados=None) -> bool:
             and bool(p.get("veiculo_dominio")) and bool(titulo_de(p, titulos_arquivados)))
 
 
+def sem_titulo(pistas, titulos_arquivados=None) -> list:
+    """Tranche do reprocessamento sem busca no veículo (decisão da A1, 30/11): só as pistas sem título,
+    porque a busca no veículo precisa do título. Função pura."""
+    return [p for p in pistas if not titulo_de(p, titulos_arquivados)]
+
+
 BUSCA_CEGA_ATE = "2026-11-24"   # buscas no veículo gravadas até esta data usaram o dict do SearXNG (bug de 24/11): zero resultado
 
 
@@ -528,6 +534,13 @@ def autoteste():
                 and not a_seguir(dict(g, busca_veiculo_em="2026-10-25"), d, reprocessar=True,
                                  titulos_arquivados={"x": "Plano"}))
 
+    def t_tranche_sem_titulo_nao_busca_no_veiculo():
+        com = {"id": "c", "titulo": "Plano de Taió"}
+        sem = {"id": "s", "titulo": ""}
+        arq = {"c2": "Plano"}
+        return ([p["id"] for p in sem_titulo([com, sem, {"id": "c2"}], arq)] == ["s"]
+                and [p["id"] for p in sem_titulo([com, sem])] == ["s"])
+
     def t_reabre_buscas_cegas_uma_vez():
         g = {"id": "c", "status": PREFIXO_FECHADA + "redirecionamento não resolvido (B2)",
              "veiculo_dominio": "j.example.com", "url": "https://news.google.com/rss/articles/CBMi2AU",
@@ -738,6 +751,7 @@ def autoteste():
             "B2: nova tentativa vencida entra na rodada": t_retentativa_vencida_volta_a_rodada,
             "B2: o teto vale para a rodada inteira, somado entre blocos": t_b2_teto_vale_entre_blocos,
             "B2: o reprocessamento reabre só o que tem título e veículo, uma vez": t_b2_reprocesso_so_reabre_o_que_tem_titulo_e_veiculo_e_nao_repete,
+            "B2: tranche sem título nunca vai à busca no veículo (A1, 30/11)": t_tranche_sem_titulo_nao_busca_no_veiculo,
             "B2: busca de 24/11 (bug do dict) reabre uma vez; o que já foi buscado de novo não reabre":
                 t_reabre_buscas_cegas_uma_vez,
             "B2: a busca tentada fica marcada, para a fila não a reabrir a cada rodada": t_b2_marca_a_busca_ao_tentar,
@@ -770,6 +784,8 @@ if __name__ == "__main__":
     ap.add_argument("--restante", action="store_true")
     ap.add_argument("--reprocessar", action="store_true",
                     help="a fila antiga: toda pista que o Buscador 2 ainda não viu (válvula, lotes de --limite URLs)")
+    ap.add_argument("--sem-titulo", action="store_true",
+                    help="com --reprocessar: só as pistas sem título (tranche sem busca no veículo, A1 30/11)")
     ap.add_argument("--arquivo", action="store_true",
                     help="B2 sobre os links do Google News que a Limpeza arquivou (lotes de --limite URLs)")
     a = ap.parse_args()
@@ -815,7 +831,9 @@ if __name__ == "__main__":
                   f"{len(e['fechadas_lista'])} fechada(s) · SearXNG={'sim' if web else 'não'}", flush=True)
         sys.exit(0)
     titulos = titulos_do_arquivo() if a.reprocessar else None
-    if a.reprocessar:
+    if a.sem_titulo:
+        fila = {"pistas": sem_titulo(fila["pistas"], titulos)}
+    elif a.reprocessar:
         print(f"Buscador 2: {reabrir_buscas_cegas(fila, hoje_editorial().isoformat(), titulos)} pista(s) reaberta(s) "
               f"(busca de até {BUSCA_CEGA_ATE} feita sem resultado)", flush=True)
     contador_buscas = [0]   # teto de buscas no veículo por rodada, somado entre os blocos

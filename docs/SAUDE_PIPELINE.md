@@ -9,7 +9,7 @@ erra, o site publica um estado que não corresponde ao dado — reprova o portã
 fonte fora do ar é rotina, e uma falha isolada não é defeito do pipeline; erro em duas
 rodadas seguidas vira alerta, porque aí não é a fonte, é o coletor.
 
-Janela: 2026-11-23 a 2026-11-30 (1569 execução(ões) registrada(s), 7 dias de histórico).
+Janela: 2026-11-23 a 2026-11-30 (1571 execução(ões) registrada(s), 7 dias de histórico).
 
 ## Alertas
 
@@ -36,7 +36,7 @@ cobertura 15d: 4808/5571 com verificação real até 2026-11-30 · por canal: we
 | `gerar_resposta.py` | essencial | 2026-11-29 07:19 | 1 s | — | ok | — |
 | `gerar_saude_municipio.py` | essencial | 2026-11-29 01:53 | 1 s | — | ok | — |
 | `gerar_selos.py` | essencial | 2026-11-29 07:17 | 1 s | — | ok | — |
-| `recalcular_mare.py` | essencial | 2026-11-30 09:52 | 6 s | — | ok | — |
+| `recalcular_mare.py` | essencial | 2026-11-30 10:59 | 6 s | — | ok | — |
 | `analisar_decretos.py` | coletor | 2026-11-29 06:39 | 723 s | — | ok | — |
 | `aplicar_promocoes_do_juiz.py` | coletor | 2026-11-30 08:59 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `atualizar.py` | coletor | 2026-11-29 04:42 | 9450 s | 150 | ok | — |

@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2215 · Buscador 2: tranche do reprocessamento só sem título
+
+O reprocessamento das pistas antigas passa a ter a flag `--sem-titulo`: a tranche de 1.456 pistas sem título roda sem busca no veículo, que precisa do título. As 162 com título seguem suspensas até haver rota de busca.
+
 ## 2026-11-30 · #2214 · Relógio da nuvem mudo vira aviso
 
 O relógio da nuvem ficou mudo 13 h (29→30/11) e ninguém soube: a função que mede o silêncio existia, com teste, sem chamador. O despacho que não vem do relógio passa a chamá-la e abre a Issue "Relógio da nuvem silencioso" no repositório privado, fechada no primeiro tique; o alarme de temporizador atrasado passa a usar `avisos.py` (uma Issue por causa). Falha F107.
