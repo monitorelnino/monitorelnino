@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-11-30 · #2243 · Buscador 2: a tranche sem título passa a filtrar em todo bloco
+
+A tranche de reprocessamento só tirava as pistas com título na primeira leitura da fila; a releitura entre blocos voltava a elas e fazia busca no veículo sem resultado. O filtro agora vale em cada leitura.
+
 ## 2026-11-30 · #2231 · Leitor do diário dos municípios do ES
 
 Novo `coletar_diarios_amunes.py` lê o Diário Oficial dos Municípios do Espírito Santo (AMUNES) pela busca pública da Imprensa Oficial do ES, que traz o texto de cada página. Decreto de emergência vai a `atos_resposta` com o município do cabeçalho ou do próprio ato; sem município, não entra. Plano de contingência vira pista.
