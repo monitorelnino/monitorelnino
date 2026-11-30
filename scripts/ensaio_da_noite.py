@@ -1309,29 +1309,34 @@ def ensaio_publicador_segue_o_rebase(diz) -> bool:
 
 
 def ensaio_valvula_nao_comita_o_log(diz) -> bool:
-    """32. A válvula não comita o log da corrente (F102).
+    """32. A válvula não comita o log da corrente (F102) nem o selo do publicador (F108).
 
     25/11/2026, #2078: a publicação anexa `data/saude_pipeline.json` a cada run de dia; o PR de dado
-    da válvula levava as próprias linhas e conflitava no GitHub três vezes. Roda o trecho do commit
-    do próprio `_coletor.yml` num repositório temporário: o log volta à base, o dado da válvula fica.
+    da válvula levava as próprias linhas e conflitava no GitHub três vezes. 30/11, #2244: o mesmo com
+    `docs/MANIFEST_SHA256.txt`. Roda o trecho do commit do próprio `_coletor.yml` num repositório
+    temporário: log e manifesto voltam à base, o dado da válvula fica.
     """
-    fonte = (RAIZ / ".github/workflows/_coletor.yml").read_text(encoding="utf-8")
-    trecho = next((l for l in fonte.splitlines() if "coleta-dia/*)" in l and "saude_pipeline" in l), "")
+    linhas = (RAIZ / ".github/workflows/_coletor.yml").read_text(encoding="utf-8").splitlines()
+    i = next((n for n, l in enumerate(linhas) if l.strip().startswith('SELO=""')), None)
+    trecho = "\n".join(linhas[i:i + 2]) if i is not None else ""
     resultado = {}
     with tempfile.TemporaryDirectory() as t:
         tmp = pathlib.Path(t)
         g = _repo(tmp)
-        (tmp / "data").mkdir()
-        log, dado = tmp / "data" / "saude_pipeline.json", tmp / "data" / "x.json"
-        log.write_text("base\n", newline="\n"); dado.write_text("base\n", newline="\n"); g("add", "data"); g("commit", "-qm", "base")
+        (tmp / "data").mkdir(); (tmp / "docs").mkdir()
+        arqs = [tmp / "data" / "saude_pipeline.json", tmp / "docs" / "MANIFEST_SHA256.txt", tmp / "data" / "x.json"]
+        for a in arqs:
+            a.write_text("base\n", newline="\n")
+        g("add", "."); g("commit", "-qm", "base")
         for ramo in ("coleta-dia/x", "main"):
-            log.write_text("base\nlinha\n", newline="\n"); dado.write_text("novo\n", newline="\n")
+            for a in arqs:
+                a.write_text("novo\n", newline="\n")
             subprocess.run(["bash", "-c", trecho], cwd=tmp, env={**os.environ, "RAMO": ramo}, check=False)
-            resultado[ramo] = (log.read_text(), dado.read_text())
-    if not trecho or resultado != {"coleta-dia/x": ("base\n", "novo\n"), "main": ("base\nlinha\n", "novo\n")}:
-        diz(f"  ✗ a válvula comita o log da corrente (F102): {resultado}")
+            resultado[ramo] = tuple(a.read_text() for a in arqs)
+    if not trecho or resultado != {"coleta-dia/x": ("base\n", "base\n", "novo\n"), "main": ("novo\n",) * 3}:
+        diz(f"  ✗ a válvula comita o log da corrente ou o manifesto (F102/F108): {resultado}")
         return False
-    diz("  ✓ a válvula devolve o log da corrente à base e comita só o seu dado")
+    diz("  ✓ a válvula devolve o log da corrente e o manifesto à base e comita só o seu dado")
     return True
 
 
