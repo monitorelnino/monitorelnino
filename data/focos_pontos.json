@@ -1,12 +1,12 @@
 {
  "_governanca": "Focos de calor do INPE pelo satélite de referência (AQUA_M-T) no último dia completo, agregados numa grade de 0.1° (~11 km) para desenho. Cada item é [lat, lon, focos na célula]. Peso zero, sinal físico. O dado foco a foco é do INPE e não é redistribuído aqui.",
- "gerado_em": "29/11/2026",
+ "gerado_em": "30/11/2026",
  "fonte": "INPE — Programa Queimadas",
  "dia": "2026-11-29",
  "satelite_referencia": "AQUA_M-T",
  "arquivo_de_origem": "focos_diario_br_20261129.csv",
  "passo_grau": 0.1,
- "celulas": 631,
+ "celulas": 633,
  "por_uf": {
   "MG": 12,
   "BA": 103,
@@ -19,9 +19,10 @@
   "MA": 386,
   "PA": 174,
   "RN": 2,
-  "AP": 20
+  "AP": 20,
+  "AM": 3
  },
- "focos": 1026,
+ "focos": 1029,
  "pontos": [
   [
    -4.8,
@@ -591,6 +592,11 @@
   [
    -9.3,
    -43.1,
+   2
+  ],
+  [
+   -9.1,
+   -65.3,
    2
   ],
   [
@@ -1676,6 +1682,11 @@
   [
    -9.3,
    -40.6,
+   1
+  ],
+  [
+   -8.8,
+   -67.2,
    1
   ],
   [
