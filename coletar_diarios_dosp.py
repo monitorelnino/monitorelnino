@@ -74,7 +74,10 @@ def parse_resultados(pagina: str, termo: str = "") -> list:
 def trechos_do_texto(texto: str) -> list:
     """Os trechos em volta de cada menção a um dos termos, para o classificador. Função pura."""
     t = " ".join((texto or "").split())
-    alvo = re.compile("|".join(re.escape(x) for x in TERMOS) + r"|plano\s+municipal\s+de\s+conting", re.I)
+    # 30/11/2026 (FAMEM, São João do Soter): o termo vem também sem acento ("SITUAÇÃO DE EMERGENCIA"), e o
+    # trecho em volta do decreto não era cortado. A busca casa com e sem acento.
+    alvo = re.compile(r"situa[çc][ãa]o\s+de\s+emerg[êe]ncia|estado\s+de\s+calamidade\s+p[úu]blica|"
+                      r"plano\s+(?:municipal\s+)?de\s+conting[êe]ncia", re.I)
     vistos, saida = set(), []
     for m in alvo.finditer(t):
         a, b = max(0, m.start() - JANELA), min(len(t), m.end() + JANELA)
@@ -200,6 +203,11 @@ def autoteste() -> int:
     def t2():  # página sem resultado (`var dioe = []`) ou só com o `null` da função: lista vazia, nunca exceção
         return (parse_resultados("var dioe = null; var dioe = [];") == [] and parse_resultados("") == []
                 and parse_resultados("var dioe = [{oops];") == [])
+    def t3c():  # 30/11/2026: o termo sem acento também corta o trecho em volta do decreto
+        tr = trechos_do_texto("x " * 50 + "DECRETO Nº 162, de 18 DE NOVEMBRO DE 2026. DECLARA SITUAÇÃO DE EMERGENCIA NA "
+                              "ÁREA URBANA DO MUNICIPIO DE SÃO JOÃO DO SÓTER - MA, AFETADAS POR ESTIAGEM")
+        d, _ = classificar_trechos([{"data": "2026-11-24", "url": "u", "trechos": tr}])
+        return len(tr) == 1 and [x["decreto"] for x in d] == ["Decreto municipal nº 162"]
     def t3():
         t = ("x " * 300 + "DECRETO Nº 4.120/2026 Declara situação de emergência no Município em razão da estiagem. "
              + "y " * 300 + "Aprova o Plano Municipal de Contingência de Proteção e Defesa Civil.")
@@ -251,6 +259,7 @@ def autoteste() -> int:
         return not re.search(r"gravar\w*\(\s*[\"'](municipios|estados|indice|saude_uf|monitor_saude)\.json", fonte)
     return rodar_autoteste({"o dado var dioe da busca vira edição, data e link": t1, "busca vazia é lista vazia": t2,
                             "trecho em volta da menção classifica decreto e plano": t3,
+                            "termo sem acento também corta o trecho": t3c,
                             "citação sem data, revogação, outro município e Covid não viram decreto; sigla após o número e citação datada viram": t3b,
                             "rodada falsa: decreto ao ato, plano à porta única": t4,
                             "não escreve nos bancos do índice": t5})
