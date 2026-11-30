@@ -59,23 +59,12 @@ JANELA_RECENTE = 14         # dias: na recuperação, o recente de toda UF vem a
 MESES = {1: "janeiro", 2: "fevereiro", 3: "março", 4: "abril", 5: "maio", 6: "junho",
          7: "julho", 8: "agosto", 9: "setembro", 10: "outubro", 11: "novembro", 12: "dezembro"}
 
-# Os termos da saúde. Mesma lista do funil (coletar_saude_estadual), para que o índice do canal 2
-# e a busca aberta do canal 1 procurem a MESMA coisa — dois vocabulários produziriam dois
-# resultados sobre o mesmo estado.
+# Os termos da saúde: a mesma lista do funil (coletar_saude_estadual), um vocabulário só por estado.
 TERMOS = ("grupo condutor", "sala de situação", "centro de operações", "COES", "COE estadual",
           "plano de contingência", "plano estadual de preparação", "emergência climática",
           "El Niño", "comitê intersetorial", "vigilância em saúde ambiental")
-# Sigla curta exige CONTEXTO de saude na vizinhanca. MEDIDO em 02/10/2026 no diario da Paraiba:
-# a extracao de texto perde a ligadura "CO" de "COES" dentro de palavras como "SOLUCOES" e
-# "CONSTRUCOES", que saem partidas ("SOLU COES"), e ai a sigla vira palavra solta no meio de uma
-# tabela de licitacao. Fronteira de palavra nao resolve; contexto resolve, e sem inventar nada:
-# um centro de operacoes de emergencia em saude e citado ao lado de saude, emergencia ou situacao.
-# Termo que serve a muitos assuntos exige CONTEXTO, pela mesma razão da sigla. MEDIDO em
-# 02/10/2026 no diário do Mato Grosso do Sul: "Plano de Contingência do Sistema E-TFD" (um sistema
-# de tratamento fora do domicílio) e "Comitê Intersetorial de Acompanhamento" de outro assunto
-# entraram no índice como pista do ciclo. O índice é de PISTA, e pista que leva a um sistema de
-# informática gasta a campanha. Termo específico — grupo condutor, sala de situação, plano estadual
-# de preparação, emergência climática, El Niño — passa sem contexto, porque ele já é o contexto.
+# Sigla curta e termo de muitos assuntos exigem CONTEXTO na vizinhança; termo específico (grupo
+# condutor, sala de situação, El Niño…) já é o contexto.
 CONTEXTO_POR_TERMO = {
     "COES": r"(sa[úu]de|emerg[êe]ncia|situa[çc][ãa]o|epidemi|vigil[âa]ncia)",
     "COE estadual": r"(sa[úu]de|emerg[êe]ncia|situa[çc][ãa]o)",
@@ -84,19 +73,16 @@ CONTEXTO_POR_TERMO = {
     "comitê intersetorial": r"(El\s*Ni[ñn]o|clim|estiagem|seca|chuva|desastre|emerg[êe]ncia)",
     "vigilância em saúde ambiental": r"(El\s*Ni[ñn]o|clim|estiagem|seca|chuva|calor|desastre)",
 }
-# 17/10/2026 (HANDOVER_RESPOSTA_SANITARIA §1.3): DECLARAÇÃO de emergência em saúde pública por
-# decreto do governador. Expressão com "saúde" exige "declar" em volta (o COE "de Emergência em Saúde
-# Pública" é citado sem declarar nada); a com "declara" exige saúde em volta (a seca também se declara).
+# Declaração de emergência em saúde pública: expressão com "saúde" exige "declar" em volta; a com
+# "declara" exige saúde em volta (a seca também se declara).
 TERMOS_DE_DECLARACAO = {"situação de emergência em saúde pública": r"declar",
                         "emergência em saúde pública": r"declar",
                         "estado de emergência em saúde": r"declar",
                         "declara situação de emergência": r"(sa[úu]de|epidemi|dengue|arbovir)"}
 CONTEXTO_POR_TERMO.update(TERMOS_DE_DECLARACAO)
 TERMOS = TERMOS + tuple(TERMOS_DE_DECLARACAO)
-# 30/10/2026 (central, PARA A A3): o canal 2 só procurava saúde, e o que o diário diz do El Niño em
-# comitê, gabinete ou plano nunca chegava ao registro estadual do MARÉ Legal. Estes termos viram PISTA
-# pela porta única (`pistas.gravar_lote`), nunca índice de saúde nem julgamento: "comitê", "gabinete" e
-# "estiagem" são comuns demais sozinhos e só valem ao lado de "El Niño". O índice de saúde (`TERMOS`) não muda.
+# Termos do MARÉ Legal: viram PISTA pela porta única (`pistas.gravar_lote`), nunca índice de saúde;
+# "comitê", "gabinete" e "estiagem" só valem ao lado de "El Niño".
 TERMOS_LEGAL_NOVOS = {"comitê": r"El\s*Ni[ñn]o", "gabinete": r"El\s*Ni[ñn]o", "estiagem": r"El\s*Ni[ñn]o"}
 CONTEXTO_POR_TERMO.update(TERMOS_LEGAL_NOVOS)
 TIPO_DO_TERMO_LEGAL = {"plano de contingência": "plano", "comitê": "estrutura", "gabinete": "estrutura"}
@@ -110,52 +96,34 @@ CONTEXTO_DE_SIGLA = {t: re.compile(r, re.I) for t, r in CONTEXTO_POR_TERMO.items
 JANELA_DE_CONTEXTO = 300
 
 # ── Padrões de endereço por data ───────────────────────────────────────────────────────────────
-# Cada padrão foi CONFERIDO contra uma edição real antes de entrar aqui; a conferência está na
-# nota de cada um. Padrão que depende do NÚMERO da edição (e não da data) leva a listagem junto. O AP
-# (edição por id, medido em 02/10/2026) sai pela busca da plataforma comum, declarada no fontes_doe.
+# Cada padrão foi conferido contra uma edição real (a `nota` diz quando). Padrão pelo NÚMERO da
+# edição leva a listagem junto. O AP sai pela busca da plataforma comum, declarada no fontes_doe.
 PADROES = {
-    # Conferido pela central: abre sem bloqueio.
     "PB": {"padrao": "https://auniao.pb.gov.br/servicos/doe/{ano}/{mes_nome}/diario-oficial-{dd}-{mm}-{ano}-portal.pdf",
            "nota": "padrão por data, conferido pela central em 02/10/2026"},
-    # Conferido pela central na edição 12.270, de 03/09/2026. O número da edição entra pela
-    # listagem; o padrão por data cobre o caso em que o nome do arquivo dispensa o número.
-    # MEDIDO em 02/10/2026: o arquivo do MS é nomeado pelo NÚMERO da edição, e o endereço por data
-    # sozinho dá 404. O número vem da listagem quando ela o traz, e das âncoras quando não: duas
-    # edições conferidas, estimativa por dia útil e uma janela de tentativas. O nome do arquivo
-    # carrega a data, então número errado dá 404 — quem confirma é a fonte, não a estimativa.
+    # O número vem da listagem ou das âncoras (estimativa por dia útil + janela); número errado dá
+    # 404, porque o nome do arquivo carrega a data: quem confirma é a fonte.
     "MS": {"padrao": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/{ano}/{mm}/{dd}/DO{edicao}_{dd}_{mm}_{ano}.pdf",
            "listagem": "https://www.spdo.ms.gov.br/diariodoe/",
            "ancoras": {"2026-09-03": 12270, "2026-10-02": 12293},
            "janela": 12,
            "nota": "nome do arquivo pelo número da edição; âncoras conferidas em 02/10/2026"},
-    # 17/10/2026 (janela A3, run 39019929474): a edição de 10/09/2026 abre por data, 209 páginas com texto.
     "PA": {"padrao": "https://www.ioepa.com.br/pages/{ano}/{ano}.{mm}.{dd}.DOE.pdf",
            "nota": "padrão por data, medido do runner em 17/10/2026"},
-    # 17/10/2026 (run 39022687465): 01/07 (399 p.) e 10/09/2026 (488 p.) abrem por data, com texto. A
-    # página inicial lista também DOE-EXTRAORDINARIO-<data> e <data>-SUPLEMENTAR-<n>, fora do padrão.
+    # Extraordinária e suplementar ficam fora do padrão.
     "RO": {"padrao": "https://diof.ro.gov.br/data/uploads/{ano}/{mm}/DOE-{dd}-{mm}-{ano}.pdf",
            "nota": "padrão por data da edição ordinária, medido do runner em 17/10/2026"},
-    # 17/10/2026 (runs 39023131710 e 39023721853): 01/07 (52 p.) e 10/09/2026 (43 p.) abrem por data, com
-    # texto. A edição extra sai como <data>E.pdf, fora do padrão.
+    # A edição extra (<data>E.pdf) fica fora do padrão.
     "RN": {"padrao": "https://webdisk.diariooficial.rn.gov.br/Jornal/1{ano}-{mm}-{dd}.pdf",
            "nota": "padrão por data da edição ordinária, medido do runner em 17/10/2026"},
-    # 17/10/2026 (run 39024168986): 10/09/2026 abre por data (170 p., texto); a listagem do mês
-    # (_visualizar-mes) nomeia toda edição do mesmo jeito (doe-AAAAMMDD.pdf).
     "RR": {"padrao": "https://www.imprensaoficial.rr.gov.br/_edicoes/{ano}/{mm}/doe-{ano}{mm}{dd}.pdf",
            "nota": "padrão por data, medido do runner em 17/10/2026"},
-    # 06/11/2026 (central): o portal da CEPE é uma SPA cuja REST responde 401 sem token, mas o PDF do
-    # caderno do Poder Executivo é servido do armazenamento da própria CEPE (cepebr-prod), por data —
-    # conferido na edição de 08/07/2025 (Ano CII, nº 121). Armazenamento sem listagem responde 403 a
-    # objeto inexistente (feriado, data sem edição): esse 403 só é recusa se nenhuma data abrir.
-    # MEDIDO do runner em 06/11/2026 (run 42257949530): maio de 2026 abre no armazenamento (8 edições),
-    # outubro e novembro não (403 = ausente). As edições recentes vivem no próprio portal, por data:
-    # 17/10/2026 (Ano CX, nº 192) e 04/11/2026 abrem em `/1/arquivos/resumoDiario/`. Portal primeiro,
-    # armazenamento como alternativa da mesma data; a edição extra sai como <data>E.pdf, fora do padrão.
+    # Portal primeiro, armazenamento da CEPE como alternativa da mesma data. O armazenamento responde
+    # 403 a objeto inexistente: esse 403 é ausência, e só é recusa se nenhuma data abrir.
     "PE": {"padrao": "https://diariooficial.cepe.com.br/1/arquivos/resumoDiario/{ano}-{mm}-{dd}/{ano}-{mm}-{dd}.pdf",
            "alternativas": ["https://cepebr-prod.s3.amazonaws.com/1/cadernos/{ano}/{ano}{mm}{dd}/1-PoderExecutivo/PoderExecutivo({ano}{mm}{dd}).pdf"],
            "ausente": 403,
-           # MEDIDO em 06/11/2026 (run 42262941313): 72 edições de 30/06 a 06/11; toda segunda-feira dá
-           # ausente, e há edição de sábado (23/05/2026, nº 92). Publica de terça a sábado.
+           # Publica de terça a sábado.
            "dias": (1, 2, 3, 4, 5),
            "nota": "padrão por data do caderno do Executivo no portal da CEPE, com o armazenamento como alternativa; medido em 06/11/2026"},
 }
@@ -326,11 +294,8 @@ def pagina_do_trecho(paginas: list, trecho: str) -> int:
     return None
 
 
-# Uma edição de diário estadual tem dezenas de páginas e centenas de quilobytes. MEDIDO em
-# 02/10/2026 no Amapá: o endereço por data respondia 200 em TODAS as 70 datas, sempre com o MESMO
-# arquivo de 2.016 bytes e uma página — uma página de erro servida como PDF. Sem esta régua, o
-# localizador registrava 70 "edições lidas" e 0 com o termo, e isso viraria "consultado sem achado"
-# em 70 datas: prova falsa, do pior tipo, porque parece trabalho feito.
+# Uma edição tem dezenas de páginas e centenas de quilobytes: abaixo da régua é página de erro
+# servida como PDF, e contá-la como lida seria "consultado sem achado" sem nada consultado.
 MINIMO_BYTES_DE_EDICAO = 20_000
 MINIMO_PAGINAS_DE_EDICAO = 2
 
@@ -361,11 +326,10 @@ def decidir_edicao(status: int, bytes_lidos: int, paginas_com_texto: int,
     return "lida"
 
 
-# Recusa REAL da fonte (muro de robô, 401/403/429/451, captcha, login): lacuna declarada com o motivo
-# medido, que NÃO conta como canal consultado (A5-08, 10/10/2026), e que nunca se contorna.
+# Recusa REAL da fonte (muro de robô, 401/403/429/451, captcha, login): lacuna declarada com o motivo,
+# que não conta como canal consultado e nunca se contorna.
 MODO_SEM_ACESSO = "sem_acesso_automatico"
-# 17/10/2026 (HANDOVER_ROTAS_DOE §0.1): 404 e endereço que não abre são palpite ERRADO de endereço, não
-# recusa. Até aqui viravam `sem_acesso_automatico`, e 17 diários sem recusa nenhuma pareciam fechados.
+# 404 e endereço que não abre são palpite errado de endereço, não recusa.
 MODO_SEM_ROTA = "rota_nao_descoberta"
 RECUSAS_HTTP = (401, 403, 429, 451)
 # Busca que só lê a primeira página: página cheia é resultado que pode continuar (AC, 10 por página).
@@ -415,8 +379,7 @@ def situacao_do_canal2(uf: str, padroes=None, adaptadores=None, registro=None) -
     reg = (registro or {}).get("canal2") or {}
     # O registro da UF guarda o adaptador com que foi lido: a situação se responde sem o fontes_doe.
     rota = rota_da_uf(uf, adaptadores or {uf: {"adaptador": reg.get("adaptador")}}, padroes)
-    # 06/11/2026: a recusa registrada é de um ENDEREÇO. Rota nova noutro host (PE: o armazenamento da
-    # CEPE, depois do 403 no portal) não nasce recusada; a recusa só vale enquanto a rota for a mesma.
+    # A recusa registrada é de um ENDEREÇO: só vale enquanto a rota for a mesma.
     if reg.get("modo") == MODO_SEM_ACESSO and reg.get("motivo") and recusa_vale_para(reg["motivo"], rota):
         return {"uf": uf, "modo": MODO_SEM_ACESSO, "detalhe": reg["motivo"],
                 "nota": "recusa da fonte — lacuna declarada, não conta como canal consultado"}
@@ -523,7 +486,7 @@ def busca_de_declaracao(uf: str, registro: dict) -> dict:
     lidas = sum(1 for e in edicoes.values() if isinstance(e, dict) and e.get("decisao") == "lida")
     if not em or not lidas:
         return {"lacuna": f"nenhuma edição lida por data ({sit['modo']})"}
-    # Cobertura, não contagem (auditoria de 17/10): toda data útil do ciclo até a véspera da última
+    # Cobertura, não contagem: toda data útil do ciclo até a véspera da última
     # leitura tem de ter a edição lida com os termos de hoje, ou a ausência de edição medida (404).
     ate = (dt.datetime.strptime(em, "%d/%m/%Y").date() - dt.timedelta(days=1)).isoformat()
     faltam = datas_sem_cobertura(edicoes, ate, tuple((PADROES.get(uf) or {}).get("dias", (0, 1, 2, 3, 4))))
@@ -535,15 +498,10 @@ def busca_de_declaracao(uf: str, registro: dict) -> dict:
 
 # ── execução ───────────────────────────────────────────────────────────────────────────────────
 def _texto_paginas(bruto: bytes) -> list:
-    """Texto por página, pela porta canônica do projeto (pypdf, pdfplumber de reserva). 17/10/2026: a
-    ordem inversa (pdfplumber primeiro) era cópia da porta, e o pdfplumber, o mais lento dos dois,
-    lendo toda página das edições de 200 a 500 páginas (PA, RO) não cabe no prazo do elo."""
+    """Texto por página, pela porta canônica do projeto (pypdf, pdfplumber de reserva)."""
     try:
         from preservar_evidencias import extrair_texto_por_pagina
-        # 19/10/2026 (RJ, IOERJ): o PDF assinado traz bytes depois do último %%EOF (a assinatura), o
-        # pypdf não acha o `startxref` e a edição saía com 0 página — "sem_texto_extraivel" por defeito
-        # de leitura, não de imagem. Lê-se o PDF até o %%EOF. A fonte também nomeia os glifos como
-        # `/U0044`, que o pypdf devolve literais; decodificados, o texto casa com os termos.
+        # PDF assinado traz bytes depois do último %%EOF: lê-se até ele. Glifos `/U0044` se decodificam.
         fim = bruto.rfind(b"%%EOF")
         if fim > 0 and len(bruto) - fim > 8:
             bruto = bruto[:fim + 5]
@@ -696,7 +654,7 @@ def coletar_uf(uf: str, desde: str, ate: str) -> dict:
     hoje = hoje_editorial().strftime("%d/%m/%Y")
     lidas = com_termo = 0
     pistas_legal = []
-    # 15/11/2026: emergência declarada pelo estado (camada do mapa) — a prorrogação sai no mesmo diário.
+    # Emergência declarada pelo estado (camada do mapa): a prorrogação sai no mesmo diário.
     from conferir_emergencias_estaduais import declaracoes_no_texto, prorrogacoes_no_texto
     declaracoes = registro.setdefault("declaracoes_estaduais", {})
     emergencias = [x for x in (ler("emergencias_estaduais.json", {}) or {}).get("atos", [])
@@ -744,9 +702,8 @@ def coletar_uf(uf: str, desde: str, ate: str) -> dict:
         # Data "sem edição" se tenta de novo até a ausência ser medida com folga (`ausencia_a_rever`).
         datas = datas_a_ler(edicoes, datas_do_periodo(desde, ate, tuple(padrao.get("dias", (0, 1, 2, 3, 4)))))
         # Do mais novo para o mais velho, em toda UF. Pelo número da edição, a âncora de cada data é a
-        # vizinha (da outra ordem, a janela de oito não alcançava dois meses de deriva e tudo dava 404).
-        # Fonte que recusa parte das datas (MG, 401, 17/10/2026) tem o recente lido antes da recusa, que
-        # para a UF como sempre; e o prazo do elo corta o mais velho, não o recente.
+        # vizinha. Fonte que recusa parte das datas tem o recente lido antes da recusa; o prazo do elo
+        # corta o mais velho, não o recente.
         datas = sorted(datas, reverse=True)[:TETO_EDICOES]
         vistos = {e.get("impressao") for d, e in edicoes.items()
                   if isinstance(e, dict) and e.get("impressao") and d.split("#")[0] not in datas}
@@ -803,8 +760,7 @@ def coletar_uf(uf: str, desde: str, ate: str) -> dict:
                     # Repetição pelo hash do conteúdo: o mesmo arquivo em duas datas não são duas edições.
                     impressao = hashlib.sha256(bruto).hexdigest()
                     if impressao in da_data:
-                        # MEDIDO em 17/10/2026 (CE, 08 e 09/07): depois do último caderno o servidor serve
-                        # de novo o caderno 1 com 200. Caderno repetido na mesma data é o fim da edição.
+                        # Caderno repetido na mesma data (o servidor volta ao 1 com 200) é o fim da edição.
                         break
                     da_data.add(impressao)
                     repetido = impressao in vistos
@@ -869,12 +825,10 @@ def coletar_uf(uf: str, desde: str, ate: str) -> dict:
         registro["canal2"] = {"modo": MODO_SEM_ACESSO, "motivo": recusa, "em": hoje, "conta_como_consultado": False}
         registrar_lacuna(f"DOE-{uf} (canal 2)", recusa, canal="DOE", camada=1)
         print(f"  {uf}: {recusa} — canal 2 sem acesso automático, lacuna declarada (não conta como consultado)")
-    # Recusa no meio do ciclo (MG lê o recente e recusa o resto) não é verificação do diário: o livro de
-    # fontes e o log dizem o que houve, e a lacuna segue declarada (auditoria de lacuna, 17/10/2026).
+    # Recusa no meio do ciclo não é verificação do diário: a lacuna segue declarada.
     decisao = "registro" if com_termo else ("acesso recusado" if recusa else "consultado sem achado")
     if lidas and not recusa:
-        # 14/10/2026 (ciclo de 15 dias): o diário da UF foi LIDO, edição por edição — é verificação
-        # real por DOE, e o livro de fontes a registra como o canal 1 já registra (`DOE/<UF>`).
+        # Diário LIDO edição por edição é verificação real: o livro de fontes a registra (`DOE/<UF>`).
         from coletores_base import marcar_fonte_consultada, referencia_ibge
         por_cod, _ = referencia_ibge()
         marcar_fonte_consultada([c for c, r in por_cod.items() if r["uf"] == uf], f"DOE/{uf}", "estadual",
@@ -991,8 +945,6 @@ def descobrir_rota(uf: str, buscar_fn=None, data_de_prova: str = None) -> dict:
 def _autoteste() -> int:
     from coletores_base import grava_no_banco
     falhas = []
-    # O total era um literal e envelhecia calado: dizia cobrir mais casos do que
-    # cobre, ou menos. Agora e contado.
     _casos_contados = []
 
     from scripts._casos import ok_de
@@ -1361,8 +1313,7 @@ def main() -> int:
     passadas = None
     if "--recuperacao" in sys.argv:
         # Toda UF com rota: a busca primeiro (minutos), as edições inteiras depois (o grosso do tempo), e entre
-        # estas a de leitura mais velha primeiro. 23/11/2026: na ordem fixa por população o prazo cortava em PI,
-        # e MS, RO e RR ficaram sem edição lida desde 11–12/11 enquanto AL relia 167 edições.
+        # estas a de leitura mais velha primeiro.
         from coletores_base import ler
         fontes = (ler("fontes_doe.json", {}) or {}).get("ufs") or {}
         tipos = {uf: rota_da_uf(uf, fontes)["tipo"] for uf in UFS}
