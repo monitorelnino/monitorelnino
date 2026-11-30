@@ -153,10 +153,11 @@ def coletar(desde: str = INICIO_CICLO, limite: int = None, municipios: list = No
             decretos, planos = classificar_trechos([{"data": iso_de(ed["data"]), "url": ed["url"],
                                                      "trechos": trechos_do_texto(texto)}])
             for d in decretos:
-                chave = (ref["nome"], ref["uf"], ed["data"], d["tipo"])
+                data_ato = d.get("data_ato") or ed["data"]   # a data do próprio decreto, se a epígrafe a traz
+                chave = (ref["nome"], ref["uf"], data_ato, d["tipo"])
                 if chave in vistos:
                     continue
-                atos["eventos"].append({"nome": ref["nome"], "uf": ref["uf"], "ibge": cod, "data": ed["data"],
+                atos["eventos"].append({"nome": ref["nome"], "uf": ref["uf"], "ibge": cod, "data": data_ato,
                                         "causa": d["tipo"], "decreto": d["decreto"], "fonte": FONTE, "url": ed["url"],
                                         "lat": ref["lat"], "lon": ref["lon"], "canal": "DOM", "hash_evidencia": h,
                                         "data_publicacao": ed["data"]})
@@ -205,6 +206,16 @@ def autoteste() -> int:
         tr = trechos_do_texto(t)
         d, p = classificar_trechos([{"data": "2026-07-02", "url": "u", "trechos": tr}])
         return len(tr) == 2 and len(d) == 1 and d[0]["decreto"] == "Decreto municipal nº 4.120/2026" and len(p) == 1
+    def t3b():  # 30/11/2026, textos reais da 1ª rodada: só o próprio ato conta, com a data da epígrafe
+        ato = ("DECRETO Nº 878, DE 31 DE AGOSTO DE 2026 Declara SITUAÇÃO DE EMERGÊNCIA em razão dos eventos "
+               "climáticos envolvendo chuvas de granizo.")
+        falsos = ["CONSIDERANDO o Decreto Municipal nº 878, de 31 de agosto de 2026, que declarou SITUAÇÃO DE EMERGÊNCIA",
+                  "Fica revogado em seu inteiro teor o Decreto Municipal nº 5.142, de 27 de janeiro de 2025, que declarou situação de emergência",
+                  "Conforme a Prefeitura de Ribeirão Preto, o Decreto Municipal nº 143/2026 declarou Situação de Emergência naquele município",
+                  "prorroga o Decreto nº 12/2026, que declara situação de emergência",
+                  "DECRETO Nº 11, DE 20 DE OUTUBRO DE 2026. Declara estado de calamidade pública decorrente da pandemia da Covid-19"]
+        d, _ = classificar_trechos([{"data": "2026-09-11", "url": "u", "trechos": [ato] + falsos}])
+        return len(d) == 1 and d[0]["decreto"] == "Decreto municipal nº 878" and d[0]["data_ato"] == "31/08/2026"
     def t4():  # rodada inteira com rede e banco falsos: decreto vai ao ato, plano vai à porta, nada em data/
         banco = {"atos_resposta.json": {"eventos": []}, "pistas_imprensa.json": {"pistas": []}}
         texto = ("DECRETO Nº 77/2026 Declara situação de emergência nas áreas afetadas pela estiagem. "
@@ -231,6 +242,7 @@ def autoteste() -> int:
         return not re.search(r"gravar\w*\(\s*[\"'](municipios|estados|indice|saude_uf|monitor_saude)\.json", fonte)
     return rodar_autoteste({"o dado var dioe da busca vira edição, data e link": t1, "busca vazia é lista vazia": t2,
                             "trecho em volta da menção classifica decreto e plano": t3,
+                            "citação, revogação, outro município e Covid não viram decreto": t3b,
                             "rodada falsa: decreto ao ato, plano à porta única": t4,
                             "não escreve nos bancos do índice": t5})
 

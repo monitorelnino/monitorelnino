@@ -207,6 +207,35 @@ RE_DATA_EXTENSO = re.compile(
     r"\b(\d{1,2})\s*º?\s*de\s+([A-Za-zçÇãÃéÉ]+)\s+de\s+(\d{4})\b", re.IGNORECASE)
 
 
+# 30/11/2026 (válvula 46414181168, DiOE, 137 cidades): de 7 "decretos" achados, 5 não eram ato que
+# declara nada — revogação de decreto de 2025, portaria que CITA o decreto ("que declarou"), decreto de
+# OUTRO município citado, calamidade da Covid. O padrão antigo aceitava "decreto nº X" seguido, em até
+# 200 caracteres, de "situação de emergência" em qualquer sentido. Agora só conta o próprio ato: a
+# epígrafe "DECRETO Nº X[, DE dd DE mês DE aaaa]" seguida da ementa no presente ("Declara ...").
+# Citação no passado, "que declara", revogação, prorrogação e pandemia ficam de fora (na dúvida, não
+# classifica). Um padrão só, para os leitores de diário municipal, consorciado e DiOE.
+PAD_DECRETO_DECLARATORIO = re.compile(
+    r"decreto\s+(?:municipal\s+)?n[ºo°.]?\s*(\d[\d./-]*\d|\d)"
+    r"(?:\s*,?\s*de\s+(\d{1,2})\s*º?\s*de\s+([a-zçãé]+)\s+de\s+(\d{4}))?"
+    r"[\s,.:;\-–—\"“”'(]{0,12}declara\b[^.]{0,160}?"
+    r"(situa[çc][ãa]o de emerg[êe]ncia|estado de calamidade p[úu]blica)", re.I)
+_NAO_DECLARA = re.compile(r"revog|prorrog|covid|pandemia|coronav", re.I)
+
+
+def decretos_declaratorios(texto: str) -> list:
+    """[{numero, tipo, data (dd/mm/aaaa ou ""), pos}] dos decretos que declaram, no próprio texto, situação
+    de emergência ou calamidade. Função pura."""
+    saida = []
+    for m in PAD_DECRETO_DECLARATORIO.finditer(texto or ""):
+        if _NAO_DECLARA.search(texto[m.start():m.end() + 120]):   # a causa vem depois: "... decorrente da pandemia"
+            continue
+        data = ""
+        if m.group(2) and MESES_PT.get(m.group(3).lower()):
+            data = f"{int(m.group(2)):02d}/{MESES_PT[m.group(3).lower()]:02d}/{m.group(4)}"
+        saida.append({"numero": m.group(1), "tipo": m.group(5).lower(), "data": data, "pos": m.start()})
+    return saida
+
+
 def data_br_de(valor) -> "str | None":
     """Toda data que o site exibe sai desta porta, em **dd/mm/aaaa**, ou não sai.
 
