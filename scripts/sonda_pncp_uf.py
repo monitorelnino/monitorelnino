@@ -10,6 +10,8 @@ def chamar(params):
     try:
         corpo = buscar_uma_vez(PNCP + "?" + urllib.parse.urlencode(params), timeout=120)
     except Exception as e:  # noqa: BLE001
+        if getattr(e, "code", None) in (401, 403, 429, 451):
+            print(f"[sonda] recusa {e.code}: parada respeitada", flush=True); sys.exit(0)
         return f"ERRO {type(e).__name__}: {str(e)[:150]}", time.monotonic() - t
     d = json.loads(corpo or b"{}")
     itens = d.get("data") or []
@@ -20,10 +22,8 @@ def chamar(params):
             f"com_codigoIbge={ibge} unidadeOrgao={chaves}"), time.monotonic() - t
 
 for uf in sys.argv[1:] or ["RS"]:
-    for mod in (8, 6, 9, 4):
-        p = {"dataInicial": "20250101", "dataFinal": "20251231", "codigoModalidadeContratacao": mod, "uf": uf, "pagina": 1, "tamanhoPagina": 500}
+    for mod, tam in ((8, 50), (8, 500), (6, 50), (4, 50)):
+        p = {"dataInicial": "20250101", "dataFinal": "20251231", "codigoModalidadeContratacao": mod, "uf": uf, "pagina": 1, "tamanhoPagina": tam}
         r, s = chamar(p)
-        print(f"[sonda] uf={uf} ano=2025 mod={mod}: {r} ({s:.1f}s)", flush=True)
-    p = {"dataInicial": "20250101", "dataFinal": "20251231", "codigoModalidadeContratacao": 8, "uf": uf, "pagina": 2, "tamanhoPagina": 500}
-    r, s = chamar(p)
-    print(f"[sonda] uf={uf} página 2: {r} ({s:.1f}s)", flush=True)
+        print(f"[sonda] uf={uf} ano=2025 mod={mod} tam={tam}: {r} ({s:.1f}s)", flush=True)
+        time.sleep(15)
