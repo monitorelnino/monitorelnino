@@ -2,7 +2,7 @@
 
 Gerado por `scripts/catalogo_de_falhas.py --gerar-doc` a partir de `config/falhas_da_noite.json`. Não editar à mão.
 
-Atualizado em 2026-12-01. 110 falhas; 102 com caso de teste que as reproduz; 8 sem, com o que falta dito.
+Atualizado em 2026-12-01. 111 falhas; 103 com caso de teste que as reproduz; 8 sem, com o que falta dito.
 
 Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 
@@ -995,3 +995,12 @@ Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 - **Prova:** Portões no push de faf9c159 e f3e0675f; topo de faf9c159 regerado localmente: vermelho → verde
 - **Correção:** #2279 (A2): `gerar_topo_das_paginas.py --saude` grava só o topo da Saúde pelo corte. #2283 (A1): `--saude` e `gerar_financiamento_semana.py` entram na cadeia e em `REGENERAVEIS`; o topo da Defesa civil segue só no publicador (relógio real de 24 h).
 - **Caso de teste:** `scripts/ensaio_da_noite.py::ensaio_derivado_do_publicador_na_cadeia`
+
+## F111 · Buscador 2 repete no mesmo run a pista que caiu na rede: 2.000 URLs gastas em duas pistas, efeito zero
+
+- **Noite:** 2026-12-01 (válvula buscador2-sem-titulo-2, run 46738054408)
+- **Sintoma:** A 2.ª tranche sem título (20:28→22:07 UTC, 1.000 iterações) registrou 2.000 seguidas, 0 fechadas, 0 candidatos, 0 novas; todas com vias {'falha_de_rede': 2}. O efeito publicado (PR #2289) mostrou 3 pistas alteradas.
+- **Causa:** `seguir()` devolve à fila a pista cuja busca caiu na rede (`falha_de_rede`), e o laço `while` de `seguir_pistas.py --reprocessar` seleciona de novo as duas de maior prioridade a cada iteração, sem memória da rodada; o orçamento (`--limite`) descontava 2 por iteração e o laço só parava quando `rede == 0`.
+- **Prova:** log do job 142967385181 (run 46738054408): 1.000 linhas de resumo, 2.000 seguidas, 0 fechadas, vias {'falha_de_rede': 2} em todas; pistas_imprensa.json por agregação: 68 pistas com URLError, 288 com MuroDeRobo (recusa, não retentada), 74 HTTPError
+- **Correção:** `seguir()` recebe `ja_tentadas` e registra `tentadas_ids`; o laço de `--reprocessar` acumula as tentadas da rodada e para quando nenhuma pista é seguida (`seguidas == 0`), não quando não há rede. Teste `queda de rede não se repete no mesmo run (laço de 01/12)`.
+- **Caso de teste:** `seguir_pistas.py --autoteste: t_rodada_nao_repete_pista_que_caiu_na_rede`
