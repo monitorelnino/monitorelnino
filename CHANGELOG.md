@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-12-01 · #NNNN · Decreto de emergência lido também em texto de OCR
+## 2026-12-01 · #2288 · Decreto de emergência lido também em texto de OCR
 Diário escaneado tem o texto reconhecido por máquina, com palavras partidas ("EMERG ÊNCIA"), "Nº" lido como "N .0" e a cidade com a data no cabeçalho do decreto. O classificador único dos leitores de diário deixava passar esses decretos: o de Fronteiras (PI), de 13/07/2026, foi lido e não reconhecido. Os termos e o cabeçalho passam a aceitar essas formas; o resto da regra não muda.
 
 ## 2026-12-01 · #2286 · Portão de tamanho reconhece dado novo em mapa por chave
