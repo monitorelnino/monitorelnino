@@ -1,6 +1,6 @@
 {
  "_governanca": "Catálogo interno das falhas da corrente noturna de 04/10 a 10/10/2026, montado das notas do robo-registro e dos comentários datados do código; toda falha nova vira linha nova, com causa, prova e o caso de teste que a reproduz.",
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-01",
  "falhas": [
   {
    "id": "F01",
@@ -1464,6 +1464,19 @@
    ],
    "correcao": "`_coletor.yml`: em `coleta-dia/*` o manifesto volta a `HEAD` no commit e depois da regeneração do A2-09 (`SELO`); o Portões do PR já tolera o selo ausente (`selo_da_main.py`).",
    "caso_de_teste": "scripts/ensaio_da_noite.py::ensaio_valvula_nao_comita_o_log"
+  },
+  {
+   "id": "F109",
+   "noite": "2026-11-30→2026-12-01",
+   "titulo": "Checagem pré-noite vermelha por ensaio real ainda em curso",
+   "sintoma": "Checagem 46529954137 (22:43 UTC) reprovou \"ensaio real do dia verde\" com \"último: em curso em 21:43\"; o ensaio 46519512037 (21:42) já estava verde e o em curso (46519733584) terminou verde às 23:13.",
+   "causa": "`coletar_fatos` lia só o último run do ensaio real (`--limit 1`); run na fila do grupo `ensaio-real-da-noite` (sem conclusão) virava vermelho.",
+   "prova": [
+    "run 46529954137, job conferir, passo \"As seis perguntas\"",
+    "runs de ensaio_real_da_noite.yml de 30/11: 46519512037 success 22:29, 46519733584 success 23:13"
+   ],
+   "correcao": "`checagem_pre_noite.ultimo_veredito`: vale o último run concluído (cancelado e pulado não contam); o em curso só entra no detalhe.",
+   "caso_de_teste": "scripts/checagem_pre_noite.py --autoteste: F109"
   }
  ]
 }

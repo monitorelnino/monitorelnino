@@ -84,6 +84,19 @@ def atrasada(agora: dt.datetime) -> bool:
     return 1 <= agora.hour < FIM_DA_JANELA_H
 
 
+def ultimo_veredito(runs: list) -> dict:
+    """O ensaio que vale é o último CONCLUÍDO; cancelado não conta e o em curso só se anota (F109).
+
+    30/11 22:43: o último run (21:43) seguia na fila do grupo e a checagem leu "em curso" como
+    vermelho, com o verde das 21:42 ao lado; o em curso terminou verde às 23:13.
+    """
+    feitos = [r for r in runs if r.get("conclusion") not in (None, "", "cancelled", "skipped")]
+    v = dict(feitos[0]) if feitos else {"conclusion": None, "createdAt": None}
+    if runs and runs[0].get("conclusion") in (None, ""):
+        v["em_curso"] = runs[0].get("createdAt")
+    return v
+
+
 def avaliar(fatos: dict, agora: dt.datetime) -> list:
     """As seis perguntas, cada uma com ok/detalhe. Função pura: os fatos entram por parâmetro.
 
@@ -157,7 +170,8 @@ def avaliar(fatos: dict, agora: dt.datetime) -> list:
         out.append({"pergunta": "ensaio real do dia verde",
                     "ok": de_hoje and er.get("conclusion") == "success",
                     "detalhe": f"último: {er.get('conclusion') or 'em curso'} em {er.get('createdAt')}"
-                               + ("" if de_hoje else " (não é de hoje)")})
+                               + ("" if de_hoje else " (não é de hoje)")
+                               + (f"; outro em curso desde {er['em_curso']}" if er.get("em_curso") else "")})
 
     erros = fatos.get("erros_de_consulta") or []
     out.append({"pergunta": "as consultas ao GitHub responderam", "ok": not erros,
@@ -231,9 +245,9 @@ def coletar_fatos(agora: dt.datetime) -> dict:
         ultimo[wf] = rr[0]["createdAt"] if rr else None
     ensaio = None
     if (RAIZ / ".github" / "workflows" / "ensaio_real_da_noite.yml").exists():
-        rr = _gh_json(["run", "list", "--workflow", "ensaio_real_da_noite.yml", "--limit", "1",
+        rr = _gh_json(["run", "list", "--workflow", "ensaio_real_da_noite.yml", "--limit", "10",
                        "--json", "conclusion,createdAt"], erros) or []
-        ensaio = rr[0] if rr else {"conclusion": None, "createdAt": None}
+        ensaio = ultimo_veredito(rr)
     segredos = {s: os.environ.get(f"TEM_{s}", "").strip().lower() == "true" for s in SEGREDOS_DA_NOITE}
     return {"portoes_main": {"conclusion": (portoes[0] if portoes else {}).get("conclusion"),
                              "sha": (portoes[0] if portoes else {}).get("headSha")},
@@ -296,6 +310,14 @@ def autoteste() -> int:
                                                 "createdAt": "2026-10-10T21:44:00Z"}),
                          dt.datetime(2026, 10, 11, 0, 20))
     ok("à 00:20, o ensaio verde das 21:44 da véspera vale pela noite (F36)", meia_noite[6]["ok"])
+    f109 = ultimo_veredito([{"conclusion": "", "createdAt": "2026-10-10T21:43:00Z"},
+                            {"conclusion": "cancelled", "createdAt": "2026-10-10T21:42:30Z"},
+                            {"conclusion": "success", "createdAt": "2026-10-10T21:42:00Z"}])
+    r109 = avaliar(dict(bom, ensaio_real=f109), agora)[6]
+    ok("F109: o em curso não reprova; vale o último concluído, cancelado não conta",
+       r109["ok"] and "em curso" in r109["detalhe"])
+    ok("F109: só em curso, sem concluído do dia, reprova",
+       not avaliar(dict(bom, ensaio_real=ultimo_veredito([{"conclusion": "", "createdAt": "2026-10-10T21:43:00Z"}])), agora)[6]["ok"])
     # F37: a resposta real da API (forma de GET /actions/runs) e o erro real do `gh`.
     api = [{"total_count": 2, "workflow_runs": [
         {"id": 1, "name": "Noturno — triagem da fila", "path": ".github/workflows/noturno_triagem.yml",
