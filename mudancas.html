@@ -44,6 +44,10 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>01/12/2026 · Topo da Saúde pelo corte (F110)</dt>
+      <dd>`gerar_topo_das_paginas.py --saude` grava só `topo_saude.json`, com `gerado_em` pela data do corte; o topo da Defesa civil e o do monitor de riscos seguem no relógio real (`alertas_pararam` mede 24 h reais). Com o topo da Saúde reproduzível, o elo de desfechos pode regerá-lo na cadeia e a `main` não fica vermelha até a publicação seguinte. Sem mudança de dado.</dd>
+      <dt>01/12/2026 · 18 reconhecimentos federais novos do S2iD</dt>
+      <dd>Relatório de reconhecimentos vigentes do S2iD lido de novo em 01/12: entram 18 situações de emergência com ocorrência no ciclo que o monitor ainda não tinha, 13 delas por seca ou estiagem (seis na Paraíba, quatro em Sergipe).</dd>
       <dt>01/12/2026 · Checagem pré-noite: ensaio real em curso não é vermelho</dt>
       <dd>A checagem das 23h julgava o run mais recente do ensaio real, mesmo em curso: em 30/11 o segundo disparo esperava na fila e a pré-noite deu vermelho com os dois ensaios verdes. Agora julga o último concluído; outro em curso, sem concluído do dia, é aviso. Ensaio do dia vermelho segue reprovando.</dd>
       <dt>01/12/2026 · Boletins estaduais de arboviroses aposentados</dt>
@@ -160,10 +164,6 @@
       <dd>Entram na fila da ponte no Brasil as páginas de defesa civil e as buscas por plano de contingência de 88 sites de prefeitura de São Paulo que recusavam o robô de fora do país e abrem a partir do Brasil.</dd>
       <dt>26/11/2026 · 403 visto de fora do país vai à sonda da ponte</dt>
       <dd>O robô roda fora do país, e o 403 recebido de lá era gravado como recusa da fonte. Em 100 sites de prefeitura de São Paulo nessa situação, 88 abriram a partir do Brasil com o cliente identificado. O 403 passa a ser conferido pela ponte: o site que responde no Brasil é lido por ela, e o que recusa de novo fica registrado como recusa e não é mais pedido.</dd>
-      <dt>26/11/2026 · Saúde: falha de leitura não é recusa</dt>
-      <dd>Na fila de saúde, o serviço fora do ar (HTTP 5xx) e o PDF escaneado lido por executor sem OCR eram gravados como recusa do juiz e não voltavam. Passam a ficar pendentes, com o código no motivo; o veredito antigo sem código volta uma vez. Os elos da saúde estadual e dos desfechos instalam o OCR, e o juiz municipal de saúde, que rodava só à mão, entra no elo dos desfechos.</dd>
-      <dt>26/11/2026 · Juiz: reabrir pista nomeada e redatar pelo documento relido</dt>
-      <dd>`julgar_filas.py --reabrir` manda o juiz ler pista nomeada que a triagem fechou sem leitura (697 endereços oficiais) ou que já foi promovida. A releitura do mesmo documento corrige a data do registro; se o documento não informa data, o registro sai do banco e o plano segue no cartão como localizado e sem data. Sem a marca de reabertura, a noite comum não muda.</dd>
     </dl>
   </section>
 </main>
