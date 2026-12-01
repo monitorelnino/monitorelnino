@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2271 · DIOENET lê o PDF da edição
+O link de edição do DIOENET abre um visualizador, e o leitor lia essa página em vez do diário: só a ementa da lista era lida. Agora o leitor segue o visualizador até o PDF da edição, que passa a ser o documento lido e preservado.
+
 ## 2026-12-01 · #2270 · Leitores de diário municipal toda noite
 Os seis leitores de plataforma de diário municipal criados na última semana rodavam só uma vez, à mão. Passam a rodar toda noite no elo de diários, com janela de oito dias e leitura de PDF escaneado. A janela de dias passa a vir de uma função só.
 
