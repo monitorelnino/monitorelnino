@@ -9,6 +9,8 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2269 · 18 reconhecimentos federais novos do S2iD
+Relatório de reconhecimentos vigentes do S2iD lido de novo em 01/12: entram 18 situações de emergência com ocorrência no ciclo que o monitor ainda não tinha, 13 delas por seca ou estiagem (seis na Paraíba, quatro em Sergipe).
 ## 2026-12-01 · #2272 · Checagem pré-noite: ensaio real em curso não é vermelho
 
 A checagem das 23h julgava o run mais recente do ensaio real, mesmo em curso: em 30/11 o segundo disparo esperava na fila e a pré-noite deu vermelho com os dois ensaios verdes. Agora julga o último concluído; outro em curso, sem concluído do dia, é aviso. Ensaio do dia vermelho segue reprovando.
