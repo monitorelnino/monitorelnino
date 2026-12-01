@@ -416,22 +416,21 @@ const DESFECHOS_DA_SECAO = ['dengue', 'chikungunya', 'srag', 'obitos', 'diarreia
    e sem detalhe, na ordem em que o dado nasceu. Os demais do catálogo (pele e olhos, saúde mental,
    ICSAP, tuberculose, desnutrição, malária) ficam no catálogo até a editoria pedir cartão. */
 const SEGUNDA_CAMADA = ['internacoes_respiratorias', 'internacoes_cardio', 'internacoes_renal',
-                        'internacoes_desidratacao', 'hepatite_a', 'internacoes_calor'];
+                        'internacoes_desidratacao', 'hepatite_a'];
 const NO_CATALOGO = {dengue: 'dengue', chikungunya: 'chik', srag: 'srag', obitos: 'obitos',
                      diarreias: 'dda', leptospirose: 'lepto', internacoes_respiratorias: 'ira',
                      internacoes_cardio: 'cardio', internacoes_renal: 'renal',
-                     internacoes_desidratacao: 'desidratacao', hepatite_a: 'hepatite_a',
-                     internacoes_calor: 'calor_agravo'};
+                     internacoes_desidratacao: 'desidratacao', hepatite_a: 'hepatite_a'};
 const EM_EVIDENCIA = d => DESFECHOS_DA_SECAO.indexOf(d.desfecho) >= 0;
 const FAIXA_COR = {acima: MonitorMapas.PALETA.serie_habitual.acima, dentro: MonitorMapas.cor('vazio')};
 /* A faixa habitual leva a cor da família de risco a que o desfecho pertence, bem clara, para não
    disputar com a linha do valor observado. Só as famílias que a paleta já tem; desfecho sem família
    (óbitos em geral) fica no tom da faixa habitual de sempre. */
 const FAMILIA_DO_DESFECHO = {dengue: 'calor', chikungunya: 'calor', internacoes_cardio: 'calor', internacoes_renal: 'calor',
-  internacoes_calor: 'calor', srag: 'fogo', internacoes_respiratorias: 'fogo',
+  srag: 'fogo', internacoes_respiratorias: 'fogo',
   diarreias: 'chuva', leptospirose: 'chuva', hepatite_a: 'chuva', internacoes_desidratacao: 'chuva'};
 const corDaFaixa = d => MonitorMapas.PALETA.familia[FAMILIA_DO_DESFECHO[d.desfecho]] || MonitorMapas.PALETA.serie_habitual.faixa;
-let DESFECHOS_LIDOS = [], DESFECHO_ESCOLHIDO = null, DESF_CATALOGO = null;
+let DESFECHOS_LIDOS = [], DESFECHO_ESCOLHIDO = null, DESF_CATALOGO = null, CALOR_DIAS = null;
 
 /* "2026-08" → "agosto de 2026"; "2026-33" → a semana em datas (a palavra não chega ao leitor). */
 function periodoEmPalavras(chave, cadencia) {
@@ -544,14 +543,36 @@ function cartaoDesfecho(d, uf) {
     + '<p class="cartao-numero-fonte">' + rodape + '</p></div>';
 }
 
+/* 01/12/2026 (pedido da central, aprovado pela B3): o cartão de internações por T67 (1 a 3 por mês no
+   país) deu lugar aos dias de calor do Painel Nacional de Excesso de Calor. Conta os dias, desde 29/06,
+   em que ao menos um município do território esteve em classe Severo ou Extremo; dia não lido não entra
+   na conta e o total de dias lidos vem junto. Estado sem leitura declara a lacuna, nunca zero. */
+function cartaoDiasDeCalor(uf) {
+  const T = (id, v) => textoSaude('saude.observado.registram.calor.' + id, v);
+  const ks = Object.keys((CALOR_DIAS || {}).dias || {}).sort();
+  const fonte = (CALOR_DIAS || {}).fonte || {};
+  const rodape = 'Fonte: ' + esc(fonte.nome || '') + ', ' + esc(fonte.orgao || '') + ' · Atualização: '
+    + esc(MonitorMapas.dataBR((CALOR_DIAS || {}).atualizado_em) || (CALOR_DIAS || {}).atualizado_em || '');
+  const abre = '<div class="cartao-numero cartao-numero--saude"><p class="cartao-numero-familia">' + esc(T('familia')) + '</p>';
+  const lidos = ks.map(k => CALOR_DIAS.dias[k].por_uf || {}).map(m => (uf === 'BR' ? Object.values(m) : [m[uf]]));
+  if (!ks.length || lidos.every(l => !l[0])) {
+    return abre + '<p class="cartao-numero-valor">sem coleta</p><p class="cartao-numero-rotulo">' + esc(T('lacuna'))
+      + '</p><p class="cartao-numero-fonte">' + rodape + '</p></div>';
+  }
+  const n = lidos.filter(l => l.some(x => x && (x.severo + x.extremo) > 0)).length;
+  return abre + '<p class="cartao-numero-valor">' + esc(_qtdCartao(n)) + '</p><p class="cartao-numero-rotulo">'
+    + esc(T('rotulo', {total: ks.length, inicio: MonitorMapas.dataBR(ks[0]), fim: MonitorMapas.dataBR(ks[ks.length - 1])}))
+    + '</p><p class="cartao-numero-fonte">' + rodape + '</p></div>';
+}
+
 function pintarDesfechos() {
   const grade = document.getElementById('gradeDesfechos');
   const seletor = document.getElementById('ufDesfechos');
-  if (!grade || !DESFECHOS_LIDOS.length) return;
+  if (!grade || !(DESFECHOS_LIDOS.length || CALOR_DIAS)) return;
   const uf = (seletor && seletor.value) || 'BR';
   const comDetalhe = DESFECHOS_LIDOS.filter(EM_EVIDENCIA);
   if (!comDetalhe.some(d => d.desfecho === DESFECHO_ESCOLHIDO)) DESFECHO_ESCOLHIDO = (comDetalhe[0] || {}).desfecho || null;
-  grade.innerHTML = DESFECHOS_LIDOS.map(d => cartaoDesfecho(d, uf)).join('');
+  grade.innerHTML = DESFECHOS_LIDOS.map(d => cartaoDesfecho(d, uf)).join('') + (CALOR_DIAS ? cartaoDiasDeCalor(uf) : '');
   pintarDetalhe(comDetalhe.find(d => d.desfecho === DESFECHO_ESCOLHIDO));
 }
 
@@ -766,11 +787,13 @@ async function montarDesfechos() {
   if (window.MonitorCatalogo && window.MonitorCatalogo.pronto) { try { await window.MonitorCatalogo.pronto; } catch (e) {} }
   const lidos = await Promise.all(DESFECHOS_DA_SECAO.concat(SEGUNDA_CAMADA).map(id =>
     fetch('data/saude_desfechos/' + id + '.json').then(r => (r.ok ? r.json() : null)).catch(() => null)));
+  CALOR_DIAS = await fetch('data/saude_desfechos/calor_excesso_serie.json')
+    .then(r => (r.ok ? r.json() : null)).catch(() => null);
   DESF_CATALOGO = await fetch('data/saude_desfechos/catalogo.json')
     .then(r => (r.ok ? r.json() : null)).catch(() => null);
   DESFECHOS_LIDOS = lidos.filter(d => d && d.esquema === 1 && d.ultimo && d.por_100mil);
   const bloco = document.getElementById('desfechos');
-  if (!DESFECHOS_LIDOS.length) { if (bloco) bloco.hidden = true; pintarDetalhe(null); return; }   // bloco inteiro recolhido: a lacuna não aparece sozinha numa seção sem grade
+  if (!DESFECHOS_LIDOS.length && !CALOR_DIAS) { if (bloco) bloco.hidden = true; pintarDetalhe(null); return; }   // bloco inteiro recolhido: a lacuna não aparece sozinha numa seção sem grade
   if (bloco) bloco.hidden = false;
   declararDesfechoSemArquivo(lidos);
   const seletor = document.getElementById('ufDesfechos');
