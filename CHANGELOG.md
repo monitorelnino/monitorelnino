@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2268 · Buscador 2: tranche só para pistas que o juiz ainda não julgou
+A tranche de reprocessamento lia 1.629 pistas já julgadas pelo juiz (quase todas sem documento primário), decisões que ficam fora desta rodada. O filtro da tranche passa a excluí-las; a fila cai de 1.827 para 140 pistas sem título.
+
 ## 2026-11-30 · #2264 · Válvula: o PR de dado não leva o manifesto
 
 A válvula de dia deixa de comitar `docs/MANIFEST_SHA256.txt`, que é selo do publicador e mudava a cada publicação, fazendo o PR de dado conflitar no GitHub. O publicador sela depois do merge. Falha F108 no catálogo, com o caso 32 do ensaio da noite estendido.
