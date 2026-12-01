@@ -353,9 +353,11 @@ def _pela_porta_da_rede(url: str, uma_vez, dormir=None) -> bytes:
     return corpo
 
 
-def sessao_get(opener, url: str, timeout: int = 40, dormir=None) -> bytes:
+def sessao_get(opener, url: str, timeout: int = 40, dormir=None, cabecalhos: dict = None) -> bytes:
+    """GET pela mesma porta (espera e muro). `cabecalhos`: o que o portal exige do navegador (a origem da página,
+    no diário dos municípios do Piauí, 01/12/2026); o User-Agent do projeto não é substituído."""
     def uma_vez():
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+        req = urllib.request.Request(url, headers={**(cabecalhos or {}), "User-Agent": UA, "Accept": "*/*"})
         with opener.open(req, timeout=timeout) as r:
             return r.read()
     return _pela_porta_da_rede(url, uma_vez, dormir=dormir)

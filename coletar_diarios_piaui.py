@@ -47,6 +47,7 @@ POR_PAGINA = 10      # a grade do portal devolve dez linhas por página
 MAX_PAGINAS = 40
 PAUSA = 1.0
 _TOTAL = re.compile(r"\[\s*\d+\s+a\s+\d+\s+de\s+(\d+)\s*\]")
+_VAZIA = re.compile(r"Registros\s+n[ãa]o\s+encontrados", re.I)
 _PDF = re.compile(r"nm_gp_submit5\(\s*'([^']+\.pdf)\s*'", re.I)
 
 
@@ -176,9 +177,14 @@ class Portal:
 
     def __init__(self, get=None, post=None, pausa=PAUSA):
         if get is None:
+            # A grade só sai para quem vem da página de busca (`Referer`): sem ele, o portal devolve a página inteira
+            # de novo e a grade fica vazia, sem erro (válvula 46622009831: 151 municípios, nenhum documento; sonda
+            # 46635356600: com a origem, 22 decretos em Fronteiras).
             opener, _ = nova_sessao()
-            get = lambda url: sessao_get(opener, url, timeout=60).decode("latin-1", "replace")
-            post = lambda url, campos: sessao_post(opener, url, campos, timeout=60).decode("latin-1", "replace")
+            origem = {"Referer": BASE}
+            get = lambda url: sessao_get(opener, url, timeout=60, cabecalhos=origem).decode("latin-1", "replace")
+            post = lambda url, campos: sessao_post(opener, url, campos, timeout=60,
+                                                   cabecalhos=origem).decode("latin-1", "replace")
         self.get, self.post, self.pausa = get, post, pausa
         self.campos, opcoes = formulario(self.get(BASE))
         self.municipios = opcoes.get("nomemunicipio", [])
@@ -192,7 +198,14 @@ class Portal:
             if not erro.strip():
                 raise SemPublicacaoNoPortal(municipio)
             raise ValueError(f"busca recusada pelo portal: {erro[:80]}")
-        linhas, total = linhas_da_grade(self.get(grade))
+        pagina = self.get(grade)
+        if not _TOTAL.search(pagina):
+            # Grade vazia diz "Registros não encontrados"; o que não tem nem o contador nem essa frase não é a grade,
+            # e nada se conclui dela (sem a origem da página, o portal devolvia o formulário inteiro de novo).
+            if _VAZIA.search(pagina):
+                return []
+            raise ValueError("a resposta não é a grade (sem contador nem \"Registros não encontrados\")")
+        linhas, total = linhas_da_grade(pagina)
         init, sessao = self.campos["script_case_init"], self.campos.get("script_case_session", "")
         for inicio in range(POR_PAGINA + 1, min(total, POR_PAGINA * MAX_PAGINAS) + 1, POR_PAGINA):
             time.sleep(self.pausa)
@@ -374,6 +387,23 @@ def autoteste() -> int:
         return (b["lacunas"] == 1 and b["sem_publicacao"] == 1 and b["documentos"] == 1 and len(ev) == 1 and ev[0]["nome"] == "Fronteiras"
                 and ev[0]["data"] == "15/07/2026" and ev[0]["data_publicacao"] == "21/09/2026"
                 and ev[0]["url"].endswith("_pag_74.pdf"))
+    def t8():  # a sessão: a grade vem com o contador; vazia é "Registros não encontrados"; o formulário de novo é erro
+        form = _FORM
+        respostas = {"grade": _GRADE, "vazia": "<td>Registros não encontrados</td>", "form": form}
+        estado = {"qual": "grade"}
+        def get(url):
+            return form if url == BASE else respostas[estado["qual"]]
+        def post(url, campos):
+            return "x.src = 'ConPublicacaoGeral.php?nmgp_opcao=pesq&script_case_init=4563';"
+        p = Portal(get=get, post=post, pausa=0)
+        a = p.documentos("Picos##@@Picos", "decreto", "2026-06-29", "2026-12-01")
+        estado["qual"] = "vazia"; b = p.documentos("Picos##@@Picos", "decreto", "2026-06-29", "2026-12-01")
+        estado["qual"] = "form"
+        try:
+            p.documentos("Picos##@@Picos", "decreto", "2026-06-29", "2026-12-01"); c = False
+        except ValueError:
+            c = True
+        return len(a) == 1 and b == [] and c
     def t7():  # trava estrutural: nunca escreve nos bancos do índice
         fonte = (RAIZ / "coletar_diarios_piaui.py").read_text(encoding="utf-8").split("def autoteste")[0]
         return not re.search(r"gravar\w*\(\s*[\"'](municipios|estados|indice|saude_uf|monitor_saude)\.json", fonte)
@@ -381,6 +411,7 @@ def autoteste() -> int:
                             "a busca leva à grade, ou ao erro do portal": t3,
                             "a linha da grade leva ao PDF do documento": t4, "a janela nos campos da busca": t5,
                             "rodada falsa: decreto ao ato, erro é lacuna, sem publicação fica fora": t6,
+                            "a grade, a grade vazia e a página errada": t8,
                             "não escreve nos bancos do índice": t7})
 
 
