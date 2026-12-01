@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2260 · Redução: história do coletar_edicoes_doe.py ao HISTORICO
+
+Comentários datados do leitor de edições dos diários estaduais (medições, runs, handovers) viram uma linha de regra cada; o relato foi para `docs/HISTORICO_DE_REGIMES.md`. Sem mudança de comportamento (AST idêntica fora uma docstring; autoteste de 80 casos verde). Código −49 líquidas; medida 108.675 linhas.
+
 ## 2026-12-01 · #2274 · Leitor do diário dos municípios do Piauí
 O Diário Oficial dos Municípios do Piauí, onde 222 prefeituras publicam atos, passa a ser lido toda noite pela busca pública do portal. Cada decreto e plano achado é lido no PDF do próprio documento, porque o título muitas vezes traz só o número. Decreto de emergência entra nos atos de resposta; plano de contingência vira pista para o juiz.
 
