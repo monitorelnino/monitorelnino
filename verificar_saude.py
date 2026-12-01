@@ -156,63 +156,8 @@ def checar(html: str, suf: dict, ssin: dict, sfed: dict, motor: str, indice: dic
                 chaves2026 = sorted(k for k in s2 if k.startswith(str(_sj.get("ano_corrente", 2026))))
                 for k in chaves2026[-se:]:
                     if s2.get(k) is not None: erros.append(f"(p) srag_serie {loc}: SE incompleta {k} preenchida na série consolidada")
-        _msd = RAIZ / "data" / "saude_desfechos" / "ses_ms_dengue.json"
-        if _msd.exists():
-            if re.search(r"ses_ms_dengue\.json", motor): erros.append("(q) recalcular_mare.py referencia ses_ms_dengue.json (proibido)")
-            _mj = json.load(open(_msd, encoding="utf-8"))
-            if "não atribui casos ao El Niño" not in _mj.get("_governanca", ""): erros.append("(q) ses_ms_dengue.json sem a ressalva de não-atribuição")
-            for _se, _snap in (_mj.get("serie") or {}).items():
-                if len(_snap.get("municipios") or {}) < 70: erros.append(f"(q) ses_ms_dengue {_se}: menos de 70 municípios — não deveria ter sido publicado")
-                for _ibge in (_snap.get("municipios") or {}):
-                    if not re.match(r"^\d{7}$", _ibge): erros.append(f"(q) ses_ms_dengue {_se}: código IBGE inválido {_ibge}")
-        _dfd = RAIZ / "data" / "saude_desfechos" / "ses_df_arboviroses.json"
-        if _dfd.exists():
-            # (r) 10/09/2026: DF é município-estado (IBGE 5300108) — granularidade por Região de Saúde (7 + Ignorado).
-            # Nunca lido pelo motor; ressalva presente; cada leitura tem as 7 regiões e a soma fecha com o N declarado.
-            if re.search(r"ses_df_arboviroses\.json", motor): erros.append("(r) recalcular_mare.py referencia ses_df_arboviroses.json (proibido)")
-            _dj = json.load(open(_dfd, encoding="utf-8"))
-            if "não atribui casos ao El Niño" not in _dj.get("_governanca", ""): erros.append("(r) ses_df_arboviroses.json sem a ressalva de não-atribuição")
-            _REG = {"Leste", "Sul", "Norte", "Oeste", "Sudoeste", "Centro-Sul", "Central"}
-            for _se, _snap in (_dj.get("serie") or {}).items():
-                if _snap.get("ibge") != "5300108": erros.append(f"(r) ses_df_arboviroses {_se}: IBGE do DF deve ser 5300108")
-                for _ag in ("dengue", "chikungunya"):
-                    _r = (_snap.get(_ag) or {}).get("regioes") or {}
-                    _pr = _r.get("por_regiao") or {}
-                    if set(_pr) != _REG: erros.append(f"(r) ses_df_arboviroses {_se} {_ag}: regiões ≠ as 7 Regiões de Saúde")
-                    _soma = sum(v.get("casos_provaveis", 0) for v in _pr.values()) + int(_r.get("ignorado") or 0)
-                    if _soma != _r.get("total_declarado"): erros.append(f"(r) ses_df_arboviroses {_se} {_ag}: soma das regiões ({_soma}) ≠ N declarado ({_r.get('total_declarado')}) — não deveria ter sido publicado")
-                    if _r.get("total_declarado") != (_snap.get(_ag) or {}).get("provaveis"): erros.append(f"(r) ses_df_arboviroses {_se} {_ag}: N da tabela ≠ card de prováveis")
-        _ped = RAIZ / "data" / "saude_desfechos" / "ses_pe_arboviroses.json"
-        if _ped.exists():
-            # (s) 10/09/2026: PE — só TOTAIS ESTADUAIS (a tabela municipal do informe é imagem). Nunca lido pelo motor;
-            # ressalva presente; cada leitura fecha a identidade notificados = prováveis + descartados nos 3 agravos.
-            if re.search(r"ses_pe_arboviroses\.json", motor): erros.append("(s) recalcular_mare.py referencia ses_pe_arboviroses.json (proibido)")
-            _pj = json.load(open(_ped, encoding="utf-8"))
-            if "não atribui casos ao El Niño" not in _pj.get("_governanca", ""): erros.append("(s) ses_pe_arboviroses.json sem a ressalva de não-atribuição")
-            for _se, _snap in (_pj.get("serie") or {}).items():
-                if _snap.get("escopo") != "totais_estaduais": erros.append(f"(s) ses_pe_arboviroses {_se}: escopo deve ser 'totais_estaduais' (tabela municipal é imagem)")
-                for _ag in ("dengue", "chikungunya", "zika"):
-                    _a = _snap.get(_ag) or {}
-                    if _a.get("notificados") != (_a.get("provaveis") or 0) + (_a.get("descartados") or 0): erros.append(f"(s) ses_pe_arboviroses {_se} {_ag}: notificados ≠ prováveis + descartados — não deveria ter sido publicado")
-                    if (_a.get("confirmados") or 0) > (_a.get("provaveis") or 0): erros.append(f"(s) ses_pe_arboviroses {_se} {_ag}: confirmados > prováveis")
-        _pbd = RAIZ / "data" / "saude_desfechos" / "ses_pb_arboviroses.json"
-        if _pbd.exists():
-            # (t) 10/09/2026: PB — Quadro 01 por Região de Saúde (16) + Fluxograma por agravo. Nunca lido pelo motor;
-            # ressalva presente; soma das regiões fecha com o Total; identidade do fluxograma fecha.
-            if re.search(r"ses_pb_arboviroses\.json", motor): erros.append("(t) recalcular_mare.py referencia ses_pb_arboviroses.json (proibido)")
-            _bj = json.load(open(_pbd, encoding="utf-8"))
-            if "não atribui casos ao El Niño" not in _bj.get("_governanca", ""): erros.append("(t) ses_pb_arboviroses.json sem a ressalva de não-atribuição")
-            for _se, _snap in (_bj.get("serie") or {}).items():
-                _q = _snap.get("quadro_por_regiao") or {}
-                _pr, _tt = _q.get("por_regiao") or {}, _q.get("total") or {}
-                if len(_pr) < 14: erros.append(f"(t) ses_pb_arboviroses {_se}: só {len(_pr)} regiões de saúde — não deveria ter sido publicado")
-                for _campo in ("dengue_provaveis", "chik_provaveis", "arbo_provaveis"):
-                    _soma = sum((r.get(_campo) or 0) for r in _pr.values())
-                    if _soma != _tt.get(_campo): erros.append(f"(t) ses_pb_arboviroses {_se}: soma das regiões em {_campo} ({_soma}) ≠ Total ({_tt.get(_campo)})")
-                _fx = _snap.get("fluxograma") or {}
-                for _ag in ("dengue", "chikungunya"):
-                    _n2 = (_fx.get("notificados") or {}).get(_ag); _p2 = (_fx.get("provaveis") or {}).get(_ag); _d2 = (_fx.get("descartados") or {}).get(_ag)
-                    if None not in (_n2, _p2, _d2) and _n2 != _p2 + _d2: erros.append(f"(t) ses_pb_arboviroses {_se} {_ag}: notificados ≠ prováveis + descartados")
+        # (q)–(t) saíram em 01/12/2026 com os coletores dos boletins estaduais (MS, DF, PE, PB): o dado deles
+        # não aparecia em página nenhuma e a contagem por UF e município vem do SINAN nacional.
         if (_sd / "gatilhos.json").exists():
             for g in json.load(open(_sd / "gatilhos.json", encoding="utf-8")).get("gatilhos", []):
                 if g.get("status_monitor") not in ("computavel", "computavel_parcial", "sem_acesso_automatico", "sem_coleta", "nao_publico"): erros.append(f"(o) gatilho com status fora do vocabulário: {g.get('id')}")
