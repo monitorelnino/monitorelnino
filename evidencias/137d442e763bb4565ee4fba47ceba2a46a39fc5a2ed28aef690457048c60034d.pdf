@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">    
+    <meta name="author" content="Youset">    
+    <meta name="keywords" content="Diários, Oficial, Autarquias, Prefeituras, Diário Eletrônico Oficial, Diário Oficial Eletrônico, Economia, Impresso, Cidades, Papel, Fundação, Fundações, Vereadores, Prefeitos, Empresas, Públicas, Digital, Fácil, Rápido, Seguro, Relatórios, Confiável, Eficiente, Tecnologia,DIOENET | PLENUS SISTEMAS">
+	<meta name="description" content="Resolução nº 021/2026., 1ª Retificação ao Edital de Processo Seletivo Simplificado-PSS nº 02/2026, AUTORIZAÇÃO, AUTORIZAÇÃO">
+	<meta property="itemprop" content="https://plenussistemas.dioenet.com.br/uploads/view/37159">	
+	<meta property="robots" content="index,follow">
+	<link rel="canonical" href="https://plenussistemas.dioenet.com.br/uploads/view/37159">
+	<meta property="og:title" content="Cornélio Procópio | DIOENET | PLENUS SISTEMAS | Diários Eletrônicos - Edição: 1790">
+	<meta property="og:url" content="https://plenussistemas.dioenet.com.br/uploads/view/37159">
+	<meta property="og:description" content="Resolução nº 021/2026., 1ª Retificação ao Edital de Processo Seletivo Simplificado-PSS nº 02/2026, AUTORIZAÇÃO, AUTORIZAÇÃO">
+	<meta property="og:image" content="https://plenussistemas.dioenet.com.br/public/img/logo.png">
+	<meta name="twitter:title" content="Cornélio Procópio | DIOENET | PLENUS SISTEMAS | Diários Eletrônicos - Edição: 1790">
+	<link rel="sitemap" type="application/xml" href="https://plenussistemas.dioenet.com.br/sitemap.xml">
+	<meta property="og:locale" content="pt-br">
+    <link rel="shortcut icon" href="https://plenussistemas.dioenet.com.br/public/img/favicon.ico" type="image/x-icon" />
+    <title>Cornélio Procópio | DIOENET | PLENUS SISTEMAS | Diários Eletrônicos - Edição: 1790</title>
+    <link href="https://plenussistemas.dioenet.com.br/public/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- <link href="https://plenussistemas.dioenet.com.br/public/css/fullcalendar.min.css" rel="stylesheet"> -->
+    <link href="https://plenussistemas.dioenet.com.br/public/css/main.min.css" rel="stylesheet">
+    
+    <style>
+         a:focus {
+              outline: none;  /* Remove o contorno padrão do navegador (opcional) */
+              border: 2px solid #4d90fe;  /* Adiciona uma borda visível quando o elemento está em foco */
+              box-shadow: 0 0 5px rgba(77, 144, 254, 0.8); /* Adiciona um sombreado suave, para maior destaque */
+          }
+          a:hover{
+              box-shadow: 0 0 5px rgba(77, 144, 254, 0.8);
+          }
+        .modal-dialog {
+            position:fixed;
+            top:auto;
+            right:auto;
+            left:auto;
+            bottom:0;
+            width: 100%;
+            /* height: 100%; */
+            margin: 0;
+            padding: 0;
+        }  
+        .modal-content {
+            height: auto;
+            /* min-height: 100%; */
+            border-radius: 0;
+        }   
+
+        #parentContent{
+            display:table;height:100%;width:100%;background-color:#f9f9fa;
+        }
+
+        #parentContent #content{
+            left: 50px;
+            width: calc(100% - 50px);
+        }
+
+        #parentContent.active #content{
+            width:calc(100% - 300px);
+            left: 300px;
+        }
+
+        #left-content{
+            width: 50px;
+            left: 0;
+            transition: width 0.25s;
+            display:table-cell;background-color:#f9f9fa;height:100%;overflow:hidden;position:absolute;
+        }
+
+        #parentContent.active #left-content{
+            width:300px;
+            position: relative;
+            left: 0px;
+            transition: width 0.25s;
+        }  
+        
+        #parentContent #wrapper-content{
+            position:absolute;
+            width:100%;
+            height:100%;
+            background-color:#f9f9fa;
+            display:block;
+            z-index: 2;            
+        }
+        #parentContent.active #wrapper-content{
+            display:none;
+        }
+
+        #leftMenuDiario{
+            width:40px;
+            z-index:999;
+            position:fixed;
+            left:5px;          
+            top: 5px;
+        }
+
+        #calendar{
+            margin-top: 10px;            
+        }
+        #calendar .fc-toolbar-title{
+            font-size: 12pt;            
+        }
+
+        #parentContent.active #leftMenuDiario{
+            position:relative;            
+        }
+        
+        #content{
+            display:table-cell;background-color:#fff;position:absolute;height:100%;border-left:1px solid #ccc;
+        }
+
+        .panel-featured{
+            background:#eee;
+            padding:5px;
+        }
+        .panel-featured p{
+            font-size:10pt;margin-bottom:5px;
+        }
+
+        body{
+            width:100%;height:100%;position:absolute;
+        }
+
+        #left-content>div{
+            display:flex;justify-content:space-evenly;height:100%;flex-direction:column;
+        }
+
+        @media screen and (max-width: 500px){
+            #left-content{
+                display:none;
+            }
+            
+            #parentContent #content{
+                width:100%;
+                left:0;
+            }
+
+        }
+
+        @media (prefers-color-scheme: dark) {            
+            #left-content{
+                background: rgba(42, 42, 46, 1);
+            }
+            #parentContent #wrapper-content, .panel-featured, h1, h2, h3, h4, h5, h6, a{
+                background-color: rgba(42, 42, 46, 1);
+                color: #fff;
+                
+            }
+            #content{
+                border-left:1px solid #000;
+            }
+            
+        }
+
+    </style>
+    
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-66FL51WYYW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-66FL51WYYW');
+</script>
+</head>
+<body>
+    <noscript>
+        <div style="color: red; background-color: yellow; padding: 10px; border: 1px solid red;">
+            <strong>Atenção:</strong> Parece que o JavaScript está desabilitado em seu navegador. Algumas funcionalidades deste site podem não funcionar corretamente. Por favor, habilite o JavaScript para uma melhor experiência.
+        </div>
+    </noscript>
+    <div id="parentContent">
+        <div id="left-content">            
+            <button class="btn btn-default btn-xs" id="leftMenuDiario" accesskey="m"><i class="glyphicon glyphicon-info-sign"></i></button>
+            <a href="#rodape" style="display:none;">rodape</a>
+            <div>
+                <div id="wrapper-content"></div>
+                <div style="padding:5px">                    
+                    <div style="margin-top:5px;">
+                        <hgroup>
+                            <h1 style="font-size:12pt;">Cornélio Procópio - Paraná</h1>
+                            <h2 style="font-size:10pt;">Edição: <strong>1790</strong></h2>
+                            <h3 style="font-size:8pt;">Postado em: 28/08/2026 </h3>
+                        </hgroup>
+                    </div>
+                                
+                </div> 
+                <button class="btn btn-default hide" type="button" id="loadingCalendar" data-loading-text="<span class='glyphicon glyphicon-hourglass'></span>Carregando" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></button>                                
+                <div style="padding:2px;">
+                    <div id="calendar"></div>
+                </div>
+            </div>
+        </div>
+        <div id="content" accesskey="c">
+            <iframe height="100%" rel="nofollow" width="100%" src="https://plenussistemas.dioenet.com.br/public/viewer/web/viewer.php?c=6b0dec79d04d4&file=https://plenussistemas.dioenet.com.br/public/uploads/diarios/2026/08/591a65f86f5be552bcaea5dca9b6b7ce.pdf" style="margin:0;padding:0;position:absolute;width:100%;height:100%;" frameborder="0"></iframe>
+        </div>
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://plenussistemas.dioenet.com.br/public/js/jquery.min.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="https://plenussistemas.dioenet.com.br/public/js/bootstrap.min.js"></script>
+    <script src="https://plenussistemas.dioenet.com.br/public/js/moment-with-locales.min.js"></script>
+    <script src="https://plenussistemas.dioenet.com.br/public/js/main.min.js"></script>
+    <script src="https://plenussistemas.dioenet.com.br/public/js/main-pt-br.js"></script>
+    
+    <script>
+        
+        if(localStorage.getItem("menuLeftDiario")){                        
+            $("#parentContent").addClass("active");
+        }
+
+        $(document).ready(function(){              
+            var calendar = new FullCalendar.Calendar(document.getElementById("calendar"),{
+                locale: 'pt-br',                
+                hiddenDays: [0],
+                height: 500,
+                dayMaxEvents: 2,
+                events: {
+                url: 'https://plenussistemas.dioenet.com.br/uploads/diariosList/37',                    
+                    error: function(error) {
+                        if(error.status != 200){
+                            alert('Erro ao consultar a base de dados');
+                        }                        
+                    }
+                },
+                loading: function(bool) {                        
+                    var loadingCalendar = $("#loadingCalendar");                    
+                    if(bool){                        
+                        loadingCalendar.button('loading');
+                        loadingCalendar.removeClass("hide")
+                    }else{                        
+                        loadingCalendar.button('reset');
+                        loadingCalendar.addClass('hide');
+                        setTimeout(function(){
+                            calendar.render();
+                        },500)
+                    }				
+                }
+            }); 
+
+          $('[data-toggle="tooltip"]').tooltip();
+          var isLoading = false;
+
+          $("#leftMenuDiario").click(function(evt){
+            var panelLeft = $("#left-content");                
+            var button = this;
+            var parentContent = $("#parentContent");
+
+            if(!isLoading){
+                if($(parentContent).hasClass("active")){  
+                    parentContent.removeClass("active");  
+                    localStorage.removeItem("menuLeftDiario");                
+                }else{  
+                    parentContent.addClass("active");  
+                    localStorage.setItem("menuLeftDiario", 1);  
+                    setTimeout(function(){
+                        calendar.render();                             
+                    },500);
+                }
+            }
+          });
+        });
+    </script>
+    <a name="rodape" style="display:none;">#rodape</a>
+</body>
+</html>

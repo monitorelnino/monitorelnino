@@ -489,7 +489,10 @@ jobs:
           # 25/11/2026 (F102): a válvula não comita o log da corrente. De dia a publicação anexa a ele a
           # cada run, e o PR de dado conflitava no GitHub, que não usa o resolvedor (#2078, três vezes).
           # As linhas da válvula ficam no resumo do job (`--listar`).
-          case "${RAMO}" in coleta-dia/*) git checkout HEAD -- data/saude_pipeline.json 2>/dev/null || true ;; esac
+          # 30/11/2026 (F108): nem o manifesto, que é selo do publicador; o PR de dado o levava e
+          # conflitava a cada publicação (#2244, quatro realinhamentos). `SELO` vale também no A2-09.
+          SELO=""; case "${RAMO}" in coleta-dia/*) SELO=docs/MANIFEST_SHA256.txt
+            git checkout HEAD -- data/saude_pipeline.json "$SELO" 2>/dev/null || true ;; esac
           git add -A data/ dados-abertos/ feeds/ selos/ evidencias/ docs/MANIFEST_SHA256.txt MARE_Indice_Documentacao.pdf 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Sem alterações."; echo "houve=0" >> "$GITHUB_OUTPUT"; exit 0
@@ -576,6 +579,7 @@ jobs:
             # tiver andado.
             if ! git diff --quiet FETCH_HEAD..HEAD -- data/; then
               bash scripts/verificar_derivados.sh --regenerar-para-commit || true
+              [ -n "$SELO" ] && git checkout HEAD -- "$SELO"
               git add -A data/ dados-abertos/ feeds/ selos/ evidencias/ docs/MANIFEST_SHA256.txt MARE_Indice_Documentacao.pdf 2>/dev/null || true
               git diff --cached --quiet || git commit --amend --no-edit
               git checkout -- . 2>/dev/null || true   # o que o elo não comita (páginas) não trava o próximo rebase
