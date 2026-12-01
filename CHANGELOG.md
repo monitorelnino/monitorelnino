@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2287 · Buscador 2: gate da tranche sem título vira teste permanente
+
+Teste de regressão no autoteste de `seguir_pistas.py`: pista com título e retentativa vencida não faz busca no veículo na tranche `--sem-titulo` (controle: sem o filtro, faz uma). Sem mudança de produção. Pré-requisito para a 2.ª tranche de reprocessamento do Buscador 2.
+
 ## 2026-12-01 · #2283 · Topo da Saúde e cartões do Financiamento na cadeia de derivados (F110)
 
 O elo de desfechos gravava semana nova da SRAG e só o publicador regerava o topo da Saúde: a `main` ficava vermelha até a publicação seguinte. `gerar_topo_das_paginas.py --saude` (pelo corte, #2279) e `gerar_financiamento_semana.py` entram em `verificar_derivados.sh` e em `REGENERAVEIS`; o topo da Defesa civil segue no publicador. F110 no catálogo; caso 34 no ensaio da noite.
