@@ -44,12 +44,24 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>01/12/2026 · Saúde: cartão de dias de calor severo ou extremo</dt>
+      <dd>O cartão de internações por T67 (1 a 3 por mês no país) sai da segunda camada de desfechos. Entra &quot;Dias de calor severo ou extremo no ciclo&quot;, lido da série diária do Painel Nacional de Excesso de Calor: dias, desde 29/06, com ao menos um município do território em classe severa ou extrema, entre os dias lidos. Território sem leitura declara a lacuna. +26/−9 linhas.</dd>
+      <dt>01/12/2026 · Topo da Saúde pelo corte (F110)</dt>
+      <dd>`gerar_topo_das_paginas.py --saude` grava só `topo_saude.json`, com `gerado_em` pela data do corte; o topo da Defesa civil e o do monitor de riscos seguem no relógio real (`alertas_pararam` mede 24 h reais). Com o topo da Saúde reproduzível, o elo de desfechos pode regerá-lo na cadeia e a `main` não fica vermelha até a publicação seguinte. Sem mudança de dado.</dd>
+      <dt>01/12/2026 · 18 reconhecimentos federais novos do S2iD</dt>
+      <dd>Relatório de reconhecimentos vigentes do S2iD lido de novo em 01/12: entram 18 situações de emergência com ocorrência no ciclo que o monitor ainda não tinha, 13 delas por seca ou estiagem (seis na Paraíba, quatro em Sergipe).</dd>
+      <dt>01/12/2026 · Checagem pré-noite: ensaio real em curso não é vermelho</dt>
+      <dd>A checagem das 23h julgava o run mais recente do ensaio real, mesmo em curso: em 30/11 o segundo disparo esperava na fila e a pré-noite deu vermelho com os dois ensaios verdes. Agora julga o último concluído; outro em curso, sem concluído do dia, é aviso. Ensaio do dia vermelho segue reprovando.</dd>
+      <dt>01/12/2026 · Boletins estaduais de arboviroses aposentados</dt>
+      <dd>Os coletores dos boletins de MS, DF, PE e PB não alimentavam nenhuma página, repetiam o que o SINAN nacional já traz por estado e município e estavam quebrados com o status ok. Saem os quatro coletores, as linhas do elo de saúde e as verificações deles.</dd>
       <dt>01/12/2026 · DIOENET lê o PDF da edição</dt>
       <dd>O link de edição do DIOENET abre um visualizador, e o leitor lia essa página em vez do diário: só a ementa da lista era lida. Agora o leitor segue o visualizador até o PDF da edição, que passa a ser o documento lido e preservado.</dd>
       <dt>01/12/2026 · Leitores de diário municipal toda noite</dt>
       <dd>Os seis leitores de plataforma de diário municipal criados na última semana rodavam só uma vez, à mão. Passam a rodar toda noite no elo de diários, com janela de oito dias e leitura de PDF escaneado. A janela de dias passa a vir de uma função só.</dd>
       <dt>01/12/2026 · Buscador 2: tranche só para pistas que o juiz ainda não julgou</dt>
       <dd>A tranche de reprocessamento lia 1.629 pistas já julgadas pelo juiz (quase todas sem documento primário), decisões que ficam fora desta rodada. O filtro da tranche passa a excluí-las; a fila cai de 1.827 para 140 pistas sem título.</dd>
+      <dt>01/12/2026 · Catálogo: F109 (pré-noite com ensaio em curso)</dt>
+      <dd>Registra no catálogo de falhas da noite o caso de 30/11: a checagem pré-noite das 22:43 reprovou por ler um ensaio real ainda na fila. A correção entrou em #2272; o caso de teste é o do autoteste da checagem.</dd>
       <dt>30/11/2026 · Válvula: o PR de dado não leva o manifesto</dt>
       <dd>A válvula de dia deixa de comitar `docs/MANIFEST_SHA256.txt`, que é selo do publicador e mudava a cada publicação, fazendo o PR de dado conflitar no GitHub. O publicador sela depois do merge. Falha F108 no catálogo, com o caso 32 do ensaio da noite estendido.</dd>
       <dt>30/11/2026 · Juiz e fechamento da saúde</dt>
@@ -152,18 +164,6 @@
       <dd>O lote da rodada paralela J18 gravava só no fim: a produção da válvula de 26/11 bateu no prazo de 150 min e não salvou nada. Agora grava a cada 2 minutos. Um PDF quebrado não derruba mais o lote: a falha vai para sem_leitura com a causa. Duas travas novas no autoteste do juiz. Produção e índice não mudam.</dd>
       <dt>26/11/2026 · Pedidos à ponte para sites de prefeitura de SP</dt>
       <dd>Entram na fila da ponte no Brasil as páginas de defesa civil e as buscas por plano de contingência de 88 sites de prefeitura de São Paulo que recusavam o robô de fora do país e abrem a partir do Brasil.</dd>
-      <dt>26/11/2026 · 403 visto de fora do país vai à sonda da ponte</dt>
-      <dd>O robô roda fora do país, e o 403 recebido de lá era gravado como recusa da fonte. Em 100 sites de prefeitura de São Paulo nessa situação, 88 abriram a partir do Brasil com o cliente identificado. O 403 passa a ser conferido pela ponte: o site que responde no Brasil é lido por ela, e o que recusa de novo fica registrado como recusa e não é mais pedido.</dd>
-      <dt>26/11/2026 · Saúde: falha de leitura não é recusa</dt>
-      <dd>Na fila de saúde, o serviço fora do ar (HTTP 5xx) e o PDF escaneado lido por executor sem OCR eram gravados como recusa do juiz e não voltavam. Passam a ficar pendentes, com o código no motivo; o veredito antigo sem código volta uma vez. Os elos da saúde estadual e dos desfechos instalam o OCR, e o juiz municipal de saúde, que rodava só à mão, entra no elo dos desfechos.</dd>
-      <dt>26/11/2026 · Juiz: reabrir pista nomeada e redatar pelo documento relido</dt>
-      <dd>`julgar_filas.py --reabrir` manda o juiz ler pista nomeada que a triagem fechou sem leitura (697 endereços oficiais) ou que já foi promovida. A releitura do mesmo documento corrige a data do registro; se o documento não informa data, o registro sai do banco e o plano segue no cartão como localizado e sem data. Sem a marca de reabertura, a noite comum não muda.</dd>
-      <dt>26/11/2026 · Data do plano: capa com espaços e legenda de figura</dt>
-      <dd>Na medição nacional, o leitor de data errou dois planos: São José/SC (capa com espaços duplos, lida como 2022 em vez de 2025) e Porto Velho/RO (a legenda &quot;Porto Velho, 2019&quot; de uma figura, em vez do 2024 da capa). O leitor passa a normalizar os espaços e a não tomar por data do plano o local e o ano de legenda de figura, tabela ou fonte.</dd>
-      <dt>26/11/2026 · O POST entra na conta dos sites fora da rodada</dt>
-      <dd>A listagem do diário do Piauí é pedida por POST, e o POST não tinha a conta que tira do resto da rodada o site que não responde. Cada data esgotava o tempo, o Piauí consumia todo o prazo da leitura dos diários e Mato Grosso do Sul e Rondônia ficavam sem edição lida desde 12/11. GET e POST passam a usar a mesma conta.</dd>
-      <dt>26/11/2026 · Vigia de boletins lê o índice da ANA e só avisa</dt>
-      <dd>`atualizar_boletins.py` procurava o número do boletim nas páginas do CEMADEN/INPE e, se achasse, gravaria `ultimo_boletim` sem trocar documento nem risco, apagando o aviso de leitura pendente do coletor de sinais. Passa a usar o endereço e o leitor do índice da ANA que o coletor já tem e só escreve no log. Linhas líquidas: −15.</dd>
     </dl>
   </section>
 </main>

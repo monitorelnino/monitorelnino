@@ -154,10 +154,15 @@ def avaliar(fatos: dict, agora: dt.datetime) -> list:
                     "detalhe": "o ensaio real ainda não existe neste repositório — não avaliado"})
     else:
         de_hoje = (_iso(er.get("createdAt")) or dt.datetime.min).date() == vespera
-        out.append({"pergunta": "ensaio real do dia verde",
-                    "ok": de_hoje and er.get("conclusion") == "success",
-                    "detalhe": f"último: {er.get('conclusion') or 'em curso'} em {er.get('createdAt')}"
-                               + ("" if de_hoje else " (não é de hoje)")})
+        verde = de_hoje and er.get("conclusion") == "success"
+        # 01/12/2026: julga-se o último CONCLUÍDO; ensaio em curso não é vermelho (o próprio ensaio
+        # abre Issue se reprovar). Em 30/11 o 2.º disparo esperava na fila e a checagem deu ✗.
+        espera = not verde and er.get("em_curso") and not (de_hoje and er.get("conclusion"))
+        out.append({"pergunta": "ensaio real do dia verde", "ok": bool(verde or espera),
+                    **({"aviso": True} if espera else {}),
+                    "detalhe": f"último concluído: {er.get('conclusion') or 'nenhum'} em {er.get('createdAt')}"
+                               + ("" if de_hoje else " (não é de hoje)")
+                               + (" · outro em curso" if er.get("em_curso") else "")})
 
     erros = fatos.get("erros_de_consulta") or []
     out.append({"pergunta": "as consultas ao GitHub responderam", "ok": not erros,
@@ -231,9 +236,11 @@ def coletar_fatos(agora: dt.datetime) -> dict:
         ultimo[wf] = rr[0]["createdAt"] if rr else None
     ensaio = None
     if (RAIZ / ".github" / "workflows" / "ensaio_real_da_noite.yml").exists():
-        rr = _gh_json(["run", "list", "--workflow", "ensaio_real_da_noite.yml", "--limit", "1",
-                       "--json", "conclusion,createdAt"], erros) or []
-        ensaio = rr[0] if rr else {"conclusion": None, "createdAt": None}
+        rr = _gh_json(["run", "list", "--workflow", "ensaio_real_da_noite.yml", "--limit", "5",
+                       "--json", "conclusion,createdAt,status"], erros) or []
+        feitos = [r for r in rr if r.get("status") == "completed"]
+        ensaio = dict(feitos[0] if feitos else {"conclusion": None, "createdAt": None},
+                      em_curso=bool(rr) and rr[0].get("status") != "completed")
     segredos = {s: os.environ.get(f"TEM_{s}", "").strip().lower() == "true" for s in SEGREDOS_DA_NOITE}
     return {"portoes_main": {"conclusion": (portoes[0] if portoes else {}).get("conclusion"),
                              "sha": (portoes[0] if portoes else {}).get("headSha")},
@@ -284,6 +291,13 @@ def autoteste() -> int:
     ok("ensaio real vermelho reprova", not ens[6]["ok"])
     velho = avaliar(dict(bom, ensaio_real={"conclusion": "success", "createdAt": "2026-10-09T18:20:00Z"}), agora)
     ok("ensaio real verde de ontem não vale por hoje", not velho[6]["ok"])
+    fila = avaliar(dict(bom, ensaio_real={"conclusion": "success", "createdAt": "2026-10-09T18:20:00Z",
+                                          "em_curso": True}), agora)
+    ok("ensaio em curso, sem concluído de hoje, é aviso e não vermelho (30/11)",
+       fila[6]["ok"] and fila[6].get("aviso"))
+    caiu = avaliar(dict(bom, ensaio_real={"conclusion": "failure", "createdAt": "2026-10-10T18:20:00Z",
+                                          "em_curso": True}), agora)
+    ok("ensaio de hoje vermelho reprova mesmo com outro em curso", not caiu[6]["ok"])
     ok("a noite seguinte às 23h é a de amanhã", noite_seguinte(agora) == "2026-10-11")
     ok("a noite seguinte às 00:20 é a de hoje", noite_seguinte(dt.datetime(2026, 10, 11, 0, 20)) == "2026-10-11")
     # F36: o cron das 22:53 chegou às 01:20 e às 02:10 de 11/10 e julgou a noite de 12/10.
