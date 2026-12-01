@@ -1475,8 +1475,8 @@
     "run 46529954137, job conferir, passo \"As seis perguntas\"",
     "runs de ensaio_real_da_noite.yml de 30/11: 46519512037 success 22:29, 46519733584 success 23:13"
    ],
-   "correcao": "`checagem_pre_noite.ultimo_veredito`: vale o último run concluído (cancelado e pulado não contam); o em curso só entra no detalhe.",
-   "caso_de_teste": "scripts/checagem_pre_noite.py --autoteste: F109"
+   "correcao": "#2272 (`checagem_pre_noite.coletar_fatos`): julga-se o último run concluído; ensaio em curso sem concluído do dia é aviso, não vermelho; concluído vermelho do dia reprova mesmo com outro em curso.",
+   "caso_de_teste": "scripts/checagem_pre_noite.py --autoteste: ensaio em curso, sem concluído de hoje, é aviso e não vermelho (30/11)"
   }
  ]
 }

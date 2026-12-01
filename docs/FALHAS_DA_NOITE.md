@@ -984,5 +984,5 @@ Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 - **Sintoma:** Checagem 46529954137 (22:43 UTC) reprovou "ensaio real do dia verde" com "último: em curso em 21:43"; o ensaio 46519512037 (21:42) já estava verde e o em curso (46519733584) terminou verde às 23:13.
 - **Causa:** `coletar_fatos` lia só o último run do ensaio real (`--limit 1`); run na fila do grupo `ensaio-real-da-noite` (sem conclusão) virava vermelho.
 - **Prova:** run 46529954137, job conferir, passo "As seis perguntas"; runs de ensaio_real_da_noite.yml de 30/11: 46519512037 success 22:29, 46519733584 success 23:13
-- **Correção:** `checagem_pre_noite.ultimo_veredito`: vale o último run concluído (cancelado e pulado não contam); o em curso só entra no detalhe.
-- **Caso de teste:** `scripts/checagem_pre_noite.py --autoteste: F109`
+- **Correção:** #2272 (`checagem_pre_noite.coletar_fatos`): julga-se o último run concluído; ensaio em curso sem concluído do dia é aviso, não vermelho; concluído vermelho do dia reprova mesmo com outro em curso.
+- **Caso de teste:** `scripts/checagem_pre_noite.py --autoteste: ensaio em curso, sem concluído de hoje, é aviso e não vermelho (30/11)`

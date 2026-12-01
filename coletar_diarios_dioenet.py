@@ -73,6 +73,28 @@ def edicoes_da_pagina(pagina: str, base: str) -> list:
     return saida
 
 
+def pdf_da_edicao(pagina: str):
+    """O endereço do PDF da edição na página do visualizador (`viewer.php?…&file=<PDF>`), ou None. Função pura.
+
+    01/12/2026: o link `uploads/…?utm_edicao=` da lista abre o visualizador, não o PDF. Lido como documento, ele
+    dava ~200 caracteres e nenhum decreto: Piquerobi (decreto 062/2026, 29/10) só aparecia na ementa."""
+    m = re.search(r'viewer\.php\?[^"\']*?\bfile=(https?://[^"\'&\s]+\.pdf)', pagina or "", re.I)
+    return html_lib.unescape(m.group(1)) if m else None
+
+
+def ler_edicao_do_portal(url: str, buscar_fn=None) -> tuple:
+    """(url do PDF, bytes, texto) da edição: a página do visualizador leva ao PDF, que é o documento lido."""
+    buscar_fn = buscar_fn or buscar
+    bruto = buscar_fn(url, timeout=60, origem="coletar_diarios_dioenet")
+    if not bruto.startswith(b"%PDF"):
+        pdf = pdf_da_edicao(bruto.decode("utf-8", "replace"))
+        if not pdf:
+            raise ValueError("página da edição sem o PDF no visualizador")
+        url = pdf
+    bruto, texto = ler_edicao(url, buscar_fn=buscar_fn)
+    return url, bruto, texto
+
+
 def buscar_termo(lista: str, termo: str, desde: str, get_fn) -> list:
     """As edições com o termo desde `desde`, página por página, até a primeira mais antiga que a janela."""
     achadas = []
@@ -90,7 +112,7 @@ def coletar(desde: str = INICIO_DO_CICLO, municipios: list = None, buscar_fn=Non
     ler_ = ler_fn or ler
     gravar_ = gravar_fn or gravar
     buscar_fn = buscar_fn or buscar
-    ler_edicao_fn = ler_edicao_fn or ler_edicao
+    ler_edicao_fn = ler_edicao_fn or ler_edicao_do_portal
     if municipios is None:
         municipios = json.loads(CONFIG.read_text(encoding="utf-8"))["municipios"]
     por_cod, _ = referencia_ibge()
@@ -120,7 +142,7 @@ def coletar(desde: str = INICIO_DO_CICLO, municipios: list = None, buscar_fn=Non
         decretos_c = pistas_c = 0
         for ed in sorted(edicoes.values(), key=lambda e: (e["data"], e["chave"])):
             try:
-                bruto, texto = ler_edicao_fn(ed["url"])
+                ed["url"], bruto, texto = ler_edicao_fn(ed["url"])
             except Exception as e:  # noqa: BLE001
                 registrar_lacuna(f"{FONTE}/{ref['nome']}-{ref['uf']}", f"edição {ed['chave']} de {br(ed['data'])} não lida: "
                                  f"{type(e).__name__}", canal="DOM", camada=1, uf=ref["uf"], municipio=ref["nome"],
@@ -209,19 +231,30 @@ def autoteste() -> int:
             b = coletar(municipios=[{"ibge": "3538303", "lista": "https://www.dioenet.com.br/list/piquerobi"},
                                     {"ibge": "3539707", "lista": "https://www.govbrdioenet.com.br/list/platina"}],
                         buscar_fn=falso,
-                        ler_edicao_fn=lambda url: (b"%PDF", texto if url.endswith("=907") else "nada"),
+                        ler_edicao_fn=lambda url: (url, b"%PDF", texto if url.endswith("=907") else "nada"),
                         ler_fn=lambda n, p=None: mem.get(n, p), gravar_fn=lambda n, d: mem.__setitem__(n, d))
         finally:
             g.update(salvos)
         ev = mem["atos_resposta.json"]["eventos"]
         return (b["lacunas"] == 1 and b["edicoes"] == 3 and len(ev) == 1 and ev[0]["nome"] == "Piquerobi"
                 and ev[0]["data"] == "29/10/2026" and ev[0]["data_publicacao"] == "29/10/2026")
+    def t6():  # o link da lista abre o visualizador; o documento lido é o PDF que ele carrega
+        vis = ('<iframe src="https://www.dioenet.com.br/public/viewer/web/viewer.php?c=6b0&amp;file=https://www.dioenet.com.br'
+               '/public/uploads/diarios/2026/10/138d.pdf"></iframe>')
+        pedidos = []
+        def falso(url, **kw):
+            pedidos.append(url)
+            return b"%PDF-1.4" if url.endswith(".pdf") else vis.encode()
+        u, b, _t = ler_edicao_do_portal("https://www.dioenet.com.br/uploads/diarios/138d?utm_edicao=907", buscar_fn=falso)
+        return (u == "https://www.dioenet.com.br/public/uploads/diarios/2026/10/138d.pdf" and b.startswith(b"%PDF")
+                and pdf_da_edicao("<html>sem visualizador</html>") is None and len(pedidos) == 2)
     def t5():  # trava estrutural: nunca escreve nos bancos do índice
         fonte = (RAIZ / "coletar_diarios_dioenet.py").read_text(encoding="utf-8").split("def autoteste")[0]
         return not re.search(r"gravar\w*\(\s*[\"'](municipios|estados|indice|saude_uf|monitor_saude)\.json", fonte)
     return rodar_autoteste({"edições da página, com a ementa e o PDF de cada uma": t1, "cidade conferida no cabeçalho": t2,
                             "a busca para no início da janela": t3,
                             "rodada falsa: outra cidade é lacuna, decreto ao ato": t4,
+                            "a edição é o PDF do visualizador, não a página dele": t6,
                             "não escreve nos bancos do índice": t5})
 
 
