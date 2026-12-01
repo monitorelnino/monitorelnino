@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2269 · 18 reconhecimentos federais novos do S2iD
+Relatório de reconhecimentos vigentes do S2iD lido de novo em 01/12: entram 18 situações de emergência com ocorrência no ciclo que o monitor ainda não tinha, 13 delas por seca ou estiagem (seis na Paraíba, quatro em Sergipe).
+
 ## 2026-12-01 · #2268 · Buscador 2: tranche só para pistas que o juiz ainda não julgou
 A tranche de reprocessamento lia 1.629 pistas já julgadas pelo juiz (quase todas sem documento primário), decisões que ficam fora desta rodada. O filtro da tranche passa a excluí-las; a fila cai de 1.827 para 140 pistas sem título.
 
