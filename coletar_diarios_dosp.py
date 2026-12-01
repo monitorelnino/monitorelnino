@@ -29,7 +29,7 @@ USO
 import base64, json, re, sys, urllib.parse
 from datetime import date
 
-from coletores_base import (carimbar_atos, buscar, preservar_evidencia, log_busca, registrar_lacuna,
+from coletores_base import (desde_de, carimbar_atos, buscar, preservar_evidencia, log_busca, registrar_lacuna,
                             marcar_fonte_consultada, referencia_ibge, ler, gravar, rodar_autoteste,
                             hoje_editorial, iso_para_br, RAIZ)
 from coletar_diarios_consorciados import nova_sessao, sessao_get, sessao_post
@@ -268,6 +268,6 @@ def autoteste() -> int:
 if __name__ == "__main__":
     if "--autoteste" in sys.argv:
         sys.exit(autoteste())
-    desde = sys.argv[sys.argv.index("--desde") + 1] if "--desde" in sys.argv else INICIO_CICLO
+    desde = desde_de(sys.argv, INICIO_CICLO)   # --desde AAAA-MM-DD ou --ultimos-dias N (elo da noite)
     limite = int(sys.argv[sys.argv.index("--limite") + 1]) if "--limite" in sys.argv else None
     coletar(desde, limite)
