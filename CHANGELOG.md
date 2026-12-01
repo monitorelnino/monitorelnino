@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2267 · Pré-noite: ensaio real em curso não reprova
+
+A checagem pré-noite das 22:43 de 30/11 reprovou por ler um ensaio real ainda na fila, com o verde das 21:42 ao lado. Passa a valer o último ensaio concluído (cancelado não conta); o em curso só aparece no detalhe. Caso F109 no catálogo e no autoteste.
+
 ## 2026-11-30 · #2264 · Válvula: o PR de dado não leva o manifesto
 
 A válvula de dia deixa de comitar `docs/MANIFEST_SHA256.txt`, que é selo do publicador e mudava a cada publicação, fazendo o PR de dado conflitar no GitHub. O publicador sela depois do merge. Falha F108 no catálogo, com o caso 32 do ensaio da noite estendido.
