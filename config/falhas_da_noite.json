@@ -1490,6 +1490,19 @@
    ],
    "correcao": "#2279 (A2): `gerar_topo_das_paginas.py --saude` grava só o topo da Saúde pelo corte. #2283 (A1): `--saude` e `gerar_financiamento_semana.py` entram na cadeia e em `REGENERAVEIS`; o topo da Defesa civil segue só no publicador (relógio real de 24 h).",
    "caso_de_teste": "scripts/ensaio_da_noite.py::ensaio_derivado_do_publicador_na_cadeia"
+  },
+  {
+    "id": "F111",
+    "noite": "2026-12-01 (válvula buscador2-sem-titulo-2, run 46738054408)",
+    "titulo": "Buscador 2 repete no mesmo run a pista que caiu na rede: 2.000 URLs gastas em duas pistas, efeito zero",
+    "sintoma": "A 2.ª tranche sem título (20:28→22:07 UTC, 1.000 iterações) registrou 2.000 seguidas, 0 fechadas, 0 candidatos, 0 novas; todas com vias {'falha_de_rede': 2}. O efeito publicado (PR #2289) mostrou 3 pistas alteradas.",
+    "causa": "`seguir()` devolve à fila a pista cuja busca caiu na rede (`falha_de_rede`), e o laço `while` de `seguir_pistas.py --reprocessar` seleciona de novo as duas de maior prioridade a cada iteração, sem memória da rodada; o orçamento (`--limite`) descontava 2 por iteração e o laço só parava quando `rede == 0`.",
+    "prova": [
+      "log do job 142967385181 (run 46738054408): 1.000 linhas de resumo, 2.000 seguidas, 0 fechadas, vias {'falha_de_rede': 2} em todas",
+      "pistas_imprensa.json por agregação: 68 pistas com URLError, 288 com MuroDeRobo (recusa, não retentada), 74 HTTPError"
+    ],
+    "correcao": "`seguir()` recebe `ja_tentadas` e registra `tentadas_ids`; o laço de `--reprocessar` acumula as tentadas da rodada e para quando nenhuma pista é seguida (`seguidas == 0`), não quando não há rede. Teste `queda de rede não se repete no mesmo run (laço de 01/12)`.",
+    "caso_de_teste": "seguir_pistas.py --autoteste: t_rodada_nao_repete_pista_que_caiu_na_rede"
   }
  ]
 }
