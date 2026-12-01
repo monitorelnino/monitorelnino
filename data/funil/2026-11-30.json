@@ -2,34 +2,46 @@
  "data": "2026-11-30",
  "formato_versao": 1,
  "etapas": {
-  "doe": {
-   "ufs_consultadas": 27,
-   "ufs_com_resultado": 27
-  },
-  "funil_recursos_resposta": {
-   "consultas": 2,
-   "com_resultado_bruto": 0,
-   "pistas": 0
+  "busca_web": {
+   "brutos_periodo_ou_seca": 0,
+   "brutos_plancon": 142,
+   "brutos_siglas_e_variantes": 0,
+   "coberto_sem_mencao": 0,
+   "com_resultado_bruto": 8,
+   "consultas": 10,
+   "lacunas": 0,
+   "motor_sem_resposta": 2,
+   "nao_localizado_ate_o_momento": 0,
+   "pistas": 23
   },
   "descobrir_planos": {
+   "achados_novos": 56,
    "alvos_consultados": 57,
    "alvos_verificados": 15,
-   "achados_novos": 56,
    "fila_acumulada": 126
   },
+  "doe": {
+   "ufs_com_resultado": 27,
+   "ufs_consultadas": 27
+  },
+  "funil_recursos_resposta": {
+   "com_resultado_bruto": 0,
+   "consultas": 2,
+   "pistas": 0
+  },
   "juiz": {
-   "pistas_recebidas": 321,
    "com_documento": 13,
+   "pistas_recebidas": 321,
    "promovidas": 2,
-   "recusa_documento_inacessivel": 121,
-   "recusa_texto_nao_extraivel": 187,
-   "recusa_ente_nao_confirmado": 1,
    "recusa_citacao_incompleta": 1,
-   "recusa_noticia_institucional_nao_e_o_plano": 4
+   "recusa_documento_inacessivel": 121,
+   "recusa_ente_nao_confirmado": 1,
+   "recusa_noticia_institucional_nao_e_o_plano": 4,
+   "recusa_texto_nao_extraivel": 187
   },
   "transferencias_municipais": {
-   "consultas": 30,
    "com_resultado_bruto": 30,
+   "consultas": 30,
    "municipios": 167070
   }
  },
@@ -74,5 +86,5 @@
   "versao": "1.0 (29/09/2026)",
   "gravado_em": "2026-11-30T07:26:55"
  },
- "atualizado_em": "2026-12-01T01:16:37"
+ "atualizado_em": "2026-12-01T01:19:55"
 }
