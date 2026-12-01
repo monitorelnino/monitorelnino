@@ -12,6 +12,35 @@ não pontuados permanecem na versão corrente.
 ## 2026-12-01 · #2274 · Leitor do diário dos municípios do Piauí
 O Diário Oficial dos Municípios do Piauí, onde 222 prefeituras publicam atos, passa a ser lido toda noite pela busca pública do portal. Cada decreto e plano achado é lido no PDF do próprio documento, porque o título muitas vezes traz só o número. Decreto de emergência entra nos atos de resposta; plano de contingência vira pista para o juiz.
 
+## 2026-12-01 · #2288 · Decreto de emergência lido também em texto de OCR
+Diário escaneado tem o texto reconhecido por máquina, com palavras partidas ("EMERG ÊNCIA"), "Nº" lido como "N .0" e a cidade com a data no cabeçalho do decreto. O classificador único dos leitores de diário deixava passar esses decretos: o de Fronteiras (PI), de 13/07/2026, foi lido e não reconhecido. Os termos e o cabeçalho passam a aceitar essas formas; o resto da regra não muda.
+## 2026-12-01 · #2287 · Buscador 2: gate da tranche sem título vira teste permanente
+
+Teste de regressão no autoteste de `seguir_pistas.py`: pista com título e retentativa vencida não faz busca no veículo na tranche `--sem-titulo` (controle: sem o filtro, faz uma). Sem mudança de produção. Pré-requisito para a 2.ª tranche de reprocessamento do Buscador 2.
+
+## 2026-12-01 · #2286 · Portão de tamanho reconhece dado novo em mapa por chave
+O portão que barra arquivo de dado que cresce demais numa execução aceitava crescimento só quando havia mais registros em lista. O arquivo do SIH por município é um mapa por chave, sem lista, e a releitura com os grupos novos (asma e DPOC, desnutrição) foi barrada como duplicação. Agora cada valor final, pelo caminho de chaves, conta como registro; lista repetida continua barrada.
+
+## 2026-12-01 · #2284 · O portão de idempotência devolve a árvore limpa
+
+`verificar_idempotencia_dos_derivados.py` apaga cada derivado e regenera para saber se a cadeia o refaz; ao apagar `data/meta.json`, selos e dados abertos ficavam na árvore sem a data do corte, prontos para entrar num commit local. Uma regeneração final devolve a árvore como estava.
+
+## 2026-12-01 · #2283 · Topo da Saúde e cartões do Financiamento na cadeia de derivados (F110)
+
+O elo de desfechos gravava semana nova da SRAG e só o publicador regerava o topo da Saúde: a `main` ficava vermelha até a publicação seguinte. `gerar_topo_das_paginas.py --saude` (pelo corte, #2279) e `gerar_financiamento_semana.py` entram em `verificar_derivados.sh` e em `REGENERAVEIS`; o topo da Defesa civil segue no publicador. F110 no catálogo; caso 34 no ensaio da noite.
+
+## 2026-12-01 · #2285 · Rodada J18 paralela: juiz 1.8 rejulgado (só dados paralelos)
+Rejulgamento local pelo codebook 1.8, gravado só em data/paralelo_juiz18.json e data/paralelo_fila18.json. Índice, produção, páginas e fila não mudam. Promoções: 614 julgadas nesta execução, 1.512 de lotes anteriores; fila: 260 julgadas. Lista MARÉ Legal: 49 entradas sairiam no subconjunto julgado. Código: 0 linhas.
+
+## 2026-12-01 · #2281 · Saúde: cartão de dias de calor severo ou extremo
+O cartão de internações por T67 (1 a 3 por mês no país) sai da segunda camada de desfechos. Entra "Dias de calor severo ou extremo no ciclo", lido da série diária do Painel Nacional de Excesso de Calor: dias, desde 29/06, com ao menos um município do território em classe severa ou extrema, entre os dias lidos. Território sem leitura declara a lacuna. +26/−9 linhas.
+
+## 2026-12-01 · #2279 · Topo da Saúde pelo corte (F110)
+
+`gerar_topo_das_paginas.py --saude` grava só `topo_saude.json`, com `gerado_em` pela data do corte; o topo da Defesa civil e o do monitor de riscos seguem no relógio real (`alertas_pararam` mede 24 h reais). Com o topo da Saúde reproduzível, o elo de desfechos pode regerá-lo na cadeia e a `main` não fica vermelha até a publicação seguinte. Sem mudança de dado.
+
+## 2026-12-01 · #2269 · 18 reconhecimentos federais novos do S2iD
+Relatório de reconhecimentos vigentes do S2iD lido de novo em 01/12: entram 18 situações de emergência com ocorrência no ciclo que o monitor ainda não tinha, 13 delas por seca ou estiagem (seis na Paraíba, quatro em Sergipe).
 ## 2026-12-01 · #2272 · Checagem pré-noite: ensaio real em curso não é vermelho
 
 A checagem das 23h julgava o run mais recente do ensaio real, mesmo em curso: em 30/11 o segundo disparo esperava na fila e a pré-noite deu vermelho com os dois ensaios verdes. Agora julga o último concluído; outro em curso, sem concluído do dia, é aviso. Ensaio do dia vermelho segue reprovando.

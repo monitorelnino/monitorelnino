@@ -44,6 +44,22 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>01/12/2026 · Buscador 2: gate da tranche sem título vira teste permanente</dt>
+      <dd>Teste de regressão no autoteste de `seguir_pistas.py`: pista com título e retentativa vencida não faz busca no veículo na tranche `--sem-titulo` (controle: sem o filtro, faz uma). Sem mudança de produção. Pré-requisito para a 2.ª tranche de reprocessamento do Buscador 2.</dd>
+      <dt>01/12/2026 · Portão de tamanho reconhece dado novo em mapa por chave</dt>
+      <dd>O portão que barra arquivo de dado que cresce demais numa execução aceitava crescimento só quando havia mais registros em lista. O arquivo do SIH por município é um mapa por chave, sem lista, e a releitura com os grupos novos (asma e DPOC, desnutrição) foi barrada como duplicação. Agora cada valor final, pelo caminho de chaves, conta como registro; lista repetida continua barrada.</dd>
+      <dt>01/12/2026 · O portão de idempotência devolve a árvore limpa</dt>
+      <dd>`verificar_idempotencia_dos_derivados.py` apaga cada derivado e regenera para saber se a cadeia o refaz; ao apagar `data/meta.json`, selos e dados abertos ficavam na árvore sem a data do corte, prontos para entrar num commit local. Uma regeneração final devolve a árvore como estava.</dd>
+      <dt>01/12/2026 · Topo da Saúde e cartões do Financiamento na cadeia de derivados (F110)</dt>
+      <dd>O elo de desfechos gravava semana nova da SRAG e só o publicador regerava o topo da Saúde: a `main` ficava vermelha até a publicação seguinte. `gerar_topo_das_paginas.py --saude` (pelo corte, #2279) e `gerar_financiamento_semana.py` entram em `verificar_derivados.sh` e em `REGENERAVEIS`; o topo da Defesa civil segue no publicador. F110 no catálogo; caso 34 no ensaio da noite.</dd>
+      <dt>01/12/2026 · Rodada J18 paralela: juiz 1.8 rejulgado (só dados paralelos)</dt>
+      <dd>Rejulgamento local pelo codebook 1.8, gravado só em data/paralelo_juiz18.json e data/paralelo_fila18.json. Índice, produção, páginas e fila não mudam. Promoções: 614 julgadas nesta execução, 1.512 de lotes anteriores; fila: 260 julgadas. Lista MARÉ Legal: 49 entradas sairiam no subconjunto julgado. Código: 0 linhas.</dd>
+      <dt>01/12/2026 · Saúde: cartão de dias de calor severo ou extremo</dt>
+      <dd>O cartão de internações por T67 (1 a 3 por mês no país) sai da segunda camada de desfechos. Entra &quot;Dias de calor severo ou extremo no ciclo&quot;, lido da série diária do Painel Nacional de Excesso de Calor: dias, desde 29/06, com ao menos um município do território em classe severa ou extrema, entre os dias lidos. Território sem leitura declara a lacuna. +26/−9 linhas.</dd>
+      <dt>01/12/2026 · Topo da Saúde pelo corte (F110)</dt>
+      <dd>`gerar_topo_das_paginas.py --saude` grava só `topo_saude.json`, com `gerado_em` pela data do corte; o topo da Defesa civil e o do monitor de riscos seguem no relógio real (`alertas_pararam` mede 24 h reais). Com o topo da Saúde reproduzível, o elo de desfechos pode regerá-lo na cadeia e a `main` não fica vermelha até a publicação seguinte. Sem mudança de dado.</dd>
+      <dt>01/12/2026 · 18 reconhecimentos federais novos do S2iD</dt>
+      <dd>Relatório de reconhecimentos vigentes do S2iD lido de novo em 01/12: entram 18 situações de emergência com ocorrência no ciclo que o monitor ainda não tinha, 13 delas por seca ou estiagem (seis na Paraíba, quatro em Sergipe).</dd>
       <dt>01/12/2026 · Checagem pré-noite: ensaio real em curso não é vermelho</dt>
       <dd>A checagem das 23h julgava o run mais recente do ensaio real, mesmo em curso: em 30/11 o segundo disparo esperava na fila e a pré-noite deu vermelho com os dois ensaios verdes. Agora julga o último concluído; outro em curso, sem concluído do dia, é aviso. Ensaio do dia vermelho segue reprovando.</dd>
       <dt>01/12/2026 · Boletins estaduais de arboviroses aposentados</dt>
@@ -54,6 +70,8 @@
       <dd>Os seis leitores de plataforma de diário municipal criados na última semana rodavam só uma vez, à mão. Passam a rodar toda noite no elo de diários, com janela de oito dias e leitura de PDF escaneado. A janela de dias passa a vir de uma função só.</dd>
       <dt>01/12/2026 · Buscador 2: tranche só para pistas que o juiz ainda não julgou</dt>
       <dd>A tranche de reprocessamento lia 1.629 pistas já julgadas pelo juiz (quase todas sem documento primário), decisões que ficam fora desta rodada. O filtro da tranche passa a excluí-las; a fila cai de 1.827 para 140 pistas sem título.</dd>
+      <dt>01/12/2026 · Catálogo: F109 (pré-noite com ensaio em curso)</dt>
+      <dd>Registra no catálogo de falhas da noite o caso de 30/11: a checagem pré-noite das 22:43 reprovou por ler um ensaio real ainda na fila. A correção entrou em #2272; o caso de teste é o do autoteste da checagem.</dd>
       <dt>30/11/2026 · Válvula: o PR de dado não leva o manifesto</dt>
       <dd>A válvula de dia deixa de comitar `docs/MANIFEST_SHA256.txt`, que é selo do publicador e mudava a cada publicação, fazendo o PR de dado conflitar no GitHub. O publicador sela depois do merge. Falha F108 no catálogo, com o caso 32 do ensaio da noite estendido.</dd>
       <dt>30/11/2026 · Juiz e fechamento da saúde</dt>
@@ -146,24 +164,6 @@
       <dd>O lote trazido do Brasil registra o endereço final de cada documento. Arquivo de prefeitura guardado em nuvem (S3 pré-assinado) traz na consulta a chave de acesso do órgão, e o registro é publicado pela raiz: o portão de segredos reprovou o PR de dado. O endereço passa agora pela mesma redação de segredos das evidências, na porta da ponte; autoteste novo.</dd>
       <dt>26/11/2026 · Portão de imprensa reconhece o arquivo do portal da prefeitura</dt>
       <dd>O portão que confere a fonte dos registros pontuáveis julgava só o domínio e reprovava os planos de Cunha, Parapuã e Bragança Paulista, guardados pelo portal oficial no domínio do fornecedor (e-Crie), que o juiz já aceita desde o #2131. Agora ele recebe o endereço inteiro e aplica a mesma regra única do juiz; caso novo no autoteste.</dd>
-      <dt>26/11/2026 · Planos guardados pelo portal da prefeitura em domínio do fornecedor</dt>
-      <dd>Prefeituras cujo portal é feito na plataforma e-Crie guardam os arquivos no domínio do fornecedor, e o plano publicado pela própria prefeitura era recusado como fonte não oficial. Agora o arquivo é atribuído ao município cujo portal oficial o publica, com a página oficial como prova. Primeiros casos: Cunha, Parapuã e Bragança Paulista.</dd>
-      <dt>26/11/2026 · Leitura dos sites de prefeitura gravada no prazo</dt>
-      <dd>Quando a rodada nos sites de prefeitura chegava ao prazo, o coletor esperava os sites ainda em leitura e era encerrado antes de gravar: em 26/11, duas horas e meia de leitura se perderam. Agora ele grava o que já leu em até 20 segundos e deixa o restante para a rodada seguinte.</dd>
-      <dt>26/11/2026 · Arquivo da web nos sites que recusam o robô de fora</dt>
-      <dd>A busca no arquivo da web (Wayback Machine e Common Crawl) deixava de ser feita quando o site da prefeitura recusava o robô de fora do país, porque o endereço não se confirmava. Agora o endereço se confirma pela cópia que a ponte traz do Brasil.</dd>
-      <dt>26/11/2026 · lote J18 grava periodicamente e isola falha por documento</dt>
-      <dd>O lote da rodada paralela J18 gravava só no fim: a produção da válvula de 26/11 bateu no prazo de 150 min e não salvou nada. Agora grava a cada 2 minutos. Um PDF quebrado não derruba mais o lote: a falha vai para sem_leitura com a causa. Duas travas novas no autoteste do juiz. Produção e índice não mudam.</dd>
-      <dt>26/11/2026 · Pedidos à ponte para sites de prefeitura de SP</dt>
-      <dd>Entram na fila da ponte no Brasil as páginas de defesa civil e as buscas por plano de contingência de 88 sites de prefeitura de São Paulo que recusavam o robô de fora do país e abrem a partir do Brasil.</dd>
-      <dt>26/11/2026 · 403 visto de fora do país vai à sonda da ponte</dt>
-      <dd>O robô roda fora do país, e o 403 recebido de lá era gravado como recusa da fonte. Em 100 sites de prefeitura de São Paulo nessa situação, 88 abriram a partir do Brasil com o cliente identificado. O 403 passa a ser conferido pela ponte: o site que responde no Brasil é lido por ela, e o que recusa de novo fica registrado como recusa e não é mais pedido.</dd>
-      <dt>26/11/2026 · Saúde: falha de leitura não é recusa</dt>
-      <dd>Na fila de saúde, o serviço fora do ar (HTTP 5xx) e o PDF escaneado lido por executor sem OCR eram gravados como recusa do juiz e não voltavam. Passam a ficar pendentes, com o código no motivo; o veredito antigo sem código volta uma vez. Os elos da saúde estadual e dos desfechos instalam o OCR, e o juiz municipal de saúde, que rodava só à mão, entra no elo dos desfechos.</dd>
-      <dt>26/11/2026 · Juiz: reabrir pista nomeada e redatar pelo documento relido</dt>
-      <dd>`julgar_filas.py --reabrir` manda o juiz ler pista nomeada que a triagem fechou sem leitura (697 endereços oficiais) ou que já foi promovida. A releitura do mesmo documento corrige a data do registro; se o documento não informa data, o registro sai do banco e o plano segue no cartão como localizado e sem data. Sem a marca de reabertura, a noite comum não muda.</dd>
-      <dt>26/11/2026 · Data do plano: capa com espaços e legenda de figura</dt>
-      <dd>Na medição nacional, o leitor de data errou dois planos: São José/SC (capa com espaços duplos, lida como 2022 em vez de 2025) e Porto Velho/RO (a legenda &quot;Porto Velho, 2019&quot; de uma figura, em vez do 2024 da capa). O leitor passa a normalizar os espaços e a não tomar por data do plano o local e o ano de legenda de figura, tabela ou fonte.</dd>
     </dl>
   </section>
 </main>
