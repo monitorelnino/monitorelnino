@@ -117,6 +117,30 @@ def municipios_do_formulario(opcoes: list, ref_pi: dict) -> tuple:
     return pares, sem
 
 
+_ASSUNTO_DE_RESPOSTA = re.compile(r"emerg|calamid|estiag|seca\b|chuva|enchente|inunda|alag|desastre|defesa\s+civil|"
+                                  r"h[íi]dric|abastec|conting", re.I)
+_SO_NUMERO = re.compile(r"^\s*decreto\s+n?[ºo°.]*\s*\d+(?:[.-]?[a-z]|\.\d+)?(?:\s*[-./]\s*\d{2,4})?\s*$", re.I)
+
+
+def vale_ler(titulo: str) -> bool:
+    """O documento pode ser o que se procura? Título só com o número ("Decreto 104-26") ou com assunto de
+    resposta a emergência, sim; título com outro assunto ("Decreto 078-26 Credito Suplementar"), não: o ato que
+    declara emergência leva o assunto no título ou não leva assunto nenhum. Na 1ª varredura (01/12/2026), 1.400
+    PDFs em três horas e meia, a maioria de crédito suplementar, nomeação e regulamento. Função pura."""
+    return bool(_SO_NUMERO.match(titulo or "") or _ASSUNTO_DE_RESPOSTA.search(titulo or ""))
+
+
+def mesmo_numero(titulo: str, numero: str) -> bool:
+    """O decreto lido é o do título da grade? "Decreto 025-26 Situacao de Emergencia" e "025/2026" sim. Função pura.
+
+    O PDF de cada documento é a PÁGINA da edição onde ele está, e a página traz atos de outras prefeituras (em
+    Fronteiras, 15/07/2026, uma portaria de Regeneração ao lado do decreto), em colunas que o texto mistura. Sem
+    o número do título, um decreto de outra cidade na mesma página seria atribuído a quem se buscou."""
+    t = re.search(r"(\d+)\s*[-./]\s*(\d{2,4})\b", titulo or "")
+    n = re.match(r"\D*(\d+)\D+(\d{2,4})\b", numero or "")
+    return bool(t and n and int(t.group(1)) == int(n.group(1)) and t.group(2)[-2:] == n.group(2)[-2:])
+
+
 def campos_da_busca(base: dict, municipio: str, termo: str, desde: str, ate: str) -> dict:
     """O formulário com a prefeitura, o município, o termo no nome do documento e a janela. Função pura."""
     (da, ma, dd), (aa, mm, ad) = desde.split("-"), ate.split("-")
@@ -258,7 +282,8 @@ def coletar(desde: str = INICIO_DO_CICLO, limite: int = None, portal=None, ler_d
             continue
         balanco["cidades"] += 1
         decretos_c = pistas_c = lidos = 0
-        for doc in sorted(docs.values(), key=lambda d: (d["data"], d["identificador"])):
+        for doc in sorted((d for d in docs.values() if vale_ler(d["documento"])),
+                          key=lambda d: (d["data"], d["identificador"])):
             try:
                 bruto, texto = ler_documento_fn(doc["pdf"])
             except Exception as e:  # noqa: BLE001
@@ -272,7 +297,7 @@ def coletar(desde: str = INICIO_DO_CICLO, limite: int = None, portal=None, ler_d
             decretos, planos = classificar_trechos([{"data": doc["data"], "url": doc["pdf"],
                                                      "trechos": trechos_do_texto(texto)}])
             um = {}
-            for d in decretos:
+            for d in (x for x in decretos if mesmo_numero(doc["documento"], x["decreto"])):
                 if d["decreto"] not in um or (d.get("data_ato") and not um[d["decreto"]].get("data_ato")):
                     um[d["decreto"]] = d
             for d in um.values():
@@ -376,7 +401,7 @@ def autoteste() -> int:
                 if mun.startswith("Picos"):
                     raise ValueError("busca recusada pelo portal: x")
                 return linhas_da_grade(_GRADE)[0] if termo == "decreto" else []
-        texto = ("x " * 200 + "DECRETO Nº 025, DE 15 DE JULHO DE 2026 Declara situação de emergência no Município de "
+        texto = ("x " * 200 + "DECRETO Nº 025/2026, DE 15 DE JULHO DE 2026 Declara situação de emergência no Município de "
                  "Fronteiras em decorrência da estiagem " + "y " * 200)
         try:
             b = coletar(portal=Falso(), ler_documento_fn=lambda url: (b"%PDF", texto),
@@ -404,6 +429,17 @@ def autoteste() -> int:
         except ValueError:
             c = True
         return len(a) == 1 and b == [] and c
+    def t9():  # o decreto lido só vale se for o do título: a página traz atos de outras prefeituras
+        return (mesmo_numero("Decreto 025-26 Situacao de Emergencia", "Decreto municipal nº 025/2026")
+                and mesmo_numero("Decreto 019-2026", "Decreto municipal nº 19/2026")
+                and not mesmo_numero("Decreto 025-26", "Decreto municipal nº 026/2026")
+                and not mesmo_numero("Decreto 025-26", "Decreto municipal nº 025/2025")
+                and not mesmo_numero("Decreto Situacao de Emergencia", "Decreto municipal nº 025/2026"))
+    def t10():  # só se lê o documento que pode ser o procurado
+        return (vale_ler("Decreto 104-26") and vale_ler("Decreto 038.A-26") and vale_ler("Decreto 0408-26")
+                and vale_ler("Decreto 025-26 Situacao de Emergencia") and vale_ler("Plano Municipal de Contingencia")
+                and not vale_ler("Decreto 078-26 Credito Suplementar") and not vale_ler("Decreto 016-26 Programa "
+                                                                                       "Vacinacao nas Escolas"))
     def t7():  # trava estrutural: nunca escreve nos bancos do índice
         fonte = (RAIZ / "coletar_diarios_piaui.py").read_text(encoding="utf-8").split("def autoteste")[0]
         return not re.search(r"gravar\w*\(\s*[\"'](municipios|estados|indice|saude_uf|monitor_saude)\.json", fonte)
@@ -412,6 +448,8 @@ def autoteste() -> int:
                             "a linha da grade leva ao PDF do documento": t4, "a janela nos campos da busca": t5,
                             "rodada falsa: decreto ao ato, erro é lacuna, sem publicação fica fora": t6,
                             "a grade, a grade vazia e a página errada": t8,
+                            "decreto de outra prefeitura na mesma página não entra": t9,
+                            "só se lê o documento que pode ser o procurado": t10,
                             "não escreve nos bancos do índice": t7})
 
 
