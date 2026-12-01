@@ -149,11 +149,21 @@ def hoje_editorial(agora=None) -> date:
 def desde_de(argv, padrao: str, hoje=None) -> str:
     """O início da leitura incremental: `--desde AAAA-MM-DD`, ou `--ultimos-dias N` (hoje menos N), ou o padrão.
 
-    O elo de seg/qua/sex dos DOE lê só o que saiu desde a última conferência; o workflow não calcula
-    data (cada comando roda sem shell), então a conta mora aqui, uma vez, para os dois coletores."""
+    O workflow não calcula data (cada comando roda sem shell), então a conta mora aqui, uma vez, para todo
+    coletor de janela corrida. `--desde` vence: é como se reprocessa à mão um período nomeado. N inválido
+    para a rodada, em vez de virar uma janela que ninguém pediu (01/12/2026: unifica a `janela_desde` dos
+    consorciados, §276)."""
+    if "--desde" in argv:
+        return argv[argv.index("--desde") + 1]
     if "--ultimos-dias" in argv:
-        return (( hoje or hoje_editorial()) - timedelta(days=int(argv[argv.index("--ultimos-dias") + 1]))).isoformat()
-    return argv[argv.index("--desde") + 1] if "--desde" in argv else padrao
+        try:
+            dias = int(argv[argv.index("--ultimos-dias") + 1])
+        except (ValueError, IndexError):
+            raise SystemExit("✗ --ultimos-dias exige um número inteiro de dias")
+        if dias < 1:
+            raise SystemExit("✗ --ultimos-dias exige pelo menos 1 dia")
+        return ((hoje or hoje_editorial()) - timedelta(days=dias)).isoformat()
+    return padrao
 
 
 MESES_POR_EXTENSO = ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
