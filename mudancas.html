@@ -44,8 +44,12 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>01/12/2026 · O portão de idempotência devolve a árvore limpa</dt>
+      <dd>`verificar_idempotencia_dos_derivados.py` apaga cada derivado e regenera para saber se a cadeia o refaz; ao apagar `data/meta.json`, selos e dados abertos ficavam na árvore sem a data do corte, prontos para entrar num commit local. Uma regeneração final devolve a árvore como estava.</dd>
       <dt>01/12/2026 · Topo da Saúde e cartões do Financiamento na cadeia de derivados (F110)</dt>
       <dd>O elo de desfechos gravava semana nova da SRAG e só o publicador regerava o topo da Saúde: a `main` ficava vermelha até a publicação seguinte. `gerar_topo_das_paginas.py --saude` (pelo corte, #2279) e `gerar_financiamento_semana.py` entram em `verificar_derivados.sh` e em `REGENERAVEIS`; o topo da Defesa civil segue no publicador. F110 no catálogo; caso 34 no ensaio da noite.</dd>
+      <dt>01/12/2026 · Rodada J18 paralela: juiz 1.8 rejulgado (só dados paralelos)</dt>
+      <dd>Rejulgamento local pelo codebook 1.8, gravado só em data/paralelo_juiz18.json e data/paralelo_fila18.json. Índice, produção, páginas e fila não mudam. Promoções: 614 julgadas nesta execução, 1.512 de lotes anteriores; fila: 260 julgadas. Lista MARÉ Legal: 49 entradas sairiam no subconjunto julgado. Código: 0 linhas.</dd>
       <dt>01/12/2026 · Saúde: cartão de dias de calor severo ou extremo</dt>
       <dd>O cartão de internações por T67 (1 a 3 por mês no país) sai da segunda camada de desfechos. Entra &quot;Dias de calor severo ou extremo no ciclo&quot;, lido da série diária do Painel Nacional de Excesso de Calor: dias, desde 29/06, com ao menos um município do território em classe severa ou extrema, entre os dias lidos. Território sem leitura declara a lacuna. +26/−9 linhas.</dd>
       <dt>01/12/2026 · Topo da Saúde pelo corte (F110)</dt>
@@ -160,10 +164,6 @@
       <dd>Prefeituras cujo portal é feito na plataforma e-Crie guardam os arquivos no domínio do fornecedor, e o plano publicado pela própria prefeitura era recusado como fonte não oficial. Agora o arquivo é atribuído ao município cujo portal oficial o publica, com a página oficial como prova. Primeiros casos: Cunha, Parapuã e Bragança Paulista.</dd>
       <dt>26/11/2026 · Leitura dos sites de prefeitura gravada no prazo</dt>
       <dd>Quando a rodada nos sites de prefeitura chegava ao prazo, o coletor esperava os sites ainda em leitura e era encerrado antes de gravar: em 26/11, duas horas e meia de leitura se perderam. Agora ele grava o que já leu em até 20 segundos e deixa o restante para a rodada seguinte.</dd>
-      <dt>26/11/2026 · Arquivo da web nos sites que recusam o robô de fora</dt>
-      <dd>A busca no arquivo da web (Wayback Machine e Common Crawl) deixava de ser feita quando o site da prefeitura recusava o robô de fora do país, porque o endereço não se confirmava. Agora o endereço se confirma pela cópia que a ponte traz do Brasil.</dd>
-      <dt>26/11/2026 · lote J18 grava periodicamente e isola falha por documento</dt>
-      <dd>O lote da rodada paralela J18 gravava só no fim: a produção da válvula de 26/11 bateu no prazo de 150 min e não salvou nada. Agora grava a cada 2 minutos. Um PDF quebrado não derruba mais o lote: a falha vai para sem_leitura com a causa. Duas travas novas no autoteste do juiz. Produção e índice não mudam.</dd>
     </dl>
   </section>
 </main>
