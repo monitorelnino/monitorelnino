@@ -9,6 +9,8 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2269 · 18 reconhecimentos federais novos do S2iD
+Relatório de reconhecimentos vigentes do S2iD lido de novo em 01/12: entram 18 situações de emergência com ocorrência no ciclo que o monitor ainda não tinha, 13 delas por seca ou estiagem (seis na Paraíba, quatro em Sergipe).
 ## 2026-12-01 · #2272 · Checagem pré-noite: ensaio real em curso não é vermelho
 
 A checagem das 23h julgava o run mais recente do ensaio real, mesmo em curso: em 30/11 o segundo disparo esperava na fila e a pré-noite deu vermelho com os dois ensaios verdes. Agora julga o último concluído; outro em curso, sem concluído do dia, é aviso. Ensaio do dia vermelho segue reprovando.
@@ -23,6 +25,9 @@ Os seis leitores de plataforma de diário municipal criados na última semana ro
 
 ## 2026-12-01 · #2268 · Buscador 2: tranche só para pistas que o juiz ainda não julgou
 A tranche de reprocessamento lia 1.629 pistas já julgadas pelo juiz (quase todas sem documento primário), decisões que ficam fora desta rodada. O filtro da tranche passa a excluí-las; a fila cai de 1.827 para 140 pistas sem título.
+## 2026-12-01 · #2267 · Catálogo: F109 (pré-noite com ensaio em curso)
+
+Registra no catálogo de falhas da noite o caso de 30/11: a checagem pré-noite das 22:43 reprovou por ler um ensaio real ainda na fila. A correção entrou em #2272; o caso de teste é o do autoteste da checagem.
 
 ## 2026-11-30 · #2264 · Válvula: o PR de dado não leva o manifesto
 

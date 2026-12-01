@@ -2,7 +2,7 @@
 
 Gerado por `scripts/catalogo_de_falhas.py --gerar-doc` a partir de `config/falhas_da_noite.json`. Não editar à mão.
 
-Atualizado em 2026-11-30. 108 falhas; 100 com caso de teste que as reproduz; 8 sem, com o que falta dito.
+Atualizado em 2026-12-01. 109 falhas; 101 com caso de teste que as reproduz; 8 sem, com o que falta dito.
 
 Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 
@@ -977,3 +977,12 @@ Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 - **Prova:** robo-registro LOTES 30/11, bloco "Janela A3 19:0x": SP2 com quatro uniões, conflito no manifesto e no log; arquivos do #2244 incluem `docs/MANIFEST_SHA256.txt`
 - **Correção:** `_coletor.yml`: em `coleta-dia/*` o manifesto volta a `HEAD` no commit e depois da regeneração do A2-09 (`SELO`); o Portões do PR já tolera o selo ausente (`selo_da_main.py`).
 - **Caso de teste:** `scripts/ensaio_da_noite.py::ensaio_valvula_nao_comita_o_log`
+
+## F109 · Checagem pré-noite vermelha por ensaio real ainda em curso
+
+- **Noite:** 2026-11-30→2026-12-01
+- **Sintoma:** Checagem 46529954137 (22:43 UTC) reprovou "ensaio real do dia verde" com "último: em curso em 21:43"; o ensaio 46519512037 (21:42) já estava verde e o em curso (46519733584) terminou verde às 23:13.
+- **Causa:** `coletar_fatos` lia só o último run do ensaio real (`--limit 1`); run na fila do grupo `ensaio-real-da-noite` (sem conclusão) virava vermelho.
+- **Prova:** run 46529954137, job conferir, passo "As seis perguntas"; runs de ensaio_real_da_noite.yml de 30/11: 46519512037 success 22:29, 46519733584 success 23:13
+- **Correção:** #2272 (`checagem_pre_noite.coletar_fatos`): julga-se o último run concluído; ensaio em curso sem concluído do dia é aviso, não vermelho; concluído vermelho do dia reprova mesmo com outro em curso.
+- **Caso de teste:** `scripts/checagem_pre_noite.py --autoteste: ensaio em curso, sem concluído de hoje, é aviso e não vermelho (30/11)`
