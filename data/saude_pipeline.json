@@ -7853,7 +7853,13 @@
   {"data": "2026-11-30", "script": "scripts/verificar_leituras_paradas.py", "inicio": "2026-12-01T02:34:15", "duracao_s": 2.8, "itens": null, "status": "ok", "erro": ""},
   {"data": "2026-11-30", "script": "recalcular_mare.py", "inicio": "2026-12-01T02:39:49", "duracao_s": 4.2, "itens": null, "status": "ok", "erro": ""},
   {"data": "2026-12-01", "script": "coletar_sinais_risco.py", "inicio": "2026-12-01T03:07:59", "duracao_s": 4.8, "itens": null, "status": "ok", "erro": ""},
-  {"data": "2026-12-01", "script": "recalcular_mare.py", "inicio": "2026-12-01T03:12:27", "duracao_s": 5.4, "itens": null, "status": "ok", "erro": ""}
+  {"data": "2026-12-01", "script": "recalcular_mare.py", "inicio": "2026-12-01T03:12:27", "duracao_s": 5.4, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-11-30", "script": "consultar_querido_diario.py", "inicio": "2026-12-01T01:14:35", "duracao_s": 92.4, "itens": null, "status": "erro", "erro": "portas tentadas: api.queridodiario.org.br: HTTPError HTTP Error 520: <none> | queridodiario.ok.org.br: TimeoutError The read operation timed out | api.queridodiario.ok.org.br: URLError <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail"},
+  {"data": "2026-12-01", "script": "coletar_diarios_municipais.py", "inicio": "2026-12-01T01:16:07", "duracao_s": 13263.5, "itens": null, "status": "erro", "erro": "interrompido pelo prazo do elo"},
+  {"data": "2026-12-01", "script": "coletar_diarios_consorciados.py", "inicio": "2026-12-01T04:57:10", "duracao_s": 0.0, "itens": null, "status": "pulado", "erro": "prazo do elo esgotado antes de começar"},
+  {"data": "2026-12-01", "script": "coletar_doe.py", "inicio": "2026-12-01T04:57:11", "duracao_s": 0.0, "itens": null, "status": "pulado", "erro": "prazo do elo esgotado antes de começar"},
+  {"data": "2026-12-01", "script": "coletar_s2id.py", "inicio": "2026-12-01T04:57:11", "duracao_s": 0.0, "itens": null, "status": "pulado", "erro": "prazo do elo esgotado antes de começar"},
+  {"data": "2026-12-01", "script": "coletar_recursos_resposta.py", "inicio": "2026-12-01T04:57:11", "duracao_s": 0.0, "itens": null, "status": "pulado", "erro": "prazo do elo esgotado antes de começar"}
  ],
- "atualizado_em": "2026-12-01T03:12:27"
+ "atualizado_em": "2026-12-01T04:57:11"
 }
