@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-12-01 · #NNNN · Portão de tamanho reconhece dado novo em mapa por chave
+## 2026-12-01 · #2286 · Portão de tamanho reconhece dado novo em mapa por chave
 O portão que barra arquivo de dado que cresce demais numa execução aceitava crescimento só quando havia mais registros em lista. O arquivo do SIH por município é um mapa por chave, sem lista, e a releitura com os grupos novos (asma e DPOC, desnutrição) foi barrada como duplicação. Agora cada valor final, pelo caminho de chaves, conta como registro; lista repetida continua barrada.
 
 ## 2026-12-01 · #2284 · O portão de idempotência devolve a árvore limpa
