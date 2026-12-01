@@ -9,6 +9,8 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2265 · Boletins estaduais de arboviroses aposentados
+Os coletores dos boletins de MS, DF, PE e PB não alimentavam nenhuma página, repetiam o que o SINAN nacional já traz por estado e município e estavam quebrados com o status ok. Saem os quatro coletores, as linhas do elo de saúde e as verificações deles.
 ## 2026-12-01 · #2271 · DIOENET lê o PDF da edição
 O link de edição do DIOENET abre um visualizador, e o leitor lia essa página em vez do diário: só a ementa da lista era lida. Agora o leitor segue o visualizador até o PDF da edição, que passa a ser o documento lido e preservado.
 
