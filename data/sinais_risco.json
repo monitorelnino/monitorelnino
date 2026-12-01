@@ -129,7 +129,7 @@
    "papel": "Focos ativos nas últimas 24 h por UF (contagem publicada pelo INPE).",
    "status": "coletado",
    "consultado_em": "30/11/2026",
-   "documento": "Focos do dia — focos_diario_br_20261129.csv",
+   "documento": "Focos do dia — focos_diario_br_20261130.csv",
    "detalhe": "Focos ativos nas últimas 24 h por UF (contagem publicada pelo INPE)."
   },
   "cemaden_alertas": {
@@ -11670,7 +11670,7 @@
    },
    "fonte": "noaa_nino34_semanal",
    "documento": "Niño 3.4 semanal, semana de 2026-11-25",
-   "consultado_em": "30/11/2026 05:50"
+   "consultado_em": "30/11/2026 22:15"
   }
  },
  "uf": {
@@ -11720,16 +11720,16 @@
      "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas"
+     "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 6,
+    "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -11738,13 +11738,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Rio Branco",
     "data": "30/11/2026",
     "tmax": 32.0,
-    "tmin": 25.0,
+    "tmin": 24.0,
     "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -11763,15 +11763,15 @@
     "natureza": "medição",
     "medida": {
      "tmax": 25.9,
-     "tmin": 25.2,
+     "tmin": 23.6,
      "umin_pct": 91.0,
-     "pmax_mm": null,
+     "pmax_mm": 30.2,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -11815,21 +11815,17 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 92,
+    "focos_24h": 61,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -11838,13 +11834,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Maceió",
     "data": "30/11/2026",
-    "tmax": 32.0,
-    "tmin": 25.0,
+    "tmax": 33.0,
+    "tmin": 23.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -11862,16 +11858,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.5,
+     "tmax": 32.7,
      "tmin": 23.1,
-     "umin_pct": 89.0,
-     "pmax_mm": null,
+     "umin_pct": 60.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -11921,16 +11917,16 @@
      "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas"
+     "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 52,
+    "focos_24h": 17,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -11939,14 +11935,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Manaus",
     "data": "30/11/2026",
-    "tmax": 33.0,
+    "tmax": 32.0,
     "tmin": 24.0,
-    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas",
+    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -11963,16 +11959,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.0,
-     "tmin": 24.5,
-     "umin_pct": 92.0,
-     "pmax_mm": null,
+     "tmax": 29.8,
+     "tmin": 23.8,
+     "umin_pct": 73.0,
+     "pmax_mm": 41.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -12021,12 +12017,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 1599,
+    "focos_24h": 2427,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -12035,14 +12031,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Macapá",
     "data": "30/11/2026",
-    "tmax": 35.0,
-    "tmin": 25.0,
-    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
+    "tmax": 34.0,
+    "tmin": 26.0,
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12059,16 +12055,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 28.3,
-     "tmin": 26.0,
-     "umin_pct": 77.0,
-     "pmax_mm": null,
+     "tmax": 34.3,
+     "tmin": 25.8,
+     "umin_pct": 46.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -12113,21 +12109,17 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 544,
+    "focos_24h": 631,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -12136,13 +12128,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Salvador",
     "data": "30/11/2026",
-    "tmax": 32.0,
-    "tmin": 23.0,
+    "tmax": 33.0,
+    "tmin": 24.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -12160,16 +12152,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.9,
+     "tmax": 32.7,
      "tmin": 24.1,
-     "umin_pct": 78.0,
-     "pmax_mm": null,
+     "umin_pct": 49.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -12213,21 +12205,17 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 628,
+    "focos_24h": 364,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -12236,7 +12224,7 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Fortaleza",
@@ -12297,12 +12285,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 1,
+    "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -12311,12 +12299,12 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Brasília",
     "data": "30/11/2026",
-    "tmax": 30.0,
+    "tmax": 31.0,
     "tmin": 18.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
@@ -12335,16 +12323,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 23.5,
-     "tmin": 19.5,
-     "umin_pct": 66.0,
-     "pmax_mm": null,
-     "marcado_pela_fonte": true,
+     "tmax": 31.3,
+     "tmin": 19.6,
+     "umin_pct": 42.0,
+     "pmax_mm": 0.0,
+     "marcado_pela_fonte": false,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -12391,16 +12379,16 @@
      "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas"
+     "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 2,
+    "focos_24h": 7,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -12409,14 +12397,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Vitória",
     "data": "30/11/2026",
-    "tmax": 27.0,
-    "tmin": 24.0,
-    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
+    "tmax": 31.0,
+    "tmin": 25.0,
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12433,16 +12421,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.5,
+     "tmax": 30.3,
      "tmin": 24.8,
-     "umin_pct": 96.0,
-     "pmax_mm": null,
+     "umin_pct": 71.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -12492,16 +12480,16 @@
      "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas"
+     "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 83,
+    "focos_24h": 61,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -12510,12 +12498,12 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Goiânia",
     "data": "30/11/2026",
-    "tmax": 32.0,
+    "tmax": 33.0,
     "tmin": 22.0,
     "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
@@ -12534,16 +12522,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 22.8,
-     "tmin": 22.1,
-     "umin_pct": 87.0,
+     "tmax": 32.4,
+     "tmin": 21.9,
+     "umin_pct": 45.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -12593,12 +12581,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 2468,
+    "focos_24h": 2199,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -12607,12 +12595,12 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "São Luís",
     "data": "30/11/2026",
-    "tmax": 34.0,
+    "tmax": 32.0,
     "tmin": 26.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
@@ -12663,34 +12651,29 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 3,
+    "total": 1,
     "graus": {
-     "Perigo Potencial": 2,
-     "Perigo": 1
+     "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas",
-     "Tempestade",
-     "Acumulado de Chuva"
+     "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 98,
+    "focos_24h": 163,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
-    "total": 15,
+    "total": 8,
     "niveis": {
-     "Moderado": 12,
-     "Alto": 3
+     "Moderado": 8
     },
     "municipios": [
-     "CIPOTÂNEA",
      "CONGONHAS",
      "EWBANK DA CÂMARA",
      "FORMIGA",
@@ -12698,19 +12681,17 @@
      "MATIAS BARBOSA",
      "PIAU",
      "SANTOS DUMONT",
-     "SENADOR FIRMINO",
-     "SÃO JOÃO NEPOMUCENO",
-     "UBÁ"
+     "SÃO JOÃO NEPOMUCENO"
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Belo Horizonte",
     "data": "30/11/2026",
-    "tmax": 29.0,
-    "tmin": 20.0,
+    "tmax": 28.0,
+    "tmin": 19.0,
     "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -12728,16 +12709,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 23.3,
-     "tmin": 22.1,
-     "umin_pct": 74.0,
-     "pmax_mm": null,
-     "marcado_pela_fonte": true,
+     "tmax": 29.9,
+     "tmin": 22.3,
+     "umin_pct": 52.0,
+     "pmax_mm": 21.8,
+     "marcado_pela_fonte": false,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -12782,22 +12763,21 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 2,
+    "total": 1,
     "graus": {
-     "Perigo Potencial": 2
+     "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas",
      "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 3,
+    "focos_24h": 4,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -12806,14 +12786,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Campo Grande",
     "data": "30/11/2026",
-    "tmax": 35.0,
+    "tmax": 32.0,
     "tmin": 23.0,
-    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas",
+    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -12830,16 +12810,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.3,
+     "tmax": 31.0,
      "tmin": 23.6,
-     "umin_pct": 78.0,
-     "pmax_mm": null,
+     "umin_pct": 55.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -12883,22 +12863,21 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 2,
+    "total": 1,
     "graus": {
-     "Perigo Potencial": 2
+     "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas",
      "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 17,
+    "focos_24h": 32,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -12907,12 +12886,12 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Cuiabá",
     "data": "30/11/2026",
-    "tmax": 37.0,
+    "tmax": 35.0,
     "tmin": 24.0,
     "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
@@ -12931,16 +12910,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.0,
+     "tmax": 34.5,
      "tmin": 24.3,
-     "umin_pct": 76.0,
-     "pmax_mm": null,
+     "umin_pct": 43.0,
+     "pmax_mm": 8.8,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -12990,16 +12969,16 @@
      "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas"
+     "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 8152,
+    "focos_24h": 11406,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -13008,14 +12987,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Belém",
     "data": "30/11/2026",
-    "tmax": 38.0,
-    "tmin": 23.0,
-    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
+    "tmax": 36.0,
+    "tmin": 25.0,
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13032,16 +13011,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.4,
+     "tmax": 36.3,
      "tmin": 24.6,
-     "umin_pct": 77.0,
-     "pmax_mm": null,
+     "umin_pct": 47.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -13085,21 +13064,17 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 85,
+    "focos_24h": 59,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -13108,14 +13083,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "João Pessoa",
     "data": "30/11/2026",
-    "tmax": 32.0,
-    "tmin": 26.0,
-    "resumo": "Muitas nuvens",
+    "tmax": 31.0,
+    "tmin": 25.0,
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13132,16 +13107,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.0,
-     "tmin": 25.2,
-     "umin_pct": 77.0,
-     "pmax_mm": null,
-     "marcado_pela_fonte": true,
+     "tmax": 32.8,
+     "tmin": 22.9,
+     "umin_pct": 63.0,
+     "pmax_mm": 2.4,
+     "marcado_pela_fonte": false,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -13185,21 +13160,17 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 219,
+    "focos_24h": 112,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -13208,14 +13179,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Recife",
     "data": "30/11/2026",
-    "tmax": 31.0,
-    "tmin": 25.0,
-    "resumo": "Muitas nuvens",
+    "tmax": 32.0,
+    "tmin": 27.0,
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13232,16 +13203,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.6,
+     "tmax": 32.6,
      "tmin": 27.1,
-     "umin_pct": 72.0,
-     "pmax_mm": null,
+     "umin_pct": 53.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -13286,21 +13257,17 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 802,
+    "focos_24h": 632,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -13309,7 +13276,7 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Teresina",
@@ -13333,16 +13300,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 29.7,
-     "tmin": 25.1,
-     "umin_pct": 53.0,
-     "pmax_mm": null,
+     "tmax": 40.2,
+     "tmin": 24.7,
+     "umin_pct": 19.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -13386,22 +13353,21 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 2,
+    "total": 1,
     "graus": {
-     "Perigo Potencial": 2
+     "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas",
      "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 0,
+    "focos_24h": 10,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -13410,12 +13376,12 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Curitiba",
     "data": "30/11/2026",
-    "tmax": 22.0,
+    "tmax": 23.0,
     "tmin": 17.0,
     "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
@@ -13434,16 +13400,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 18.3,
+     "tmax": 24.1,
      "tmin": 17.3,
-     "umin_pct": 93.0,
+     "umin_pct": 70.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -13485,30 +13451,27 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 2,
+    "total": 1,
     "graus": {
-     "Perigo Potencial": 1,
-     "Perigo": 1
+     "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas",
-     "Acumulado de Chuva"
+     "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
     "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
     "total": 2,
     "niveis": {
-     "Moderado": 1,
-     "Alto": 1
+     "Moderado": 2
     },
     "municipios": [
      "PETRÓPOLIS",
@@ -13516,7 +13479,7 @@
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Rio de Janeiro",
@@ -13540,16 +13503,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 22.5,
+     "tmax": 27.3,
      "tmin": 22.2,
-     "umin_pct": 94.0,
+     "umin_pct": 70.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": {
     "id": 5110511,
@@ -13563,7 +13526,7 @@
     "natureza": "medição",
     "fonte": "openaq",
     "documento": "OpenAQ — 2 capital(is) com monitor de PM2,5",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    }
   },
   "RN": {
@@ -13606,21 +13569,17 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 29,
+    "focos_24h": 30,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -13629,7 +13588,7 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Natal",
@@ -13653,16 +13612,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.5,
+     "tmax": 32.0,
      "tmin": 27.0,
-     "umin_pct": 81.0,
-     "pmax_mm": null,
+     "umin_pct": 71.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -13712,34 +13671,34 @@
      "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas"
+     "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 13,
+    "focos_24h": 1,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
     "total": 1,
     "niveis": {
-     "Moderado": 1
+     "Cessar": 1
     },
     "municipios": [
      "PORTO VELHO"
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Porto Velho",
     "data": "30/11/2026",
-    "tmax": 34.0,
+    "tmax": 31.0,
     "tmin": 24.0,
     "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
@@ -13758,16 +13717,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.0,
+     "tmax": 28.3,
      "tmin": 24.2,
-     "umin_pct": 87.0,
+     "umin_pct": 73.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -13816,12 +13775,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 17,
+    "focos_24h": 66,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -13830,13 +13789,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Boa Vista",
     "data": "30/11/2026",
     "tmax": 35.0,
-    "tmin": 26.0,
+    "tmin": 27.0,
     "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -13886,17 +13845,21 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 0,
-    "graus": {},
-    "exemplos": [],
+    "total": 1,
+    "graus": {
+     "Perigo Potencial": 1
+    },
+    "exemplos": [
+     "Tempestade"
+    ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 24,
+    "focos_24h": 33,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -13912,14 +13875,14 @@
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Porto Alegre",
     "data": "30/11/2026",
     "tmax": 30.0,
-    "tmin": 19.0,
-    "resumo": "Muitas nuvens",
+    "tmin": 21.0,
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13936,16 +13899,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 22.1,
+     "tmax": 32.8,
      "tmin": 20.9,
-     "umin_pct": 82.0,
-     "pmax_mm": null,
+     "umin_pct": 46.0,
+     "pmax_mm": 1.2,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -13989,17 +13952,21 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 0,
-    "graus": {},
-    "exemplos": [],
+    "total": 1,
+    "graus": {
+     "Perigo Potencial": 1
+    },
+    "exemplos": [
+     "Tempestade"
+    ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 0,
+    "focos_24h": 9,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -14008,13 +13975,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Florianópolis",
     "data": "30/11/2026",
     "tmax": 25.0,
-    "tmin": 20.0,
+    "tmin": 21.0,
     "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -14032,16 +13999,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 21.0,
+     "tmax": 26.5,
      "tmin": 20.1,
-     "umin_pct": 89.0,
-     "pmax_mm": null,
+     "umin_pct": 66.0,
+     "pmax_mm": 11.4,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -14085,21 +14052,17 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Baixa Umidade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 53,
+    "focos_24h": 18,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -14108,13 +14071,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Aracaju",
     "data": "30/11/2026",
-    "tmax": 31.0,
-    "tmin": 25.0,
+    "tmax": 32.0,
+    "tmin": 26.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -14132,16 +14095,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.0,
-     "tmin": 26.3,
-     "umin_pct": 68.0,
-     "pmax_mm": null,
+     "tmax": 31.7,
+     "tmin": 26.1,
+     "umin_pct": 48.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   },
@@ -14185,35 +14148,37 @@
     "consultado_em": "30/11/2026"
    },
    "avisos_inmet": {
-    "total": 2,
+    "total": 1,
     "graus": {
-     "Perigo Potencial": 2
+     "Perigo Potencial": 1
     },
     "exemplos": [
-     "Chuvas Intensas",
      "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 0,
+    "focos_24h": 3,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
-    "total": 1,
+    "total": 5,
     "niveis": {
-     "Moderado": 1
+     "Moderado": 5
     },
     "municipios": [
-     "UBATUBA"
+     "CARAGUATATUBA",
+     "GUARULHOS",
+     "JAÚ",
+     "SÃO PEDRO"
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "São Paulo",
@@ -14238,7 +14203,7 @@
     "natureza": "medição",
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": {
     "id": 5282,
@@ -14252,7 +14217,7 @@
     "natureza": "medição",
     "fonte": "openaq",
     "documento": "OpenAQ — 2 capital(is) com monitor de PM2,5",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    }
   },
   "TO": {
@@ -14301,12 +14266,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "30/11/2026 05:49"
+    "consultado_em": "30/11/2026 22:14"
    },
    "fogo": {
-    "focos_24h": 283,
+    "focos_24h": 199,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261129.csv",
+    "documento": "Focos do dia — focos_diario_br_20261130.csv",
     "consultado_em": "30/11/2026"
    },
    "alertas_cemaden": {
@@ -14315,12 +14280,12 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "temperatura": {
     "capital": "Palmas",
     "data": "30/11/2026",
-    "tmax": 34.0,
+    "tmax": 35.0,
     "tmin": 24.0,
     "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
@@ -14339,16 +14304,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.0,
-     "tmin": 23.6,
-     "umin_pct": 88.0,
-     "pmax_mm": null,
+     "tmax": 35.6,
+     "tmin": 23.5,
+     "umin_pct": 50.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-11-30"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-11-30",
-    "consultado_em": "30/11/2026 05:50"
+    "consultado_em": "30/11/2026 22:14"
    },
    "ar_medido": null
   }
