@@ -55,10 +55,6 @@ O formato de cada linha é fixo e lido por máquina:
 | `reavaliar_fontes_suspensas.py` | semanal | dom e qua, encadeado | semanal_espin_e_links | reabre fonte suspensa por defeso quando o sítio volta (busca nova; falha de rede mantém o estado) |
 | `coletar_desfechos_saude.py` | diaria | encadeado | noturno_saude | séries de dengue e chikungunya por UF (InfoDengue) |
 | `coletar_dda.py` | diaria | encadeado | noturno_saude | doença diarreica aguda |
-| `coletar_boletim_ms_dengue.py` | diaria | encadeado | noturno_saude | boletim de arboviroses do Ministério da Saúde |
-| `coletar_boletim_df_arboviroses.py` | diaria | encadeado | noturno_saude | boletim de arboviroses do DF |
-| `coletar_boletim_pe_arboviroses.py` | diaria | encadeado | noturno_saude | boletim de arboviroses de PE |
-| `coletar_boletim_pb_arboviroses.py` | diaria | encadeado | noturno_saude | boletim de arboviroses da PB |
 | `coletar_arboviroses_sinan.py` | diaria | encadeado | noturno_saude | dengue e chikungunya pelo SINAN; desde 11/10/2026 (F38) |
 | `coletar_obitos_registro_civil.py` | diaria | encadeado | noturno_saude | óbitos em cartório por UF e mês; desde 11/10/2026 (F38) |
 | `coletar_projecao_cil.py` | diaria | encadeado | noturno_desfechos | projeção CIL de mortalidade por calor por ADM1; a edição é mensal e só regrava se o hash mudar |
