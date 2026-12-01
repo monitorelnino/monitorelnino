@@ -25,6 +25,9 @@ Os seis leitores de plataforma de diário municipal criados na última semana ro
 
 ## 2026-12-01 · #2268 · Buscador 2: tranche só para pistas que o juiz ainda não julgou
 A tranche de reprocessamento lia 1.629 pistas já julgadas pelo juiz (quase todas sem documento primário), decisões que ficam fora desta rodada. O filtro da tranche passa a excluí-las; a fila cai de 1.827 para 140 pistas sem título.
+## 2026-12-01 · #2267 · Catálogo: F109 (pré-noite com ensaio em curso)
+
+Registra no catálogo de falhas da noite o caso de 30/11: a checagem pré-noite das 22:43 reprovou por ler um ensaio real ainda na fila. A correção entrou em #2272; o caso de teste é o do autoteste da checagem.
 
 ## 2026-11-30 · #2264 · Válvula: o PR de dado não leva o manifesto
 
