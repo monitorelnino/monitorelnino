@@ -9,6 +9,21 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2268 · Buscador 2: tranche só para pistas que o juiz ainda não julgou
+A tranche de reprocessamento lia 1.629 pistas já julgadas pelo juiz (quase todas sem documento primário), decisões que ficam fora desta rodada. O filtro da tranche passa a excluí-las; a fila cai de 1.827 para 140 pistas sem título.
+
+## 2026-11-30 · #2264 · Válvula: o PR de dado não leva o manifesto
+
+A válvula de dia deixa de comitar `docs/MANIFEST_SHA256.txt`, que é selo do publicador e mudava a cada publicação, fazendo o PR de dado conflitar no GitHub. O publicador sela depois do merge. Falha F108 no catálogo, com o caso 32 do ensaio da noite estendido.
+
+## 2026-11-30 · #2259 · Juiz e fechamento da saúde
+Pista recusada por muro de robô voltava ao juiz de saúde toda semana como se fosse queda de rede; agora fica com o veredito. O fechamento da saúde lia só o log do mês corrente e, na virada do mês, contaria as 27 UFs como não verificadas; passa a ler também o mês anterior.
+
+## 2026-11-30 · #2258 · Leitor do diário das prefeituras no DIOENET
+Novo `coletar_diarios_dioenet.py` lê o diário oficial das 14 prefeituras, em sete estados, que publicam no DIOENET, pelo link do site de cada uma. A cidade é conferida na página; a busca do próprio portal acha as edições com emergência, calamidade ou contingência, e o PDF de cada uma passa pela regra única de decreto.
+
+## 2026-11-30 · #2255 · Série diária do excesso de calor desde 29/06
+O coletor de saúde guardava só o dia do Painel Nacional de Excesso de Calor e apagava o anterior. Agora grava a série diária desde o início do ciclo, lida do painel por data: totais por estado e do país, municípios fora de Normal e dias por município e classe. Só entra dia fechado e com a data pedida; até 40 dias por noite.
 ## 2026-11-30 · #2252 · Internações por asma e DPOC no lugar de T59
 Por decisão da editoria, o SIH deixa de contar T59 (efeito tóxico de gases, de 0 a 3 internações por UF ao mês) e passa a contar asma, DPOC e outras doenças crônicas das vias aéreas inferiores (J40 a J47). Desnutrição (E40 a E46) também passa a ser contada. O histórico desde 2019 é relido nas próximas noites; o cartão novo entra com a série completa.
 ## 2026-11-30 · #2250 · Funil de saúde estadual volta a cobrir os 27 estados
