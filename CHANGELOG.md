@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2274 · Leitor do diário dos municípios do Piauí
+O Diário Oficial dos Municípios do Piauí, onde 222 prefeituras publicam atos, passa a ser lido toda noite pela busca pública do portal. Cada decreto e plano achado é lido no PDF do próprio documento, porque o título muitas vezes traz só o número. Decreto de emergência entra nos atos de resposta; plano de contingência vira pista para o juiz.
+
 ## 2026-12-01 · #2288 · Decreto de emergência lido também em texto de OCR
 Diário escaneado tem o texto reconhecido por máquina, com palavras partidas ("EMERG ÊNCIA"), "Nº" lido como "N .0" e a cidade com a data no cabeçalho do decreto. O classificador único dos leitores de diário deixava passar esses decretos: o de Fronteiras (PI), de 13/07/2026, foi lido e não reconhecido. Os termos e o cabeçalho passam a aceitar essas formas; o resto da regra não muda.
 ## 2026-12-01 · #2287 · Buscador 2: gate da tranche sem título vira teste permanente
