@@ -2,7 +2,7 @@
 
 Gerado por `scripts/catalogo_de_falhas.py --gerar-doc` a partir de `config/falhas_da_noite.json`. Não editar à mão.
 
-Atualizado em 2026-11-30. 107 falhas; 99 com caso de teste que as reproduz; 8 sem, com o que falta dito.
+Atualizado em 2026-12-01. 110 falhas; 102 com caso de teste que as reproduz; 8 sem, com o que falta dito.
 
 Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 
@@ -968,3 +968,30 @@ Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 - **Prova:** Central, abertura da noite 29→30/11 (robo-registro LOTES); list_triggers 30/11: "Relógio do MARÉ" ativa, último run 05:08 SUCCEEDED; B2, B3, Redução e caixa falharam por USAGE_LIMIT_REACHED em 29/11
 - **Correção:** despachar_temporizadores.vigiar_relogio: o despacho que não vem do relógio abre a Issue "Relógio da nuvem silencioso" pelo `avisos.py` e a fecha no primeiro tique; `abrir_issue` passa a usar `avisos.avisar`.
 - **Caso de teste:** `scripts/despachar_temporizadores.py --autoteste: F107: o despacho dos outros observadores vigia o silêncio do relógio`
+
+## F108 · PR de dado da válvula conflita com a publicação em `docs/MANIFEST_SHA256.txt`
+
+- **Noite:** 2026-11-30 (dia, válvula)
+- **Sintoma:** #2244 (válvula `a3-n2-s22-sp2`) precisou de quatro merges da `main` no ramo; a cada publicação o PR voltava a conflitar no manifesto.
+- **Causa:** A válvula comitava o manifesto regenerado no ramo; ele é selo do publicador (D1/D7) e muda a cada publicação, e o merge do GitHub não usa o resolvedor.
+- **Prova:** robo-registro LOTES 30/11, bloco "Janela A3 19:0x": SP2 com quatro uniões, conflito no manifesto e no log; arquivos do #2244 incluem `docs/MANIFEST_SHA256.txt`
+- **Correção:** `_coletor.yml`: em `coleta-dia/*` o manifesto volta a `HEAD` no commit e depois da regeneração do A2-09 (`SELO`); o Portões do PR já tolera o selo ausente (`selo_da_main.py`).
+- **Caso de teste:** `scripts/ensaio_da_noite.py::ensaio_valvula_nao_comita_o_log`
+
+## F109 · Checagem pré-noite vermelha por ensaio real ainda em curso
+
+- **Noite:** 2026-11-30→2026-12-01
+- **Sintoma:** Checagem 46529954137 (22:43 UTC) reprovou "ensaio real do dia verde" com "último: em curso em 21:43"; o ensaio 46519512037 (21:42) já estava verde e o em curso (46519733584) terminou verde às 23:13.
+- **Causa:** `coletar_fatos` lia só o último run do ensaio real (`--limit 1`); run na fila do grupo `ensaio-real-da-noite` (sem conclusão) virava vermelho.
+- **Prova:** run 46529954137, job conferir, passo "As seis perguntas"; runs de ensaio_real_da_noite.yml de 30/11: 46519512037 success 22:29, 46519733584 success 23:13
+- **Correção:** #2272 (`checagem_pre_noite.coletar_fatos`): julga-se o último run concluído; ensaio em curso sem concluído do dia é aviso, não vermelho; concluído vermelho do dia reprova mesmo com outro em curso.
+- **Caso de teste:** `scripts/checagem_pre_noite.py --autoteste: ensaio em curso, sem concluído de hoje, é aviso e não vermelho (30/11)`
+
+## F110 · `main` vermelha depois do elo de desfechos, até a publicação seguinte
+
+- **Noite:** 2026-11-30→2026-12-01
+- **Sintoma:** Portões no push de faf9c159 (01/12 08:08) e f3e0675f (29/11 07:50) reprovaram o cartão de SRAG da Saúde (valor e datas da semana consolidada) e `verificar_runtime_saude.js`; ficaram vermelhos até a publicação seguinte.
+- **Causa:** O elo de desfechos comita `data/saude_desfechos/srag.json` com semana nova e não regera `topo_saude.json`; só o `publicar_dados.yml` rodava `gerar_topo_das_paginas.py` e `gerar_financiamento_semana.py`, fora da cadeia `verificar_derivados.sh` que o elo roda. O topo inteiro media o relógio real e não cabia na cadeia.
+- **Prova:** Portões no push de faf9c159 e f3e0675f; topo de faf9c159 regerado localmente: vermelho → verde
+- **Correção:** #2279 (A2): `gerar_topo_das_paginas.py --saude` grava só o topo da Saúde pelo corte. #2283 (A1): `--saude` e `gerar_financiamento_semana.py` entram na cadeia e em `REGENERAVEIS`; o topo da Defesa civil segue só no publicador (relógio real de 24 h).
+- **Caso de teste:** `scripts/ensaio_da_noite.py::ensaio_derivado_do_publicador_na_cadeia`

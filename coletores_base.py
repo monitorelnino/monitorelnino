@@ -149,11 +149,21 @@ def hoje_editorial(agora=None) -> date:
 def desde_de(argv, padrao: str, hoje=None) -> str:
     """O início da leitura incremental: `--desde AAAA-MM-DD`, ou `--ultimos-dias N` (hoje menos N), ou o padrão.
 
-    O elo de seg/qua/sex dos DOE lê só o que saiu desde a última conferência; o workflow não calcula
-    data (cada comando roda sem shell), então a conta mora aqui, uma vez, para os dois coletores."""
+    O workflow não calcula data (cada comando roda sem shell), então a conta mora aqui, uma vez, para todo
+    coletor de janela corrida. `--desde` vence: é como se reprocessa à mão um período nomeado. N inválido
+    para a rodada, em vez de virar uma janela que ninguém pediu (01/12/2026: unifica a `janela_desde` dos
+    consorciados, §276)."""
+    if "--desde" in argv:
+        return argv[argv.index("--desde") + 1]
     if "--ultimos-dias" in argv:
-        return (( hoje or hoje_editorial()) - timedelta(days=int(argv[argv.index("--ultimos-dias") + 1]))).isoformat()
-    return argv[argv.index("--desde") + 1] if "--desde" in argv else padrao
+        try:
+            dias = int(argv[argv.index("--ultimos-dias") + 1])
+        except (ValueError, IndexError):
+            raise SystemExit("✗ --ultimos-dias exige um número inteiro de dias")
+        if dias < 1:
+            raise SystemExit("✗ --ultimos-dias exige pelo menos 1 dia")
+        return ((hoje or hoje_editorial()) - timedelta(days=dias)).isoformat()
+    return padrao
 
 
 MESES_POR_EXTENSO = ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
@@ -214,12 +224,20 @@ RE_DATA_EXTENSO = re.compile(
 # epígrafe "DECRETO Nº X[, DE dd DE mês DE aaaa]" seguida da ementa no presente ("Declara ...").
 # Citação no passado, "que declara", revogação, prorrogação e pandemia ficam de fora (na dúvida, não
 # classifica). Um padrão só, para os leitores de diário municipal, consorciado e DiOE.
+# 01/12/2026 (diário dos municípios do Piauí, Fronteiras, Decreto 025/2026): a camada de texto do OCR parte a
+# palavra antes da letra acentuada ("EMERG ÊNCIA"), lê "Nº" como "N .0", quebra a linha entre as palavras e põe
+# a cidade e a data na epígrafe ("Fronteiras/PI, 13 de Julho de 2026."). Os termos e a epígrafe aceitam isso;
+# o resto do padrão (só o próprio ato, ementa no presente) não muda.
+TERMO_EMERGENCIA = r"situa\s?[çc]\s?[ãa]o\s+de\s+emerg\s?[êe]\s?ncia"
+TERMO_CALAMIDADE = r"estado\s+de\s+calamidade\s+p\s?[úu]\s?blica"
+TERMO_PLANO = r"plano\s+(?:municipal\s+)?de\s+conting\s?[êe]\s?ncia"
+_NUMERO_DO_DECRETO = r"decreto\s+(?:municipal\s+)?n\s?(?:[ºo°.]{1,2}(?:0(?=\s))?)?\s*(\d[\d./-]*\d|\d)"
 PAD_DECRETO_DECLARATORIO = re.compile(
-    r"decreto\s+(?:municipal\s+)?n[ºo°.]{0,2}\s*(\d[\d./-]*\d|\d)"
+    _NUMERO_DO_DECRETO +
     r"(?:\s*[-–—]?\s*[a-zç]{2,6}(?:/[a-zç]{2,6}){0,2})?"   # sigla do órgão: "– GAP/PMS", "GAB/PMI" (30/11/2026)
-    r"(?:\s*,?\s*de\s+(\d{1,2})\s*º?\s*de\s+([a-zçãé]+)\s+de\s+(\d{4}))?"
+    r"(?:\s*,?\s*(?:de|[^\d\n]{2,40}?/[a-z]{2}\s*,)\s*(\d{1,2})\s*º?\s*de\s+([a-zçãé]+)\s+de\s+(\d{4}))?"
     r"[\s,.:;\-–—\"“”'(]{0,12}(?:declara|decreta)\b[^.]{0,160}?"
-    r"(situa[çc][ãa]o de emerg[êe]ncia|estado de calamidade p[úu]blica)", re.I)
+    rf"({TERMO_EMERGENCIA}|{TERMO_CALAMIDADE})", re.I)
 _NAO_DECLARA = re.compile(r"revog|prorrog|covid|pandemia|coronav|srag", re.I)
 # 30/11/2026 (FAMEM): "situação de emergência ECONÔMICA no setor agropecuário" não é ato de defesa civil.
 _NAO_DEFESA_CIVIL = re.compile(r"\s*(?:econ[ôo]mica|financeira|administrativa|fiscal)\b", re.I)
@@ -228,12 +246,19 @@ _NAO_DEFESA_CIVIL = re.compile(r"\s*(?:econ[ôo]mica|financeira|administrativa|f
 # emergência" (Coari). Conta, com a data do decreto citado, só dentro do ciclo. Citação sem data ("o Decreto
 # nº 143/2026 declarou ... naquele município") não conta: não se sabe de quem é nem quando foi.
 PAD_DECRETO_CITADO = re.compile(
-    r"decreto\s+(?:municipal\s+)?n[ºo°.]{0,2}\s*(\d[\d./-]*\d|\d)"
+    _NUMERO_DO_DECRETO +
     r"(?:\s*[-–—]?\s*[a-zç]{2,6}(?:/[a-zç]{2,6}){0,2})?"
     r"\s*,?\s*de\s+(\d{1,2})\s*º?\s*de\s+([a-zçãé]+)\s+de\s+(\d{4})"
     r"[^.;]{0,200}?\bque\s*[―\"“']?\s*(?:declarou|declara|decretou|decreta)\b[^;]{0,160}?"
-    r"(situa[çc][ãa]o de emerg[êe]ncia|estado de calamidade p[úu]blica)", re.I)
+    rf"({TERMO_EMERGENCIA}|{TERMO_CALAMIDADE})", re.I)
 _REVOGA_ANTES = re.compile(r"revog", re.I)
+
+
+def _tipo(termo: str) -> str:
+    """O termo como o ato o escreve, em minúsculas, sem a quebra de linha nem o espaço que o OCR pôs dentro da
+    palavra ("situação de emerg ência" → "situação de emergência"). Função pura."""
+    t = " ".join(termo.lower().split())
+    return re.sub(r"(?<=[a-z])\s(?=[êéúãçá])|(?<=[ç])\s(?=[ãa])", "", t)
 
 
 def decretos_declaratorios(texto: str) -> list:
@@ -246,7 +271,7 @@ def decretos_declaratorios(texto: str) -> list:
         data = ""
         if m.group(2) and MESES_PT.get(m.group(3).lower()):
             data = f"{int(m.group(2)):02d}/{MESES_PT[m.group(3).lower()]:02d}/{m.group(4)}"
-        saida.append({"numero": m.group(1), "tipo": m.group(5).lower(), "data": data, "pos": m.start(), "citado": False})
+        saida.append({"numero": m.group(1), "tipo": _tipo(m.group(5)), "data": data, "pos": m.start(), "citado": False})
     vistos = {d["numero"] for d in saida}
     for m in PAD_DECRETO_CITADO.finditer(texto or ""):
         mes = MESES_PT.get(m.group(3).lower())
@@ -258,7 +283,7 @@ def decretos_declaratorios(texto: str) -> list:
                 or _NAO_DECLARA.search(texto[m.start():m.end() + 120].replace("prorrog", "")):
             continue
         vistos.add(m.group(1))
-        saida.append({"numero": m.group(1), "tipo": m.group(5).lower(), "data": f"{int(m.group(2)):02d}/{mes:02d}/{m.group(4)}",
+        saida.append({"numero": m.group(1), "tipo": _tipo(m.group(5)), "data": f"{int(m.group(2)):02d}/{mes:02d}/{m.group(4)}",
                       "pos": m.start(), "citado": True})
     return saida
 

@@ -119,7 +119,7 @@ from datetime import date, timedelta
 import funil
 from coletores_base import (carimbar_atos, UA, preservar_evidencia, log_busca, registrar_lacuna,
                             marcar_fonte_consultada, referencia_ibge, ler, gravar, rodar_autoteste,
-                            CANAIS_ATO, hoje_editorial, normalizar_nome, data_br_de,
+                            CANAIS_ATO, hoje_editorial, normalizar_nome, data_br_de, desde_de,
                             data_do_ato_no_trecho, decretos_declaratorios)
 from scripts.pistas import sincronizar as sincronizar_pistas  # 05/10/2026: a fila tem UMA porta
 from classificar_pista_civil import triagem_completa
@@ -353,9 +353,11 @@ def _pela_porta_da_rede(url: str, uma_vez, dormir=None) -> bytes:
     return corpo
 
 
-def sessao_get(opener, url: str, timeout: int = 40, dormir=None) -> bytes:
+def sessao_get(opener, url: str, timeout: int = 40, dormir=None, cabecalhos: dict = None) -> bytes:
+    """GET pela mesma porta (espera e muro). `cabecalhos`: o que o portal exige do navegador (a origem da página,
+    no diário dos municípios do Piauí, 01/12/2026); o User-Agent do projeto não é substituído."""
     def uma_vez():
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+        req = urllib.request.Request(url, headers={**(cabecalhos or {}), "User-Agent": UA, "Accept": "*/*"})
         with opener.open(req, timeout=timeout) as r:
             return r.read()
     return _pela_porta_da_rede(url, uma_vez, dormir=dormir)
@@ -906,16 +908,17 @@ def autoteste() -> int:
         revarrida a cada noite consumiu 87 dos 90 min do job e o fez ser cancelado."""
         import datetime as _dt
         h = _dt.date(2026, 9, 28)
-        explicito = janela_desde(["--desde", "2026-06-29"], hoje=h) == "2026-06-29"
-        corrida = janela_desde(["--desde-dias", "8"], hoje=h) == "2026-09-20"
-        padrao = janela_desde([], hoje=h) == "2026-08-29"
+        trinta = (h - _dt.timedelta(days=30)).isoformat()
+        explicito = desde_de(["--desde", "2026-06-29"], trinta, hoje=h) == "2026-06-29"
+        corrida = desde_de(["--ultimos-dias", "8"], trinta, hoje=h) == "2026-09-20"
+        padrao = desde_de([], trinta, hoje=h) == "2026-08-29"
         # `--desde` explícito vence a janela corrida: é como se reprocessa período nomeado à mão
-        precedencia = janela_desde(["--desde", "2026-01-01", "--desde-dias", "8"], hoje=h) == "2026-01-01"
+        precedencia = desde_de(["--desde", "2026-01-01", "--ultimos-dias", "8"], trinta, hoje=h) == "2026-01-01"
         recusas = 0
-        for ruim in (["--desde-dias", "zero"], ["--desde-dias", "0"], ["--desde-dias", "-3"],
-                     ["--desde-dias"]):
+        for ruim in (["--ultimos-dias", "zero"], ["--ultimos-dias", "0"], ["--ultimos-dias", "-3"],
+                     ["--ultimos-dias"]):
             try:
-                janela_desde(ruim, hoje=h)
+                desde_de(ruim, trinta, hoje=h)
             except SystemExit:
                 recusas += 1
         return all((explicito, corrida, padrao, precedencia)) and recusas == 4
@@ -988,7 +991,7 @@ def autoteste() -> int:
     return rodar_autoteste({
         "A6-01: o decreto e do municipio em cujo cabecalho ele esta": t_posicao_do_decreto,
         "A6-16 a sessão do SIGPub passa pela espera e pelo detector de muro": t_sessao_pela_porta_da_rede,
-        "§276 janela corrida: --desde-dias, com --desde vencendo e recusa do inválido": t_janela_desde,
+        "§276 janela corrida: --ultimos-dias, com --desde vencendo e recusa do inválido": t_janela_desde,
         "a chave de deduplicação é a mesma que o registro grava (14 duplicatas em 29/09)": t_chave_de_dedup_e_a_do_registro,
         "§222 o canal deste coletor existe no vocabulário de canais": t_canal_no_vocabulario,
         "extrai token do HTML do calendário": t1,
@@ -1011,34 +1014,16 @@ def autoteste() -> int:
     })
 
 
-def janela_desde(argv: list, hoje=None) -> str:
-    """A data inicial da varredura: `--desde` explícito, `--desde-dias N` corrido, ou 30 dias.
-
-    Função separada para ser testável sem rede e sem relógio: `hoje` é injetável."""
-    hoje = hoje or hoje_editorial()
-    if "--desde" in argv:
-        return argv[argv.index("--desde") + 1]
-    if "--desde-dias" in argv:
-        try:
-            dias = int(argv[argv.index("--desde-dias") + 1])
-        except (ValueError, IndexError):
-            raise SystemExit("✗ --desde-dias exige um número inteiro de dias")
-        if dias < 1:
-            raise SystemExit("✗ --desde-dias exige pelo menos 1 dia")
-        return (hoje - timedelta(days=dias)).isoformat()
-    return (hoje - timedelta(days=30)).isoformat()
-
-
 if __name__ == "__main__":
     if "--autoteste" in sys.argv:
         sys.exit(autoteste())
     a = sys.argv
-    # 28/09/2026 (§276): `--desde-dias N` é janela CORRIDA, contada do corte editorial para trás. Existe
+    # 28/09/2026 (§276): `--ultimos-dias N` é janela CORRIDA, contada do corte editorial para trás. Existe
     # porque o workflow noturno precisa de uma janela que não envelheça: uma data fixa no YAML vira, com
     # o passar das semanas, uma revarredura de meses a cada noite — foi o que consumiu 87 dos 90 min do
     # job e o fez ser cancelado. `--desde` continua valendo e ganha precedência, para reprocessar um
     # período nomeado à mão.
-    desde = janela_desde(a)
+    desde = desde_de(a, (hoje_editorial() - timedelta(days=30)).isoformat())
     ate = a[a.index("--ate") + 1] if "--ate" in a else hoje_editorial().isoformat()
     uf = a[a.index("--uf") + 1] if "--uf" in a else ""
     sys.exit(coletar(desde, ate, apenas_uf=uf))

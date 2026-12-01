@@ -777,7 +777,8 @@ def julgar_camada_saude(texto: str, uf: str, url: str, plano_tecnico: bool,
 # Falha de rede é PENDENTE: não grava veredito e volta na rodada seguinte; o host mudo sai da rodada em `coletores_base.buscar`.
 # 26/11/2026: falha de leitura não é veredito. O 5xx é serviço fora do ar, e o PDF escaneado lido por executor
 # sem OCR não foi lido; os dois voltam. O veredito antigo sem o código do HTTP volta uma vez e passa a tê-lo.
-PAD_FALHA_DE_REDE = re.compile(r"^documento não baixado: (?!HTTPError [1-4]\d\d$)|^documento sem texto extraível \(PDF sem OCR\?\)")
+# 30/11/2026: muro de robô é recusa (o juiz já a grava como veredito final), não queda de rede; voltava toda semana.
+PAD_FALHA_DE_REDE = re.compile(r"^documento não baixado: (?!HTTPError [1-4]\d\d$|MuroDeRobo)|^documento sem texto extraível \(PDF sem OCR\?\)")
 
 
 def copia_preservada(su: dict):
@@ -1505,7 +1506,8 @@ def autoteste() -> int:
     casos["F68: HTTP 404 é recusa, não pendente"] = lambda: v3["pendente"] is False
     casos["F68: veredito antigo de queda de rede volta à fila; o de HTTP 4xx não"] = (
         lambda: PAD_FALHA_DE_REDE.match("documento não baixado: URLError")
-        and not PAD_FALHA_DE_REDE.match("documento não baixado: HTTPError 404"))
+        and not PAD_FALHA_DE_REDE.match("documento não baixado: HTTPError 404")
+        and not PAD_FALHA_DE_REDE.match("documento não baixado: MuroDeRobo"))
 
     def fora_do_ar(u, **k):
         raise urllib.error.HTTPError(u, 503, "x", {}, None)

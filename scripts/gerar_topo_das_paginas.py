@@ -22,7 +22,8 @@ Um número só vive num lugar; quem quiser o mesmo número, lê.
     data/financiamento/semana.json            · Financiamento (já existia, por gerar_financiamento_semana.py)
 
 Uso:
-    python3 scripts/gerar_topo_das_paginas.py
+    python3 scripts/gerar_topo_das_paginas.py            (tudo, no publicador)
+    python3 scripts/gerar_topo_das_paginas.py --saude    (só `topo_saude.json`, pelo corte: cabe na cadeia)
     python3 scripts/gerar_topo_das_paginas.py --autoteste
 """
 from __future__ import annotations
@@ -630,7 +631,7 @@ def _autoteste() -> int:
 def main() -> int:
     if "--autoteste" in sys.argv:
         return _autoteste()
-    from coletores_base import gravar, hoje_editorial
+    from coletores_base import data_do_corte, gravar, hoje_editorial
 
     def ler(rel, padrao=None):
         p = RAIZ / "data" / rel
@@ -641,7 +642,6 @@ def main() -> int:
         except ValueError:
             return padrao
 
-    hoje = hoje_editorial()
     desfechos = {n: resumo_do_desfecho(ler(f"saude_desfechos/{n}.json", {}) or {})
                  for n in ("dengue", "chikungunya", "srag")}
     saude = cartoes_da_saude(
@@ -650,10 +650,13 @@ def main() -> int:
         ler("saude_sinais.json", {}) or {},
         ler("monitor_saude.json", {}) or {})
     gravar("saude_desfechos/topo_saude.json",
-           {"_governanca": GOV_SAUDE, "gerado_em": hoje.strftime("%d/%m/%Y"), "cartoes": saude,
+           {"_governanca": GOV_SAUDE, "gerado_em": data_do_corte().strftime("%d/%m/%Y"), "cartoes": saude,
             "desfechos": desfechos,
             "definicao_dos_indices": definicao_dos_indices(ler("meta.json", {}) or {},
                                                            ler("monitor_saude.json", {}) or {})})
+    if "--saude" in sys.argv:    # o topo da Saúde é função do dado e do corte; o resto mede o relógio real
+        return 0
+    hoje = hoje_editorial()
     dc = cartoes_da_defesa_civil(
         ler("alertas/vigentes.json", {}) or {},
         ler("resposta/municipios_decretados.json", {}) or {},

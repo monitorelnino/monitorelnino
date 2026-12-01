@@ -1,6 +1,6 @@
 {
  "_governanca": "RESPOSTA (v3.1 §3; Metodologia §32): contagens, frações e datas do que foi decretado depois, e — desde 15/09/2026 (§32.4) — o ÍNDICE de resposta 0–100, igual a 100 × fração da população (Censo 2022) em município sob decreto no ciclo. Sem faixa, sem peso; nunca combinado com o índice de antecipação (C17). Peso zero no MARÉ (portão verificar_resposta.py). Fatia 'evento observado' em_classificacao até o adaptador municipal existir (C16). Entre 04/07 e 25/10/2026 o decreto de emergência é a única porta de recurso federal e estadual que a lei deixa aberta (art. 73, VI, a).",
- "gerado_em": "30/11/2026",
+ "gerado_em": "01/12/2026",
  "frase_c18": "Entre 04/07 e 25/10/2026 o decreto de emergência é a única porta de recurso federal e estadual que a lei deixa aberta (art. 73, VI, a).",
  "municipios": {
   "5200050": {
@@ -2071,7 +2071,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 13
+   "dias_sem_reconhecimento": 14
   },
   "3200136": {
    "ibge": "3200136",
@@ -2610,7 +2610,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 3
+   "dias_sem_reconhecimento": 4
   },
   "4300406": {
    "ibge": "4300406",
@@ -5210,7 +5210,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 87
+   "dias_sem_reconhecimento": 88
   },
   "2700201": {
    "ibge": "2700201",
@@ -5809,7 +5809,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 52
+   "dias_sem_reconhecimento": 53
   },
   "4300661": {
    "ibge": "4300661",
@@ -6297,7 +6297,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 46
+   "dias_sem_reconhecimento": 47
   },
   "4300703": {
    "ibge": "4300703",
@@ -6383,7 +6383,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 82
+   "dias_sem_reconhecimento": 83
   },
   "2300804": {
    "ibge": "2300804",
@@ -7244,20 +7244,33 @@
    "ibge": "2800308",
    "nome": "Aracaju",
    "uf": "SE",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "17/11/2026",
+   "primeiro_reconhecimento": "17/11/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "17/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "3502754": {
@@ -9918,7 +9931,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 27
+   "dias_sem_reconhecimento": 28
   },
   "2301604": {
    "ibge": "2301604",
@@ -11512,7 +11525,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 13
+   "dias_sem_reconhecimento": 14
   },
   "3105103": {
    "ibge": "3105103",
@@ -11999,20 +12012,33 @@
    "ibge": "2501534",
    "nome": "Baraúna",
    "uf": "PB",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "28/10/2026",
+   "primeiro_reconhecimento": "28/10/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "28/10/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "3105608": {
@@ -12356,20 +12382,33 @@
    "ibge": "2501609",
    "nome": "Barra de Santa Rosa",
    "uf": "PB",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "03/11/2026",
+   "primeiro_reconhecimento": "03/11/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "03/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "2501575": {
@@ -12726,10 +12765,11 @@
    "primeiro_decreto": "21/09/2026",
    "primeiro_reconhecimento": "21/09/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -12752,9 +12792,17 @@
      "data": "21/09/2026",
      "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
      "hash": "ba2282c059dc8ab061d4f54381741dd661bb0277eaa647ea4bbb4c13ea9ba1ba"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DIOENET)",
+     "url": "https://plenussistemas.dioenet.com.br/public/uploads/diarios/2026/09/b26d0496fa34d450199b92a7ff8207a2.pdf",
+     "data": "21/09/2026",
+     "decreto": "Decreto municipal nº 4.164",
+     "hash": "f5b35a95d01f2913cf178e847de5fb4cf4d91a4353ba6f5c38a437b688e14d2d"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -12845,20 +12893,33 @@
    "ibge": "2800605",
    "nome": "Barra dos Coqueiros",
    "uf": "SE",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "17/11/2026",
+   "primeiro_reconhecimento": "17/11/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "17/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "4301958": {
@@ -15613,7 +15674,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "2302404": {
    "ibge": "2302404",
@@ -18358,7 +18419,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 123
+   "dias_sem_reconhecimento": 124
   },
   "3108701": {
    "ibge": "3108701",
@@ -18679,7 +18740,7 @@
    "n_eventos": 11,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 110
+   "dias_sem_reconhecimento": 111
   },
   "3108602": {
    "ibge": "3108602",
@@ -19379,7 +19440,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 109
+   "dias_sem_reconhecimento": 110
   },
   "3109006": {
    "ibge": "3109006",
@@ -20627,7 +20688,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 21
+   "dias_sem_reconhecimento": 22
   },
   "5102504": {
    "ibge": "5102504",
@@ -20914,20 +20975,33 @@
    "ibge": "2503308",
    "nome": "Cachoeira dos Índios",
    "uf": "PB",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "09/11/2026",
+   "primeiro_reconhecimento": "09/11/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "09/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "5204250": {
@@ -21716,7 +21790,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 52
+   "dias_sem_reconhecimento": 53
   },
   "3110103": {
    "ibge": "3110103",
@@ -23139,7 +23213,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 38
+   "dias_sem_reconhecimento": 39
   },
   "3111002": {
    "ibge": "3111002",
@@ -24318,7 +24392,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 12
+   "dias_sem_reconhecimento": 13
   },
   "5204904": {
    "ibge": "5204904",
@@ -26575,7 +26649,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 62
+   "dias_sem_reconhecimento": 63
   },
   "3112653": {
    "ibge": "3112653",
@@ -26962,7 +27036,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "2202505": {
    "ibge": "2202505",
@@ -27116,7 +27190,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 21
+   "dias_sem_reconhecimento": 22
   },
   "3113107": {
    "ibge": "3113107",
@@ -27175,20 +27249,33 @@
    "ibge": "3113305",
    "nome": "Carangola",
    "uf": "MG",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "31/10/2026",
+   "primeiro_reconhecimento": "31/10/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "chuva"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "31/10/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "3300936": {
@@ -27991,7 +28078,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 21
+   "dias_sem_reconhecimento": 22
   },
   "3113800": {
    "ibge": "3113800",
@@ -29378,7 +29465,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 35
+   "dias_sem_reconhecimento": 36
   },
   "3115359": {
    "ibge": "3115359",
@@ -31710,7 +31797,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 124
+   "dias_sem_reconhecimento": 125
   },
   "3116308": {
    "ibge": "3116308",
@@ -32518,7 +32605,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 94
+   "dias_sem_reconhecimento": 95
   },
   "3512100": {
    "ibge": "3512100",
@@ -33899,7 +33986,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 147
+   "dias_sem_reconhecimento": 148
   },
   "4106209": {
    "ibge": "4106209",
@@ -34887,7 +34974,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 26
+   "dias_sem_reconhecimento": 27
   },
   "3119708": {
    "ibge": "3119708",
@@ -35080,7 +35167,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 17
+   "dias_sem_reconhecimento": 18
   },
   "2909307": {
    "ibge": "2909307",
@@ -35940,7 +36027,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 48
+   "dias_sem_reconhecimento": 49
   },
   "2203008": {
    "ibge": "2203008",
@@ -36597,7 +36684,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 13
+   "dias_sem_reconhecimento": 14
   },
   "4306205": {
    "ibge": "4306205",
@@ -38257,20 +38344,33 @@
    "ibge": "2505600",
    "nome": "Diamante",
    "uf": "PB",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "04/11/2026",
+   "primeiro_reconhecimento": "04/11/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "04/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "4107157": {
@@ -38497,7 +38597,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 55
+   "dias_sem_reconhecimento": 56
   },
   "3121704": {
    "ibge": "3121704",
@@ -38798,7 +38898,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 4
+   "dias_sem_reconhecimento": 5
   },
   "5208301": {
    "ibge": "5208301",
@@ -39934,7 +40034,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 21
+   "dias_sem_reconhecimento": 22
   },
   "3514304": {
    "ibge": "3514304",
@@ -41170,20 +41270,33 @@
    "ibge": "2910503",
    "nome": "Entre Rios",
    "uf": "BA",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "27/10/2026",
+   "primeiro_reconhecimento": "27/10/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "27/10/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "4205175": {
@@ -42286,7 +42399,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 17
+   "dias_sem_reconhecimento": 18
   },
   "3124500": {
    "ibge": "3124500",
@@ -42861,7 +42974,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 66
+   "dias_sem_reconhecimento": 67
   },
   "5207535": {
    "ibge": "5207535",
@@ -46525,7 +46638,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 18
+   "dias_sem_reconhecimento": 19
   },
   "3516705": {
    "ibge": "3516705",
@@ -47009,7 +47122,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 147
+   "dias_sem_reconhecimento": 148
   },
   "2802502": {
    "ibge": "2802502",
@@ -48512,7 +48625,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 19
+   "dias_sem_reconhecimento": 20
   },
   "2606309": {
    "ibge": "2606309",
@@ -48857,7 +48970,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 18
+   "dias_sem_reconhecimento": 19
   },
   "2204501": {
    "ibge": "2204501",
@@ -48910,7 +49023,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 47
+   "dias_sem_reconhecimento": 48
   },
   "3517208": {
    "ibge": "3517208",
@@ -49225,7 +49338,7 @@
    "n_eventos": 2,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 12
+   "dias_sem_reconhecimento": 13
   },
   "2911709": {
    "ibge": "2911709",
@@ -49793,7 +49906,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 56
+   "dias_sem_reconhecimento": 57
   },
   "3518008": {
    "ibge": "3518008",
@@ -49929,7 +50042,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 14
+   "dias_sem_reconhecimento": 15
   },
   "3518107": {
    "ibge": "3518107",
@@ -51403,19 +51516,20 @@
    "nome": "Ibaiti",
    "uf": "PR",
    "decreto": true,
-   "primeiro_decreto": "12/11/2026",
-   "primeiro_reconhecimento": null,
+   "primeiro_decreto": "04/11/2026",
+   "primeiro_reconhecimento": "04/11/2026",
    "tipos": [
-    "SE"
+    "SE",
+    "reconhecimento_federal"
    ],
-   "reconhecido": false,
+   "reconhecido": true,
    "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
-    "sem_tipo_informado"
+    "chuva"
    ],
-   "dias_ate_reconhecimento": null,
+   "dias_ate_reconhecimento": 0,
    "fontes": [
     {
      "canal": "repositorio_estadual",
@@ -51424,12 +51538,20 @@
      "data": "12/11/2026",
      "decreto": "Decreto municipal nº 2.970",
      "hash": "b0d108143b1bbb2e1c52e1baff33351dfcafa790667686b6efe619d7ffb4f51b"
+    },
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "04/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
     }
    ],
-   "n_eventos": 1,
-   "declaracao": null,
-   "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 18
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
+   "dias_sem_reconhecimento": null
   },
   "4309753": {
    "ibge": "4309753",
@@ -55561,7 +55683,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 69
+   "dias_sem_reconhecimento": 70
   },
   "2306009": {
    "ibge": "2306009",
@@ -55956,7 +56078,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 87
+   "dias_sem_reconhecimento": 88
   },
   "4207858": {
    "ibge": "4207858",
@@ -56157,7 +56279,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "2204907": {
    "ibge": "2204907",
@@ -57289,7 +57411,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 25
+   "dias_sem_reconhecimento": 26
   },
   "2404853": {
    "ibge": "2404853",
@@ -59130,7 +59252,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 0
+   "dias_sem_reconhecimento": 1
   },
   "2916807": {
    "ibge": "2916807",
@@ -59531,7 +59653,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 133
+   "dias_sem_reconhecimento": 134
   },
   "1600253": {
    "ibge": "1600253",
@@ -60302,7 +60424,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 45
+   "dias_sem_reconhecimento": 46
   },
   "4111506": {
    "ibge": "4111506",
@@ -60651,7 +60773,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 124
+   "dias_sem_reconhecimento": 125
   },
   "3134608": {
    "ibge": "3134608",
@@ -61258,7 +61380,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 13
+   "dias_sem_reconhecimento": 14
   },
   "3135001": {
    "ibge": "3135001",
@@ -61416,7 +61538,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 17
+   "dias_sem_reconhecimento": 18
   },
   "2306702": {
    "ibge": "2306702",
@@ -63782,7 +63904,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 35
+   "dias_sem_reconhecimento": 36
   },
   "3203130": {
    "ibge": "3203130",
@@ -64818,7 +64940,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 21
+   "dias_sem_reconhecimento": 22
   },
   "2406155": {
    "ibge": "2406155",
@@ -64851,7 +64973,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 59
+   "dias_sem_reconhecimento": 60
   },
   "2703908": {
    "ibge": "2703908",
@@ -65245,7 +65367,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 11
+   "dias_sem_reconhecimento": 12
   },
   "3136900": {
    "ibge": "3136900",
@@ -65871,7 +65993,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 33
+   "dias_sem_reconhecimento": 34
   },
   "2508109": {
    "ibge": "2508109",
@@ -66224,7 +66346,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 31
+   "dias_sem_reconhecimento": 32
   },
   "2105922": {
    "ibge": "2105922",
@@ -66642,20 +66764,33 @@
    "ibge": "2508307",
    "nome": "Lagoa Seca",
    "uf": "PB",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "26/10/2026",
+   "primeiro_reconhecimento": "26/10/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "26/10/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "4311304": {
@@ -67371,7 +67506,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 4
+   "dias_sem_reconhecimento": 5
   },
   "3138005": {
    "ibge": "3138005",
@@ -67404,7 +67539,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 56
+   "dias_sem_reconhecimento": 57
   },
   "4113254": {
    "ibge": "4113254",
@@ -67756,7 +67891,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 75
+   "dias_sem_reconhecimento": 76
   },
   "3138203": {
    "ibge": "3138203",
@@ -69154,7 +69289,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "3527702": {
    "ibge": "3527702",
@@ -70642,7 +70777,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 4
+   "dias_sem_reconhecimento": 5
   },
   "2508802": {
    "ibge": "2508802",
@@ -71210,7 +71345,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 46
+   "dias_sem_reconhecimento": 47
   },
   "3139409": {
    "ibge": "3139409",
@@ -72172,7 +72307,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 21
+   "dias_sem_reconhecimento": 22
   },
   "4210506": {
    "ibge": "4210506",
@@ -74137,7 +74272,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 18
+   "dias_sem_reconhecimento": 19
   },
   "2509370": {
    "ibge": "2509370",
@@ -75547,7 +75682,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 3
+   "dias_sem_reconhecimento": 4
   },
   "4312252": {
    "ibge": "4312252",
@@ -76721,7 +76856,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 3
+   "dias_sem_reconhecimento": 4
   },
   "3530904": {
    "ibge": "3530904",
@@ -77655,7 +77790,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 67
+   "dias_sem_reconhecimento": 68
   },
   "1101401": {
    "ibge": "1101401",
@@ -78776,7 +78911,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 66
+   "dias_sem_reconhecimento": 67
   },
   "3532058": {
    "ibge": "3532058",
@@ -80288,7 +80423,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "2922607": {
    "ibge": "2922607",
@@ -80787,20 +80922,33 @@
    "ibge": "2804805",
    "nome": "Nossa Senhora do Socorro",
    "uf": "SE",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "17/11/2026",
+   "primeiro_reconhecimento": "17/11/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "17/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "2206803": {
@@ -81570,7 +81718,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 42
+   "dias_sem_reconhecimento": 43
   },
   "4313037": {
    "ibge": "4313037",
@@ -85441,7 +85589,7 @@
    "n_eventos": 1,
    "declaracao": "estado_de_calamidade_publica",
    "nivel_intensidade": "III",
-   "dias_sem_reconhecimento": 140
+   "dias_sem_reconhecimento": 141
   },
   "4117404": {
    "ibge": "4117404",
@@ -85910,7 +86058,7 @@
    "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 66
+   "dias_sem_reconhecimento": 67
   },
   "3534906": {
    "ibge": "3534906",
@@ -86537,7 +86685,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 31
+   "dias_sem_reconhecimento": 32
   },
   "3535002": {
    "ibge": "3535002",
@@ -87305,7 +87453,7 @@
    "n_eventos": 4,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 104
+   "dias_sem_reconhecimento": 105
   },
   "4313805": {
    "ibge": "4313805",
@@ -88746,7 +88894,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 67
+   "dias_sem_reconhecimento": 68
   },
   "1101450": {
    "ibge": "1101450",
@@ -89136,20 +89284,33 @@
    "ibge": "2409100",
    "nome": "Passa e Fica",
    "uf": "RN",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "03/11/2026",
+   "primeiro_reconhecimento": "03/11/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "03/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "3147600": {
@@ -90321,7 +90482,7 @@
    "n_eventos": 1,
    "declaracao": "estado_de_calamidade_publica",
    "nivel_intensidade": "III",
-   "dias_sem_reconhecimento": 4
+   "dias_sem_reconhecimento": 5
   },
   "2706604": {
    "ibge": "2706604",
@@ -90925,7 +91086,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "2409605": {
    "ibge": "2409605",
@@ -93919,21 +94080,34 @@
    "ibge": "3538303",
    "nome": "Piquerobi",
    "uf": "SP",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "29/10/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DIOENET)",
+     "url": "https://www.dioenet.com.br/uploads/diarios/138d3c470002c5ca398da839760fb705?utm_edicao=907",
+     "data": "29/10/2026",
+     "decreto": "Decreto municipal nº 062/2026",
+     "hash": "f27d5568876c314bebe656e6bd2e8162d2c19cfe4ff21cde0060a91378c83e9a"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 33
   },
   "2310902": {
    "ibge": "2310902",
@@ -94412,7 +94586,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 11
+   "dias_sem_reconhecimento": 12
   },
   "2108801": {
    "ibge": "2108801",
@@ -95457,21 +95631,42 @@
    "ibge": "3539707",
    "nome": "Platina",
    "uf": "SP",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "23/09/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DIOENET)",
+     "url": "https://www.govbrdioenet.com.br/uploads/view/35498?utm_edicao=1279",
+     "data": "23/09/2026",
+     "decreto": "Decreto municipal nº 2213",
+     "hash": "c0ed6db5c762f75e14185a8a8908e87907d37f59709c1bbb3dd127a5390a9e59"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DIOENET)",
+     "url": "https://www.govbrdioenet.com.br/uploads/view/35800?utm_edicao=1300",
+     "data": "06/11/2026",
+     "decreto": "Decreto municipal nº 2220",
+     "hash": "71e65af55f915641870042669ca569f5e33383c721492fdf61b0543f213f025a"
+    }
+   ],
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 69
   },
   "3539806": {
    "ibge": "3539806",
@@ -96744,7 +96939,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 24
+   "dias_sem_reconhecimento": 25
   },
   "2410207": {
    "ibge": "2410207",
@@ -97017,7 +97212,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 132
+   "dias_sem_reconhecimento": 133
   },
   "5106778": {
    "ibge": "5106778",
@@ -98273,7 +98468,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 40
+   "dias_sem_reconhecimento": 41
   },
   "4120333": {
    "ibge": "4120333",
@@ -98804,7 +98999,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 24
+   "dias_sem_reconhecimento": 25
   },
   "1303536": {
    "ibge": "1303536",
@@ -100411,7 +100606,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "2611507": {
    "ibge": "2611507",
@@ -101456,20 +101651,33 @@
    "ibge": "2926004",
    "nome": "Remanso",
    "uf": "BA",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "09/11/2026",
+   "primeiro_reconhecimento": "09/11/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "vendaval"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "09/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "2512705": {
@@ -102739,7 +102947,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 21
+   "dias_sem_reconhecimento": 22
   },
   "3543204": {
    "ibge": "3543204",
@@ -103991,7 +104199,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 56
+   "dias_sem_reconhecimento": 57
   },
   "3155306": {
    "ibge": "3155306",
@@ -104943,7 +105151,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 5
+   "dias_sem_reconhecimento": 6
   },
   "4316006": {
    "ibge": "4316006",
@@ -105200,7 +105408,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 35
+   "dias_sem_reconhecimento": 36
   },
   "1506187": {
    "ibge": "1506187",
@@ -106623,7 +106831,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 4
+   "dias_sem_reconhecimento": 5
   },
   "4123006": {
    "ibge": "4123006",
@@ -107479,7 +107687,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 18
+   "dias_sem_reconhecimento": 19
   },
   "3546108": {
    "ibge": "3546108",
@@ -107834,7 +108042,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 38
+   "dias_sem_reconhecimento": 39
   },
   "3157377": {
    "ibge": "3157377",
@@ -108833,7 +109041,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 40
+   "dias_sem_reconhecimento": 41
   },
   "3546900": {
    "ibge": "3546900",
@@ -110095,7 +110303,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 115
+   "dias_sem_reconhecimento": 116
   },
   "3159704": {
    "ibge": "3159704",
@@ -110631,20 +110839,33 @@
    "ibge": "4215687",
    "nome": "Santa Terezinha do Progresso",
    "uf": "SC",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "13/10/2026",
+   "primeiro_reconhecimento": "13/10/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "chuva"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "13/10/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "1720002": {
@@ -110841,7 +111062,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 68
+   "dias_sem_reconhecimento": 69
   },
   "3547205": {
    "ibge": "3547205",
@@ -111911,7 +112132,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 25
+   "dias_sem_reconhecimento": 26
   },
   "3547908": {
    "ibge": "3547908",
@@ -111978,19 +112199,20 @@
    "nome": "Santo Antônio da Platina",
    "uf": "PR",
    "decreto": true,
-   "primeiro_decreto": "16/11/2026",
-   "primeiro_reconhecimento": null,
+   "primeiro_decreto": "05/11/2026",
+   "primeiro_reconhecimento": "05/11/2026",
    "tipos": [
-    "SE"
+    "SE",
+    "reconhecimento_federal"
    ],
-   "reconhecido": false,
+   "reconhecido": true,
    "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
-    "sem_tipo_informado"
+    "chuva"
    ],
-   "dias_ate_reconhecimento": null,
+   "dias_ate_reconhecimento": 0,
    "fontes": [
     {
      "canal": "repositorio_estadual",
@@ -111999,12 +112221,20 @@
      "data": "16/11/2026",
      "decreto": "Decreto municipal nº 602",
      "hash": "b56e4e95b49a50a707af9b6be299bdafe8476388ebb22b6f3ae1bfe41f2f4642"
+    },
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "05/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
     }
    ],
-   "n_eventos": 1,
-   "declaracao": null,
-   "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 14
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
+   "dias_sem_reconhecimento": null
   },
   "4317707": {
    "ibge": "4317707",
@@ -113566,20 +113796,33 @@
    "ibge": "2806701",
    "nome": "São Cristóvão",
    "uf": "SE",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "17/11/2026",
+   "primeiro_reconhecimento": "17/11/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "17/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "4216057": {
@@ -114264,7 +114507,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 118
+   "dias_sem_reconhecimento": 119
   },
   "2513984": {
    "ibge": "2513984",
@@ -115255,7 +115498,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 25
+   "dias_sem_reconhecimento": 26
   },
   "4318408": {
    "ibge": "4318408",
@@ -115329,7 +115572,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 17
+   "dias_sem_reconhecimento": 18
   },
   "4124806": {
    "ibge": "4124806",
@@ -116452,7 +116695,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 12
+   "dias_sem_reconhecimento": 13
   },
   "4216404": {
    "ibge": "4216404",
@@ -116525,7 +116768,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 24
+   "dias_sem_reconhecimento": 25
   },
   "2111102": {
    "ibge": "2111102",
@@ -118197,7 +118440,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 14
+   "dias_sem_reconhecimento": 15
   },
   "5107107": {
    "ibge": "5107107",
@@ -118879,7 +119122,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 27
+   "dias_sem_reconhecimento": 28
   },
   "4319109": {
    "ibge": "4319109",
@@ -119023,7 +119266,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 33
+   "dias_sem_reconhecimento": 34
   },
   "2412500": {
    "ibge": "2412500",
@@ -119189,7 +119432,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 74
+   "dias_sem_reconhecimento": 75
   },
   "2807006": {
    "ibge": "2807006",
@@ -119390,7 +119633,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 48
+   "dias_sem_reconhecimento": 49
   },
   "4125704": {
    "ibge": "4125704",
@@ -119749,7 +119992,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "2412708": {
    "ibge": "2412708",
@@ -121207,7 +121450,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 24
+   "dias_sem_reconhecimento": 25
   },
   "1720499": {
    "ibge": "1720499",
@@ -121581,7 +121824,7 @@
    "n_eventos": 2,
    "declaracao": "estado_de_calamidade_publica",
    "nivel_intensidade": "III",
-   "dias_sem_reconhecimento": 21
+   "dias_sem_reconhecimento": 22
   },
   "3165404": {
    "ibge": "3165404",
@@ -125236,7 +125479,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "4320800": {
    "ibge": "4320800",
@@ -126033,7 +126276,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "2614600": {
    "ibge": "2614600",
@@ -126526,7 +126769,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "3553203": {
    "ibge": "3553203",
@@ -126599,7 +126842,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 63
+   "dias_sem_reconhecimento": 64
   },
   "4126678": {
    "ibge": "4126678",
@@ -127150,7 +127393,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 24
+   "dias_sem_reconhecimento": 25
   },
   "2931202": {
    "ibge": "2931202",
@@ -128054,7 +128297,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 27
+   "dias_sem_reconhecimento": 28
   },
   "3168507": {
    "ibge": "3168507",
@@ -128266,20 +128509,33 @@
    "ibge": "2516755",
    "nome": "Tenório",
    "uf": "PB",
-   "decreto": false,
-   "primeiro_decreto": null,
-   "primeiro_reconhecimento": null,
-   "tipos": [],
-   "reconhecido": false,
+   "decreto": true,
+   "primeiro_decreto": "03/11/2026",
+   "primeiro_reconhecimento": "03/11/2026",
+   "tipos": [
+    "reconhecimento_federal"
+   ],
+   "reconhecido": true,
    "decretado": false,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
-   "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
-   "nivel_intensidade": null,
+   "evento_declarado": [
+    "seca"
+   ],
+   "dias_ate_reconhecimento": 0,
+   "fontes": [
+    {
+     "canal": "S2iD",
+     "fonte": "S2iD/MIDR — Relatório Gerencial: Reconhecimentos Vigentes, consultado em 01/12/2026",
+     "url": "https://s2id.mi.gov.br/paginas/relatorios/",
+     "data": "03/11/2026",
+     "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
+     "hash": "18461f8c38fb43c4ae40f72a4061a44c2cb48a5f9b09b4d7a8fc5a0fbdf68329"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
   "2931400": {
@@ -128747,7 +129003,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "4127403": {
    "ibge": "4127403",
@@ -129106,7 +129362,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 17
+   "dias_sem_reconhecimento": 18
   },
   "2615300": {
    "ibge": "2615300",
@@ -129770,7 +130026,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 18
+   "dias_sem_reconhecimento": 19
   },
   "3554656": {
    "ibge": "3554656",
@@ -134593,7 +134849,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 95
+   "dias_sem_reconhecimento": 96
   },
   "2933158": {
    "ibge": "2933158",
@@ -136206,7 +136462,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 115
+   "dias_sem_reconhecimento": 116
   },
   "3556800": {
    "ibge": "3556800",
@@ -136239,7 +136495,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 13
+   "dias_sem_reconhecimento": 14
   },
   "3171600": {
    "ibge": "3171600",

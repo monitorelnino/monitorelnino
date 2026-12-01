@@ -9,9 +9,69 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-11-30 · #2260 · Redução: história do coletar_edicoes_doe.py ao HISTORICO
+## 2026-12-01 · #2260 · Redução: história do coletar_edicoes_doe.py ao HISTORICO
 
-Comentários datados do leitor de edições dos diários estaduais (medições, runs, handovers) viram uma linha de regra cada; o relato foi para `docs/HISTORICO_DE_REGIMES.md`. Sem mudança de comportamento (AST idêntica fora uma docstring; autoteste de 80 casos verde). Código −49 líquidas; medida 109.449 linhas.
+Comentários datados do leitor de edições dos diários estaduais (medições, runs, handovers) viram uma linha de regra cada; o relato foi para `docs/HISTORICO_DE_REGIMES.md`. Sem mudança de comportamento (AST idêntica fora uma docstring; autoteste de 80 casos verde). Código −49 líquidas; medida 108.675 linhas.
+
+## 2026-12-01 · #2274 · Leitor do diário dos municípios do Piauí
+O Diário Oficial dos Municípios do Piauí, onde 222 prefeituras publicam atos, passa a ser lido toda noite pela busca pública do portal. Cada decreto e plano achado é lido no PDF do próprio documento, porque o título muitas vezes traz só o número. Decreto de emergência entra nos atos de resposta; plano de contingência vira pista para o juiz.
+
+## 2026-12-01 · #2288 · Decreto de emergência lido também em texto de OCR
+Diário escaneado tem o texto reconhecido por máquina, com palavras partidas ("EMERG ÊNCIA"), "Nº" lido como "N .0" e a cidade com a data no cabeçalho do decreto. O classificador único dos leitores de diário deixava passar esses decretos: o de Fronteiras (PI), de 13/07/2026, foi lido e não reconhecido. Os termos e o cabeçalho passam a aceitar essas formas; o resto da regra não muda.
+## 2026-12-01 · #2287 · Buscador 2: gate da tranche sem título vira teste permanente
+
+Teste de regressão no autoteste de `seguir_pistas.py`: pista com título e retentativa vencida não faz busca no veículo na tranche `--sem-titulo` (controle: sem o filtro, faz uma). Sem mudança de produção. Pré-requisito para a 2.ª tranche de reprocessamento do Buscador 2.
+
+## 2026-12-01 · #2286 · Portão de tamanho reconhece dado novo em mapa por chave
+O portão que barra arquivo de dado que cresce demais numa execução aceitava crescimento só quando havia mais registros em lista. O arquivo do SIH por município é um mapa por chave, sem lista, e a releitura com os grupos novos (asma e DPOC, desnutrição) foi barrada como duplicação. Agora cada valor final, pelo caminho de chaves, conta como registro; lista repetida continua barrada.
+
+## 2026-12-01 · #2284 · O portão de idempotência devolve a árvore limpa
+
+`verificar_idempotencia_dos_derivados.py` apaga cada derivado e regenera para saber se a cadeia o refaz; ao apagar `data/meta.json`, selos e dados abertos ficavam na árvore sem a data do corte, prontos para entrar num commit local. Uma regeneração final devolve a árvore como estava.
+
+## 2026-12-01 · #2283 · Topo da Saúde e cartões do Financiamento na cadeia de derivados (F110)
+
+O elo de desfechos gravava semana nova da SRAG e só o publicador regerava o topo da Saúde: a `main` ficava vermelha até a publicação seguinte. `gerar_topo_das_paginas.py --saude` (pelo corte, #2279) e `gerar_financiamento_semana.py` entram em `verificar_derivados.sh` e em `REGENERAVEIS`; o topo da Defesa civil segue no publicador. F110 no catálogo; caso 34 no ensaio da noite.
+
+## 2026-12-01 · #2285 · Rodada J18 paralela: juiz 1.8 rejulgado (só dados paralelos)
+Rejulgamento local pelo codebook 1.8, gravado só em data/paralelo_juiz18.json e data/paralelo_fila18.json. Índice, produção, páginas e fila não mudam. Promoções: 614 julgadas nesta execução, 1.512 de lotes anteriores; fila: 260 julgadas. Lista MARÉ Legal: 49 entradas sairiam no subconjunto julgado. Código: 0 linhas.
+
+## 2026-12-01 · #2281 · Saúde: cartão de dias de calor severo ou extremo
+O cartão de internações por T67 (1 a 3 por mês no país) sai da segunda camada de desfechos. Entra "Dias de calor severo ou extremo no ciclo", lido da série diária do Painel Nacional de Excesso de Calor: dias, desde 29/06, com ao menos um município do território em classe severa ou extrema, entre os dias lidos. Território sem leitura declara a lacuna. +26/−9 linhas.
+
+## 2026-12-01 · #2279 · Topo da Saúde pelo corte (F110)
+
+`gerar_topo_das_paginas.py --saude` grava só `topo_saude.json`, com `gerado_em` pela data do corte; o topo da Defesa civil e o do monitor de riscos seguem no relógio real (`alertas_pararam` mede 24 h reais). Com o topo da Saúde reproduzível, o elo de desfechos pode regerá-lo na cadeia e a `main` não fica vermelha até a publicação seguinte. Sem mudança de dado.
+
+## 2026-12-01 · #2269 · 18 reconhecimentos federais novos do S2iD
+Relatório de reconhecimentos vigentes do S2iD lido de novo em 01/12: entram 18 situações de emergência com ocorrência no ciclo que o monitor ainda não tinha, 13 delas por seca ou estiagem (seis na Paraíba, quatro em Sergipe).
+## 2026-12-01 · #2272 · Checagem pré-noite: ensaio real em curso não é vermelho
+
+A checagem das 23h julgava o run mais recente do ensaio real, mesmo em curso: em 30/11 o segundo disparo esperava na fila e a pré-noite deu vermelho com os dois ensaios verdes. Agora julga o último concluído; outro em curso, sem concluído do dia, é aviso. Ensaio do dia vermelho segue reprovando.
+
+## 2026-12-01 · #2265 · Boletins estaduais de arboviroses aposentados
+Os coletores dos boletins de MS, DF, PE e PB não alimentavam nenhuma página, repetiam o que o SINAN nacional já traz por estado e município e estavam quebrados com o status ok. Saem os quatro coletores, as linhas do elo de saúde e as verificações deles.
+## 2026-12-01 · #2271 · DIOENET lê o PDF da edição
+O link de edição do DIOENET abre um visualizador, e o leitor lia essa página em vez do diário: só a ementa da lista era lida. Agora o leitor segue o visualizador até o PDF da edição, que passa a ser o documento lido e preservado.
+
+## 2026-12-01 · #2270 · Leitores de diário municipal toda noite
+Os seis leitores de plataforma de diário municipal criados na última semana rodavam só uma vez, à mão. Passam a rodar toda noite no elo de diários, com janela de oito dias e leitura de PDF escaneado. A janela de dias passa a vir de uma função só.
+
+## 2026-12-01 · #2268 · Buscador 2: tranche só para pistas que o juiz ainda não julgou
+A tranche de reprocessamento lia 1.629 pistas já julgadas pelo juiz (quase todas sem documento primário), decisões que ficam fora desta rodada. O filtro da tranche passa a excluí-las; a fila cai de 1.827 para 140 pistas sem título.
+## 2026-12-01 · #2267 · Catálogo: F109 (pré-noite com ensaio em curso)
+
+Registra no catálogo de falhas da noite o caso de 30/11: a checagem pré-noite das 22:43 reprovou por ler um ensaio real ainda na fila. A correção entrou em #2272; o caso de teste é o do autoteste da checagem.
+
+## 2026-11-30 · #2264 · Válvula: o PR de dado não leva o manifesto
+
+A válvula de dia deixa de comitar `docs/MANIFEST_SHA256.txt`, que é selo do publicador e mudava a cada publicação, fazendo o PR de dado conflitar no GitHub. O publicador sela depois do merge. Falha F108 no catálogo, com o caso 32 do ensaio da noite estendido.
+
+## 2026-11-30 · #2259 · Juiz e fechamento da saúde
+Pista recusada por muro de robô voltava ao juiz de saúde toda semana como se fosse queda de rede; agora fica com o veredito. O fechamento da saúde lia só o log do mês corrente e, na virada do mês, contaria as 27 UFs como não verificadas; passa a ler também o mês anterior.
+
+## 2026-11-30 · #2258 · Leitor do diário das prefeituras no DIOENET
+Novo `coletar_diarios_dioenet.py` lê o diário oficial das 14 prefeituras, em sete estados, que publicam no DIOENET, pelo link do site de cada uma. A cidade é conferida na página; a busca do próprio portal acha as edições com emergência, calamidade ou contingência, e o PDF de cada uma passa pela regra única de decreto.
 
 ## 2026-11-30 · #2255 · Série diária do excesso de calor desde 29/06
 O coletor de saúde guardava só o dia do Painel Nacional de Excesso de Calor e apagava o anterior. Agora grava a série diária desde o início do ciclo, lida do painel por data: totais por estado e do país, municípios fora de Normal e dias por município e classe. Só entra dia fechado e com a data pedida; até 40 dias por noite.

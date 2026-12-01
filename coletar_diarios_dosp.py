@@ -29,7 +29,7 @@ USO
 import base64, json, re, sys, urllib.parse
 from datetime import date
 
-from coletores_base import (carimbar_atos, buscar, preservar_evidencia, log_busca, registrar_lacuna,
+from coletores_base import (TERMO_EMERGENCIA, TERMO_CALAMIDADE, TERMO_PLANO, desde_de, carimbar_atos, buscar, preservar_evidencia, log_busca, registrar_lacuna,
                             marcar_fonte_consultada, referencia_ibge, ler, gravar, rodar_autoteste,
                             hoje_editorial, iso_para_br, RAIZ)
 from coletar_diarios_consorciados import nova_sessao, sessao_get, sessao_post
@@ -76,8 +76,7 @@ def trechos_do_texto(texto: str) -> list:
     t = " ".join((texto or "").split())
     # 30/11/2026 (FAMEM, São João do Soter): o termo vem também sem acento ("SITUAÇÃO DE EMERGENCIA"), e o
     # trecho em volta do decreto não era cortado. A busca casa com e sem acento.
-    alvo = re.compile(r"situa[çc][ãa]o\s+de\s+emerg[êe]ncia|estado\s+de\s+calamidade\s+p[úu]blica|"
-                      r"plano\s+(?:municipal\s+)?de\s+conting[êe]ncia", re.I)
+    alvo = re.compile(rf"{TERMO_EMERGENCIA}|{TERMO_CALAMIDADE}|{TERMO_PLANO}", re.I)
     vistos, saida = set(), []
     for m in alvo.finditer(t):
         a, b = max(0, m.start() - JANELA), min(len(t), m.end() + JANELA)
@@ -268,6 +267,6 @@ def autoteste() -> int:
 if __name__ == "__main__":
     if "--autoteste" in sys.argv:
         sys.exit(autoteste())
-    desde = sys.argv[sys.argv.index("--desde") + 1] if "--desde" in sys.argv else INICIO_CICLO
+    desde = desde_de(sys.argv, INICIO_CICLO)   # --desde AAAA-MM-DD ou --ultimos-dias N (elo da noite)
     limite = int(sys.argv[sys.argv.index("--limite") + 1]) if "--limite" in sys.argv else None
     coletar(desde, limite)

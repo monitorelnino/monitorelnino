@@ -129,10 +129,17 @@ def e_b2_sem_busca(p: dict, titulos_arquivados=None) -> bool:
             and bool(p.get("veiculo_dominio")) and bool(titulo_de(p, titulos_arquivados)))
 
 
+def decidida_pelo_juiz(p: dict) -> bool:
+    """Pista que o juiz já julgou (recusada ou promovida). Pura."""
+    return str(p.get("status") or "").startswith(("pista — recusada pelo juiz", "promovida"))
+
+
 def sem_titulo(pistas, titulos_arquivados=None) -> list:
     """Tranche do reprocessamento sem busca no veículo (decisão da A1, 30/11): só as pistas sem título,
-    porque a busca no veículo precisa do título. Função pura."""
-    return [p for p in pistas if not titulo_de(p, titulos_arquivados)]
+    porque a busca no veículo precisa do título; e só as que o juiz ainda não julgou (decisão da editoria,
+    01/12: as decisões sem documento ficam fora desta rodada; sem isso a tranche relia 1.629 já julgadas).
+    Função pura."""
+    return [p for p in pistas if not titulo_de(p, titulos_arquivados) and not decidida_pelo_juiz(p)]
 
 
 def da_tranche(fila: dict, ligada: bool, titulos_arquivados=None) -> dict:
@@ -552,8 +559,35 @@ def autoteste():
         com = {"id": "c", "titulo": "Plano de Taió"}
         sem = {"id": "s", "titulo": ""}
         arq = {"c2": "Plano"}
+        julgada = {"id": "j", "titulo": "", "status": "pista — recusada pelo juiz: sem_documento_primario"}
+        promovida = {"id": "p", "titulo": "", "status": "promovida — o juiz leu o documento"}
         return ([p["id"] for p in sem_titulo([com, sem, {"id": "c2"}], arq)] == ["s"]
-                and [p["id"] for p in sem_titulo([com, sem])] == ["s"])
+                and [p["id"] for p in sem_titulo([com, sem])] == ["s"]
+                and [p["id"] for p in sem_titulo([com, sem, julgada, promovida])] == ["s"])
+
+    def t_tranche_com_retentativa_vencida_nao_busca_com_titulo():
+        # gate do Buscador 2 (01/12): pista COM título e retentativa vencida, na tranche, faz 0 buscas no
+        # veículo; sem o filtro da tranche (controle), faz 1 — o teste precisa morder
+        com = {"id": "c", "titulo": "Plano de Taió", "status": "pista — B2 sem resolver",
+               "veiculo_dominio": "jornal.example.com", "url": "https://news.google.com/rss/articles/CBMiX",
+               "retentar_busca_veiculo_em": "2026-11-30", "tentativas_busca_veiculo": ["2026-11-27"],
+               "registrado_em": "2026-11-25", "busca_veiculo_em": "2026-11-27"}
+        chamadas = []
+
+        def web(q):
+            chamadas.append(q)
+            return {"results": []}
+
+        def rede(u):
+            raise RuntimeError("sem rede no autoteste")
+
+        def buscas_de(pistas):
+            chamadas.clear()
+            seguir({"pistas": [dict(p) for p in pistas]}, "02/12/2026", abrir=rede, abrir_final=lambda u: None,
+                   buscar_web_=web, limite=50, reprocessar=True, titulos_arquivados={})
+            return len(chamadas)
+
+        return buscas_de(da_tranche({"pistas": [com]}, True, {})["pistas"]) == 0 and buscas_de([com]) == 1
 
     def t_reabre_buscas_cegas_uma_vez():
         g = {"id": "c", "status": PREFIXO_FECHADA + "redirecionamento não resolvido (B2)",
@@ -766,6 +800,8 @@ def autoteste():
             "B2: o teto vale para a rodada inteira, somado entre blocos": t_b2_teto_vale_entre_blocos,
             "B2: o reprocessamento reabre só o que tem título e veículo, uma vez": t_b2_reprocesso_so_reabre_o_que_tem_titulo_e_veiculo_e_nao_repete,
             "B2: tranche sem título nunca vai à busca no veículo (A1, 30/11)": t_tranche_sem_titulo_nao_busca_no_veiculo,
+            "B2: tranche com retentativa vencida e título não busca no veículo (gate 01/12)":
+                t_tranche_com_retentativa_vencida_nao_busca_com_titulo,
             "B2: o filtro da tranche vale em cada releitura do bloco (30/11)": t_tranche_se_aplica_a_cada_releitura_do_bloco,
             "B2: busca de 24/11 (bug do dict) reabre uma vez; o que já foi buscado de novo não reabre":
                 t_reabre_buscas_cegas_uma_vez,

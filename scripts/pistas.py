@@ -76,6 +76,8 @@ ORIGEM_CANONICA = {
     "coletar_diarios_agape": "diario",
     "coletar_diarios_io": "diario",
     "coletar_diarios_amunes": "diario",
+    "coletar_diarios_dioenet": "diario",
+    "coletar_diarios_piaui": "diario",
     # 09/10/2026: as origens que a fila ATIVA realmente tem, medidas pista por pista. Faltavam
     # quatro, e as quatro entravam cruas — `seguimento` sozinho (59), `rebaixamento C10` (12),
     # `agencia_oficial` (1) e a ausência total (10.018). O esquema declara nove origens válidas e

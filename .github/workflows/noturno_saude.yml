@@ -33,10 +33,6 @@ jobs:
         coletar_desfechos_saude.py
         coletar_desfechos_saude.py --doenca chikungunya
         coletar_dda.py
-        coletar_boletim_ms_dengue.py
-        coletar_boletim_df_arboviroses.py
-        coletar_boletim_pe_arboviroses.py
-        coletar_boletim_pb_arboviroses.py
         # Contagem de dengue e chikungunya pela fonte primária (SINAN) e óbitos registrados em
         # cartório, por UF e mês: vinham da rotina semanal de sinais, que não commitava (F38).
         coletar_arboviroses_sinan.py

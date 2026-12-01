@@ -39,6 +39,7 @@ from __future__ import annotations
 import json
 import os
 import pathlib
+import re
 import shutil
 import subprocess
 import sys
@@ -1309,29 +1310,34 @@ def ensaio_publicador_segue_o_rebase(diz) -> bool:
 
 
 def ensaio_valvula_nao_comita_o_log(diz) -> bool:
-    """32. A válvula não comita o log da corrente (F102).
+    """32. A válvula não comita o log da corrente (F102) nem o selo do publicador (F108).
 
     25/11/2026, #2078: a publicação anexa `data/saude_pipeline.json` a cada run de dia; o PR de dado
-    da válvula levava as próprias linhas e conflitava no GitHub três vezes. Roda o trecho do commit
-    do próprio `_coletor.yml` num repositório temporário: o log volta à base, o dado da válvula fica.
+    da válvula levava as próprias linhas e conflitava no GitHub três vezes. 30/11, #2244: o mesmo com
+    `docs/MANIFEST_SHA256.txt`. Roda o trecho do commit do próprio `_coletor.yml` num repositório
+    temporário: log e manifesto voltam à base, o dado da válvula fica.
     """
-    fonte = (RAIZ / ".github/workflows/_coletor.yml").read_text(encoding="utf-8")
-    trecho = next((l for l in fonte.splitlines() if "coleta-dia/*)" in l and "saude_pipeline" in l), "")
+    linhas = (RAIZ / ".github/workflows/_coletor.yml").read_text(encoding="utf-8").splitlines()
+    i = next((n for n, l in enumerate(linhas) if l.strip().startswith('SELO=""')), None)
+    trecho = "\n".join(linhas[i:i + 2]) if i is not None else ""
     resultado = {}
     with tempfile.TemporaryDirectory() as t:
         tmp = pathlib.Path(t)
         g = _repo(tmp)
-        (tmp / "data").mkdir()
-        log, dado = tmp / "data" / "saude_pipeline.json", tmp / "data" / "x.json"
-        log.write_text("base\n", newline="\n"); dado.write_text("base\n", newline="\n"); g("add", "data"); g("commit", "-qm", "base")
+        (tmp / "data").mkdir(); (tmp / "docs").mkdir()
+        arqs = [tmp / "data" / "saude_pipeline.json", tmp / "docs" / "MANIFEST_SHA256.txt", tmp / "data" / "x.json"]
+        for a in arqs:
+            a.write_text("base\n", newline="\n")
+        g("add", "."); g("commit", "-qm", "base")
         for ramo in ("coleta-dia/x", "main"):
-            log.write_text("base\nlinha\n", newline="\n"); dado.write_text("novo\n", newline="\n")
+            for a in arqs:
+                a.write_text("novo\n", newline="\n")
             subprocess.run(["bash", "-c", trecho], cwd=tmp, env={**os.environ, "RAMO": ramo}, check=False)
-            resultado[ramo] = (log.read_text(), dado.read_text())
-    if not trecho or resultado != {"coleta-dia/x": ("base\n", "novo\n"), "main": ("base\nlinha\n", "novo\n")}:
-        diz(f"  ✗ a válvula comita o log da corrente (F102): {resultado}")
+            resultado[ramo] = tuple(a.read_text() for a in arqs)
+    if not trecho or resultado != {"coleta-dia/x": ("base\n", "base\n", "novo\n"), "main": ("novo\n",) * 3}:
+        diz(f"  ✗ a válvula comita o log da corrente ou o manifesto (F102/F108): {resultado}")
         return False
-    diz("  ✓ a válvula devolve o log da corrente à base e comita só o seu dado")
+    diz("  ✓ a válvula devolve o log da corrente e o manifesto à base e comita só o seu dado")
     return True
 
 
@@ -1369,6 +1375,26 @@ def ensaio_main_se_sela(diz) -> bool:
             f"tolerância por commit={visto} (esperado [False, True, False, False]); PR sem rascunho pulado (D2)")
         return False
     diz("  ✓ merge sem selo passa com aviso; o publicador sela; a `main` selada volta a ser estrita")
+    return True
+
+
+def ensaio_derivado_do_publicador_na_cadeia(diz) -> bool:
+    """34. Todo `gerar_*` que o publicador roda antes da cadeia está na cadeia (F110, 01/12/2026).
+
+    O elo de desfechos gravava semana nova da SRAG e só o publicador regerava o topo da Saúde: a
+    `main` ficava vermelha até a publicação seguinte. Fora da cadeia só o boletim (congelado por
+    edição) e o mapa do código; do topo, só a parte da Defesa civil, que mede o relógio real.
+    """
+    pub = (RAIZ / ".github/workflows/publicar_dados.yml").read_text(encoding="utf-8")
+    antes = pub[:pub.find("- name: Regenerar a cadeia canônica")]
+    cadeia = (RAIZ / "scripts/verificar_derivados.sh").read_text(encoding="utf-8").split('if [ "$MODO"')[0]
+    fora = sorted({m.split("/")[-1] for m in re.findall(r"python3 ([\w/]*gerar_\w+\.py)", antes)}
+                  - {"gerar_boletim.py", "gerar_codemap.py"}
+                  - set(re.findall(r"(gerar_\w+\.py)(?: --saude)? >/dev/null", cadeia)))
+    if fora:
+        diz(f"  ✗ derivado que o publicador regera e a cadeia não (F110): {fora}")
+        return False
+    diz("  ✓ todo derivado que o publicador regera antes da cadeia está na cadeia")
     return True
 
 
@@ -1415,6 +1441,7 @@ ENSAIOS = (
     ("31. o publicador segue o rebase e sela de novo sobre a main que andou", ensaio_publicador_segue_o_rebase),
     ("32. a válvula não comita o log da corrente", ensaio_valvula_nao_comita_o_log),
     ("33. a `main` se sela sozinha; selada, volta a ser estrita", ensaio_main_se_sela),
+    ("34. todo derivado que o publicador regera está na cadeia", ensaio_derivado_do_publicador_na_cadeia),
 )
 
 

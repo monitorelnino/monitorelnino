@@ -55,7 +55,6 @@ que cada modo registra a sua própria decisão no log.
 """
 import json
 import re
-import datetime
 import sys
 import time
 import urllib.parse
@@ -66,7 +65,7 @@ import motores_busca
 from coletores_base import (buscar, fonte_do_coletor, grava_no_banco, gravar, hoje_editorial, ler, log_busca, preservar_evidencia,
                             registrar_lacuna, rodar_autoteste, ua_de)
 from monitorar_busca_web import BACKOFF, espera_do_ritmo, sinal_de_limite_de_taxa
-from scripts.fechar_saude import DECISOES_SAUDAVEIS, canal_do_texto, linhas_do_log, mes_do_log
+from scripts.fechar_saude import DECISOES_SAUDAVEIS, canal_do_texto, linhas_do_funil
 
 UFS = ("AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO").split()
 UF_NOME = {
@@ -347,13 +346,6 @@ def ordem_por_antiguidade(ufs: list, linhas: list, canal: str) -> list:
                 and (e.get("decisao") or e.get("decisão")) in DECISOES_SAUDAVEIS):
             ultima[e.get("uf")] = i
     return sorted(ufs, key=lambda uf: ultima.get(uf, -1))
-
-
-def log_do_funil(hoje) -> list:
-    """As linhas do funil no log do mês passado e deste: na virada do mês o log novo nasce vazio."""
-    marcas = ("funil_saude/", "canal 2 em")
-    return (linhas_do_log(mes_do_log(hoje.replace(day=1) - datetime.timedelta(days=1)), marcas)
-            + linhas_do_log(mes_do_log(hoje), marcas))
 
 
 def consultar(uf: str, backoff: list, buscar_fn=None, dormir=time.sleep) -> tuple:
@@ -736,7 +728,7 @@ def main() -> int:
     canal = next((c for m, c in (("--canais", "canais"), ("--doe", "doe"), ("--fontes", "fontes"),
                                  ("--bateria", "aberta")) if m in args), None)
     if canal and not alvo:
-        ufs = ordem_por_antiguidade(ufs, log_do_funil(hoje_editorial()), canal)
+        ufs = ordem_por_antiguidade(ufs, linhas_do_funil(hoje_editorial()), canal)
 
     if "--canais" in args:
         for uf in ufs:

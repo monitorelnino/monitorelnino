@@ -1,6 +1,6 @@
 {
  "_governanca": "Gerado por gerar_financiamento_semana.py. Cada cartão traz o recorte que a fonte permite: mês fechado onde a fonte publica por mês, sete dias onde o ato tem data. Lacuna é declarada, nunca zero.",
- "corte": "30/11/2026",
+ "corte": "01/12/2026",
  "janela_dias": 7,
  "cartoes": [
   {
@@ -25,14 +25,14 @@
   },
   {
    "id": "resposta_liberado_semana",
-   "valor": 3933692.08,
+   "valor": 0,
    "unidade": "reais",
    "periodo": "últimos 7 dias",
    "fonte": "Portarias da SEDEC no Diário Oficial da União",
    "url_fonte": null,
-   "detalhe": "1 município(s) em 3 portaria(s)",
+   "detalhe": "nenhuma portaria de resposta publicada nos últimos 7 dias",
    "sem_coleta": false,
-   "municipios_semana": 1,
+   "municipios_semana": 0,
    "valor_ciclo": 507619815.58,
    "municipios_ciclo": 425,
    "por_acao_ciclo": {
@@ -5809,7 +5809,7 @@
   "sem_sede": 0
  },
  "autorizado_sem_repasse": {
-  "corte": "30/11/2026",
+  "corte": "01/12/2026",
   "ultimo_mes_lido": "202610",
   "n": 148,
   "autorizado_total": 211233629.12,
@@ -7184,6 +7184,12 @@
     "mes": "202611",
     "defesa_civil": 91481177.82,
     "saude": null,
+    "parcial": false
+   },
+   {
+    "mes": "202612",
+    "defesa_civil": 0.0,
+    "saude": null,
     "parcial": true
    }
   ],
@@ -7193,9 +7199,9 @@
   "total_saude": 9552011.72
  },
  "funil_defesa_civil": {
-  "referencia": "30/11/2026",
-  "n_decretaram": 1551,
-  "n_reconhecidos": 1429,
+  "referencia": "01/12/2026",
+  "n_decretaram": 1568,
+  "n_reconhecidos": 1446,
   "n_com_recurso": 425,
   "n_com_recurso_e_decretaram": 358
  }
