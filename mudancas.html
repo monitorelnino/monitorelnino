@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>01/12/2026 · Redução: história do coletar_edicoes_doe.py ao HISTORICO</dt>
+      <dd>Comentários datados do leitor de edições dos diários estaduais (medições, runs, handovers) viram uma linha de regra cada; o relato foi para `docs/HISTORICO_DE_REGIMES.md`. Sem mudança de comportamento (AST idêntica fora uma docstring; autoteste de 80 casos verde). Código −49 líquidas; medida 108.675 linhas.</dd>
       <dt>01/12/2026 · Leitor do diário dos municípios do Piauí</dt>
       <dd>O Diário Oficial dos Municípios do Piauí, onde 222 prefeituras publicam atos, passa a ser lido toda noite pela busca pública do portal. Cada decreto e plano achado é lido no PDF do próprio documento, porque o título muitas vezes traz só o número. Decreto de emergência entra nos atos de resposta; plano de contingência vira pista para o juiz.</dd>
       <dt>01/12/2026 · Decreto de emergência lido também em texto de OCR</dt>
@@ -162,8 +164,6 @@
       <dd>O seguidor grava `fechada_em` quando fecha uma pista, e o resolvedor de união não tinha regra para esse campo. Quando a válvula do Buscador 2 e a noite fechavam a mesma pista em dias diferentes, o lote inteiro era recusado (1.100 pistas no lote de 26/11). Agora vence o primeiro fechamento, como em `rejeitada_em`. Autoteste F101.</dd>
       <dt>26/11/2026 · Emergência ou calamidade, e o nível que a regra permite afirmar</dt>
       <dd>Cada município sob decreto passa a ter o tipo de declaração e o nível de intensidade da Portaria MDR nº 260/2022, art. 5º: calamidade pública é nível III; emergência reconhecida pela União é nível II, porque o nível I não pede reconhecimento; emergência sem reconhecimento fica sem nível. O coletor federal passa a buscar também os reconhecimentos de calamidade, que não entravam.</dd>
-      <dt>26/11/2026 · Data do plano: a lista de referências não data o plano</dt>
-      <dd>Francisco Morato/SP saía datado de 2013 pelo ano de uma obra citada (Morretes). A data do plano agora se lê no corpo, até a seção de referências; o registro de revisões passa a datar (2022). Fecho com local e data, assinatura digital e a obra do próprio município seguem valendo no texto todo. Medido em 470 planos preservados: cinco datas mudam, nenhuma de faixa de idade.</dd>
     </dl>
   </section>
 </main>
