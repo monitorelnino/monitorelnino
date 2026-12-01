@@ -61,10 +61,6 @@ Atualizado em 01/12/2026.
 | `classificar_planos_municipais.py` | — | `escada_municipal_revisar.json` | — | — | não |
 | `classificar_saude_no_plano.py` | — | `saude_no_plano_auto.json`, `saude_no_plano_revisar.json` | — | — | não |
 | `coletar_arboviroses_sinan.py` | — | `saude_desfechos/arboviroses_sinan_agregados.json` | — | — | não |
-| `coletar_boletim_df_arboviroses.py` | — | `saude_desfechos/ses_df_arboviroses.json` | — | — | não |
-| `coletar_boletim_ms_dengue.py` | — | `saude_desfechos/ses_ms_dengue.json` | — | — | não |
-| `coletar_boletim_pb_arboviroses.py` | — | `saude_desfechos/ses_pb_arboviroses.json` | — | — | não |
-| `coletar_boletim_pe_arboviroses.py` | — | `saude_desfechos/ses_pe_arboviroses.json` | — | — | não |
 | `coletar_cadastro_prioritarios.py` | — | `cadastro_prioritarios_federal.json` | — | — | não |
 | `coletar_cobertura_qd.py` | — | `cobertura_qd.json` | — | — | não |
 | `coletar_datasus_dbc.py` | — | — | — | 2 | não |
@@ -111,7 +107,7 @@ Atualizado em 01/12/2026.
 | `coletar_srag_sivep.py` | — | `saude_desfechos/srag_municipios.json`, `saude_desfechos/srag_serie.json`, `saude_desfechos/srag_sivep_agregados.json` | — | — | não |
 | `coletar_transferegov.py` | — | `financiamento/consultas.json`, `financiamento/por_uf.json`, `financiamento/programas_faf_2026.json`, `financiamento/serie_nacional.json`, `transferegov_el_nino_revisar.json` | — | — | não |
 | `coletar_transferencias_municipais.py` | — | `estados.json`, `indice.json`, `monitor_saude.json`, `municipios.json`, `saude_uf.json`, `transferencias_uniao.json` | — | 1 | não |
-| `coletores_base.py` | — | `atos_resposta.json`, `calendario/fontes_suspensas.json`, `estados.json`, `evidencias.json`, `fontes_consultadas.json`, `indice.json` (+8) | — | **184** | não |
+| `coletores_base.py` | — | `atos_resposta.json`, `calendario/fontes_suspensas.json`, `estados.json`, `evidencias.json`, `fontes_consultadas.json`, `indice.json` (+8) | — | **180** | não |
 | `conferir_emergencias_estaduais.py` | — | `emergencias_estaduais.json` | — | 1 | não |
 | `consultar_querido_diario.py` | — | `pistas_querido_diario.json` | — | 4 | não |
 | `converter_contribuicao.py` | — | — | — | — | SIM |
@@ -155,7 +151,7 @@ Atualizado em 01/12/2026.
 | `motores_busca.py` | — | — | — | 5 | não |
 | `pagina_completa.py` | — | — | — | 6 | não |
 | `preencher_fallback_estatico.py` | — | — | — | — | não |
-| `preservar_evidencias.py` | — | `estados.json`, `evidencias.json`, `municipios.json` | — | 10 | não |
+| `preservar_evidencias.py` | — | `estados.json`, `evidencias.json`, `municipios.json` | — | 6 | não |
 | `processar_contribuicoes.py` | — | — | — | 1 | não |
 | `recalcular_mare.py` | — | — | — | 7 | SIM |
 | `reconferir_instrumentos_federais.py` | — | `saude_desfechos/instrumentos.json` | — | — | não |
