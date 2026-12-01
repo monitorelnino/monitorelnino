@@ -70,7 +70,20 @@ def _listas(obj) -> dict:
         aninhadas = {k: [[c, campo, i] for c, r in v.items() if isinstance(r, dict)
                          for campo, x in r.items() if isinstance(x, list) for i in x]
                      for k, v in obj.items() if isinstance(v, dict)}
-        return {**{k: v for k, v in obj.items() if isinstance(v, list)}, **{k: v for k, v in aninhadas.items() if v}}
+        # 01/12/2026: mapa por chave sem lista (`saude_desfechos/sih_por_municipio.json`: arquivo → grupo → município →
+        # mês → contagem). Cada valor final, pelo caminho de chaves, é um registro: num objeto o mesmo caminho não se
+        # repete, então só cresce com dado novo. O SIH ganhou os grupos J40–J47 e E40–E46 nos 2.508 arquivos
+        # (1,4 → 1,8 MB, +34%) e era reprovado como duplicação. Lista conta como um valor final só: lista repetida
+        # dentro de uma chave aumenta os bytes e não os caminhos.
+        def folhas(x, caminho):
+            if isinstance(x, dict) and x:
+                for c, y in x.items():
+                    yield from folhas(y, caminho + [c])
+            else:
+                yield caminho
+        por_caminho = {f"{k}[folhas]": list(folhas(v, [])) for k, v in obj.items() if isinstance(v, dict) and v}
+        return {**{k: v for k, v in obj.items() if isinstance(v, list)}, **{k: v for k, v in aninhadas.items() if v},
+                **por_caminho}
     return {}
 
 
@@ -186,6 +199,11 @@ def _autoteste() -> int:
        novidade_real(ret(100, 1), ret(120, 2), 0.34)
        and not novidade_real(ret(100, 1), {"municipios": {m: {**r, "inmet": r["inmet"] * 2}
                                                           for m, r in ret(100, 1)["municipios"].items()}}, 0.34))
+    arq = lambda grupos, rep=1: {"arquivos": {f"RD{i}": {"meses": ["2026-01"] * rep, "contagens": {
+        g: {str(m): {"2026-01": m} for m in range(20)} for g in grupos}} for i in range(50)}}
+    ok("mapa por chave: grupo novo em cada arquivo absolve; a mesma lista repetida em cada chave, não",
+       novidade_real(arq(["a", "b"]), arq(["a", "b", "c"]), 0.34)
+       and not novidade_real(arq(["a", "b"]), arq(["a", "b"], rep=5), 0.34))
     ok("cresceu_demais respeita o veredito de legitimidade",
        cresceu_demais({"a.json": 28 * MB}, {"a.json": 56 * MB}, legitimo=lambda c, t: True) == [])
 
