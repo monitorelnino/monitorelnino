@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-12-01 · #NNNN · Topo da Saúde e cartões do Financiamento na cadeia de derivados (F110)
+## 2026-12-01 · #2283 · Topo da Saúde e cartões do Financiamento na cadeia de derivados (F110)
 
 O elo de desfechos gravava semana nova da SRAG e só o publicador regerava o topo da Saúde: a `main` ficava vermelha até a publicação seguinte. `gerar_topo_das_paginas.py --saude` (pelo corte, #2279) e `gerar_financiamento_semana.py` entram em `verificar_derivados.sh` e em `REGENERAVEIS`; o topo da Defesa civil segue no publicador. F110 no catálogo; caso 34 no ensaio da noite.
 

@@ -1488,7 +1488,7 @@
     "Portões no push de faf9c159 e f3e0675f",
     "topo de faf9c159 regerado localmente: vermelho → verde"
    ],
-   "correcao": "#2279 (A2): `gerar_topo_das_paginas.py --saude` grava só o topo da Saúde pelo corte. A1: `--saude` e `gerar_financiamento_semana.py` entram na cadeia e em `REGENERAVEIS`; o topo da Defesa civil segue só no publicador (relógio real de 24 h).",
+   "correcao": "#2279 (A2): `gerar_topo_das_paginas.py --saude` grava só o topo da Saúde pelo corte. #2283 (A1): `--saude` e `gerar_financiamento_semana.py` entram na cadeia e em `REGENERAVEIS`; o topo da Defesa civil segue só no publicador (relógio real de 24 h).",
    "caso_de_teste": "scripts/ensaio_da_noite.py::ensaio_derivado_do_publicador_na_cadeia"
   }
  ]

@@ -993,5 +993,5 @@ Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 - **Sintoma:** Portões no push de faf9c159 (01/12 08:08) e f3e0675f (29/11 07:50) reprovaram o cartão de SRAG da Saúde (valor e datas da semana consolidada) e `verificar_runtime_saude.js`; ficaram vermelhos até a publicação seguinte.
 - **Causa:** O elo de desfechos comita `data/saude_desfechos/srag.json` com semana nova e não regera `topo_saude.json`; só o `publicar_dados.yml` rodava `gerar_topo_das_paginas.py` e `gerar_financiamento_semana.py`, fora da cadeia `verificar_derivados.sh` que o elo roda. O topo inteiro media o relógio real e não cabia na cadeia.
 - **Prova:** Portões no push de faf9c159 e f3e0675f; topo de faf9c159 regerado localmente: vermelho → verde
-- **Correção:** #2279 (A2): `gerar_topo_das_paginas.py --saude` grava só o topo da Saúde pelo corte. A1: `--saude` e `gerar_financiamento_semana.py` entram na cadeia e em `REGENERAVEIS`; o topo da Defesa civil segue só no publicador (relógio real de 24 h).
+- **Correção:** #2279 (A2): `gerar_topo_das_paginas.py --saude` grava só o topo da Saúde pelo corte. #2283 (A1): `--saude` e `gerar_financiamento_semana.py` entram na cadeia e em `REGENERAVEIS`; o topo da Defesa civil segue só no publicador (relógio real de 24 h).
 - **Caso de teste:** `scripts/ensaio_da_noite.py::ensaio_derivado_do_publicador_na_cadeia`
