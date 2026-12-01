@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2274 · Leitor do diário dos municípios do Piauí
+O Diário Oficial dos Municípios do Piauí, onde 222 prefeituras publicam atos, passa a ser lido toda noite pela busca pública do portal. Cada decreto e plano achado é lido no PDF do próprio documento, porque o título muitas vezes traz só o número. Decreto de emergência entra nos atos de resposta; plano de contingência vira pista para o juiz.
+
 ## 2026-12-01 · #2271 · DIOENET lê o PDF da edição
 O link de edição do DIOENET abre um visualizador, e o leitor lia essa página em vez do diário: só a ementa da lista era lida. Agora o leitor segue o visualizador até o PDF da edição, que passa a ser o documento lido e preservado.
 
