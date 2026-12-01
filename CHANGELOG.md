@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-12-01 · #NNNN · O portão de idempotência devolve a árvore limpa
+## 2026-12-01 · #2284 · O portão de idempotência devolve a árvore limpa
 
 `verificar_idempotencia_dos_derivados.py` apaga cada derivado e regenera para saber se a cadeia o refaz; ao apagar `data/meta.json`, selos e dados abertos ficavam na árvore sem a data do corte, prontos para entrar num commit local. Uma regeneração final devolve a árvore como estava.
 
