@@ -9,7 +9,7 @@ erra, o site publica um estado que não corresponde ao dado — reprova o portã
 fonte fora do ar é rotina, e uma falha isolada não é defeito do pipeline; erro em duas
 rodadas seguidas vira alerta, porque aí não é a fonte, é o coletor.
 
-Janela: 2026-11-23 a 2026-11-30 (1616 execução(ões) registrada(s), 7 dias de histórico).
+Janela: 2026-11-23 a 2026-11-30 (1625 execução(ões) registrada(s), 7 dias de histórico).
 
 ## Alertas
 
@@ -36,9 +36,9 @@ cobertura 15d: 4808/5571 com verificação real até 2026-11-30 · por canal: we
 | `gerar_resposta.py` | essencial | 2026-11-29 07:19 | 1 s | — | ok | — |
 | `gerar_saude_municipio.py` | essencial | 2026-11-30 01:55 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `gerar_selos.py` | essencial | 2026-11-29 07:17 | 1 s | — | ok | — |
-| `recalcular_mare.py` | essencial | 2026-11-30 01:57 | 5 s | — | ok | — |
+| `recalcular_mare.py` | essencial | 2026-11-30 02:39 | 4 s | — | ok | — |
 | `analisar_decretos.py` | coletor | 2026-11-29 06:39 | 723 s | — | ok | — |
-| `aplicar_promocoes_do_juiz.py` | coletor | 2026-11-30 08:59 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
+| `aplicar_promocoes_do_juiz.py` | coletor | 2026-11-30 02:34 | 3 s | 0 | ok | — |
 | `atualizar.py` | coletor | 2026-11-29 04:42 | 9450 s | 150 | ok | — |
 | `atualizar_boletins.py` | coletor | 2026-11-29 04:42 | 11 s | — | ok | — |
 | `atualizar_instrumentos_estaduais.py` | coletor | 2026-11-29 06:29 | 84 s | — | **erro** | código de saída 1 |
@@ -82,14 +82,14 @@ cobertura 15d: 4808/5571 com verificação real até 2026-11-30 · por canal: we
 | `coletar_saude.py` | coletor | 2026-11-30 01:13 | 1382 s | — | ok | — |
 | `coletar_saude_estadual.py` | coletor | 2026-11-25 04:00 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `coletar_semiarido_sudene.py` | coletor | 2026-11-28 01:14 | 3 s | — | ok | — |
-| `coletar_sg_esus.py` | coletor | 2026-11-29 02:21 | 10 s | — | ok | — |
+| `coletar_sg_esus.py` | coletor | 2026-11-30 02:11 | 10 s | — | ok | — |
 | `coletar_siconfi_182.py` | coletor | 2026-11-29 06:28 | 1 s | — | ok | — |
 | `coletar_sih.py` | coletor | 2026-11-30 07:17 | 6 s | — | sem novidade | — |
 | `coletar_sim.py` | coletor | 2026-11-30 07:16 | 9 s | — | sem novidade | — |
 | `coletar_sinais_risco.py` | coletor | 2026-11-30 01:52 | 6 s | — | ok | — |
 | `coletar_sisab.py` | coletor | 2026-11-30 07:14 | 147 s | — | ok | — |
 | `coletar_srag_gripe.py` | coletor | 2026-11-29 06:26 | 144 s | — | ok | — |
-| `coletar_srag_sivep.py` | coletor | 2026-11-29 02:21 | 38 s | — | ok | — |
+| `coletar_srag_sivep.py` | coletor | 2026-11-30 02:10 | 30 s | — | ok | — |
 | `coletar_transferegov.py` | coletor | 2026-11-29 06:28 | 2 s | — | ok | — |
 | `coletar_transferencias_municipais.py` | coletor | 2026-11-30 01:15 | 53 s | — | ok | — |
 | `conferir_emergencias_estaduais.py` | coletor | 2026-11-30 01:17 | 1 s | — | ok | — |
@@ -100,7 +100,7 @@ cobertura 15d: 4808/5571 com verificação real até 2026-11-30 · por canal: we
 | `detectar_marcos_federais.py` | coletor | 2026-11-30 07:01 | 11 s | — | ok | — |
 | `juiz.py` | coletor | 2026-11-24 15:45 | 14401 s | — | **erro** | interrompido pelo prazo do elo |
 | `julgar_e_aplicar_descobertas.py` | coletor | 2026-11-30 08:59 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `julgar_filas.py` | coletor | 2026-11-30 08:59 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
+| `julgar_filas.py` | coletor | 2026-11-30 02:11 | 1388 s | — | ok | — |
 | `julgar_saude.py` | coletor | 2026-11-25 02:48 | 4136 s | — | ok | — |
 | `julgar_saude_municipal.py` | coletor | 2026-11-30 07:34 | 132 s | — | ok | — |
 | `ler_planos_arboviroses.py` | coletor | 2026-11-30 07:34 | 3 s | — | ok | — |
@@ -133,12 +133,12 @@ cobertura 15d: 4808/5571 com verificação real até 2026-11-30 · por canal: we
 | `scripts/reavaliar_fontes_suspensas.py` | coletor | 2026-11-30 05:12 | 824 s | — | ok | — |
 | `scripts/sondar_boletim_infogripe.py` | coletor | 2026-11-28 01:15 | 98 s | — | ok | — |
 | `scripts/sondar_credenciais.py` | coletor | 2026-11-30 01:16 | 2 s | — | ok | — |
-| `scripts/triar_fila.py` | coletor | 2026-11-30 08:54 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `scripts/verificar_esquema_de_pista.py` | coletor | 2026-11-30 08:54 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
+| `scripts/triar_fila.py` | coletor | 2026-11-30 02:11 | 1 s | — | ok | — |
+| `scripts/verificar_esquema_de_pista.py` | coletor | 2026-11-30 02:34 | 2 s | — | ok | — |
 | `scripts/verificar_funil.py` | coletor | 2026-11-29 03:34 | 0 s | — | ok | — |
-| `scripts/verificar_leituras_paradas.py` | coletor | 2026-11-30 08:54 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
+| `scripts/verificar_leituras_paradas.py` | coletor | 2026-11-30 02:34 | 3 s | — | ok | — |
 | `seguir_pistas.py` | coletor | 2026-11-30 07:16 | 336 s | — | ok | — |
-| `sondar_repositorios_estaduais.py` | coletor | 2026-11-29 02:21 | 1874 s | — | ok | — |
+| `sondar_repositorios_estaduais.py` | coletor | 2026-11-30 02:11 | 1219 s | — | ok | — |
 | `triar_confianca_pistas.py` | coletor | 2026-11-30 07:22 | 1 s | — | ok | — |
 | `verificar_consistencia.py` | coletor | 2026-11-29 07:17 | 9 s | — | ok | — |
 | `verificar_contribuicoes.py` | coletor | 2026-11-29 06:29 | 1 s | — | ok | — |
