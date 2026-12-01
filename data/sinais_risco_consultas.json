@@ -4,21 +4,21 @@
   "efeito_no_indice": "NENHUM — peso zero, como todo sinal de risco.",
   "escrito_por": "coletar_sinais_risco.py"
  },
- "gerado_em": "30/11/2026 22:52",
+ "gerado_em": "01/12/2026 00:08",
  "consultas": [
   {
    "fonte": "inmet_avisos",
    "url": "https://apiprevmet3.inmet.gov.br/avisos/ativos",
-   "consultado_em": "30/11/2026 22:52",
-   "bytes": 384000,
-   "sha256": "6c6bbfd3939914a8632c231cfcb87829a332cf5615fa4c536528521854767aea"
+   "consultado_em": "01/12/2026 00:08",
+   "bytes": 265528,
+   "sha256": "26e1344bc0818ce5b535fac5c9169271e8dcb6d270b16829eb315ecae417d868"
   },
   {
    "fonte": "cemaden_alertas",
    "url": "https://gsc.cemaden.gov.br/geoserver/cemaden_dev/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=cemaden_dev:alertas_vigentes_siaden&outputFormat=application/json&count=3000",
-   "consultado_em": "30/11/2026 22:52",
-   "bytes": 1640021,
-   "sha256": "530f1f96fe1861c91a194d99c590cecb3f8e0a67bf738ed95775bb8306b5e91d"
+   "consultado_em": "01/12/2026 00:08",
+   "bytes": 1639998,
+   "sha256": "2747230d58b2c803646274c2c76fcdda0cfac65c864c71690cb3f7277429c83e"
   }
  ]
 }

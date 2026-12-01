@@ -1,6 +1,6 @@
 {
  "_governanca": "INSTANTÂNEO dos cartões do topo do MARÉ Saúde, para a Imprensa ler em vez de recalcular (handover de 02/10/2026, item 1). Não é fonte de nada: nasce das mesmas séries que a página lê. A semana fechada é a última com valor na série — nunca a última do calendário, porque semana recente existe no arquivo com valor nulo e tratar nulo como zero publicaria uma queda que é só atraso de notificação.",
- "gerado_em": "30/11/2026",
+ "gerado_em": "01/12/2026",
  "cartoes": [
   {
    "id": "dengue_casos_se",
@@ -13,9 +13,9 @@
   },
   {
    "id": "srag_internacoes_se",
-   "valor": 3373,
-   "referencia": "2026-44",
-   "rotulo": "internações por síndrome respiratória grave na semana de 1 a 7 de novembro de 2026",
+   "valor": 3679,
+   "referencia": "2026-45",
+   "rotulo": "internações por síndrome respiratória grave na semana de 8 a 14 de novembro de 2026",
    "fonte": "Ministério da Saúde (SIVEP-Gripe)",
    "sem_coleta": false,
    "nota": "as últimas semanas são parciais e sobem com as notificações atrasadas; este número não indica relação com o El Niño"
@@ -51,7 +51,7 @@
   {
    "id": "mare_saude_indice",
    "valor": 65.2,
-   "referencia": "30/11/2026",
+   "referencia": "01/12/2026",
    "rotulo": "MARÉ Saúde",
    "unidades_verificadas": 27,
    "fonte": "MARÉ (verificação própria)",
@@ -79,13 +79,13 @@
    "consultado_em": "2026-11-29"
   },
   "srag": {
-   "ufs_acima_faixa": 0,
+   "ufs_acima_faixa": 1,
    "ufs_comparadas": 27,
-   "periodo": "2026-44",
-   "semana_inicio": "2026-11-01",
-   "semana_fim": "2026-11-07",
-   "valor_br": 3373,
-   "consultado_em": "2026-11-29"
+   "periodo": "2026-45",
+   "semana_inicio": "2026-11-08",
+   "semana_fim": "2026-11-14",
+   "valor_br": 3679,
+   "consultado_em": "2026-11-30"
   }
  },
  "definicao_dos_indices": {
