@@ -44,6 +44,10 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>01/12/2026 · Leitor do diário dos municípios do Piauí</dt>
+      <dd>O Diário Oficial dos Municípios do Piauí, onde 222 prefeituras publicam atos, passa a ser lido toda noite pela busca pública do portal. Cada decreto e plano achado é lido no PDF do próprio documento, porque o título muitas vezes traz só o número. Decreto de emergência entra nos atos de resposta; plano de contingência vira pista para o juiz.</dd>
+      <dt>01/12/2026 · Decreto de emergência lido também em texto de OCR</dt>
+      <dd>Diário escaneado tem o texto reconhecido por máquina, com palavras partidas (&quot;EMERG ÊNCIA&quot;), &quot;Nº&quot; lido como &quot;N .0&quot; e a cidade com a data no cabeçalho do decreto. O classificador único dos leitores de diário deixava passar esses decretos: o de Fronteiras (PI), de 13/07/2026, foi lido e não reconhecido. Os termos e o cabeçalho passam a aceitar essas formas; o resto da regra não muda.</dd>
       <dt>01/12/2026 · Buscador 2: gate da tranche sem título vira teste permanente</dt>
       <dd>Teste de regressão no autoteste de `seguir_pistas.py`: pista com título e retentativa vencida não faz busca no veículo na tranche `--sem-titulo` (controle: sem o filtro, faz uma). Sem mudança de produção. Pré-requisito para a 2.ª tranche de reprocessamento do Buscador 2.</dd>
       <dt>01/12/2026 · Portão de tamanho reconhece dado novo em mapa por chave</dt>
@@ -160,10 +164,6 @@
       <dd>Cada município sob decreto passa a ter o tipo de declaração e o nível de intensidade da Portaria MDR nº 260/2022, art. 5º: calamidade pública é nível III; emergência reconhecida pela União é nível II, porque o nível I não pede reconhecimento; emergência sem reconhecimento fica sem nível. O coletor federal passa a buscar também os reconhecimentos de calamidade, que não entravam.</dd>
       <dt>26/11/2026 · Data do plano: a lista de referências não data o plano</dt>
       <dd>Francisco Morato/SP saía datado de 2013 pelo ano de uma obra citada (Morretes). A data do plano agora se lê no corpo, até a seção de referências; o registro de revisões passa a datar (2022). Fecho com local e data, assinatura digital e a obra do próprio município seguem valendo no texto todo. Medido em 470 planos preservados: cinco datas mudam, nenhuma de faixa de idade.</dd>
-      <dt>26/11/2026 · Ponte: endereço final de nuvem entra sem a chave de acesso do órgão</dt>
-      <dd>O lote trazido do Brasil registra o endereço final de cada documento. Arquivo de prefeitura guardado em nuvem (S3 pré-assinado) traz na consulta a chave de acesso do órgão, e o registro é publicado pela raiz: o portão de segredos reprovou o PR de dado. O endereço passa agora pela mesma redação de segredos das evidências, na porta da ponte; autoteste novo.</dd>
-      <dt>26/11/2026 · Portão de imprensa reconhece o arquivo do portal da prefeitura</dt>
-      <dd>O portão que confere a fonte dos registros pontuáveis julgava só o domínio e reprovava os planos de Cunha, Parapuã e Bragança Paulista, guardados pelo portal oficial no domínio do fornecedor (e-Crie), que o juiz já aceita desde o #2131. Agora ele recebe o endereço inteiro e aplica a mesma regra única do juiz; caso novo no autoteste.</dd>
     </dl>
   </section>
 </main>
