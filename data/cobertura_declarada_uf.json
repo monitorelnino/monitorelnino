@@ -1,6 +1,6 @@
 {
  "_governanca": "Cobertura declarada por UF e por canal (§166, 23/09/2026). DERIVADO de data/log_buscas.json — não editar à mão; rode gerar_cobertura_declarada.py. Serve para que 'não localizamos até o corte' passe a ter escopo explícito: o leitor vê em que canais se procurou e quando. Canal com verificado=false NUNCA pode ser apresentado como ausência de plano. O canal 'lai' guarda só data e status, jamais texto ou registro de pedido (regra editorial). A ficha do estado (index) lê os canais verificados; a frase vive no catálogo (A3-18, 13/10/2026).",
- "gerado_em": "2026-11-30",
+ "gerado_em": "2026-12-01",
  "fonte": "data/log_buscas.json (log v2)",
  "nota_publica": null,
  "canais": [
@@ -17,10 +17,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 402,
-     "verificacoes": 280,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-11-30",
+     "execucoes": 403,
+     "verificacoes": 281,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -58,10 +58,10 @@
     },
     "busca_web": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-19",
+     "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 241,
-     "verificacoes": 82,
+     "execucoes": 249,
+     "verificacoes": 88,
      "canais_do_log": [
       "busca_web",
       "motor_de_busca"
@@ -77,10 +77,10 @@
     },
     "outro": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 727,
-     "verificacoes": 654,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-11-30",
+     "execucoes": 747,
+     "verificacoes": 674,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -97,10 +97,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-30",
-     "ultima_tentativa": "2026-11-30",
-     "execucoes": 1954,
-     "verificacoes": 1774,
+     "ultima_verificacao": "2026-12-01",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 2135,
+     "verificacoes": 1797,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -179,10 +179,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-30",
-     "ultima_tentativa": "2026-11-30",
-     "execucoes": 371,
-     "verificacoes": 197,
+     "ultima_verificacao": "2026-12-01",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 378,
+     "verificacoes": 199,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -259,10 +259,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 2829,
-     "verificacoes": 2559,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-11-30",
+     "execucoes": 2830,
+     "verificacoes": 2560,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -322,8 +322,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 1321,
-     "verificacoes": 1107,
+     "execucoes": 1322,
+     "verificacoes": 1108,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -341,10 +341,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-30",
-     "ultima_tentativa": "2026-11-30",
-     "execucoes": 2599,
-     "verificacoes": 2446,
+     "ultima_verificacao": "2026-12-01",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 2636,
+     "verificacoes": 2451,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -421,10 +421,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 1000,
-     "verificacoes": 852,
+     "ultima_verificacao": "2026-12-01",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 1019,
+     "verificacoes": 857,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -503,10 +503,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 116,
-     "verificacoes": 96,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 119,
+     "verificacoes": 97,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -585,8 +585,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 1375,
-     "verificacoes": 1072,
+     "execucoes": 1376,
+     "verificacoes": 1073,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -624,10 +624,10 @@
     },
     "busca_web": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
+     "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 732,
-     "verificacoes": 228,
+     "execucoes": 734,
+     "verificacoes": 230,
      "canais_do_log": [
       "busca_web",
       "motor_de_busca"
@@ -645,8 +645,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 2494,
-     "verificacoes": 2033,
+     "execucoes": 2520,
+     "verificacoes": 2059,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -663,10 +663,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 1145,
-     "verificacoes": 1109,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-11-30",
+     "execucoes": 1146,
+     "verificacoes": 1110,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -745,10 +745,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-30",
-     "ultima_tentativa": "2026-11-30",
-     "execucoes": 1646,
-     "verificacoes": 1110,
+     "ultima_verificacao": "2026-12-01",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 1700,
+     "verificacoes": 1115,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -825,10 +825,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 726,
-     "verificacoes": 672,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 732,
+     "verificacoes": 673,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -887,8 +887,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 1553,
-     "verificacoes": 1324,
+     "execucoes": 1555,
+     "verificacoes": 1326,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -907,10 +907,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-30",
-     "ultima_tentativa": "2026-11-30",
-     "execucoes": 571,
-     "verificacoes": 516,
+     "ultima_verificacao": "2026-12-01",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 589,
+     "verificacoes": 525,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -969,8 +969,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 1378,
-     "verificacoes": 1191,
+     "execucoes": 1379,
+     "verificacoes": 1192,
      "canais_do_log": [
       "DOE",
       "busca ativa de domínio",
@@ -990,8 +990,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 3971,
-     "verificacoes": 3821,
+     "execucoes": 3972,
+     "verificacoes": 3822,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1070,10 +1070,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-30",
-     "execucoes": 1588,
-     "verificacoes": 1103,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 1595,
+     "verificacoes": 1104,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1132,8 +1132,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 1740,
-     "verificacoes": 1352,
+     "execucoes": 1743,
+     "verificacoes": 1355,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1152,10 +1152,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 1255,
-     "verificacoes": 1033,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-11-30",
+     "execucoes": 1256,
+     "verificacoes": 1034,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1235,8 +1235,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 2439,
-     "verificacoes": 2082,
+     "execucoes": 2440,
+     "verificacoes": 2083,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1315,10 +1315,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 1591,
-     "verificacoes": 943,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 1600,
+     "verificacoes": 945,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1396,10 +1396,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
+     "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 1064,
-     "verificacoes": 1046,
+     "execucoes": 1065,
+     "verificacoes": 1047,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1476,10 +1476,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 1235,
-     "verificacoes": 833,
+     "ultima_verificacao": "2026-12-01",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 1292,
+     "verificacoes": 841,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1538,8 +1538,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 3726,
-     "verificacoes": 3370,
+     "execucoes": 3727,
+     "verificacoes": 3371,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1558,10 +1558,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 1125,
-     "verificacoes": 986,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-11-30",
+     "execucoes": 1126,
+     "verificacoes": 987,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1639,10 +1639,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-30",
-     "ultima_tentativa": "2026-11-30",
-     "execucoes": 2800,
-     "verificacoes": 2543,
+     "ultima_verificacao": "2026-12-01",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 2837,
+     "verificacoes": 2551,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1701,8 +1701,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 7601,
-     "verificacoes": 6525,
+     "execucoes": 7602,
+     "verificacoes": 6526,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -1720,10 +1720,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 421,
-     "verificacoes": 373,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-11-30",
+     "execucoes": 422,
+     "verificacoes": 374,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1801,10 +1801,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
+     "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 356,
-     "verificacoes": 164,
+     "execucoes": 357,
+     "verificacoes": 165,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1882,10 +1882,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 2369,
-     "verificacoes": 1657,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-12-01",
+     "execucoes": 2374,
+     "verificacoes": 1658,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -1964,8 +1964,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 4484,
-     "verificacoes": 4099,
+     "execucoes": 4485,
+     "verificacoes": 4100,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -2024,8 +2024,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 4961,
-     "verificacoes": 3644,
+     "execucoes": 4962,
+     "verificacoes": 3645,
      "canais_do_log": [
       "DOE",
       "DOM-consorciado",
@@ -2045,8 +2045,8 @@
      "verificado": true,
      "ultima_verificacao": "2026-11-30",
      "ultima_tentativa": "2026-11-30",
-     "execucoes": 831,
-     "verificacoes": 732,
+     "execucoes": 832,
+     "verificacoes": 733,
      "canais_do_log": [
       "DOM",
       "DOU"
@@ -2123,10 +2123,10 @@
    "canais": {
     "diario_oficial": {
      "verificado": true,
-     "ultima_verificacao": "2026-11-29",
-     "ultima_tentativa": "2026-11-29",
-     "execucoes": 1091,
-     "verificacoes": 662,
+     "ultima_verificacao": "2026-11-30",
+     "ultima_tentativa": "2026-11-30",
+     "execucoes": 1092,
+     "verificacoes": 663,
      "canais_do_log": [
       "DOM",
       "DOU"

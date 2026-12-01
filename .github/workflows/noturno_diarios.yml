@@ -129,6 +129,8 @@ jobs:
       # de 240 min, que é claro e não aberto, mais lotes menores abaixo: cada coletor commita
       # o que já colheu, então uma noite que não termina não perde o que colheu até ali.
       timeout_minutos: 240
+      # 01/12/2026: edição de diário municipal escaneada só se lê com OCR (DIOENET: um decreto a mais com o motor).
+      precisa_tesseract: true
       comandos: |
         consultar_querido_diario.py --alvos data/fila_qd_169.json --limite 40
         # 14/10/2026 (editoria): todo indexado no Querido Diário sem consulta na semana (~527 na
@@ -138,7 +140,16 @@ jobs:
         # noite — 87 dos 90 min do teto, e o job cancelado a segundos do fim. O orquestrador sempre
         # usou oito dias corridos (`atualizar.py`, linha 250), e é isso que faz sentido para um coletor
         # que roda todas as noites: a janela cobre o atraso de publicação do diário, não o histórico.
-        coletar_diarios_consorciados.py --desde-dias 8
+        coletar_diarios_consorciados.py --ultimos-dias 8
+        # 01/12/2026: os leitores das plataformas que as prefeituras apontam (DiOE, AMUNES, IO, AgDiario, FAMEM,
+        # DIOENET) rodavam só pela válvula, uma vez: decreto publicado depois dela não entrava. Na noite, com a
+        # mesma janela corrida de oito dias e prazo próprio cada um.
+        prazo=25min coletar_diarios_dosp.py --ultimos-dias 8
+        prazo=8min coletar_diarios_amunes.py --ultimos-dias 8
+        prazo=10min coletar_diarios_io.py --ultimos-dias 8
+        prazo=10min coletar_diarios_agape.py --ultimos-dias 8
+        prazo=10min coletar_diarios_famem.py --ultimos-dias 8
+        prazo=10min coletar_diarios_dioenet.py --ultimos-dias 8
         coletar_doe.py
         coletar_s2id.py
         # 02/10/2026 (item 7 do handover): recursos federais de defesa civil AUTORIZADOS por

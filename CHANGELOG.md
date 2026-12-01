@@ -9,6 +9,11 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2270 · Leitores de diário municipal toda noite
+Os seis leitores de plataforma de diário municipal criados na última semana rodavam só uma vez, à mão. Passam a rodar toda noite no elo de diários, com janela de oito dias e leitura de PDF escaneado. A janela de dias passa a vir de uma função só.
+
+## 2026-12-01 · #2268 · Buscador 2: tranche só para pistas que o juiz ainda não julgou
+A tranche de reprocessamento lia 1.629 pistas já julgadas pelo juiz (quase todas sem documento primário), decisões que ficam fora desta rodada. O filtro da tranche passa a excluí-las; a fila cai de 1.827 para 140 pistas sem título.
 ## 2026-12-01 · #2267 · Pré-noite: ensaio real em curso não reprova
 
 A checagem pré-noite das 22:43 de 30/11 reprovou por ler um ensaio real ainda na fila, com o verde das 21:42 ao lado. Passa a valer o último ensaio concluído (cancelado não conta); o em curso só aparece no detalhe. Caso F109 no catálogo e no autoteste.
