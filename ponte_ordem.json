@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-01T08:46:18+00:00",
+ "gerado_em": "2026-12-01T11:31:47+00:00",
  "nota": "Lista de endereços para a ponte no Brasil (programa local no computador da editoria). Só dado: o programa lê e busca; nada aqui é executado. Gerada por scripts/ponte_brasil.py --ordem.",
  "nao_pedir": [
   "abdonbatista.sc.gov.br",
@@ -60,9 +60,11 @@
   "anhumas.sp.gov.br",
   "anitapolis.sc.gov.br",
   "antoniocarlos.sc.gov.br",
+  "api.queridodiario.org.br",
   "apiuna.sc.gov.br",
   "ararangua.sc.gov.br",
   "armazem.sc.gov.br",
+  "arroiodosilva.sc.gov.br",
   "arroiotrinta.sc.gov.br",
   "ascurra.sc.gov.br",
   "bandeirante.sc.gov.br",
@@ -103,6 +105,7 @@
   "curvelandia.mt.gov.br",
   "cvs.saude.sp.gov.br",
   "descanso.sc.gov.br",
+  "diariooficial.cepe.com.br",
   "dionisiocerqueira.sc.gov.br",
   "douradina.pr.gov.br",
   "doutorpedrinho.sc.gov.br",
@@ -142,7 +145,9 @@
   "jaguare.es.gov.br",
   "jaguaruna.sc.gov.br",
   "jiquirica.ba.gov.br",
+  "joacaba.sc.gov.br",
   "juazeiro.ba.gov.br",
+  "laguna.sc.gov.br",
   "lambaridoeste.mt.gov.br",
   "laurentino.sc.gov.br",
   "lauromuller.sc.gov.br",
@@ -164,8 +169,10 @@
   "mesquita.rj.gov.br",
   "messiastargino.rn.gov.br",
   "mondai.sc.gov.br",
+  "montecarlo.sc.gov.br",
   "nantes.sp.gov.br",
   "navegantes.sc.gov.br",
+  "noticias.uol.com.br",
   "notifica-prd-es.saude.gov.br",
   "novaesperancadosul.rs.gov.br",
   "novatrento.sc.gov.br",
@@ -177,6 +184,7 @@
   "papagaios.mg.gov.br",
   "papanduva.sc.gov.br",
   "passodetorres.sc.gov.br",
+  "passosmaia.sc.gov.br",
   "paulolopes.sc.gov.br",
   "pescariabrava.sc.gov.br",
   "petrolandia.sc.gov.br",
@@ -189,6 +197,7 @@
   "pompeu.mg.gov.br",
   "pontealta.sc.gov.br",
   "ponteserrada.sc.gov.br",
+  "portobelo.sc.gov.br",
   "portouniao.sc.gov.br",
   "pousoredondo.sc.gov.br",
   "prefeiturasalesopolis.sp.gov.br",
@@ -251,10 +260,14 @@
   "www.flordosertao.sc.gov.br",
   "www.fozdoiguacu.pr.gov.br",
   "www.galvao.sc.gov.br",
+  "www.gaspar.sc.gov.br",
   "www.ibge.gov.br",
   "www.montecarlo.sc.gov.br",
   "www.pmbvt.sc.gov.br",
+  "www.pmcordi.sc.gov.br",
+  "www.pmsc.sc.gov.br",
   "www.pmspa.sc.gov.br",
+  "www.portouniao.sc.gov.br",
   "www.salesopolis.sp.gov.br",
   "www.saude.mt.gov.br",
   "www.schroeder.com.br",
@@ -262,6 +275,7 @@
   "www.sjbatista.sc.gov.br",
   "www.taio.sc.gov.br",
   "www.uberlandia.mg.gov.br",
+  "www.xaxim.sc.gov.br",
   "xanxere.sc.gov.br",
   "xavantina.sc.gov.br",
   "xaxim.sc.gov.br"
@@ -271,40 +285,7 @@
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=1600600&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=1600709&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=3303302&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=3302858&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3302858&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=3304151&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3304151&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=3305158&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=3305703&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=3306156&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=1501402&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2607901&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=4209102&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=4209102&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
@@ -313,97 +294,34 @@
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2103604&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2102325&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2111706&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2110302&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2107209&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2106375&published_since=2026-06-29&size=1"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2103158&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2100105&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2704302&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2708006&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2708006&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2704500&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2704500&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2701407&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2701407&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2702355&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2705507&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2704203&published_since=2026-06-29&size=1"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2708907&published_since=2026-06-29&size=1"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2705101&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2705101&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2709202&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2702603&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2700508&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2701308&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2706802&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2706802&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2705200&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2703304&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2702009&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2705606&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2702504&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2702504&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
@@ -412,91 +330,19 @@
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2704609&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2703759&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2709004&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2702207&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2702207&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2703700&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2700805&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2702702&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=4314902&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=4311809&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=4311809&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=4306403&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=4316758&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=5107602&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=5002704&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=5007208&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=5004007&published_since=2026-06-29&size=1"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2303204&published_since=2026-06-29&size=1"
-  },
-  {
-   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2303808&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2927408&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2918407&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2900702&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2906006&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2921500&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2930204&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2922003&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2918100&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2918100&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2920601&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2914505&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "http://www.rj.gov.br/saude/node/1302"
@@ -505,31 +351,7 @@
    "url": "http://www.rj.gov.br/saude/node/3084"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=1600303&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=1600303&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=1600600&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=1600709&published_since=2026-06-29&size=1"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=3300456&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3300456&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3305208&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=3305000&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=3301876&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3301876&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
@@ -541,97 +363,31 @@
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3306156&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=4205407&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2103000&published_since=2026-06-29&size=1"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2112803&published_since=2026-06-29&size=1"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2102002&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2101103&published_since=2026-06-29&size=1"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2101103&published_since=2026-06-29&size=1"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2103901&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2707701&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2708808&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2708808&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2709202&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2707107&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2705705&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2709103&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2704104&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2700706&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2700706&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2700508&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2701704&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2706505&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2703007&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2704807&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2707206&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2708956&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2708956&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2706422&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2702801&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2702801&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2701100&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2703601&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2708709&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2708709&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
@@ -640,37 +396,10 @@
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2705408&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2707909&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2705309&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2705309&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2704906&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=4305108&published_since=2026-06-29&size=1"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=4303004&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=4303004&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=4317202&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=5005400&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=5003454&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
-  },
-  {
-   "url": "https://api.queridodiario.org.br/gazettes?territory_ids=2301703&published_since=2026-06-29&size=1"
   },
   {
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2301703&published_since=2026-06-29&size=1"
@@ -679,31 +408,145 @@
    "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2910800&published_since=2026-06-29&querystring=%22situa%C3%A7%C3%A3o+de+emerg%C3%AAncia%22+OR+%22estado+de+calamidade+p%C3%BAblica%22+OR+%22plano+de+conting%C3%AAncia%22+OR+%22El+Ni%C3%B1o%22+OR+%22plano+de+a%C3%A7%C3%A3o%22+OR+%22PLANCON%22+OR+%22PLAMCON%22+OR+%22PLACON%22+OR+%22plano+operacional%22+OR+%22plano+preventivo%22+OR+%22plano+de+enfrentamento%22&size=50"
   },
   {
+   "url": "https://franciscosa.mg.gov.br/"
+  },
+  {
+   "url": "https://novo.franciscosa.mg.gov.br/"
+  },
+  {
+   "url": "https://www.sales.sp.gov.br/"
+  },
+  {
+   "url": "https://www.tcm.ba.gov.br/"
+  },
+  {
+   "url": "http://www.tcm.ba.gov.br/"
+  },
+  {
+   "url": "https://cmsantamariadeitabira.mg.gov.br/"
+  },
+  {
+   "url": "https://trezetilias.sc.gov.br/"
+  },
+  {
+   "url": "http://trezetilias.sc.gov.br/"
+  },
+  {
+   "url": "https://ptn.tiradentes.mg.gov.br/"
+  },
+  {
+   "url": "https://contracheque.tiradentes.mg.gov.br/"
+  },
+  {
+   "url": "https://montecastelo.sc.gov.br/"
+  },
+  {
+   "url": "https://trezedemaio.sc.gov.br/"
+  },
+  {
+   "url": "https://ptn.saovicentedeminas.mg.gov.br/"
+  },
+  {
+   "url": "https://contracheque.saovicentedeminas.mg.gov.br/"
+  },
+  {
+   "url": "https://ervalvelho.sc.gov.br/"
+  },
+  {
+   "url": "https://lindoiadosul.sc.gov.br/"
+  },
+  {
+   "url": "https://jundia.al.gov.br/"
+  },
+  {
+   "url": "https://bracodotrombudo.sc.gov.br/"
+  },
+  {
+   "url": "https://iraceminha.sc.gov.br/"
+  },
+  {
+   "url": "https://treviso.sc.gov.br/"
+  },
+  {
+   "url": "http://treviso.sc.gov.br/"
+  },
+  {
+   "url": "https://www.bocaina.sc.gov.br/"
+  },
+  {
+   "url": "https://bocainadosul.sc.gov.br/"
+  },
+  {
+   "url": "http://bocainadosul.sc.gov.br/"
+  },
+  {
+   "url": "https://calmon.sc.gov.br/"
+  },
+  {
+   "url": "https://ranchoqueimado.sc.gov.br/"
+  },
+  {
+   "url": "https://morrogrande.sc.gov.br/"
+  },
+  {
+   "url": "https://peritiba.sc.gov.br/"
+  },
+  {
+   "url": "https://bomjesus.sc.gov.br/"
+  },
+  {
+   "url": "https://belmonte.sc.gov.br/"
+  },
+  {
+   "url": "https://urupema.sc.gov.br/"
+  },
+  {
+   "url": "https://mirimdoce.sc.gov.br/"
+  },
+  {
+   "url": "https://painel.sc.gov.br/"
+  },
+  {
+   "url": "https://marema.sc.gov.br/"
+  },
+  {
+   "url": "https://irati.sc.gov.br/"
+  },
+  {
+   "url": "https://coronelmartins.sc.gov.br/"
+  },
+  {
+   "url": "https://saomigueldaboavista.sc.gov.br/"
+  },
+  {
+   "url": "https://macieira.sc.gov.br/"
+  },
+  {
+   "url": "https://jardinopolis.sc.gov.br/"
+  },
+  {
+   "url": "https://lajeadogrande.sc.gov.br/"
+  },
+  {
+   "url": "https://www.castellobranco.sc.gov.br/"
+  },
+  {
+   "url": "https://curitiba.pr.gov.br/"
+  },
+  {
+   "url": "https://santarosa.rs.gov.br/"
+  },
+  {
    "url": "https://www.sinj.df.gov.br/sinj/ashx/Datatable/ResultadoDePesquisaDiarioDatatable.ashx?tipo_pesquisa=diario&bbusca=sinj_diario&sEcho=1&iDisplayStart=0&iDisplayLength=100"
   },
   {
    "url": "https://auniao.pb.gov.br/servicos/doe/2026/novembro/diario-oficial-23-11-2026-portal.pdf"
   },
   {
-   "url": "https://doe-backend.pro.rs.gov.br/public/diarios/lista?data=2026-11-26"
-  },
-  {
-   "url": "https://doe-backend.pro.rs.gov.br/public/diarios/lista?data=2026-11-25"
-  },
-  {
-   "url": "https://doe-backend.pro.rs.gov.br/public/diarios/lista?data=2026-11-24"
-  },
-  {
-   "url": "https://doe-backend.pro.rs.gov.br/public/diarios/lista?data=2026-11-23"
-  },
-  {
    "url": "https://web.archive.org/save/https://diariooficial.cepe.com.br/1/arquivos/resumoDiario/2026-11-26/2026-11-26.pdf"
   },
   {
    "url": "https://web.archive.org/save/https://diariooficial.cepe.com.br/1/arquivos/resumoDiario/2026-11-25/2026-11-25.pdf"
-  },
-  {
-   "url": "https://diariooficial.cepe.com.br/1/arquivos/resumoDiario/2026-11-21/2026-11-21.pdf"
   },
   {
    "url": "https://cepebr-prod.s3.amazonaws.com/1/cadernos/2026/20261121/1-PoderExecutivo/PoderExecutivo(20261121).pdf"
@@ -718,21 +561,6 @@
    "url": "https://web.archive.org/save/https://diario.imprensaoficial.al.gov.br/apinova/api/editions/downloadPdf/52030"
   },
   {
-   "url": "https://doe.to.gov.br/diario/5809/download"
-  },
-  {
-   "url": "https://doe.to.gov.br/diario/5795/download"
-  },
-  {
-   "url": "https://doe.to.gov.br/diario/5789/download"
-  },
-  {
-   "url": "https://doe.to.gov.br/diario/5767/download"
-  },
-  {
-   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22reconhece%20a%20situa%C3%A7%C3%A3o%20de%20emerg%C3%AAncia%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=29-06-2026&publishTo=30-11-2026&delta=50"
-  },
-  {
    "url": "https://www.in.gov.br/leiturajornal?data=27-11-2026&secao=do1"
   },
   {
@@ -743,21 +571,6 @@
   },
   {
    "url": "https://www.in.gov.br/leiturajornal?data=28-11-2026&secao=do1e"
-  },
-  {
-   "url": "https://www.in.gov.br/leiturajornal?data=29-11-2026&secao=do1"
-  },
-  {
-   "url": "https://www.in.gov.br/leiturajornal?data=29-11-2026&secao=do1e"
-  },
-  {
-   "url": "https://www.in.gov.br/leiturajornal?data=30-11-2026&secao=do1"
-  },
-  {
-   "url": "https://www.in.gov.br/leiturajornal?data=30-11-2026&secao=do1e"
-  },
-  {
-   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22reconhece%20o%20estado%20de%20calamidade%20p%C3%BAblica%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=29-06-2026&publishTo=30-11-2026&delta=50"
   },
   {
    "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Autoriza%20a%20transfer%C3%AAncia%20de%20recursos%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=18-11-2026&publishTo=26-11-2026&delta=50"
@@ -778,12 +591,6 @@
    "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Autoriza%20o%20empenho%20e%20a%20transfer%C3%AAncia%20de%20recursos%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=20-11-2026&publishTo=28-11-2026&delta=50"
   },
   {
-   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Autoriza%20a%20transfer%C3%AAncia%20de%20recursos%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=21-11-2026&publishTo=30-11-2026&delta=50"
-  },
-  {
-   "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Autoriza%20o%20empenho%20e%20a%20transfer%C3%AAncia%20de%20recursos%22&s=do1&exactDate=personalizado&sortType=0&publishFrom=21-11-2026&publishTo=30-11-2026&delta=50"
-  },
-  {
    "url": "https://www.portal.ap.gov.br/noticia/2404/governo-do-amapa-institui-novo-plano-de-prevencao-e-controle-do-desmatamento-queimadas-e-incendios-florestais"
   },
   {
@@ -793,25 +600,7 @@
    "url": "https://rsgovbr-my.sharepoint.com/"
   },
   {
-   "url": "https://noticias.uol.com.br/expediente"
-  },
-  {
-   "url": "https://noticias.uol.com.br/"
-  },
-  {
    "url": "https://arenadenoticias.com.br/expediente"
-  },
-  {
-   "url": "https://arenadenoticias.com.br/"
-  },
-  {
-   "url": "https://itutinga.mg.gov.br/pagina/6907"
-  },
-  {
-   "url": "https://santanadosmontes.mg.gov.br/noticias_relacionadas/"
-  },
-  {
-   "url": "https://maripademinas.mg.gov.br/atendimento/defesa-civil/"
   },
   {
    "url": "https://www.pm.pa.gov.br/images/PM1/catagola%C3%A7%C3%A3o_06_12_2023.pdf"
@@ -820,55 +609,10 @@
    "url": "https://www.pm.pa.gov.br/images/PM1/CATALOGA%C3%87%C3%83O_31_AGO_2023.pdf"
   },
   {
-   "url": "https://www.gaspar.sc.gov.br/saude/covid/contingencia/"
-  },
-  {
-   "url": "https://www.gaspar.sc.gov.br/prefeitura-de-gaspar-promove-apresentacao-publica-do-plano-de-contingencia-plancon/"
-  },
-  {
-   "url": "https://www.gaspar.sc.gov.br/prefeitura-de-gaspar-destaca-medidas-que-fortalece-a-seguranca-nas-escolas-em-reuniao-com-autoridades/"
-  },
-  {
-   "url": "https://laguna.sc.gov.br/assistencia-social-realiza-reuniao-de-alinhamento-sobre-plano-de-contingencia-para-situacoes-de-emergencia/"
-  },
-  {
-   "url": "https://laguna.sc.gov.br/assistencia-social-e-defesa-civil-de-laguna-discutem-plano-de-contingencia-para-emergencias-climaticas/"
-  },
-  {
-   "url": "https://www.portouniao.sc.gov.br/plano-de-contingencia-municipal-de-protecao-e-defesa-civil-municipio-de-porto-uniao-sc-2/"
-  },
-  {
-   "url": "https://www.portouniao.sc.gov.br/aconteceu-ontem-a-audiencia-publica-de-atualizacao-do-plano-de-contingencia-municipal-de-protecao-e-defesa-civil-de-porto-uniao/"
-  },
-  {
-   "url": "https://www.xaxim.sc.gov.br/governo-municipal-reforca-acoes-preventivas-e-orienta-populacao-diante-da-previsao-de-chuvas-intensas/"
-  },
-  {
-   "url": "https://joacaba.sc.gov.br/defesa-civil-de-joacaba-apresenta-estrutura-de-atuacao-e-reforca-acoes-preventivas-para-o-periodo-do-el-nino/"
-  },
-  {
-   "url": "https://portobelo.sc.gov.br/defesa-civil-de-porto-belo-reune-grac-para-alinhar-estrategias-preventivas-contra-impactos-do-el-nino-e-recebe-orientacoes-de-profissionais-da-amfri/"
-  },
-  {
-   "url": "https://portobelo.sc.gov.br/porto-belo-recebe-coordenador-regional-da-defesa-civil-para-alinhamentos-em-relacao-as-previsoes-do-el-nino/"
-  },
-  {
-   "url": "https://www.xaxim.sc.gov.br/uploads/sites/90/2023/06/Plano-Municipal-de-Contingencia-de-Protecao-e-Defesa-Civil.pdf"
-  },
-  {
    "url": "https://ibiam.sc.gov.br/uploads/sites/321/2025/05/PLANO-DE-CONTINGENCIA-DE-PROTECAO-E-DEFESA-CIVIL-FORMATADO.pdf"
   },
   {
-   "url": "https://arroiodosilva.sc.gov.br/noticia-642944/"
-  },
-  {
-   "url": "https://arroiodosilva.sc.gov.br/municipio-realiza-reuniao-para-alinhar-acoes-de-prevencao-aos-possiveis-efeitos-do-el-nino/"
-  },
-  {
    "url": "https://celsoramos.sc.gov.br/uploads/sites/408/2024/08/publicacao.pdf"
-  },
-  {
-   "url": "https://pmrr.natal.rn.gov.br/assets/arquivos/1_RELATORIO_1%20_-_PMRR_-_NATAL.pdf"
   },
   {
    "url": "https://alagoas.al.gov.br/noticia/alagoas-articula-acoes-para-enfrentar-impactos-do-el-nino-e-fortalecer-seguranca-hidrica"
@@ -964,9 +708,6 @@
    "url": "https://papanduva.atende.net/feed/rss"
   },
   {
-   "url": "https://apers.rs.gov.br/upload/arquivos/202407/08141514-nota-tecnica-salvamento-recuperacao-documentos-atingidos-enchentes.pdf"
-  },
-  {
    "url": "https://www.ciama.am.gov.br/wp-content/uploads/2020/10/Preliminar_PZFV_BIRD_Agosto_27.pdf"
   },
   {
@@ -1022,9 +763,6 @@
   },
   {
    "url": "https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1469219"
-  },
-  {
-   "url": "https://iuna.es.gov.br/noticia/703"
   },
   {
    "url": "https://jeceaba.mg.gov.br/jeceaba/index.php/pmsb"
@@ -1168,9 +906,6 @@
    "url": "https://guaraciaba.sc.gov.br/cidadao/pagina/plano-municipal-de-saneamento-basico"
   },
   {
-   "url": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=3303302&querystring=%22plano+de+conting%C3%AAncia%22+OR+plancon+OR+%22plano+municipal+de+prote%C3%A7%C3%A3o+e+defesa+civil%22&published_since=2025-10-01&excerpt_size=500&number_of_excerpts=1&size=4"
-  },
-  {
    "url": "https://jeceaba.mg.gov.br/jeceaba/index.php/principal/noticia/2829/Administração-Municipal-de-Jeceaba-dá-início-à-construção-do-Plano-Municipal-de-Educação-para-o-período-de-2027-a-2037"
   },
   {
@@ -1196,9 +931,6 @@
   },
   {
    "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SGL/2024/uf=AC/lote=1/part-00000-d6ff2750-bce1-41eb-a79e-6663000ae993.c000.csv"
-  },
-  {
-   "url": "https://www.gov.br/mme/pt-br/arquivos/do-05-11-2010-s1.pdf"
   },
   {
    "url": "https://ro.gov.br/"
@@ -1510,19 +1242,10 @@
    "url": "https://www.camaraigaratinga.mg.gov.br/"
   },
   {
-   "url": "https://montecarlo.sc.gov.br/"
-  },
-  {
    "url": "https://caatiba.ba.gov.br/"
   },
   {
    "url": "https://www.caatiba.ba.gov.br/"
-  },
-  {
-   "url": "https://www.pmsc.sc.gov.br/"
-  },
-  {
-   "url": "https://www.pmcordi.sc.gov.br/"
   },
   {
    "url": "https://cordilheiraalta.sc.gov.br/"
@@ -1531,28 +1254,13 @@
    "url": "http://cordilheiraalta.sc.gov.br/"
   },
   {
-   "url": "https://jundia.al.gov.br/"
-  },
-  {
-   "url": "https://passosmaia.sc.gov.br/"
-  },
-  {
    "url": "https://www.cordilheiraalta.sc.gov.br/"
   },
   {
    "url": "http://www.cordilheiraalta.sc.gov.br/"
   },
   {
-   "url": "https://morrogrande.sc.gov.br/"
-  },
-  {
-   "url": "https://peritiba.sc.gov.br/"
-  },
-  {
    "url": "https://sulbrasil.sc.gov.br/"
-  },
-  {
-   "url": "https://urupema.sc.gov.br/"
   },
   {
    "url": "https://vargem.sc.gov.br/"
@@ -1564,9 +1272,6 @@
    "url": "https://palmeira.sc.gov.br/"
   },
   {
-   "url": "https://mirimdoce.sc.gov.br/"
-  },
-  {
    "url": "https://riorufino.sc.gov.br/"
   },
   {
@@ -1574,15 +1279,6 @@
   },
   {
    "url": "https://flordosertao.sc.gov.br/"
-  },
-  {
-   "url": "https://saomigueldaboavista.sc.gov.br/"
-  },
-  {
-   "url": "https://lajeadogrande.sc.gov.br/"
-  },
-  {
-   "url": "https://www.castellobranco.sc.gov.br/"
   },
   {
    "url": "https://santiagodosul.sc.gov.br/"
@@ -2548,9 +2244,6 @@
    "url": "https://cachoeirasdemacacu.rj.gov.br/"
   },
   {
-   "url": "https://franciscosa.mg.gov.br/"
-  },
-  {
    "url": "https://pmaltoparaiso.ro.gov.br/"
   },
   {
@@ -2591,66 +2284,6 @@
   },
   {
    "url": "https://www.cachoeirasdemacacu.rj.gov.br/"
-  },
-  {
-   "url": "https://belmonte.sc.gov.br/"
-  },
-  {
-   "url": "https://bomjesus.sc.gov.br/"
-  },
-  {
-   "url": "https://bracodotrombudo.sc.gov.br/"
-  },
-  {
-   "url": "https://calmon.sc.gov.br/"
-  },
-  {
-   "url": "https://coronelmartins.sc.gov.br/"
-  },
-  {
-   "url": "https://ervalvelho.sc.gov.br/"
-  },
-  {
-   "url": "https://iraceminha.sc.gov.br/"
-  },
-  {
-   "url": "https://irati.sc.gov.br/"
-  },
-  {
-   "url": "https://jardinopolis.sc.gov.br/"
-  },
-  {
-   "url": "https://lindoiadosul.sc.gov.br/"
-  },
-  {
-   "url": "https://macieira.sc.gov.br/"
-  },
-  {
-   "url": "https://marema.sc.gov.br/"
-  },
-  {
-   "url": "https://montecastelo.sc.gov.br/"
-  },
-  {
-   "url": "https://painel.sc.gov.br/"
-  },
-  {
-   "url": "https://ranchoqueimado.sc.gov.br/"
-  },
-  {
-   "url": "https://santarosa.rs.gov.br/"
-  },
-  {
-   "url": "https://treviso.sc.gov.br/"
-  },
-  {
-   "url": "https://trezedemaio.sc.gov.br/"
-  },
-  {
-   "url": "https://trezetilias.sc.gov.br/"
-  },
-  {
-   "url": "https://www.bocaina.sc.gov.br/"
   },
   {
    "url": "https://web.archive.org/save/https://portaldatransparencia.gov.br/download-de-dados/transferencias/202610"
