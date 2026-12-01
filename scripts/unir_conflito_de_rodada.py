@@ -102,11 +102,11 @@ REGENERAVEIS = (
     "docs/MANIFEST_SHA256.txt", "docs/FILA_PISTAS.md", "data/pistas_revisao.json",
     "data/blog/posts.json", "data/cadencia_publicacao.json", "data/citacao_incompleta.json",
     "data/cobertura_declarada_uf.json", "data/enquadramento_card.json",
-    "data/financiamento/contadores_uf.json", "data/imprensa/semana.json", "data/indice.json",
+    "data/financiamento/contadores_uf.json", "data/financiamento/semana.json", "data/imprensa/semana.json", "data/indice.json",
     "data/log_buscas_resumo.json", "data/monitor_saude.json", "data/municipios_card.json",
     "data/municipios_prioritarios.json", "data/paralelo_v32.json", "data/resposta/municipios.json",
     "data/resposta/municipios_decretados.json", "data/resposta/por_uf.json",
-    "data/resposta/serie_semanal.json", "data/robustez_mc.json", "data/snapshot_feed.json",
+    "data/resposta/serie_semanal.json", "data/robustez_mc.json", "data/saude_desfechos/topo_saude.json", "data/snapshot_feed.json",
     "data/verificacao_municipal.json", "data/verificacao_resumo.json",
     "MARE_Indice_Documentacao.pdf", "METODOLOGIA.pdf",   # 07/11/2026: binários da cadeia (gerar_pdf_*.py)
     "indice-de-conteudo.html",   # 09/11/2026: gerado do catálogo (gerar_indice_de_conteudo.py); dois PRs de texto conflitavam nele
