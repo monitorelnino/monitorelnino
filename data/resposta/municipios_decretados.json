@@ -4686,10 +4686,11 @@
    "primeiro_decreto": "21/09/2026",
    "primeiro_reconhecimento": "21/09/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -4712,9 +4713,17 @@
      "data": "21/09/2026",
      "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
      "hash": "ba2282c059dc8ab061d4f54381741dd661bb0277eaa647ea4bbb4c13ea9ba1ba"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (DIOENET)",
+     "url": "https://plenussistemas.dioenet.com.br/public/uploads/diarios/2026/09/b26d0496fa34d450199b92a7ff8207a2.pdf",
+     "data": "21/09/2026",
+     "decreto": "Decreto municipal nº 4.164",
+     "hash": "f5b35a95d01f2913cf178e847de5fb4cf4d91a4353ba6f5c38a437b688e14d2d"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
