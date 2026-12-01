@@ -39,6 +39,7 @@ from __future__ import annotations
 import json
 import os
 import pathlib
+import re
 import shutil
 import subprocess
 import sys
@@ -1377,6 +1378,26 @@ def ensaio_main_se_sela(diz) -> bool:
     return True
 
 
+def ensaio_derivado_do_publicador_na_cadeia(diz) -> bool:
+    """34. Todo `gerar_*` que o publicador roda antes da cadeia está na cadeia (F110, 01/12/2026).
+
+    O elo de desfechos gravava semana nova da SRAG e só o publicador regerava o topo da Saúde: a
+    `main` ficava vermelha até a publicação seguinte. Fora da cadeia só o boletim (congelado por
+    edição) e o mapa do código; do topo, só a parte da Defesa civil, que mede o relógio real.
+    """
+    pub = (RAIZ / ".github/workflows/publicar_dados.yml").read_text(encoding="utf-8")
+    antes = pub[:pub.find("- name: Regenerar a cadeia canônica")]
+    cadeia = (RAIZ / "scripts/verificar_derivados.sh").read_text(encoding="utf-8").split('if [ "$MODO"')[0]
+    fora = sorted({m.split("/")[-1] for m in re.findall(r"python3 ([\w/]*gerar_\w+\.py)", antes)}
+                  - {"gerar_boletim.py", "gerar_codemap.py"}
+                  - set(re.findall(r"(gerar_\w+\.py)(?: --saude)? >/dev/null", cadeia)))
+    if fora:
+        diz(f"  ✗ derivado que o publicador regera e a cadeia não (F110): {fora}")
+        return False
+    diz("  ✓ todo derivado que o publicador regera antes da cadeia está na cadeia")
+    return True
+
+
 ENSAIOS = (
     ("dois elos em paralelo: zero conflito, zero perda", ensaio_dois_elos_em_paralelo),
     ("disparo duplicado: o segundo sai sem trabalho", ensaio_disparo_duplicado),
@@ -1420,6 +1441,7 @@ ENSAIOS = (
     ("31. o publicador segue o rebase e sela de novo sobre a main que andou", ensaio_publicador_segue_o_rebase),
     ("32. a válvula não comita o log da corrente", ensaio_valvula_nao_comita_o_log),
     ("33. a `main` se sela sozinha; selada, volta a ser estrita", ensaio_main_se_sela),
+    ("34. todo derivado que o publicador regera está na cadeia", ensaio_derivado_do_publicador_na_cadeia),
 )
 
 

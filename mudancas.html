@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>01/12/2026 · Topo da Saúde e cartões do Financiamento na cadeia de derivados (F110)</dt>
+      <dd>O elo de desfechos gravava semana nova da SRAG e só o publicador regerava o topo da Saúde: a `main` ficava vermelha até a publicação seguinte. `gerar_topo_das_paginas.py --saude` (pelo corte, #2279) e `gerar_financiamento_semana.py` entram em `verificar_derivados.sh` e em `REGENERAVEIS`; o topo da Defesa civil segue no publicador. F110 no catálogo; caso 34 no ensaio da noite.</dd>
       <dt>01/12/2026 · Saúde: cartão de dias de calor severo ou extremo</dt>
       <dd>O cartão de internações por T67 (1 a 3 por mês no país) sai da segunda camada de desfechos. Entra &quot;Dias de calor severo ou extremo no ciclo&quot;, lido da série diária do Painel Nacional de Excesso de Calor: dias, desde 29/06, com ao menos um município do território em classe severa ou extrema, entre os dias lidos. Território sem leitura declara a lacuna. +26/−9 linhas.</dd>
       <dt>01/12/2026 · Topo da Saúde pelo corte (F110)</dt>
@@ -162,8 +164,6 @@
       <dd>A busca no arquivo da web (Wayback Machine e Common Crawl) deixava de ser feita quando o site da prefeitura recusava o robô de fora do país, porque o endereço não se confirmava. Agora o endereço se confirma pela cópia que a ponte traz do Brasil.</dd>
       <dt>26/11/2026 · lote J18 grava periodicamente e isola falha por documento</dt>
       <dd>O lote da rodada paralela J18 gravava só no fim: a produção da válvula de 26/11 bateu no prazo de 150 min e não salvou nada. Agora grava a cada 2 minutos. Um PDF quebrado não derruba mais o lote: a falha vai para sem_leitura com a causa. Duas travas novas no autoteste do juiz. Produção e índice não mudam.</dd>
-      <dt>26/11/2026 · Pedidos à ponte para sites de prefeitura de SP</dt>
-      <dd>Entram na fila da ponte no Brasil as páginas de defesa civil e as buscas por plano de contingência de 88 sites de prefeitura de São Paulo que recusavam o robô de fora do país e abrem a partir do Brasil.</dd>
     </dl>
   </section>
 </main>

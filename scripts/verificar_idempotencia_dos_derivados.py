@@ -241,6 +241,7 @@ def main(argv: list) -> int:
             arq.write_bytes(guardado)
 
     sem = derivados_sem_politica(escritos, lambda c: ve.resolvido_pelo_resolvedor(c, classes), refaz_do_zero)
+    regenerar()   # apagar `data/meta.json` deixava selos e dados abertos sem corte na árvore
     if sem:
         print(f"✗ DERIVADOS SEM POLÍTICA DE CONFLITO: {len(sem)} arquivo(s) que a cadeia refaz do zero e "
               "o elo commita, fora de REGENERAVEIS (`scripts/unir_conflito_de_rodada.py`):")
