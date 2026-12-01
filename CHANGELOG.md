@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-12-01 · #PR · Saúde: cartão de dias de calor severo ou extremo
+## 2026-12-01 · #2281 · Saúde: cartão de dias de calor severo ou extremo
 O cartão de internações por T67 (1 a 3 por mês no país) sai da segunda camada de desfechos. Entra "Dias de calor severo ou extremo no ciclo", lido da série diária do Painel Nacional de Excesso de Calor: dias, desde 29/06, com ao menos um município do território em classe severa ou extrema, entre os dias lidos. Território sem leitura declara a lacuna. +26/−9 linhas.
 
 ## 2026-12-01 · #2279 · Topo da Saúde pelo corte (F110)
