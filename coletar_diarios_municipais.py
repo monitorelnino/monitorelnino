@@ -24,7 +24,7 @@ USO
 import json, math, re, sys, time, urllib.parse, urllib.error
 from datetime import date, timedelta
 import funil
-from coletores_base import (carimbar_atos, buscar, preservar_evidencia, preservar_texto_integral, log_busca,
+from coletores_base import (TERMO_EMERGENCIA, TERMO_CALAMIDADE, TERMO_PLANO, carimbar_atos, buscar, preservar_evidencia, preservar_texto_integral, log_busca,
                             registrar_lacuna, marcar_fonte_consultada, referencia_ibge, ler, gravar,
                             DECISOES_LOG, decretos_declaratorios,
                             abrir_lote_log, fechar_lote_log, descarregar_lote_log,
@@ -59,7 +59,7 @@ TERMOS_RESPOSTA = ['"situação de emergência"', '"estado de calamidade públic
 TERMOS_PISTA = ['"plano de contingência"', '"El Niño"', '"plano de ação"',
                 '"PLANCON"', '"PLAMCON"', '"PLACON"',
                 '"plano operacional"', '"plano preventivo"', '"plano de enfrentamento"']
-PAD_PLANO = re.compile(r"plano\s+(?:municipal\s+)?de\s+conting[êe]ncia[^.]{0,160}", re.I)
+PAD_PLANO = re.compile(TERMO_PLANO + r"[^.]{0,160}", re.I)
 
 
 def ordem_prioridade(por_cod: dict, cadastro: dict, pop: dict) -> list:
@@ -380,6 +380,14 @@ def autoteste() -> int:
         d, p = classificar_trechos(parse_qd(FIX)); return len(d) == 1 and d[0]["decreto"] == "Decreto municipal nº 987/2026" and len(p) == 1
     def t2():  # negativo: decreto sem número não entra como ato
         d, _ = classificar_trechos([{"data": "2026-08-30", "url": "", "trechos": ["Decreta situação de emergência."]}]); return d == []
+    def t2b():  # texto de OCR (Fronteiras/PI, 01/12/2026): palavra partida, "N .0", cidade e data na epígrafe
+        ocr = ("DECRETO N .0 025/2026\n\nFronteiras/PI, 13 de Julho de 2026.\nDECLARA SIT UAÇÃO ANORMAL,\n"
+               "CARACTERIZADA COMO SITUAÇÃO\nDE EMERG ÊNCIA, NAS AREAS DO\nMUNICIPIO AFETADAS PELA ESTIAGEM")
+        d, _ = classificar_trechos([{"data": "2026-07-15", "url": "", "trechos": [ocr]}])
+        econ = ocr.replace("ÊNCIA, NAS", "ÊNCIA ECONÔMICA NAS")
+        d2, _ = classificar_trechos([{"data": "2026-07-15", "url": "", "trechos": [econ]}])
+        return (len(d) == 1 and d[0]["decreto"] == "Decreto municipal nº 025/2026" and d[0]["tipo"] ==
+                "situação de emergência" and d[0]["data_ato"] == "13/07/2026" and d2 == [])
     def t3():
         por = {"1": {"uf": "SC"}, "2": {"uf": "RS"}, "3": {"uf": "SC"}}
         o = ordem_prioridade(por, {"ordem_prioridade_uf_por_percentual": ["SC", "RS"]}, {"1": 10, "3": 500})
@@ -624,6 +632,7 @@ def autoteste() -> int:
         finally:
             globals().update(real)
     return rodar_autoteste({"classifica decreto com nº e pista de plano": t1, "negativo: decreto sem número": t2,
+                            "decreto em texto de OCR (palavra partida, epígrafe com cidade e data)": t2b,
                             "prioridade: UF do cadastro, depois população": t3,
                             "negativo: UF fora da lista curada entra por percentual, não em balde indefinido": t3b,
                             "negativo: resposta nula": t4,
