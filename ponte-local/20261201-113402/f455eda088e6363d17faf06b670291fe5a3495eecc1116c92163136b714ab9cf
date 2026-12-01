@@ -1,0 +1,151 @@
+	
+<!--
+	(c) SH3 Informática LTDA - Sistemas para Gestão Pública
+		Telefone: (32) 3379-3100
+-->
+<HTML>
+	<LINK REL='stylesheet' href="/css/Padrao.css?a=b">
+	<LINK REL='stylesheet' href='/css/Listbox.css'>
+	
+	<script type="text/javascript" src="/js/Funcoes.js"></script>		
+	<title>Contracheque / IRRF</title>
+	
+	<meta http-equiv="Cache-Control" content="no-cache, private, no-store, must-revalidate">
+	<meta http-equiv="Pragma" content="no-cache">
+	<meta http-equiv="Expires" content="-1">
+	<meta name="CNPJ_PREF" content="18557579000153">
+	<meta name="ID10_CLT" content="2001040025">
+	<META NAME="GOOGLEBOT" CONTENT="NOARCHIVE"> 
+		
+<BODY>
+	
+
+<CENTER>		
+
+<TABLE align='center' id='Cabecalho'>
+	<TR><TD><span class='titulocliente'>Prefeitura Municipal de Tiradentes</span><BR><span class='titulosistema'>Contracheque e Demonstrativo de IRRF</span></TD></TR>	
+</TABLE>
+
+<TABLE align='center' cellpadding='0' cellspacing='0' style='background-color:#FFF;'>
+	<TR>
+		<TD class='topomenu'>Tiradentes / MG&nbsp; &nbsp; &nbsp; &nbsp; 01/12/2026 08:34:21</TD>
+	</TR>
+	<TR style='height:300px'>	
+		<TD style='vertical-align:top; width:1000px'>
+			
+<SCRIPT>
+	function Logar(){
+		submeter("flogin");
+	}
+</SCRIPT>
+
+<DIV style='padding:5px'>
+
+<DIV class='titulo_pagina'>Consulta ao Contracheque e I.R.R.F</DIV>
+
+<!-- modal-aviso.php -->
+<style>
+    .modal-overlay {
+        display: none;
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        z-index: 999;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .modal {
+        background: #fff3cd;
+        padding: 20px;
+        border-radius: 8px;
+        max-width: 400px;
+        width: 90%;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        text-align: center;
+        border: 3px solid #856404;
+    }
+
+    .modal p {
+        margin: 15px 0;
+        color: #666;
+        font-size: 16px;
+    }
+
+    .modal button {
+        padding: 10px 20px;
+        background-color: #2196F3;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    .modal button:hover {
+        background-color: #1976D2;
+    }
+
+    .box-aviso {
+        position: relative;
+        padding: .75rem 1.25rem;
+        margin-bottom: 1rem;
+        border: 1px solid transparent;
+        border-top-color: transparent;
+        border-right-color: transparent;
+        border-bottom-color: transparent;
+        border-left-color: transparent;
+        border-radius: .25rem;
+        color: #856404;
+        background-color: #fff3cd;
+        border-color: #fff3cd;
+    }
+</style>
+
+<div class="modal-overlay" id="modal-aviso">
+    <div class="modal">
+       <div class="box-aviso">
+            <h1>Manutenção Programada</h1>
+            <p id="modal-message">
+                Nosso site ficará indisponível na <strong>quinta-feira, 17/07/2025</strong>, das <strong>18h às 22h</strong>, 
+                para uma manutenção programada.<br>
+                Pedimos desculpas por qualquer inconveniente e agradecemos sua compreensão.
+            </p>
+            <button onclick="fecharModalAviso()">Entendi</button>
+        </div>
+        
+        <!-- <button onclick="fecharModalAviso()">Entendi</button> -->
+    </div>
+</div>
+
+<script>
+    function abrirModalAviso() {
+        document.getElementById('modal-aviso').style.display = 'flex';
+    }
+
+    function fecharModalAviso() {
+        document.getElementById('modal-aviso').style.display = 'none';
+    }
+</script>
+<P>Seja bem-vindo ao sistema de consulta da 2º via do contracheques e I.R.R.F. Informe seu CPF e senha abaixos.</P>
+
+<P>
+<P><TABLE class='sugestao' width='100%'><TR><TD width='1'><img src='/Imagens/Sugestao.gif'></TD><TD>A senha web é definida, inicialmente, junto ao Departamento Pessoal, no próprio cadastro de funcionários no sistema de DP. Consulte o responsável para maiores informações.</TD></TD></TR></TABLE><P></P>
+
+<FORM method='post' action='exec_login.php' id='flogin'>
+	<TABLE class='panel' align='center'>
+				<TR><TD>CPF</TD><TD><input autocomplete='off' type='TEXT' name='CPF_FUNC' id='CPF_FUNC'></TD></TR>
+		<TR><TD>Senha Web</TD><TD><input autocomplete='off' type='password' name='STR_SEN'></TD></TR>
+		<TR><TD colspan='2' style='text-align:right'><a href='javascript:Logar()'><img src='/Imagens/Entrar.gif'></a></TD></TR>
+	</TABLE>
+</FORM>
+
+<SCRIPT>
+	document.getElementById('CPF_FUNC').focus();
+</SCRIPT>	
+</DIV></TD></TR>
+<TR style='height:1px'><TD id='Rodape'>Versão 2026.08.24<BR>(c) 2026 - <a style='color:#FFF' href='http://www.sh3.com.br' target='_blank'>SH3 Informática LTDA</a></TD></TR>
+</TABLE>
+</CENTER>
+</BODY>
+</HTML>

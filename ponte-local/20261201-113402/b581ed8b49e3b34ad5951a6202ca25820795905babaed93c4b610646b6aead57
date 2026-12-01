@@ -1,0 +1,1232 @@
+<!--
+	Portal da Transparência, Contas Públicas e Tempo Real
+	(c) 2013-2016 - SH3 Informática LTDA	
+	(32) 3379-3100
+-->
+	
+<!DOCTYPE HTML>
+
+<HTML lang="pt">
+	<HEAD>
+		<TITLE>Portal da Transparência :: Saiba como seu dinheiro está sendo utilizado</TITLE>
+		<script type="text/javascript" src="/fsmenu/fsmenu.js" ></script>	
+		<link rel="stylesheet" type="text/css" id="listmenu-o" href="/fsmenu/listmenu_o.css">
+		<link rel="stylesheet" type="text/css" id="fsmenu-fallback" href="/fsmenu/listmenu_fallback.css" >			
+		
+		<meta name='CNPJ_PREF' content='18557579000153'>
+		<LINK REL="STYLESHEET" HREF="/css/Padrao.css?CSS=2026120108">	
+		<LINK REL="STYLESHEET" HREF="/css/Diaria.css?CSS=2026120108">	
+		<LINK REL="STYLESHEET" HREF="/css/Cores.css.php?CSS=20261201">	
+		<LINK REL="STYLESHEET" HREF="/css/Aguarde.css?CSS=20261201">	
+		<LINK REL="STYLESHEET" HREF="/css/Graficos.css?CSS=20261201">
+		<LINK REL="STYLESHEET" HREF="/css/Badges.css?CSS=20261201">
+		<LINK rel="STYLESHEET" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+		<script src="/js/Funcoes.js?20261201"></script>
+		<script src="/js/Funcoes.js.php?20261201"></script>
+		<script src="/js/Mascara.js"></script>				
+		<script src="/js/Aguarde.js"></script>				
+		<script src="/js/jquery1.8.2.js"></script>			
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Portal da Transparência">
+		<meta name="keywords" content="Portal da Transparência, Contas Públicas e Tempo Real">
+		<meta name="author" content="SH3 Informática LTDA: Sistemas Para Gestão Pública">
+		<LINK rel="shortcut icon"  type="image/x-icon" href="/favicon.ico">
+		<script src="/js/chart_js/chartjs.4.2.1.min.js"></script>
+		<script src="/js/chart_js/chartjs.plugin.datalabels.2.2.0.js"></script>
+
+				<meta property="og:url" content="http://ptn.tiradentes.mg.gov.br">
+		<meta property="og:description" content="Despesas, Receitas, Licitações, Folha Salarial, Contratos e Aditivos...">
+		<meta property="og:title" content="Portal da Transparência: Saiba como seu dinheiro está sendo utilizado!">
+		<meta name="Description" CONTENT="Despesas, Receitas, Licitações, Folha Salarial, Contratos e Aditivos...">	
+	
+	</HEAD>	
+
+
+
+<BODY class='body_principal'>
+	<H1 style='width:0px; height:0px; padding:0px; margin:0px;font-size:0%'>Portal da Transparência</H1>
+
+
+	<div id="barra">
+	
+		<nav>
+			<ul class="list">
+					<li><a href="#contenedorBusca"></a></li>
+					<li class="list-item first"><a href='https://www.gov.br/governodigital/pt-br/acessibilidade-digital' target='_blank' class="link-barra" alt="Acessibilidade" title="Acessibilidade"><img class='list-img' src="/Imagens/acessibilidade.png" width="20px"><span id="texto-item">Acessibilidade</span></a></li>
+					<li class="list-item"><a href="javascript:contraste();" class="link-barra"><img class='list-img' src="/Imagens/contraste.png" width="20px" alt="Contraste" title="Contraste"><span id="texto-item">Alto Contraste</span></a></li>
+					<li class="list-item"><a href="javascript:alterarFonte(1);" class="link-barra"><img class='list-img' src="/Imagens/zoomin.png" width="20px" alt="Zoom" title="Mais Zoom"><span id="texto-item">Mais Zoom</span></a></li>
+					<li class="list-item"><a href="javascript:alterarFonte(-1);" class="link-barra"><img class='list-img' src="/Imagens/zoomout.png" width="20px" alt="Zoom" title="Menos Zoom"><span id="texto-item">Menos Zoom</span></a></li>
+					<li class="list-item"><a href="javascript:restaurarFonte();" class="link-barra"><img class='list-img' src="/Imagens/reset.png" width="20px" alt='Zoom Padrão' title='Zoom Padrão'><span id="texto-item">Zoom Padrão</span></a></li>
+					<li class="list-item"><a href='https://www.gov.br/governodigital/pt-br/vlibras/' target='_blank' class="link-barra"><img class='list-img' src="/Imagens/Libras.png" width="25px" alt='VLibras' title='VLibras'><span id="texto-item">Acessível em Libras</span></a></li>
+					<li class="list-item"><a href='https://radardatransparencia.atricon.org.br/' target='_blank' class="link-barra"><img class='list-img' src="/Imagens/Radar-da-Transparencia-Publica.png" width="25px" alt='Radar da transparência pública' title='Radar da transparência pública'><span id="texto-item">Radar da transparência pública</span></a></li>
+			</ul>
+		</nav>
+	
+	</div>
+
+
+
+<SCRIPT>
+
+	function ObterContenedor(URL){
+		if(URL != ""){
+			document.location = "/" + URL;
+		}
+	}
+
+</SCRIPT>
+
+<!-- <DIV> -->
+
+<!-- Requere consorcio mas nao eh consorcio --><!-- Requere consorcio mas nao eh consorcio --><!-- Requere consorcio mas nao eh consorcio --><!-- Requere consorcio mas nao eh consorcio -->	
+	<DIV id="contenedor_aguarde">
+		<DIV id="interior_aguarde">Aguarde...</DIV>
+	</DIV>
+
+<DIV id='cabecalho'>
+    <DIV id='titulo-cabecalho'>
+        <DIV class='diagonal'>
+            <DIV class='linha_corte'><div class='texto'>SAIBA COMO SEU DINHEIRO ESTÁ SENDO UTILIZADO!</div></DIV>
+            <DIV id='titulo_conteudo'>
+			<a href="/" class="link-home" alt="Página Inicial" title="Página Inicial">
+				<DIV class="logo">
+						<img alt='Brasão' src='/Especifico_Cliente/18557579000153/Brasao/brasao.png'>				</DIV>
+				<DIV class='titulo'>
+					PORTAL DA TRANSPARÊNCIA <br>
+					Prefeitura Municipal de Tiradentes / MG				</DIV>
+			</a>
+		</DIV>
+        </DIV>
+    </DIV>
+
+    <DIV id="icones">
+    <div class="topMenu"><div class="itemTopMenu fundo_item sombra">
+	  	 					<a href='javascript:ObterContenedor("Principal")'  onclick='registraClique("Principal");' title=''> 
+	  	 					<div class="icone_itemTopMenu"><img src="/Imagens/home.png" alt="Clique!"></div>
+  	 						<div class="titulo_itemTopMenu"><strong>Início</strong></div>
+  	 					</a>
+	  	 			  </div><div class="itemTopMenu fundo_item sombra">
+	  	 					<a href='javascript:ObterContenedor("Mapa")' onclick='registraClique("Mapa");' title=''> 
+	  	 					<div class="icone_itemTopMenu"><img src="/Imagens/Mapa.png" alt="Clique!"></div>
+  	 						<div class="titulo_itemTopMenu"><strong>Mapa do Site</strong></div>
+  	 					</a>
+	  	 			  </div><div class="itemTopMenu fundo_item sombra">
+	  	 					<a href='javascript:ObterContenedor("Legislacao")' onclick='registraClique("Legislacao");' title=''> 
+	  	 					<div class="icone_itemTopMenu"><img src="/Imagens/legislacao.png" alt="Clique!"></div>
+  	 						<div class="titulo_itemTopMenu"><strong>Legislação</strong></div>
+  	 					</a>
+	  	 			  </div><div class="itemTopMenu fundo_item sombra">
+	  	 					<a href='javascript:ObterContenedor("Links_Uteis")' onclick='registraClique("Links_Uteis");' title='Links úteis'> 
+	  	 					<div class="icone_itemTopMenu"><img src="/Imagens/linkutil.png" alt="Clique!"></div>
+  	 						<div class="titulo_itemTopMenu"><strong>Links Úteis</strong></div>
+  	 					</a>
+	  	 			  </div><div class="itemTopMenu fundo_item sombra">
+	  	 					<a href='javascript:ObterContenedor("Glossario")' onclick='registraClique("Glossario");' title='Dicionário de palavras'> 
+	  	 					<div class="icone_itemTopMenu"><img src="/Imagens/glossario.png" alt="Clique!"></div>
+  	 						<div class="titulo_itemTopMenu"><strong>Glossário</strong></div>
+  	 					</a>
+	  	 			  </div><div class="itemTopMenu fundo_item sombra">
+	  	 					<a href='javascript:ObterContenedor("Fale_Conosco")' onclick='registraClique("Fale_Conosco");' title='Mande sua mensagem'> 
+	  	 					<div class="icone_itemTopMenu"><img src="/Imagens/faleconosco.png" alt="Clique!"></div>
+  	 						<div class="titulo_itemTopMenu"><strong>Fale Conosco</strong></div>
+  	 					</a>
+	  	 			  </div></div>    </DIV>
+</DIV> 
+
+
+<DIV class='linha_corte'></DIV>
+
+<!-- Acessibilidade 
+<DIV id='contenedorAcessibilidade'></DIV>
+<SCRIPT>
+	$("#contenedorAcessibilidade").load("/Acessibilidade.php");
+</SCRIPT>
+-->
+
+
+<div id='area-banner-top'>
+	</div>
+
+
+	
+	
+	<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+	<!-- VLibras -->
+	<div vw class="enabled">
+	    <div vw-access-button class="active"></div>
+	    <div vw-plugin-wrapper>
+	      <div class="vw-plugin-top-wrapper"></div>
+	    </div>
+	</div>
+
+	<script>
+	  new window.VLibras.Widget('https://vlibras.gov.br/app');
+	</script>	
+<DIV class='branco'>
+<!-- modal-aviso.php -->
+<style>
+    .modal-overlay {
+        display: none;
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        z-index: 999;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .modal {
+        background: #fff3cd;
+        padding: 20px;
+        border-radius: 8px;
+        max-width: 400px;
+        width: 90%;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        text-align: center;
+        border: 3px solid #856404;
+    }
+
+    .modal p {
+        margin: 15px 0;
+        color: #666;
+        font-size: 16px;
+    }
+
+    .modal button {
+        padding: 10px 20px;
+        background-color: #2196F3;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    .modal button:hover {
+        background-color: #1976D2;
+    }
+
+    .box-aviso {
+        position: relative;
+        padding: .75rem 1.25rem;
+        margin-bottom: 1rem;
+        border: 1px solid transparent;
+        border-top-color: transparent;
+        border-right-color: transparent;
+        border-bottom-color: transparent;
+        border-left-color: transparent;
+        border-radius: .25rem;
+        color: #856404;
+        background-color: #fff3cd;
+        border-color: #fff3cd;
+    }
+</style>
+
+<div class="modal-overlay" id="modal-aviso">
+    <div class="modal">
+       <div class="box-aviso">
+            <h1>Manutenção Programada</h1>
+            <p id="modal-message">
+                Nosso site ficará indisponível na <strong>quinta-feira, 17/07/2025</strong>, das <strong>18h às 22h</strong>, 
+                para uma manutenção programada.<br>
+                Pedimos desculpas por qualquer inconveniente e agradecemos sua compreensão.
+            </p>
+            <button onclick="fecharModalAviso()">Entendi</button>
+        </div>
+        
+        <!-- <button onclick="fecharModalAviso()">Entendi</button> -->
+    </div>
+</div>
+
+<script>
+    function abrirModalAviso() {
+        document.getElementById('modal-aviso').style.display = 'flex';
+    }
+
+    function fecharModalAviso() {
+        document.getElementById('modal-aviso').style.display = 'none';
+    }
+</script>
+<script>
+    $(document).ready(function(){
+        $("#palavra").focus();
+    });
+
+	function normalizarTexto(texto){
+		return texto
+			.normalize("NFD")
+			.replace(/[\u0300-\u036f]/g, "")
+			.toLowerCase();
+	}
+
+	function palavraParecida(palavra, termo) {
+		if (palavra === termo) {
+			return true;
+		}
+
+		var distancia = levenshtein(palavra, termo);
+		var tamanhoMaior = Math.max(palavra.length, termo.length);
+
+		if (tamanhoMaior <= 4) {
+			return distancia <= 1;
+		}
+
+		if (tamanhoMaior <= 7) {
+			return distancia <= 2;
+		}
+
+		return distancia <= 2;
+	}
+
+	function levenshtein(a, b) {
+		var matriz = [];
+
+		for (var i = 0; i <= b.length; i++) {
+			matriz[i] = [i];
+		}
+
+		for (var j = 0; j <= a.length; j++) {
+			matriz[0][j] = j;
+		}
+
+		for (var i = 1; i <= b.length; i++) {
+			for (var j = 1; j <= a.length; j++) {
+				if (b.charAt(i - 1) === a.charAt(j - 1)) {
+					matriz[i][j] = matriz[i - 1][j - 1];
+				} else {
+					matriz[i][j] = Math.min(
+						matriz[i - 1][j] + 1,
+						matriz[i][j - 1] + 1,
+						matriz[i - 1][j - 1] + 1
+					);
+				}
+			}
+		}
+
+		return matriz[b.length][a.length];
+	}
+
+    function ValidarBuscar(event) {
+        var termo = normalizarTexto($("#palavra").val().trim());
+
+        if (termo === "") {
+            $('.itensInicio').removeClass('modo-busca');
+            $('.bloco_categoria').show();
+            $('.itemInicio').show();
+            $('.nenhum_resultado').hide();
+            return;
+        }
+
+        $('.itensInicio').addClass('modo-busca');
+        var encontrouLocal = false;
+
+        $('.itemInicio').each(function() {
+            var tituloCard = normalizarTexto($(this).find('.titulo_item').text());
+			var descricaoCard = normalizarTexto($(this).find('.desc_item').text());
+			var textoCard = tituloCard + ' ' + descricaoCard;
+
+			var palavrasCard = textoCard.split(/\s+/);
+       		var encontrou = false;
+            
+            if (textoCard.indexOf(termo) > -1) {
+				encontrou = true;
+			} else {
+				for (var i = 0; i < palavrasCard.length; i++) {
+					var palavra = palavrasCard[i].replace(/[^\wÀ-ÿ]/g, '');
+
+					if (palavraParecida(palavra, termo)) {
+						encontrou = true;
+						break;
+					}
+				}
+			}
+
+			if (encontrou) {
+				$(this).show();
+				encontrouLocal = true;
+			} else {
+				$(this).hide();
+			}
+        });
+
+        $('.bloco_categoria').each(function() {
+            $(this).toggle($(this).find('.itemInicio:visible').length > 0);
+        });
+
+        if (!encontrouLocal) {
+            $('.nenhum_resultado').show();
+        } else {
+            $('.nenhum_resultado').hide();
+        }
+    }
+</script>
+
+<div class="contenedor-itens-e-graficos">
+                <div class="itensInicio">
+                    <div class="area_busca_bloco" >
+                        <div class="area_busca">
+                            <input type="text" autocomplete="off" name="palavra" id="palavra" onkeyup="ValidarBuscar(event)" title="Busca"  placeholder="O que você procura? Ex: folha salarial, licitações...">
+                        </div>
+                        <div class="texto_atualizacao">
+                            <a href="/Estatisticas" title="Ver histórico de atualizações">
+                                <!-- Ícone de atualização SVG inline -->
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-top: -2px; margin-right: 4px;"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                                Dados atualizados em: 01/12/2026 08:19:17
+                            </a>
+                        </div>
+                    </div>
+					
+					<!-- Novo aviso para o cidadão -->
+                    <div class="aviso_categorias">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-top: -3px; margin-right: 6px;"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                        Para facilitar a sua pesquisa, as informações abaixo estão organizadas em blocos por assuntos
+                    </div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Informações Institucionais</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a  href='http://tiradentes.mg.gov.br/pagina/7301/Concursos%20&%20Processos%20Seletivos' onclick='registraClique("Concursos_Publicos");' title='Acesso a página de concursos públicos e processos seletivos, em andamento ou realizados.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/concursos.png" alt="Clique! ">
+                                                            <span class="categoria_item">Informações Institucionais</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Concursos Públicos e Processos Seletivos</strong></div>
+                                                        <div class="desc_item">
+                                                        Acesso a página de concursos públicos e processos seletivos, em andamento ou realizados.
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>    Acesso à Informação    </div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Sobre_LAI")' onclick='registraClique("Sobre_LAI");' title='Todas as informações produzidas ou sob guarda do poder público são públicas e, portanto, acessíveis a todos os cidadãos, ressalvadas as informações pessoais e as hipóteses de sigilo legalmente estabelecidas. '> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/esic.png" alt="Clique! ">
+                                                            <span class="categoria_item">    Acesso à Informação    </span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Sobre a Lei de Acesso à Informação</strong></div>
+                                                        <div class="desc_item">
+                                                        Todas as informações produzidas ou sob guarda do poder público são públicas e, portanto, acessíveis a todos os cidadãos, ressalvadas as informações pessoais e as hipóteses de sigilo legalmente estabelecidas. 
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a  onclick='registraClique("http://ouvidoria.tiradentes.mg.gov.br/");' href='http://ouvidoria.tiradentes.mg.gov.br/' title='Acesso ao Sistema de Informações ao cidadão.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/esic.png" alt="Clique! ">
+                                                            <span class="categoria_item">    Acesso à Informação    </span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Acesso ao SIC</strong></div>
+                                                        <div class="desc_item">
+                                                        Acesso ao Sistema de Informações ao cidadão.<div class='area_atendimento'>
+                                        <DIV style='font-weight:bold'>Atendimento Presencial</DIV>
+                                        <DIV>Prefeitura Municipal</DIV>
+                                        <DIV>Rua Belica, nº 90</DIV>
+                                        <DIV>De segunda a sexta, das 8h as 17h</DIV>
+                                        <DIV>(32) 3355-1412</DIV>
+                                    </div>
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("LGPD")' onclick='registraClique("LGPD");' title='Lei Geral de Proteção de Dados Pessoais'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/licitacao.png" alt="Clique! ">
+                                                            <span class="categoria_item">    Acesso à Informação    </span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>LGPD</strong></div>
+                                                        <div class="desc_item">
+                                                        Lei Geral de Proteção de Dados Pessoais
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Obras_Publicas")'  onclick='registraClique("Obras_Publicas");' title='Informações referentes a Obras Públicas em andamento ou finalizadas no município de acordo com os dados enviados junto ao SISOP-MG (Serviços e Obras Públicas).'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/obras.png" alt="Clique! ">
+                                                            <span class="categoria_item">    Acesso à Informação    </span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Obras Públicas</strong></div>
+                                                        <div class="desc_item">
+                                                        Informações referentes a Obras Públicas em andamento ou finalizadas no município de acordo com os dados enviados junto ao SISOP-MG (Serviços e Obras Públicas).
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Gastos_Publicidade2")'  onclick='registraClique("Gastos_Publicidade2");' title='Gastos com publicidade realizados pela administração pública.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/gastospublicidade.png" alt="Clique! ">
+                                                            <span class="categoria_item">    Acesso à Informação    </span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Gastos com Publicidade</strong></div>
+                                                        <div class="desc_item">
+                                                        Gastos com publicidade realizados pela administração pública.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Bens")'  onclick='registraClique("Bens");' title='Relação de bens patrimoniais destinados a execução dos serviços administrativos e serviços públicos em geral.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/bens.png" alt="Clique! ">
+                                                            <span class="categoria_item">    Acesso à Informação    </span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Bens Patrimoniais</strong></div>
+                                                        <div class="desc_item">
+                                                        Relação de bens patrimoniais destinados a execução dos serviços administrativos e serviços públicos em geral.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("api/relatorios/manual_relatorios")'  onclick='registraClique("api/relatorios/manual_relatorios");' title='Conjunto de dados públicos acessíveis via API, com retorno em JSON padronizado, contendo mensagens, erros e resultados.
+Permite consulta direta a relatórios e dados complementares da administração pública, de forma aberta e estruturada.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/relatorio.png" alt="Clique! ">
+                                                            <span class="categoria_item">    Acesso à Informação    </span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Dados Abertos</strong></div>
+                                                        <div class="desc_item">
+                                                        Conjunto de dados públicos acessíveis via API, com retorno em JSON padronizado, contendo mensagens, erros e resultados.
+Permite consulta direta a relatórios e dados complementares da administração pública, de forma aberta e estruturada.
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Licitações e Contratos</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Licitacao")'  onclick='registraClique("Licitacao");' title='Procedimento administrativo formal em que a Administração Pública convoca, mediante condições estabelecidas em ato próprio (edital ou convite), empresas interessadas na apresentação de propostas para o oferecimento de bens e/ou serviços.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/licitacao.png" alt="Clique! ">
+                                                            <span class="categoria_item">Licitações e Contratos</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Licitações</strong></div>
+                                                        <div class="desc_item">
+                                                        Procedimento administrativo formal em que a Administração Pública convoca, mediante condições estabelecidas em ato próprio (edital ou convite), empresas interessadas na apresentação de propostas para o oferecimento de bens e/ou serviços.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Contrato_e_Aditivos")'  onclick='registraClique("Contrato_e_Aditivos");' title='Contratos firmados entre a administração pública e os vencedores dos procedimentos licitatórios, bem como seus respectivos aditivos e as atas de registro de preço.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/contrato.png" alt="Clique! ">
+                                                            <span class="categoria_item">Licitações e Contratos</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Contratos, Atas de Registro de Preços e Aditivos</strong></div>
+                                                        <div class="desc_item">
+                                                        Contratos firmados entre a administração pública e os vencedores dos procedimentos licitatórios, bem como seus respectivos aditivos e as atas de registro de preço.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Compras_Realizadas")'  onclick='registraClique("Compras_Realizadas");' title='Compras e/ou serviços efetuados pela Administração Pública, por meio de procedimento licitatório e serviços prestados.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/conta.png" alt="Clique! ">
+                                                            <span class="categoria_item">Licitações e Contratos</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Compras e Serviços</strong></div>
+                                                        <div class="desc_item">
+                                                        Compras e/ou serviços efetuados pela Administração Pública, por meio de procedimento licitatório e serviços prestados.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Licitacao_Pandemia_Covid19")'  onclick='registraClique("Licitacao_Pandemia_Covid19");' title='Procedimento administrativo formal em que a Administração Pública convoca empresas interessadas na apresentação de propostas para o fornecimento de bens e/ou serviços. Informações exclusivas a respeito do combate à Pandemia de COVID-19, incluindo as dispensas aplicadas a Lei 13.979/2020.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/covid19.png" alt="Clique! ">
+                                                            <span class="categoria_item">Licitações e Contratos</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Contratações - Pandemia COVID-19</strong></div>
+                                                        <div class="desc_item">
+                                                        Procedimento administrativo formal em que a Administração Pública convoca empresas interessadas na apresentação de propostas para o fornecimento de bens e/ou serviços. Informações exclusivas a respeito do combate à Pandemia de COVID-19, incluindo as dispensas aplicadas a Lei 13.979/2020.
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Receitas e Despesas</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Tempo_Real_Receitas")'  onclick='registraClique("Tempo_Real_Receitas");' title='Dados relativos ao lançamento e o recebimento de toda a receita das unidades gestoras, inclusive referente a recursos extraordinários.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/receita_2.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Receitas</strong></div>
+                                                        <div class="desc_item">
+                                                        Dados relativos ao lançamento e o recebimento de toda a receita das unidades gestoras, inclusive referente a recursos extraordinários.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Tempo_Real_Despesa")'  onclick='registraClique("Tempo_Real_Despesa");' title='Dados da despesa realizada, referentes ao bem fornecido ou ao serviço prestado, à pessoa física ou jurídica beneficiária do pagamento e, quando for o caso, ao procedimento licitatório realizado.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/despesa.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Despesas</strong></div>
+                                                        <div class="desc_item">
+                                                        Dados da despesa realizada, referentes ao bem fornecido ou ao serviço prestado, à pessoa física ou jurídica beneficiária do pagamento e, quando for o caso, ao procedimento licitatório realizado.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Tempo_Real_Receitas_Fundeb")'  onclick='registraClique("Tempo_Real_Receitas_Fundeb");' title='Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/receita_2.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Receitas relacionadas ao FUNDEB</strong></div>
+                                                        <div class="desc_item">
+                                                        Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Tempo_Real_Despesa_Fundeb")'  onclick='registraClique("Tempo_Real_Despesa_Fundeb");' title='Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/despesa.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Despesas relacionadas ao FUNDEB</strong></div>
+                                                        <div class="desc_item">
+                                                        Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Tempo_Real_Receitas_Covid")'  onclick='registraClique("Tempo_Real_Receitas_Covid");' title='Dados das receitas relacionadas a COVID-19 em atenção a Lei 13.979/2020.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/covid19.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Receitas relacionadas à COVID-19</strong></div>
+                                                        <div class="desc_item">
+                                                        Dados das receitas relacionadas a COVID-19 em atenção a Lei 13.979/2020.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Tempo_Real_Despesa_Covid")'  onclick='registraClique("Tempo_Real_Despesa_Covid");' title='Dados das despesas relacionadas a COVID-19 em atenção a Lei 13.979/2020.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/covid19.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Despesas relacionadas à COVID-19</strong></div>
+                                                        <div class="desc_item">
+                                                        Dados das despesas relacionadas a COVID-19 em atenção a Lei 13.979/2020.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Orcamento_Anual_Receita")'  onclick='registraClique("Orcamento_Anual_Receita");' title='O orçamento anual de receita visa concretizar os objetivos e metas de receita propostas no Plano Plurianual (PPA), segundo as diretrizes estabelecidas pela Lei de Diretrizes Orçamentárias (LDO), durante o ano.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/receita.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Orçamento Anual de Receita</strong></div>
+                                                        <div class="desc_item">
+                                                        O orçamento anual de receita visa concretizar os objetivos e metas de receita propostas no Plano Plurianual (PPA), segundo as diretrizes estabelecidas pela Lei de Diretrizes Orçamentárias (LDO), durante o ano.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Orcamento_Anual_Despesa")'  onclick='registraClique("Orcamento_Anual_Despesa");' title='Despesas fixadas constantes na Lei Orçamentária Anual. '> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/orcamento_despesa.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Orçamento Anual de Despesa</strong></div>
+                                                        <div class="desc_item">
+                                                        Despesas fixadas constantes na Lei Orçamentária Anual. 
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Execucao_Orcamentaria_Receita")'  onclick='registraClique("Execucao_Orcamentaria_Receita");' title='Demonstrativo da execução da receita no bimestre e o acumulado no exercício por rúbrica.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/execucao_receita.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Execução Orçamentária de Receita</strong></div>
+                                                        <div class="desc_item">
+                                                        Demonstrativo da execução da receita no bimestre e o acumulado no exercício por rúbrica.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Execucao_Orcamentaria_Despesa")'  onclick='registraClique("Execucao_Orcamentaria_Despesa");' title='Demonstrativo da execução da despesa no bimestre e o acumulado no exercício.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/orcamento.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Execução Orçamentária de Despesa</strong></div>
+                                                        <div class="desc_item">
+                                                        Demonstrativo da execução da despesa no bimestre e o acumulado no exercício.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Tempo_Real_Comparativo_Despesa")'  onclick='registraClique("Tempo_Real_Comparativo_Despesa");' title='Comparativo mensal da despesa empenhada, liquidada e paga.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/comparativo.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Comparativo de Despesa</strong></div>
+                                                        <div class="desc_item">
+                                                        Comparativo mensal da despesa empenhada, liquidada e paga.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Demonstrativo_Anual_Receita")'  onclick='registraClique("Demonstrativo_Anual_Receita");' title='Demonstrativo anual da receita prevista e da receita realizada e o percentual de realização.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/demonstrativo_receita.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Demonstrativo Anual de Receita</strong></div>
+                                                        <div class="desc_item">
+                                                        Demonstrativo anual da receita prevista e da receita realizada e o percentual de realização.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Demonstrativo_Anual_Despesa")'  onclick='registraClique("Demonstrativo_Anual_Despesa");' title='Demonstrativo anual da despesa autorizada e liquidada.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/demonstrativo_despesa.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Demonstrativo Anual de Despesa</strong></div>
+                                                        <div class="desc_item">
+                                                        Demonstrativo anual da despesa autorizada e liquidada.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Demonstrativo_Despesa_Funcao_Subfuncao_Tipo_Fonte")'  onclick='registraClique("Demonstrativo_Despesa_Funcao_Subfuncao_Tipo_Fonte");' title='Demonstrativo de despesa detalhado por Função, Subfunção, Elemento, Tipo e Fonte'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/demonstrativo_despesa.png" alt="Clique! ">
+                                                            <span class="categoria_item">Receitas e Despesas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Demonstrativo da Despesa</strong></div>
+                                                        <div class="desc_item">
+                                                        Demonstrativo de despesa detalhado por Função, Subfunção, Elemento, Tipo e Fonte
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Informações de Pessoal</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Folha")'  onclick='registraClique("Folha");' title='Descrição da remuneração paga aos funcionários, juntamente com todos os descontos e proventos recebidos.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/folha_salarial.png" alt="Clique! ">
+                                                            <span class="categoria_item">Informações de Pessoal</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Folha Salarial</strong></div>
+                                                        <div class="desc_item">
+                                                        Descrição da remuneração paga aos funcionários, juntamente com todos os descontos e proventos recebidos.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Despesa_Total_Pessoal")'  onclick='registraClique("Despesa_Total_Pessoal");' title='Exibe um comparativo da despesa total gasta por mês, com pessoal. '> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/folha_salarial.png" alt="Clique! ">
+                                                            <span class="categoria_item">Informações de Pessoal</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Despesa total com pessoal</strong></div>
+                                                        <div class="desc_item">
+                                                        Exibe um comparativo da despesa total gasta por mês, com pessoal. 
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Diárias</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Diarias")'  onclick='registraClique("Diarias");' title='Valores pagos aos funcionários, para cobrir despesas habituais e necessárias para a realização de serviços fora da prefeitura/câmara tais como alimentação, transporte, hospedagem, etc. '> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/diarias.png" alt="Clique! ">
+                                                            <span class="categoria_item">Diárias</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Diárias de Viagem</strong></div>
+                                                        <div class="desc_item">
+                                                        Valores pagos aos funcionários, para cobrir despesas habituais e necessárias para a realização de serviços fora da prefeitura/câmara tais como alimentação, transporte, hospedagem, etc. 
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Emendas Parlamentares</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a  href='https://www.tiradentes.mg.gov.br/pagina/21892/Execu%C3%83%C2%A7%C3%83%C2%A3o%20de%20Emendas%20Parlamentares%20e%20Repasses' onclick='registraClique("Emenda_Parlamentar");' title='Informações detalhadas sobre a execução orçamentária e financeira das emendas parlamentares (Municipais, Estaduais e da União).'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/emendas.png" alt="Clique! ">
+                                                            <span class="categoria_item">Emendas Parlamentares</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Execução de Emendas Parlamentares e Repasses</strong></div>
+                                                        <div class="desc_item">
+                                                        Informações detalhadas sobre a execução orçamentária e financeira das emendas parlamentares (Municipais, Estaduais e da União).
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Contas Públicas</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Livro_Lancamentos")'  onclick='registraClique("Livro_Lancamentos");' title='Dados sobre a movimentação financeira em ordem cronológica.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/Livro.png" alt="Clique! ">
+                                                            <span class="categoria_item">Contas Públicas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Livro de Lançamentos</strong></div>
+                                                        <div class="desc_item">
+                                                        Dados sobre a movimentação financeira em ordem cronológica.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Prestacao_Contas")' onclick='registraClique("Prestacao_Contas");' title='A prestação de contas anual é um procedimento pelo qual o responsável por órgãos e entidades municipais deve comprovar a regularidade da gestão dos recursos públicos durante o exercício financeiro.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/prestacao_conta.png" alt="Clique! ">
+                                                            <span class="categoria_item">Contas Públicas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Prestação de Contas</strong></div>
+                                                        <div class="desc_item">
+                                                        A prestação de contas anual é um procedimento pelo qual o responsável por órgãos e entidades municipais deve comprovar a regularidade da gestão dos recursos públicos durante o exercício financeiro.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Tributos_Arrecadados")'  onclick='registraClique("Tributos_Arrecadados");' title='Dados e informações relativos aos montantes de cada um dos tributos e contribuições arrecadados no mês e o acumulado do exercício.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/tributos.png" alt="Clique! ">
+                                                            <span class="categoria_item">Contas Públicas</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Tributos Arrecadados</strong></div>
+                                                        <div class="desc_item">
+                                                        Dados e informações relativos aos montantes de cada um dos tributos e contribuições arrecadados no mês e o acumulado do exercício.
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Transferências</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Recursos_Recebidos_Estadual")'  onclick='registraClique("Recursos_Recebidos_Estadual");' title='Transferências estaduais recebidas no mês e o acumuladas no exercício.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/transferencia.png" alt="Clique! ">
+                                                            <span class="categoria_item">Transferências</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Transferências Constitucionais (Estadual)</strong></div>
+                                                        <div class="desc_item">
+                                                        Transferências estaduais recebidas no mês e o acumuladas no exercício.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Recursos_Recebidos_Federal")'  onclick='registraClique("Recursos_Recebidos_Federal");' title='Parcela das receitas federais arrecadadas pela União e repassadas ao município.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/transferencia.png" alt="Clique! ">
+                                                            <span class="categoria_item">Transferências</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Transferências Constitucionais (Federal)</strong></div>
+                                                        <div class="desc_item">
+                                                        Parcela das receitas federais arrecadadas pela União e repassadas ao município.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Tranferencias_Voluntarias_Estadual")'  onclick='registraClique("Tranferencias_Voluntarias_Estadual");' title='Transferência voluntária financeira repassada pelo estado ao município.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/transferencia.png" alt="Clique! ">
+                                                            <span class="categoria_item">Transferências</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Transferências Voluntárias (Estadual)</strong></div>
+                                                        <div class="desc_item">
+                                                        Transferência voluntária financeira repassada pelo estado ao município.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Transferencias_Voluntarias_Federais")'  onclick='registraClique("Transferencias_Voluntarias_Federais");' title='Transferência voluntária financeira repassada pelo governo federal ao município.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/transferencia.png" alt="Clique! ">
+                                                            <span class="categoria_item">Transferências</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Transferências Voluntárias (Federal)</strong></div>
+                                                        <div class="desc_item">
+                                                        Transferência voluntária financeira repassada pelo governo federal ao município.
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Convênios</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Convenios_E_Aditivos")'  onclick='registraClique("Convenios_E_Aditivos");' title='Acordos firmados entre entidades públicas ou entre estas e particulares, tendo em vista a realização de objetivos de interesse comum.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/acordos.png" alt="Clique! ">
+                                                            <span class="categoria_item">Convênios</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Convênios</strong></div>
+                                                        <div class="desc_item">
+                                                        Acordos firmados entre entidades públicas ou entre estas e particulares, tendo em vista a realização de objetivos de interesse comum.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Instrumentos_Congeneres")'  onclick='registraClique("Instrumentos_Congeneres");' title='Convênios, Termos de Parceria, Termos de Colaboração, Acordos de Cooperação, Contratos de Gestão, Termos de Compromisso ou outro instrumento congênere nos quais o órgão seja repassador.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/acordos.png" alt="Clique! ">
+                                                            <span class="categoria_item">Convênios</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Instrumentos Congêneres</strong></div>
+                                                        <div class="desc_item">
+                                                        Convênios, Termos de Parceria, Termos de Colaboração, Acordos de Cooperação, Contratos de Gestão, Termos de Compromisso ou outro instrumento congênere nos quais o órgão seja repassador.
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Relatórios Fiscais</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Execucao_LRF")'  onclick='registraClique("Execucao_LRF");' title='Relatório de Gestão Fiscal'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/relatorio.png" alt="Clique! ">
+                                                            <span class="categoria_item">Relatórios Fiscais</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Relatórios - LRF - RGF</strong></div>
+                                                        <div class="desc_item">
+                                                        Relatório de Gestão Fiscal
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Siconfi_RREO")'  onclick='registraClique("Siconfi_RREO");' title='Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro - Relatório Resumido de Execução Orçamentária'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/relatorio.png" alt="Clique! ">
+                                                            <span class="categoria_item">Relatórios Fiscais</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Relatórios - LRF - RREO</strong></div>
+                                                        <div class="desc_item">
+                                                        Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro - Relatório Resumido de Execução Orçamentária
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Instrumentos_Planejamento")' onclick='registraClique("Instrumentos_Planejamento");' title='Plano Plurianual, Lei de Diretrizes Orçamentárias e Lei de Orçamento Anual.  '> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/relatorio.png" alt="Clique! ">
+                                                            <span class="categoria_item">Relatórios Fiscais</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>PPA, LDO e LOA</strong></div>
+                                                        <div class="desc_item">
+                                                        Plano Plurianual, Lei de Diretrizes Orçamentárias e Lei de Orçamento Anual.  
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Comparativo_Metas_Bimestrais")'  onclick='registraClique("Comparativo_Metas_Bimestrais");' title='Comparativo bimestral de desempenho em relação à previsão de receitas arrecadadas'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/relatorio.png" alt="Clique! ">
+                                                            <span class="categoria_item">Relatórios Fiscais</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Relatórios – LRF – Metas Bimestrais</strong></div>
+                                                        <div class="desc_item">
+                                                        Comparativo bimestral de desempenho em relação à previsão de receitas arrecadadas
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Relatorios_Siconfi")' onclick='registraClique("Relatorios_Siconfi");' title='Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/relatorio.png" alt="Clique! ">
+                                                            <span class="categoria_item">Relatórios Fiscais</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Relatórios - Siconfi</strong></div>
+                                                        <div class="desc_item">
+                                                        Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Avaliacao_PPA_Metas_Fisicas")'  onclick='registraClique("Avaliacao_PPA_Metas_Fisicas");' title='Quantidade prevista e realizada para o projeto/atividade instituido no Plano Plurianual (PPA).'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/demonstrativo_despesa.png" alt="Clique! ">
+                                                            <span class="categoria_item">Relatórios Fiscais</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Acompanhamento dos programas de governo</strong></div>
+                                                        <div class="desc_item">
+                                                        Quantidade prevista e realizada para o projeto/atividade instituido no Plano Plurianual (PPA).
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='bloco_categoria' style='width: 100%; display: block; clear: both; margin-top: 30px;'>
+                       <div class='titulo_pagina'>Balanços</div>
+                       <div class='cards_categoria' style='display: flex; flex-wrap: wrap; justify-content: flex-start;'><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Balanco_Orcamentario")'  onclick='registraClique("Balanco_Orcamentario");' title='Montantes das receitas previstas e realizadas no ano e a diferença entre ambas, desdobradas por categoria econômica (Balanços Orçamentários).'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/balanco_orcamentario.png" alt="Clique! ">
+                                                            <span class="categoria_item">Balanços</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Balanço Orçamentário</strong></div>
+                                                        <div class="desc_item">
+                                                        Montantes das receitas previstas e realizadas no ano e a diferença entre ambas, desdobradas por categoria econômica (Balanços Orçamentários).
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Balanco_Financeiro")'  onclick='registraClique("Balanco_Financeiro");' title='Demonstrativo contábil em que se confrontam as receitas e despesas orçamentárias dos exercício anterior e atual.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/balanco_orcamentario.png" alt="Clique! ">
+                                                            <span class="categoria_item">Balanços</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Balanço Financeiro</strong></div>
+                                                        <div class="desc_item">
+                                                        Demonstrativo contábil em que se confrontam as receitas e despesas orçamentárias dos exercício anterior e atual.
+                                                        </div>
+                                                    </a>    
+                                                </div><div class="itemInicio fundo_item sombra">
+                                                    <a href='javascript:ObterContenedor("Balanco_Patrimonial")'  onclick='registraClique("Balanco_Patrimonial");' title='Conforme a Lei nº 4.320/64, o Balanço Patrimonial apresenta o ativo financeiro, o ativo permanente, o passivo financeiro, o passivo permanente, o saldo patrimonial e as contas de compensação.'> 
+                                                        <div class="icone_item">
+                                                            <img src="/Imagens/balanco_orcamentario.png" alt="Clique! ">
+                                                            <span class="categoria_item">Balanços</span>
+                                                        </div>
+                                                        <div class="titulo_item"><strong>Balanço Patrimonial</strong></div>
+                                                        <div class="desc_item">
+                                                        Conforme a Lei nº 4.320/64, o Balanço Patrimonial apresenta o ativo financeiro, o ativo permanente, o passivo financeiro, o passivo permanente, o saldo patrimonial e as contas de compensação.
+                                                        </div>
+                                                    </a>    
+                                                </div></div></div><div class='nenhum_resultado'><h2>Nenhum resultado encontrado para a busca informada.</h2></div></div></div><div class='contenedor-grafico' id='contenedorGrafico'>
+			<div class='box-grafico'>
+				<h3 class='titulo-grafico' >Demonstrativo das Receitas</h3>
+				<div class='icones-exibir-grafico' id='iconesExibirGraficoReceita'>
+					<div>
+						<span>Exibir gráfico como:</span><br/>
+						<a href='javascript:alterarExibicaoDoGrafico(`R`, 1)'>
+							<img title='Formato de barra na vertical' src='/Imagens/icone_grafico_vertical.png' alt='ícone de gráfico em formato de pizza'/>
+						</a>
+						<a href='javascript:alterarExibicaoDoGrafico(`R`, 2)'>
+							<img title='Formato de pizza' src='/Imagens/icone_grafico_pizza.png' alt='ícone de gráfico em formato de pizza'/>
+						</a>
+						<a href='javascript:alterarExibicaoDoGrafico(`R`, 3)'>
+							<img title='Formato de barra na horizontal' src='/Imagens/icone_grafico_horizontal.png' alt='ícone de gráfico em formato de pizza'/>
+						</a>
+					</div>
+				</div>
+				<div class='carregando-grafico' id='carregandoGraficoReceita'>
+					<b>Aguarde enquanto o relatório de receitas está sendo gerado...</b><br/>
+					<img width='200' src='/Imagens/carregando2.gif' />
+				</div>
+				<div class='msg-de-erro' id='divMsgDeErroReceita'>
+					<p>Não foi possível carregar o gráfico de receitas.</p>
+					<button onclick='javascript:recarregarGrafico(`R`)' class='btn-grafico'>Recarregar</button>
+				</div>
+				<canvas height='150' id='grafico-receita'>Seu navegador não consegue exibir o gráfico</canvas>
+				<div>
+					<button id='btnVoltarGraficoReceita' class='btn-grafico display-none'>Voltar</button>
+				</div>
+				<div id='filtrarInformacoesGraficoReceita' class='box-filtrar-informacoes-grafico'>
+				<p>Localizar informações</p>
+					<div>
+						<label for='unidadeGestoraReceita'>Unidade Gestora: </label><br/>
+						<select id='unidadeGestoraReceita'>
+							<option value='1'>Prefeitura Municipal de Tiradentes</option>
+						</select>
+					</div>
+					<div class='ml-10'>
+						<label for='exercicioReceita'>Exercício: </label><br/>
+						<select id='exercicioReceita'>
+							<option value='2026'>2026</option><option value='2025'>2025</option><option value='2024'>2024</option><option value='2023'>2023</option><option value='2022'>2022</option><option value='2021'>2021</option>
+						</select>
+					</div>
+					<div>
+						<label for='mesInicialReceita'>Mês de: </label><br/>
+						<select id='mesInicialReceita'>
+							<option selected value='01'>Janeiro</option>
+							
+					<option value='02'>Fevereiro</option>
+					<option value='03'>Março</option>
+					<option value='04'>Abril</option>
+					<option value='05'>Maio</option>
+					<option value='06'>Junho</option>
+					<option value='07'>Julho</option>
+					<option value='08'>Agosto</option>
+					<option value='09'>Setembro</option>
+					<option value='10'>Outubro</option>
+					<option value='11'>Novembro</option>
+				
+							<option value='12'>Dezembro</option>
+						</select>
+					</div>
+					<div class='ml-10'>	
+						<label for='mesFinalReceita'>Até: </label><br/>
+						<select id='mesFinalReceita'>
+							<option value='01'>Janeiro</option>
+							
+					<option value='02'>Fevereiro</option>
+					<option value='03'>Março</option>
+					<option value='04'>Abril</option>
+					<option value='05'>Maio</option>
+					<option value='06'>Junho</option>
+					<option value='07'>Julho</option>
+					<option value='08'>Agosto</option>
+					<option value='09'>Setembro</option>
+					<option value='10'>Outubro</option>
+					<option value='11'>Novembro</option>
+				
+							<option selected value='12'>Dezembro</option>
+						</select>
+					</div>
+					<br/>
+					<a id='btnEnviarFiltroReceita'>
+						<button class='btn-grafico'>Localizar</button>
+					</a>
+				</div>
+			</div>
+			<div class='box-grafico mt-md-20 ml-lg-25'>
+				<h3 class='titulo-grafico' >Despesa por Unidade Orçamentária</h3>
+				<div class='icones-exibir-grafico' id='iconesExibirGraficoDespesa'>
+					<div>
+						<span>Exibir gráfico como:</span><br/>
+						<a href='javascript:alterarExibicaoDoGrafico(`D`, 1)'>
+							<img title='Formato de barra na vertical' src='/Imagens/icone_grafico_vertical.png' alt='ícone de gráfico em formato de pizza'/>
+						</a>
+						<a href='javascript:alterarExibicaoDoGrafico(`D`, 2)'>
+							<img title='Formato de pizza' src='/Imagens/icone_grafico_pizza.png' alt='ícone de gráfico em formato de pizza'/>
+						</a>
+						<a href='javascript:alterarExibicaoDoGrafico(`D`, 3)'>
+							<img title='Formato de barra na horizontal' src='/Imagens/icone_grafico_horizontal.png' alt='ícone de gráfico em formato de pizza'/>
+						</a>
+					</div>
+				</div>
+				<div class='carregando-grafico' id='carregandoGrafico'>
+					<b>Aguarde enquanto o relatório de despesas está sendo gerado...</b><br/>
+					<img width='200' src='/Imagens/carregando2.gif' />
+				</div>
+				<div class='msg-de-erro' id='divMsgDeErroDespesa'>
+					<p>Não foi possível carregar o gráfico de despesas.</p>
+					<button onclick='javascript:recarregarGrafico(`D`)' class='btn-grafico btn-cor-azul'>Recarregar</button>
+				</div>
+				<div>
+					<canvas id='grafico-despesa'>Seu navegador não consegue exibir o gráfico</canvas>
+				</div>
+				<div>
+					<button id='btnVoltarGraficoDespesa' class='btn-grafico display-none'>Voltar</button>
+				</div>
+				<div id='filtrarInformacoesGraficoDespesa' class='box-filtrar-informacoes-grafico'>
+					<p>Localizar informações</p>
+					<div>
+						<label for='unidadeGestoraDespesa'>Unidade Gestora: </label><br/>
+						<select id='unidadeGestoraDespesa'>
+							<option value='1'>Prefeitura Municipal de Tiradentes</option>
+						</select>
+					</div>
+					<div class='ml-10'>
+						<label for='exercicioDespesa'>Exercício: </label><br/>
+						<select id='exercicioDespesa'>
+							<option value='2026'>2026</option><option value='2025'>2025</option><option value='2024'>2024</option><option value='2023'>2023</option><option value='2022'>2022</option><option value='2021'>2021</option>
+						</select>
+					</div>
+					<div>
+						<label for='mesInicialDespesa'>Mês de: </label>
+						<select id='mesInicialDespesa'>
+							<option selected value='01'>Janeiro</option>
+							
+					<option value='02'>Fevereiro</option>
+					<option value='03'>Março</option>
+					<option value='04'>Abril</option>
+					<option value='05'>Maio</option>
+					<option value='06'>Junho</option>
+					<option value='07'>Julho</option>
+					<option value='08'>Agosto</option>
+					<option value='09'>Setembro</option>
+					<option value='10'>Outubro</option>
+					<option value='11'>Novembro</option>
+				
+							<option value='12'>Dezembro</option>
+						</select>
+					</div>
+					<div class='ml-10'>
+						<label for='mesFinalDespesa'>Até: </label>
+						<select id='mesFinalDespesa'>
+							<option value='01'>Janeiro</option>
+							
+					<option value='02'>Fevereiro</option>
+					<option value='03'>Março</option>
+					<option value='04'>Abril</option>
+					<option value='05'>Maio</option>
+					<option value='06'>Junho</option>
+					<option value='07'>Julho</option>
+					<option value='08'>Agosto</option>
+					<option value='09'>Setembro</option>
+					<option value='10'>Outubro</option>
+					<option value='11'>Novembro</option>
+				
+							<option selected value='12'>Dezembro</option>
+						</select>
+					</div>
+					<br/>
+					<a id='btnEnviarFiltroDespesa'>
+						<button class='btn-grafico btn-cor-azul'>Localizar</button>
+					</a>
+				</div>
+			</div>
+		</div><div class='botao-chamada-para-grafico' id='ctaGraficos'>
+						<div>
+							<img width='100%' src='/Imagens/icone_grafico_pizza_3d.png'/>
+						</div>
+						<div class='icone-seta'>
+							<img src='/Imagens/seta_para_baixo.png'/>
+						</div>
+					</div></div><script src='js/graficos.js?DataHora=20261201083432'></script>
+<SCRIPT>
+	
+	window.setTimeout(function(){
+									$.post("/ws_consulta/computarCliqueBusca.php", {URL_MENU: "" });
+									
+								}, 5000);
+	
+</SCRIPT>	
+
+
+</DIV>
+	
+<div id='Rodape' style='width:100%'>
+		
+	
+	
+<div id='Rodape' style='width:100%'>
+	    <div class='rodape_container layout-linha'>
+                <div class='rodape_brasao'>
+            <img class='img-brasao-rodape' alt='Brasão do Município' src='/Especifico_Cliente/18557579000153/Brasao/brasao.png'>        </div>
+        
+		
+        <div class='rodape_blocos'>
+            <div class='td_tabela_rodape'><h4 class='rodape_titulo'>Prefeitura Municipal de Tiradentes</h4><div class='rodape_info'><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> <span>Rua Belica, nº 90 Cep: 36.325-000</span></div><div class='rodape_info'><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> <span>(32) 3355-1412</span></div><div class='rodape_info'><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg> <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6203060f0b0c0b1116100301030d22160b100306070c1607114c0f054c050d144c0010">[email&#160;protected]</a></span></div><div class='rodape_info'><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> <span>08:00 as 17:00 hrs</span></div></div>        </div>
+    </div>
+
+    <div class='rodape_bottom'>
+        <div class="rodape_bottom_left"></div> 
+        
+        <div class="rodape_bottom_center">
+            Versão: 2026.06.10
+        </div>
+
+        <div class="rodape_bottom_right">
+                        <a href="/Estatisticas" title="Ver histórico de atualizações">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                Dados atualizados em: 01/12/2026 08:19:17            </a>
+                    </div>
+    </div>
+</div> 
+
+<div>
+    <button class="voltar-ao-topo" type="button" aria-label="Voltar ao topo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="40" fill="currentColor" class="bi bi-chevron-up" viewBox="0 0 16 15"><path fill-rule="evenodd" d="M7.646 4.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1-.708.708L8 5.707l-5.646 5.647a.5.5 0 0 1-.708-.708l6-6z"/></svg>
+    </button>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  $(document).ready(function(){
+      var a=200;
+      $(window).scroll(function(){
+          $(window).scrollTop()>a ? $("button.voltar-ao-topo").addClass("show") : $("button.voltar-ao-topo").removeClass("show");
+      });
+      $("button.voltar-ao-topo").click(function(){
+          return $("html, body").animate({scrollTop:0},800),!1;
+      });
+  });
+</script>
+
+<div class="cookie_container" id="cookie_container">
+	<div class="cookieConteudo">
+		<div class="cookieDesc">
+			<p>Este site utiliza cookies e outras tecnologias semelhantes de acordo com a nossa 
+				<a href="/LGPD">política de privacidade</a>. 
+				Ao continuar navegando neste site, você concorda com o uso destes recursos.
+			</p>
+		</div>
+		<div class="cookieButton">
+			<a href="javascript:fecharCookies()">PROSSEGUIR</a>
+		</div>
+	</div>
+</div>
+<SCRIPT>
+	/*
+		Zoom atual
+	*/
+	var FS = Number(getCookie("PT_FONTE"));
+	if(isNaN(FS))
+		FS = 0;
+		
+	alterarFontePara(FS);
+	
+	
+	var C = getCookie("PT_CONTRASTE");
+	if(C == "S")
+		contraste(false);
+
+	
+	
+
+	// Cookies
+
+	function fecharCookies(){
+		document.getElementById('cookie_container').style.display = "none";
+		setCookie("Cookie", "S");
+	}
+	
+	var Cookies = getCookie("Cookie");
+	if(Cookies == "S")
+		document.getElementById('cookie_container').style.display = "none";
+	
+	
+</SCRIPT>
+
+	</BODY>
+</HTML>

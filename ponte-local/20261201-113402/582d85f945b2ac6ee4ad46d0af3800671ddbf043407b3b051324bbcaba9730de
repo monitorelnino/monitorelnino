@@ -1,0 +1,1667 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- Google tag (gtag.js) -- -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-30T1GVB892"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-30T1GVB892');
+    </script>
+
+
+
+    <meta charset="UTF-8" />
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=9">
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="UGw_U21mSPAB8fgJRbGy0xbuRAEvlCv0K2xHugXlGa4" />
+
+    <!--<meta HTTP-EQUIV='refresh' CONTENT='5;URL=https://www.google.com/'>-->
+
+    <!-- Menu -->
+    <link rel="stylesheet" type="text/css" href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/default.css" />
+    <link rel="stylesheet" type="text/css" href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/component.css" />
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/favicon.ico" />
+
+
+    <!-- Bootstrap 
+        <link href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/bootstrap-theme.min.css" rel="stylesheet">-->
+    <link rel="stylesheet" type="text/css" media="screen"
+        href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/bootstrap-datepicker3.min.css">
+
+    <link href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/bootstrap-4.3.1/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/bootstrap-4.3.1/css/bootstrap-grid.min.css" rel="stylesheet">
+
+    <!-- Slider -->
+    <link href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/jquery.bxslider.css" rel="stylesheet" type="text/css" />
+
+    <!-- Calendar -->
+    <link rel="stylesheet" type="text/css" href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/zabuto_calendar.css">
+
+    <!-- Popover -->
+    <link rel="stylesheet" href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/jquery.webui-popover.css" />
+
+    <!-- Pagination -->
+    <link rel="stylesheet" href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/simplePagination.css" />
+
+    <!-- pure-js-carousel -->
+    <link href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/style.css" rel="stylesheet">
+    <link href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/pure-js-carousel.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/flexslider.css" type="text/css"
+        media="screen" />
+
+    <!-- accept-cookies - A jQuery Cookie Acceptance Plugin https://mjk90.github.io/ -->
+    <link rel="stylesheet" href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/accept-cookies-min.css" type="text/css"
+        media="screen" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/style.css?1796124849"
+        type="text/css" media="screen" id="color-style" />
+
+    <!-- Font nova -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/cssdeluan.css" />
+
+    
+
+    <script charset="utf-8">
+        var url_construcao = "https://www.tcm.ba.gov.br/em-construcao/";
+        var url_template = "https://www.tcm.ba.gov.br/wp-content/themes/tcm2022";
+        var webServices = "https://webservice.tcm.ba.gov.br/";
+        var webeventoURL = "https://www.tcm.ba.gov.br/evento/";
+        var cod = "d2Vic2VydmljZXRjbQ==";
+        var portaltcm_api = "https://portaltcm-api.tcm.ba.gov.br/";
+        var BARBOSA_SIGLA_CONTEXTO_TRANSPARENCIA = "TBTRNTCM-BA: TranparênciaCERIM";
+        var BARBOSA_SIGLA_CONTEXTO_EMENTARIO = "JRSPRJurisprudênciaAJU";
+        var BARBOSA_SIGLA_CONTEXTO_DAM = "FCDAMFale com a DAMDAEL";
+
+        var ouvidoria_api = "https://ouvidoria-api.tcm.ba.gov.br/api/";
+        var PP_API_URL = "https://pp-api.tcm.ba.gov.br/api/";
+    </script>
+
+
+    <!-- Open Graph Meta Tags para compartilhamento em redes sociais -->
+            <meta property="og:type" content="website" />
+        <meta property="og:title" content="TCM" />
+        <meta property="og:description" content="Tribunal de Contas dos Municípios do Estado da Bahia" />
+        <meta property="og:url" content="https://www.tcm.ba.gov.br/" />
+        <meta property="og:image"
+            content="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/logo-tcm.png" />
+        <meta property="og:image:width" content="200" />
+        <meta property="og:image:height" content="91" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:site_name" content="TCM" />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content="TCM" />
+        <meta name="twitter:description" content="Tribunal de Contas dos Municípios do Estado da Bahia" />
+        <meta name="twitter:image"
+            content="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/logo-tcm.png" />
+        <meta name="twitter:image:width" content="200" />
+        <meta name="twitter:image:height" content="91" />
+    
+
+    <meta name='robots' content='max-image-preview:large' />
+<style id='wp-img-auto-sizes-contain-inline-css' type='text/css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://www.tcm.ba.gov.br/wp-includes/css/dist/block-library/style.min.css?ver=6.9.4' type='text/css' media='all' />
+
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://www.tcm.ba.gov.br/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5' type='text/css' media='all' />
+<script type="text/javascript" src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.js?ver=3.6.0" id="jquery-js"></script>
+<link rel="https://api.w.org/" href="https://www.tcm.ba.gov.br/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.tcm.ba.gov.br/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.9.4" />
+		<script type="text/javascript">
+			(function(c, l, a, r, i, t, y) {
+				c[a] = c[a] || function() {
+					(c[a].q = c[a].q || []).push(arguments)
+				};
+				t = l.createElement(r);
+				t.async = 1;
+				t.src = "https://www.clarity.ms/tag/" + i + "?ref=wordpress";
+				y = l.getElementsByTagName(r)[0];
+				y.parentNode.insertBefore(t, y);
+			})(window, document, "clarity", "script", "lfiws649lv");
+		</script>
+	
+		<script>
+		(function(h,o,t,j,a,r){
+			h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+			h._hjSettings={hjid:3153572,hjsv:5};
+			a=o.getElementsByTagName('head')[0];
+			r=o.createElement('script');r.async=1;
+			r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+			a.appendChild(r);
+		})(window,document,'//static.hotjar.com/c/hotjar-','.js?sv=');
+		</script>
+		    
+    <!-- JavaScripts -->
+
+    <!-- Internet Explorer condition - HTML5 shim, for IE6-8 support of HTML5 elements -->
+    <!--[if lt IE 9]>
+                <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/html5.js"></script>
+        <![endif]-->
+
+    <!--[if IE]>
+          <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/ie.css"></script>
+        <![endif]-->
+
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.xmldom-1.0.min.js"></script>
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/modernizr.js"></script>
+
+    <!-- Slider -->
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.easing.1.3.js"></script>
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.fitvids.js"></script>
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.bxslider.min.js"></script>
+
+    <!-- Calendar -->
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/zabuto_calendar.min.js"></script>
+
+    <!-- mask input -->
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.maskedinput.js"></script>
+
+
+    <!-- Popover -->
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.webui-popover.js"></script>
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/popper.min.js"></script>
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/bootstrap-4.3.1/js/bootstrap.min.js"></script>
+
+    <!-- Validate CPF e CNPJ -->
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/valida_cpf_cnpj.js"></script>
+
+    <!-- Pagination -->
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.simplePagination.js"></script>
+
+    <!-- pure-js-carousel -->
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/pure-js-carousel.js"></script>
+
+
+    <!-- FlexSlider -->
+    <script defer src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.flexslider.js"></script>
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/shCore.js"></script>
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/shBrushXml.js"></script>
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/shBrushJScript.js"></script>
+
+    <!-- Iframe Youtube -->
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/iframe_api.js"></script>
+
+    <!-- accept-cookies - A jQuery Cookie Acceptance Plugin https://mjk90.github.io/ -->
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/accept-cookies-min.js"></script>
+
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- html2canvas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/0.4.1/html2canvas.min.js"></script>
+
+    <!-- Datepicker -->
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/bootstrap-datepicker.min.js"></script>
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/bootstrap-datepicker.pt-BR.min.js"></script>
+
+
+    <script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/functions.js?206924"></script>
+
+    <script type='text/javascript' src='https://www.google.com/jsapi'></script>
+
+    <!--Script para reCaptcha do Google-->
+    <!--script src='https://www.google.com/recaptcha/api.js?render=explicit&hl=pt-BR'></script-->
+    <script src='https://www.google.com/recaptcha/api.js?render=6Lc5jcsbAAAAADmXWT8NNXy_8mFEu944y99PVFUr'></script>
+
+    <title>TCM | Tribunal de Contas dos Municípios do Estado da Bahia    </title>
+</head>
+
+<div id="all_container">
+
+    <div class="js">
+
+        <body>
+
+            <div id="preloader"></div>
+
+            <!-- Header -->
+            <div class="bg_row_header">
+                <div class="top-bar-mobile">
+                    <div id="cont_social_assessibilidade-top">
+                        <ul id="list-acessibilidade">
+                            <li>
+                                <a href="#" id="bt_altoContraste" class="bt_altoContraste">
+                                    <img src="/wp-content/themes/tcm2022/img/icon_alto_contraste.png"
+                                        alt="Botão alto contraste">Alto Contraste
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.tcm.ba.gov.br/acessibilidade/;" id="bt_acessibilidade">
+                                    <img src="/wp-content/themes/tcm2022/img/icon_acessibilidade.png"
+                                        alt="Botão Acessibilidade"> Acessibilidade
+                                </a>
+                            </li>
+                            <!-- <li>
+                        <form role="search" method="get" id="searchform" class="searchform" action="https://www.tcm.ba.gov.br/">
+				<div>
+					<label class="screen-reader-text" for="s">Pesquisar por:</label>
+					<input type="text" value="" name="s" id="s" />
+					<input type="submit" id="searchsubmit" value="Pesquisar" />
+				</div>
+			</form>                    </li> -->
+                        </ul>
+                    </div>
+                </div>
+                <header class="row container">
+                    <div class="pt-1 col-md-6 col-9 d-flex align-itens-center">
+                        <a href="https://www.tcm.ba.gov.br" title="Home" class="logo">
+                            <img src="/wp-content/themes/tcm2022/img/2019/logo-tcm.png?557"
+                                alt="Logo TCM Bahia">
+                        </a>
+
+                    </div>
+                    <div class="col-md-6 col-12">
+                        <div id="cont_search">
+                            <div>
+                                <ul id="list-link">
+                                    <li><a style="width: auto" target="_blank" href="https://educacao.tcm.ba.gov.br/"
+                                            id="bt_link_educacao" data-toggle="tooltip"
+                                            data-original-title="Site TCM-BA Educação"><img alt="Logo TCM-BA Educação"
+                                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-site-educacao.png"></a>
+                                    </li>
+                                    <li><a style="width: auto" target="_blank"
+                                            href="https://portaltcm.tcm.ba.gov.br/#/dam" id="bt_link_etcm"
+                                            data-toggle="tooltip" data-original-title="D.A.M &nbsp;&nbsp;"><img
+                                                alt="Logo D.A.M"
+                                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon_dam.png"></a>
+                                    </li>
+                                    <li><a target="_blank" href="http://e.tcm.ba.gov.br/epp/login.seam"
+                                            id="bt_link_etcm" data-toggle="tooltip"
+                                            data-original-title="E-tcm &nbsp;&nbsp;"><img alt="Logo E-Tcm"
+                                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon_etcm.png"></a>
+                                    </li>
+                                    <li><a target="_blank" href="https://outlook.office.com" id="bt_link_email"
+                                            data-toggle="tooltip" data-original-title="Webmail &nbsp;&nbsp;"><img
+                                                alt="Logo Email"
+                                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon_email.png"></a>
+                                    </li>
+                                    <li><a target="_blank" href="http://mpc.ba.gov.br/m/" id="bt_link_ministerio"
+                                            data-toggle="tooltip"
+                                            data-original-title="Ministério Público &nbsp;&nbsp;"><img
+                                                alt="Logo Ministério Público"
+                                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon_ministerio.png"></a>
+                                    </li>
+                                    <li><a target="_blank" href="https://portaltcm.tcm.ba.gov.br/#/ouvidoria"
+                                            id="bt_link_ouvidoria" data-toggle="tooltip"
+                                            data-original-title="Ouvidoria &nbsp;&nbsp;"><img alt="Logo Ouvidoria"
+                                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon_ouvidoria.png"></a>
+                                    </li>
+                                    <li><a href="https://www.tcm.ba.gov.br/acesso-a-informacao/"
+                                            id="bt_link_transparencia" data-toggle="tooltip"
+                                            data-original-title="Portal da Transparência &nbsp;&nbsp;"><img
+                                                alt="Logo Portal da Transparência"
+                                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon_transparencia.png"></a>
+                                    </li>
+                                    <li><a href="https://www.tcm.ba.gov.br/institucional/escola-de-contas/home/" id="bt_link_escola"
+                                            data-toggle="tooltip"
+                                            data-original-title="Escola de Contas &nbsp;&nbsp;"><img
+                                                alt="Logo Escola de Contas"
+                                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon_escola_contas.png"></a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <form role="search" method="get" id="searchform" class="searchform" action="https://www.tcm.ba.gov.br/">
+				<div>
+					<label class="screen-reader-text" for="s">Pesquisar por:</label>
+					<input type="text" value="" name="s" id="s" />
+					<input type="submit" id="searchsubmit" value="Pesquisar" />
+				</div>
+			</form>                            </div>
+                        </div>
+
+                        <div id="cont_social_assessibilidade">
+                            <ul id="list-acessibilidade">
+                                <li>
+                                    <a href="#" id="bt_altoContraste" class="bt_altoContraste">
+                                        <img src="/wp-content/themes/tcm2022/img/icon_alto_contraste.png"
+                                            alt="Botão alto contraste">Alto Contraste
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.tcm.ba.gov.br/acessibilidade/;" id="bt_acessibilidade">
+                                        <img src="/wp-content/themes/tcm2022/img/icon_acessibilidade.png"
+                                            alt="Botão Acessibilidade"> Acessibilidade
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </header>
+            </div>
+
+                        <!-- Header End -->
+            <nav class="navbar container navbar-expand-md">
+                <div id="bar_menu_responsivo"><a href="#"> <span class="glyphicon glyphicon-minus" aria-hidden="true"></span><span class="glyphicon glyphicon-minus" aria-hidden="true"></span><span class="glyphicon glyphicon-minus" aria-hidden="true"></span></a></div><ul id="menu_home"><li><a href='https://www.tcm.ba.gov.br/'>Home</a></li><li><a href='#'>Institucional</a><ul><li   class='single-item-menu 15611' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/2017/01/Resolu----o-Codigo-de---tica-Revisado-VERS--O-FINAL.pdf#new_tab'>Código de Ética dos Membros do TCM BA</a></li><li   class='single-item-menu 10101' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/arquivos_antigos/DiretorioPublicacao/Resolucoes/131712/resolucao131712.pdf'>Código de Ética dos Servidores</a></li><li   class='single-item-menu 99993705310' ><a href='https://www.tcm.ba.gov.br/institucional/comunicacao/'>Comunicação</a></li><li   class='single-item-menu 99993744439' ><a href='https://www.tcm.ba.gov.br/institucional/competencias-e-atribuicoes/'>Competências e Atribuições</a></li><li   class='single-item-menu 828' ><a href='https://www.tcm.ba.gov.br/institucional/composicao/'>Composição</a></li><li   class='single-item-menu 17350' ><a href='https://www.tcm.ba.gov.br/institucional/corregedoria/'>Corregedoria</a></li><li   class='single-item-menu 99993754538' ><a href='https://portaltcm.tcm.ba.gov.br/#/dam'>D.A.M</a></li><li   class='single-item-menu 14092' ><a href='https://www.tcm.ba.gov.br/institucional/estrutura-organizacional/'>Estrutura Organizacional</a></li><li   class='single-item-menu 10748' ><a href='https://www.tcm.ba.gov.br/institucional/escola-de-contas/home/'>Escola de Contas</a></li><li   class='single-item-menu 33' ><a href='https://www.tcm.ba.gov.br/institucional/galeria-de-ex-presidentes/'>Galeria de ex-Presidentes</a></li><li   class='single-item-menu 76' ><a href='https://www.tcm.ba.gov.br/institucional/gestao-fiscal/'>Gestão Fiscal</a></li><li   class='single-item-menu 185' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/2015/02/Historia.pdf#new_tab'>História</a></li><li   class='single-item-menu 99993717018' ><a href='https://www.tcm.ba.gov.br/institucional/medalha-do-merito-deputado-luis-eduardo-magalhaes/'>Medalha do mérito Luís Eduardo Magalhães</a></li><li   class='single-item-menu 10648' ><a href='http://mpc.ba.gov.br/m/#new_tab'>Ministério Público de Contas</a></li><li   class='single-item-menu 26' ><a href='https://www.tcm.ba.gov.br/institucional/missao/'>Missão / Visão / Valores</a></li><li   class='single-item-menu 99993744959' ><a href='https://portaltcm.tcm.ba.gov.br/#/ouvidoria'>Ouvidoria</a></li><li   class='single-item-menu 51' ><a href='https://www.tcm.ba.gov.br/planejamento-estrategico/'>Planejamento Estratégico</a></li><li   class='single-item-menu 99993700318' ><a href='https://www.tcm.ba.gov.br/acesso-a-informacao/programas-e-projetos-2/prestacao-de-contas-anual/'>Prestação de Contas Anual</a></li><li   class='single-item-menu 134' ><a href='https://www.tcm.ba.gov.br/institucional/relatorio-anual/'>Relatório Anual</a></li></ul></li><li><a href='#'>Decisões</a><ul><li   class='single-item-menu 11546' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/aposentadoria/'>Aposentadoria</a></li><li   class='single-item-menu 10707' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/auditoria/'>Auditoria</a></li><li   class='single-item-menu 99993708392' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/adiantamento/'>Adiantamento</a></li><li   class='single-item-menu 99993764469' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/assuntos-gerais/'>Assuntos Gerais</a></li><li   class='single-item-menu 11542' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/concurso-publico/'>Concurso Público</a></li><li   class='single-item-menu 569' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/contas-anuais/'>Contas Anuais</a></li><li   class='single-item-menu 527' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/denuncias/'>Denúncia / Inspeção</a></li><li   class='single-item-menu 11549' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/pensao/'>Pensão</a></li><li   class='single-item-menu 10713' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/termo-de-ocorrencia/'>Termo de Ocorrência</a></li><li   class='single-item-menu 44727' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/medida-cautelar/'>Medida Cautelar</a></li><li   class='single-item-menu 11055' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/recursos-repassados/'>Recursos Repassados</a></li><li   class='single-item-menu 10711' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/representacao-do-ministerio-publico/'>Representação</a></li><li   class='single-item-menu 179' ><a href='https://sid.tcm.ba.gov.br/sid/form.jsp?sys=MRS&#038;action=openform&#038;formID=464570379'>Multas Pendentes</a></li><li   class='single-item-menu 91438' ><a href='https://sid.tcm.ba.gov.br/sid/form.jsp?sys=MRS&action=openform&formID=464570421'>Multas Pagas</a></li><li   class='single-item-menu 566' ><a href='https://sid.tcm.ba.gov.br/sid/form.jsp?sys=MRS&#038;action=openform&#038;formID=464570387'>Ressarcimentos Pendentes</a></li><li   class='single-item-menu 91439' ><a href='https://sid.tcm.ba.gov.br/sid/form.jsp?sys=MRS&action=openform&formID=464570423'>Ressarcimentos Pagos</a></li><li   class='single-item-menu 65652' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/tomada-de-contas-especial/'>Tomada de Contas Especial</a></li></ul></li><li><a href='#'>Controle Social</a><ul><li   class='single-item-menu 15' ><a href='https://www.tcm.ba.gov.br/controle-social/consulta-processual/'>Consulta Processual</a></li><li   class='single-item-menu 11015' ><a href='https://www.tcm.ba.gov.br/controle-social/consulta-de-despesas/'>Consulta de Despesas</a></li><li   class='single-item-menu 91893' ><a href='https://www.tcm.ba.gov.br/controle-social/consulta-de-receita/'>Consulta de Receita</a></li><li   class='single-item-menu 544' ><a href='https://www.tcm.ba.gov.br/controle-social/educacao-e-saude/'>Educação e Saúde</a></li><li   class='single-item-menu 27333' ><a href='https://www.tcm.ba.gov.br/controle-social/edital-licitacao-municipio/'>Licitações Municipais</a></li><li   class='single-item-menu 533' ><a href='https://www.tcm.ba.gov.br/controle-social/obras/'>Obras</a></li><li   class='single-item-menu 540' ><a href='https://www.tcm.ba.gov.br/controle-social/pessoal/'>Pessoal</a></li><li   class='single-item-menu 11178' ><a href='https://www.tcm.ba.gov.br/controle-social/pessoal-por-cpf/'>Pessoal Por CPF</a></li><li   class='single-item-menu 536' ><a href='https://www.tcm.ba.gov.br/controle-social/publicidade/'>Publicidade</a></li><li   class='single-item-menu 17272' ><a href='https://www.tcm.ba.gov.br/controle-social/legislacao-dos-municipios/'>Legislação dos Municípios</a></li><li   class='single-item-menu 51237' ><a href='https://www.tcm.ba.gov.br/controle-social/rede-de-controle-na-bahia/'>Rede de Controle na Bahia</a></li><li   class='single-item-menu 15674' ><a href='https://www.tcm.ba.gov.br/controle-social/relacao-de-inadiplentes-no-etcm/'>Relação de Inadimplentes no e-TCM</a></li><li   class='single-item-menu 574' ><a href='https://www.tcm.ba.gov.br/resumo/index.html#new_tab'>Quadro-geral de Prestação de Contas por município</a></li><li   class='single-item-menu 48013' ><a href='https://www.tcm.ba.gov.br/controle-social/questionario-da-covid-19/'>Questionário da COVID-19</a></li></ul></li><li><a href='#'>Portal do Gestor</a><ul><li   class='single-item-menu 16715' ><a href='https://www.tcm.ba.gov.br/portal-do-gestor/calendario-de-obrigacoes/'>Calendário de Obrigações</a></li><li   class='single-item-menu 18359' ><a href='https://www.tcm.ba.gov.br/portal-do-gestor/contas-enviadas/'>Contas Enviadas à Câmara para apreciação/Julgamento</a></li><li   class='single-item-menu 14700' ><a href='https://www.tcm.ba.gov.br/portal-do-gestor/historico-de-avisos/'>Histórico de Avisos</a></li><li   class='single-item-menu 174' ><a href='https://www.tcm.ba.gov.br/portal-do-gestor/duodecimo/'>Duodécimo</a></li><li   class='single-item-menu 15866' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/2026/03/informacoes-sobre-o-calculo-do-duodecimo.pdf'>Informação do Cálculo de Duodécimo</a></li><li   class='single-item-menu 15870' ><a href='https://www.tcm.ba.gov.br/portal-do-gestor/impedidos-de-contratar/'>Impedidos de Contratar</a></li><li   class='single-item-menu 42114' ><a href='https://sid.tcm.ba.gov.br/sid/form.jsp?sys=MRS&#038;action=openform&#038;formID=464569352#new_tab'>Multas</a></li><li   class='single-item-menu 19246' ><a href='https://www.tcm.ba.gov.br/portal-do-gestor/manuais-e-cartilhas/'>Manuais e Cartilhas</a></li><li   class='single-item-menu 436' ><a href='https://www.tcm.ba.gov.br/portal-do-gestor/prazos/'>Prazos – Publicação dos RREO e RGF</a></li><li   class='single-item-menu 24220' ><a href='https://www.tcm.ba.gov.br/portal-do-gestor/sorteio-previo/'>Sorteio Prévio</a></li><li   ><h3>SIGA / FAROL</h3><ul><li   class='single-item-menu 177' ><a href='http://siga3.tcm.ba.gov.br#new_tab'>Acesso ao SIGA - Sistema Integrado de Gestão e Auditoria</a></li><li   class='single-item-menu 9834' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/2020/02/layout_arquivo_importacao.pdf#new_tab'>Layout SIGA</a></li><li   class='single-item-menu 94411' ><a href='https://www.tcm.ba.gov.br/normas-orientacoes-notas-tecnicas/'>Normas/ Orientações / Notas Técnicas</a></li><li   class='single-item-menu 94408' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/2023/01/perguntas-frequentes-faq-sistemas-sigafarol-e-siafic.pdf#new_tab'>Perguntas frequentes – SIGA/FAROL/SIAFIC</a></li><li   class='single-item-menu 94706' ><a href='https://www.tcm.ba.gov.br/tabelas-internas-contabilidade-municipal/'>Tabelas Internas – Contabilidade Municipal</a></li></ul></li></ul></li><li><a href='#'>Acesso à Informação</a><ul><li style ='display: block !important' style ='display: block !important' class='single-item-menu 99993780935' ><a href='https://educacao.tcm.ba.gov.br/primeira-infancia/painel-dos-planos-municipais-da-primeira-infancia/'>Painel da Primeira Infância</a></li><li style ='display: block !important' style ='display: block !important' class='single-item-menu 432' ><a href='https://www.tcm.ba.gov.br/acesso-a-informacao/'>Portal da transparência</a></li><li style ='display: block !important' style ='display: block !important' class='single-item-menu 791' ><a href='https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2011/Lei/L12527.htm'>Lei 12.527/2011 – Lei de acesso à informação</a></li><li style ='display: block !important' style ='display: block !important' class='single-item-menu 99993739791' ><a href='https://www.legislabahia.ba.gov.br/documentos/lei-no-12618-de-28-de-dezembro-de-2012'>Lei 12.618/2012 – Regulamenta o acesso a informações no âmbito do Estado da Bahia</a></li></ul></li><li><a href='#'>Legislação</a><ul><li   ><h3>Legislação Externa</h3><ul><li style ='display: block !important' style ='display: block !important' class='single-item-menu 10104' ><a href='http://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#new_tab'>Constituição Federal</a></li><li style ='display: block !important' style ='display: block !important' class='single-item-menu 10102' ><a href='http://www.legislabahia.ba.gov.br/documentos/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989#new_tab'>Constituição Estadual</a></li><li style ='display: block !important' style ='display: block !important' class='single-item-menu 382' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao-externa/'>Outras Leis</a></li></ul></li><li   ><h3>Legislação/Orientação Interna</h3><ul><li   class='single-item-menu 45313' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/atos-da-presidencia/'>Atos da Presidência</a></li><li   class='single-item-menu 267' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/instrucoes/'>Instruções</a></li><li   class='single-item-menu 277' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/instrucoes-camerais/'>Instruções Camerais</a></li><li   class='single-item-menu 10988' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/2019/07/lei-n-13205-2014-1.pdf#new_tab'>Lei 13.205/14</a></li><li   class='single-item-menu 308' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/2015/02/LeiOrganica.pdf#new_tab'>Lei Orgânica do TCM – LC nº 06/1991</a></li><li   class='single-item-menu 26906' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/2019/07/lei-complementar-40-2014.pdf#new_tab'>Lei Complementar nº 040/2014 (dá nova redação a dispositivos da LC 06/91)</a></li><li   class='single-item-menu 99993775853' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/2026/10/lei-complementar-no-60-de-17-de-agosto-de-2026.pdf'>Lei Complementar Nº 60 de 17 de Agosto de 2026</a></li><li   class='single-item-menu 94371' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/notas-tecnicas-sce/'>Notas Técnicas SCE</a></li><li   class='single-item-menu 99993780701' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/notas-recomendatorias/'>Notas Recomendatórias</a></li><li   class='single-item-menu 99993739944' ><a href='https://www.tcm.ba.gov.br/wp-content/uploads/2024/08/resolucao-1392-2019-alterado-resol-1455-23052024-f.pdf'>Novo Regimento Interno – Res. 1392/2019</a></li><li   class='single-item-menu 99993716179' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/ordens-de-servico/'>Ordens de serviço</a></li><li   class='single-item-menu 294' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/pareceres/'>Pareceres Normativos</a></li><li   class='single-item-menu 99993704012' ><a href='https://www.tcm.ba.gov.br/portarias/'>Portarias</a></li><li   class='single-item-menu 253' ><a href='https://www.tcm.ba.gov.br/consulta/legislacao/resolucoes/'>Resoluções</a></li></ul></li><li   ><h3>Boletins Informativos</h3><ul><li style ='display: block !important' style ='display: block !important' class='single-item-menu 10432' ><a href='https://www.tcm.ba.gov.br/consulta/boletins-informativos/outros-tribunais/'>Outros Tribunais</a></li><li style ='display: block !important' style ='display: block !important' class='single-item-menu 10435' ><a href='https://www.tcm.ba.gov.br/consulta/boletins-informativos/temas-de-controle-externo/'>Temas de Controle Externo</a></li></ul></li></ul></li><li><a href='https://www.tcm.ba.gov.br/consulta/jurisprudencia/consulta-ementario-juridico/'>Jurisprudência</a></li><li><a href='https://www.tcm.ba.gov.br/protocolo-virtual/'>Protocolo</a></li><li><a href='#'>Publicações</a><ul><li style ='display: block !important' style ='display: block !important' class='single-item-menu 10426' ><a href='https://www.tcm.ba.gov.br/publicacoes/institucionais/'>Institucionais</a></li><li style ='display: block !important' style ='display: block !important' class='single-item-menu 190' ><a href='https://www.tcm.ba.gov.br/informacoes/noticias/'>Notícias</a></li><li style ='display: block !important' style ='display: block !important' class='single-item-menu 183' ><a href='https://www.tcm.ba.gov.br/informacoes/eventos/'>Eventos</a></li></ul></li><li><a href='https://www.tcm.ba.gov.br/contatos/'>Contatos</a></li></ul>            </nav>
+            <!-- Content -->
+                        
+
+    </div><!-- Slider -->
+<script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.easing.1.3.js"></script>
+
+<!-- Slider noticias -->
+<link href="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/css/slippry.css" rel="stylesheet" type="text/css" />
+
+<!-- Slider Noticias -->
+<script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/slippry.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        $("#cpf").mask("[CPF REDIGIDO]", { placeholder: " " });
+    });
+</script>
+<script>
+    function critica() {
+        if (document.form1.ano.value < "1990") {
+            alert("Informe o Exercício");
+            document.form1.ano.focus();
+            return false;
+        }
+        if (document.form1.ent.options[document.form1.ent.selectedIndex].value != "D") {
+            document.form1.des.value = "";
+            if (document.form1.muni.options[document.form1.muni.selectedIndex].value == "") {
+                alert("Selecione o Município");
+                document.form1.muni.focus();
+                return false;
+            }
+        }
+        if (document.form1.ent.options[document.form1.ent.selectedIndex].value == "D") {
+            document.form1.muni.value = "";
+            if (document.form1.des.options[document.form1.des.selectedIndex].value == "") {
+                alert("Selecione a Descentralizada");
+                document.form1.des.focus();
+                return false;
+            }
+        }
+    }
+    $(document).ready(function () {
+        $('#ent').val("");
+        $('#ano_').val("");
+        $('#muni').val("");
+        $('#form-municipio').hide();
+        $('#form-descentralizada').hide();
+
+        $('#ent').on('change', function (e) {
+            var ano = $('#ano_').val();
+            var ent = e.target.value;
+
+            if (ano == "" && ent == "D") {
+                alert("Selecione o exercício!");
+                $('#ent').val("");
+            }
+            if (ent == "D") {
+
+                $('#form-descentralizada').show();
+                $('#form-municipio').hide();
+
+                getWS('https://webservice.tcm.ba.gov.br/' + 'contaAnual/descentralizadas?ano=' + ano, function (data) {
+
+                    if (data.length > 0) {
+                        $('#des').empty();
+                        $('#des').append(new Option(':: SELECIONE ::', ''));
+                        $.each(data, function (index, subctObj) {
+                            $('#des').append(new Option(subctObj.nm_muni03.replace(/^\s+|\s+$/g, "") + ':' + subctObj.sg_auta03.replace(/^\s+|\s+$/g, ""), subctObj.nm_muni03.replace(/^\s+|\s+$/g, "") + ':' + subctObj.sg_auta03.replace(/^\s+|\s+$/g, "")));
+                        });
+                    } else {
+                        $('#des').empty();
+                        $('#des').append(new Option(':: SELECIONE ::', ''));
+                    }
+                });
+            } else {
+                $('#form-descentralizada').hide();
+                $('#form-municipio').show();
+                $('#des').val("");
+            }
+        });
+
+
+        $('#ent').on('change', function (e) {
+            var ent = e.target.value;
+            getWS('https://webservice.tcm.ba.gov.br/' + 'contaAnual/municipios?ent=' + ent, function (data) {
+                if (data.length > 0) {
+                    $('#muni').empty();
+                    $('#muni').append(new Option(':: SELECIONE ::', ''));
+                    $.each(data, function (index, subctObj) {
+                        $('#muni').append(new Option(subctObj.de, subctObj.id));
+                    });
+                } else {
+                    $('#muni').empty();
+                    $('#muni').append(new Option(':: SELECIONE ::', ''));
+                }
+            });
+        });
+    });
+</script>
+<!-- Content  -->
+
+<h1 class="sr-only">Tribunal de Contas dos Municípios do Estado da Bahia</h1>
+
+<!-- AREA NOTICIAS -->
+<div class="row container row_noticias">
+    <div class="col-12 col-xl-9 cham-top-noticias">
+        <div class="row">
+
+            <div class="col-12 col-sm-6 col-xl-6 cham-top-noticias">
+                <!--NOTICIAS-->
+                <h2 class="hide-mobile">Últimas Notícias</h2>
+                <div class="cont-flex">
+                    <div id="slider-noticias">
+                        <ul class="slides">
+                            
+                                    <li class="slide">
+                                        <a href="https://www.tcm.ba.gov.br/roda-de-conversa-destaca-importancia-dos-orgaos-de-controle-na-garantia-dos-direitos-da-primeira-infancia/">
+                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-30-at-20-45-18.jpeg"
+                                                alt="“Roda de conversa” destaca importância dos órgãos de controle na garantia dos direitos da Primeira Infância">
+
+                                        </a>
+                                        <!--div class="qrcode" src="99993781201" ></div-->
+                                        <p class="flex-caption">“Roda de conversa” destaca importância dos órgãos de controle na garantia dos direitos da Primeira Infância</p>
+                                    </li>
+
+
+                                    
+                                    <li class="slide">
+                                        <a href="https://www.tcm.ba.gov.br/tribunais-de-contas-devem-induzir-boas-politicas-publicas-afirma-presidente-do-tcm-ba/">
+                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-30-at-20-32-38.jpeg"
+                                                alt="Tribunais de Contas devem induzir boas políticas públicas, afirma presidente do TCM-BA">
+
+                                        </a>
+                                        <!--div class="qrcode" src="99993781196" ></div-->
+                                        <p class="flex-caption">Tribunais de Contas devem induzir boas políticas públicas, afirma presidente do TCM-BA</p>
+                                    </li>
+
+
+                                    
+                                    <li class="slide">
+                                        <a href="https://www.tcm.ba.gov.br/tcm-ba-assina-acordo-de-colaboracao-com-o-crc-e-sobape/">
+                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/dsc_0866.jpg"
+                                                alt="TCM-BA assina acordo de colaboração com o CRC e Sobape">
+
+                                        </a>
+                                        <!--div class="qrcode" src="99993781187" ></div-->
+                                        <p class="flex-caption">TCM-BA assina acordo de colaboração com o CRC e Sobape</p>
+                                    </li>
+
+
+                                    
+                                    <li class="slide">
+                                        <a href="https://www.tcm.ba.gov.br/lancado-o-selo-municipio-pela-primeira-infancia-2027/">
+                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/municipio-alfabetizador-30-11-2026.jfif"
+                                                alt="Lançado o selo “Município pela Primeira Infância – 2027”">
+
+                                        </a>
+                                        <!--div class="qrcode" src="99993780954" ></div-->
+                                        <p class="flex-caption">Lançado o selo “Município pela Primeira Infância – 2027”</p>
+                                    </li>
+
+
+                                    
+                                    <li class="slide">
+                                        <a href="https://www.tcm.ba.gov.br/tcm-ba-orienta-municipios-sobre-cumprimento-dos-200-dias-letivos-e-planejamento-do-calendario-escolar-de-2027/">
+                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-27-at-12-53-45.jpeg"
+                                                alt="TCM-BA orienta municípios sobre cumprimento dos 200 dias letivos e planejamento do calendário escolar de 2027">
+
+                                        </a>
+                                        <!--div class="qrcode" src="99993780897" ></div-->
+                                        <p class="flex-caption">TCM-BA orienta municípios sobre cumprimento dos 200 dias letivos e planejamento do calendário escolar de 2027</p>
+                                    </li>
+
+
+                                    
+                                    <li class="slide">
+                                        <a href="https://www.tcm.ba.gov.br/nelson-pellegrino-aponta-desafios-do-saneamento-e-da-primeira-infancia-durante-videocast-da-atricon/">
+                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-27-at-11-16-12.jpeg"
+                                                alt="Nelson Pellegrino aponta desafios do saneamento e da primeira infância durante videocast da Atricon">
+
+                                        </a>
+                                        <!--div class="qrcode" src="99993780889" ></div-->
+                                        <p class="flex-caption">Nelson Pellegrino aponta desafios do saneamento e da primeira infância durante videocast da Atricon</p>
+                                    </li>
+
+
+                                    
+                                    <li class="slide">
+                                        <a href="https://www.tcm.ba.gov.br/ministro-flavio-dino-defende-justica-social-e-exalta-papel-dos-tcs/">
+                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-26-at-16-36-52.jpeg"
+                                                alt="Ministro Flávio Dino defende justiça social e exalta papel dos TCs">
+
+                                        </a>
+                                        <!--div class="qrcode" src="99993780863" ></div-->
+                                        <p class="flex-caption">Ministro Flávio Dino defende justiça social e exalta papel dos TCs</p>
+                                    </li>
+
+
+                                    
+                                    <li class="slide">
+                                        <a href="https://www.tcm.ba.gov.br/presidente-do-tcm-ba-participa-de-painel-sobre-inovacao-e-o-papel-estrategico-dos-tcs/">
+                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/55675372049_574388188b_k.jpg"
+                                                alt="Presidente do TCM-BA participa de painel sobre inovação e o papel estratégico dos TCs">
+
+                                        </a>
+                                        <!--div class="qrcode" src="99993780856" ></div-->
+                                        <p class="flex-caption">Presidente do TCM-BA participa de painel sobre inovação e o papel estratégico dos TCs</p>
+                                    </li>
+
+
+                                    
+                                    <li class="slide">
+                                        <a href="https://www.tcm.ba.gov.br/auditoras-do-tcm-ba-apresentam-trabalhos-em-encontro-nacional-dos-tcs/">
+                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/whatsapp-image-2026-11-25-at-10-09-38.jpeg"
+                                                alt="Auditoras do TCM-BA apresentam trabalhos em Encontro Nacional dos TCs">
+
+                                        </a>
+                                        <!--div class="qrcode" src="99993780758" ></div-->
+                                        <p class="flex-caption">Auditoras do TCM-BA apresentam trabalhos em Encontro Nacional dos TCs</p>
+                                    </li>
+
+
+                                    
+                                    <li class="slide">
+                                        <a href="https://www.tcm.ba.gov.br/tcm-ba-recomenda-medidas-para-qualificar-contratacao-de-professores/">
+                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/tcm-ba-orienta-municipios-sobre-planejamento-e-selecao-de-professores-1.png"
+                                                alt="TCM-BA recomenda medidas para qualificar contratação de professores">
+
+                                        </a>
+                                        <!--div class="qrcode" src="99993780607" ></div-->
+                                        <p class="flex-caption">TCM-BA recomenda medidas para qualificar contratação de professores</p>
+                                    </li>
+
+
+                                    
+
+                        </ul>
+                    </div>
+                </div>
+                <!-- FIM NOTICIAS-->
+            </div>
+            <div class="col-12 col-sm-6 col-xl-6 cham-top-noticias">
+                <!--ULTIMAS NOTICIAS-->
+                <div class="cont-flex lista-noticias">
+                    <h2 class="show-mobile">Últimas Notícias</h2>
+                    
+                        <div class="item_noticia">
+                            <span class="data">30/11/2026</span>
+                            <a href="https://www.tcm.ba.gov.br/roda-de-conversa-destaca-importancia-dos-orgaos-de-controle-na-garantia-dos-direitos-da-primeira-infancia/#" class="titulo">
+                                <h5>“Roda de conversa” destaca importância dos órgãos de controle na garantia dos direitos da Primeira Infância</h5>
+                            </a>
+                            <p>A importância da atuação dos órgãos de controle na garantia dos direitos das crianças e no aprimoramento das políticas públicas [& [<a href="https://www.tcm.ba.gov.br/roda-de-conversa-destaca-importancia-dos-orgaos-de-controle-na-garantia-dos-direitos-da-primeira-infancia/" >leia mais<span class="sr-only">A importância da atuação dos órgãos de controle na garantia dos direitos das crianças e no aprimoramento das políticas públicas [&</span></a>]</p>
+
+                        </div>
+
+                        
+                        <div class="item_noticia">
+                            <span class="data">30/11/2026</span>
+                            <a href="https://www.tcm.ba.gov.br/tribunais-de-contas-devem-induzir-boas-politicas-publicas-afirma-presidente-do-tcm-ba/#" class="titulo">
+                                <h5>Tribunais de Contas devem induzir boas políticas públicas, afirma presidente do TCM-BA</h5>
+                            </a>
+                            <p>O presidente do Tribunal de Contas dos Municípios da Bahia (TCM-BA), Nelson Pellegrino, destacou os novos paradigmas do sistema de [<a href="https://www.tcm.ba.gov.br/tribunais-de-contas-devem-induzir-boas-politicas-publicas-afirma-presidente-do-tcm-ba/" >leia mais<span class="sr-only">O presidente do Tribunal de Contas dos Municípios da Bahia (TCM-BA), Nelson Pellegrino, destacou os novos paradigmas do sistema de</span></a>]</p>
+
+                        </div>
+
+                        
+                        <div class="item_noticia">
+                            <span class="data">30/11/2026</span>
+                            <a href="https://www.tcm.ba.gov.br/tcm-ba-assina-acordo-de-colaboracao-com-o-crc-e-sobape/#" class="titulo">
+                                <h5>TCM-BA assina acordo de colaboração com o CRC e Sobape</h5>
+                            </a>
+                            <p>O presidente do Tribunal de Contas dos Municípios da Bahia, conselheiro Nelson Pellegrino, assinou nesta segunda-feira (30/11) aco [<a href="https://www.tcm.ba.gov.br/tcm-ba-assina-acordo-de-colaboracao-com-o-crc-e-sobape/" >leia mais<span class="sr-only">O presidente do Tribunal de Contas dos Municípios da Bahia, conselheiro Nelson Pellegrino, assinou nesta segunda-feira (30/11) aco</span></a>]</p>
+
+                        </div>
+
+                        
+                        <div class="item_noticia">
+                            <span class="data">30/11/2026</span>
+                            <a href="https://www.tcm.ba.gov.br/lancado-o-selo-municipio-pela-primeira-infancia-2027/#" class="titulo">
+                                <h5>Lançado o selo “Município pela Primeira Infância – 2027”</h5>
+                            </a>
+                            <p>O Tribunal de Contas dos Municípios do Estado da Bahia (TCM-BA), o Tribunal de Contas do Estado da Bahia (TCE-BA) [&hellip;]</p>
+
+                        </div>
+
+                        
+                    <a class="btn-link float-right"
+                        href="https://www.tcm.ba.gov.br/informacoes/noticias/">Ver todas as
+                        notícias</a>
+                </div>
+                <!--FIM ULTIMAS NOTICIAS-->
+            </div>
+
+        </div>
+        <!-- FIM AREA NOTICIAS -->
+
+
+        <!-- AREA TRANSPARENCIA -->
+        <div class="row row_controle_social">
+            <div class=" col-12">
+                <div class="row">
+                    <div class="box-portal-transparencia">
+                        <a href="https://www.tcm.ba.gov.br/acesso-a-informacao/"
+                            id="link_portal_transparencia">
+                            <img alt="Portal da Transparência"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/logo_portal_transparencia.png">
+                        </a>
+                        <span>O acesso à informação contribui para diminuir a corrupção e elevar a participação
+                            social.</span>
+                    </div>
+                </div>
+                <!-- <hr/>      -->
+                <div class="container-controle-social">
+                    <div class="box-controle-social">
+                        <a class="btn-controle-social" id="consulta_despesa" href="/consulta-de-despesas">
+                            <img alt="Abre formulário de Consulta de Despesas"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-consulta-de-despesas.png">
+                            Consulta de Despesas
+                        </a>
+                        <a class="btn-controle-social" href="/educacao-e-saude" id="educacao_saude">
+                            <img alt="Abre formulário de Educação e Saúde"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-saude.png">
+                            Educação e Saúde
+                        </a>
+                        <a class="btn-controle-social" href="/pessoal" id="pessoal">
+                            <img alt="Abre formulário de Pessoal"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-pessoal.png">
+                            Pessoal
+                        </a>
+                        <a class="btn-controle-social" href="/pessoal-por-cpf" id="pessoal_cpf">
+                            <img alt="Abre formulário de Pessoal por CPF"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-pessoal-cpf.png">
+                            Pessoal Por CPF
+                        </a>
+                    </div>
+
+                    <div class="box-controle-social">
+                        <a class="btn-controle-social" id="obras" href="/obras">
+                            <img alt="Abre formulário de obras"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-obras.png">
+                            Obras
+                        </a>
+                        <a class="btn-controle-social" href="/legislacao-dos-municipios" id="legislacao_municipios">
+                            <img alt="Abre formulário de Legislação dos Municípios"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-legislacao.png">
+                            Legislação dos Municípios
+                        </a>
+                        <a class="btn-controle-social" href="/edital-licitacao-municipio"
+                            id="edital-licitacao-municipio">
+                            <img alt="Abre formulário de Licitações Municipais"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-licitacao.png">
+                            Licitações Municipais
+                        </a>
+                        <a class="btn-controle-social" href="/formular-protocolo-virtual"
+                            id="formular-protocolo-virtual">
+                            <img alt="Abre formulário de Protocolo Virtual"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-protocolo-virtual.png">
+                            Protocolo Virtual
+                        </a>
+                    </div>
+
+                    <div class="box-controle-social">
+                        <a class="btn-controle-social" id="relacao_inadiplentes_etcm"
+                            href="/relacao-de-inadiplentes-no-etcm">
+                            <img alt="Abre formulário Relação de Inadimplentes no e-TCM"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-inadiplentes.png">
+                            Relação de Inadimplentes no e-TCM
+                        </a>
+                        <a class="btn-controle-social" href="/publicidade" id="publicidade">
+                            <img alt="Abre formulário de Publicidade"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-publicidade.png">
+                            Publicidade
+                        </a>
+                        <a class="btn-controle-social" href="/formular-uma-denuncia" id="formular-uma-denuncia">
+                            <img alt="Abre formulário de Formular uma Denúncia"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-formular-denuncia.png">
+                            Formular uma Denúncia
+                        </a>
+                        <a class="btn-controle-social" href="/quadro-geral-de-prestacao-de-contas-por-municipio"
+                            id="quadro-geral-prestacao-contas">
+                            <img alt="Abre formulário de Quadro Geral de Prestação de Contas"
+                                src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/icon-prestacao-geral.png">
+                            Quadro Geral de Prestação de Contas
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="col-xl-12 container-links-ferramentas">
+                    <a href="/consulta-processual" class="btn-link-ferramenta">
+                        <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/svg/icon_consulta_processual.svg"
+                            alt="Botao Consulta processual">Consulta Processual
+                    </a>
+                    <a href="/rede-de-controle-na-bahia" class="btn-link-ferramenta">
+                        <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/svg/icon_rede_de_controle.svg"
+                            alt="Botao Rede de controle">Rede de Controle
+                    </a>
+                    <a href="/consulta-ementario-juridico" class="btn-link-ferramenta">
+                        <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/svg/icon_consulta_jurisprudencia.svg"
+                            alt="Botao Consulta Jurisprudencia">Consulta Jurisprudência
+                    </a>
+
+
+                </div>
+            </div>
+
+        </div>
+        <!-- FIM AREA TRANSPARENCIA -->
+
+        <!-- AREA PAUTA SORTEIOS E MAPAS -->
+        <div class=" row row-destaque-tcm">
+            <div class="col-12 col-sm-12 col-md-12 d-flex row-destaque-tcm-sessoes">
+                <h2>Pautas e Atas <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/mouse-click.png"></h2>
+                <div class="d-flex">
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-12 col-xl-4 text-center cont-flex sessoes-box left">
+
+                        <ul class="nav nav-pills" id="pauta-sorteio-tab" role="tablist"><li class="nav-item"><a class="nav-link active" tipo="agenda-post" data-toggle="pill"  aria-selected="true">Pleno</a></li><li class="nav-item"><a class="nav-link" tipo="pauta-1-camara" data-toggle="pill" aria-selected="false">1ª Câmara</a></li><li class="nav-item"><a class="nav-link" tipo="pauta-2-camara" data-toggle="pill" aria-selected="false">2ª Câmara</a></li></ul> <div id="my-calendar-box"><div id="my-calendar"></div></div>                        <a class="btn-red float-right corte-botao"
+                            href="https://www.tcm.ba.gov.br/sustentacao-oral/">Sustentação
+                            Oral
+                        </a>
+
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-6 col-xl-4 text-center cont-flex calendar-box right"
+                        style="align-items: inherit;">
+                        <img alt="Sessão virtual" class="float-right w-100"
+                            src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/cham-sessao-virtual.jpg" alt="" />
+                        <a class="btn-red float-right corte-botao" href="https://www.youtube.com/c/TCMBAoficial/videos"
+                            target="blank_">Assista as sessões no Youtube
+                        </a>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-6 col-xl-4 text-center cont-flex calendar-box right"
+                        style="align-items: inherit;">
+                        <img alt="Sessão virtual" class="float-right w-100"
+                            src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/plenario-icone-home-cover.png" alt="" />
+                        <a class="btn-red float-right corte-botao"
+                            href="https://www.tcm.ba.gov.br/plenario-virtual-acompanhamento/">Plenário
+                            virtual acompanhamento
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- FIM AREA PAUTA SORTEIOS E MAPAS -->
+        <!-- OUTROS SERVIÇOS -->
+        <div class=" row row-outros-servicos-tcm">
+            <div class="col-12 col-sm-12 col-md-12 d-flex outros-servicos-tcm-container">
+                <div class="cont_links">
+                    <h2>Outros serviços <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/mouse-click.png"></h2>
+                    <div class="container-itens">
+
+                                                            <div class="item-servico">
+                                        <a href="https://e.tcm.ba.gov.br/" target="_blank"
+                                            title="E-tcm">
+                                                                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/08/logo_etcm.png" alt="E-tcm">
+                                                                                    </a>
+                                    </div>
+                                                                    <div class="item-servico">
+                                        <a href="https://e.tcm.ba.gov.br/epp/ConsultaPublica/listView.seam" target="_blank"
+                                            title="Consulta Pública E-tcm">
+                                                                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/08/consulta-publica.jpg" alt="Consulta Pública E-tcm">
+                                                                                    </a>
+                                    </div>
+                                                                    <div class="item-servico">
+                                        <a href="https://portaltcm.tcm.ba.gov.br/#/dam" target="_blank"
+                                            title="DAM">
+                                                                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/08/logo-dam.png" alt="DAM">
+                                                                                    </a>
+                                    </div>
+                                                                    <div class="item-servico">
+                                        <a href="https://portaltcm.tcm.ba.gov.br/#/ouvidoria" target="_blank"
+                                            title="Ouvidoria">
+                                                                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/08/cham_ouvidoria.png" alt="Ouvidoria">
+                                                                                    </a>
+                                    </div>
+                                                                    <div class="item-servico">
+                                        <a href="https://www.tcm.ba.gov.br/protocolo-virtual/" target="_blank"
+                                            title="Protocolo Virtual">
+                                                                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/08/protocolo-virtual.jpg" alt="Protocolo Virtual">
+                                                                                    </a>
+                                    </div>
+                                                                    <div class="item-servico">
+                                        <a href="https://www.tcm.ba.gov.br/wp-content/uploads/2026/10/carta-de-servicos-atualizada-01092026.pdf" target="_blank"
+                                            title="Carta de Serviço">
+                                                                                            <img src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/08/carta-de-servico-logo.jpeg" alt="Carta de Serviço">
+                                                                                    </a>
+                                    </div>
+                                                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- FIM OUTROS SERVIÇOS -->
+
+    </div>
+
+    <!-- AREA avisos -->
+    <div class="col-xl-3 col-12 cham-top-noticias avisos-diario">
+        <div class="cont-flex avisos-tcm">
+            
+            <a href="https://egbanet.egba.ba.gov.br/tcm" class="link_diario_eletronico" target="blank_">
+                <img alt="Diário Oficial"
+                    src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/bt_diario_large.png">
+            </a>
+
+            <div style="margin-top: 0px" class="cont_slide_50 pt-4">
+                <ul style="display: table;" class="slides slide-cinquentenario ">
+
+
+                    
+                                                                                <li class="slide">
+                                                                    <a href="https://www.tcm.ba.gov.br/plenario-virtual-acompanhamento/" target="_blank">
+                                        <img width="100%" src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/plenario-virtual-1.jpg"
+                                            alt="Slide imagem Plenário virtual" class="banner-img">
+                                    </a>
+                                                            </li>
+                        
+                        
+                </ul>
+            </div>
+        </div>
+        <div class="cont_avisos_gestores">
+            <div class="cont_avisos_gestores-conteudo">
+                <h2 class="title_avisos">Avisos aos Gestores</h2>
+                <ul class="slides ">
+
+
+                    
+                                                    <li class="slide">
+                                                        <div class="carousel-caption">
+                                                                <h5> <span class='novo-aviso'>novo</span></h5>
+                                <a href="https://www.tcm.ba.gov.br/aviso-post/tcm-ba-orienta-municipios-sobre-o-cumprimento-dos-200-dias-letivos/">O Tribunal de Contas dos Municípios do Estado da Bahia (TCM-BA) reforça aos gestores municipais a obrigação de assegurar, na educação infantil e no ensino fundamental, o mínimo de 200 dias letivos e
+800 horas por ano, conforme os arts. 24 e 31 da Lei de Diretrizes e Bases da Educação Nacio<span class="leia-mais"> [leia mais] </span><span
+                                        class="sr-only" style="position:absolute">TCM-BA orienta municípios sobre o cumprimento dos 200 dias letivos</span></a>
+                            </div>
+
+                            
+                        
+                        
+                                                    <div class="carousel-caption">
+                                                                <h5> </h5>
+                                <a href="https://www.tcm.ba.gov.br/aviso-post/aviso-aos-gestores-questionario-sobre-a-reforma-tributaria/">Senhores Prefeitos,
+O Tribunal de Contas dos Municípios da Bahia informa que encaminhou aos Controladores Internos dos municípios o link para preenchimento do Questionário sobre a Reforma Tributária.<span class="leia-mais"> [leia mais] </span><span
+                                        class="sr-only" style="position:absolute">AVISO AOS GESTORES — QUESTIONÁRIO SOBRE A REFORMA TRIBUTÁRIA</span></a>
+                            </div>
+
+                                                        </li>
+                        
+                        
+                        
+                                                    <li class="slide">
+                                                        <div class="carousel-caption">
+                                                                <h5> </h5>
+                                <a href="https://www.tcm.ba.gov.br/aviso-post/selo-unicef/">Os municípios participantes do Selo UNICEF – edição 2025–2028 devem estar atentos ao prazo de 31 de agosto de 2026 para o cumprimento das metas relacionadas à Busca Ativa Escolar<span class="leia-mais"> [leia mais] </span><span
+                                        class="sr-only" style="position:absolute">Selo UNICEF</span></a>
+                            </div>
+
+                            
+                        
+                        
+                                                    <div class="carousel-caption">
+                                                                <h5> </h5>
+                                <a href="https://www.tcm.ba.gov.br/aviso-post/prorrogado-ate-30-de-junho-o-prazo-para-envio-dos-questionarios-do-iegm/">O Tribunal de Contas dos Municípios do Estado da Bahia (TCM-BA), por intermédio da Superintendência de Controle Externo, comunica que, em razão da instabilidade verificada no sistema, o prazo para preenchimento e envio dos questionários do Índice de Efetividade da Gestão Municipal (IEGM) foi <span class="leia-mais"> [leia mais] </span><span
+                                        class="sr-only" style="position:absolute">Prorrogado até 30 de junho o prazo para envio dos questionários do IEGM</span></a>
+                            </div>
+
+                                                        </li>
+                        
+                        
+                                        </ul>
+                <a class="btn btn-avisos" href="https://www.tcm.ba.gov.br/portal-do-gestor/historico-de-avisos/">Todos os avisos</a>
+            </div>
+        </div>
+        <div id='cont_mapa'>
+
+     <h2 class='text-center'>Acompanhe a Gestão do Seu Município</h2><?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" class="mapa" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     x="0px" y="0px" width="310.333px" height="328.875px" viewBox="0 0 210 210"
+     enable-background="new 0 0 925 985.97" xml:space="preserve" 
+     >
+
+<g id="Layer_1">
+	<polygon class="regiao" id='eunapolis' name="Eunápolis" fill="#FAD31E" points="174.4,169.4 169.9,169.8 166.9,169.9 164.9,171.1 163.1,170 162.3,169.9 161,170.8 161,170.4 
+		159.3,170.4 159.3,169.5 157.3,168.7 152.9,171.7 150.9,171.7 151.6,173.4 152.6,173.8 152.6,174.7 151.4,174.7 151.2,175 
+		152.6,177.3 152.2,178.5 151.6,180.3 151.6,181.1 150.1,182 148.3,185.4 147.7,184.4 146.1,186.8 146.4,187.8 144,187.8 
+		143.3,189.4 142.9,191.3 142.2,193.2 144,193.7 143.6,195.2 142.1,195.8 141.3,195.2 140.8,195.7 139,195.4 138.2,197.1 
+		137.1,199.2 137.1,201.3 137.1,204.7 136.1,205.7 135.8,207.6 136.9,208 138,208.6 138.7,209.8 138.7,210.3 139.9,211.5 
+		140.3,211.5 141.1,212.7 142.3,212.7 143.7,215.1 144.9,215.6 144.9,216.8 145.9,217.7 144.8,218.9 144,219.6 144.7,220.4 
+		144.9,221.1 157.4,228.9 160.7,221.9 164.2,219.2 166.3,218.1 166.6,217 167.9,215.7 168.2,215 169.3,214.1 167.8,211.2 
+		167.8,208.2 167.4,204.9 167.6,201.3 168.2,200.6 168.4,198 168.8,197.8 169.2,195.8 169.5,195.6 168.9,195.2 169.3,192.2 
+		170,190.1 170.1,188.6 170.4,187.2 170.9,186.2 171,184.4 172,183.5 172,182.9 171.7,182.1 171.9,180.3 173.1,178.4 173.1,176.9 
+		175.4,171.4 	"/>
+	<polygon class="regiao" id='itabuna' name="Itabuna" fill="#BF1E24" points="173.7,167.2 173.7,163.6 172.6,160.9 171.8,156.4 171.9,152.1 171.3,146.7 170.6,145.8 
+		170.7,142 171.3,139.5 172.3,135.2 172.3,132.8 173.7,127 173.1,125.1 172.3,125.8 172.3,127.2 172.3,128.6 172.3,129.6 170,130.6 
+		169.1,130.3 167.3,130.5 165.6,131.7 164.5,131.6 164.5,130.2 162.7,128.4 163.4,126.1 161.9,125.5 162.4,124.6 162.4,123.5 
+		162.8,122.9 163.3,122.5 163.4,121.8 161.4,121.4 159.4,122 159.4,122.5 160.1,123.4 159.4,124.4 161.1,125.1 161.1,130.4 
+		160.6,133 159.8,133 159.1,133.8 161.7,135 161.2,135.5 159.5,135.6 159.5,135.2 158.8,135.5 158.1,134.6 157,134.6 157,135.6 
+		156.6,136.6 155.5,136.6 153.6,136.6 153.2,138.1 152,138.1 150.8,139.5 150.4,138.8 148.9,140.5 147.6,140.4 147,139.4 
+		145.7,139.4 144.3,143.6 143.3,143.6 143,145.6 142.5,145.6 142.5,147.4 141.8,147.4 142.3,148.9 142.8,150.6 146.6,152.6 
+		147.2,154.2 148.8,154.5 150.7,154.5 151.7,153.7 153.1,159.8 155,164.7 154.2,165.2 152.5,165.2 152.5,166.2 149.7,168.2 
+		150.9,168.7 150.9,170 151.5,170 151.5,171 151.6,171.2 152.8,171.2 157.2,168.1 159.8,169.2 159.8,169.9 161.4,169.9 162.2,169.3 
+		163.3,169.5 164.9,170.5 166.7,169.4 169.9,169.3 174.3,168.9 	"/>
+	<polygon  class="regiao" id='santo-antonio-de-jesus' name="Santo Antônio de Jesus" fill="#DDA4AB"  points="178.5,99.9 176.4,100.8 175.9,102.7 175.6,103.4 174.4,103.3 173.3,102.4 172,100.9 170.8,100.8 
+		170.7,102.1 170.1,100.8 170.6,99.7 170.6,98.4 171.7,98.2 172.1,97.6 173.3,97.8 173.3,97.3 172.9,96.4 172.9,95.8 172.4,95.4 
+		170.7,94 168.1,94.9 167.8,96 167.2,96.4 168.6,98.8 167.2,99 166.6,100.2 165.7,98.4 166.6,97.2 164.6,94.3 163.7,94.8 
+		162.7,95.8 161.9,95.8 162.3,97.2 161.3,97.5 160.4,99.3 160.5,100.2 160.9,100.5 160.9,101.2 158.8,102 156.7,102 156.7,104.8 
+		155.6,104.2 154.8,104.9 154.3,104.5 153.8,104.8 153.4,105.3 155.4,106.7 155.3,107.6 154.9,108.1 155.1,108.5 155,109.5 
+		154.4,108.4 153.8,108.1 153.8,109 152.9,109 152.9,109.5 151.3,109.8 151.3,110.8 150.4,112.1 151.9,113.6 153.4,112.9 
+		154.9,114.1 155.5,115.2 155.5,116.1 155.3,116.6 154.2,117.1 153.8,117.7 155.8,121.9 155.5,122.8 156.3,123 156.4,121.7 157,121 
+		158.9,121.9 158.9,121.6 161.4,120.9 164,121.4 163.7,122.7 163.1,123.2 162.9,123.6 162.9,124.7 162.6,125.2 164,125.8 
+		163.3,128.2 165,130 165,131.2 165.4,131.2 167.1,130.1 169.2,129.8 170,130.1 171.8,129.3 171.8,125.6 172.9,124.6 172.1,123.1 
+		172.1,121.6 173.1,120.3 173.4,119.9 173.9,120.3 174.4,119.9 174.4,118.7 173.3,117.9 173.5,116.9 174.4,115.4 174.3,114.6 
+		174.1,113.6 173.6,113.6 173.3,113.9 172.9,113.6 172.7,112.5 172.8,110.8 173.2,110.4 174.1,109.5 175,108.8 176.2,107.9 
+		176.3,106.5 176.7,104.9 177.5,103.8 178.5,102.4 178.1,101.1 178.5,100.5 	"/>
+	<polygon class="regiao" id='salvador' name="Salvador" fill="#8BD0ED" points="195.4,90.6 192.9,91.5 192.9,92 192.4,91.7 192.2,90.9 191,90.2 190.3,90.9 188.7,90.9 
+		188,90.7 187.4,91.3 186.4,91.9 185.9,92.5 185.9,93.6 185.5,94 186,95.1 185.6,95.4 185.1,95.1 184.2,95.4 183.2,95 181.4,95.9 
+		180.6,94.3 179.9,94.4 179.8,94 180.1,92.8 177.7,92.4 175.9,90.5 175.1,92.3 175.6,92.9 175.5,93.3 175.1,93.4 175.1,94 
+		176.2,94.5 176.2,95.5 176.6,96 175.8,96.8 175.1,97.3 175.4,98.8 175.7,99.2 175.5,100.6 175.1,100.7 174.8,99.7 174.1,98.6 
+		173.5,98.3 172.4,98.2 172,98.7 171.1,98.8 171.1,99.8 170.9,100.3 172.2,100.4 173.7,102 174.6,102.8 175.3,102.8 175.4,102.5 
+		176,100.5 179,99.2 179,100.6 178.6,101.2 179,102.5 177.9,104 177.1,105.1 176.8,106.6 176.7,107.6 176.9,107.5 178.2,106.3 
+		179.8,105.1 183.6,104.9 185.1,103.8 186.6,103.8 187.7,102 189.2,100.3 193.4,96.1 193.4,95.4 193.6,95 194.3,95 195.4,92.5 
+		196.9,90.6 	"/>
+	<polygon class="regiao" id='alagoinhas' name="Alagoinhas" fill="#DBA518" points="208.9,67.7 206.8,69.6 205.4,70 204.8,70.5 202.8,69.8 202.1,69.8 201.6,70.7 
+		198.3,69.8 198.3,69.2 196.9,67.8 195.8,67.2 194.3,65.9 194.7,63.6 194.7,62.1 192.8,61.7 192.8,61 192.2,60.3 192.8,59.6 
+		192.2,57.8 190.7,57.8 190.2,56.6 189.6,56.1 189.1,54.7 187.1,59 184.3,60.2 184.3,61.8 186.2,64.1 185.4,65 184.3,67.2 
+		184.3,68.4 183,68.8 183,68.3 177.1,66.5 179.3,73.9 180,73.9 180.4,74.5 180.7,80.2 180,80.2 178.5,80.7 177.7,81.7 178.5,82.2 
+		179.5,82.7 178.2,85 180,85.5 180,85 180.9,86 182.2,87.8 182.2,90.9 181.7,90.9 180.7,92.8 180.6,92.8 180.3,93.9 180.9,93.8 
+		181.6,95.3 183.2,94.5 184.2,94.9 185.2,94.6 185.2,94.6 184.9,93.9 185.4,93.4 185.4,92.3 186,91.5 187.1,90.9 187.8,90.1 
+		188.8,90.4 190.1,90.4 190.9,89.6 192.7,90.5 192.8,91 195.3,90.1 197.2,90.1 200.9,84.2 202.8,81.2 204.7,76.7 205.8,73.9 
+		206.8,72.1 207.4,70.7 209.4,68.2 	"/>
+	<polygon class="regiao" id='feira-de-santana' name="Feira de Santana" fill="#C3D17C" points="151,92.7 151,93.3 153.4,94 154.4,94.6 153.8,98.2 152.1,101.4 156.2,102 
+		156.2,101.5 158.7,101.5 160.4,100.9 160.4,100.8 160,100.5 159.9,99.2 161,97.1 161.7,96.9 161.3,95.3 162.5,95.3 163.4,94.3 
+		164.8,93.7 166.5,96.2 166.6,96.2 166.9,97.2 166.3,98.5 166.6,99.1 166.9,98.5 167.7,98.4 167.2,97.5 166.8,96.1 167.3,95.7 
+		167.6,94.5 170.8,93.4 172.7,95 173.4,95.6 173.4,96.3 173.8,97.1 173.8,97.9 174.5,98.2 175.2,99.4 175.2,99.3 174.9,99 174.6,97 
+		175.5,96.4 175.9,95.9 175.7,95.6 175.7,94.8 174.6,94.3 174.6,93 175,92.9 174.5,92.4 175.7,89.7 178,91.9 180.3,92.3 180.3,92.3 
+		180.4,92.3 181.4,90.4 181.7,90.4 181.7,88 180.5,86.3 180.3,86.1 177.4,85.3 178.8,82.9 178.2,82.6 177,81.9 178.1,80.2 
+		178.3,80.2 176.1,80 174.9,77.2 173.7,78.6 174.4,79.9 173.7,82.2 172.3,81.7 172.3,82.5 171.6,82.6 170.9,81.2 170.9,79.7 
+		171.6,78.6 170.1,77.1 169.3,79.3 167.7,80.8 165.6,81 164.9,79.7 165.6,79 165.6,77.3 166.5,75.7 163.6,72.7 161.8,72.2 
+		159.6,71.9 159.6,70.8 158.6,70 157.2,68.2 156.9,67.2 155.5,67.2 153.2,69.2 152.5,69.2 150.4,69.2 151,74.2 148.5,74.2 
+		146.7,72.8 145,72.7 144.3,72.1 143.5,72.1 141,72.5 141.7,77.2 142.5,76.7 148.6,78.3 150.4,81.2 148.3,84.8 145.8,86.4 
+		146.7,88.7 148.3,89.3 149.8,92.1 	"/>
+	<polygon class="regiao" id='serrinha' name="Serrinha" fill="#45A09B" points="152.6,65.1 154.5,67.4 155.3,66.7 157.2,66.7 157.7,68 159,69.6 160.1,70.6 160.1,71.5 
+		161.9,71.7 163.8,72.2 167.1,75.6 166.1,77.4 166.1,79.2 165.5,79.8 165.9,80.5 167.5,80.3 168.9,79 170,76.1 172.2,78.5 
+		171.4,79.9 171.4,81 171.8,81.9 171.8,81 173.4,81.5 173.9,80 173.1,78.5 175,76.2 176.4,79.5 178.4,79.7 178.4,80.2 179.9,79.7 
+		180.2,79.7 179.9,74.7 179.7,74.4 179,74.4 176.3,65.7 183.5,67.9 183.5,68.1 183.8,68 183.8,67.1 185,64.7 185.5,64.1 183.8,62 
+		183.8,59.9 186.7,58.6 189.1,53.5 189.1,52.9 189.6,52.3 189.6,50.8 187,49.3 185.5,48.9 184.3,50 183.7,49.8 183.5,48.9 
+		181.7,46.7 178.5,47.9 180.3,46.3 179.5,45.6 180.3,44.3 180.3,42.8 180.8,42.3 181.7,41.5 184.3,41.9 182.4,40.3 178.3,36.8 
+		174.7,33.6 173,30.8 172.1,28.8 169.6,26.1 167.6,26.1 166.8,27.5 167.6,30.3 167.2,33.6 166.1,36.3 166.1,37.1 165.5,40.1 
+		162.2,37.5 157.6,37.3 154.4,33.6 154.2,37.1 155.3,43.6 155.3,44.4 154.8,46.5 155.4,49.6 156.2,50.3 156,51.3 156.9,53.6 
+		157.6,55.5 156.7,56.9 155.6,56.8 154.2,56.7 152.4,55.6 150.5,55.3 148.2,54.2 150,62.6 	"/>
+	<path class="regiao" id='paulo-afonso' name="Paulo Afonso" fill="#32652C" d="M200,41.9v-1l-0.4-3.2l-1.4-3.2l-2.9-0.6l-0.9-1.7l0.9-2.2l-1.4-1.4l-0.5-1.6l1.3-0.9
+		l-1.3-1.9l1.3-1.9c0,0-1.9-1.2-2.2-1.3c-0.3-0.1-2.1-0.4-2.1-0.4l-0.6-0.4v-1l-1.7-2.9v-0.8l-0.8-3.1l0.8-0.7l-1.2-1.3l-2,1.1
+		l-2-2.5l1-1.4L182.6,7l-1.1-0.6l-1.1,3.6h-0.8l-0.9-2l-1.1-0.8l-2-1.3l-3.3,0.2l-1.4-1.6L169,3.8l-2.7-0.4V1.9l-1.5-1.4L163.4,0
+		L161,6.7l2.9,7.9l-0.1,2.3l-0.6,1.3l-0.4,3.6h-1.2l1.6,3l1.7,0.9h2.6l0,0v-0.1h2.5l2.7,2.9l0.9,2l1.7,2.7l3.5,3.2l4.1,3.4l3.2,2.8
+		l-4.1-0.7l-0.7,0.6l-0.4,0.4v1.4l-0.6,1.1l0.9,0.8l-0.3,0.3l1.2-0.5l2.1,2.6l0.2,0.7l0,0l1.2-1.1l1.8,0.4l3,1.7v0.3l0.7-0.1
+		l2.4-0.2l1.3,1.2l3.7-1.3l0.3-0.7l-0.7-2.4l0.8-1.1l-1.2-1.8l0.3-0.9L200,41.9z"/>
+	<path class="regiao" id='jacobina' name="Jacobina" fill="#221C1C" d="M141.6,77.9l-0.2,0.2l-0.8-6l3-0.5h1l0.8,0.6l1.7,0.2l1.8,1.4h1.8l-0.6-5h3.2l1.1-1l-1.9-2.3
+		l-2.6-2.5l-0.4-1.7l-2.3-2l-2.7-3l-2.3-0.1V57l-0.8,1.9l-2.5-0.2L139,57l-0.9-0.8l0.9-1.5l0.6-0.7l-0.6-0.9l0.3-0.9l-0.7-0.1
+		l-0.3-1.7L128,48.6l1.1-1.6l0.6-0.9H128l-1.6-1.3l-2.3,0.3l-0.9-0.6l-1.4,0.4l-0.6-1l-0.3-1.6h-1.2l-1.3,1.5l-1.9,1.3l1.6,1.3
+		l-0.4,1.1l-2,1.4l-0.6,1.2l0.9,1.5l1.1,1.1l4.3,3.7v1.1l-1.3,0.5v2.3l1.3,0.8l2.8,0.7l3.8,2.8l3.7,4.6l1.3,0.4l0.2,1.3l-1.6,5.4
+		h-1.4l-2.6,2.6c0,0,0.8,2.3,1.4,2.4s0.7,2.8,0.7,2.8l7.6-0.9l0.5,0.4l1.3-0.5V82l2.4-0.6l0.8-1.3l0.8-0.8l-1.6-1.1L141.6,77.9
+		L141.6,77.9z"/>
+	<polygon class="regiao" id='juazeiro' name="Juazeiro" fill="#5A6624" points="166.3,27.4 167,26.2 164.6,26.2 162.7,25.2 160.7,21.3 162.3,21.3 162.7,18.1 
+		163.2,16.8 163.3,14.6 160.4,6.7 162.9,0 162.1,0 159.2,2 157.1,3 156.4,5.5 155,6 152.7,6.8 151.9,6.8 151.5,9.8 149.5,12.1 
+		148.9,12.2 146.4,13 144.4,12.2 142.5,12.2 142.5,14.8 141,19.5 139,18.7 139,20.5 137.2,19.7 137.2,21.2 135.4,22.4 134.7,21.4 
+		132,21 132.9,17.7 134.7,16.3 134.7,14 130.9,12.3 129.4,6.7 126.2,6.5 125.4,5.3 124.5,4 121,4 118.8,4 115.2,9.3 110.5,11.2 
+		110.2,13.3 109.3,14.3 107.7,17.2 105.8,17.2 99.3,17.2 95.8,20.5 92,22 88.8,23.2 86.6,24.9 85,23.7 82.6,20.7 79.5,19.7 
+		76.6,20.7 74.8,19.9 71.3,17.2 69.8,18.4 66.6,20.5 63,22.7 63.3,26.1 64.1,28.4 67,30.4 66.3,32.4 67.3,34.5 67,36 65,36 65,39 
+		62.8,40.4 63.1,41.4 61.5,43.2 68.1,43.2 69.3,41.2 70.5,41.2 71.5,40.2 75.6,40 90.3,47.3 92,47.3 92,44.9 94.5,42.4 94.5,41 
+		95.7,39 101.8,40.7 101.8,44.9 106,51.7 106.8,53.6 109,51.7 113.2,53.6 113.2,54.7 115.2,54.7 115.2,55.6 116.8,53.2 115.7,52 
+		114.6,50.2 115.4,48.7 117.4,47.3 117.6,46.7 115.8,45.2 118.2,43.5 119.6,41.9 120.9,41.9 120.9,41.8 121.3,41.3 121.4,41.4 
+		121.7,43.8 122.1,44.4 123.3,44 124.3,44.6 126.7,44.4 128.3,45.6 130.7,45.6 129.6,47.3 129,48.3 138.9,50 139.1,51.7 140,51.8 
+		139.6,53.1 140.2,54.1 139.4,55 138.8,56.1 139.6,56.8 139.2,58.3 140.7,58.4 141.4,56.9 141.4,55.5 144.4,55.6 147.2,58.8 
+		149,60.3 147.4,53.3 150.6,54.8 152.6,55.1 154.3,56.2 155.6,56.3 156.5,56.4 157.1,55.4 156.5,53.8 155.5,51.3 155.6,50.5 
+		154.9,49.9 154.3,46.5 154.8,44.3 154.8,43.6 153.7,37.2 154,32.4 155.2,33.8 157.8,36.8 162.4,37 165.2,39.2 165.6,37.1 
+		165.6,36.2 166.7,33.5 167.1,30.3 	"/>
+	<path class="regiao" id='irece' name="Irecê" fill="#5F6362" d="M125.7,81.2l2.3-0.6c-0.3-0.5-0.5-1.1-0.7-1.7l-0.1-0.3l3-2.9h1.2l1.5-5l-0.1-0.8l-1.2-0.4
+		l-3.7-4.7l-3.7-2.7l-2.8-0.7l-1.6-0.9v-2.9l1.3-0.5v-0.5l-3.8-3.2l-2.5,3.7v-1.9h-2V54l-3.6-1.6l-2.4,2.2l-1.1-2.5l-4.2-6.9v-3.9
+		l-5.4-1.5L95,41.2v1.4l-2.5,2.5v2.7h-2.1L89,50.5l-1.4,2.8h-1.8l-1.5,0.8l-1.4,0.8l-0.7,2h-0.9v0.9l-1.4,1.3l-1.1,2l-1,2.2l0.5,1.9
+		l-0.8,0.5L77,68.1l-1.2,2.8l9.1,2.1l2.8,2.2h0.8H91l2.8,1v-1l2.4,0.8l0.8-0.8l0.8,2.4l1.3,3.4v1.6l3.3,4.8l-1.6-0.1l1.3,1.7l1.2-2
+		l1.5,0.6v-1v-3.4l4.2,2.4l1.5,2v2.8h3.6h2.2v-3.1l1.3-1.5l1-1.5l-1-4v-4.2L125.7,81.2z"/>
+	<path class="regiao" id='itaberaba' name="Itaberaba" fill="#A766C7" d="M151.5,103.5h0.7l1.2,0.9l0.1-0.1l0.9-0.5l0.4,0.3l0.8-0.7l0.7,0.4v-1.4l-4.9-0.6l2-3.8
+		l0.5-3.2l-0.7-0.4l-2.6-0.8V93l-1.1-0.5l-1.5-2.8l-1.6-0.6l-1.2-2.8l2.8-1.7l1.9-3.3l-1.5-2.4l-5.8-1.5l-0.5,0.3V78l1.9,1.3
+		l-1.2,1.2l-0.9,1.4l-2.3,0.6v1.1l-1.8,0.7l-0.6-0.5l-7.9,1v-0.5c0-1.1-0.2-2.1-0.4-2.4c-0.2-0.1-0.4-0.3-0.6-0.6l-2.7,0.7l-7.2-4.9
+		V80l1,4.2l-1.1,1.7l-1.2,1.4v3.4h-6.8v-3.1l-1.3-1.8l-3.3-1.9v4.2l-1.8-0.7l-1.3,2.3l-1.2-1.5L99,89v1.2h2l0.4,0.9h1.2l0.8,0.7
+		l0.8,0.6l0.6,2.9h-0.6l-0.8,3.7l0.8,2.4l-1.6,3.8l0.8,2.5l0.8,1.1v0.7l2.4,1.5l0.8,2l1.6,1.6l1.1-1.8l1.4,0.4l2,1.3h1.6
+		c0,0,1.1-0.7,1.6-0.9s0-2.6,0-2.6l1.6-0.8v1l2.2,0.9l2.7-2.2l0.6,1.2l0.9-0.1l4-1l0.9,1.9l1.8-0.1l0.8,1.3l2.5-1l0.8-2.7l4.8-1.8
+		v-0.5l4.7-1.4l1.1-1.1l2.1-0.1l3.3-2.5L151.5,103.5L151.5,103.5z"/>
+	<g>
+		<g>
+			<polygon  class="regiao" id='caetite' name="Caetité" fill="#CB581F" points="105.2,134.1 102,129.6 100.6,125.8 99.5,125 98.7,124 96.7,123.1 96.7,119.8 
+				99.9,119.8 103,120.7 103,119.5 103.9,116.9 105,116.9 106.6,112.3 106.3,111.3 103.8,109.8 103.8,108.9 103,107.9 102.3,105.6 
+				102.1,105.6 101.6,105.6 100.8,104.5 99.2,105 98.3,105.6 96.8,105.6 96.8,108.6 90.2,111.1 90.2,113.1 91.1,114.6 89,116.5 
+				89,119.8 86.4,121 84,116.4 84,113.4 79.5,112.3 79.5,114.6 72.1,125.3 70.1,123.5 71.2,121.4 71.7,118.3 70.5,118.8 69.6,120.3 
+				69.6,121.4 68.7,122.7 60.5,120.9 57.6,128.2 59,130.7 58.3,131.7 58.6,134.8 59.6,134.8 61.2,135.6 62.8,135.6 64.3,136.6 
+				63.4,138.5 63,139.2 62.3,143.5 64.4,144.5 68.7,146.3 70.2,147.5 72.2,146.3 74.4,144.5 77.2,144.4 78.8,144 82.9,144.8 
+				86,146.3 87.4,148.1 90.8,150.5 91.1,150.5 91,150 94.5,148.6 94.5,150 95.2,150 95.7,149.9 96.4,148.5 102.1,146.6 99.7,150.6 
+				99.7,153.1 99.2,153.5 98.9,154.1 99.1,154.2 98.9,154.6 101,153.8 102.1,155.5 103.5,155.5 103.8,155.4 103.8,154 105,152.5 
+				105,150.2 107.4,149 106.7,146.4 106.7,145.8 103.3,144.8 101.6,143.4 100.4,139.6 105.6,137.8 109.4,138.6 110.5,138.6 
+				109.6,135 			"/>
+			<polygon class="regiao" id='caetite' name="Caetité" fill="#CB581F" points="113.8,124.2 111.8,122 110.5,120.3 109.3,122.6 107.4,124.2 107.4,125.2 
+				109.3,125.2 109.3,128 111.7,127.3 112.2,128 114.9,126.7 			"/>
+		</g>
+	</g>
+	<path class="regiao" id='santa-maria-da-vitoria' name="Santa Maria da Vitória" fill="#80BF28" d="M57.8,131.6l0.6-0.9l-1.3-2.4l3.1-8l8.3,1.8l0.6-0.9v-1l1-1.8l2.2-0.9l-0.7,4
+		l-1,1.8l1.3,1.2l7-10.2v-2.7l4.9,1.2v-4.5l-2.2-1.3l-1-0.5l-5.5-5.1l1-2.5l0.5-1.4L76.4,96l-9.9-5.5V89l-2.7-0.9h-3l0.2-0.5h-1.3
+		h-4l-3,1l1.2,7.8l1.3,1.8l1,2.3l-2.2,2.2l-1.8,4.2l-5-2.4l-2.8,1.4l-2-1.4l-10.2,4.3h-5.8l-6.5,2l-10.7,5.5v2.7v2.7v2.6l1.2,3.1
+		L9.1,130l1.2,1l3.7,3.2l2.5,3.2l-2.3,1.3c0,0,0.2,3,0.3,4.1c0.2,1.1-0.2,4.7-0.2,4.7l0.7,4.7l-2.3,4.2v1.3l2-1.2l1-1.9l2.7,0.9
+		v-0.9h0.8h2l2-1.8l2-1.8h1.2l5.7-4.7h3.5v-1.5l4.3-2.1l1.7-2.6l1.3-1.3l7-3.2l1.2-0.8h2.3h4.8L57.8,131.6z"/>
+	<polygon class="regiao" id='barreiras' name="Barreiras" fill="#7F8E27" points="104.3,94.7 103.8,92.6 103.2,92.2 102.5,91.6 101.1,91.6 100.7,90.7 98.5,90.7 98.5,88.6 100.9,87.8 
+		99.9,86.6 101.6,86.7 98.7,82.7 98.7,81 97.4,77.7 96.9,76 96.4,76.5 94.3,75.8 94.3,76.8 91,75.6 87.6,75.6 84.7,73.4 75.1,71.2 
+		76.5,67.9 77,65.3 77.7,64.9 77.3,63.2 78.4,60.8 79.5,58.7 80.8,57.6 80.8,56.4 81.9,56.4 82.5,54.6 84.1,53.6 85.7,52.7 
+		87.3,52.7 88.5,50.2 89.9,47.6 75.5,40.5 71.7,40.7 70.7,41.7 69.6,41.7 68.4,43.7 61.5,43.7 60.5,44.9 59.1,43.7 58.6,45.9 
+		57.6,48.6 56.5,49.2 54.1,48.9 52.1,47 50.9,47.9 48.4,49.2 46.5,48.9 44.6,50.5 44.6,52.9 42.3,52.4 40.9,54.4 38.8,55.6 
+		36.6,54.6 31.3,52.6 29.4,50.9 27.1,49.5 26.8,47.4 28.1,44.9 27.1,42.4 24.9,39.6 23.9,38.2 20.8,38.2 20.8,42.4 18.9,42.4 
+		18.3,44.9 10.4,49.5 7.3,55.6 5.1,58.4 3.7,62.4 2.1,63.2 0.9,65.9 2.1,67.2 3.4,69.4 7.9,70.6 12.2,72.7 8.1,72.7 7.1,74.9 
+		5.7,78.7 9.7,78.7 7.9,80.4 5.7,82.1 5.7,84.6 6.4,88.4 7.7,91.6 10.7,92.1 10.7,93.3 9.1,93.9 8.4,95.7 7.7,102 12.4,103.3 
+		7.7,105.3 7.7,109.3 7.7,112.3 13.7,110.8 9.1,114.6 9.5,115.5 19.6,110.3 26.2,108.3 32,108.3 42.3,103.9 44.3,105.4 47.1,104 
+		51.9,106.3 53.5,102.5 55.5,100.5 54.7,98.5 53.3,96.6 52.1,88.2 55.5,87.1 61.1,87.1 63.8,87.6 67,88.6 67,90.2 76.8,95.7 
+		77.1,97.6 76.6,99.1 75.8,101.3 81,106.1 82,106.6 84.5,108.1 84.5,112.8 84.5,116.3 86.6,120.3 88.5,119.4 88.5,116.3 90.5,114.6 
+		89.7,113.3 89.7,110.8 96.3,108.3 96.3,105.1 98.2,105.1 99,104.5 101,103.9 101.8,105.1 102.1,105.1 103.8,101.3 103,98.9 
+		103.9,94.7 	"/>
+	<g>
+		<g>
+			<path class="regiao" id='vitoria-da-conquista' name="Vitória da Conquista" fill="#C1904B" d="M152,164.7h2.1l0.3-0.2l-1.7-4.5l-1.3-5.4l-0.5,0.4h-2.1l-1.9-0.3l-0.6-1.8
+				l-3.8-2l-0.6-1.9l-0.7-2.1h0.9l-0.1-1.8h0.6l0.3-2.1h1.1l1.1-3.1l-0.1-0.6l-1.2-0.3h-2l-3.9-2.6l1-1.2l1.2-0.7l-7.2-3.2l-4.2-2.3
+				l-0.3,0.4l-0.3-0.2l-1.2,2l-1.4-0.4l-0.5-1.4h-1l-0.5-1.4h-0.7l-0.9-1.7l-0.6-3.2l0.4-2.1l1.7-0.6l2.5-2l1.1,1.4l-0.2,2.5
+				l0.8,0.7l1.2,1.7l0.7-0.8h1.2l0.7-0.1v-1.1l-5.2-4.6l-4.9-2.4v-1.8h1.7l0.3-1.2h0.7l0.1-1.2l-0.5,0.1l-0.4-1l-2.4,2l-2.8-1.1V111
+				l-0.5,0.2c0.3,1.6,0.2,2.5-0.4,2.7c-0.4,0.2-1.2,0.7-1.5,0.8l-0.1,0.1h-1.9l-2.1-1.4l-1-0.3l-1.2,2l-2.1-2.1l-0.1-0.3l-1.6,4.4
+				h-1l-0.8,2.2v1.8l-3.7-1h-2.7v2.4l1.8,0.8l0.8,1l1.2,0.8l1.4,3.9l3.1,4.3l4.5,1l1.2,4.5h-1.8l-3.7-0.8l-4.8,2l1,3.2l1.5,1.2
+				l3.7,1.2v0.8l0.8,3l-2.5,1.2v2.2l-1.2,1.5v1.6l-0.7,0.3h-1.1l0.2,0.4l2.2-0.9h1h1.6l0.3-1.4h1l1.7,1.4l8.6,8.1l0.7,5.1h2.6
+				l1.9,0.9l1.2-0.9l2.1-1.1l0.7-0.6l0.9,0.7l0.9,0.1l1.1-0.8l1,1.7h0.9l0.6-1.7l1.9,0.9l1.7,2.1l1.1-0.6l1.2-0.8l1.3,1.9l1.3-0.6
+				h2.2l0.9,1.2l0.8,0.6v1.2h2v0.7l1.2,1.3h1.3h0.1V175l0.5-0.8h0.9v-0.1l-0.8-0.4l-1-2.5h0.8v-0.1v-0.6h-0.6V169l-1.6-0.8l3.2-2.4
+				L152,164.7L152,164.7z M112.1,128.6l-0.6-0.7l-2.7,0.8v-2.9h-1.9V124l2-1.8l1.5-2.8l1.7,2.3l2,2.2l1.3,3L112.1,128.6z"/>
+			<polygon class="regiao" id='vitoria-da-conquista' name="Vitória da Conquista" fill="#C1904B" points="96,150.3 95.3,150.5 94,150.5 94,149.3 91.6,150.3 91.7,150.7 
+				91.8,150.7 93,151.3 94,152.4 94.9,152.4 94.9,153.3 96.2,153.5 96.6,154 97.2,153.8 97.5,154 98.4,154.4 98.4,154.3 98.3,154.2 
+				98.8,153.2 99.2,152.9 99.2,150.5 101,147.5 96.7,148.9 			"/>
+		</g>
+	</g>
+	<polygon class="regiao" id='jequie' name="Jequié" fill="#572560" points="152,104 151,104 151,103 148.3,104.9 146.3,105 145.2,106.1 140.8,107.5 140.8,108 
+		135.9,109.9 135.1,112.6 131.9,113.8 131.1,112.4 129.3,112.5 128.4,110.7 124.8,111.6 124.5,111.6 124.4,113.4 123.6,113.4 
+		123.3,114.6 121.8,114.6 121.8,115.6 126.5,117.8 131.9,122.6 131.9,124.3 130.7,124.5 129.7,124.5 128.7,125.6 127.2,123.4 
+		126.3,122.6 126.5,120 125.8,119.1 123.6,120.8 122.1,121.4 121.8,123.1 122.3,126.1 123.1,127.5 123.8,127.5 124.3,128.9 
+		125.2,128.9 125.7,130.3 126.5,130.6 127.8,128.5 128.2,128.7 128.5,128.3 133,130.8 141,134.4 139,135.6 138.5,136.3 141.8,138.6 
+		143.7,138.6 145.3,139 145.3,139.1 145.3,138.9 147.2,138.9 147.9,139.9 148.7,140 150.4,138 150.9,138.7 151.8,137.6 152.8,137.6 
+		153.3,136.1 156.3,136.1 156.6,135.5 156.6,134.1 158.3,134.1 159,134.9 159.6,134.6 158.2,133.9 159.6,132.5 160.2,132.5 
+		160.6,130.3 160.6,125.4 158.6,124.6 159.4,123.4 158.9,122.6 158.9,122.4 157.1,121.6 156.9,121.9 156.7,123.6 154.8,123.1 
+		155.3,122 153.2,117.6 153.9,116.7 155,116.2 155,115.3 154.5,114.4 153.4,113.5 151.7,114.1 149.8,112.1 150.8,110.6 150.7,109.4 
+		152.4,109.1 152.4,108.5 153.3,108.5 153.3,107.3 154.4,107.8 154.8,107.4 154.9,106.9 152.7,105.4 153.1,104.9 	"/>
+</g>
+</svg>
+<div class="select_info_municipal"><select id="select_municipio"><option value="">Selecione</option><option value="https://www.tcm.ba.gov.br/municipio-post/abaira/">Abaíra</option><option value="https://www.tcm.ba.gov.br/municipio-post/abare/">Abaré</option><option value="https://www.tcm.ba.gov.br/municipio-post/acajutiba/">Acajutiba</option><option value="https://www.tcm.ba.gov.br/municipio-post/adustina/">Adustina</option><option value="https://www.tcm.ba.gov.br/municipio-post/agua-fria/">Água Fria</option><option value="https://www.tcm.ba.gov.br/municipio-post/aiquara/">Aiquara</option><option value="https://www.tcm.ba.gov.br/municipio-post/alagoinhas/">Alagoinhas</option><option value="https://www.tcm.ba.gov.br/municipio-post/alcobaca/">Alcobaça</option><option value="https://www.tcm.ba.gov.br/municipio-post/almadina/">Almadina</option><option value="https://www.tcm.ba.gov.br/municipio-post/amargosa/">Amargosa</option><option value="https://www.tcm.ba.gov.br/municipio-post/amelia-rodrigues/">Amélia Rodrigues</option><option value="https://www.tcm.ba.gov.br/municipio-post/america-dourada/">América Dourada</option><option value="https://www.tcm.ba.gov.br/municipio-post/anage/">Anagé</option><option value="https://www.tcm.ba.gov.br/municipio-post/andarai/">Andaraí</option><option value="https://www.tcm.ba.gov.br/municipio-post/andorinha/">Andorinha</option><option value="https://www.tcm.ba.gov.br/municipio-post/angical/">Angical</option><option value="https://www.tcm.ba.gov.br/municipio-post/anguera/">Anguera</option><option value="https://www.tcm.ba.gov.br/municipio-post/antas/">Antas</option><option value="https://www.tcm.ba.gov.br/municipio-post/antonio-cardoso/">Antônio Cardoso</option><option value="https://www.tcm.ba.gov.br/municipio-post/antonio-goncalves/">Antônio Gonçalves</option><option value="https://www.tcm.ba.gov.br/municipio-post/apora/">Aporá</option><option value="https://www.tcm.ba.gov.br/municipio-post/apuarema/">Apuarema</option><option value="https://www.tcm.ba.gov.br/municipio-post/aracas/">Araçás</option><option value="https://www.tcm.ba.gov.br/municipio-post/aracatu/">Aracatu</option><option value="https://www.tcm.ba.gov.br/municipio-post/araci/">Araci</option><option value="https://www.tcm.ba.gov.br/municipio-post/aramari/">Aramari</option><option value="https://www.tcm.ba.gov.br/municipio-post/arataca/">Arataca</option><option value="https://www.tcm.ba.gov.br/municipio-post/aratuipe/">Aratuípe</option><option value="https://www.tcm.ba.gov.br/municipio-post/aurelino-leal/">Aurelino Leal</option><option value="https://www.tcm.ba.gov.br/municipio-post/baianopolis/">Baianópolis</option><option value="https://www.tcm.ba.gov.br/municipio-post/baixa-grande/">Baixa Grande</option><option value="https://www.tcm.ba.gov.br/municipio-post/banzae/">Banzaê</option><option value="https://www.tcm.ba.gov.br/municipio-post/barra/">Barra</option><option value="https://www.tcm.ba.gov.br/municipio-post/barra-da-estiva/">Barra da Estiva</option><option value="https://www.tcm.ba.gov.br/municipio-post/barra-do-choca/">Barra do Choça</option><option value="https://www.tcm.ba.gov.br/municipio-post/barra-do-mendes/">Barra do Mendes</option><option value="https://www.tcm.ba.gov.br/municipio-post/barra-do-rocha/">Barra do Rocha</option><option value="https://www.tcm.ba.gov.br/municipio-post/barreiras/">Barreiras</option><option value="https://www.tcm.ba.gov.br/municipio-post/barro-alto/">Barro Alto</option><option value="https://www.tcm.ba.gov.br/municipio-post/barro-preto/">Barro Preto</option><option value="https://www.tcm.ba.gov.br/municipio-post/barrocas/">Barrocas</option><option value="https://www.tcm.ba.gov.br/municipio-post/belmonte/">Belmonte</option><option value="https://www.tcm.ba.gov.br/municipio-post/belo-campo/">Belo Campo</option><option value="https://www.tcm.ba.gov.br/municipio-post/biritinga/">Biritinga</option><option value="https://www.tcm.ba.gov.br/municipio-post/boa-nova/">Boa Nova</option><option value="https://www.tcm.ba.gov.br/municipio-post/boa-vista-do-tupim/">Boa Vista do Tupim</option><option value="https://www.tcm.ba.gov.br/municipio-post/bom-jesus-da-lapa/">Bom Jesus da Lapa</option><option value="https://www.tcm.ba.gov.br/municipio-post/bom-jesus-da-serra/">Bom Jesus da Serra</option><option value="https://www.tcm.ba.gov.br/municipio-post/boninal/">Boninal</option><option value="https://www.tcm.ba.gov.br/municipio-post/bonito/">Bonito</option><option value="https://www.tcm.ba.gov.br/municipio-post/boquira/">Boquira</option><option value="https://www.tcm.ba.gov.br/municipio-post/botupora/">Botuporã</option><option value="https://www.tcm.ba.gov.br/municipio-post/brejoes/">Brejões</option><option value="https://www.tcm.ba.gov.br/municipio-post/brejolandia/">Brejolândia</option><option value="https://www.tcm.ba.gov.br/municipio-post/brotas-de-macaubas/">Brotas de Macaúbas</option><option value="https://www.tcm.ba.gov.br/municipio-post/brumado/">Brumado</option><option value="https://www.tcm.ba.gov.br/municipio-post/buerarema/">Buerarema</option><option value="https://www.tcm.ba.gov.br/municipio-post/buritirama/">Buritirama</option><option value="https://www.tcm.ba.gov.br/municipio-post/caatiba/">Caatiba</option><option value="https://www.tcm.ba.gov.br/municipio-post/cabaceiras-do-paraguacu/">Cabaceiras do Paraguaçu</option><option value="https://www.tcm.ba.gov.br/municipio-post/cachoeira/">Cachoeira</option><option value="https://www.tcm.ba.gov.br/municipio-post/cacule/">Caculé</option><option value="https://www.tcm.ba.gov.br/municipio-post/caem/">Caém</option><option value="https://www.tcm.ba.gov.br/municipio-post/caetanos/">Caetanos</option><option value="https://www.tcm.ba.gov.br/municipio-post/caetite/">Caetité</option><option value="https://www.tcm.ba.gov.br/municipio-post/cafarnaum/">Cafarnaum</option><option value="https://www.tcm.ba.gov.br/municipio-post/cairu/">Cairu</option><option value="https://www.tcm.ba.gov.br/municipio-post/caldeirao-grande/">Caldeirão Grande</option><option value="https://www.tcm.ba.gov.br/municipio-post/camaca/">Camacã</option><option value="https://www.tcm.ba.gov.br/municipio-post/camacari/">Camaçari</option><option value="https://www.tcm.ba.gov.br/municipio-post/camamu/">Camamu</option><option value="https://www.tcm.ba.gov.br/municipio-post/campo-alegre-de-lourdes/">Campo Alegre de Lourdes</option><option value="https://www.tcm.ba.gov.br/municipio-post/campo-formoso/">Campo Formoso</option><option value="https://www.tcm.ba.gov.br/municipio-post/canapolis/">Canápolis</option><option value="https://www.tcm.ba.gov.br/municipio-post/canarana/">Canarana</option><option value="https://www.tcm.ba.gov.br/municipio-post/canavieiras/">Canavieiras</option><option value="https://www.tcm.ba.gov.br/municipio-post/candeal/">Candeal</option><option value="https://www.tcm.ba.gov.br/municipio-post/candeias/">Candeias</option><option value="https://www.tcm.ba.gov.br/municipio-post/candiba/">Candiba</option><option value="https://www.tcm.ba.gov.br/municipio-post/candido-sales/">Cândido Sales</option><option value="https://www.tcm.ba.gov.br/municipio-post/cansancao/">Cansanção</option><option value="https://www.tcm.ba.gov.br/municipio-post/canudos/">Canudos</option><option value="https://www.tcm.ba.gov.br/municipio-post/capela-do-alto-alegre/">Capela do Alto Alegre</option><option value="https://www.tcm.ba.gov.br/municipio-post/capim-grosso/">Capim Grosso</option><option value="https://www.tcm.ba.gov.br/municipio-post/caraibas/">Caraíbas</option><option value="https://www.tcm.ba.gov.br/municipio-post/caravelas/">Caravelas</option><option value="https://www.tcm.ba.gov.br/municipio-post/cardeal-da-silva/">Cardeal da Silva</option><option value="https://www.tcm.ba.gov.br/municipio-post/carinhanha/">Carinhanha</option><option value="https://www.tcm.ba.gov.br/municipio-post/casa-nova/">Casa Nova</option><option value="https://www.tcm.ba.gov.br/municipio-post/castro-alves/">Castro Alves</option><option value="https://www.tcm.ba.gov.br/municipio-post/catolandia/">Catolândia</option><option value="https://www.tcm.ba.gov.br/municipio-post/catu/">Catu</option><option value="https://www.tcm.ba.gov.br/municipio-post/caturama/">Caturama</option><option value="https://www.tcm.ba.gov.br/municipio-post/central/">Central</option><option value="https://www.tcm.ba.gov.br/municipio-post/chorrocho/">Chorrochó</option><option value="https://www.tcm.ba.gov.br/municipio-post/cicero-dantas/">Cícero Dantas</option><option value="https://www.tcm.ba.gov.br/municipio-post/cipo/">Cipó</option><option value="https://www.tcm.ba.gov.br/municipio-post/coaraci/">Coaraci</option><option value="https://www.tcm.ba.gov.br/municipio-post/cocos/">Cocos</option><option value="https://www.tcm.ba.gov.br/municipio-post/conceicao-da-feira/">Conceição da Feira</option><option value="https://www.tcm.ba.gov.br/municipio-post/conceicao-do-almeida/">Conceição do Almeida</option><option value="https://www.tcm.ba.gov.br/municipio-post/conceicao-do-coite/">Conceição do Coité</option><option value="https://www.tcm.ba.gov.br/municipio-post/conceicao-do-jacuipe/">Conceição do Jacuípe</option><option value="https://www.tcm.ba.gov.br/municipio-post/conde/">Conde</option><option value="https://www.tcm.ba.gov.br/municipio-post/condeuba/">Condeúba</option><option value="https://www.tcm.ba.gov.br/municipio-post/contendas-do-sincora/">Contendas do Sincorá</option><option value="https://www.tcm.ba.gov.br/municipio-post/coracao-de-maria/">Coração de Maria</option><option value="https://www.tcm.ba.gov.br/municipio-post/cordeiros/">Cordeiros</option><option value="https://www.tcm.ba.gov.br/municipio-post/coribe/">Coribe</option><option value="https://www.tcm.ba.gov.br/municipio-post/coronel-joao-sa/">Coronel João Sá</option><option value="https://www.tcm.ba.gov.br/municipio-post/correntina/">Correntina</option><option value="https://www.tcm.ba.gov.br/municipio-post/cotegipe/">Cotegipe</option><option value="https://www.tcm.ba.gov.br/municipio-post/cravolandia/">Cravolândia</option><option value="https://www.tcm.ba.gov.br/municipio-post/crisopolis/">Crisópolis</option><option value="https://www.tcm.ba.gov.br/municipio-post/cristopolis/">Cristópolis</option><option value="https://www.tcm.ba.gov.br/municipio-post/cruz-das-almas/">Cruz das Almas</option><option value="https://www.tcm.ba.gov.br/municipio-post/curaca/">Curaçá</option><option value="https://www.tcm.ba.gov.br/municipio-post/dario-meira/">Dário Meira</option><option value="https://www.tcm.ba.gov.br/municipio-post/dias-davila/">Dias D&#8217;Ávila</option><option value="https://www.tcm.ba.gov.br/municipio-post/dom-basilio/">Dom Basílio</option><option value="https://www.tcm.ba.gov.br/municipio-post/dom-macedo-costa/">Dom Macedo Costa</option><option value="https://www.tcm.ba.gov.br/municipio-post/elisio-medrado/">Elísio Medrado</option><option value="https://www.tcm.ba.gov.br/municipio-post/encruzilhada/">Encruzilhada</option><option value="https://www.tcm.ba.gov.br/municipio-post/entre-rios/">Entre Rios</option><option value="https://www.tcm.ba.gov.br/municipio-post/erico-cardoso/">Érico Cardoso</option><option value="https://www.tcm.ba.gov.br/municipio-post/esplanada/">Esplanada</option><option value="https://www.tcm.ba.gov.br/municipio-post/euclides-da-cunha/">Euclides da Cunha</option><option value="https://www.tcm.ba.gov.br/municipio-post/eunapolis/">Eunápolis</option><option value="https://www.tcm.ba.gov.br/municipio-post/fatima/">Fátima</option><option value="https://www.tcm.ba.gov.br/municipio-post/feira-da-mata/">Feira da Mata</option><option value="https://www.tcm.ba.gov.br/municipio-post/feira-de-santana/">Feira de Santana</option><option value="https://www.tcm.ba.gov.br/municipio-post/filadelfia/">Filadélfia</option><option value="https://www.tcm.ba.gov.br/municipio-post/firmino-alves/">Firmino Alves</option><option value="https://www.tcm.ba.gov.br/municipio-post/floresta-azul/">Floresta Azul</option><option value="https://www.tcm.ba.gov.br/municipio-post/formosa-do-rio-preto/">Formosa do Rio Preto</option><option value="https://www.tcm.ba.gov.br/municipio-post/gandu/">Gandu</option><option value="https://www.tcm.ba.gov.br/municipio-post/gaviao/">Gavião</option><option value="https://www.tcm.ba.gov.br/municipio-post/gentio-do-ouro/">Gentio do Ouro</option><option value="https://www.tcm.ba.gov.br/municipio-post/gloria/">Glória</option><option value="https://www.tcm.ba.gov.br/municipio-post/gongogi/">Gongogi</option><option value="https://www.tcm.ba.gov.br/municipio-post/governador-mangabeira/">Governador Mangabeira</option><option value="https://www.tcm.ba.gov.br/municipio-post/guajeru/">Guajeru</option><option value="https://www.tcm.ba.gov.br/municipio-post/guanambi/">Guanambi</option><option value="https://www.tcm.ba.gov.br/municipio-post/guaratinga/">Guaratinga</option><option value="https://www.tcm.ba.gov.br/municipio-post/heliopolis/">Heliópolis</option><option value="https://www.tcm.ba.gov.br/municipio-post/iacu/">Iaçu</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibiassuce/">Ibiassucê</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibicarai/">Ibicaraí</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibicoara/">Ibicoara</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibicui/">Ibicuí</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibipeba/">Ibipeba</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibipitanga/">Ibipitanga</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibiquera/">Ibiquera</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibirapitanga/">Ibirapitanga</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibirapua/">Ibirapuã</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibirataia/">Ibirataia</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibitiara/">Ibitiara</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibitita/">Ibititá</option><option value="https://www.tcm.ba.gov.br/municipio-post/ibotirama/">Ibotirama</option><option value="https://www.tcm.ba.gov.br/municipio-post/ichu/">Ichu</option><option value="https://www.tcm.ba.gov.br/municipio-post/igapora/">Igaporã</option><option value="https://www.tcm.ba.gov.br/municipio-post/igrapiuna/">Igrapiúna</option><option value="https://www.tcm.ba.gov.br/municipio-post/iguai/">Iguaí</option><option value="https://www.tcm.ba.gov.br/municipio-post/ilheus/">Ilhéus</option><option value="https://www.tcm.ba.gov.br/municipio-post/inhambupe/">Inhambupe</option><option value="https://www.tcm.ba.gov.br/municipio-post/ipecaeta/">Ipecaetá</option><option value="https://www.tcm.ba.gov.br/municipio-post/ipiau/">Ipiaú</option><option value="https://www.tcm.ba.gov.br/municipio-post/ipira/">Ipirá</option><option value="https://www.tcm.ba.gov.br/municipio-post/ipupiara/">Ipupiara</option><option value="https://www.tcm.ba.gov.br/municipio-post/irajuba/">Irajuba</option><option value="https://www.tcm.ba.gov.br/municipio-post/iramaia/">Iramaia</option><option value="https://www.tcm.ba.gov.br/municipio-post/iraquara/">Iraquara</option><option value="https://www.tcm.ba.gov.br/municipio-post/irara/">Irará</option><option value="https://www.tcm.ba.gov.br/municipio-post/irece/">Irecê</option><option value="https://www.tcm.ba.gov.br/municipio-post/itabela/">Itabela</option><option value="https://www.tcm.ba.gov.br/municipio-post/itaberaba/">Itaberaba</option><option value="https://www.tcm.ba.gov.br/municipio-post/itabuna/">Itabuna</option><option value="https://www.tcm.ba.gov.br/municipio-post/itacare/">Itacaré</option><option value="https://www.tcm.ba.gov.br/municipio-post/itaete/">Itaeté</option><option value="https://www.tcm.ba.gov.br/municipio-post/itagi/">Itagi</option><option value="https://www.tcm.ba.gov.br/municipio-post/itagiba/">Itagibá</option><option value="https://www.tcm.ba.gov.br/municipio-post/itagimirim/">Itagimirim</option><option value="https://www.tcm.ba.gov.br/municipio-post/itaguacu-da-bahia/">Itaguaçu da Bahia</option><option value="https://www.tcm.ba.gov.br/municipio-post/itaju-do-colonia/">Itaju do Colônia</option><option value="https://www.tcm.ba.gov.br/municipio-post/itajuipe/">Itajuípe</option><option value="https://www.tcm.ba.gov.br/municipio-post/itamaraju/">Itamaraju</option><option value="https://www.tcm.ba.gov.br/municipio-post/itamari/">Itamari</option><option value="https://www.tcm.ba.gov.br/municipio-post/itambe/">Itambé</option><option value="https://www.tcm.ba.gov.br/municipio-post/itanagra/">Itanagra</option><option value="https://www.tcm.ba.gov.br/municipio-post/itanhem/">Itanhém</option><option value="https://www.tcm.ba.gov.br/municipio-post/itaparica/">Itaparica</option><option value="https://www.tcm.ba.gov.br/municipio-post/itape/">Itapé</option><option value="https://www.tcm.ba.gov.br/municipio-post/itapebi/">Itapebi</option><option value="https://www.tcm.ba.gov.br/municipio-post/itapetinga/">Itapetinga</option><option value="https://www.tcm.ba.gov.br/municipio-post/itapicuru/">Itapicuru</option><option value="https://www.tcm.ba.gov.br/municipio-post/itapitanga/">Itapitanga</option><option value="https://www.tcm.ba.gov.br/municipio-post/itaquara/">Itaquara</option><option value="https://www.tcm.ba.gov.br/municipio-post/itarantim/">Itarantim</option><option value="https://www.tcm.ba.gov.br/municipio-post/itatim/">Itatim</option><option value="https://www.tcm.ba.gov.br/municipio-post/itirucu/">Itiruçu</option><option value="https://www.tcm.ba.gov.br/municipio-post/itiuba/">Itiúba</option><option value="https://www.tcm.ba.gov.br/municipio-post/itororo/">Itororó</option><option value="https://www.tcm.ba.gov.br/municipio-post/ituacu/">Ituaçu</option><option value="https://www.tcm.ba.gov.br/municipio-post/itubera/">Ituberá</option><option value="https://www.tcm.ba.gov.br/municipio-post/iuiu/">Iuiu</option><option value="https://www.tcm.ba.gov.br/municipio-post/jaborandi/">Jaborandi</option><option value="https://www.tcm.ba.gov.br/municipio-post/jacaraci/">Jacaraci</option><option value="https://www.tcm.ba.gov.br/municipio-post/jacobina/">Jacobina</option><option value="https://www.tcm.ba.gov.br/municipio-post/jaguaquara/">Jaguaquara</option><option value="https://www.tcm.ba.gov.br/municipio-post/jaguarari/">Jaguarari</option><option value="https://www.tcm.ba.gov.br/municipio-post/jaguaripe/">Jaguaripe</option><option value="https://www.tcm.ba.gov.br/municipio-post/jandaira/">Jandaíra</option><option value="https://www.tcm.ba.gov.br/municipio-post/jequie/">Jequié</option><option value="https://www.tcm.ba.gov.br/municipio-post/jeremoabo/">Jeremoabo</option><option value="https://www.tcm.ba.gov.br/municipio-post/jiquirica/">Jiquiriçá</option><option value="https://www.tcm.ba.gov.br/municipio-post/jitauna/">Jitaúna</option><option value="https://www.tcm.ba.gov.br/municipio-post/joao-dourado/">João Dourado</option><option value="https://www.tcm.ba.gov.br/municipio-post/juazeiro/">Juazeiro</option><option value="https://www.tcm.ba.gov.br/municipio-post/jucurucu/">Jucuruçu</option><option value="https://www.tcm.ba.gov.br/municipio-post/jussara/">Jussara</option><option value="https://www.tcm.ba.gov.br/municipio-post/jussari/">Jussari</option><option value="https://www.tcm.ba.gov.br/municipio-post/jussiape/">Jussiape</option><option value="https://www.tcm.ba.gov.br/municipio-post/lafayete-coutinho/">Lafayete Coutinho</option><option value="https://www.tcm.ba.gov.br/municipio-post/lagoa-real/">Lagoa Real</option><option value="https://www.tcm.ba.gov.br/municipio-post/laje/">Laje</option><option value="https://www.tcm.ba.gov.br/municipio-post/lajedao/">Lajedão</option><option value="https://www.tcm.ba.gov.br/municipio-post/lajedinho/">Lajedinho</option><option value="https://www.tcm.ba.gov.br/municipio-post/lajedo-do-tabocal/">Lajedo do Tabocal</option><option value="https://www.tcm.ba.gov.br/municipio-post/lamarao/">Lamarão</option><option value="https://www.tcm.ba.gov.br/municipio-post/lapao/">Lapão</option><option value="https://www.tcm.ba.gov.br/municipio-post/lauro-de-freitas/">Lauro de Freitas</option><option value="https://www.tcm.ba.gov.br/municipio-post/lencois/">Lençóis</option><option value="https://www.tcm.ba.gov.br/municipio-post/licinio-de-almeida/">Licínio de Almeida</option><option value="https://www.tcm.ba.gov.br/municipio-post/livramento-de-nossa-senhora/">Livramento de Nossa Senhora</option><option value="https://www.tcm.ba.gov.br/municipio-post/luis-eduardo-magalhaes/">Luís Eduardo Magalhães</option><option value="https://www.tcm.ba.gov.br/municipio-post/macajuba/">Macajuba</option><option value="https://www.tcm.ba.gov.br/municipio-post/macarani/">Macarani</option><option value="https://www.tcm.ba.gov.br/municipio-post/macaubas/">Macaúbas</option><option value="https://www.tcm.ba.gov.br/municipio-post/macurure/">Macururé</option><option value="https://www.tcm.ba.gov.br/municipio-post/madre-de-deus/">Madre de Deus</option><option value="https://www.tcm.ba.gov.br/municipio-post/maetinga/">Maetinga</option><option value="https://www.tcm.ba.gov.br/municipio-post/maiquinique/">Maiquinique</option><option value="https://www.tcm.ba.gov.br/municipio-post/mairi/">Mairi</option><option value="https://www.tcm.ba.gov.br/municipio-post/malhada/">Malhada</option><option value="https://www.tcm.ba.gov.br/municipio-post/malhada-de-pedras/">Malhada de Pedras</option><option value="https://www.tcm.ba.gov.br/municipio-post/manoel-vitorino/">Manoel Vitorino</option><option value="https://www.tcm.ba.gov.br/municipio-post/mansidao/">Mansidão</option><option value="https://www.tcm.ba.gov.br/municipio-post/maracas/">Maracás</option><option value="https://www.tcm.ba.gov.br/municipio-post/maragojipe/">Maragojipe</option><option value="https://www.tcm.ba.gov.br/municipio-post/marau/">Maraú</option><option value="https://www.tcm.ba.gov.br/municipio-post/marcionilio-souza/">Marcionílio Souza</option><option value="https://www.tcm.ba.gov.br/municipio-post/mascote/">Mascote</option><option value="https://www.tcm.ba.gov.br/municipio-post/mata-de-sao-joao/">Mata de São João</option><option value="https://www.tcm.ba.gov.br/municipio-post/matina/">Matina</option><option value="https://www.tcm.ba.gov.br/municipio-post/medeiros-neto/">Medeiros Neto</option><option value="https://www.tcm.ba.gov.br/municipio-post/miguel-calmon/">Miguel Calmon</option><option value="https://www.tcm.ba.gov.br/municipio-post/milagres/">Milagres</option><option value="https://www.tcm.ba.gov.br/municipio-post/mirangaba/">Mirangaba</option><option value="https://www.tcm.ba.gov.br/municipio-post/mirante/">Mirante</option><option value="https://www.tcm.ba.gov.br/municipio-post/monte-santo/">Monte Santo</option><option value="https://www.tcm.ba.gov.br/municipio-post/morpara/">Morpará</option><option value="https://www.tcm.ba.gov.br/municipio-post/morro-do-chapeu/">Morro do Chapéu</option><option value="https://www.tcm.ba.gov.br/municipio-post/mortugaba/">Mortugaba</option><option value="https://www.tcm.ba.gov.br/municipio-post/mucuge/">Mucugê</option><option value="https://www.tcm.ba.gov.br/municipio-post/mucuri/">Mucuri</option><option value="https://www.tcm.ba.gov.br/municipio-post/mulungu-do-morro/">Mulungu do Morro</option><option value="https://www.tcm.ba.gov.br/municipio-post/mundo-novo/">Mundo Novo</option><option value="https://www.tcm.ba.gov.br/municipio-post/muniz-ferreira/">Muniz Ferreira</option><option value="https://www.tcm.ba.gov.br/municipio-post/muquem-do-sao-francisco/">Muquém do São Francisco</option><option value="https://www.tcm.ba.gov.br/municipio-post/muritiba/">Muritiba</option><option value="https://www.tcm.ba.gov.br/municipio-post/mutuipe/">Mutuípe</option><option value="https://www.tcm.ba.gov.br/municipio-post/nazare/">Nazaré</option><option value="https://www.tcm.ba.gov.br/municipio-post/nilo-pecanha/">Nilo Peçanha</option><option value="https://www.tcm.ba.gov.br/municipio-post/nordestina/">Nordestina</option><option value="https://www.tcm.ba.gov.br/municipio-post/nova-canaa/">Nova Canaã</option><option value="https://www.tcm.ba.gov.br/municipio-post/nova-fatima/">Nova Fátima</option><option value="https://www.tcm.ba.gov.br/municipio-post/nova-ibia/">Nova Ibiá</option><option value="https://www.tcm.ba.gov.br/municipio-post/nova-itarana/">Nova Itarana</option><option value="https://www.tcm.ba.gov.br/municipio-post/nova-redencao/">Nova Redenção</option><option value="https://www.tcm.ba.gov.br/municipio-post/nova-soure/">Nova Soure</option><option value="https://www.tcm.ba.gov.br/municipio-post/nova-vicosa/">Nova Viçosa</option><option value="https://www.tcm.ba.gov.br/municipio-post/novo-horizonte/">Novo Horizonte</option><option value="https://www.tcm.ba.gov.br/municipio-post/novo-triunfo/">Novo Triunfo</option><option value="https://www.tcm.ba.gov.br/municipio-post/olindina/">Olindina</option><option value="https://www.tcm.ba.gov.br/municipio-post/oliveira-dos-brejinhos/">Oliveira dos Brejinhos</option><option value="https://www.tcm.ba.gov.br/municipio-post/ouricangas/">Ouriçangas</option><option value="https://www.tcm.ba.gov.br/municipio-post/ourolandia/">Ourolândia</option><option value="https://www.tcm.ba.gov.br/municipio-post/palmas-de-monte-alto/">Palmas de Monte Alto</option><option value="https://www.tcm.ba.gov.br/municipio-post/palmeiras/">Palmeiras</option><option value="https://www.tcm.ba.gov.br/municipio-post/paramirim/">Paramirim</option><option value="https://www.tcm.ba.gov.br/municipio-post/paratinga/">Paratinga</option><option value="https://www.tcm.ba.gov.br/municipio-post/paripiranga/">Paripiranga</option><option value="https://www.tcm.ba.gov.br/municipio-post/pau-brasil/">Pau Brasil</option><option value="https://www.tcm.ba.gov.br/municipio-post/paulo-afonso/">Paulo Afonso</option><option value="https://www.tcm.ba.gov.br/municipio-post/pe-de-serra/">Pé de Serra</option><option value="https://www.tcm.ba.gov.br/municipio-post/pedrao/">Pedrão</option><option value="https://www.tcm.ba.gov.br/municipio-post/pedro-alexandre/">Pedro Alexandre</option><option value="https://www.tcm.ba.gov.br/municipio-post/piata/">Piatã</option><option value="https://www.tcm.ba.gov.br/municipio-post/pilao-arcado/">Pilão Arcado</option><option value="https://www.tcm.ba.gov.br/municipio-post/pindai/">Pindaí</option><option value="https://www.tcm.ba.gov.br/municipio-post/pindobacu/">Pindobaçu</option><option value="https://www.tcm.ba.gov.br/municipio-post/pintadas/">Pintadas</option><option value="https://www.tcm.ba.gov.br/municipio-post/pirai-do-norte/">Piraí do Norte</option><option value="https://www.tcm.ba.gov.br/municipio-post/piripa/">Piripá</option><option value="https://www.tcm.ba.gov.br/municipio-post/piritiba/">Piritiba</option><option value="https://www.tcm.ba.gov.br/municipio-post/planaltino/">Planaltino</option><option value="https://www.tcm.ba.gov.br/municipio-post/planalto/">Planalto</option><option value="https://www.tcm.ba.gov.br/municipio-post/pocoes/">Poções</option><option value="https://www.tcm.ba.gov.br/municipio-post/pojuca/">Pojuca</option><option value="https://www.tcm.ba.gov.br/municipio-post/ponto-novo/">Ponto Novo</option><option value="https://www.tcm.ba.gov.br/municipio-post/porto-seguro/">Porto Seguro</option><option value="https://www.tcm.ba.gov.br/municipio-post/potiragua/">Potiraguá</option><option value="https://www.tcm.ba.gov.br/municipio-post/prado/">Prado</option><option value="https://www.tcm.ba.gov.br/municipio-post/presidente-dutra/">Presidente Dutra</option><option value="https://www.tcm.ba.gov.br/municipio-post/presidente-janio-quadros/">Presidente Jânio Quadros</option><option value="https://www.tcm.ba.gov.br/municipio-post/presidente-tancredo-neves/">Presidente Tancredo Neves</option><option value="https://www.tcm.ba.gov.br/municipio-post/queimadas/">Queimadas</option><option value="https://www.tcm.ba.gov.br/municipio-post/quijingue/">Quijingue</option><option value="https://www.tcm.ba.gov.br/municipio-post/quixabeira/">Quixabeira</option><option value="https://www.tcm.ba.gov.br/municipio-post/rafael-jambeiro/">Rafael Jambeiro</option><option value="https://www.tcm.ba.gov.br/municipio-post/remanso/">Remanso</option><option value="https://www.tcm.ba.gov.br/municipio-post/retirolandia/">Retirolândia</option><option value="https://www.tcm.ba.gov.br/municipio-post/riachao-das-neves/">Riachão das Neves</option><option value="https://www.tcm.ba.gov.br/municipio-post/riachao-do-jacuipe/">Riachão do Jacuípe</option><option value="https://www.tcm.ba.gov.br/municipio-post/riacho-de-santana/">Riacho de Santana</option><option value="https://www.tcm.ba.gov.br/municipio-post/ribeira-do-amparo/">Ribeira do Amparo</option><option value="https://www.tcm.ba.gov.br/municipio-post/ribeira-do-pombal/">Ribeira do Pombal</option><option value="https://www.tcm.ba.gov.br/municipio-post/ribeirao-do-largo/">Ribeirão do Largo</option><option value="https://www.tcm.ba.gov.br/municipio-post/rio-de-contas/">Rio de Contas</option><option value="https://www.tcm.ba.gov.br/municipio-post/rio-do-antonio/">Rio do Antônio</option><option value="https://www.tcm.ba.gov.br/municipio-post/rio-do-pires/">Rio do Pires</option><option value="https://www.tcm.ba.gov.br/municipio-post/rio-real/">Rio Real</option><option value="https://www.tcm.ba.gov.br/municipio-post/rodelas/">Rodelas</option><option value="https://www.tcm.ba.gov.br/municipio-post/ruy-barbosa/">Ruy Barbosa</option><option value="https://www.tcm.ba.gov.br/municipio-post/salinas-da-margarida/">Salinas da Margarida</option><option value="https://www.tcm.ba.gov.br/municipio-post/salvador/">Salvador</option><option value="https://www.tcm.ba.gov.br/municipio-post/santa-barbara/">Santa Bárbara</option><option value="https://www.tcm.ba.gov.br/municipio-post/santa-brigida/">Santa Brígida</option><option value="https://www.tcm.ba.gov.br/municipio-post/santa-cruz-cabralia/">Santa Cruz Cabrália</option><option value="https://www.tcm.ba.gov.br/municipio-post/santa-cruz-da-vitoria/">Santa Cruz da Vitória</option><option value="https://www.tcm.ba.gov.br/municipio-post/santa-ines/">Santa Inês</option><option value="https://www.tcm.ba.gov.br/municipio-post/santa-luzia/">Santa Luzia</option><option value="https://www.tcm.ba.gov.br/municipio-post/santa-maria-da-vitoria/">Santa Maria da Vitória</option><option value="https://www.tcm.ba.gov.br/municipio-post/santa-rita-de-cassia/">Santa Rita de Cássia</option><option value="https://www.tcm.ba.gov.br/municipio-post/santa-terezinha/">Santa Terezinha</option><option value="https://www.tcm.ba.gov.br/municipio-post/santaluz/">Santaluz</option><option value="https://www.tcm.ba.gov.br/municipio-post/santana/">Santana</option><option value="https://www.tcm.ba.gov.br/municipio-post/santanopolis/">Santanópolis</option><option value="https://www.tcm.ba.gov.br/municipio-post/santo-amaro/">Santo Amaro</option><option value="https://www.tcm.ba.gov.br/municipio-post/santo-antonio-de-jesus/">Santo Antônio de Jesus</option><option value="https://www.tcm.ba.gov.br/municipio-post/santo-estevao/">Santo Estevão</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-desiderio/">São Desidério</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-domingos/">São Domingos</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-felipe/">São Felipe</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-felix/">São Félix</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-felix-do-coribe/">São Félix do Coribe</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-francisco-do-conde/">São Francisco do Conde</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-gabriel/">São Gabriel</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-goncalo-dos-campos/">São Gonçalo dos Campos</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-jose-da-vitoria/">São José da Vitória</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-jose-do-jacuipe/">São José do Jacuípe</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-miguel-das-matas/">São Miguel das Matas</option><option value="https://www.tcm.ba.gov.br/municipio-post/sao-sebastiao-do-passe/">São Sebastião do Passé</option><option value="https://www.tcm.ba.gov.br/municipio-post/sapeacu/">Sapeaçu</option><option value="https://www.tcm.ba.gov.br/municipio-post/satiro-dias/">Sátiro Dias</option><option value="https://www.tcm.ba.gov.br/municipio-post/saubara/">Saubara</option><option value="https://www.tcm.ba.gov.br/municipio-post/saude/">Saúde</option><option value="https://www.tcm.ba.gov.br/municipio-post/seabra/">Seabra</option><option value="https://www.tcm.ba.gov.br/municipio-post/sebastiao-laranjeiras/">Sebastião Laranjeiras</option><option value="https://www.tcm.ba.gov.br/municipio-post/senhor-do-bonfim/">Senhor do Bonfim</option><option value="https://www.tcm.ba.gov.br/municipio-post/sento-se/">Sento Sé</option><option value="https://www.tcm.ba.gov.br/municipio-post/serra-do-ramalho/">Serra do Ramalho</option><option value="https://www.tcm.ba.gov.br/municipio-post/serra-dourada/">Serra Dourada</option><option value="https://www.tcm.ba.gov.br/municipio-post/serra-preta/">Serra Preta</option><option value="https://www.tcm.ba.gov.br/municipio-post/serrinha/">Serrinha</option><option value="https://www.tcm.ba.gov.br/municipio-post/serrolandia/">Serrolândia</option><option value="https://www.tcm.ba.gov.br/municipio-post/simoes-filho/">Simões Filho</option><option value="https://www.tcm.ba.gov.br/municipio-post/sitio-do-mato/">Sítio do Mato</option><option value="https://www.tcm.ba.gov.br/municipio-post/sitio-do-quinto/">Sítio do Quinto</option><option value="https://www.tcm.ba.gov.br/municipio-post/sobradinho/">Sobradinho</option><option value="https://www.tcm.ba.gov.br/municipio-post/souto-soares/">Souto Soares</option><option value="https://www.tcm.ba.gov.br/municipio-post/tabocas-do-brejo-velho/">Tabocas do Brejo Velho</option><option value="https://www.tcm.ba.gov.br/municipio-post/tanhacu/">Tanhaçu</option><option value="https://www.tcm.ba.gov.br/municipio-post/tanque-novo/">Tanque Novo</option><option value="https://www.tcm.ba.gov.br/municipio-post/tanquinho/">Tanquinho</option><option value="https://www.tcm.ba.gov.br/municipio-post/taperoa/">Taperoá</option><option value="https://www.tcm.ba.gov.br/municipio-post/tapiramuta/">Tapiramutá</option><option value="https://www.tcm.ba.gov.br/municipio-post/teixeira-de-freitas/">Teixeira de Freitas</option><option value="https://www.tcm.ba.gov.br/municipio-post/teodoro-sampaio/">Teodoro Sampaio</option><option value="https://www.tcm.ba.gov.br/municipio-post/teofilandia/">Teofilândia</option><option value="https://www.tcm.ba.gov.br/municipio-post/teolandia/">Teolândia</option><option value="https://www.tcm.ba.gov.br/municipio-post/terra-nova/">Terra Nova</option><option value="https://www.tcm.ba.gov.br/municipio-post/tremedal/">Tremedal</option><option value="https://www.tcm.ba.gov.br/municipio-post/tucano/">Tucano</option><option value="https://www.tcm.ba.gov.br/municipio-post/uaua/">Uauá</option><option value="https://www.tcm.ba.gov.br/municipio-post/ubaira/">Ubaíra</option><option value="https://www.tcm.ba.gov.br/municipio-post/ubaitaba/">Ubaitaba</option><option value="https://www.tcm.ba.gov.br/municipio-post/ubata/">Ubatã</option><option value="https://www.tcm.ba.gov.br/municipio-post/uibai/">Uibaí</option><option value="https://www.tcm.ba.gov.br/municipio-post/umburanas/">Umburanas</option><option value="https://www.tcm.ba.gov.br/municipio-post/una/">Una</option><option value="https://www.tcm.ba.gov.br/municipio-post/urandi/">Urandi</option><option value="https://www.tcm.ba.gov.br/municipio-post/urucuca/">Uruçuca</option><option value="https://www.tcm.ba.gov.br/municipio-post/utinga/">Utinga</option><option value="https://www.tcm.ba.gov.br/municipio-post/valenca/">Valença</option><option value="https://www.tcm.ba.gov.br/municipio-post/valente/">Valente</option><option value="https://www.tcm.ba.gov.br/municipio-post/varzea-da-roca/">Várzea da Roça</option><option value="https://www.tcm.ba.gov.br/municipio-post/varzea-do-poco/">Várzea do Poço</option><option value="https://www.tcm.ba.gov.br/municipio-post/varzea-nova/">Várzea Nova</option><option value="https://www.tcm.ba.gov.br/municipio-post/varzedo/">Varzedo</option><option value="https://www.tcm.ba.gov.br/municipio-post/vera-cruz/">Vera Cruz</option><option value="https://www.tcm.ba.gov.br/municipio-post/vereda/">Vereda</option><option value="https://www.tcm.ba.gov.br/municipio-post/vitoria-da-conquista/">Vitória da Conquista</option><option value="https://www.tcm.ba.gov.br/municipio-post/wagner/">Wagner</option><option value="https://www.tcm.ba.gov.br/municipio-post/wanderley/">Wanderley</option><option value="https://www.tcm.ba.gov.br/municipio-post/wenceslau-guimaraes/">Wenceslau Guimarães</option><option value="https://www.tcm.ba.gov.br/municipio-post/xique-xique/">Xique-xique</option></select> <button id="municipio_button" class="btn" >Entrar</button></div></div>        <div class="escola-de-contas-item">
+            <a href="https://www.tcm.ba.gov.br/institucional/escola-de-contas/home/">
+                <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/2019/logo-escola-contas.png">
+            </a>
+        </div>
+    </div>
+    <!-- fim AREA avisos -->
+</div>
+
+
+
+
+
+
+<!-- ESPAÇO DO SERVIDOR -->
+<div class="row container row-espaco-servidor">
+
+    <div class="col-lg-4 col-12">
+        <div class="box-espaco-servidor" id="espaco-servidor">
+            <h2>Espaço do Servidor</h2>
+            <ul id="list-area-servidor">
+
+                                    <li>
+                        <a href="https://bi.tcm.ba.gov.br/" target="_blank">
+                            <img style="width:70px" alt="BI"
+                                src="https://www.tcm.ba.gov.br/wp-content/uploads/2023/03/bi_icon.png" />
+                            <span>BI</span>
+                        </a>
+                    </li>
+
+                                        <li>
+                        <a href="https://siga3.tcm.ba.gov.br/webrun/open.do?action=open&sys=SIG" target="_blank">
+                            <img style="width:70px" alt="SIGA"
+                                src="https://www.tcm.ba.gov.br/wp-content/uploads/2023/01/siga-icon2.png" />
+                            <span>SIGA</span>
+                        </a>
+                    </li>
+
+                                        <li>
+                        <a href="https://ads.tcm.ba.gov.br" target="_blank">
+                            <img style="width:70px" alt="ADS"
+                                src="https://www.tcm.ba.gov.br/wp-content/uploads/2022/09/ads.png" />
+                            <span>ADS</span>
+                        </a>
+                    </li>
+
+                                        <li>
+                        <a href="https://portaldoservidor.tcm.ba.gov.br/" target="_blank">
+                            <img style="width:70px" alt="Portal do Servidor"
+                                src="https://www.tcm.ba.gov.br/wp-content/uploads/2021/03/portal_servidor_icon.png" />
+                            <span>Portal do Servidor</span>
+                        </a>
+                    </li>
+
+                                        <li>
+                        <a href="https://www.tcm.ba.gov.br/wp-content/uploads/2020/11/manual-de-auditoria.pdf" target="_blank">
+                            <img style="width:70px" alt="Manual de Auditoria"
+                                src="https://www.tcm.ba.gov.br/wp-content/uploads/2020/11/icon-1.png" />
+                            <span>Manual de Auditoria</span>
+                        </a>
+                    </li>
+
+                                        <li>
+                        <a href="https://barbosa.tcm.ba.gov.br/" target="_blank">
+                            <img style="width:70px" alt="Barbosa"
+                                src="https://www.tcm.ba.gov.br/wp-content/uploads/2020/07/logo-barbosa-tcm-ba.png" />
+                            <span>Barbosa</span>
+                        </a>
+                    </li>
+
+                                        <li>
+                        <a href="https://www.tcm.ba.gov.br/servidores-manuais-e-cartilhas/" target="_blank">
+                            <img style="width:70px" alt="Manuais e Cartilhas"
+                                src="https://www.tcm.ba.gov.br/wp-content/uploads/2020/06/carilha_servidor.png" />
+                            <span>Manuais e Cartilhas</span>
+                        </a>
+                    </li>
+
+                                        <li>
+                        <a href="https://intranet.tcm.ba.gov.br/#/" target="_blank">
+                            <img style="width:70px" alt="Intranet"
+                                src="https://www.tcm.ba.gov.br/wp-content/uploads/2020/01/icone-nova-intranet.png" />
+                            <span>Intranet</span>
+                        </a>
+                    </li>
+
+                                        <li>
+                        <a href="https://outlook.office.com/" target="_blank">
+                            <img style="width:70px" alt="Webmail"
+                                src="https://www.tcm.ba.gov.br/wp-content/uploads/2020/01/outlook.png" />
+                            <span>Webmail</span>
+                        </a>
+                    </li>
+
+                                </ul>
+        </div>
+    </div>
+
+    
+    <div class="col-lg-4 col-12">
+        <div class="box-espaco-servidor" id="espaco-pareceres">
+            <h2>Pareceres acerca das contas anuais</h2>
+            <form name="form1" method="POST"
+                action="https://www.tcm.ba.gov.br/consulta/legislacao/decisoes/contas-anuais/detalhe-conta-anual/"
+                onsubmit="return critica(this)">
+                <div class="form-group col-md-12 form-servidor">
+                    <label for="ano_"> Exercício: </label>
+                    <select class="form-control form-control-sm form-select-item" name="ano" id="ano_">
+                        <option value="" selected>Selecione</option>
+
+                                                    <option value="2025">2025</option>
+                                                    <option value="2024">2024</option>
+                                                    <option value="2023">2023</option>
+                                                    <option value="2022">2022</option>
+                                                    <option value="2021">2021</option>
+                                                    <option value="2020">2020</option>
+                                                    <option value="2019">2019</option>
+                                                    <option value="2018">2018</option>
+                                                    <option value="2017">2017</option>
+                                                    <option value="2016">2016</option>
+                                                    <option value="2015">2015</option>
+                                                    <option value="2014">2014</option>
+                                                    <option value="2013">2013</option>
+                                                    <option value="2012">2012</option>
+                                                    <option value="2011">2011</option>
+                                                    <option value="2010">2010</option>
+                                                    <option value="2009">2009</option>
+                                                    <option value="2008">2008</option>
+                                                    <option value="2007">2007</option>
+                                                    <option value="2006">2006</option>
+                                                    <option value="2005">2005</option>
+                                                    <option value="2004">2004</option>
+                                                    <option value="2003">2003</option>
+                                                    <option value="2002">2002</option>
+                                                    <option value="2001">2001</option>
+                                                    <option value="2000">2000</option>
+                                                    <option value="1999">1999</option>
+                                                    <option value="1998">1998</option>
+                                                    <option value="1997">1997</option>
+                                                    <option value="1996">1996</option>
+                                                    <option value="1995">1995</option>
+                                                    <option value="1994">1994</option>
+                                                    <option value="1993">1993</option>
+                                                    <option value="1992">1992</option>
+                                                    <option value="1991">1991</option>
+                                                    <option value="1990">1990</option>
+                                            </select>
+                </div>
+                <div class="form-group col-md-12 form-servidor">
+                    <label for="ent"> Entidade: </label>
+                    <select class="form-control form-control-sm form-select-item" name="ent" id="ent">
+                        <option value="" selected>Selecione</option>
+                        <option value="P">Prefeitura</option>
+                        <option value="C">Câmara</option>
+                        <option value="D">Descentralizada</option>
+                    </select>
+                </div>
+                <div class="form-group col-md-12 form-servidor" id="form-municipio">
+                    <label for="muni"> Município: </label>
+                    <select class="form-control form-control-sm form-select-item" name="muni" id="muni">
+                        <option value="" selected>Selecione</option>
+                    </select>
+                </div>
+                <div class="form-group col-md-12 form-servidor" id="form-descentralizada">
+                    <label for="des"> Descentralizada: </label>
+                    <select class="form-control form-control-sm form-select-item" name="des" id="des">
+                        <option value="" selected>Selecione</option>
+                    </select>
+                </div>
+                <div class="form-group col-md-12 form-servidor">
+                    <label for="B1" class="sr-only"> Botão Pesquisar: </label>
+                    <input id="contaanual" type="hidden" value="" name="contaanual" />
+                    <input id="B1" type="submit" class="btn float-xs-right btn-submit" type="submit" value="Pesquisar"
+                        name="B1" />
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-12">
+        <div class="box-espaco-servidor" id="espaco-emitir-certidao">
+            <h2>Emissão de certidão</h2>
+            <div class="row conteudo-btn-emitir">
+                <div class="area-btn-emitir">
+                    <a href="https://www.tcm.ba.gov.br/certidoes/">
+                        <img alt="Certidão de Gestores" src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/icon-user.png" />
+                        <span>Certidão Gestores</span>
+                    </a>
+                </div>
+                <div class="area-btn-emitir">
+                    <a href="https://www.tcm.ba.gov.br/certidao-de-recursos-repassados/">
+                        <img alt="Certidão de Recursos Repassados"
+                            src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/icon-certidao.png" />
+                        <span>Certidão de recursos repassados</span>
+                    </a>
+                </div>
+                <div class="area-btn-emitir">
+                    <a href="https://sid.tcm.ba.gov.br/sid/form.jsp?sys=MRS&action=openform&formID=464569329"
+                        target="_blank">
+                        <img alt="Certidão de Recursos Repassados"
+                            src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/icon-certidao-de-multas2.png" />
+                        <span>Certidão de Multas e/ou Ressarcimentos Pessoais</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- FIM ESPAÇO DO SERVIDOR -->
+
+<!-- LINKS IMPORTANTES -->
+<div class="row container container-carrousel">
+    <div class="col-md-12 box-links-importantes">
+        <h2>Links importantes <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/mouse-click.png"></h2>
+
+        <!-- <select id="select_link" class="form-control form-control-sm red" name="categoria_link" > <option value="" selected>:: TODOS ::</option> <option value="orientacoes" >Orientações</option><option value="projetos-e-programas" >Projetos e Programas</option><option value="servicos-e-consultas" >Serviços e Consultas</option></select> -->
+
+
+        <div id="carroussel_links_destaque" class="carousel">
+            <ul class="slides">
+                                            <li class="slide item_links_destaque orientacoes">
+                                <a href="https://www.tcm.ba.gov.br/wp-content/uploads/2023/12/manual-de-atos-de-admissao.pdf" target="_blank">
+                                    <img style="width:70px" alt="Manual de Atos de Admissão de Pessoal"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2023/12/atos_admissao.png" />
+                                    <span>Manual de Atos de Admissão de Pessoal</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque orientacoes">
+                                <a href="https://www.tcm.ba.gov.br/wp-content/uploads/2023/12/manual-de-aposentadoria-e-pensao-por-morte.pdf" target="_blank">
+                                    <img style="width:70px" alt="Manual de Atos de Aposentadoria e Pensão por Morte"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2023/12/aposentadoria_pensao.png" />
+                                    <span>Manual de Atos de Aposentadoria e Pensão por Morte</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque orientacoes">
+                                <a href="https://www.tcm.ba.gov.br/wp-content/uploads/2023/12/guia-de-irregularidades-em-folha-1.pdf" target="_blank">
+                                    <img style="width:70px" alt="Guia de Irregularidades em Folha de Pagamento"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2023/12/irregularidade.png" />
+                                    <span>Guia de Irregularidades em Folha de Pagamento</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque orientacoes">
+                                <a href="https://www.tcm.ba.gov.br/wp-content/uploads/2021/12/manual-de-auditoria_revisao-para-publicacao-sce.pdf" target="_blank">
+                                    <img style="width:70px" alt="Manual de Auditoria"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2021/12/icon-manual-auditoria.png" />
+                                    <span>Manual de Auditoria</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque orientacoes">
+                                <a href="https://radardatransparencia.atricon.org.br/" target="_blank">
+                                    <img style="width:70px" alt="Radar da transparência Pública"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2023/09/3a0b1c0e-9eba-4a6f-b17e-82c495c781f8-2.png" />
+                                    <span>Radar da transparência Pública</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque projetos-e-programas">
+                                <a href="https://www.tcm.ba.gov.br/lgpd/" target="_blank">
+                                    <img style="width:70px" alt="LGPD – TCM-BA"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2020/08/lgpd_icon.png" />
+                                    <span>LGPD – TCM-BA</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://www.tcm.ba.gov.br/calendario-de-obrigacoes/" target="_blank">
+                                    <img style="width:70px" alt="Calendário de  Obrigações"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2017/05/icone-calendario-obrigacoes.png" />
+                                    <span>Calendário de  Obrigações</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://www.tcm.ba.gov.br/lista-encaminhada-ao-tre/" target="_blank">
+                                    <img style="width:70px" alt="Lista encaminhada ao TRE"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2017/05/lista_encaminhada_tre.png" />
+                                    <span>Lista encaminhada ao TRE</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque orientacoes">
+                                <a href="https://www.tcm.ba.gov.br/informacoes-municipais-covid-19-tcm-ba/" target="_blank">
+                                    <img style="width:70px" alt="INFORMAÇÕES MUNICIPAIS COVID-19 TCM-BA"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2020/04/covid.png" />
+                                    <span>INFORMAÇÕES MUNICIPAIS COVID-19 TCM-BA</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque projetos-e-programas">
+                                <a href="https://www.tcm.ba.gov.br/wp-content/uploads/2020/02/cartilha-avaliacao-desempenho-servidor.pdf" target="_blank">
+                                    <img style="width:70px" alt="Cartilha de Avaliação de Desempenho do Servidor"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2020/02/cartilha_de_avaliacao.png" />
+                                    <span>Cartilha de Avaliação de Desempenho do Servidor</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://www.tcm.ba.gov.br/iegm-indice-de-efetividade-da-gestao-municipal/" target="_blank">
+                                    <img style="width:70px" alt="IEGM &#8211; Índice de Efetividade  da Gestão Municipal"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2017/05/icone_iegm_mapa.png" />
+                                    <span>IEGM &#8211; Índice de Efetividade  da Gestão Municipal</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://www.tcm.ba.gov.br/index.php/iegm-tcm-ba/" target="_blank">
+                                    <img style="width:70px" alt="Informações IEGM"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2017/05/icone_iegm-1.png" />
+                                    <span>Informações IEGM</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://www.tcm.ba.gov.br/?p=174" target="_blank">
+                                    <img style="width:70px" alt="Duodécimo do  Poder Legislativo"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2017/05/icon_duodecimo1-1.png" />
+                                    <span>Duodécimo do  Poder Legislativo</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://www.tcm.ba.gov.br/acesso-a-informacao/licitacoes/" target="_blank">
+                                    <img style="width:70px" alt="Licitação"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2017/05/icon-licitacao-1.png" />
+                                    <span>Licitação</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://www.tcm.ba.gov.br/institucional/ouvidoria/" target="_blank">
+                                    <img style="width:70px" alt="Ouvidoria"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2017/05/ouvidoria.jpg" />
+                                    <span>Ouvidoria</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque orientacoes">
+                                <a href="http://manual.tcm.ba.gov.br" target="_blank">
+                                    <img style="width:70px" alt="Manual e-TCM"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2017/05/icon_etcm-1.png" />
+                                    <span>Manual e-TCM</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://portaltcm.tcm.ba.gov.br/#/dam" target="_blank">
+                                    <img style="width:70px" alt="DIRETORIA DE ASSISTÊNCIA AOS MUNICÍPIOS"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2016/12/icon_dam-2.png" />
+                                    <span>DIRETORIA DE ASSISTÊNCIA AOS MUNICÍPIOS</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque projetos-e-programas">
+                                <a href="https://educacao.tcm.ba.gov.br/" target="_blank">
+                                    <img style="width:70px" alt="TCM-BA Educação"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2018/12/icone-site-educacao.png" />
+                                    <span>TCM-BA Educação</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque orientacoes">
+                                <a href="https://www.tcm.ba.gov.br/wp-content/uploads/2020/12/guia-de-orientacao-aos-gestores-municipais-transicao-de-governo-2020-1.pdf" target="_blank">
+                                    <img style="width:70px" alt="Guia de Orientação Encerramento de Transição de Governo 2020"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2020/12/lgpd_icon.png" />
+                                    <span>Guia de Orientação Encerramento de Transição de Governo 2020</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque orientacoes">
+                                <a href="https://www.tcm.ba.gov.br/wp-content/uploads/2020/08/guia-de-orientacao-aos-gestores-municipais-encerramento-de-mandato-2020-versao-final-09dez2020.pdf" target="_blank">
+                                    <img style="width:70px" alt="Guia de Orientação Encerramento de Mandato 2020"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2020/10/cartilha-de-orientacao_2020.png" />
+                                    <span>Guia de Orientação Encerramento de Mandato 2020</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://www.tcm.ba.gov.br/index.php/consulta/legislacao/decisoes/contas-anuais/" target="_blank">
+                                    <img style="width:70px" alt="Pareceres"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2015/03/pareceres.png" />
+                                    <span>Pareceres</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://www.tcm.ba.gov.br/index.php/tre-bapre/" target="_blank">
+                                    <img style="width:70px" alt="TRE/Procuradoria Regional Eleitoral"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2017/05/icon_tre_pre-1.png" />
+                                    <span>TRE/Procuradoria Regional Eleitoral</span>
+                                </a>
+                            </li>
+                                                        <li class="slide item_links_destaque servicos-e-consultas">
+                                <a href="https://www.tcm.ba.gov.br/index.php/contabilidade-municipal/" target="_blank">
+                                    <img style="width:70px" alt="PCASP"
+                                        src="https://www.tcm.ba.gov.br/wp-content/uploads/2016/01/icon_casp-1.png" />
+                                    <span>PCASP</span>
+                                </a>
+                            </li>
+                                        </ul>
+        </div>
+    </div>
+</div>
+<!-- FIM LINKS IMPORTANTES  -->
+
+<script>
+    $(document).ready(function () {
+        $('#modalAviso').modal('show');
+    });
+</script>
+
+<!-- Slider -->
+<script src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/js/jquery.easing.1.3.js"></script>
+
+
+<!-- Footer -->
+<footer class="row ">
+  <div class="container-footer col-md-12 ">
+    <div class="footer-itens footer-logo">
+      <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/svg/logo-outline.svg">
+    </div>
+    <div class="footer-itens footer-endereco">
+      <h3>Endereço</h3>
+      <div>
+        <h4>Sede:</h4>
+        <p>Av. 4, nº.495 - 3º andar, Centro Administrativo da Bahia - CAB Salvador-BA, CEP 41.745-002</p>
+      </div>
+      <div>
+        <h4>Anexo:</h4>
+        <p>DNOCS, Av. Ulysses Guimarães, 630 - Sussuarana - Salvador - BA, 41213-000</p>
+      </div>
+    </div>
+    <div class="footer-itens footer-funcionamento">
+      <h3>Horário de Funcionamento:</h3>
+      <p><span>Segunda à Quinta:</span> 08h às 12h e 13:30h às 17:30h</p>
+      <p><span>Sexta:</span> 08h às 13h</p>
+
+      <div class="redes-sociais">
+        <h3>Redes sociais:</h3>
+        <div class="redes-icons">
+          <a href="https://www.facebook.com/people/Tcm-Bahia/100074749643490/" target="_blank">
+            <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/icons8-facebook-50.png">
+          </a>
+          <a href="https://www.instagram.com/tcmbahia/" target="_blank">
+            <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/icons8-instagram-50.png">
+          </a>
+          <a href="https://twitter.com/tcmbahia" target="_blank">
+            <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/icons8-twitter-quadrado-50.png">
+          </a>
+          <a href="https://www.youtube.com/c/TCMBAoficial" target="_blank">
+            <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/icons8-reproduzir-youtube-50.png">
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-itens footer-links">
+      <h3>Links Úteis</h3>
+      <a href="https://www.tcm.ba.gov.br/mapa-do-site/" class="mapa-do-site">Mapa do site</a>
+      <div class="col-12 footer-endereco text-right">
+        <img src="https://www.tcm.ba.gov.br/wp-content/themes/tcm2022/img/SeloDiamante2026.png" style="height:140px ;" />
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- Footer End -->
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/tcm2022/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/javascript" src="https://www.tcm.ba.gov.br/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1" id="wp-hooks-js"></script>
+<script type="text/javascript" src="https://www.tcm.ba.gov.br/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.tcm.ba.gov.br/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5" id="swv-js"></script>
+<script type="text/javascript" id="contact-form-7-js-before">
+/* <![CDATA[ */
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/www.tcm.ba.gov.br\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+//# sourceURL=contact-form-7-js-before
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.tcm.ba.gov.br/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5" id="contact-form-7-js"></script>
+<script type="text/javascript" src="https://www.tcm.ba.gov.br/wp-content/plugins/page-links-to/dist/new-tab.js?ver=3.3.7" id="page-links-to-js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.tcm.ba.gov.br/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4"}}
+</script>
+<script type="module">
+/* <![CDATA[ */
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://www.tcm.ba.gov.br/wp-includes/js/wp-emoji-loader.min.js
+/* ]]> */
+</script>
+    <div id="modalHome" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true" aria-labelledby="modalHomeTitle">
+        <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                                            <h5 class="modal-title" id="modalHomeTitle">Plenário Virtual</h5>
+                                        <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p><a href="https://www.tcm.ba.gov.br/plenario-virtual-acompanhamento/"><img decoding="async" class="size-medium wp-image-99993780691 aligncenter" src="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/plenario-virtual-1.jpg" alt="" width="100%" srcset="https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/plenario-virtual-1.jpg 350w, https://www.tcm.ba.gov.br/wp-content/uploads/2026/11/plenario-virtual-1-206x156.jpg 206w" sizes="(max-width: 350px) 100vw, 350px" /></a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        jQuery(function ($) {
+            if ($.fn.modal) {
+                $('#modalHome').modal('show');
+            }
+        });
+    </script>
+    <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/tcm2022/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.tcm.ba.gov.br/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4"}}
+</script>
+<script type="module">
+/* <![CDATA[ */
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://www.tcm.ba.gov.br/wp-includes/js/wp-emoji-loader.min.js
+/* ]]> */
+</script>
+
+
+<div id="alto_contraste"></div>
+
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+</body>
+</div>
+</div>
+
+</html>
+
+<!-- COMENTANDO O COMENTÁRIO -->
