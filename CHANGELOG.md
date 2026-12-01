@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2287 · Buscador 2: gate da tranche sem título vira teste permanente
+
+Teste de regressão no autoteste de `seguir_pistas.py`: pista com título e retentativa vencida não faz busca no veículo na tranche `--sem-titulo` (controle: sem o filtro, faz uma). Sem mudança de produção. Pré-requisito para a 2.ª tranche de reprocessamento do Buscador 2.
+
 ## 2026-12-01 · #2286 · Portão de tamanho reconhece dado novo em mapa por chave
 O portão que barra arquivo de dado que cresce demais numa execução aceitava crescimento só quando havia mais registros em lista. O arquivo do SIH por município é um mapa por chave, sem lista, e a releitura com os grupos novos (asma e DPOC, desnutrição) foi barrada como duplicação. Agora cada valor final, pelo caminho de chaves, conta como registro; lista repetida continua barrada.
 
