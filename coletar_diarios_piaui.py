@@ -164,6 +164,12 @@ def linhas_da_grade(pagina: str) -> tuple:
     return saida, (int(total.group(1)) if total else len(saida))
 
 
+class SemPublicacaoNoPortal(Exception):
+    """O portal responde com a mensagem vazia quando a prefeitura não tem nenhuma publicação nele: Acauã, que publica
+    no DIOENET, dá a mesma mensagem de 2020 a hoje e sem termo nenhum; município com publicação e nada no filtro dá a
+    grade vazia (Marcolândia, "emerg", 01/12/2026). O município fica fora do canal: nada se conclui sobre ele."""
+
+
 class Portal:
     """Uma sessão do portal: o formulário traz `script_case_init`, a sessão e o cookie; a busca e a grade são da
     mesma sessão. `get`/`post` trocáveis no autoteste."""
@@ -182,8 +188,10 @@ class Portal:
     def documentos(self, municipio: str, termo: str, desde: str, ate: str) -> list:
         time.sleep(self.pausa)
         grade, erro = endereco_da_grade(self.post(BASE, campos_da_busca(self.campos, municipio, termo, desde, ate)))
-        if not grade:   # mensagem vazia também é erro: o portal não diz o porquê, e nada se conclui dela
-            raise ValueError(f"busca recusada pelo portal: {erro[:80] or 'mensagem vazia'}")
+        if not grade:
+            if not erro.strip():
+                raise SemPublicacaoNoPortal(municipio)
+            raise ValueError(f"busca recusada pelo portal: {erro[:80]}")
         linhas, total = linhas_da_grade(self.get(grade))
         init, sessao = self.campos["script_case_init"], self.campos.get("script_case_session", "")
         for inicio in range(POR_PAGINA + 1, min(total, POR_PAGINA * MAX_PAGINAS) + 1, POR_PAGINA):
@@ -207,7 +215,7 @@ def coletar(desde: str = INICIO_DO_CICLO, limite: int = None, portal=None, ler_d
     ref_pi = {normalizar_nome(r["nome"]): cod for cod, r in por_cod.items() if r.get("uf") == "PI"}
     atos = ler_("atos_resposta.json", {"eventos": []})
     vistos = {(e.get("nome"), e.get("uf"), e.get("data"), e.get("causa")) for e in atos.get("eventos", [])}
-    pistas, balanco = [], {"cidades": 0, "documentos": 0, "decretos": 0, "pistas": 0, "lacunas": 0}
+    pistas, balanco = [], {"cidades": 0, "sem_publicacao": 0, "documentos": 0, "decretos": 0, "pistas": 0, "lacunas": 0}
     try:
         portal = portal or Portal()
     except Exception as e:  # noqa: BLE001 — portal fora do ar é lacuna declarada da rodada, com nome
@@ -227,6 +235,9 @@ def coletar(desde: str = INICIO_DO_CICLO, limite: int = None, portal=None, ler_d
                 for termo in TERMOS:
                     for d in portal.documentos(opcao, termo, desde, ate):
                         docs.setdefault(d["identificador"] or d["pdf"], d)
+        except SemPublicacaoNoPortal:
+            balanco["sem_publicacao"] += 1
+            continue
         except Exception as e:  # noqa: BLE001 — município que não abre é lacuna dele, nunca a queda da rodada
             registrar_lacuna(f"{FONTE}/{ref['nome']}", f"{type(e).__name__}: {str(e)[:120]}", canal="DOM", camada=1,
                              uf="PI", municipio=ref["nome"], ibge=cod, strings=[BASE])
@@ -269,6 +280,8 @@ def coletar(desde: str = INICIO_DO_CICLO, limite: int = None, portal=None, ler_d
                                "trecho": p["trecho"], "hash_evidencia": h})
                 pistas_c += 1
         balanco["documentos"] += lidos; balanco["decretos"] += decretos_c; balanco["pistas"] += pistas_c
+        if decretos_c:   # a varredura do ciclo leva horas: o decreto achado não espera o fim da rodada
+            gravar_("atos_resposta.json", carimbar_atos(atos))
         resultado = f"{len(docs)} documento(s) com os termos; {decretos_c} decreto(s), {pistas_c} pista(s)"
         marcar_fonte_consultada([cod], FONTE, "nao_verificado", resultado=resultado)
         log_busca("DOM", 1, list(TERMOS), "registro" if decretos_c else ("com_excerto" if docs else "coberto_sem_mencao"),
@@ -338,12 +351,15 @@ def autoteste() -> int:
         g["preservar_evidencia"] = lambda *a, **k: "h"
         g["marcar_fonte_consultada"] = g["log_busca"] = g["registrar_lacuna"] = lambda *a, **k: None
         g["referencia_ibge"] = lambda: ({"2203909": {"nome": "Fronteiras", "uf": "PI", "lat": 0, "lon": 0},
-                                         "2208007": {"nome": "Picos", "uf": "PI", "lat": 0, "lon": 0}}, None)
+                                         "2208007": {"nome": "Picos", "uf": "PI", "lat": 0, "lon": 0},
+                                         "2200053": {"nome": "Acauã", "uf": "PI", "lat": 0, "lon": 0}}, None)
         mem = {"atos_resposta.json": {"eventos": []}, "pistas_imprensa.json": {"pistas": []}}
 
         class Falso:
-            municipios = ["Fronteiras##@@Fronteiras", "Picos##@@Picos"]
+            municipios = ["Fronteiras##@@Fronteiras", "Picos##@@Picos", "Acaua##@@Acaua"]
             def documentos(self, mun, termo, desde, ate):
+                if mun.startswith("Acaua"):
+                    raise SemPublicacaoNoPortal(mun)
                 if mun.startswith("Picos"):
                     raise ValueError("busca recusada pelo portal: x")
                 return linhas_da_grade(_GRADE)[0] if termo == "decreto" else []
@@ -355,7 +371,7 @@ def autoteste() -> int:
         finally:
             g.update(salvos)
         ev = mem["atos_resposta.json"]["eventos"]
-        return (b["lacunas"] == 1 and b["documentos"] == 1 and len(ev) == 1 and ev[0]["nome"] == "Fronteiras"
+        return (b["lacunas"] == 1 and b["sem_publicacao"] == 1 and b["documentos"] == 1 and len(ev) == 1 and ev[0]["nome"] == "Fronteiras"
                 and ev[0]["data"] == "15/07/2026" and ev[0]["data_publicacao"] == "21/09/2026"
                 and ev[0]["url"].endswith("_pag_74.pdf"))
     def t7():  # trava estrutural: nunca escreve nos bancos do índice
@@ -364,7 +380,7 @@ def autoteste() -> int:
     return rodar_autoteste({"o formulário como o navegador o envia": t1, "nomes do portal casados ao IBGE": t2,
                             "a busca leva à grade, ou ao erro do portal": t3,
                             "a linha da grade leva ao PDF do documento": t4, "a janela nos campos da busca": t5,
-                            "rodada falsa: decreto ao ato, erro de município é lacuna": t6,
+                            "rodada falsa: decreto ao ato, erro é lacuna, sem publicação fica fora": t6,
                             "não escreve nos bancos do índice": t7})
 
 

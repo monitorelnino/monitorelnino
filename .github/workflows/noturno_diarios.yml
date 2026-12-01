@@ -150,6 +150,8 @@ jobs:
         prazo=10min coletar_diarios_agape.py --ultimos-dias 8
         prazo=10min coletar_diarios_famem.py --ultimos-dias 8
         prazo=10min coletar_diarios_dioenet.py --ultimos-dias 8
+        # 01/12/2026: Diário Oficial dos Municípios do Piauí, 222 prefeituras, um PDF por documento.
+        prazo=20min coletar_diarios_piaui.py --ultimos-dias 8
         coletar_doe.py
         coletar_s2id.py
         # 02/10/2026 (item 7 do handover): recursos federais de defesa civil AUTORIZADOS por
