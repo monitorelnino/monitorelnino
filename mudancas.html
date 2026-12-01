@@ -54,6 +54,8 @@
       <dd>Os seis leitores de plataforma de diário municipal criados na última semana rodavam só uma vez, à mão. Passam a rodar toda noite no elo de diários, com janela de oito dias e leitura de PDF escaneado. A janela de dias passa a vir de uma função só.</dd>
       <dt>01/12/2026 · Buscador 2: tranche só para pistas que o juiz ainda não julgou</dt>
       <dd>A tranche de reprocessamento lia 1.629 pistas já julgadas pelo juiz (quase todas sem documento primário), decisões que ficam fora desta rodada. O filtro da tranche passa a excluí-las; a fila cai de 1.827 para 140 pistas sem título.</dd>
+      <dt>01/12/2026 · Catálogo: F109 (pré-noite com ensaio em curso)</dt>
+      <dd>Registra no catálogo de falhas da noite o caso de 30/11: a checagem pré-noite das 22:43 reprovou por ler um ensaio real ainda na fila. A correção entrou em #2272; o caso de teste é o do autoteste da checagem.</dd>
       <dt>30/11/2026 · Válvula: o PR de dado não leva o manifesto</dt>
       <dd>A válvula de dia deixa de comitar `docs/MANIFEST_SHA256.txt`, que é selo do publicador e mudava a cada publicação, fazendo o PR de dado conflitar no GitHub. O publicador sela depois do merge. Falha F108 no catálogo, com o caso 32 do ensaio da noite estendido.</dd>
       <dt>30/11/2026 · Juiz e fechamento da saúde</dt>
@@ -162,8 +164,6 @@
       <dd>Na fila de saúde, o serviço fora do ar (HTTP 5xx) e o PDF escaneado lido por executor sem OCR eram gravados como recusa do juiz e não voltavam. Passam a ficar pendentes, com o código no motivo; o veredito antigo sem código volta uma vez. Os elos da saúde estadual e dos desfechos instalam o OCR, e o juiz municipal de saúde, que rodava só à mão, entra no elo dos desfechos.</dd>
       <dt>26/11/2026 · Juiz: reabrir pista nomeada e redatar pelo documento relido</dt>
       <dd>`julgar_filas.py --reabrir` manda o juiz ler pista nomeada que a triagem fechou sem leitura (697 endereços oficiais) ou que já foi promovida. A releitura do mesmo documento corrige a data do registro; se o documento não informa data, o registro sai do banco e o plano segue no cartão como localizado e sem data. Sem a marca de reabertura, a noite comum não muda.</dd>
-      <dt>26/11/2026 · Data do plano: capa com espaços e legenda de figura</dt>
-      <dd>Na medição nacional, o leitor de data errou dois planos: São José/SC (capa com espaços duplos, lida como 2022 em vez de 2025) e Porto Velho/RO (a legenda &quot;Porto Velho, 2019&quot; de uma figura, em vez do 2024 da capa). O leitor passa a normalizar os espaços e a não tomar por data do plano o local e o ano de legenda de figura, tabela ou fonte.</dd>
     </dl>
   </section>
 </main>
