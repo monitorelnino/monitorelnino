@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-12-02 · #2296 · Saúde: cartão de internações por asma e DPOC
+## 2026-12-02 · #2297 · Saúde: cartão de internações por asma e DPOC
 Entra na segunda camada de desfechos, família fogo, o cartão de internações por asma, DPOC e outras doenças crônicas das vias aéreas inferiores (CID-10 J40 a J47), lido do SIH/SUS após a releitura completa: valor por 100 mil do último mês consolidado do território sobre a faixa habitual da época. AC e RR declaram a lacuna. +3/−3 linhas.
 
 ## 2026-12-02 · #2293 · Piauí: leitor dos diários na ordem das colunas
