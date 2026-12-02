@@ -386,7 +386,8 @@ def autoteste() -> int:
         d, _ = classificar_trechos([{"data": "2026-07-15", "url": "", "trechos": [ocr]}])
         econ = ocr.replace("ÊNCIA, NAS", "ÊNCIA ECONÔMICA NAS")
         d2, _ = classificar_trechos([{"data": "2026-07-15", "url": "", "trechos": [econ]}])
-        return (len(d) == 1 and d[0]["decreto"] == "Decreto municipal nº 025/2026" and d[0]["tipo"] ==
+        d3, _ = classificar_trechos([{"data": "2026-07-15", "url": "", "trechos": [ocr.replace("EMERG ÊNCIA", "EMERGÊ NCIA")]}])
+        return (len(d) == 1 and d[0]["decreto"] == "Decreto municipal nº 025/2026" and d[0]["tipo"] == d3[0]["tipo"] ==
                 "situação de emergência" and d[0]["data_ato"] == "13/07/2026" and d2 == [])
     def t3():
         por = {"1": {"uf": "SC"}, "2": {"uf": "RS"}, "3": {"uf": "SC"}}

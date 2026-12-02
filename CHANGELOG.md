@@ -9,6 +9,20 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-02 · #2301 · PNSB 2024: drenagem e resíduos por município (dado)
+
+Entra na base o que cada município informou ao IBGE na Pesquisa Nacional de Saneamento Básico 2024: 18 perguntas sobre drenagem, proteção contra enchentes e resíduos sólidos, para 5.570 municípios, lidas da base publicada em 25/11/2026. É contexto e não entra nos índices.
+
+## 2026-12-02 · #2300 · Causa do decreto na forma canônica
+
+A causa dos decretos lidos nos diários oficiais passa a ser gravada sempre na forma canônica ("situação de emergência", "estado de calamidade pública"), sem o espaço que o OCR põe dentro da palavra nem a falta de acento. Quatro atos já gravados passam à mesma forma.
+
+## 2026-12-02 · #2299 · Dados: varredura do ciclo no Diário Oficial dos Municípios do Piauí
+
+Seis decretos municipais de situação de emergência entram na base (Cristino Castro, Fronteiras, Manoel Emídio, Murici dos Portelas, Padre Marcos e Vera Mendes), com 31 pistas de plano de contingência; 151 cidades com publicação no portal, 71 sem.
+## 2026-12-02 · #2297 · Saúde: cartão de internações por asma e DPOC
+Entra na segunda camada de desfechos, família fogo, o cartão de internações por asma, DPOC e outras doenças crônicas das vias aéreas inferiores (CID-10 J40 a J47), lido do SIH/SUS após a releitura completa: valor por 100 mil do último mês consolidado do território sobre a faixa habitual da época. AC e RR declaram a lacuna. +3/−3 linhas.
+
 ## 2026-12-02 · #2293 · Piauí: leitor dos diários na ordem das colunas
 
 O coletor do Diário Oficial dos Municípios do Piauí lia a página com o pdfplumber, que junta as duas colunas linha a linha; decretos como o 025/2026 de Fronteiras saíam entrelaçados com o ato vizinho e não eram reconhecidos. Passa a usar o leitor dos diários consorciados (pypdf, na ordem das colunas).

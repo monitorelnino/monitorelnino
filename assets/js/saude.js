@@ -415,10 +415,10 @@ const DESFECHOS_DA_SECAO = ['dengue', 'chikungunya', 'srag', 'obitos', 'diarreia
 /* A segunda camada (HANDOVER_SAUDE_DESFECHOS_BLOCO §2): cartão igual, nas linhas seguintes, SEM mapa
    e sem detalhe, na ordem em que o dado nasceu. Os demais do catálogo (pele e olhos, saúde mental,
    ICSAP, tuberculose, desnutrição, malária) ficam no catálogo até a editoria pedir cartão. */
-const SEGUNDA_CAMADA = ['internacoes_respiratorias', 'internacoes_cardio', 'internacoes_renal',
+const SEGUNDA_CAMADA = ['internacoes_respiratorias', 'internacoes_asma_dpoc', 'internacoes_cardio', 'internacoes_renal',
                         'internacoes_desidratacao', 'hepatite_a'];
 const NO_CATALOGO = {dengue: 'dengue', chikungunya: 'chik', srag: 'srag', obitos: 'obitos',
-                     diarreias: 'dda', leptospirose: 'lepto', internacoes_respiratorias: 'ira',
+                     diarreias: 'dda', leptospirose: 'lepto', internacoes_respiratorias: 'ira', internacoes_asma_dpoc: 'asma_dpoc',
                      internacoes_cardio: 'cardio', internacoes_renal: 'renal',
                      internacoes_desidratacao: 'desidratacao', hepatite_a: 'hepatite_a'};
 const EM_EVIDENCIA = d => DESFECHOS_DA_SECAO.indexOf(d.desfecho) >= 0;
@@ -427,7 +427,7 @@ const FAIXA_COR = {acima: MonitorMapas.PALETA.serie_habitual.acima, dentro: Moni
    disputar com a linha do valor observado. Só as famílias que a paleta já tem; desfecho sem família
    (óbitos em geral) fica no tom da faixa habitual de sempre. */
 const FAMILIA_DO_DESFECHO = {dengue: 'calor', chikungunya: 'calor', internacoes_cardio: 'calor', internacoes_renal: 'calor',
-  srag: 'fogo', internacoes_respiratorias: 'fogo',
+  srag: 'fogo', internacoes_respiratorias: 'fogo', internacoes_asma_dpoc: 'fogo',
   diarreias: 'chuva', leptospirose: 'chuva', hepatite_a: 'chuva', internacoes_desidratacao: 'chuva'};
 const corDaFaixa = d => MonitorMapas.PALETA.familia[FAMILIA_DO_DESFECHO[d.desfecho]] || MonitorMapas.PALETA.serie_habitual.faixa;
 let DESFECHOS_LIDOS = [], DESFECHO_ESCOLHIDO = null, DESF_CATALOGO = null, CALOR_DIAS = null;
