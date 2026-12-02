@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-02 · #2300 · Causa do decreto na forma canônica
+
+A causa dos decretos lidos nos diários oficiais passa a ser gravada sempre na forma canônica ("situação de emergência", "estado de calamidade pública"), sem o espaço que o OCR põe dentro da palavra nem a falta de acento. Quatro atos já gravados passam à mesma forma.
+
 ## 2026-12-02 · #2299 · Dados: varredura do ciclo no Diário Oficial dos Municípios do Piauí
 
 Seis decretos municipais de situação de emergência entram na base (Cristino Castro, Fronteiras, Manoel Emídio, Murici dos Portelas, Padre Marcos e Vera Mendes), com 31 pistas de plano de contingência; 151 cidades com publicação no portal, 71 sem.

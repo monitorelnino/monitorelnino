@@ -255,10 +255,10 @@ _REVOGA_ANTES = re.compile(r"revog", re.I)
 
 
 def _tipo(termo: str) -> str:
-    """O termo como o ato o escreve, em minúsculas, sem a quebra de linha nem o espaço que o OCR pôs dentro da
-    palavra ("situação de emerg ência" → "situação de emergência"). Função pura."""
-    t = " ".join(termo.lower().split())
-    return re.sub(r"(?<=[a-z])\s(?=[êéúãçá])|(?<=[ç])\s(?=[ãa])", "", t)
+    """A forma canônica do termo que casou: o OCR parte a palavra em qualquer letra ("emergê ncia", 02/12/2026) e
+    o ato às vezes vem sem acento; a causa gravada é uma só, ou a deduplicação a conta duas vezes. Função pura."""
+    return "situação de emergência" if re.fullmatch(TERMO_EMERGENCIA, " ".join(termo.split()), re.I) \
+        else "estado de calamidade pública"
 
 
 def decretos_declaratorios(texto: str) -> list:
