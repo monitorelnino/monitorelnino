@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-02 · #2301 · PNSB 2024: drenagem e resíduos por município (dado)
+
+Entra na base o que cada município informou ao IBGE na Pesquisa Nacional de Saneamento Básico 2024: 18 perguntas sobre drenagem, proteção contra enchentes e resíduos sólidos, para 5.570 municípios, lidas da base publicada em 25/11/2026. É contexto e não entra nos índices.
+
 ## 2026-12-02 · #2300 · Causa do decreto na forma canônica
 
 A causa dos decretos lidos nos diários oficiais passa a ser gravada sempre na forma canônica ("situação de emergência", "estado de calamidade pública"), sem o espaço que o OCR põe dentro da palavra nem a falta de acento. Quatro atos já gravados passam à mesma forma.
