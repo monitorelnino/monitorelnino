@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-02 · #2299 · Dados: varredura do ciclo no Diário Oficial dos Municípios do Piauí
+
+Seis decretos municipais de situação de emergência entram na base (Cristino Castro, Fronteiras, Manoel Emídio, Murici dos Portelas, Padre Marcos e Vera Mendes), com 31 pistas de plano de contingência; 151 cidades com publicação no portal, 71 sem.
+
 ## 2026-12-02 · #2293 · Piauí: leitor dos diários na ordem das colunas
 
 O coletor do Diário Oficial dos Municípios do Piauí lia a página com o pdfplumber, que junta as duas colunas linha a linha; decretos como o 025/2026 de Fronteiras saíam entrelaçados com o ato vizinho e não eram reconhecidos. Passa a usar o leitor dos diários consorciados (pypdf, na ordem das colunas).
