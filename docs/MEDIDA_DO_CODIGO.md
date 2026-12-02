@@ -2,17 +2,17 @@
 
 Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolidação (meta: ≤ 50 mil linhas de .py/.js, mesma proteção).
 
-- **108.675 linhas** em **309 arquivos** .py/.js; **42 workflows**.
+- **108.852 linhas** em **310 arquivos** .py/.js; **42 workflows**.
 - **65 comandos de portão**: dados/portão 19, paginas/autoteste 2, paginas/portão 44.
-- **168 nomes de função** definidos em mais de um arquivo.
+- **171 nomes de função** definidos em mais de um arquivo.
 
 ## Por pasta
 
 | pasta | linhas |
 |---|---:|
-| `(raiz)` | 63311 |
-| `scripts` | 38352 |
-| `assets` | 6744 |
+| `(raiz)` | 63576 |
+| `scripts` | 38235 |
+| `assets` | 6773 |
 | `.claude` | 268 |
 
 ## Os 25 maiores
@@ -39,8 +39,8 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | `julgar_filas.py` | 1040 |
 | `coletar_diarios_consorciados.py` | 1029 |
 | `aplicar_promocoes_do_juiz.py` | 1027 |
+| `seguir_pistas.py` | 929 |
 | `gerar_pacote_blog.py` | 913 |
-| `seguir_pistas.py` | 907 |
 | `coletar_s2id.py` | 876 |
 | `scripts/pistas.py` | 874 |
 | `assets/js/saude.js` | 808 |
@@ -50,10 +50,10 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | função | arquivos | onde |
 |---|---:|---|
 | `coletar` | 31 | `buscar_protocolo_calor.py`, `coletar_datasus_dbc.py`, `coletar_dda.py`, `coletar_declarado_nacional.py` … |
-| `problemas` | 20 | `coletar_cadastro_prioritarios.py`, `coletar_normais_inmet.py`, `coletar_pab_brasil.py`, `coletar_prioritarios_mma.py` … |
+| `problemas` | 21 | `coletar_cadastro_prioritarios.py`, `coletar_normais_inmet.py`, `coletar_pab_brasil.py`, `coletar_pnsb.py` … |
 | `self_test` | 14 | `classificador_natureza.py`, `detectar_marcos_federais.py`, `gerar_dados_abertos.py`, `gerar_feeds.py` … |
 | `gerar` | 13 | `classificar_planos_municipais.py`, `gerar_card_municipios.py`, `gerar_contadores_financiamento.py`, `gerar_dados_abertos.py` … |
-| `montar` | 12 | `buscar_protocolo_calor.py`, `desfechos_sus.py`, `gerar_card_municipios.py`, `gerar_financiamento_semana.py` … |
+| `montar` | 13 | `buscar_protocolo_calor.py`, `coletar_pnsb.py`, `desfechos_sus.py`, `gerar_card_municipios.py` … |
 | `classificar` | 11 | `classificador_natureza.py`, `classificar_planos_municipais.py`, `classificar_saude_no_plano.py`, `coletar_desfechos_saude.py` … |
 | `registrar` | 9 | `descobrir_planos.py`, `funil.py`, `gerar_lai.py`, `monitorar_imprensa_regional.py` … |
 | `normalizar` | 8 | `classificar_pista_civil.py`, `classificar_planos_municipais.py`, `coletar_normais_inmet.py`, `coletar_sinais_risco.py` … |
