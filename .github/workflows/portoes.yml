@@ -57,6 +57,9 @@ jobs:
           # assunto: cor texto rapido
           # barra_publicacao: sim
           python3 scripts/verificar_repositorio.py --barra
+          # 02/12/2026 (editoria): todo PR termina com saldo de .py/.js menor ou igual a zero contra a main.
+          # assunto: cor texto rapido
+          python3 scripts/medir_codigo.py --saldo
           # assunto: cor texto rapido
           python3 scripts/validar_workflows.py
           # 20/10/2026 (consolidação item 6): seis regras do repositório num executor — script de workflow que

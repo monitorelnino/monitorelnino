@@ -3,15 +3,15 @@
 Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolidação (meta: ≤ 50 mil linhas de .py/.js, mesma proteção).
 
 - **108.852 linhas** em **310 arquivos** .py/.js; **42 workflows**.
-- **65 comandos de portão**: dados/portão 19, paginas/autoteste 2, paginas/portão 44.
+- **66 comandos de portão**: dados/portão 19, paginas/autoteste 2, paginas/portão 45.
 - **171 nomes de função** definidos em mais de um arquivo.
 
 ## Por pasta
 
 | pasta | linhas |
 |---|---:|
-| `(raiz)` | 63576 |
-| `scripts` | 38235 |
+| `(raiz)` | 63572 |
+| `scripts` | 38239 |
 | `assets` | 6773 |
 | `.claude` | 268 |
 
@@ -42,7 +42,7 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | `seguir_pistas.py` | 929 |
 | `gerar_pacote_blog.py` | 913 |
 | `coletar_s2id.py` | 876 |
-| `scripts/pistas.py` | 874 |
+| `scripts/pistas.py` | 870 |
 | `assets/js/saude.js` | 808 |
 
 ## Funções de mesmo nome em arquivos distintos (as 40 mais repetidas)
@@ -75,17 +75,17 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | `norm` | 5 | `atualizar_instrumentos_estaduais.py`, `converter_contribuicao.py`, `processar_contribuicoes.py`, `scripts/fila_do_juiz_querido_diario.py` … |
 | `relatorio` | 5 | `coletar_cobertura_qd.py`, `scripts/busca_dirigida_do_ato.py`, `scripts/fechar_saude.py`, `scripts/medir_codigo.py` … |
 | `__init` | 4 | `assets/js/defesa-civil.js`, `assets/js/financiamento.js`, `assets/js/index.js`, `assets/js/monitor-de-riscos.js` |
-| `_git` | 4 | `scripts/commit_do_elo.py`, `scripts/verificar_idempotencia_dos_derivados.py`, `scripts/verificar_repositorio.py`, `scripts/verificar_tamanho_dos_dados.py` |
 | `_levanta` | 4 | `buscar_planos_fontes_abertas.py`, `coletar_pab_brasil.py`, `coletar_transferencias_municipais.py`, `scripts/testar_busca_dou.py` |
-| `_sem_acento` | 4 | `revisar_pistas.py`, `scripts/pistas.py`, `scripts/validar_dicionario.py`, `scripts/vocabulario.py` |
 | `conferir` | 4 | `reconferir_instrumentos_federais.py`, `scripts/gerar_saude_pipeline.py`, `scripts/verificar_funil.py`, `scripts/verificar_texto_blog.py` |
 | `data_br` | 4 | `coletar_transferegov.py`, `gerar_resposta.py`, `scripts/cruzar_ocp_com_atos.py`, `scripts/gerar_mudancas.py` |
 | `faixa` | 4 | `gerar_dados_abertos.py`, `gerar_monitor_saude.py`, `gerar_selos.py`, `robustez_saude.py` |
 | `numero` | 4 | `coletar_execucao_mps.py`, `coletar_transferegov.py`, `scripts/cruzar_ocp_com_atos.py`, `scripts/ingerir_ocp_midr.py` |
 | `renderizar` | 4 | `coletar_painel_am.py`, `gerar_feeds.py`, `scripts/_inline_js.js`, `scripts/renderizar_figura.py` |
-| `sem_acento` | 4 | `buscador2.py`, `coletar_diarios_agape.py`, `coletar_orientacoes_oficiais.py`, `data_do_plano.py` |
 | `semear` | 4 | `coletar_financiamento.py`, `coletar_saude.py`, `coletar_sinais_risco.py`, `scripts/semear_candidatos_de_plano.py` |
 | `tabela` | 4 | `assets/js/financiamento.js`, `gerar_pdf_indice.py`, `scripts/gerar_saude_pipeline.py`, `scripts/medir_revocacao_das_consultas.py` |
 | `_iso` | 3 | `coletar_sinais_risco.py`, `gerar_dados_abertos.py`, `scripts/checagem_pre_noite.py` |
+| `_sem_acento` | 3 | `revisar_pistas.py`, `scripts/validar_dicionario.py`, `scripts/vocabulario.py` |
 | `aplicar` | 3 | `julgar_saude.py`, `scripts/aplicar_edicoes.py`, `scripts/provar_mutacoes_dos_portoes.py` |
 | `checar` | 3 | `verificar_financiamento.py`, `verificar_painel.py`, `verificar_saude.py` |
+| `classificar_tipo` | 3 | `coletar_sinais_risco.py`, `migrar_saude_instrumentos.py`, `scripts/pistas.py` |
+| `construir` | 3 | `gerar_cobertura_declarada.py`, `gerar_pdf_indice.py`, `gerar_pdf_metodologia.py` |

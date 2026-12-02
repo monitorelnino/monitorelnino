@@ -24,7 +24,7 @@ import itertools
 import json
 import re
 import sys
-import unicodedata
+from buscador2 import sem_acento   # uma cópia só (02/12/2026)
 
 import coletores_base as cb
 
@@ -60,10 +60,6 @@ FONTES = [  # (família, órgão, URL)
 # guia vai orientar (água parada, recipientes, lixo, sintomas, quando procurar atendimento).
 CHAVES_DENGUE = ("agua parada", "agua acumulada", "recipiente", "tamp", "lixo", "sintoma", "procur", "pneu", "caixa", "calha", "repelente")
 MINIMO_DE_COBERTURA = 0.7   # fração das palavras do item que a frase da fonte precisa ter
-
-
-def sem_acento(t: str) -> str:
-    return "".join(c for c in unicodedata.normalize("NFD", str(t).lower()) if unicodedata.category(c) != "Mn")
 
 
 def palavras(t: str) -> set:
