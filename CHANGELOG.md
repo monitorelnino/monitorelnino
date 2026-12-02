@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-02 · #2300 · Causa do decreto na forma canônica
+
+A causa dos decretos lidos nos diários oficiais passa a ser gravada sempre na forma canônica ("situação de emergência", "estado de calamidade pública"), sem o espaço que o OCR põe dentro da palavra nem a falta de acento. Quatro atos já gravados passam à mesma forma.
+
 ## 2026-12-02 · #2297 · Saúde: cartão de internações por asma e DPOC
 Entra na segunda camada de desfechos, família fogo, o cartão de internações por asma, DPOC e outras doenças crônicas das vias aéreas inferiores (CID-10 J40 a J47), lido do SIH/SUS após a releitura completa: valor por 100 mil do último mês consolidado do território sobre a faixa habitual da época. AC e RR declaram a lacuna. +3/−3 linhas.
 
