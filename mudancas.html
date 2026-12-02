@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>02/12/2026 · PNSB 2024: drenagem e resíduos por município (dado)</dt>
+      <dd>Entra na base o que cada município informou ao IBGE na Pesquisa Nacional de Saneamento Básico 2024: 18 perguntas sobre drenagem, proteção contra enchentes e resíduos sólidos, para 5.570 municípios, lidas da base publicada em 25/11/2026. É contexto e não entra nos índices.</dd>
       <dt>02/12/2026 · Causa do decreto na forma canônica</dt>
       <dd>A causa dos decretos lidos nos diários oficiais passa a ser gravada sempre na forma canônica (&quot;situação de emergência&quot;, &quot;estado de calamidade pública&quot;), sem o espaço que o OCR põe dentro da palavra nem a falta de acento. Quatro atos já gravados passam à mesma forma.</dd>
       <dt>02/12/2026 · Dados: varredura do ciclo no Diário Oficial dos Municípios do Piauí</dt>
@@ -162,8 +164,6 @@
       <dd>O laço de push da publicação só regenerava os derivados quando o rebase conflitava; com um merge entre a regeneração e o push, a `main` recebia o próprio selo já velho e os Portões reprovavam a publicação (três vezes em 26–27/11). Agora regenera sempre que a base mudou. Ensaio 31 cobre os dois caminhos; falha F104.</dd>
       <dt>27/11/2026 · União: fonte suspensa vale a observação mais recente</dt>
       <dd>A união pela base comum recusava `fontes_suspensas.json` quando dois elos visitavam a mesma fonte em dias diferentes (o `hash` muda a cada visita). Agora o registro cuja observação é mais recente em `ultima_deteccao` e `reavaliada_em` vence inteiro; sem lado dominante, continua recusando.</dd>
-      <dt>27/11/2026 · Coluna &quot;Nível&quot; na tabela de emergências da Defesa civil</dt>
-      <dd>A tabela &quot;Ver em tabela&quot; do mapa de emergências ganha a coluna &quot;Nível&quot; (III · calamidade pública, II · situação de emergência ou &quot;não informado&quot;), lida de `municipios_decretados.json`, e um parágrafo da seção traz os níveis da Portaria MDR nº 260/2022. Mapa e cartões não mudam.</dd>
     </dl>
   </section>
 </main>
