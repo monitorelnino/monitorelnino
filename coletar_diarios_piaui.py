@@ -293,13 +293,17 @@ def coletar(desde: str = INICIO_DO_CICLO, limite: int = None, portal=None, ler_d
                 balanco["lacunas"] += 1
                 continue
             lidos += 1
-            h = preservar_evidencia(bruto, doc["pdf"], "pdf", "coletar_diarios_piaui")
             decretos, planos = classificar_trechos([{"data": doc["data"], "url": doc["pdf"],
                                                      "trechos": trechos_do_texto(texto)}])
             um = {}
             for d in (x for x in decretos if mesmo_numero(doc["documento"], x["decreto"])):
                 if d["decreto"] not in um or (d.get("data_ato") and not um[d["decreto"]].get("data_ato")):
                     um[d["decreto"]] = d
+            if not (um or planos):
+                continue
+            # 01/12/2026: só o documento que deu ato ou pista é evidência. Cada PDF é a página inteira da edição
+            # (1 a 3 MB); preservar os 1.873 lidos na varredura do ciclo passou de 2 GB e o envio foi recusado.
+            h = preservar_evidencia(bruto, doc["pdf"], "pdf", "coletar_diarios_piaui")
             for d in um.values():
                 data_ato = d.get("data_ato") or br(doc["data"])
                 chave = (ref["nome"], "PI", data_ato, d["tipo"])
