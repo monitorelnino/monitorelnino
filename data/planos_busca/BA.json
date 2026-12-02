@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-25",
+ "gerado_em": "2026-12-02",
  "municipios": {
   "2927408": {
    "S16": {
@@ -1192,6 +1192,13 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2905701&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-02",
+    "situacao": "lido",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2905701&pagina=1&tamanhoPagina=500",
+    "motivo": null,
+    "dominio": null
    }
   },
   "2905909": {
@@ -1228,6 +1235,13 @@
     "situacao": "sem_resultado",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2905909&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "146 edição(ões) no acervo, nenhum excerto de plano",
+    "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-02",
+    "situacao": "sem_resultado",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2905909&pagina=1&tamanhoPagina=500",
+    "motivo": "325 contratação(ões) lida(s) em 33 consulta(s), nenhuma cita plano",
     "dominio": null
    }
   },
@@ -1266,6 +1280,13 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2906006&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "4312 edição(ões) no acervo, nenhum excerto de plano",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-02",
+    "situacao": "erro",
+    "consulta": null,
+    "motivo": "ValueError: leitura incompleta: teto de 20 min no município, 671 contratação(ões) lida(s); não vale como ausência",
+    "dominio": null
    }
   },
   "2906204": {
@@ -1303,6 +1324,13 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2906204&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-02",
+    "situacao": "erro",
+    "consulta": null,
+    "motivo": "ValueError: leitura incompleta: teto de 20 min no município, 372 contratação(ões) lida(s); não vale como ausência",
+    "dominio": null
    }
   },
   "2906303": {
@@ -1339,6 +1367,13 @@
     "situacao": "sem_resultado",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2906303&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
+    "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-02",
+    "situacao": "lido",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2906303&pagina=1&tamanhoPagina=500",
+    "motivo": null,
     "dominio": null
    }
   },
