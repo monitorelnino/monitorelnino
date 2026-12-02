@@ -4,29 +4,29 @@
  "cartoes": [
   {
    "id": "temperatura_desvio_capital",
-   "valor": 4.0,
-   "referencia": "30/11/2026",
+   "valor": 5.2,
+   "referencia": "01/12/2026",
    "rotulo": "a maior diferença de temperatura máxima em relação ao normal, em Brasília",
    "capital": "Brasília",
    "uf": "DF",
    "fonte": "Inmet (previsão para as capitais e normal de 1991 a 2020)",
    "sem_coleta": false,
-   "nota": "máxima prevista de 31.0 °C contra a média de 27.0 °C do mês; 24 capital(is) com normal publicada",
+   "nota": "máxima prevista de 32.0 °C contra a média de 26.8 °C do mês; 24 capital(is) com normal publicada",
    "anterior": {
-    "valor": 4.3,
-    "referencia": "29/11/2026"
+    "valor": 4.0,
+    "referencia": "30/11/2026"
    }
   },
   {
    "id": "fogo_focos_24h",
-   "valor": 18544,
-   "referencia": "Focos do dia — focos_diario_br_20261130.csv",
+   "valor": 19619,
+   "referencia": "Focos do dia — focos_diario_br_20261201.csv",
    "uf_com_mais_focos": "PA",
    "fonte": "Inpe",
    "sem_coleta": false,
    "anterior": {
-    "valor": 15270,
-    "referencia": "Focos do dia — focos_diario_br_20261129.csv"
+    "valor": 18544,
+    "referencia": "Focos do dia — focos_diario_br_20261130.csv"
    }
   },
   {
@@ -42,26 +42,26 @@
   },
   {
    "id": "avisos_inmet_distintos",
-   "valor": 3,
+   "valor": 2,
    "perigo_ou_maior": 1,
-   "referencia": "01/12/2026 00:08",
+   "referencia": "01/12/2026 22:15",
    "fonte": "Inmet",
    "sem_coleta": false,
    "anterior": {
-    "valor": 1,
-    "referencia": "30/11/2026 22:52"
+    "valor": 3,
+    "referencia": "01/12/2026 00:08"
    }
   },
   {
    "id": "probabilidade_el_nino",
    "valor": 100,
    "trimestre": "OND 2026",
-   "referencia": "30/11/2026",
+   "referencia": "01/12/2026",
    "fonte": "IRI/CPC",
    "sem_coleta": false,
    "anterior": {
     "valor": 100,
-    "referencia": "29/11/2026"
+    "referencia": "30/11/2026"
    }
   }
  ]
