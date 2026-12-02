@@ -9,7 +9,7 @@ erra, o site publica um estado que não corresponde ao dado — reprova o portã
 fonte fora do ar é rotina, e uma falha isolada não é defeito do pipeline; erro em duas
 rodadas seguidas vira alerta, porque aí não é a fonte, é o coletor.
 
-Janela: 2026-11-25 a 2026-12-02 (1397 execução(ões) registrada(s), 7 dias de histórico).
+Janela: 2026-11-25 a 2026-12-02 (1411 execução(ões) registrada(s), 7 dias de histórico).
 
 ## Alertas
 
@@ -36,7 +36,7 @@ cobertura 15d: 4847/5571 com verificação real até 2026-12-02 · por canal: we
 | `gerar_resposta.py` | essencial | 2026-11-29 07:19 | 1 s | — | ok | — |
 | `gerar_saude_municipio.py` | essencial | 2026-12-01 01:29 | 1 s | — | ok | — |
 | `gerar_selos.py` | essencial | 2026-11-29 07:17 | 1 s | — | ok | — |
-| `recalcular_mare.py` | essencial | 2026-12-02 08:03 | 6 s | — | ok | — |
+| `recalcular_mare.py` | essencial | 2026-12-02 08:39 | 6 s | — | ok | — |
 | `analisar_decretos.py` | coletor | 2026-11-29 06:39 | 723 s | — | ok | — |
 | `aplicar_promocoes_do_juiz.py` | coletor | 2026-12-02 07:42 | 3 s | 0 | ok | — |
 | `atualizar.py` | coletor | 2026-11-29 04:42 | 9450 s | 150 | ok | — |
@@ -46,7 +46,7 @@ cobertura 15d: 4847/5571 com verificação real até 2026-12-02 · por canal: we
 | `atualizar_recursos.py` | coletor | 2026-11-29 06:39 | 2 s | — | **erro** | código de saída 1 |
 | `atualizar_transferencias.py` | coletor | 2026-11-29 06:51 | 1539 s | — | ok | — |
 | `bash scripts/verificar_derivados.sh --idempotencia` | coletor | 2026-11-29 07:18 | 77 s | — | ok | — |
-| `buscar_financiamento_preventivo.py` | coletor | 2026-12-02 06:48 | 0 s | — | ok | — |
+| `buscar_financiamento_preventivo.py` | coletor | 2026-12-02 08:25 | 1 s | — | ok | — |
 | `buscar_planos_fontes_abertas.py` | coletor | 2026-11-25 11:46 | 7203 s | — | **erro** (2 seguidas) | interrompido pelo prazo do elo |
 | `buscar_protocolo_calor.py` | coletor | 2026-12-01 01:15 | 11 s | — | ok | — |
 | `classificar_planos_municipais.py` | coletor | 2026-11-28 01:19 | 1 s | — | ok | — |
@@ -102,20 +102,20 @@ cobertura 15d: 4847/5571 com verificação real até 2026-12-02 · por canal: we
 | `conferir_emergencias_estaduais.py` | coletor | 2026-12-02 05:21 | 1 s | — | ok | — |
 | `consultar_querido_diario.py` | coletor | 2026-12-01 01:17 | 270 s | — | **erro** (5 seguidas) | portas tentadas: api.queridodiario.org.br: TimeoutError The read operation timed out \| queridodiario.ok.org.br: HTTPErr |
 | `descobrir_dominios.py` | coletor | 2026-11-29 02:16 | 4109 s | — | **erro** | interrompido pelo prazo do elo |
-| `descobrir_planos.py` | coletor | 2026-12-02 06:35 | 512 s | — | ok | — |
+| `descobrir_planos.py` | coletor | 2026-12-02 08:13 | 476 s | — | ok | — |
 | `desfechos_sus.py` | coletor | 2026-12-02 04:24 | 1 s | — | ok | — |
-| `detectar_marcos_federais.py` | coletor | 2026-12-02 06:35 | 1 s | — | ok | — |
+| `detectar_marcos_federais.py` | coletor | 2026-12-02 08:13 | 1 s | — | ok | — |
 | `julgar_e_aplicar_descobertas.py` | coletor | 2026-12-02 07:42 | 9 s | — | ok | — |
 | `julgar_filas.py` | coletor | 2026-12-02 07:36 | 345 s | — | ok | — |
 | `julgar_saude.py` | coletor | 2026-12-01 02:16 | 1321 s | — | **erro** | interrompido pelo prazo do elo |
 | `julgar_saude_municipal.py` | coletor | 2026-12-02 05:28 | 140 s | — | ok | — |
 | `ler_planos_arboviroses.py` | coletor | 2026-12-02 05:28 | 4 s | — | ok | — |
-| `monitorar_atos_resposta.py` | coletor | 2026-12-02 06:32 | 175 s | 25980 | ok | — |
-| `monitorar_busca_web.py` | coletor | 2026-12-02 06:44 | 239 s | — | ok | — |
-| `monitorar_imprensa_regional.py` | coletor | 2026-12-02 06:25 | 327 s | 40 | ok | — |
-| `monitorar_imprensa_saude.py` | coletor | 2026-12-02 06:31 | 92 s | 27 | ok | — |
-| `monitorar_politica_por_inteiro.py` | coletor | 2026-12-02 06:35 | 3 s | 19883 | ok | — |
-| `monitorar_sinais_federais.py` | coletor | 2026-12-02 06:35 | 6 s | — | ok | — |
+| `monitorar_atos_resposta.py` | coletor | 2026-12-02 08:10 | 146 s | 25980 | ok | — |
+| `monitorar_busca_web.py` | coletor | 2026-12-02 08:21 | 246 s | — | ok | — |
+| `monitorar_imprensa_regional.py` | coletor | 2026-12-02 08:01 | 478 s | 40 | ok | — |
+| `monitorar_imprensa_saude.py` | coletor | 2026-12-02 08:09 | 103 s | 27 | ok | — |
+| `monitorar_politica_por_inteiro.py` | coletor | 2026-12-02 08:13 | 4 s | 19883 | ok | — |
+| `monitorar_sinais_federais.py` | coletor | 2026-12-02 08:13 | 3 s | 12 | ok | — |
 | `node scripts/verificar_acessibilidade.js` | coletor | 2026-11-29 07:18 | 2 s | — | ok | — |
 | `node scripts/verificar_estrutura.js` | coletor | 2026-11-29 07:17 | 3 s | — | ok | — |
 | `node scripts/verificar_runtime.js` | coletor | 2026-11-29 07:17 | 5 s | — | ok | — |
@@ -130,7 +130,7 @@ cobertura 15d: 4847/5571 com verificação real até 2026-12-02 · por canal: we
 | `reconferir_instrumentos_federais.py` | coletor | 2026-12-02 05:30 | 1 s | — | ok | — |
 | `revisar_pistas.py` | coletor | 2026-12-02 07:17 | 1138 s | — | ok | — |
 | `scripts/amostra_auditoria_semanal.py` | coletor | 2026-12-02 07:42 | 1 s | — | ok | — |
-| `scripts/busca_dirigida_do_ato.py` | coletor | 2026-12-02 06:48 | 52 s | — | ok | — |
+| `scripts/busca_dirigida_do_ato.py` | coletor | 2026-12-02 08:25 | 60 s | — | ok | — |
 | `scripts/corrigir_atribuicao_por_dominio.py` | coletor | 2026-12-02 07:17 | 1 s | — | ok | — |
 | `scripts/fechar_saude.py` | coletor | 2026-12-02 03:20 | 1 s | — | ok | — |
 | `scripts/ponte_brasil.py` | coletor | 2026-12-02 07:16 | 18 s | — | ok | — |
@@ -143,16 +143,16 @@ cobertura 15d: 4847/5571 com verificação real até 2026-12-02 · por canal: we
 | `scripts/verificar_esquema_de_pista.py` | coletor | 2026-12-02 07:10 | 2 s | — | ok | — |
 | `scripts/verificar_funil.py` | coletor | 2026-11-29 03:34 | 0 s | — | ok | — |
 | `scripts/verificar_leituras_paradas.py` | coletor | 2026-12-02 07:10 | 2 s | — | ok | — |
-| `seguir_pistas.py` | coletor | 2026-12-02 06:49 | 299 s | — | ok | — |
+| `seguir_pistas.py` | coletor | 2026-12-02 08:26 | 34 s | — | ok | — |
 | `sondar_repositorios_estaduais.py` | coletor | 2026-12-02 04:53 | 1 s | — | ok | — |
-| `triar_confianca_pistas.py` | coletor | 2026-12-02 06:54 | 1 s | — | ok | — |
+| `triar_confianca_pistas.py` | coletor | 2026-12-02 08:26 | 2 s | — | ok | — |
 | `verificar_consistencia.py` | coletor | 2026-11-29 07:17 | 9 s | — | ok | — |
 | `verificar_contribuicoes.py` | coletor | 2026-11-29 06:29 | 1 s | — | ok | — |
 | `verificar_evidencias.py` | coletor | 2026-11-29 07:17 | 7 s | — | ok | — |
 | `verificar_financiamento.py` | coletor | 2026-11-29 07:17 | 1 s | — | ok | — |
 | `verificar_links.py` | coletor | 2026-12-01 01:28 | 572 s | — | **erro** (2 seguidas) | erro: https://xanxere.sc.gov.br/uploads/sites/92/2025/05/PLANO-DE-CONTINGENCIA-XXE.pdf |
 | `verificar_painel.py` | coletor | 2026-11-29 07:17 | 0 s | — | ok | — |
-| `verificar_pista_imprensa.py` | coletor | 2026-12-02 06:54 | 232 s | — | ok | — |
+| `verificar_pista_imprensa.py` | coletor | 2026-12-02 08:26 | 258 s | — | ok | — |
 | `verificar_saude.py` | coletor | 2026-11-29 07:17 | 0 s | — | ok | — |
 | `verificar_sinais.py` | coletor | 2026-11-29 07:17 | 0 s | — | ok | — |
 | `verificar_vigencia.py` | coletor | 2026-11-29 06:39 | 1 s | — | ok | — |
