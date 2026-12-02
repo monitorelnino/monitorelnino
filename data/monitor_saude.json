@@ -1,7 +1,7 @@
 {
  "_governanca": "MARÉ · Saúde v0.7: prontidão sanitária estadual para o ciclo, separada do MARÉ (peso zero no índice; nunca lida por recalcular_mare.py). A nota de cada UF é o instrumento estadual; nenhum componente depende de data (o tempo é publicado à parte, de peso zero) e a coordenação na saúde entra na nota, metade com o instrumento, quando as 27 UFs a tiverem verificada. Índice nacional = Σ(nota × população × c_uf) ÷ Σ população, com as 27 UFs no denominador; c_uf é a cobertura do dever de plano (1 nas 27) e pesa o nacional, não a nota. A UF sem documento lido entra com nota 0 e o estatuto dela viaja junto. A saúde no plano municipal de defesa civil é camada de peso zero, publicada ao lado. UF não verificada não recebe número próprio. Metodologia §31, §115 e §123.",
  "versao": "0.7",
- "gerado_em": "01/12/2026",
+ "gerado_em": "02/12/2026",
  "corte": "18/11/2026",
  "metodo": {
   "pesos": {
@@ -246,7 +246,7 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Rio Branco",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
     "focos_24h": 0
    },
@@ -314,9 +314,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 2,
     "dengue_capital": "Maceió",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 61
+    "focos_24h": 85
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -382,9 +382,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Manaus",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 17
+    "focos_24h": 59
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -450,9 +450,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Macapá",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 2427
+    "focos_24h": 2093
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -518,9 +518,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 2,
     "dengue_capital": "Salvador",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 631
+    "focos_24h": 933
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -586,9 +586,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Fortaleza",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 364
+    "focos_24h": 329
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -654,7 +654,7 @@
    "risco_atual": {
     "dengue_capital_nivel": 2,
     "dengue_capital": "Brasília",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
     "focos_24h": 0
    },
@@ -722,9 +722,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Vitória",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 7
+    "focos_24h": 14
    },
    "risco_projetado": [],
    "estatuto": "plano_localizado",
@@ -783,11 +783,11 @@
    "populacao": 7055228,
    "camada": "ciclo",
    "risco_atual": {
-    "dengue_capital_nivel": 3,
+    "dengue_capital_nivel": 2,
     "dengue_capital": "Goiânia",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 61
+    "focos_24h": 64
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -853,9 +853,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 2,
     "dengue_capital": "São Luís",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 2199
+    "focos_24h": 4431
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -919,11 +919,11 @@
    "populacao": 20538718,
    "camada": "ciclo",
    "risco_atual": {
-    "dengue_capital_nivel": 3,
+    "dengue_capital_nivel": 2,
     "dengue_capital": "Belo Horizonte",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 163
+    "focos_24h": 197
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -989,9 +989,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Campo Grande",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 4
+    "focos_24h": 22
    },
    "risco_projetado": [
     "arboviroses",
@@ -1057,9 +1057,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Cuiabá",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 32
+    "focos_24h": 357
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -1125,9 +1125,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Belém",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 11406
+    "focos_24h": 11805
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -1193,9 +1193,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "João Pessoa",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 59
+    "focos_24h": 83
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -1261,9 +1261,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 2,
     "dengue_capital": "Recife",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 112
+    "focos_24h": 155
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -1329,9 +1329,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Teresina",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 632
+    "focos_24h": 1106
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -1397,9 +1397,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Curitiba",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 10
+    "focos_24h": 8
    },
    "risco_projetado": [
     "leptospirose",
@@ -1463,9 +1463,9 @@
    "populacao": 16054524,
    "camada": "ciclo",
    "risco_atual": {
-    "dengue_capital_nivel": 3,
+    "dengue_capital_nivel": 1,
     "dengue_capital": "Rio de Janeiro",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
     "focos_24h": 0
    },
@@ -1528,9 +1528,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Natal",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 30
+    "focos_24h": 27
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -1594,11 +1594,11 @@
    "populacao": 1581016,
    "camada": "ciclo",
    "risco_atual": {
-    "dengue_capital_nivel": 1,
+    "dengue_capital_nivel": 2,
     "dengue_capital": "Porto Velho",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 1
+    "focos_24h": 15
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -1664,9 +1664,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Boa Vista",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 66
+    "focos_24h": 135
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -1732,9 +1732,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Porto Alegre",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 33
+    "focos_24h": 2
    },
    "risco_projetado": [
     "leptospirose",
@@ -1800,7 +1800,7 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "Florianópolis",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
     "focos_24h": 9
    },
@@ -1868,9 +1868,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 2,
     "dengue_capital": "Aracaju",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 18
+    "focos_24h": 30
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",
@@ -1936,9 +1936,9 @@
    "risco_atual": {
     "dengue_capital_nivel": 1,
     "dengue_capital": "São Paulo",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 3
+    "focos_24h": 1
    },
    "risco_projetado": [
     "leptospirose",
@@ -2002,11 +2002,11 @@
    "populacao": 1511459,
    "camada": "ciclo",
    "risco_atual": {
-    "dengue_capital_nivel": 1,
+    "dengue_capital_nivel": 2,
     "dengue_capital": "Palmas",
-    "dengue_se": 202646,
+    "dengue_se": 202647,
     "avisos_calor": 0,
-    "focos_24h": 199
+    "focos_24h": 300
    },
    "risco_projetado": [
     "arboviroses (armazenamento de água)",

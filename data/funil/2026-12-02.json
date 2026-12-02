@@ -1,0 +1,103 @@
+{
+ "data": "2026-12-02",
+ "formato_versao": 1,
+ "etapas": {
+  "diario_consorciado": {
+   "bloqueadas": 0,
+   "decretos_novos": 39,
+   "fontes": 16,
+   "fora_do_ar": 0,
+   "pistas": 266
+  },
+  "doe": {
+   "ufs_com_resultado": 27,
+   "ufs_consultadas": 27
+  },
+  "funil_recursos_resposta": {
+   "com_resultado_bruto": 0,
+   "consultas": 2,
+   "pistas": 0
+  },
+  "funil_saude_estadual": {
+   "com_resultado_bruto": 2,
+   "consultas": 2,
+   "pistas": 22
+  },
+  "busca_web": {
+   "consultas": 20,
+   "com_resultado_bruto": 16,
+   "motor_sem_resposta": 4,
+   "pistas": 17,
+   "coberto_sem_mencao": 0,
+   "nao_localizado_ate_o_momento": 0,
+   "lacunas": 0,
+   "brutos_plancon": 203,
+   "brutos_periodo_ou_seca": 0,
+   "brutos_siglas_e_variantes": 0
+  },
+  "transferencias_municipais": {
+   "consultas": 7,
+   "com_resultado_bruto": 7,
+   "municipios": 38983
+  },
+  "juiz": {
+   "pistas_recebidas": 135,
+   "com_documento": 28,
+   "promovidas": 0,
+   "recusa_documento_inacessivel": 75,
+   "recusa_texto_nao_extraivel": 23,
+   "recusa_citacao_incompleta": 11,
+   "recusa_noticia_institucional_nao_e_o_plano": 10,
+   "recusa_ente_nao_confirmado": 3,
+   "recusa_sem_documento_primario": 9,
+   "recusa_autoridade_nao_confirmada": 2,
+   "recusa_natureza_duvidosa": 2
+  },
+  "descobrir_planos": {
+   "alvos_consultados": 40,
+   "alvos_verificados": 8,
+   "achados_novos": 6,
+   "fila_acumulada": 84
+  }
+ },
+ "verificador_imprensa": {
+  "na_fila": 1161,
+  "lidas": 1,
+  "exibiveis": 0,
+  "inacessiveis": 0,
+  "nao_lidas_por_orcamento": 0,
+  "resolucoes": 20,
+  "nao_resolvidas_por_orcamento": 36,
+  "por_motivo": {
+   "sem_marcador_do_ciclo": 1,
+   "veiculo_nao_listado": 1037,
+   "sem_https": 67,
+   "redirecionamento_nao_resolvido": 20
+  },
+  "crescimento_da_lista": {
+   "candidatos": 16,
+   "avaliados_por_noite": 15,
+   "entraram": [],
+   "recusas": {
+    "sem_pagina_de_expediente": 10,
+    "sem_https": 3,
+    "expediente_sem_nome_nem_cnpj": 1,
+    "expediente_sem_identidade_jornalistica": 1
+   },
+   "institucionais": []
+  },
+  "orcamento": {
+   "paginas_lidas": 1,
+   "por_host": {
+    "rbtv.com.br": 1
+   },
+   "recusas_por_host": {},
+   "hosts_desligados": [],
+   "teto_por_host": 40,
+   "teto_global": 600
+  },
+  "versao": "1.0 (29/09/2026)",
+  "gravado_em": "2026-12-02T08:31:13"
+ },
+ "atualizado_em": "2026-12-02T08:21:14"
+}
