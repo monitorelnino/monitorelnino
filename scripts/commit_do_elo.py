@@ -39,7 +39,7 @@ USO
 """
 import json
 import pathlib
-import subprocess
+from _versionados import git as _git
 import sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -101,10 +101,6 @@ def separar(mudados: list, elo: str, tabela: dict) -> tuple:
         else:
             de_outro.append(f"{caminho} (de `{dono}`)")
     return entram, de_outro, sem_regra
-
-
-def _git(*args, **kw):
-    return subprocess.run(["git", *args], cwd=str(RAIZ), capture_output=True, text=True, **kw)
 
 
 def mudados_na_arvore() -> list:

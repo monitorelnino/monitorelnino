@@ -14,6 +14,11 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 FORA = ("arquivo", "node_modules", "evidencias")
 
 
+def git(*args, timeout=None, **kw):
+    """`git` na raiz do repositório, com a saída capturada. A única cópia (02/12/2026: eram três `_git`)."""
+    return subprocess.run(["git", *args], cwd=RAIZ, capture_output=True, text=True, timeout=timeout, **kw)
+
+
 def versionados(*padroes: str, fora=FORA, raiz=RAIZ) -> list:
     """Caminhos relativos (POSIX) rastreados pelo Git que casam com `padroes` e existem no disco,
     sem os que caem sob uma pasta de `fora` em qualquer nível. Sem padrão, todos."""
