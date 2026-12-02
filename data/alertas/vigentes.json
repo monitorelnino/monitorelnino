@@ -7,15 +7,15 @@
   "validade_horas": 36,
   "escrito_por": "coletar_sinais_risco.py"
  },
- "gerado_em": "02/12/2026 02:19",
+ "gerado_em": "02/12/2026 05:52",
  "resumo": {
   "municipios": 2844,
   "municipios_inmet": 2844,
-  "municipios_cemaden": 15,
+  "municipios_cemaden": 16,
   "avisos_inmet": 4,
-  "alertas_cemaden_em_vigor": 15,
+  "alertas_cemaden_em_vigor": 16,
   "alertas_cemaden_cessados": 2,
-  "alertas_cemaden_devolvidos": 17,
+  "alertas_cemaden_devolvidos": 18,
   "alertas_cemaden_sem_codigo_ibge": 0,
   "campos_devolvidos_pelo_cemaden": [
    "cidade",
@@ -32936,7 +32936,15 @@
      "fim": "2026-12-02 23:59"
     }
    ],
-   "cemaden": []
+   "cemaden": [
+    {
+     "nivel": "Moderado",
+     "tipo": "Movimentos de Massa",
+     "evento": "Movimentos de Massa - Moderado",
+     "inicio": "2026-12-02T08:05:52.534Z",
+     "fim": null
+    }
+   ]
   },
   "4202438": {
    "nome": "Bocaina do Sul",
