@@ -2,10 +2,10 @@
   "_governanca": "Canal 2 desta unidade. Rota de edição não achada é `rota_nao_descoberta` (palpite de endereço errado, a descobrir); só recusa real da fonte (401, 403, 429, 451, muro de robô) é `sem_acesso_automatico`. As duas são lacuna declarada, que não conta como consultado (A5-08, 10/10/2026; 17/10/2026).",
   "canal2": {
     "modo": "padrao_por_data",
-    "em": "29/11/2026",
+    "em": "01/12/2026",
     "conta_como_consultado": true,
     "adaptador": "edicao_rj",
-    "ultima_edicao_lida": "2026-11-27"
+    "ultima_edicao_lida": "2026-12-01"
   },
   "edicoes": {
     "2026-10-19": {
@@ -1650,7 +1650,7 @@
     },
     "2026-11-20": {
       "decisao": "sem_edicao_na_data",
-      "em": "29/11/2026"
+      "em": "01/12/2026"
     },
     "2026-11-27": {
       "decisao": "lida",
@@ -1721,8 +1721,39 @@
       "legal_versao": "2026-10-30",
       "emergencia_versao": "2026-11-15",
       "termos_achados": []
+    },
+    "2026-12-01": {
+      "decisao": "lida",
+      "em": "01/12/2026",
+      "bytes": 7135511,
+      "paginas": 102,
+      "paginas_com_texto": 102,
+      "url": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?k=3A8B6571-C2CPB-45A1-8E6B-6EF80DEC88DA",
+      "impressao": "c28624376ae7ff3b8ed6e2dac522b0e2f905e8abb499110b0819121a899472c5",
+      "termos_versao": "2026-10-17",
+      "leitor": "2026-10-20",
+      "legal_versao": "2026-10-30",
+      "hash_evidencia": "c28624376ae7ff3b8ed6e2dac522b0e2f905e8abb499110b0819121a899472c5",
+      "emergencia_versao": "2026-11-15",
+      "termos_achados": [
+        "sala de situação"
+      ]
+    },
+    "2026-11-30": {
+      "decisao": "lida",
+      "em": "01/12/2026",
+      "bytes": 5822238,
+      "paginas": 54,
+      "paginas_com_texto": 54,
+      "url": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?k=2BC34690-4D1PF-4833-8F15-AF8C85D15257",
+      "impressao": "93487c4d80bba25b0cde2f1ea92f70ccaa20df0d39b91148b1344d63ccd8660a",
+      "termos_versao": "2026-10-17",
+      "leitor": "2026-10-20",
+      "legal_versao": "2026-10-30",
+      "emergencia_versao": "2026-11-15",
+      "termos_achados": []
     }
   },
-  "atualizado_em": "29/11/2026",
+  "atualizado_em": "01/12/2026",
   "declaracoes_estaduais": {}
 }
