@@ -229,7 +229,7 @@ def restantes(fila: dict, hoje: str, refazer_dias: int = 7) -> int:
 
 def seguir(fila, hoje, abrir=None, abrir_final=None, consultar_qd_=None, buscar_web_=None,
            cobertura_qd=frozenset(), limite=60, refazer_dias=7, reprocessar=False, parar=None,
-           titulos_arquivados=None, contador_buscas=None):
+           titulos_arquivados=None, contador_buscas=None, ja_tentadas=frozenset()):
     """Segue as pistas na ordem do B6, com até `limite` URLs abertas na rede (fechar o que está fora da
     entrada não abre nada e não conta). Planeja só em memória e devolve a estatística:
     `novas_lista` vai à porta, `fechadas_lista` vai às rejeitadas, e o estado das existentes
@@ -244,7 +244,7 @@ def seguir(fila, hoje, abrir=None, abrir_final=None, consultar_qd_=None, buscar_
            "rotas_falharam": 0, "por_via": collections.Counter(), "motivos": collections.Counter(),
            "novas_lista": [], "fechadas_lista": [], "buscas_veiculo": 0,
            "veiculo_brutos": 0, "veiculo_vazias": 0, "veiculo_erros": 0, "motor_sem_resposta": 0,
-           "veiculo_hosts": collections.Counter()}
+           "veiculo_hosts": collections.Counter(), "tentadas_ids": []}
     # o contador é da RODADA, não da chamada: a rodada segue a fila em blocos de BLOCO URLs (cada um uma
     # chamada de seguir()). Com o contador zerado por bloco, o teto de 300 valia por bloco: 1.500 buscas
     # no lote de 24/11 (run 45305563320).
@@ -314,11 +314,15 @@ def seguir(fila, hoje, abrir=None, abrir_final=None, consultar_qd_=None, buscar_
         if parar and parar[0]:
             break   # o prazo do elo chegou (SIGINT do invólucro): grava o que já se fez
         url = _url(p)
+        chave = p.get("id") or url
+        if chave in ja_tentadas:
+            continue   # tentada nesta rodada: a queda de rede volta à fila, mas não se repete no mesmo run (B2, 01/12)
         if precisa_de_rede(p, url):
             if rede[0] >= limite:
                 continue
             rede[0] += 1
         est["seguidas"] += 1
+        est["tentadas_ids"].append(chave)
         p["buscador2_em"] = hoje_iso
         if p.get("veiculo_dominio") and titulo_de(p, titulos_arquivados) and b2.eh_redirecionador(url):
             p["busca_veiculo_em"] = hoje_iso   # tentada agora: a fila não a reabre a cada rodada (B2, 27/11: antes só fechadas)
@@ -777,12 +781,28 @@ def autoteste():
                 and f["pistas"][0]["seguimento"]["falhas"] == ["pagina: URLError"]
                 and a_seguir(f["pistas"][0], d, reprocessar=True))                    # e a próxima rodada a pega
 
+    def t_rodada_nao_repete_pista_que_caiu_na_rede():
+        import urllib.error
+        d = datetime.date(2026, 11, 25)
+        def cai(u): raise urllib.error.URLError("rede")
+        q = lambda i: {"id": f"q{i}", "municipio": "Taió", "uf": "SC", "ibge": "4217808", "alvo": "4217808",
+            "registrado_em": "2026-10-01", "url": f"https://taio.sc.gov.br/noticia{i}",
+            "status": "pista — recusada pelo juiz: citacao_incompleta", "buscador2_em": "2026-11-24",
+            "seguimento": {"data": "24/11/2026", "via": "", "falhas": ["pagina: URLError"], "tentativas": 1}}
+        f = {"pistas": [q(1), q(2), q(3)]}
+        e1 = seguir(f, "25/11/2026", abrir=cai, reprocessar=True, limite=10)
+        ids = set(e1["tentadas_ids"])
+        e2 = seguir(f, "25/11/2026", abrir=cai, reprocessar=True, limite=10, ja_tentadas=frozenset(ids))
+        return (ids == {"q1", "q2", "q3"} and e2["seguidas"] == 0 and e2["tentadas_ids"] == []
+                and a_seguir(q(1), d, reprocessar=True))  # a queda segue elegível na rodada seguinte
+
     try:
         return rodar_autoteste({
             "página que falhou volta fora da janela, até três vezes; recusa da fonte não volta; a falha diz o código":
                 t_pagina_que_falhou_volta_e_recusa_nao,
             "reprocessamento: queda de rede não conta como vista (recusa e busca que terminou contam)":
                 t_falha_de_rede_volta_ao_reprocesso_e_recusa_nao,
+            "queda de rede não se repete no mesmo run (laço de 01/12)": t_rodada_nao_repete_pista_que_caiu_na_rede,
             "sem via, o resumo separa recusa da fonte, queda de rede e página sem candidato":
                 t_classe_sem_via_separa_recusa_de_rede,
             "arquivo: só link de agregador ainda não tentado, sem repetição": t_arquivo_so_agregador_ainda_nao_tentado,
@@ -888,11 +908,13 @@ if __name__ == "__main__":
         print(f"Buscador 2: {reabrir_buscas_cegas(fila, hoje_editorial().isoformat(), titulos)} pista(s) reaberta(s) "
               f"(busca de até {BUSCA_CEGA_ATE} feita sem resultado)", flush=True)
     contador_buscas = [0]   # teto de buscas no veículo por rodada, somado entre os blocos
+    tentadas_rodada = set()  # pistas que a rodada já tentou: a fila de rede não as devolve no mesmo run
     while True:
         e = seguir(fila, hoje, abrir=_abrir, abrir_final=None, consultar_qd_=qd, buscar_web_=web,
                    cobertura_qd=cob, limite=min(BLOCO, orcamento), refazer_dias=a.refazer_dias,
                    reprocessar=a.reprocessar, parar=parar, titulos_arquivados=titulos,
-                   contador_buscas=contador_buscas)
+                   contador_buscas=contador_buscas, ja_tentadas=frozenset(tentadas_rodada))
+        tentadas_rodada |= set(e["tentadas_ids"])
         balanco = gravar_rodada(fila, e)
         orcamento -= e["rede"]
         print(f"Buscador 2: {e['seguidas']} seguida(s) · {len(e['fechadas_lista'])} fechada(s) {dict(e['motivos'])} · "
@@ -901,7 +923,7 @@ if __name__ == "__main__":
           f"{e['retentadas']} documento(s) de volta à fila · {e['lacunas']} lacuna(s) · {e['buscas_veiculo']} busca(s) no veículo "
           f"(resultados {e['veiculo_brutos']}, vazias {e['veiculo_vazias']}, erros {e['veiculo_erros']}, motor sem resposta → fila {e['motor_sem_resposta']}; "
           f"hosts {dict(e['veiculo_hosts'].most_common(8))}) · vias {dict(e['por_via'])} · "
-          f"SearXNG={'sim' if web else 'não'} · QD={'sim' if qd else 'não'}", flush=True)
-        if parar[0] or orcamento <= 0 or e["rede"] == 0 or not a.reprocessar:
+          f"SearXNG={'sim' if web else 'não'} · QD={'sim' if qd else 'não'} · tentadas nesta rodada {len(tentadas_rodada)}", flush=True)
+        if parar[0] or orcamento <= 0 or e["seguidas"] == 0 or not a.reprocessar:
             break
         fila = da_tranche(ler("pistas_imprensa.json") or {"pistas": []}, a.sem_titulo, titulos)

@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-01 · #2290 · Buscador 2: queda de rede não se repete no mesmo run
+
+O reprocessamento do Buscador 2 gastou 2.000 URLs em duas pistas que caíam na rede (run 46738054408, efeito zero). Agora a rodada não repete a pista tentada e para quando nada mais é seguido. Autoteste novo; catálogo F111.
+
 ## 2026-12-01 · #2260 · Redução: história do coletar_edicoes_doe.py ao HISTORICO
 
 Comentários datados do leitor de edições dos diários estaduais (medições, runs, handovers) viram uma linha de regra cada; o relato foi para `docs/HISTORICO_DE_REGIMES.md`. Sem mudança de comportamento (AST idêntica fora uma docstring; autoteste de 80 casos verde). Código −49 líquidas; medida 108.675 linhas.
