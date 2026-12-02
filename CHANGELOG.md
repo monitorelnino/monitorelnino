@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-12-02 · #2302 · Cartão do município: chuva, drenagem e resíduos informados ao IBGE
+## 2026-12-02 · #2303 · Cartão do município: chuva, drenagem e resíduos informados ao IBGE
 
 Na consulta "seu município" de Para gestores, novo cartão com o que o prestador informou à Pesquisa Nacional de Saneamento Básico 2024: protocolo de contingência, mapeamento de risco, retenção, limpeza, coleta seletiva, lixão e aterro. Cada resposta sai como o IBGE a publica (sim, não, não soube, não respondeu, sem informação); sem serviço de drenagem, as linhas de drenagem não aparecem. Peso zero; o arquivo só carrega ao abrir um município.
 
