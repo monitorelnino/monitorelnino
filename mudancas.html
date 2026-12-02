@@ -44,6 +44,14 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>02/12/2026 · Saldo de código menor ou igual a zero em todo PR</dt>
+      <dd>Todo PR passa a terminar com saldo de linhas de código menor ou igual a zero: o que acrescenta, corta no mesmo PR. Um portão reprova o PR com saldo positivo. Este PR cumpre a regra unificando duas funções repetidas em vários scripts.</dd>
+      <dt>02/12/2026 · Redução: história do validar_workflows.py ao HISTORICO (−130)</dt>
+      <dd>Os 18 blocos de comentário de história de `scripts/validar_workflows.py` viram uma linha de regra cada; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. AST idêntica, sem mudança de comportamento. Código −130 linhas; medida 108.969 → 108.839.</dd>
+      <dt>02/12/2026 · Despachante: leitura que falhou não é fila vazia</dt>
+      <dd>O despachante dos temporizadores tratava a falha de leitura da API do GitHub como &quot;nenhuma execução&quot; e redisparava o ensaio real a cada tique (oito vezes em 23 minutos). Agora, sem leitura, nada se dispara. A checagem pré-noite deixa de ler execução cancelada como resultado do dia, e a prévia registra a causa quando o deploy falha.</dd>
+      <dt>02/12/2026 · Cartão PNSB: fonte na página do IBGE e aberturas citam o cartão</dt>
+      <dd>Em Para gestores, o link da fonte do cartão de chuva, drenagem e resíduos passa a levar à página da Pesquisa Nacional de Saneamento Básico no IBGE, no lugar da pasta de arquivos. As duas frases de abertura da página agora citam o que foi informado ao IBGE sobre drenagem, enchentes e resíduos.</dd>
       <dt>02/12/2026 · Cartão do município: chuva, drenagem e resíduos informados ao IBGE</dt>
       <dd>Na consulta &quot;seu município&quot; de Para gestores, novo cartão com o que o prestador informou à Pesquisa Nacional de Saneamento Básico 2024: protocolo de contingência, mapeamento de risco, retenção, limpeza, coleta seletiva, lixão e aterro. Cada resposta sai como o IBGE a publica (sim, não, não soube, não respondeu, sem informação); sem serviço de drenagem, as linhas de drenagem não aparecem. Peso zero; o arquivo só carrega ao abrir um município.</dd>
       <dt>02/12/2026 · PNSB 2024: drenagem e resíduos por município (dado)</dt>
@@ -156,14 +164,6 @@
       <dd>O leitor do portal da prefeitura guardava como recusa o 403 visto de fora do país e não o refazia no mesmo dia, mesmo depois de a ponte trazer a página do Brasil. Agora a recusa com 403 cujo domínio tem cópia da ponte se refaz uma vez, pela cópia; recusa confirmada do Brasil e muro de robô continuam recusa.</dd>
       <dt>27/11/2026 · Buscador 2 reabre as pistas que a busca de 24/11 fechou sem resultado</dt>
       <dd>Um bug de 24/11 fez a busca no veículo do Buscador 2 devolver zero resultado, e 1.684 links do Google News foram fechados como &quot;redirecionamento não resolvido&quot; sem terem sido lidos. Agora essas pistas voltam à fila uma vez, com o título do arquivo. A busca tentada passa a ficar marcada, para não ser reaberta a cada rodada. Nada é apagado; o dado publicado não muda.</dd>
-      <dt>27/11/2026 · História do `atualizar.py` ao HISTORICO</dt>
-      <dd>Consolidação: os comentários de história da rodada semanal (cadência, teto por etapa, ordem carimbo → derivados → portões, corte) viram uma linha de regra cada; datas e incidentes passam a `docs/HISTORICO_DE_REGIMES.md`. Sem mudança de comportamento: AST idêntica, ensaio da noite verde. Código −123 linhas líquidas.</dd>
-      <dt>27/11/2026 · Válvula recusa ramo que parte de main velha</dt>
-      <dd>Dois lotes do Buscador 2 (26 e 27/11) nasceram de um `origin/main` local parado em 24/11 e rodaram código antigo, sem SearXNG: 2.711 pistas fechadas, nenhuma resolvida. A válvula agora recusa o ramo quando a `main` tem commit que ele não tem há mais de 6 h.</dd>
-      <dt>27/11/2026 · Reconhecimentos federais lidos pela edição do DOU quando a consulta cai</dt>
-      <dd>A consulta do Diário Oficial da União respondeu 502 ao coletor por dias, e reconhecimentos de 20 a 26/11 (entre eles a calamidade de Tupanciretã) ficaram fora. Agora, quando a consulta cai, o coletor lê a edição de cada dia dos últimos 14, que tem endereço fixo; 502 e 504 passam a acionar a ponte no Brasil, como o 403.</dd>
-      <dt>27/11/2026 · Publicador: sela de novo depois de rebase limpo</dt>
-      <dd>O laço de push da publicação só regenerava os derivados quando o rebase conflitava; com um merge entre a regeneração e o push, a `main` recebia o próprio selo já velho e os Portões reprovavam a publicação (três vezes em 26–27/11). Agora regenera sempre que a base mudou. Ensaio 31 cobre os dois caminhos; falha F104.</dd>
     </dl>
   </section>
 </main>
