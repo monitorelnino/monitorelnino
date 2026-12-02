@@ -4,21 +4,315 @@
   "efeito_no_indice": "NENHUM — peso zero, como todo sinal de risco.",
   "escrito_por": "coletar_sinais_risco.py"
  },
- "gerado_em": "01/12/2026 00:08",
+ "gerado_em": "01/12/2026 22:15",
  "consultas": [
+  {
+   "fonte": "painel_el_nino",
+   "url": "https://www.gov.br/ana/pt-br/sala-de-situacao/painel-el-nino/boletins/mensal-2026",
+   "consultado_em": "01/12/2026 22:14",
+   "bytes": 204267,
+   "sha256": "450705cdd920fe54f6d78a2e9a4c3684cdd80e7d8c43d70d22311dd7654b387c"
+  },
   {
    "fonte": "inmet_avisos",
    "url": "https://apiprevmet3.inmet.gov.br/avisos/ativos",
-   "consultado_em": "01/12/2026 00:08",
-   "bytes": 265528,
-   "sha256": "26e1344bc0818ce5b535fac5c9169271e8dcb6d270b16829eb315ecae417d868"
+   "consultado_em": "01/12/2026 22:14",
+   "bytes": 397660,
+   "sha256": "353d735b474dc3aa71d5b6295d97f1c636af4d5c3771c4fb6c6eaa98bc26758b"
   },
   {
    "fonte": "cemaden_alertas",
    "url": "https://gsc.cemaden.gov.br/geoserver/cemaden_dev/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=cemaden_dev:alertas_vigentes_siaden&outputFormat=application/json&count=3000",
-   "consultado_em": "01/12/2026 00:08",
-   "bytes": 1639998,
-   "sha256": "2747230d58b2c803646274c2c76fcdda0cfac65c864c71690cb3f7277429c83e"
+   "consultado_em": "01/12/2026 22:14",
+   "bytes": 1768567,
+   "sha256": "2301388e0b50b9c6de63e11e5db694712c75c6bbf1aa571e2af6edfe92c32a22"
+  },
+  {
+   "fonte": "inmet_previsao_capitais",
+   "url": "https://apiprevmet3.inmet.gov.br/previsao/capitais",
+   "consultado_em": "01/12/2026 22:14",
+   "bytes": 6888018,
+   "sha256": "3529fb7aa10dfe8611c2a2c2378e79efde58d9d4dbb67d53bbd5611a3bf68de6"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations?iso=BR&limit=1000",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 118585,
+   "sha256": "fb50dd1e53e7963231c0c2f7138b083239a2cc06f1f9ee2980659947ffdf86a8"
+  },
+  {
+   "fonte": "inmet_estacoes",
+   "url": "https://apitempo.inmet.gov.br/estacoes/T",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 259888,
+   "sha256": "0553431c6b1fa84694b9ad6e3011f949b02c5b0693cdd282b7c375421b4aab46"
+  },
+  {
+   "fonte": "inmet_estacoes",
+   "url": "https://apitempo.inmet.gov.br/condicao/capitais/2026-12-01",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 2274,
+   "sha256": "d735affa09f54b7c28fce1e300b3375b8aeff186d90e8236e2562ec729cad996"
+  },
+  {
+   "fonte": "monitorar",
+   "url": "https://monitorar-backend.mma.gov.br/v1/estacao/todas",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 453619,
+   "sha256": "da388c697c9ac26bee0adcebd856cb7a089a8797122601bc7fb4108279913442"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/5110473/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 471,
+   "sha256": "3916c62346bc027cb2ad9dd5394355e6c36c9339a3e7d040c566297480da3105"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/5110474/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 472,
+   "sha256": "0ffca0ac55b637ad43b561b3442d8277c20384d9dd426f322173883ad692ab40"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/5110511/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 474,
+   "sha256": "3f10a9a671ea72317fa60e1a279f0ae6f9438d20300b6f1ceb31ec88a30e8aa7"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/5110512/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 472,
+   "sha256": "eb3067a445bd41d3d89cd8a8c93274bd4ff21f3efa9d72559149cd5dc603b9e2"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/5110513/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 473,
+   "sha256": "c79cbb2605ea7b674b6d3cabcbbe53267a9c036e85cbff7ea72d1321399203b6"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/5110514/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 473,
+   "sha256": "b1951bee47ae1d785a32208d1d9550b500977a94c8b86651ba06ce328bac03da"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/5636852/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 471,
+   "sha256": "0598fcdaa403e8782a00c16390dd5442a56d0db4adc44384751ec881c23dccd0"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/5636888/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 472,
+   "sha256": "85f2371e500ff6ce53d9b9b196074c4168addb2e3c99eb8945cf8874ff9c30c8"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/5648811/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 472,
+   "sha256": "248b291dfe9457468f172e09a653a07363829fa65de4aa75f1651bcaa7a7fa83"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6152581/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 474,
+   "sha256": "a566c45b6fb7b1879dcb8e019a3d17996928542e3b807ebe7eb36069b53b2809"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6152584/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 475,
+   "sha256": "eafa16948f27451804f2439e359b93869b3db51ee0158719601f8ac745f8a264"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6152586/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 862,
+   "sha256": "b2a639385d96146c67e3578f872e0b81324c8f136a53943fa9476f672d8b6ecd"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6152588/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 473,
+   "sha256": "470c8635ea85f5e861dd91357cb6039341776567d5414781d36d0dc760a7d8c9"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6152592/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 475,
+   "sha256": "e14cf274f14600893b0d2b3a6c34f8515394abac716460f72571acf1634cb3d3"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6152595/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 475,
+   "sha256": "d53b7f39580bc142b64ef1c49c8086b7969d4ad4eafd84f23c33dea7657c962c"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6152598/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 474,
+   "sha256": "a3261e9f748a2332fbb542f8f1f5bc98c46652735b98f5a80c434ef908d1bca4"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6178275/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 474,
+   "sha256": "9980fdaf5436857460c6b202f21a4c8f309e928b6f2a6bb0bb6cb25d1bdc85c5"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6199572/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 473,
+   "sha256": "fbafdd4ea978f8ab3a09f0e1c453da85ad2e1be3d56317018cb81e166ec3b617"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6285443/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 474,
+   "sha256": "61fab8ec4264f10c4f127ba8699cbcb4b67fbf284fc859549b9356187b90acce"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6285444/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 474,
+   "sha256": "550c8d2ce4df37dbc2841a17a8df233e433f3b63cfc387d2b751407ba987f355"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/6418495/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 860,
+   "sha256": "2831a98daf66188c7a1cce402caa8449dfaf2630aeef12c0bf2f40bb1bfb800f"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/820323/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 851,
+   "sha256": "0105f896c2c02084964e229c43cddc91354c24a9029e6db6a26e27fb84e4324b"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/locations/820326/latest",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 1618,
+   "sha256": "3a193c754a54094d87958172cf068e3671d01b3f04978b401a82e3a09c3f3c8c"
+  },
+  {
+   "fonte": "redear",
+   "url": "https://hmg.api.redear.org.br/v1/sensors",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 754143,
+   "sha256": "9233d7a0a0511dbbf97a401f780efe8f5f0755f2b1663061779bec7e83cbf543"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/sensors/13626932/days?date_from=2026-10-31&date_to=2026-12-01&limit=100",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 26504,
+   "sha256": "59b062a6b1261645737bcd56fcf8c34c21bd7bf92e03687c9d22d6f3228fa6bc"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/sensors/13626934/days?date_from=2026-10-31&date_to=2026-12-01&limit=100",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 26658,
+   "sha256": "0df96c732c01a9d19958b9931f3f4e995ad0b1eca44205899bf864b5afbb71bd"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/sensors/13701/days?date_from=2026-10-31&date_to=2026-12-01&limit=100",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 88,
+   "sha256": "16e19fd68a809e19858e829939b21b8ac92af736ffc5963cd91c0c8d9849ee2d"
+  },
+  {
+   "fonte": "openaq",
+   "url": "https://api.openaq.org/v3/sensors/13729/days?date_from=2026-10-31&date_to=2026-12-01&limit=100",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 88,
+   "sha256": "16e19fd68a809e19858e829939b21b8ac92af736ffc5963cd91c0c8d9849ee2d"
+  },
+  {
+   "fonte": "inpe_fogo",
+   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 11646,
+   "sha256": "82644e2fea68a2292d4930e6b5b3f9b4caee9be547e25041ea7b96d487fbb258"
+  },
+  {
+   "fonte": "inpe_fogo",
+   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261130.csv",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 3009332,
+   "sha256": "6b05fe2169bc2b61b55225eb091aafea79f7c2042e73b57600e1f9acd07bfbe1"
+  },
+  {
+   "fonte": "inpe_fogo",
+   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_20261201.csv",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 2823620,
+   "sha256": "679e27389b10cf3477994628efd6b4f3853ac95ab8755458e26b60192116a179"
+  },
+  {
+   "fonte": "inpe_fogo",
+   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202512.csv",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 23626789,
+   "sha256": "b6f9b421725faa47c8008c21f765bc600919a632351108751fde586a6d84802c"
+  },
+  {
+   "fonte": "inpe_fogo",
+   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202605.csv",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 12994618,
+   "sha256": "352d625a68a75c2857e48ddc279a19f5ee29668ecfe874e52d32ceb7e8993754"
+  },
+  {
+   "fonte": "inpe_fogo",
+   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202607.csv",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 25168071,
+   "sha256": "8ef86ddfe417b9fb719f34a0ddb7efdca10425dddffdc9aa84c337b9cfe784d9"
+  },
+  {
+   "fonte": "cemaden_rede",
+   "url": "https://www.gov.br/cemaden/pt-br/cemaden-amplia-a-lista-de-municipios-monitorados-de-1038-para-1133/MunicipiosMonitorados2021.pdf",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 640794,
+   "sha256": "f61836d9eeb21fe6bfbc80ccc7a3d79c7d6ec065c81425dfec9d08828be4028c"
+  },
+  {
+   "fonte": "cemaden_rede",
+   "url": "https://www.gov.br/cemaden/pt-br/cemaden-amplia-a-lista-de-municipios-monitorados-de-1038-para-1133/95_munic_Lista_.pdf",
+   "consultado_em": "01/12/2026 22:15",
+   "bytes": 440583,
+   "sha256": "fc4516fb28ddc379831d9f447a38e50ec7dce73b530744e8933d7a9c8cb32413"
   }
  ]
 }
