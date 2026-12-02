@@ -2,7 +2,7 @@
 
 Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolidação (meta: ≤ 50 mil linhas de .py/.js, mesma proteção).
 
-- **108.839 linhas** em **310 arquivos** .py/.js; **42 workflows**.
+- **108.852 linhas** em **310 arquivos** .py/.js; **42 workflows**.
 - **65 comandos de portão**: dados/portão 19, paginas/autoteste 2, paginas/portão 44.
 - **171 nomes de função** definidos em mais de um arquivo.
 
@@ -11,7 +11,7 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | pasta | linhas |
 |---|---:|
 | `(raiz)` | 63576 |
-| `scripts` | 38222 |
+| `scripts` | 38235 |
 | `assets` | 6773 |
 | `.claude` | 268 |
 
