@@ -9,7 +9,7 @@ erra, o site publica um estado que não corresponde ao dado — reprova o portã
 fonte fora do ar é rotina, e uma falha isolada não é defeito do pipeline; erro em duas
 rodadas seguidas vira alerta, porque aí não é a fonte, é o coletor.
 
-Janela: 2026-11-25 a 2026-12-02 (1436 execução(ões) registrada(s), 7 dias de histórico).
+Janela: 2026-11-25 a 2026-12-02 (1440 execução(ões) registrada(s), 7 dias de histórico).
 
 ## Alertas
 
@@ -36,7 +36,7 @@ cobertura 15d: 4847/5571 com verificação real até 2026-12-02 · por canal: we
 | `gerar_resposta.py` | essencial | 2026-11-29 07:19 | 1 s | — | ok | — |
 | `gerar_saude_municipio.py` | essencial | 2026-12-01 01:29 | 1 s | — | ok | — |
 | `gerar_selos.py` | essencial | 2026-11-29 07:17 | 1 s | — | ok | — |
-| `recalcular_mare.py` | essencial | 2026-12-02 10:52 | 4 s | — | ok | — |
+| `recalcular_mare.py` | essencial | 2026-12-02 12:19 | 5 s | — | ok | — |
 | `analisar_decretos.py` | coletor | 2026-11-29 06:39 | 723 s | — | ok | — |
 | `aplicar_promocoes_do_juiz.py` | coletor | 2026-12-02 08:55 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `atualizar.py` | coletor | 2026-11-29 04:42 | 9450 s | 150 | ok | — |
@@ -93,7 +93,7 @@ cobertura 15d: 4847/5571 com verificação real até 2026-12-02 · por canal: we
 | `coletar_siconfi_182.py` | coletor | 2026-11-29 06:28 | 1 s | — | ok | — |
 | `coletar_sih.py` | coletor | 2026-12-02 04:24 | 2321 s | — | ok | — |
 | `coletar_sim.py` | coletor | 2026-12-02 04:24 | 9 s | — | sem novidade | — |
-| `coletar_sinais_risco.py` | coletor | 2026-12-02 10:47 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
+| `coletar_sinais_risco.py` | coletor | 2026-12-02 12:13 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `coletar_sisab.py` | coletor | 2026-12-02 04:21 | 175 s | — | ok | — |
 | `coletar_srag_gripe.py` | coletor | 2026-11-29 06:26 | 144 s | — | ok | — |
 | `coletar_srag_sivep.py` | coletor | 2026-12-02 06:19 | 30 s | — | ok | — |
