@@ -691,6 +691,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "2600302": {
+   "ibge": "2600302",
+   "nome": "Agrestina",
+   "uf": "PE",
+   "decreto": true,
+   "primeiro_decreto": "01/12/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios de Pernambuco (AMUPE))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115950_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 2.333",
+     "hash": "c90463f3e920efc33090801ceee971b9ce942a61f4e32f02e83164361c815d3e"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 1
+  },
   "4200200": {
    "ibge": "4200200",
    "nome": "Agrolândia",
@@ -828,7 +861,7 @@
    "nome": "Água Branca",
    "uf": "AL",
    "decreto": true,
-   "primeiro_decreto": "16/09/2026",
+   "primeiro_decreto": "10/09/2026",
    "primeiro_reconhecimento": "01/10/2026",
    "tipos": [
     "SE",
@@ -841,7 +874,7 @@
    "evento_declarado": [
     "sem_tipo_informado"
    ],
-   "dias_ate_reconhecimento": 15,
+   "dias_ate_reconhecimento": 21,
    "fontes": [
     {
      "canal": "DOM",
@@ -858,9 +891,17 @@
      "data": "01/10/2026",
      "decreto": "Portaria SEDEC/MIDR nº 3.350",
      "hash": "f2d33fdc67f2a72edaaa4aea3e3b46c925f256ff34e34ee093d402b85d2a44d5"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-09-16/704d1ecbde13f5e181386a79e88c3bf1b134bbb5.pdf",
+     "data": "10/09/2026",
+     "decreto": "Decreto municipal nº 705",
+     "hash": "2b077372fc1f062a9f72e60a36b8190c600bf12fbb08df404219fd21e34d1184"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -1106,9 +1147,17 @@
      "data": "25/11/2026",
      "decreto": "Decreto municipal nº 167",
      "hash": "492ca1f64bd2c6f70a0caeb2f768421ef3fe55dca85ee44dc0a231cae1ca9964"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118233_2026-11-25_d9321038d0cfa30995eeb0e41ff4c68b.pdf",
+     "data": "26/11/2026",
+     "decreto": "Decreto nº 167",
+     "hash": "f5093a9c6feb85895330facc0673ee0072d56cbc3682b85f24b3b465dfe93c67"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 15
@@ -2344,10 +2393,11 @@
    "primeiro_decreto": "22/10/2026",
    "primeiro_reconhecimento": "04/11/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -2370,9 +2420,17 @@
      "data": "15/11/2026",
      "decreto": "Portaria SEDEC/MIDR nº 4.005",
      "hash": "1347d20420086355be15f3c69c43c7d0e9ed32efac11f67a638e2b45ceb18eb0"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Pará (FAMEP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=329&i=publicado_117216_2026-11-24_c4d06c34184f7777204aa5f1ff2fcea5.pdf",
+     "data": "25/11/2026",
+     "decreto": "Decreto nº 1.137",
+     "hash": "1acc426523eb2aa7580f1edb2967c61f07827685e7d0b0059ff1ab81e52c2eb3"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -2478,9 +2536,17 @@
      "data": "04/11/2026",
      "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
      "hash": "ba2282c059dc8ab061d4f54381741dd661bb0277eaa647ea4bbb4c13ea9ba1ba"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118235_2026-11-27_68e6affedd8a13812657418a02147592.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto nº 11.402/2026",
+     "hash": "05c8db8f8a2fdef34d806b357cfe7f1765468a34e3e18cf43ba5fd183339a9fa"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -2652,9 +2718,17 @@
      "data": "15/10/2026",
      "decreto": "Decreto nº 056/2026",
      "hash": "1008ef3dc4ba43f73c9ecccd92118c8aeedc4bc962409379eb748acf56744b5a"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Amazonas (AAM))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=251&i=publicado_118992_2026-11-19_738b5c592441d9f75a57c236acee972d.pdf",
+     "data": "23/11/2026",
+     "decreto": "Decreto nº 065/2026",
+     "hash": "6fc0303662af0299c0d2ed018bf0cd9817a5edfc8f0a92e8f131c428dd5e3dd4"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 48
@@ -4645,6 +4719,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "1300409": {
+   "ibge": "1300409",
+   "nome": "Barcelos",
+   "uf": "AM",
+   "decreto": true,
+   "primeiro_decreto": "01/12/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Amazonas (AAM))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=251&i=publicado_118998_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 118",
+     "hash": "1b150af750bb5554a3ab290211eaa1a98ecbbd325df82d5b17f00e71aad72294"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 1
+  },
   "2201176": {
    "ibge": "2201176",
    "nome": "Barra D'Alcântara",
@@ -4977,6 +5084,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "4102604": {
+   "ibge": "4102604",
+   "nome": "Barracão",
+   "uf": "PR",
+   "decreto": true,
+   "primeiro_decreto": "30/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17517",
+     "data": "30/11/2026",
+     "decreto": "Decreto municipal nº 321",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": null,
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 2
+  },
   "1300508": {
    "ibge": "1300508",
    "nome": "Barreirinha",
@@ -5134,6 +5274,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
+  },
+  "4102752": {
+   "ibge": "4102752",
+   "nome": "Bela Vista da Caroba",
+   "uf": "PR",
+   "decreto": true,
+   "primeiro_decreto": "24/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118231_2026-11-23_6ecb140b3ca09916babc66999af1928b.pdf",
+     "data": "24/11/2026",
+     "decreto": "Decreto nº 325",
+     "hash": "0bc351d8738fadfe6c6e518761fbdded18bacf247e9060bc8ef084a43de26bb4"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 8
   },
   "2201556": {
    "ibge": "2201556",
@@ -7300,6 +7473,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "2800670": {
+   "ibge": "2800670",
+   "nome": "Boquim",
+   "uf": "SE",
+   "decreto": true,
+   "primeiro_decreto": "01/12/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (AgDiario / Ágape Sistemas)",
+     "url": "https://agdiarioapiprd.agapesistemas.com.br/378/agdiario/publico/diarios/2026-12-01/pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto municipal nº 243/2026",
+     "hash": "5a170efa09699940fbea7caa7a21516a7095eb1f8592318eae45e16c57773b0c"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 1
+  },
   "1300805": {
    "ibge": "1300805",
    "nome": "Borba",
@@ -7513,7 +7719,7 @@
    "nome": "Branquinha",
    "uf": "AL",
    "decreto": true,
-   "primeiro_decreto": "30/07/2026",
+   "primeiro_decreto": "29/07/2026",
    "primeiro_reconhecimento": null,
    "tipos": [
     "SE"
@@ -7534,12 +7740,20 @@
      "data": "30/07/2026",
      "decreto": "Decreto municipal nº 124-2026",
      "hash": "c80c15bcab2495743062e78e18442ae418822b6679080923fae0892017ec90b5"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-07-30/fae3ad7b73ba92c7ec55be3ad6e22b16add9f5ba.pdf",
+     "data": "29/07/2026",
+     "decreto": "Decreto municipal nº 124-2026",
+     "hash": "3796c5e25a52124cb932162bad8724f07cd4a18ba9b8bbdb02cdfd8e8af788d4"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 125
+   "dias_sem_reconhecimento": 126
   },
   "1501725": {
    "ibge": "1501725",
@@ -8324,10 +8538,11 @@
    "primeiro_decreto": "20/07/2026",
    "primeiro_reconhecimento": "14/08/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -8351,9 +8566,17 @@
      "data": "07/10/2026",
      "decreto": "Portaria SEDEC/MIDR nº 3.438",
      "hash": "e21dde25edef5e391c807f2cde596da71b6e068088e6df5bba6145f59e3d2764"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Amazonas (AAM))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=251&i=publicado_118998_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 064/2026",
+     "hash": "1b150af750bb5554a3ab290211eaa1a98ecbbd325df82d5b17f00e71aad72294"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -9981,9 +10204,17 @@
      "data": "03/11/2026",
      "decreto": "situação de emergência (número não localizado no texto)",
      "hash": null
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/5002704/2026-09-12/fa85446a0fb710017838201d90f90971ac9b2506.pdf",
+     "data": "11/09/2026",
+     "decreto": "Decreto municipal nº 16.735",
+     "hash": "6e0161ee1dd0181738e210e9f8b01d915fff289cb594dca08f88aa736599d537"
     }
    ],
-   "n_eventos": 3,
+   "n_eventos": 4,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -10874,6 +11105,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
+  },
+  "1502202": {
+   "ibge": "1502202",
+   "nome": "Capanema",
+   "uf": "PA",
+   "decreto": true,
+   "primeiro_decreto": "30/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Pará (FAMEP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=329&i=publicado_117219_2026-11-27_v1p1.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto nº 369",
+     "hash": "9661afcc827e6e48af8ccb2468f6ce641f901d26fc8b5fd31ca714a2e3480f80"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 2
   },
   "4104501": {
    "ibge": "4104501",
@@ -12327,9 +12591,17 @@
      "data": "18/09/2026",
      "decreto": "Decreto municipal nº 688",
      "hash": "47bf32f8493ed2e74a99a73224dcc07400fa57cee8debbde775f78da768bbae4"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/4104907/2026-09-18/a4f900944d3c02c5490adb0c5d41d2d7ab919ccb.pdf",
+     "data": "18/09/2026",
+     "decreto": "Decreto municipal nº 688",
+     "hash": "c03c3e5cb0a172ae870f39ac447054ea8c155bc3d17d23757ababdad2c2e66ee"
     }
    ],
-   "n_eventos": 3,
+   "n_eventos": 4,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -13179,9 +13451,25 @@
      "data": "03/11/2026",
      "decreto": "Decreto municipal nº 345",
      "hash": "12862800aa4852bc5c3899bfb82d641cd574838f92e3ee1b86eb918f4f8b5749"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_121718_2026-11-30_v1p1.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto nº 370",
+     "hash": "68677087fd794fdc8d1b4b25964ad53105198cfc6abf58e4c8c3f4916f79b4af"
+    },
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17517",
+     "data": "30/11/2026",
+     "decreto": "Decreto municipal nº 370",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
     }
    ],
-   "n_eventos": 4,
+   "n_eventos": 6,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -13753,6 +14041,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "3300951": {
+   "ibge": "3300951",
+   "nome": "Comendador Levy Gasparian",
+   "uf": "RJ",
+   "decreto": true,
+   "primeiro_decreto": "30/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/3300951/2026-11-30/6f0bbb532e53ca7d8b041439b382734de653805f.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto municipal nº 2.714",
+     "hash": "02cfe56fd6155658184782edcfd0c40e8ac9941815e09bcc0773d903d9775640"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 2
+  },
   "3117009": {
    "ibge": "3117009",
    "nome": "Comercinho",
@@ -13992,6 +14313,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
+  },
+  "3117900": {
+   "ibge": "3117900",
+   "nome": "Congonhal",
+   "uf": "MG",
+   "decreto": true,
+   "primeiro_decreto": "01/12/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios Mineiros (AMM-MG))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=182&i=publicado_118490_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 3643",
+     "hash": "dde7c94704cfeaabce49e9449d311c984eb964985d263716f612919620364cd5"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 1
   },
   "4305801": {
    "ibge": "4305801",
@@ -14842,6 +15196,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
+  },
+  "3120607": {
+   "ibge": "3120607",
+   "nome": "Crucilândia",
+   "uf": "MG",
+   "decreto": true,
+   "primeiro_decreto": "26/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/3120607/2026-11-26/4db601f417c7c6f361bdf569b2097c6879a04c6c.pdf",
+     "data": "26/11/2026",
+     "decreto": "Decreto municipal nº 69",
+     "hash": "276db475df5dd6f9736ba4f627c36f1d6ef8070ad4cd7be04ae383c246f97581"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 6
   },
   "4106803": {
    "ibge": "4106803",
@@ -16469,6 +16856,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "3301603": {
+   "ibge": "3301603",
+   "nome": "Duas Barras",
+   "uf": "RJ",
+   "decreto": true,
+   "primeiro_decreto": "01/12/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio de Janeiro (AEMERJ))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=265&i=publicado_117474_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 904/2026",
+     "hash": "43e18bb467767aa5ae41c44241362776ab4e01dc39e2612047ee57851f70dd83"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 1
+  },
   "3514601": {
    "ibge": "3514601",
    "nome": "Dumont",
@@ -16832,6 +17252,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
+  },
+  "4107405": {
+   "ibge": "4107405",
+   "nome": "Enéas Marques",
+   "uf": "PR",
+   "decreto": true,
+   "primeiro_decreto": "01/12/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118236_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 2350",
+     "hash": "e7dd8cab2879d67c78a8ae4a05076637354a3ea2347e7b1c6fcc3282d68b4395"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 1
   },
   "3123809": {
    "ibge": "3123809",
@@ -18116,6 +18569,47 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "4107850": {
+   "ibge": "4107850",
+   "nome": "Flor da Serra do Sul",
+   "uf": "PR",
+   "decreto": true,
+   "primeiro_decreto": "30/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118236_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 69",
+     "hash": "e7dd8cab2879d67c78a8ae4a05076637354a3ea2347e7b1c6fcc3282d68b4395"
+    },
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17517",
+     "data": "30/11/2026",
+     "decreto": "Decreto municipal nº 69",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
+    }
+   ],
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 2
+  },
   "2403806": {
    "ibge": "2403806",
    "nome": "Florânia",
@@ -18157,10 +18651,11 @@
    "primeiro_decreto": "03/07/2026",
    "primeiro_reconhecimento": "03/07/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -18175,10 +18670,18 @@
      "data": "03/07/2026",
      "decreto": "Portaria SEDEC/MIDR nº 2203",
      "hash": null
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios de Pernambuco (AMUPE))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115947_2026-11-25_d82f289173ec62610924372887e8b877.pdf",
+     "data": "26/11/2026",
+     "decreto": "Decreto nº 022/2026",
+     "hash": "7880d92d4a7eec10d7beb8264b2f1f7c8a71215458224b74d731cd9d1c78e671"
     }
    ],
-   "n_eventos": 1,
-   "declaracao": null,
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": null
   },
@@ -20458,9 +20961,17 @@
      "data": "14/10/2026",
      "decreto": "Decreto nº 328",
      "hash": "048714d6b1ba56ba98fadc2308727f309b903151ba0cced00f0d0de2c2d4b8fe"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio Grande do Sul (FAMURS))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117981_2026-11-27_v1p1.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto nº 413",
+     "hash": "2390cd1d8069e9ffb650dffb56b1137920f233beb7113ac1a42704d0978ced0b"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 49
@@ -22095,6 +22606,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "2606804": {
+   "ibge": "2606804",
+   "nome": "Igarassu",
+   "uf": "PE",
+   "decreto": true,
+   "primeiro_decreto": "25/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios de Pernambuco (AMUPE))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115946_2026-11-24_1852fabec394dbb6391e6ba28e91cf01.pdf",
+     "data": "25/11/2026",
+     "decreto": "Decreto nº 056/2026",
+     "hash": "70cb7442eb47c5ba469a426d7ea593b90cc2af01182c26a0264a2d00be1dba44"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 7
+  },
   "4310108": {
    "ibge": "4310108",
    "nome": "Igrejinha",
@@ -23041,10 +23585,11 @@
    "primeiro_decreto": "30/07/2026",
    "primeiro_reconhecimento": "27/08/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -23059,9 +23604,17 @@
      "data": "27/08/2026",
      "decreto": "Portaria SEDEC/MIDR nº 2.795",
      "hash": "dd44a759177a8ebdc880a43cf03cca3832f7116a93429bf0d1e2dab8551fc99f"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Amazonas (AAM))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=251&i=publicado_118997_2026-11-27_v1p1.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto nº 448/2026",
+     "hash": "c03a7131606ffb2247c0a1179ad9b20e6d21c2527398dc03abe9e4725d9d0492"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -23746,9 +24299,17 @@
      "data": "05/11/2026",
      "decreto": "Decreto nº 613/2026.",
      "hash": "fffea6b5eb5ebbc9a477d5fb154562d019d2ff9557b61b06ff662fca2bc585b2"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Pará (FAMEP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=329&i=publicado_117219_2026-11-27_v1p1.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto nº 626/2026",
+     "hash": "9661afcc827e6e48af8ccb2468f6ce641f901d26fc8b5fd31ca714a2e3480f80"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 27
@@ -23851,6 +24412,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
+  },
+  "2607653": {
+   "ibge": "2607653",
+   "nome": "Itambé",
+   "uf": "PE",
+   "decreto": true,
+   "primeiro_decreto": "25/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios de Pernambuco (AMUPE))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115946_2026-11-24_1852fabec394dbb6391e6ba28e91cf01.pdf",
+     "data": "25/11/2026",
+     "decreto": "Decreto nº 048",
+     "hash": "70cb7442eb47c5ba469a426d7ea593b90cc2af01182c26a0264a2d00be1dba44"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 7
   },
   "2915809": {
    "ibge": "2915809",
@@ -24050,6 +24644,39 @@
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": null
   },
+  "3522406": {
+   "ibge": "3522406",
+   "nome": "Itapeva",
+   "uf": "SP",
+   "decreto": true,
+   "primeiro_decreto": "06/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "ECP"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/3522406/2026-11-06/ecc7203d4f84818db9cd701786ab7d8937d81feb.pdf",
+     "data": "06/11/2026",
+     "decreto": "Decreto municipal nº 15.526",
+     "hash": "40a8851987f97193de0b1b1053daa46f75e73d2ccdb6133a8d8d291ee1e83be2"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "estado_de_calamidade_publica",
+   "nivel_intensidade": "III",
+   "dias_sem_reconhecimento": 26
+  },
   "1302009": {
    "ibge": "1302009",
    "nome": "Itapiranga",
@@ -24216,10 +24843,11 @@
    "primeiro_decreto": "30/07/2026",
    "primeiro_reconhecimento": "11/08/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -24234,9 +24862,25 @@
      "data": "11/08/2026",
      "decreto": "Portaria SEDEC/MIDR nº 2.579",
      "hash": "dd44a759177a8ebdc880a43cf03cca3832f7116a93429bf0d1e2dab8551fc99f"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio Grande do Sul (FAMURS))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117981_2026-11-27_v1p1.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto nº 10.375",
+     "hash": "2390cd1d8069e9ffb650dffb56b1137920f233beb7113ac1a42704d0978ced0b"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio Grande do Sul (FAMURS))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117982_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 10.375",
+     "hash": "4550236e8354ebf569049d9c69898e6512c7f9de08d09064a08b8112b0412c92"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -25987,10 +26631,11 @@
    "primeiro_decreto": "05/08/2026",
    "primeiro_reconhecimento": "28/08/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -26005,9 +26650,17 @@
      "data": "28/08/2026",
      "decreto": "Portaria SEDEC/MIDR (lote: nº 2.808, nº 2.808, nº 2.808, nº 2.809, nº 2.810, nº 2811, nº 2811, nº 2811, nº 2.814, nº 2.814, nº 2.814)",
      "hash": "14e1433d137fd2add8ae71f79bc01035ee966daff6f97f2f2c2b63632454a1db"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio Grande do Sul (FAMURS))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117977_2026-11-23_91947e698ef0ebbe30168ba1084f8593.pdf",
+     "data": "24/11/2026",
+     "decreto": "Decreto nº 5.981",
+     "hash": "20bb2ab7fc40e7e27f298621be07ea16b9d4eb1a35bf8cff84cec2ed4443e942"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -26754,6 +27407,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 61
+  },
+  "2608305": {
+   "ibge": "2608305",
+   "nome": "Jupi",
+   "uf": "PE",
+   "decreto": true,
+   "primeiro_decreto": "24/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios de Pernambuco (AMUPE))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115945_2026-11-23_bb2b3725bd07e24eb027c713e1940ade.pdf",
+     "data": "24/11/2026",
+     "decreto": "Decreto nº 039-2026",
+     "hash": "aa048a47b44ab1b3d794362262f22fc2666b1eae0bbf2b459b6a49ae6cecd885"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 8
   },
   "3526100": {
    "ibge": "3526100",
@@ -27631,6 +28317,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
+  },
+  "2918902": {
+   "ibge": "2918902",
+   "nome": "Lajedão",
+   "uf": "BA",
+   "decreto": true,
+   "primeiro_decreto": "19/10/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/2918902/2026-10-19/f83f364aa9764ef84182689958a356323ac02d1b.pdf",
+     "data": "19/10/2026",
+     "decreto": "Decreto municipal nº 204",
+     "hash": "f80dcbe0379bc1df50d7faa8eec921901ec8bed100553a5d5a4d36c9e6384d40"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 44
   },
   "2608800": {
    "ibge": "2608800",
@@ -29520,10 +30239,26 @@
      "data": "15/10/2026",
      "decreto": "Decreto municipal nº 238",
      "hash": "c42062281cdaf8b643b9e5f4d289de54b715d53185c91e1562c557a3a40225c4"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118236_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 830",
+     "hash": "e7dd8cab2879d67c78a8ae4a05076637354a3ea2347e7b1c6fcc3282d68b4395"
+    },
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17517",
+     "data": "30/11/2026",
+     "decreto": "Decreto municipal nº 830",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
     }
    ],
-   "n_eventos": 1,
-   "declaracao": null,
+   "n_eventos": 3,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 48
   },
@@ -29891,10 +30626,11 @@
    "primeiro_decreto": "22/07/2026",
    "primeiro_reconhecimento": "19/08/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -29909,9 +30645,25 @@
      "data": "19/08/2026",
      "decreto": "Portaria SEDEC/MIDR (lote: nº 2.645, nº 2.658, nº 2.659, nº 2.659, nº 2.667)",
      "hash": "4ab7239d7c3eff966f6f998fea68047326e7c984116a505e25d8c3452c36d869"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/4311809/2026-07-22/ecb1b113d9974b47f16dddf7e98596919778f86a.pdf",
+     "data": "22/07/2026",
+     "decreto": "Decreto municipal nº 6.316",
+     "hash": "cc89727cb3e2d007464d7f0b27f26268a25ccea15ad174d6e42ce6c35576e91e"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/4311809/2026-11-05/db2609366e04bc5ed5649d9c8018879e63e8832d.pdf",
+     "data": "05/11/2026",
+     "decreto": "Decreto municipal nº 6.349",
+     "hash": "cc89727cb3e2d007464d7f0b27f26268a25ccea15ad174d6e42ce6c35576e91e"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -29921,7 +30673,7 @@
    "nome": "Maravilha",
    "uf": "AL",
    "decreto": true,
-   "primeiro_decreto": "09/11/2026",
+   "primeiro_decreto": "06/11/2026",
    "primeiro_reconhecimento": null,
    "tipos": [
     "SE"
@@ -29942,12 +30694,20 @@
      "data": "09/11/2026",
      "decreto": "Decreto nº 230",
      "hash": "44845351903f93992d6618e69e57edc5cd44ac53467a83efe931a9dbb85c9f7c"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-11-09/040458cba67a0122ad2bb916c5d58df3c403eb20.pdf",
+     "data": "06/11/2026",
+     "decreto": "Decreto municipal nº 230",
+     "hash": "d46a944f8adf9b4a5bb79a986896eb7f7a9434bbfa2f8168e701d4543ea48851"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 23
+   "dias_sem_reconhecimento": 26
   },
   "4311908": {
    "ibge": "4311908",
@@ -30540,9 +31300,17 @@
      "data": "20/08/2026",
      "decreto": "Decreto municipal nº 021/2026",
      "hash": "5f9ce43ac12f884640e4f24e9a234d30370ccbf21f27aa1ed5a3bb5cdb57d04b"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-08-20/4e102764fee889628566846f2565a2f6b5f86ecc.pdf",
+     "data": "19/08/2026",
+     "decreto": "Decreto municipal nº 021/2026",
+     "hash": "5f9ce43ac12f884640e4f24e9a234d30370ccbf21f27aa1ed5a3bb5cdb57d04b"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -31120,10 +31888,11 @@
    "primeiro_decreto": "13/10/2026",
    "primeiro_reconhecimento": "23/10/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -31138,9 +31907,17 @@
      "data": "23/10/2026",
      "decreto": "Portaria SEDEC/MIDR nº 3.700",
      "hash": "d6a0f49fbf239d8f1fd05e47b8e3d4f1764ff122ee8cc7f0280465668509bfc6"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Pará (FAMEP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=329&i=publicado_117218_2026-11-26_6fe062b6db2cd3db15b6c65fa546cd37.pdf",
+     "data": "27/11/2026",
+     "decreto": "Decreto nº 190",
+     "hash": "afb03d2cbbc8e47476ef3756b4625b497c2d6ee865bfbb126720a9c38ec590a9"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -35087,10 +35864,11 @@
    "primeiro_decreto": "16/11/2026",
    "primeiro_reconhecimento": "23/11/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -35105,9 +35883,17 @@
      "data": "23/11/2026",
      "decreto": "Portaria SEDEC/MIDR nº 4.071",
      "hash": "553ef37b1854bce972518af85f2ed24ad6953282ece4f028f2fa6405dbf0d640"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Pará (FAMEP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=329&i=publicado_117215_2026-11-23_e0fd32d3dc5d3211ad1f86b9a318e8bf.pdf",
+     "data": "24/11/2026",
+     "decreto": "Decreto nº 62",
+     "hash": "826fc2462d257cc8a265afc7d209d6df41cd243b7593e20123c8fabc41cb9d10"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -35779,7 +36565,7 @@
    "nome": "Palestina",
    "uf": "AL",
    "decreto": true,
-   "primeiro_decreto": "30/10/2026",
+   "primeiro_decreto": "29/10/2026",
    "primeiro_reconhecimento": null,
    "tipos": [
     "SE"
@@ -35800,12 +36586,53 @@
      "data": "30/10/2026",
      "decreto": "Decreto nº .",
      "hash": "0bebbc48688f739bf919e2a56bf07da23fa103e5e8e8a7711add42664206bd1e"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-10-30/f7a3bbf991c5ea838f847565d60e87251853f745.pdf",
+     "data": "29/10/2026",
+     "decreto": "Decreto municipal nº 011/2026",
+     "hash": "3bbea54363c6d0e896764a324114ae62a9a0946cdc4cd516ffe89a4b3307f55d"
+    }
+   ],
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 34
+  },
+  "4117602": {
+   "ibge": "4117602",
+   "nome": "Palmas",
+   "uf": "PR",
+   "decreto": true,
+   "primeiro_decreto": "30/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17517",
+     "data": "30/11/2026",
+     "decreto": "Decreto municipal nº 4.662",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
     }
    ],
    "n_eventos": 1,
-   "declaracao": "situacao_de_emergencia",
+   "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 33
+   "dias_sem_reconhecimento": 2
   },
   "4117701": {
    "ibge": "4117701",
@@ -38227,6 +39054,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "3537800": {
+   "ibge": "3537800",
+   "nome": "Piedade",
+   "uf": "SP",
+   "decreto": true,
+   "primeiro_decreto": "22/09/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/3537800/2026-09-22/1400e8b496205943ed855914c04c9cac808a7ed6.pdf",
+     "data": "22/09/2026",
+     "decreto": "Decreto municipal nº 10.608",
+     "hash": "307097974e88c21f1dc04be5f4d1d01c0d48d6205646aae852eb69dcff558735"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 71
+  },
   "2924405": {
    "ibge": "2924405",
    "nome": "Pilão Arcado",
@@ -39402,10 +40262,11 @@
    "primeiro_decreto": "12/08/2026",
    "primeiro_reconhecimento": "02/09/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -39420,9 +40281,17 @@
      "data": "02/09/2026",
      "decreto": "Portaria SEDEC/MIDR (lote: nº 2.853, nº 2.855, nº 2.858, nº 2.865)",
      "hash": "a93102f465844db2b59799856f7a652939bf57774feef7b7a9beb5ffbead7218"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-08-13/7625ca77fb5b4ca60c8b9a685f2cb40d1437a24d.pdf",
+     "data": "12/08/2026",
+     "decreto": "Decreto municipal nº 179/2026",
+     "hash": "a74969e03f75ab9b4831e858b0593c563d77dd9c0299874cef665bf7fb9b5a11"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -40735,9 +41604,17 @@
      "data": "09/09/2026",
      "decreto": "Decreto municipal nº 113",
      "hash": "47bf32f8493ed2e74a99a73224dcc07400fa57cee8debbde775f78da768bbae4"
+    },
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17513",
+     "data": "27/11/2026",
+     "decreto": "Decreto municipal nº 146",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -40813,7 +41690,7 @@
    "nome": "Presidente Epitácio",
    "uf": "SP",
    "decreto": true,
-   "primeiro_decreto": "06/11/2026",
+   "primeiro_decreto": "04/10/2026",
    "primeiro_reconhecimento": null,
    "tipos": [
     "SE"
@@ -40834,12 +41711,20 @@
      "data": "06/11/2026",
      "decreto": "Decreto municipal nº 4.539/2026",
      "hash": "19caf9b46273628268134f363e8f169c06f717c97c494aad081b8591cedb3888"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/3541307/2026-10-23/f83ed32db4272199375ddae25244b3020793d84d.pdf",
+     "data": "04/10/2026",
+     "decreto": "Decreto municipal nº 4.539/2026",
+     "hash": "19caf9b46273628268134f363e8f169c06f717c97c494aad081b8591cedb3888"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 26
+   "dias_sem_reconhecimento": 59
   },
   "1303536": {
    "ibge": "1303536",
@@ -42048,9 +42933,25 @@
      "data": "03/09/2026",
      "decreto": "Decreto municipal nº 2.753",
      "hash": "47bf32f8493ed2e74a99a73224dcc07400fa57cee8debbde775f78da768bbae4"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118236_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 2803",
+     "hash": "e7dd8cab2879d67c78a8ae4a05076637354a3ea2347e7b1c6fcc3282d68b4395"
+    },
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17517",
+     "data": "30/11/2026",
+     "decreto": "Decreto municipal nº 2.803",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 4,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -42156,9 +43057,17 @@
      "data": "10/09/2026",
      "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
      "hash": "ba2282c059dc8ab061d4f54381741dd661bb0277eaa647ea4bbb4c13ea9ba1ba"
+    },
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17513",
+     "data": "27/11/2026",
+     "decreto": "Decreto municipal nº 193",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
     }
    ],
-   "n_eventos": 3,
+   "n_eventos": 4,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -43426,10 +44335,18 @@
      "data": "25/11/2026",
      "decreto": "Decreto municipal nº 577",
      "hash": "492ca1f64bd2c6f70a0caeb2f768421ef3fe55dca85ee44dc0a231cae1ca9964"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118232_2026-11-24_08a73f9c13806bbe89fc290791b41e06.pdf",
+     "data": "25/11/2026",
+     "decreto": "Decreto nº 577",
+     "hash": "11dce5a38fcff8105ecf183a3498fa9473a83ff94cbd7274b6236e51dbdc0417"
     }
    ],
-   "n_eventos": 1,
-   "declaracao": null,
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 7
   },
@@ -43972,6 +44889,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "4122800": {
+   "ibge": "4122800",
+   "nome": "Salgado Filho",
+   "uf": "PR",
+   "decreto": true,
+   "primeiro_decreto": "30/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17517",
+     "data": "30/11/2026",
+     "decreto": "Decreto municipal nº 135",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": null,
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 2
+  },
   "2612208": {
    "ibge": "2612208",
    "nome": "Salgueiro",
@@ -44048,9 +44998,17 @@
      "data": "22/10/2026",
      "decreto": "Decreto municipal nº 11.780",
      "hash": "0814c29436f59c5174f069f35b150915cde44f9edef4b9926e6e6db0f0bfeee5"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/3157005/2026-10-22/3c0809f7f5f4a577d66353ec9789f203e0b69c32.pdf",
+     "data": "08/07/2026",
+     "decreto": "Decreto municipal nº 11.780",
+     "hash": "dddc8b0cd13ae5d78130d0daf5d304aebea1cdcd80157785bc83257b7dab8271"
     }
    ],
-   "n_eventos": 3,
+   "n_eventos": 4,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -44246,12 +45204,61 @@
      "data": "26/11/2026",
      "decreto": "Decreto nº 3.892",
      "hash": "7fc7dcfd1e8d7b85e75313569c7e9e3fd263bc1e724f89bc62f16746765bb76c"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio Grande do Sul (FAMURS))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117981_2026-11-27_v1p1.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto nº 3901",
+     "hash": "2390cd1d8069e9ffb650dffb56b1137920f233beb7113ac1a42704d0978ced0b"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 6
+  },
+  "4123006": {
+   "ibge": "4123006",
+   "nome": "Salto do Lontra",
+   "uf": "PR",
+   "decreto": true,
+   "primeiro_decreto": "27/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118235_2026-11-27_68e6affedd8a13812657418a02147592.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto nº 1485",
+     "hash": "05c8db8f8a2fdef34d806b357cfe7f1765468a34e3e18cf43ba5fd183339a9fa"
+    },
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17513",
+     "data": "27/11/2026",
+     "decreto": "Decreto municipal nº 1.485",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
+    }
+   ],
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 5
   },
   "4316477": {
    "ibge": "4316477",
@@ -45201,9 +46208,25 @@
      "data": "03/10/2026",
      "decreto": "Reconhecimento federal de situação de emergência (S2iD/SEDEC)",
      "hash": "ba2282c059dc8ab061d4f54381741dd661bb0277eaa647ea4bbb4c13ea9ba1ba"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118234_2026-11-26_d7fdc767f854d9e1af8d558860436317.pdf",
+     "data": "27/11/2026",
+     "decreto": "Decreto nº 3995",
+     "hash": "6c225c852443f7785541a359bc1a849258748db792612d0076c82779aecab28b"
+    },
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17513",
+     "data": "27/11/2026",
+     "decreto": "Decreto municipal nº 3.995",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
     }
    ],
-   "n_eventos": 3,
+   "n_eventos": 5,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -45758,9 +46781,17 @@
      "data": "07/08/2026",
      "decreto": "Decreto municipal nº 138",
      "hash": "0830192c09334535cd7403e89d09422b4de37e152af3249e007c574b49257a99"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/4317202/2026-11-27/f3b79f3ff8805aaa615b613e2faaef987801bae6.pdf",
+     "data": "27/11/2026",
+     "decreto": "Decreto municipal nº 209",
+     "hash": "8627d1c316244e5c85ffbcff3b0e24e7d4cee3bfda36ed1cd2dd41d0eed12b02"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 117
@@ -46145,10 +47176,11 @@
    "primeiro_decreto": "21/09/2026",
    "primeiro_reconhecimento": "07/10/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -46163,9 +47195,17 @@
      "data": "07/10/2026",
      "decreto": "Portaria SEDEC/MIDR nº 3.437",
      "hash": "dbba2988f0ef65b30af454c64b00001afd21febe94e61e67bf598ac1684be463"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-09-29/eba66af2865d380a493a4d7847c64109ee2821b4.pdf",
+     "data": "21/09/2026",
+     "decreto": "Decreto municipal nº 189",
+     "hash": "f45c4996b6ac8090bbc65ae3a5910cef4e1daa5457348ffc0150a81a018fc927"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -46355,9 +47395,17 @@
      "data": "17/11/2026",
      "decreto": "Portaria SEDEC/MIDR nº 4.032",
      "hash": "7bb37f571f66a7408dd72bd7a9d4678a381ead0d466a44d48feb596eda86457c"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Pará (FAMEP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=329&i=publicado_117219_2026-11-27_v1p1.pdf",
+     "data": "30/11/2026",
+     "decreto": "Decreto nº 852/2026",
+     "hash": "9661afcc827e6e48af8ccb2468f6ce641f901d26fc8b5fd31ca714a2e3480f80"
     }
    ],
-   "n_eventos": 4,
+   "n_eventos": 5,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -47238,6 +48286,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "2513968": {
+   "ibge": "2513968",
+   "nome": "São Domingos",
+   "uf": "PB",
+   "decreto": true,
+   "primeiro_decreto": "01/12/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios da Paraíba (FAMUP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=334&i=publicado_115188_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 837",
+     "hash": "c05ce56053b529b17bd1c7f17192df226b62f3cc8625f92d5ee131128c793de7"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 1
+  },
   "5219803": {
    "ibge": "5219803",
    "nome": "São Domingos",
@@ -47477,10 +48558,11 @@
    "primeiro_decreto": "31/07/2026",
    "primeiro_reconhecimento": "12/08/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -47495,9 +48577,25 @@
      "data": "12/08/2026",
      "decreto": "Portaria SEDEC/MIDR (lote: nº 2.582, nº 2.582, nº 2.583, nº 2.584, nº 2.584, nº 2.585, nº 2.585)",
      "hash": "5db0444cf0ce122602da6898b40e48f8c0c5f3c9abaecb6d48aa966c36dae2e7"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios da Paraíba (FAMUP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=334&i=publicado_115183_2026-11-23_c32cc98d48a871b189dd183393d0a093.pdf",
+     "data": "24/11/2026",
+     "decreto": "Decreto nº 1.493/2026",
+     "hash": "019af3d54cd7a9384f67189eb17c2af1f19e6217a42f5180cd717efa8ee6b07d"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios da Paraíba (FAMUP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=334&i=publicado_115186_2026-11-26_b0a87d867e82a495d31582f38ec2e67e.pdf",
+     "data": "27/11/2026",
+     "decreto": "Decreto nº 1.493/2026",
+     "hash": "36354e88967d0331abac10733a15b624d6e5cfa8e9bc1d52aec9f742afaacb84"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -47973,6 +49071,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 19
+  },
+  "4124806": {
+   "ibge": "4124806",
+   "nome": "São João",
+   "uf": "PR",
+   "decreto": true,
+   "primeiro_decreto": "30/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17517",
+     "data": "30/11/2026",
+     "decreto": "Decreto municipal nº 3.585",
+     "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": null,
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 2
   },
   "2613206": {
    "ibge": "2613206",
@@ -48626,10 +49757,11 @@
    "primeiro_decreto": "17/09/2026",
    "primeiro_reconhecimento": "05/10/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -48644,9 +49776,17 @@
      "data": "05/10/2026",
      "decreto": "Portaria SEDEC/MIDR nº 3.394",
      "hash": "a760c90a28fa0801e35cd5c1ee1c40eb1cabf2921d43143f682800f9f94e28c3"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-09-18/176a91558905045c4f47bbe30e9926f8c0229cb5.pdf",
+     "data": "17/09/2026",
+     "decreto": "Decreto municipal nº 130/2026",
+     "hash": "3faab3cee71fc60df66a17d0e80c64e78d10a03dd2113c2ec7eec428411869f5"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -51153,10 +52293,11 @@
    "primeiro_decreto": "09/07/2026",
    "primeiro_reconhecimento": "12/08/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -51171,9 +52312,17 @@
      "data": "12/08/2026",
      "decreto": "Portaria SEDEC/MIDR (lote: nº 2.582, nº 2.582, nº 2.583, nº 2.584, nº 2.584, nº 2.585, nº 2.585)",
      "hash": "5db0444cf0ce122602da6898b40e48f8c0c5f3c9abaecb6d48aa966c36dae2e7"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/2700000/2026-07-15/d36309fed9474b73af88d06702945be2aaaae903.pdf",
+     "data": "09/07/2026",
+     "decreto": "Decreto municipal nº 40/2026",
+     "hash": "727c5e9212f9d723aa159bd51cc6cf8fdb68ca5fc4d9cebe2e4f4abfa8101cba"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -52478,6 +53627,39 @@
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
+  },
+  "3305703": {
+   "ibge": "3305703",
+   "nome": "Sumidouro",
+   "uf": "RJ",
+   "decreto": true,
+   "primeiro_decreto": "26/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/3305703/2026-11-26/c7af69ef7d4972b894c6a8208e52e8cf59d6f9ff.pdf",
+     "data": "26/11/2026",
+     "decreto": "Decreto municipal nº 4542/2026",
+     "hash": "0d83ce2adc1aea0de469a4c6843537757e5640badf07d831da8a27fa180bb0ae"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 6
   },
   "2614501": {
    "ibge": "2614501",
@@ -55214,7 +56396,8 @@
    "primeiro_reconhecimento": "20/11/2026",
    "tipos": [
     "ECP",
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
    "decretado": true,
@@ -55248,12 +56431,53 @@
      "data": "20/11/2026",
      "decreto": "Reconhecimento federal de estado de calamidade pública (S2iD/SEDEC)",
      "hash": "ba2282c059dc8ab061d4f54381741dd661bb0277eaa647ea4bbb4c13ea9ba1ba"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio Grande do Sul (FAMURS))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117977_2026-11-23_91947e698ef0ebbe30168ba1084f8593.pdf",
+     "data": "24/11/2026",
+     "decreto": "Decreto nº 7998/2026",
+     "hash": "20bb2ab7fc40e7e27f298621be07ea16b9d4eb1a35bf8cff84cec2ed4443e942"
     }
    ],
-   "n_eventos": 3,
+   "n_eventos": 4,
    "declaracao": "estado_de_calamidade_publica",
    "nivel_intensidade": "III",
    "dias_sem_reconhecimento": null
+  },
+  "4322301": {
+   "ibge": "4322301",
+   "nome": "Tuparendi",
+   "uf": "RS",
+   "decreto": true,
+   "primeiro_decreto": "27/11/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio Grande do Sul (FAMURS))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117980_2026-11-26_2a66c0f34ac92cd2df808855bfaf0268.pdf",
+     "data": "27/11/2026",
+     "decreto": "Decreto nº 4.187",
+     "hash": "9b2bbb20fa466d78de7738e35826546485c84683193879ebfd13e11b0d3ac7bf"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 5
   },
   "2615904": {
    "ibge": "2615904",
@@ -56010,6 +57234,39 @@
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
   },
+  "1304302": {
+   "ibge": "1304302",
+   "nome": "Urucará",
+   "uf": "AM",
+   "decreto": true,
+   "primeiro_decreto": "01/12/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "SE"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Amazonas (AAM))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=251&i=publicado_118998_2026-11-30_v1p1.pdf",
+     "data": "01/12/2026",
+     "decreto": "Decreto nº 675",
+     "hash": "1b150af750bb5554a3ab290211eaa1a98ecbbd325df82d5b17f00e71aad72294"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
+   "nivel_intensidade": null,
+   "dias_sem_reconhecimento": 1
+  },
   "3170529": {
    "ibge": "3170529",
    "nome": "Urucuia",
@@ -56571,10 +57828,11 @@
    "primeiro_decreto": "03/08/2026",
    "primeiro_reconhecimento": "25/08/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -56589,12 +57847,53 @@
      "data": "25/08/2026",
      "decreto": "Portaria SEDEC/MIDR (lote: nº 2.754, nº 2.757, nº 2.758, nº 2.759)",
      "hash": "4c5e854e829f8ced5343405727cc57a603e4444163a8a886c4766e074fa958d1"
+    },
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/4322707/2026-08-03/7eb5e4a6217091dece9a27f75f2e55bcd90b0e1b.pdf",
+     "data": "03/08/2026",
+     "decreto": "Decreto municipal nº 8.014",
+     "hash": "51b42a17f9d8ca4b3498015d6818a6905a84186fb74e7c54b2e8b6e6342ce7cc"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
+  },
+  "3556602": {
+   "ibge": "3556602",
+   "nome": "Vera Cruz",
+   "uf": "SP",
+   "decreto": true,
+   "primeiro_decreto": "11/09/2026",
+   "primeiro_reconhecimento": null,
+   "tipos": [
+    "ECP"
+   ],
+   "reconhecido": false,
+   "decretado": true,
+   "decreto_anterior_ao_ciclo": false,
+   "evento_observado": "em_classificacao",
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
+   "dias_ate_reconhecimento": null,
+   "fontes": [
+    {
+     "canal": "DOM",
+     "fonte": "Diário oficial municipal (via Querido Diário)",
+     "url": "https://data.queridodiario.ok.org.br/3556602/2026-09-11/c95e294525c8e870bd53d8d467794612e850d97c.pdf",
+     "data": "11/09/2026",
+     "decreto": "Decreto municipal nº 4.682",
+     "hash": "dcfd35882236d20b99c5e9cb3dff76c82b8d4b3a509b6450eee9408b9eb1eacd"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "estado_de_calamidade_publica",
+   "nivel_intensidade": "III",
+   "dias_sem_reconhecimento": 82
   },
   "4322806": {
    "ibge": "4322806",

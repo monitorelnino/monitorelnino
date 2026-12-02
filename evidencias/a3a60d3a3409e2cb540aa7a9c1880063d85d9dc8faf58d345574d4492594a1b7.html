@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Diário Oficial</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <script type="text/javascript"
+            src="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.js"></script>
+    <link rel="stylesheet" type="text/css"
+          href="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.15/jquery.mask.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/date-time/moment.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrap.min.js"></script>
+    <!--<script src=""></script>-->
+
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/js/bootstrap-datepicker.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/locales/bootstrap-datepicker.pt-BR.min.js"></script>
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/bootstrap.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/style.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/custom.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/build.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/dataTables.bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
+          integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/datepicker/css/bootstrap-datepicker.min.css"
+          rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/css/bootstrapValidator.min.css" rel="stylesheet">
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/js/bootstrapValidator.min.js"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700" rel="stylesheet">
+    <link rel="shortcut icon" href="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-azul.png"
+          type="image/png">
+</head>
+<body>
+<section id="head">
+    <div class="barra-topo"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 col-md-offset-2">
+                <div class="col-md-3 logo">
+                                            <img src="https://painel.siganet.net.br/upload/0000000002/cms/images/thumbs/500x153_logo.jpg"
+                             alt="logo">
+                                    </div>
+
+                <div class="col-md-9 logo">
+                                            <p>Federação dos Municípios do Estado do Maranhão</p>
+                                    </div>
+            </div>
+        </div>
+        <div class="row">
+
+
+            <!--div class="col-md-3 vlibras">
+              <span id="brasil-vlibras">
+                <img class="img-responsive" src="img/libras.png" alt="Prefeitura de Araucária" />
+                <a href="http://www.vlibras.gov.br"><span class="link-vlibras">
+                  <img src="http://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras
+                </span></a>
+              </span>
+              <div class="header-accessibility">
+                <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
+                <a href="#altocontraste" id="altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+            </div>
+            </div-->
+
+        </div>
+    </div>
+</section>
+<section class="menu_flutuante" style="position: absolute; top: 160px;">
+    <nav>
+
+        <ul>
+            <a href="https://diariooficial.famem.org.br/acessibilidade/acessibilidade/">
+                <li class="flutuante_libras" data-href="#home">
+                    <div class="barra-vlibras">
+                        <img src="https://diariooficial.famem.org.br/assets/000000/images/libras.png" alt="">
+                        <span>VLibras</span>
+                        <span id="barra-brasil-vlibras">
+                                <span class="barra-link-vlibras">
+                                    <img src="https://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras.
+                                </span>
+                            </span>
+                    </div>
+                </li>
+            </a>
+
+            <!-- <li  class="flutuante_servicos iconflutfw-sistema">
+                 <i class="fas fa-adjust"></i>
+                 <span><a href="#altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+                     </span>
+             </li>-->
+            <a href="https://diariooficial.famem.org.br/">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </li>
+            </a>
+            <a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fa fa-book" aria-hidden="true"></i>
+                    <span>Todas as edições</span>
+                </li>
+            </a>
+
+                            <a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                        <span>Publicações</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/calendario">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-calendar" aria-hidden="true"></i>
+                        <span>Calendário</span>
+                    </li>
+                </a>
+            
+                            <a href="https://diariooficial.famem.org.br/dom/dom/adesao">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-user" aria-hidden="true"></i>
+                        <span>Adesão municipal</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/normas">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-upload" aria-hidden="true"></i>
+                        <span>Normas de envio</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fas fa-pencil-alt"></i>
+                        <span>O que e onde publicar</span>
+                    </li>
+                </a>
+                        <a target="_blank" href="https://painel.siganet.net.br">
+                <li class="flutuante_servicos iconflutfw-sistema" data-href="#home">
+                    <i class="fa fa-lock" aria-hidden="true"></i>
+                    <span>Sistema</span>
+                </li>
+            </a>
+        </ul>
+    </nav>
+</section>
+<section id="internas-baixar-bg">
+</section>
+<section id="interna-baixar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--<div class="col-md-4">
+                <ol class="breadcrumb">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Library</a></li>
+                    <li class="active">Data</li>
+                </ol>
+            </div>-->
+            <div class="col-md-4 col-md-offset-2 btn-baixar">
+    <div>
+        <img src="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-branco.png" alt="">
+        <h2 style="font-size: small" ><b>Vol. 20, Nº. 3989/2026</b><br>01 de dezembro de 2026</h2>
+        <a target="_blank" href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3989-assinado.pdf">
+            <button type="button" class="btn btn-default btn-lg">Baixar<span class="glyphicon glyphicon-download-alt" aria-hidden="true"></span>
+            </button>
+        </a>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section id="sidebar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--menu lateral-->
+                        <div class="col-md-offset-2 col-md-9 row tabela-resultados">
+                <div class="alert alert-info">
+                    <p>
+                        <span class="glyphicon glyphicon-map-marker"></span> Prefeitura Municipal de São João Do Soter                    </p>
+                    <p><span class="glyphicon glyphicon-info-sign"></span>
+                        <strong>ANO XX Nº 3984                            :</strong>
+                                                <a target="_blank"
+                           href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3984-assinado.pdf">(Download) </a>
+                    <p><span class="glyphicon glyphicon-calendar"></span> <strong>Data de publicação:</strong>
+                        <time datetime="00:00">24 de novembro de 2026</time>
+                    </p>
+                    <p><span class="glyphicon glyphicon-barcode"></span> <strong>Código Identificador:</strong>
+                        79b4fb02a3e1ce17fbd9ac92497fc44a                    </p>
+                </div>
+                                <h4>DECRETO Nº 162, DE 18 DE NOVEMBRO DE 2026 - SITUAÇÃO DE EMERGENCIA NA ÁREA URBANA, RIBEIRINHA E RURAL.</h4>
+                <p><p>&nbsp;</p><p><strong>DECRETO N&ordm; 162, de 18 DE NOVEMBRO DE 2026.&nbsp;</strong></p><p>&nbsp;</p><p>DECLARA SITUA&Ccedil;&Atilde;O DE EMERGENCIA NA &Aacute;REA URBANA, RIBEIRINHA E RURAL DO MUNICIPIO DE S&Atilde;O JO&Atilde;O DO S&Oacute;TER - MA, AFETADAS POR ESTIAGEM (COBRADE 1.4.1.1.0), CONFORME PORTARIA N&ordm;. 3.646/2022 - MDR.</p><p>&nbsp;</p><p>A Senhora <strong>MARIA DO CARMO CAVALCANTE LACERDA</strong><strong>, </strong>Prefeita do <strong>MUNIC&Iacute;PIO DE S&Atilde;O JO&Atilde;O DO S&Oacute;TER,</strong> localizado no Estado do Maranh&atilde;o, no uso de suas atribui&ccedil;&otilde;es legais, conferidas pela Lei Org&acirc;nica Municipal e pelo disposto no Artigo 8&ordm; da Lei Federal n&ordm;. 12.608, de 10 de abril de 2012, Portaria n&ordm;. 3.646 de 20 de dezembro de 2022 &ndash; Minist&eacute;rio do Desenvolvimento Regional.</p><p>&nbsp;</p><p>Considerando que a aus&ecirc;ncia de chuvas nos &uacute;ltimos 03 (tr&ecirc;s) meses deixou o solo quente e seco levando o munic&iacute;pio a um cen&aacute;rio de Estiagem, prejudicando a agricultura de subsist&ecirc;ncia, trazendo danos e preju&iacute;zos devido a perda das lavouras de milho, feij&atilde;o, mandioca, afetando a agricultura familiar com impactos consider&aacute;veis na pecu&aacute;ria e seus derivados que s&atilde;o comercializados na regi&atilde;o.&nbsp;</p><p>&nbsp;</p><p>Considerando que nesse per&iacute;odo de anormalidade ocorre a diminui&ccedil;&atilde;o da disponibilidade h&iacute;drica, diminuindo a oferta da &aacute;gua para consumo humano e animal, o que demandou imediata interven&ccedil;&atilde;o do poder p&uacute;blico municipal, pois o desastre j&aacute; afetou moradores da zona urbana, rural e ribeirinha, esse fen&ocirc;meno extremo est&aacute; associado ao EL NI&Ntilde;O.</p><p>&nbsp;</p><p>Considerando que a escassez de chuvas nessa &eacute;poca do ano prejudica ainda a qualidade do ar e resulta em altera&ccedil;&otilde;es ambientais, sociais e econ&ocirc;micas correlatas consider&aacute;veis, a maioria das pessoas afetadas s&atilde;o colonos e pequenos agricultores que est&atilde;o com seus po&ccedil;os e a&ccedil;udes secos e com &aacute;gua impropria para consumo, resultando em danos humanos consider&aacute;veis.</p><p>&nbsp;</p><p>Considerando a necessidade de a&ccedil;&otilde;es emergenciais para o enfrentamento do desastre e o primeiro atendimento j&aacute; foi realizado pelo munic&iacute;pio ao longo dos meses e hoje o munic&iacute;pio n&atilde;o disponibiliza de recursos financeiros espec&iacute;ficos para a&ccedil;&otilde;es de defesa civil. Assim, faz-se necess&aacute;rio em car&aacute;ter de urg&ecirc;ncia apoio financeiro complementar dos Governos Federal e/ou Estadual para atendimento nas a&ccedil;&otilde;es de respostas em sua totalidade.</p><p>&nbsp;</p><p>Considerando que o Parecer T&eacute;cnico n&ordm;. 001/2026 da Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil &ndash; COMPDEC, respons&aacute;vel pelas a&ccedil;&otilde;es de defesa civil no Munic&iacute;pio relatando a ocorr&ecirc;ncia deste desastre &eacute; favor&aacute;vel &agrave; declara&ccedil;&atilde;o de Situa&ccedil;&atilde;o de Emerg&ecirc;ncia, classificando o Desastre como N&iacute;vel II.</p><p>&nbsp;</p><p><strong>&nbsp; DECRETA:</strong></p><p><strong>Art. 1&ordm; - </strong>Fica declarada Situa&ccedil;&atilde;o de Emerg&ecirc;ncia na &aacute;rea territorial do Munic&iacute;pio de S&atilde;o Jo&atilde;o do S&oacute;ter - MA, contidas no Formul&aacute;rio de Informa&ccedil;&otilde;es do Desastre &ndash; FIDE e demais documentos anexos a este Decreto, em virtude do desastre classificado e codificado como Estiagem (COBRADE 1.4.1.1.0), conforme consolida&ccedil;&atilde;o da Portaria n&ordm;. 260/2022 e Portaria n&ordm;. 3.646/2022, do Minist&eacute;rio do Desenvolvimento Regional &ndash; MDR<strong>.</strong></p><p><strong>Art. 2&ordm; -</strong> Autoriza-se a mobiliza&ccedil;&atilde;o de todos os &oacute;rg&atilde;os municipais para atuarem sob a coordena&ccedil;&atilde;o da Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil - COMPDEC, nas a&ccedil;&otilde;es de resposta ao desastre e reabilita&ccedil;&atilde;o do cen&aacute;rio e reconstru&ccedil;&atilde;o.</p><p><strong>Art. 3&ordm; -</strong> Autoriza-se a convoca&ccedil;&atilde;o de volunt&aacute;rios para refor&ccedil;ar a&ccedil;&otilde;es de resposta ao desastre e realiza&ccedil;&atilde;o de campanhas de arrecada&ccedil;&atilde;o de recursos junto &agrave; comunidade, com o objetivo de facilitar as a&ccedil;&otilde;es de assist&ecirc;ncia &agrave; popula&ccedil;&atilde;o afetada pelo desastre, sob a coordena&ccedil;&atilde;o da Coordenadoria Municipal de Prote&ccedil;&atilde;o e Defesa Civil &ndash; COMPDEC.</p><p><strong>Art. 4&ordm; -</strong> De acordo com o estabelecido nos incisos XI e XXV do artigo 5&ordm; da Constitui&ccedil;&atilde;o Federal, autoriza-se as autoridades administrativas e os agentes de defesa civil, diretamente respons&aacute;veis pelas a&ccedil;&otilde;es de resposta aos desastres, em caso de risco iminente, a:</p><p>I &ndash; penetrar nas casas, para prestar socorro ou para determinar a pronta evacua&ccedil;&atilde;o;</p><p>II &ndash; usar de propriedade particular, no caso de iminente perigo p&uacute;blico, assegurada ao propriet&aacute;rio indeniza&ccedil;&atilde;o ulterior, se houver dano.</p><p><strong>Par&aacute;grafo &uacute;nico:</strong> Ser&aacute; responsabilizado o agente da defesa civil ou autoridade administrativa que se omitir de suas obriga&ccedil;&otilde;es, relacionadas com a seguran&ccedil;a global da popula&ccedil;&atilde;o.</p><p><strong>Art. 5&ordm;</strong> - Com base no Inciso VIII do artigo 75 da Lei n&ordm; 14.133/2021, sem preju&iacute;zo das restri&ccedil;&otilde;es da Lei de Responsabilidade Fiscal (LC 101/2000), ficam dispensados de licita&ccedil;&atilde;o os contratos de aquisi&ccedil;&atilde;o de bens necess&aacute;rios &agrave;s atividades de resposta ao desastre, de presta&ccedil;&atilde;o de servi&ccedil;os e de obras relacionadas com a reabilita&ccedil;&atilde;o dos cen&aacute;rios dos desastres, desde que possam ser conclu&iacute;das no prazo m&aacute;ximo de cento e oitenta dias consecutivos e ininterruptos, contado a partir da caracteriza&ccedil;&atilde;o do desastre, fica vedada a prorroga&ccedil;&atilde;o dos contratos.</p><p><strong>Art. 6&ordm; -</strong> Este Decreto entra em vigor na data de sua publica&ccedil;&atilde;o, devendo viger por um prazo m&aacute;ximo de 180 (cento e oitenta) dias.</p><p><strong>Art. 7&ordm; -</strong> REGISTRA-SE, PUBLIQUE-SE E CUMPRA-SE.</p><p>&nbsp;</p><p>Munic&iacute;pio de S&atilde;o Jo&atilde;o do S&oacute;ter - MA, 18 de novembro de 2026.</p><p>&nbsp;</p><p><strong>MARIA DO CARMO CAVALCANTE LACERDA</strong></p><p>Prefeita Municipal de S&atilde;o Jo&atilde;o do S&oacute;ter/MA</p><p>&nbsp;</p></p>
+
+            </div>
+        </div>
+    </div>
+</section>
+<section id="rodape">
+    <div class="container-fluid barra-rodape">
+        <div class="container copyright">
+            <div class="row">
+                <div class="col-md-12">
+                    	<!--<span class="icon">
+							<img src="" alt="">
+						</span>-->
+                    <span class="glyphicon glyphicon-lock" aria-hidden="true"></span>
+                                            <span>Certificado Digitalmente e com Carimbo de Tempo</span>
+                                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid" style="background: #f2f2f2">
+                <div class="container menu-rodape">
+            <div class="row">
+                <!--<div class="col-md-4">
+                    <ul>
+                        <span>Busca por categoria</span>
+                        <li><a href="#">Portaria de Nomeação de Servidor</a></li>
+                        <li><a href="#">Concurso Público</a></li>
+                        <li><a href="#">Circular</a></li>
+                        <li><a href="#">Relatórios de Gestão Fiscal</a></li>
+                        <li><a href="#">Errata</a></li>
+                    </ul>
+                </div>-->
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Diário Oficial</span>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/adesao">Adesão Municipal</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/calendario">Calendário de Publicações</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">Edições</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/normas">Normas de Publicação</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">O que e onde publicar?</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/perguntasfrequentes">Perguntas Frequentes</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">Publicações</a></li>
+
+
+                    </ul>
+                </div>
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Links Úteis</span>
+                        <!--<li><a target="_blank" href="#">Atualize seu navegador</a></li>-->
+                        <li><a target="_blank" href="https://www.certisign.com.br/">ICP-BRASIL - Website</a></li>
+                        <li><a target="_blank" href="https://acrobat.adobe.com/br/pt/acrobat/pdf-reader.html">Leitor de PDF</a></li>
+                        <li><a target="_blank" href="http://www.ma.gov.br">Governo do Maranhão</a></li>
+
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <ul>
+                        <span>Endereço</span>
+                        <p>Avenida dos Holandeses, Nº 6, Quadra 08, Calhau<br> SÃO LUÍS - MA<br> CEP: 65071380<br>Fone: 9821095400</p>
+                    </ul>
+
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="logo-rodape">
+                    <a target="_blank" href="http://www.siganet.net.br">
+                        <img src='https://www.siganet.net.br/assets/images/logo.png' alt="Logo" class="img-responsive">
+                    </a>
+                </div>
+            </div>
+        </div>
+            </div>
+
+</section>
+<script>(function(d){var s = d.createElement("script");s.setAttribute("data-account", "FQxOaHJ4IP");s.setAttribute("src", "https://cdn.userway.org/widget.js");(d.body || d.head).appendChild(s);})(document)</script><noscript>Please ensure Javascript is enabled for purposes of <a href="https://userway.org">website accessibility</a></noscript>
+</body>
+</html>
