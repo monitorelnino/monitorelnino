@@ -9,7 +9,7 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
-## 2026-12-02 · #NNNN · Piauí: evidência só do documento que deu ato ou pista
+## 2026-12-02 · #2292 · Piauí: evidência só do documento que deu ato ou pista
 O leitor do diário dos municípios do Piauí guardava como evidência todas as páginas de edição que lia, inclusive as sem decreto nem plano. Na varredura do ciclo, 1.873 páginas passaram de 2 GB e o envio dos dados foi recusado. Agora só se guarda a página em que se acha decreto de emergência ou plano de contingência.
 
 ## 2026-12-01 · #2260 · Redução: história do coletar_edicoes_doe.py ao HISTORICO
