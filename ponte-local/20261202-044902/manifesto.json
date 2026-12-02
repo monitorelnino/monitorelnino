@@ -1,0 +1,40 @@
+{
+ "ponte_local": "4",
+ "cliente": "MonitorElNinoBrasil/2.2.4 (+https://monitorelnino.com.br; ponte no Brasil, programa local v4)",
+ "gerado_em": "2026-12-02T04:49:46+00:00",
+ "itens": [
+  {
+   "url": "https://diariooficial.to.gov.br/busca?por=texto&texto=situa%C3%A7%C3%A3o+de+emerg%C3%AAncia&data-inicial=2026-06-29&data-final=2026-12-02",
+   "em": "2026-12-02T04:49:02+00:00",
+   "status": 200,
+   "tipo": "text/html; charset=UTF-8",
+   "final": "https://diariooficial.to.gov.br/busca?por=texto&texto=situa%C3%A7%C3%A3o+de+emerg%C3%AAncia&data-inicial=2026-06-29&data-final=2026-12-02",
+   "bytes": 16906,
+   "sha256": "e81a6cc05022c16a4bc73ad0483ab12f7a4741082249d8f797c538b56128557a"
+  },
+  {
+   "url": "https://auniao.pb.gov.br/servicos/doe/2026/novembro/diario-oficial-30-11-2026-portal.pdf",
+   "em": "2026-12-02T04:49:04+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://auniao.pb.gov.br/servicos/doe/2026/dezembro/diario-oficial-02-12-2026-portal.pdf",
+   "em": "2026-12-02T04:49:05+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://www.iomat.mt.gov.br/busca/busca/buscar/query/0/di:2026-06-29/df:2026-12-02/?1=1&q=%22situa%C3%A7%C3%A3o%20de%20emerg%C3%AAncia%22",
+   "em": "2026-12-02T04:49:08+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://doe-backend.pro.rs.gov.br/public/diarios/lista?data=2026-12-01",
+   "em": "2026-12-02T04:49:44+00:00",
+   "status": 200,
+   "tipo": "application/json",
+   "final": "https://doe-backend.pro.rs.gov.br/public/diarios/lista?data=2026-12-01",
+   "bytes": 700,
+   "sha256": "d43e5757ed7aea4f4419abfd33e919f27c320f114c5c941e7a8b190116f4b1c4"
+  }
+ ]
+}
