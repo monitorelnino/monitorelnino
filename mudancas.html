@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>02/12/2026 · Redução: história do validar_workflows.py ao HISTORICO (−130)</dt>
+      <dd>Os 18 blocos de comentário de história de `scripts/validar_workflows.py` viram uma linha de regra cada; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. AST idêntica, sem mudança de comportamento. Código −130 linhas; medida 108.969 → 108.839.</dd>
       <dt>02/12/2026 · Despachante: leitura que falhou não é fila vazia</dt>
       <dd>O despachante dos temporizadores tratava a falha de leitura da API do GitHub como &quot;nenhuma execução&quot; e redisparava o ensaio real a cada tique (oito vezes em 23 minutos). Agora, sem leitura, nada se dispara. A checagem pré-noite deixa de ler execução cancelada como resultado do dia, e a prévia registra a causa quando o deploy falha.</dd>
       <dt>02/12/2026 · Cartão PNSB: fonte na página do IBGE e aberturas citam o cartão</dt>
@@ -162,8 +164,6 @@
       <dd>Um bug de 24/11 fez a busca no veículo do Buscador 2 devolver zero resultado, e 1.684 links do Google News foram fechados como &quot;redirecionamento não resolvido&quot; sem terem sido lidos. Agora essas pistas voltam à fila uma vez, com o título do arquivo. A busca tentada passa a ficar marcada, para não ser reaberta a cada rodada. Nada é apagado; o dado publicado não muda.</dd>
       <dt>27/11/2026 · História do `atualizar.py` ao HISTORICO</dt>
       <dd>Consolidação: os comentários de história da rodada semanal (cadência, teto por etapa, ordem carimbo → derivados → portões, corte) viram uma linha de regra cada; datas e incidentes passam a `docs/HISTORICO_DE_REGIMES.md`. Sem mudança de comportamento: AST idêntica, ensaio da noite verde. Código −123 linhas líquidas.</dd>
-      <dt>27/11/2026 · Válvula recusa ramo que parte de main velha</dt>
-      <dd>Dois lotes do Buscador 2 (26 e 27/11) nasceram de um `origin/main` local parado em 24/11 e rodaram código antigo, sem SearXNG: 2.711 pistas fechadas, nenhuma resolvida. A válvula agora recusa o ramo quando a `main` tem commit que ele não tem há mais de 6 h.</dd>
     </dl>
   </section>
 </main>
