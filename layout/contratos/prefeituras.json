@@ -12,7 +12,7 @@
    "id": "municipio",
    "h2": "Como está o seu município",
    "tipo": "lista_simples",
-   "_nota": "`.panel` com o componente comum da consulta (`assets/js/consulta-municipio.js`); o `.meu-card` traz quatro `.cartao` de faixa lateral em `.grade-figuras` (2×2; 1 coluna no celular): plano, cadastro nacional, risco previsto, recursos federais. O plano vem de `municipios_card.json` pela classificação comum (`ConsultaMunicipio.situacaoDoPlano`): localizado, não localizado até o corte, ainda não verificado."
+   "_nota": "`.panel` com o componente comum da consulta (`assets/js/consulta-municipio.js`); o `.meu-card` traz cinco `.cartao` de faixa lateral em `.grade-figuras` (2 colunas; 1 no celular): plano, cadastro nacional, risco previsto, recursos federais e, carregado só ao abrir o município, chuva, drenagem e resíduos informados ao IBGE (PNSB 2024, peso zero, `data/pnsb_2024.json`). O plano vem de `municipios_card.json` pela classificação comum (`ConsultaMunicipio.situacaoDoPlano`): localizado, não localizado até o corte, ainda não verificado."
   },
   {
    "id": "quem-deve",

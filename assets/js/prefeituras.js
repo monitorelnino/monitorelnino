@@ -30,6 +30,9 @@ window.addEventListener('load', function(){
     json('data/financiamento/municipios/fns_municipios_2026.json'),
     json('data/financiamento/municipios/despesa_182.json')]);
 
+  let pnsb = null;   // só ao abrir um município: o arquivo da PNSB 2024 tem cerca de 200 KB
+  const carregarPnsb = () => pnsb = pnsb || json('data/pnsb_2024.json');
+
   /* Os números de "Os planos de cada governo" vêm do dado, como na inicial. */
   Promise.all([REF, ENQ, C && C.pronto]).then(([ref, enq]) => {
     const n = (ref || []).length, ind = Object.values((enq || {}).municipios || {}).filter(v => v.ch || v.geo).length;
@@ -73,7 +76,32 @@ window.addEventListener('load', function(){
     return c(esc(valor), tx('plano.nao_localizado_nota'));
   }
 
-  function mostrar(uf, nome, card, ref, enq, sinais, fin, plano, corte) {
+  /* PNSB 2024 (IBGE): o que o prestador informou sobre drenagem e resíduos. Contexto de peso zero:
+     cada resposta sai como a base a guarda (uma letra por pergunta, na ordem de `ordem`). `pn`:
+     indefinido = ainda carregando (sem cartão); nulo = arquivo fora do ar; objeto = o arquivo. */
+  function cartaoPnsb(pn, cod) {
+    const fonte = tx('pnsb.fonte');
+    if (!pn) return cartao('neutro', tx('pnsb.rotulo'), esc(tx('sem_coleta')), '', [fonte]);
+    const reg = (pn.municipios || {})[cod], v = {};
+    (pn.ordem || []).forEach((k, i) => { v[k] = reg ? reg[i] : 'x'; });
+    const resp = c => tx('pnsb.resposta.' + (c in (pn.legenda || {}) ? c : 'x'));
+    const L = k => tx('pnsb.linha', {pergunta: tx('pnsb.pergunta.' + k), resposta: resp(v[k])});
+    const juntar = ks => esc(ks.map(L).join(' · '));
+    const linhas = [];
+    let valor;
+    if (v.drenagem_servico === 'n') valor = tx('pnsb.valor.sem_servico');
+    else if (v.drenagem_servico !== 's') valor = tx('pnsb.valor.drenagem', {resposta: resp(v.drenagem_servico)});
+    else {
+      valor = tx('pnsb.valor.protocolo', {resposta: resp(v.protocolo_contingencia)});
+      linhas.push(juntar(['mapeamento_risco', 'monitoramento_chuva_rios']), juntar(['estrutura_retencao', 'sistema_protecao']),
+        juntar(['limpeza_manutencao', 'assoreamento']));
+    }
+    linhas.push(v.residuos_servico === 's' ? juntar(['coleta_seletiva', 'lixao_no_municipio', 'aterro_sanitario_no_municipio'])
+      : esc(tx('pnsb.residuos', {resposta: resp(v.residuos_servico)})));
+    return cartao('neutro', tx('pnsb.rotulo'), esc(valor), '', linhas.concat(fonte));
+  }
+
+  function mostrar(uf, nome, card, ref, enq, sinais, fin, plano, corte, pn) {
     const reg = (ref || []).find(x => x.uf === uf && x.nome === nome) || {}, cod = String(reg.codigo_ibge || '');
     const marcas = ((enq || {}).municipios || {})[cod] || {};
     const risco = ((sinais || {}).uf || {})[uf] || {}, rp = risco.risco_projetado || {};
@@ -103,6 +131,7 @@ window.addEventListener('load', function(){
       + cartao('musgo', tx('risco.rotulo'), esc(familias.length ? tx('risco.valor', {familias: lista(familias).replace(/^./, c => c.toUpperCase())}) : tx('risco.sem_sinal')),
           doc ? tx('risco.nota', {data_boletim: esc(doc.split(/\s+[—-]\s+/).pop())}) : '')
       + cartao('neutro', tx('recursos.rotulo'), recursos, notaRec)
+      + (pn === undefined ? '' : cartaoPnsb(pn, cod))
       + '</div>';
   }
 
@@ -118,7 +147,7 @@ window.addEventListener('load', function(){
         Promise.all([REF, ENQ, SINAIS, CARD, META]).then(([r, e, s, p, m]) => {
           const corte = (m || {}).corte || '';
           mostrar(uf, nome, card, r, e, s, null, p, corte);
-          return carregarFinanceiro().then(fin => { if (card.querySelector('h4') && card.querySelector('h4').textContent.startsWith(nome + ' · ')) mostrar(uf, nome, card, r, e, s, fin, p, corte); });
+          return Promise.all([carregarFinanceiro(), carregarPnsb()]).then(([fin, pn]) => { if (card.querySelector('h4') && card.querySelector('h4').textContent.startsWith(nome + ' · ')) mostrar(uf, nome, card, r, e, s, fin, p, corte, pn); });
         }).catch(_erroGest('gestores:cartao'));
       }});
   }).catch(_erroGest('gestores:consulta'));
