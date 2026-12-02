@@ -54,8 +54,11 @@ jobs:
             printf 'User-agent: *\nDisallow: /\n' > robots.txt
             # 25/11/2026: o redirecionamento estava no `rm`; o código de saída era o dele e o filtro lia arquivo vazio.
             npx --yes netlify-cli@17 deploy --alias="$ALIAS" --dir=. --message "Prévia de ${GITHUB_REF_NAME} ${GITHUB_SHA::7}" > /tmp/deploy_out.txt 2>&1
-            echo "codigo_saida=$?"; rm -f _headers
+            codigo=$?; echo "codigo_saida=$codigo"; rm -f _headers
             grep -vE "npm warn" /tmp/deploy_out.txt | grep -E "Error|error|422|Deploy is live|Website|Unique deploy|Deployed to" | head -c 1500
+            # 02/12/2026: o deploy de 01/12 10:42 falhou sem nenhuma linha que o filtro acima pegasse, e a
+            # causa se perdeu. Na falha, o fim da saída vai inteiro ao relatório (o token é apagado abaixo).
+            [ "$codigo" = 0 ] || grep -vE "npm warn" /tmp/deploy_out.txt | tail -n 15
           } > /tmp/relatorio.txt 2>&1
           sed -i "s/${NETLIFY_AUTH_TOKEN}/[TOKEN]/g" /tmp/relatorio.txt
           grep -q "Deploy is live" /tmp/relatorio.txt && echo "DEPLOY_OK=1" >> $GITHUB_ENV || echo "DEPLOY_OK=0" >> $GITHUB_ENV

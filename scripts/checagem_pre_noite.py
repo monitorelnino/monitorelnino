@@ -236,9 +236,12 @@ def coletar_fatos(agora: dt.datetime) -> dict:
         ultimo[wf] = rr[0]["createdAt"] if rr else None
     ensaio = None
     if (RAIZ / ".github" / "workflows" / "ensaio_real_da_noite.yml").exists():
-        rr = _gh_json(["run", "list", "--workflow", "ensaio_real_da_noite.yml", "--limit", "5",
+        rr = _gh_json(["run", "list", "--workflow", "ensaio_real_da_noite.yml", "--limit", "20",
                        "--json", "conclusion,createdAt,status"], erros) or []
-        feitos = [r for r in rr if r.get("status") == "completed"]
+        # 02/12/2026: cancelado não é resultado (regra 3); o pendente que outro disparo substituiu
+        # aparecia como "último concluído: cancelled" com um ensaio verde no mesmo dia.
+        feitos = [r for r in rr if r.get("status") == "completed"
+                  and r.get("conclusion") not in ("cancelled", "skipped")]
         ensaio = dict(feitos[0] if feitos else {"conclusion": None, "createdAt": None},
                       em_curso=bool(rr) and rr[0].get("status") != "completed")
     segredos = {s: os.environ.get(f"TEM_{s}", "").strip().lower() == "true" for s in SEGREDOS_DA_NOITE}
