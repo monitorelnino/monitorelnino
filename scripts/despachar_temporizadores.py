@@ -280,8 +280,8 @@ def plano_de_disparo(registro: dict, execucoes_por_workflow: dict, agora: dt.dat
     """
     fora = []
     for t in (registro or {}).get("temporizadores") or []:
-        execucoes = (execucoes_por_workflow or {}).get(t.get("workflow")) or []
-        if esta_devido(t, execucoes, agora):
+        execucoes = (execucoes_por_workflow or {}).get(t.get("workflow"), [])
+        if execucoes is not None and esta_devido(t, execucoes, agora):   # None: a API não respondeu
             fora.append({"id": t.get("id"), "workflow": t.get("workflow"),
                          "entradas": ((t.get("recuperacao") or {}).get("entradas") or {}),
                          "chave": chave_de_idempotencia(t, agora),
@@ -335,16 +335,22 @@ def _gh(args: list, timeout: int = 120) -> str:
         return ""
 
 
-def execucoes_de(workflow: str, limite: int = 20) -> list:
-    """As execuções recentes do workflow, pela API."""
+def execucoes_de(workflow: str, limite: int = 20):
+    """As execuções recentes do workflow, pela API; None quando a API não respondeu.
+
+    02/12/2026: o erro do `gh` virava "nenhuma execução", o temporizador ficava devido a cada tique e o
+    ensaio real foi disparado oito vezes em 23 minutos, cada pendente cancelando o anterior (F37 de novo,
+    agora no despachante). Leitura que falhou não é fila vazia: sem leitura, nada se dispara.
+    """
+    from checagem_pre_noite import _gh_json
+    erros = []
     # 08/10/2026 (A2-17): `--branch main`. Sem isso, um disparo de ensaio contava como execução
     # da rotina e o despachante não recuperava o temporizador que de fato não rodou.
-    saida = _gh(["run", "list", "--workflow", workflow, "--branch", "main", "--limit", str(limite),
-                 "--json", "databaseId,createdAt,status,conclusion,event,workflowDatabaseId"])
-    try:
-        bruto = json.loads(saida) if saida.strip() else []
-    except json.JSONDecodeError:
-        return []
+    bruto = _gh_json(["run", "list", "--workflow", workflow, "--branch", "main", "--limit", str(limite),
+                      "--json", "databaseId,createdAt,status,conclusion,event,workflowDatabaseId"], erros)
+    if bruto is None:
+        print(f"  ? {workflow}: sem leitura ({erros[-1] if erros else 'sem resposta'}); nada a disparar")
+        return None
     # A contagem de jobs só é consultada na execução MAIS RECENTE e só quando ela falhou: é o que
     # distingue "o GitHub rejeitou o arquivo" (zero jobs) de "o teste reprovou" (jobs > 0). Uma
     # chamada por workflow, não vinte.
@@ -486,6 +492,8 @@ def _autoteste() -> int:
     plano = plano_de_disparo(reg, {"a.yml": [{"createdAt": "2026-10-04T01:10:00Z"}]}, agora)
     ok("o plano traz só o que está devido",
        [x["id"] for x in plano] == ["outro"])
+    ok("leitura que falhou (None) não é fila vazia: nada se dispara",
+       plano_de_disparo(reg, {"a.yml": [{"createdAt": "2026-10-04T01:10:00Z"}], "b.yml": None}, agora) == [])
     ok("o plano carrega o atraso e a gravidade",
        plano[0]["atraso_min"] == 93 and plano[0]["gravidade"] == "alta")
     dois_no_mesmo = {"temporizadores": [
@@ -647,6 +655,8 @@ def despachar(origem: str, relatorio: bool = False, silencioso: bool = False) ->
         # O relógio (01:08) e o tique da válvula (01:09) dispararam a noite inteira duas vezes,
         # e a 2ª cópia do DOE perdeu o commit (`saude_sinais.json`). Reconfere item a item.
         execucoes[item["workflow"]] = execucoes_de(item["workflow"])
+        if execucoes[item["workflow"]] is None:
+            continue
         if item["id"] not in {x["id"] for x in plano_completo(reg, execucoes, feitos, agora)}:
             print(f"  = {item['id']} ({item['workflow']}): outro observador já disparou")
             continue

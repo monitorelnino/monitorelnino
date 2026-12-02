@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-02 · #2308 · Despachante: leitura que falhou não é fila vazia
+
+O despachante dos temporizadores tratava a falha de leitura da API do GitHub como "nenhuma execução" e redisparava o ensaio real a cada tique (oito vezes em 23 minutos). Agora, sem leitura, nada se dispara. A checagem pré-noite deixa de ler execução cancelada como resultado do dia, e a prévia registra a causa quando o deploy falha.
+
 ## 2026-12-02 · #2304 · Cartão PNSB: fonte na página do IBGE e aberturas citam o cartão
 
 Em Para gestores, o link da fonte do cartão de chuva, drenagem e resíduos passa a levar à página da Pesquisa Nacional de Saneamento Básico no IBGE, no lugar da pasta de arquivos. As duas frases de abertura da página agora citam o que foi informado ao IBGE sobre drenagem, enchentes e resíduos.
