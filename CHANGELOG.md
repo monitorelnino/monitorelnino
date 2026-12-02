@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-02 · #2299 · Dados: varredura do ciclo no Diário Oficial dos Municípios do Piauí
+
+Seis decretos municipais de situação de emergência entram na base (Cristino Castro, Fronteiras, Manoel Emídio, Murici dos Portelas, Padre Marcos e Vera Mendes), com 31 pistas de plano de contingência; 151 cidades com publicação no portal, 71 sem.
 ## 2026-12-02 · #2297 · Saúde: cartão de internações por asma e DPOC
 Entra na segunda camada de desfechos, família fogo, o cartão de internações por asma, DPOC e outras doenças crônicas das vias aéreas inferiores (CID-10 J40 a J47), lido do SIH/SUS após a releitura completa: valor por 100 mil do último mês consolidado do território sobre a faixa habitual da época. AC e RR declaram a lacuna. +3/−3 linhas.
 
