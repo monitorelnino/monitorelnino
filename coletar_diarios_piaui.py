@@ -31,12 +31,12 @@ import html as html_lib
 import re, sys, time, urllib.parse
 from html.parser import HTMLParser
 
-from coletores_base import (carimbar_atos, preservar_evidencia, log_busca, registrar_lacuna, desde_de,
+from coletores_base import (buscar, carimbar_atos, preservar_evidencia, log_busca, registrar_lacuna, desde_de,
                             marcar_fonte_consultada, referencia_ibge, ler, gravar, rodar_autoteste, hoje_editorial,
                             normalizar_nome, INICIO_DO_CICLO, RAIZ)
-from coletar_diarios_consorciados import nova_sessao, sessao_get, sessao_post
+from coletar_diarios_consorciados import nova_sessao, sessao_get, sessao_post, extrair_texto_pdf
 from coletar_diarios_municipais import classificar_trechos
-from coletar_diarios_dosp import trechos_do_texto, ler_edicao
+from coletar_diarios_dosp import trechos_do_texto
 from coletar_diarios_agape import br
 from scripts.pistas import gravar_lote
 
@@ -240,6 +240,13 @@ class Portal:
                 break
             linhas += mais
         return linhas
+
+
+def ler_edicao(url: str) -> tuple:
+    """(bytes, texto) da página da edição. 02/12/2026: o leitor dos diários (pypdf, na ordem das colunas); o
+    pdfplumber junta as duas colunas linha a linha e o Decreto 025/2026 de Fronteiras saía entrelaçado."""
+    bruto = buscar(url, timeout=90, origem="coletar_diarios_piaui")
+    return bruto, extrair_texto_pdf(bruto)
 
 
 def coletar(desde: str = INICIO_DO_CICLO, limite: int = None, portal=None, ler_documento_fn=None,

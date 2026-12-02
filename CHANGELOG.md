@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-02 · #2293 · Piauí: leitor dos diários na ordem das colunas
+
+O coletor do Diário Oficial dos Municípios do Piauí lia a página com o pdfplumber, que junta as duas colunas linha a linha; decretos como o 025/2026 de Fronteiras saíam entrelaçados com o ato vizinho e não eram reconhecidos. Passa a usar o leitor dos diários consorciados (pypdf, na ordem das colunas).
+
 ## 2026-12-02 · #2292 · Piauí: evidência só do documento que deu ato ou pista
 O leitor do diário dos municípios do Piauí guardava como evidência todas as páginas de edição que lia, inclusive as sem decreto nem plano. Na varredura do ciclo, 1.873 páginas passaram de 2 GB e o envio dos dados foi recusado. Agora só se guarda a página em que se acha decreto de emergência ou plano de contingência.
 ## 2026-12-01 · #2290 · Buscador 2: queda de rede não se repete no mesmo run
