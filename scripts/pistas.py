@@ -151,11 +151,7 @@ def dias_na_fila(p: dict, hoje_iso: str):
     return None if d is None else (dt.date.fromisoformat(hoje_iso) - d).days
 
 
-def _sem_acento(s: str) -> str:
-    """Minúsculas e sem acento, para casar sinal com texto. Função pura."""
-    import unicodedata
-    bruto = unicodedata.normalize("NFKD", str(s or "").lower())
-    return "".join(c for c in bruto if not unicodedata.combining(c))
+from buscador2 import sem_acento as _sem_acento   # minúsculas e sem acento; uma cópia só (02/12/2026)
 
 
 def classificar_tipo(pista: dict) -> str:

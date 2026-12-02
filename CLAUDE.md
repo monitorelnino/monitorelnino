@@ -60,7 +60,8 @@ governança; o mais restritivo prevalece) · `.github/workflows/portoes.yml` (li
   (4) portão novo só se nenhum existente cobre, de preferência substituindo um redundante.
 - Função que já existe (prazo, janela, `.feito`, reaplicação, commit, resolvedor, verificador de texto)
   não se copia: o outro lugar passa a usá-la.
-- Todo PR declara linhas líquidas (+/−); PR de correção com saldo positivo diz por quê em uma linha.
+- Todo PR declara linhas líquidas (+/−) e termina com saldo de .py/.js menor ou igual a zero: o que
+  acrescenta, corta no mesmo PR (editoria, 02/12/2026; portão `medir_codigo.py --saldo`).
   Plano: `robo-registro/notas/HANDOVER_CONSOLIDACAO_13-10-2026.md`.
 
 ## Publicação e quem faz o quê

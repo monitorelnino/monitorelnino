@@ -9,6 +9,13 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-02 · #2311 · Saldo de código menor ou igual a zero em todo PR
+
+Todo PR passa a terminar com saldo de linhas de código menor ou igual a zero: o que acrescenta, corta no mesmo PR. Um portão reprova o PR com saldo positivo. Este PR cumpre a regra unificando duas funções repetidas em vários scripts.
+## 2026-12-02 · #2306 · Redução: história do validar_workflows.py ao HISTORICO (−130)
+
+Os 18 blocos de comentário de história de `scripts/validar_workflows.py` viram uma linha de regra cada; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. AST idêntica, sem mudança de comportamento. Código −130 linhas; medida 108.969 → 108.839.
+
 ## 2026-12-02 · #2308 · Despachante: leitura que falhou não é fila vazia
 
 O despachante dos temporizadores tratava a falha de leitura da API do GitHub como "nenhuma execução" e redisparava o ensaio real a cada tique (oito vezes em 23 minutos). Agora, sem leitura, nada se dispara. A checagem pré-noite deixa de ler execução cancelada como resultado do dia, e a prévia registra a causa quando o deploy falha.

@@ -36,7 +36,7 @@ USO
   python3 scripts/verificar_tamanho_dos_dados.py --contra HEAD~1
 """
 import pathlib
-import subprocess
+from _versionados import git as _git
 import sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -123,11 +123,6 @@ def cresceu_demais(antes: dict, agora: dict, limite: float = CRESCIMENTO_MAXIMO,
             fora.append(f"{caminho}: {mb(antes_b)} MB → {mb(depois)} MB "
                         f"(+{round(taxa * 100)}% numa execução)")
     return fora
-
-
-def _git(*args):
-    return subprocess.run(["git", *args], cwd=str(RAIZ), capture_output=True, text=True,
-                          timeout=120)
 
 
 def tamanhos_em(revisao: str) -> dict:

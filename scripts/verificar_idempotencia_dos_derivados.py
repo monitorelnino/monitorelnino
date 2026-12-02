@@ -30,6 +30,7 @@ USO
 """
 import pathlib
 import subprocess
+from _versionados import git as _git
 import sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -83,11 +84,6 @@ def derivados_sem_politica(escritos, sabe_resolver, refaz_do_zero) -> list:
     Arquivo que a cadeia reescreve mas não refaz do zero (lê a si mesmo) é fonte, não derivado."""
     return sorted(c for c in escritos
                   if str(c).startswith(COMMITADO_PELO_ELO) and not sabe_resolver(c) and refaz_do_zero(c))
-
-
-def _git(*args):
-    return subprocess.run(["git", *args], cwd=str(RAIZ), capture_output=True, text=True,
-                          timeout=300)
 
 
 def caminhos_do_manifesto(texto: str) -> list:

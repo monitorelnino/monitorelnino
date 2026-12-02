@@ -2,10 +2,12 @@
 """Medida do código — linha de base da consolidação (HANDOVER_CONSOLIDACAO_13-10-2026, item 1).
 
 Imprime linhas de .py/.js por pasta, os maiores scripts, funções de mesmo nome em arquivos
-distintos (candidatas a um lugar só) e os portões por perfil. Informação, não portão: não reprova.
+distintos (candidatas a um lugar só) e os portões por perfil. `--saldo` é portão (editoria, 02/12/2026):
+todo PR termina com saldo de .py/.js menor ou igual a zero contra a `main`; o que acrescenta, corta no PR.
 
   python3 scripts/medir_codigo.py            # imprime
   python3 scripts/medir_codigo.py --gravar   # regrava docs/MEDIDA_DO_CODIGO.md
+  python3 scripts/medir_codigo.py --saldo    # portão: saldo da mudança contra origin/main
 """
 import collections
 import pathlib
@@ -39,6 +41,12 @@ def medir(caminhos: list, ler) -> dict:
     repetidas = {k: sorted(v) for k, v in onde.items() if len(v) > 1}
     return {"arquivos": len(caminhos), "linhas": sum(por_arquivo.values()),
             "por_pasta": dict(por_pasta), "por_arquivo": por_arquivo, "repetidas": repetidas}
+
+
+def saldo(numstat: str) -> int:
+    """Linhas acrescentadas menos removidas num `git diff --numstat` de .py/.js. Função pura."""
+    return sum(int(a) - int(r) for a, r, *_ in (l.split("\t") for l in numstat.splitlines())
+               if a.isdigit() and r.isdigit())
 
 
 def portoes() -> collections.Counter:
@@ -79,7 +87,9 @@ def _autoteste() -> int:
     casos = {"conta linhas por pasta": m["por_pasta"] == {"(raiz)": 4, "scripts": 2, "assets": 2},
              "acha a função repetida entre py e js": m["repetidas"] == {
                  "f": ["a.py", "assets/c.js", "scripts/b.py"]},
-             "nome comum (main) não conta": "main" not in m["repetidas"]}
+             "nome comum (main) não conta": "main" not in m["repetidas"],
+             "saldo soma acrescentadas menos removidas": saldo("10\t3\ta.py\n0\t20\tb.js") == -13,
+             "saldo ignora binário": saldo("-\t-\tx.js\n2\t0\ty.py") == 2}
     for nome, ok in casos.items():
         print(("  ✓ " if ok else "  ✗ ") + nome)
     bom = all(casos.values())
@@ -90,6 +100,12 @@ def _autoteste() -> int:
 def main() -> int:
     if "--autoteste" in sys.argv:
         return _autoteste()
+    if "--saldo" in sys.argv:
+        from _versionados import git
+        base = git("merge-base", "origin/main", "HEAD").stdout.strip()
+        n = saldo(git("diff", "--numstat", base, "--", "*.py", "*.js", ":!evidencias", ":!node_modules").stdout)
+        print(f"{'✓' if n <= 0 else '✗ corte o excesso neste PR —'} SALDO DE CÓDIGO: {n:+d} linhas de .py/.js")
+        return 0 if base and n <= 0 else 1
     m = medir(arquivos(), lambda c: (RAIZ / c).read_text(encoding="utf-8", errors="replace"))
     texto = relatorio(m, portoes(), len(list((RAIZ / ".github" / "workflows").glob("*.yml"))))
     if "--gravar" in sys.argv:
