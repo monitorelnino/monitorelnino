@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>02/12/2026 · Despachante: leitura que falhou não é fila vazia</dt>
+      <dd>O despachante dos temporizadores tratava a falha de leitura da API do GitHub como &quot;nenhuma execução&quot; e redisparava o ensaio real a cada tique (oito vezes em 23 minutos). Agora, sem leitura, nada se dispara. A checagem pré-noite deixa de ler execução cancelada como resultado do dia, e a prévia registra a causa quando o deploy falha.</dd>
       <dt>02/12/2026 · Cartão PNSB: fonte na página do IBGE e aberturas citam o cartão</dt>
       <dd>Em Para gestores, o link da fonte do cartão de chuva, drenagem e resíduos passa a levar à página da Pesquisa Nacional de Saneamento Básico no IBGE, no lugar da pasta de arquivos. As duas frases de abertura da página agora citam o que foi informado ao IBGE sobre drenagem, enchentes e resíduos.</dd>
       <dt>02/12/2026 · Cartão do município: chuva, drenagem e resíduos informados ao IBGE</dt>
@@ -162,8 +164,6 @@
       <dd>Consolidação: os comentários de história da rodada semanal (cadência, teto por etapa, ordem carimbo → derivados → portões, corte) viram uma linha de regra cada; datas e incidentes passam a `docs/HISTORICO_DE_REGIMES.md`. Sem mudança de comportamento: AST idêntica, ensaio da noite verde. Código −123 linhas líquidas.</dd>
       <dt>27/11/2026 · Válvula recusa ramo que parte de main velha</dt>
       <dd>Dois lotes do Buscador 2 (26 e 27/11) nasceram de um `origin/main` local parado em 24/11 e rodaram código antigo, sem SearXNG: 2.711 pistas fechadas, nenhuma resolvida. A válvula agora recusa o ramo quando a `main` tem commit que ele não tem há mais de 6 h.</dd>
-      <dt>27/11/2026 · Reconhecimentos federais lidos pela edição do DOU quando a consulta cai</dt>
-      <dd>A consulta do Diário Oficial da União respondeu 502 ao coletor por dias, e reconhecimentos de 20 a 26/11 (entre eles a calamidade de Tupanciretã) ficaram fora. Agora, quando a consulta cai, o coletor lê a edição de cada dia dos últimos 14, que tem endereço fixo; 502 e 504 passam a acionar a ponte no Brasil, como o 403.</dd>
     </dl>
   </section>
 </main>
