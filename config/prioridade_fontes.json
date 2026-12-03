@@ -247,5 +247,54 @@
         "ausente": "nao_se_aplica"
       }
     }
+  },
+  "siconfi_2025": {
+    "eixo": "fiscal",
+    "fonte": "Tesouro Nacional, Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (SICONFI), API de dados abertos",
+    "licenca": "dado público do Tesouro Nacional, reprodução com citação da fonte",
+    "referencia": "exercício de 2025 (DCA; RREO do 6º bimestre)",
+    "tipo": "siconfi",
+    "consultas": {
+      "dca_despesa": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-E&id_ente={ibge}",
+      "dca_receita": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-C&id_ente={ibge}",
+      "rreo_rcl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2025&nr_periodo=6&co_tipo_demonstrativo=RREO&no_anexo=RREO-Anexo%2003&id_ente={ibge}"
+    },
+    "variaveis": {
+      "receita_corrente_liquida": {
+        "nome": "Receita corrente líquida, últimos 12 meses",
+        "unidade": "R$",
+        "consulta": "rreo_rcl",
+        "conta": "RECEITA CORRENTE LÍQUIDA",
+        "coluna": "TOTAL (ÚLTIMOS 12 MESES)"
+      },
+      "receita_tributaria_propria": {
+        "nome": "Impostos, taxas e contribuições de melhoria, receita bruta realizada",
+        "unidade": "R$",
+        "consulta": "dca_receita",
+        "conta": "1.1.0.0.00.0.0 ",
+        "coluna": "Receitas Brutas Realizadas"
+      },
+      "despesa_06_182": {
+        "nome": "Despesa liquidada na subfunção 06.182 (defesa civil)",
+        "unidade": "R$",
+        "consulta": "dca_despesa",
+        "conta": "06.182 ",
+        "coluna": "Despesas Liquidadas"
+      },
+      "despesa_17": {
+        "nome": "Despesa liquidada na função 17 (saneamento)",
+        "unidade": "R$",
+        "consulta": "dca_despesa",
+        "conta": "17 - ",
+        "coluna": "Despesas Liquidadas"
+      },
+      "despesa_18": {
+        "nome": "Despesa liquidada na função 18 (gestão ambiental)",
+        "unidade": "R$",
+        "consulta": "dca_despesa",
+        "conta": "18 - ",
+        "coluna": "Despesas Liquidadas"
+      }
+    }
   }
 }
