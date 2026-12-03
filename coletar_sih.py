@@ -468,15 +468,7 @@ def autoteste() -> int:
     # ---- gravação na forma comum (fixtures; ler, gravar, listar, baixar e decodificar são falsos)
     gravados, lidos_n = {}, []
 
-    def fake_ler(c):
-        if c == "municipios_ibge_referencia.json":
-            return [{"codigo_ibge": f"{i + 11}00000", "uf": u} for i, u in enumerate(UFS)]
-        if c == "populacao_censo2022.json":
-            return {f"{i + 11}00000": 100000 for i in range(27)}
-        return gravados.get(c)
-
-    def fake_gravar(c, obj, **_kw):
-        gravados[c] = obj
+    fake_ler, fake_gravar = __import__("desfechos_sus").banco_de_teste(gravados, UFS)
 
     meses = ("2025-07", "2025-08")
     listagem = [(f"RD{u}{m[2:4]}{m[5:]}.dbc", 1000) for u in UFS for m in meses]
