@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2347 · Saúde: catálogo de desfechos pelo disco
+
+O status de cada desfecho de saúde passa a sair do arquivo em disco e da data do dado. Entram conjuntivite e infecções de pele (atenção primária), abandono do tratamento da tuberculose e surtos de doenças de transmissão hídrica e alimentar, e cada desfecho diz o plano e a página que o nomeiam.
+
 ## 2026-12-03 · #2343 · Log que só acrescenta passa no portão de tamanho
 
 O registro mensal de buscas que cresce por acréscimo deixa de ser reprovado como duplicação, mesmo com linhas iguais (cada uma é uma tentativa). Arquivo concatenado a si mesmo continua reprovado.
