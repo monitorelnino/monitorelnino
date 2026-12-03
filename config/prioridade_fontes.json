@@ -1,0 +1,251 @@
+{
+  "_governanca": "Fontes municipais do índice de prioridade de investimento em adaptação (handover da central de 03/12/2026, robo-registro notas/HANDOVER_DADOS_PRIORIDADE_03-12-2026.md). Só camada de dado (D1): nenhuma página, cartão, figura, texto, feed ou PDF lê data/prioridade/, e nenhum índice a usa (D2, peso zero; portão `prioridade` em scripts/verificar_regras_de_dado.py). Sem cálculo de índice (D3). Uma fonte nova é uma entrada nova aqui; `coletar_prioridade.py` coleta, grava a consulta (D5) e o motivo de cada nulo (D4).",
+  "censo2022": {
+    "eixo": "social",
+    "fonte": "IBGE, Censo Demográfico 2022, Sistema IBGE de Recuperação Automática (SIDRA)",
+    "licenca": "dado público do IBGE, reprodução com citação da fonte",
+    "referencia": "2022",
+    "tipo": "sidra",
+    "variaveis": {
+      "populacao": {
+        "nome": "População residente",
+        "unidade": "pessoas",
+        "tabela": 4714,
+        "v": 93
+      },
+      "pop_0_4": {
+        "nome": "População de 0 a 4 anos",
+        "unidade": "pessoas",
+        "tabela": 9514,
+        "v": 93,
+        "c": {
+          "2": [
+            6794
+          ],
+          "286": [
+            113635
+          ],
+          "287": [
+            93070
+          ]
+        }
+      },
+      "pop_60_mais": {
+        "nome": "População de 60 anos ou mais",
+        "unidade": "pessoas",
+        "tabela": 9514,
+        "v": 93,
+        "c": {
+          "2": [
+            6794
+          ],
+          "286": [
+            113635
+          ],
+          "287": [
+            93095,
+            93096,
+            93097,
+            93098,
+            49108,
+            49109,
+            60040,
+            60041,
+            6653
+          ]
+        }
+      },
+      "domicilios": {
+        "nome": "Domicílios particulares permanentes ocupados",
+        "unidade": "domicílios",
+        "tabela": 6803,
+        "v": 381,
+        "c": {
+          "1821": [
+            72129
+          ]
+        }
+      },
+      "dom_agua_rede_principal": {
+        "nome": "Domicílios ligados à rede geral de água e que a usam como forma principal",
+        "unidade": "domicílios",
+        "tabela": 6803,
+        "v": 381,
+        "c": {
+          "1821": [
+            72144
+          ]
+        }
+      },
+      "dom_agua_sem_rede": {
+        "nome": "Domicílios sem ligação à rede geral de água",
+        "unidade": "domicílios",
+        "tabela": 6803,
+        "v": 381,
+        "c": {
+          "1821": [
+            72153
+          ]
+        }
+      },
+      "dom_agua_carro_pipa": {
+        "nome": "Domicílios com carro-pipa como forma principal de abastecimento",
+        "unidade": "domicílios",
+        "tabela": 6803,
+        "v": 381,
+        "c": {
+          "1821": [
+            72149,
+            72157
+          ]
+        }
+      },
+      "dom_esgoto_rede": {
+        "nome": "Domicílios com esgoto em rede geral, rede pluvial ou fossa ligada à rede",
+        "unidade": "domicílios",
+        "tabela": 6805,
+        "v": 381,
+        "c": {
+          "11558": [
+            46290
+          ]
+        }
+      },
+      "dom_esgoto_fossa_nao_ligada": {
+        "nome": "Domicílios com fossa séptica ou fossa filtro não ligada à rede",
+        "unidade": "domicílios",
+        "tabela": 6805,
+        "v": 381,
+        "c": {
+          "11558": [
+            72112
+          ]
+        }
+      },
+      "dom_esgoto_rudimentar_vala_rio_outra": {
+        "nome": "Domicílios com fossa rudimentar, vala, rio, lago, córrego, mar ou outra forma",
+        "unidade": "domicílios",
+        "tabela": 6805,
+        "v": 381,
+        "c": {
+          "11558": [
+            72113,
+            92858,
+            72114,
+            72115
+          ]
+        }
+      },
+      "dom_sem_banheiro": {
+        "nome": "Domicílios sem banheiro nem sanitário",
+        "unidade": "domicílios",
+        "tabela": 6805,
+        "v": 381,
+        "c": {
+          "11558": [
+            92861
+          ]
+        }
+      },
+      "pop_favelas": {
+        "nome": "População residente em favelas e comunidades urbanas",
+        "unidade": "pessoas",
+        "tabela": 9887,
+        "v": 9612,
+        "c": {
+          "3": [
+            59993
+          ]
+        }
+      }
+    }
+  },
+  "capag_municipios": {
+    "eixo": "fiscal",
+    "fonte": "Tesouro Nacional, Capacidade de Pagamento de Municípios (Tesouro Transparente)",
+    "licenca": "Licença Aberta para Bases de Dados (ODbL), conforme o catálogo do Tesouro Transparente",
+    "referencia": "posição de 01/09/2026, aba Prévia da CAPAG (ano base 2025)",
+    "tipo": "planilha",
+    "url": "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/9dbb54de-508e-4c25-b10f-f887e214d660/download/capag-municipios-posicao-2026-set-1.xlsx",
+    "aba": "Prévia da CAPAG",
+    "cabecalho": 2,
+    "chave": "Código Município Completo",
+    "variaveis": {
+      "capag": {
+        "nome": "Classificação CAPAG",
+        "unidade": "classe (A+ a D)",
+        "coluna": "CAPAG"
+      },
+      "indicador_1": {
+        "nome": "Indicador 1: endividamento",
+        "unidade": "razão",
+        "coluna": "Indicador 1"
+      },
+      "nota_1": {
+        "nome": "Classe do indicador 1",
+        "unidade": "classe",
+        "coluna": "Nota 1"
+      },
+      "indicador_2": {
+        "nome": "Indicador 2: poupança corrente",
+        "unidade": "razão",
+        "coluna": "Indicador 2"
+      },
+      "nota_2": {
+        "nome": "Classe do indicador 2",
+        "unidade": "classe",
+        "coluna": "Nota 2"
+      },
+      "indicador_3": {
+        "nome": "Indicador 3: liquidez",
+        "unidade": "razão",
+        "coluna": "Indicador 3"
+      },
+      "nota_3": {
+        "nome": "Classe do indicador 3",
+        "unidade": "classe",
+        "coluna": "Nota 3"
+      },
+      "icf": {
+        "nome": "Índice de qualidade da informação contábil e fiscal (ICF)",
+        "unidade": "classe",
+        "coluna": "ICF"
+      },
+      "origem": {
+        "nome": "Origem da classificação final",
+        "unidade": "texto",
+        "coluna": "Origem da Nota Final"
+      }
+    }
+  },
+  "atlas_desastres": {
+    "eixo": "risco",
+    "fonte": "Ministério da Integração e do Desenvolvimento Regional, Atlas Digital de Desastres no Brasil (registros do S2iD)",
+    "licenca": "dado público federal, reprodução com citação da fonte",
+    "referencia": "1991–2025, banco consolidado v1.1 de 06/08/2026",
+    "tipo": "atlas",
+    "url": "https://atlasdigital.mdr.gov.br/arquivos/2026/BD_Atlas_1991_2025_v1.1_2026.08.06_Consolidado.csv",
+    "codificacao": "latin-1",
+    "somas": [
+      "DH_MORTOS",
+      "DH_total_danos_humanos_diretos",
+      "DH_AFETADOS_SECA_ESTIAGEM",
+      "DH_OUTROS AFETADOS",
+      "DM_total_danos_materiais",
+      "PEPL_total_publico",
+      "PEPR_total_privado"
+    ],
+    "variaveis": {
+      "serie": {
+        "nome": "Registros por ano do evento, Cobrade e grupo: [ano, Cobrade, grupo, registros, DH_MORTOS, DH_total_danos_humanos_diretos, DH_AFETADOS_SECA_ESTIAGEM, DH_OUTROS AFETADOS, DM_total_danos_materiais, PEPL_total_publico, PEPR_total_privado] (somas dos campos preenchidos, nos nomes de coluna da fonte)",
+        "unidade": "registros; pessoas; R$, conforme a coluna da fonte",
+        "ausente": []
+      },
+      "primeiro_registro": {
+        "nome": "Ano do primeiro registro do município no S2iD (derivado da série do Atlas)",
+        "unidade": "ano",
+        "ausente": "nao_se_aplica"
+      }
+    }
+  }
+}
