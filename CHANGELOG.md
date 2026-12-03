@@ -20,6 +20,9 @@ Setenta e cinco blocos de comentário de história em `juiz.py`, `recalcular_mar
 
 O log mensal de buscas que cresce com execuções novas deixa de ser reprovado como duplicação: o portão passa a ler o `.jsonl` linha a linha, e só linhas únicas novas absolvem.
 
+## 2026-12-03 · #2334 · Gravação cria a pasta do arquivo
+A gravação atômica dos dados passa a criar a pasta de destino quando ela ainda não existe; a primeira coleta da camada de prioridade falhava por isso. Três coletores que criavam a pasta por conta própria deixam de fazê-lo.
+
 ## 2026-12-03 · #2326 · Buscador 2: motor mudo não fecha pista
 
 O Buscador 2 não fecha mais pista porque o motor de busca ficou sem resposta. Antes, cada busca vazia contava como tentativa, e 455 pistas fecharam como "sem resposta em três noites" numa rodada em que o motor não devolveu nada. Agora a decisão vai para o fim da rodada: só conta tentativa se o motor respondeu algo nela; motor mudo na rodada inteira volta no dia seguinte. Registro F112 nas falhas da noite.

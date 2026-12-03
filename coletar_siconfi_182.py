@@ -210,7 +210,6 @@ def gravar_registro(registro: dict) -> None:
     """
     registro["gerado_em"] = hoje()
     registro["resumo"] = calcular_resumo(registro)
-    DESTINO.parent.mkdir(parents=True, exist_ok=True)
     gravar(DESTINO.relative_to(RAIZ / "data").as_posix(), registro)   # §229
     r = registro["resumo"]
     print(f"→ {DESTINO.relative_to(RAIZ)}: {r['consultados']} consultado(s), "
@@ -427,7 +426,6 @@ def main() -> int:
         return autoteste()
     if "--semear" in args:
         reg = esqueleto()
-        DESTINO.parent.mkdir(parents=True, exist_ok=True)
         gravar(DESTINO.relative_to(RAIZ / "data").as_posix(), reg)   # §229
         print(f"→ {DESTINO.relative_to(RAIZ)} semeado (vazio, com a governança declarada).")
         return 0
