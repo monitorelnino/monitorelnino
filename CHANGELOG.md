@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2341 · Renderizador com prazo único
+
+A leitura de página pelo navegador passa a fazer uma navegação só, com prazo abaixo do teto de quem a chama. Em quarenta e três sites de prefeitura, o processo era interrompido antes de responder.
 ## 2026-12-03 · #2348 · Portão de tamanho aceita o log unido
 
 O registro de buscas unido pela base comum, com as linhas dos dois lados intercaladas, deixa de ser tomado por duplicação: vale que todo o registro antigo siga no novo.
