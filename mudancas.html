@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>03/12/2026 · Prioridade: CAPAG e Atlas de Desastres</dt>
+      <dd>A camada de dado do índice de prioridade passa a ler a Capacidade de Pagamento dos municípios (Tesouro, posição de 01/09/2026) e o Atlas Digital de Desastres 1991–2025 por município, ano e tipo, com o ano do primeiro registro no S2iD. A MUNIC e o ICM passam a usar o mesmo leitor de planilha.</dd>
       <dt>03/12/2026 · Prioridade: camada de dado e Censo 2022</dt>
       <dd>Novo coletor declarativo grava em `data/prioridade/` os dados municipais da pesquisa do índice de prioridade de investimento em adaptação, com consulta, data e motivo de cada nulo; o primeiro é o Censo 2022 (idade, água, esgoto, favelas). Peso zero e fora do site: um portão reprova qualquer página ou índice que leia o diretório.</dd>
       <dt>03/12/2026 · Fila não humana: sai o prazo do estoque vencido</dt>
@@ -162,8 +164,6 @@
       <dd>O DOU responde 404 desde 16/11. O relatório oficial do S2iD (Reconhecimentos Vigentes, 28/11) passa a ser fonte de reconhecimento, canal `S2iD`, com evidência preservada: 344 reconhecimentos com ocorrência desde 29/06 que faltavam (343 emergências, 1 calamidade: Tupanciretã/RS). Municípios sob decreto ou reconhecimento: 1.539; com nível: 1.362.</dd>
       <dt>29/11/2026 · Buscador 2: rótulo correto para gov.br raiz</dt>
       <dd>O `www.gov.br` (raiz, sem caminho federal da lista) passa a cair como &quot;domínio público fora da lista fechada&quot;, e não como &quot;domínio não oficial&quot;. A decisão de descarte não muda; o motivo registrado, que o efeito do Buscador 2 reporta, passa a ser o certo (334 descartes). Autoteste do buscador: 30 casos.</dd>
-      <dt>28/11/2026 · Redução: história do `verificar_consistencia.py` ao HISTORICO</dt>
-      <dd>Comentários datados do portão de consistência viram uma linha de regra; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. Nenhuma mudança de comportamento (AST idêntica). Código +28/−93 (−65 líquidas).</dd>
     </dl>
   </section>
 </main>
