@@ -1,0 +1,35 @@
+{
+  "_governanca": "Fontes municipais do índice de prioridade de investimento em adaptação (handover da central de 03/12/2026, robo-registro notas/HANDOVER_DADOS_PRIORIDADE_03-12-2026.md). Só camada de dado (D1): nenhuma página, cartão, figura, texto, feed ou PDF lê data/prioridade/, e nenhum índice a usa (D2, peso zero; portão `prioridade` em scripts/verificar_regras_de_dado.py). Sem cálculo de índice (D3). Uma fonte nova é uma entrada nova aqui; `coletar_prioridade.py` coleta, grava a consulta (D5) e o motivo de cada nulo (D4).",
+  "censo2022": {
+    "eixo": "social",
+    "fonte": "IBGE, Censo Demográfico 2022, Sistema IBGE de Recuperação Automática (SIDRA)",
+    "licenca": "dado público do IBGE, reprodução com citação da fonte",
+    "referencia": "2022",
+    "tipo": "sidra",
+    "variaveis": {
+      "populacao": {"nome": "População residente", "unidade": "pessoas", "tabela": 4714, "v": 93},
+      "pop_0_4": {"nome": "População de 0 a 4 anos", "unidade": "pessoas", "tabela": 9514, "v": 93,
+                  "c": {"2": [6794], "286": [113635], "287": [93070]}},
+      "pop_60_mais": {"nome": "População de 60 anos ou mais", "unidade": "pessoas", "tabela": 9514, "v": 93,
+                      "c": {"2": [6794], "286": [113635], "287": [93095, 93096, 93097, 93098, 49108, 49109, 60040, 60041, 6653]}},
+      "domicilios": {"nome": "Domicílios particulares permanentes ocupados", "unidade": "domicílios", "tabela": 6803, "v": 381,
+                     "c": {"1821": [72129]}},
+      "dom_agua_rede_principal": {"nome": "Domicílios ligados à rede geral de água e que a usam como forma principal", "unidade": "domicílios",
+                                  "tabela": 6803, "v": 381, "c": {"1821": [72144]}},
+      "dom_agua_sem_rede": {"nome": "Domicílios sem ligação à rede geral de água", "unidade": "domicílios", "tabela": 6803, "v": 381,
+                            "c": {"1821": [72153]}},
+      "dom_agua_carro_pipa": {"nome": "Domicílios com carro-pipa como forma principal de abastecimento", "unidade": "domicílios",
+                              "tabela": 6803, "v": 381, "c": {"1821": [72149, 72157]}},
+      "dom_esgoto_rede": {"nome": "Domicílios com esgoto em rede geral, rede pluvial ou fossa ligada à rede", "unidade": "domicílios",
+                          "tabela": 6805, "v": 381, "c": {"11558": [46290]}},
+      "dom_esgoto_fossa_nao_ligada": {"nome": "Domicílios com fossa séptica ou fossa filtro não ligada à rede", "unidade": "domicílios",
+                                      "tabela": 6805, "v": 381, "c": {"11558": [72112]}},
+      "dom_esgoto_rudimentar_vala_rio_outra": {"nome": "Domicílios com fossa rudimentar, vala, rio, lago, córrego, mar ou outra forma", "unidade": "domicílios",
+                                               "tabela": 6805, "v": 381, "c": {"11558": [72113, 92858, 72114, 72115]}},
+      "dom_sem_banheiro": {"nome": "Domicílios sem banheiro nem sanitário", "unidade": "domicílios", "tabela": 6805, "v": 381,
+                           "c": {"11558": [92861]}},
+      "pop_favelas": {"nome": "População residente em favelas e comunidades urbanas", "unidade": "pessoas", "tabela": 9887, "v": 9612,
+                      "c": {"3": [59993]}}
+    }
+  }
+}

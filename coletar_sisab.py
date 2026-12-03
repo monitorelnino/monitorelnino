@@ -357,11 +357,6 @@ def _t_municipios_offline_e_idempotente():
     return ok1 and not ok2 and escritos == [SAIDA_MUN] and pedidos == [[], ["2025", "2026"]]
 
 
-def _t_fonte_nao_escreve_banco():
-    from desfechos_sus import fonte_cita_banco
-    return not fonte_cita_banco(__file__)
-
-
 TESTES = {
     "formulário: ViewState, botão de CSV, competências, códigos": _t_formulario,
     "CSV: milhar, célula vazia é lacuna": _t_csv,
@@ -372,7 +367,7 @@ TESTES = {
     "CSV municipal: só acompanhados, um arquivo por UF e ano, célula vazia é lacuna": _t_csv_municipal,
     "série municipal offline; leitura igual não regrava": _t_municipios_offline_e_idempotente,
     "coleta ponta a ponta offline; série igual não regrava": _t_coletar_offline_e_idempotente,
-    "trava estrutural: não escreve nos arquivos do índice": _t_fonte_nao_escreve_banco,
+    "trava estrutural: não escreve nos arquivos do índice": lambda: not __import__("desfechos_sus").fonte_cita_banco(__file__),
 }
 
 if __name__ == "__main__":
