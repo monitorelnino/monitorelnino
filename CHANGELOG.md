@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2346 · Saúde: alertas e informes do Ministério
+
+Alertas epidemiológicos, informes de incêndios florestais, informes da Sala Nacional de Emergências Climáticas e centros de operações de emergência do Ministério da Saúde passam a ser lidos toda noite pela listagem pública, com o dia sem item novo registrado. Camada de pesquisa, sem página. Os diários municipais de quatro provedores passam a usar um laço só.
+
 ## 2026-12-03 · #2340 · Renderizador de páginas: cada falha diz a causa
 
 `_renderizar` (descobrir_planos.py) chamava de "saída não é JSON" todo erro: prazo de 180 s, node ausente, queda do Chromium. Agora a exceção traz o tipo, a falta de JSON traz o código e o fim do stderr, e o JSON é lido na última linha. Autoteste novo; saldo −1.
