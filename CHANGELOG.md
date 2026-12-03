@@ -9,6 +9,18 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2320 · Fontes abertas: alvos inexistente é erro
+O buscador de fontes abertas para o run quando o arquivo de alvos não existe em `data/`, em vez de terminar verde com nenhum município lido.
+## 2026-12-03 · #2318 · Portões de código só depois de publicação que rodou
+
+O job `portoes_de_codigo` do `Publicar dados` rodava também com `publicar` pulado, sobre a `main` ainda aguardando selo, e reprovava `mudancas.html` e derivados que só o publicador sela: 49 avisos abre-e-fecha no repositório privado. Agora roda só depois de publicação concluída.
+
+## 2026-12-03 · #2319 · Fontes abertas: rotas que não passam pelo site que recusa
+O arquivo da web (S16) e o Common Crawl (S25) passam a usar o endereço já confirmado pelo portal da prefeitura, sem pedir nada ao site que recusa o robô; os diários por associação (S19) incluem o DOM/SC e o da AMUNES; nova fonte S28 lê documentos publicados nas plataformas dos fornecedores de transparência.
+
+## 2026-12-03 · #2317 · Portal da prefeitura: todas as rotas antes de desistir
+A leitura do site da prefeitura passa a exigir metabuscador e renderizador no executor (a falta deles gravava falha falsa em 193 municípios), renderiza toda home que responde sem se identificar, aceita pela busca domínio fora de `.gov.br` com o nome do município e não deixa a cópia arquivada antiga apagar a recusa nem as falhas do site vivo; o 403 diz se a ponte viu a recusa também do Brasil.
+
 ## 2026-12-03 · #2316 · Buscador 2: página ausente fecha com lacuna datada
 
 Página 404 ou 410 no seguidor do Buscador 2 vira lacuna datada, e não queda de rede. Antes, a pista voltava ao reprocessamento a cada noite. Recusa da fonte e queda de rede continuam como estavam. Código: saldo de −1 linha de .py/.js, com imports duplicados e helpers copiados trocados pelo `buscador2`.

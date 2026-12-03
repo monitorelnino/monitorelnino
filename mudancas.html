@@ -44,6 +44,14 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>03/12/2026 · Portões de código só depois de publicação que rodou</dt>
+      <dd>O job `portoes_de_codigo` do `Publicar dados` rodava também com `publicar` pulado, sobre a `main` ainda aguardando selo, e reprovava `mudancas.html` e derivados que só o publicador sela: 49 avisos abre-e-fecha no repositório privado. Agora roda só depois de publicação concluída.</dd>
+      <dt>03/12/2026 · Fontes abertas: rotas que não passam pelo site que recusa</dt>
+      <dd>O arquivo da web (S16) e o Common Crawl (S25) passam a usar o endereço já confirmado pelo portal da prefeitura, sem pedir nada ao site que recusa o robô; os diários por associação (S19) incluem o DOM/SC e o da AMUNES; nova fonte S28 lê documentos publicados nas plataformas dos fornecedores de transparência.</dd>
+      <dt>03/12/2026 · Portal da prefeitura: todas as rotas antes de desistir</dt>
+      <dd>A leitura do site da prefeitura passa a exigir metabuscador e renderizador no executor (a falta deles gravava falha falsa em 193 municípios), renderiza toda home que responde sem se identificar, aceita pela busca domínio fora de `.gov.br` com o nome do município e não deixa a cópia arquivada antiga apagar a recusa nem as falhas do site vivo; o 403 diz se a ponte viu a recusa também do Brasil.</dd>
+      <dt>03/12/2026 · Buscador 2: página ausente fecha com lacuna datada</dt>
+      <dd>Página 404 ou 410 no seguidor do Buscador 2 vira lacuna datada, e não queda de rede. Antes, a pista voltava ao reprocessamento a cada noite. Recusa da fonte e queda de rede continuam como estavam. Código: saldo de −1 linha de .py/.js, com imports duplicados e helpers copiados trocados pelo `buscador2`.</dd>
       <dt>02/12/2026 · Saldo de código menor ou igual a zero em todo PR</dt>
       <dd>Todo PR passa a terminar com saldo de linhas de código menor ou igual a zero: o que acrescenta, corta no mesmo PR. Um portão reprova o PR com saldo positivo. Este PR cumpre a regra unificando duas funções repetidas em vários scripts.</dd>
       <dt>02/12/2026 · Redução: história do validar_workflows.py ao HISTORICO (−130)</dt>
@@ -156,14 +164,6 @@
       <dd>A leitura local de `evidencias/&lt;hash&gt;` seguia o cache txt antes do pdf; a produção relê o original. Com outra quebra de linha, o J7 recusava Salvador/BA, plano 2025 que a produção promove. Ordem corrigida (pdf, html, ocr.txt, txt), com duas travas novas. Só o paralelo muda (`data/paralelo_*`); índice, produção e páginas não.</dd>
       <dt>28/11/2026 · Válvula adiada pela guarda da janela sai vermelha</dt>
       <dd>Na válvula `coleta-dia/*`, a coleta que a guarda da janela barra (teto cruzando 01:00–09:00 UTC) passa a terminar vermelha: ninguém a redispara, e o run 46088017356 de 28/11 saiu verde sem coletar. Na `main` a guarda segue parando em sucesso, porque a reserva do despachante refaz o elo.</dd>
-      <dt>27/11/2026 · Pedido à ponte dos 294 portais com 403 de fora sem sonda do Brasil</dt>
-      <dd>294 portais de prefeitura gravados como recusa por 403 visto de fora, antes de a regra de 26/11 exigir a sonda da ponte, entram em `ponte_pedidos.json`. A ponte os busca do Brasil; o que abrir é relido pela cópia, e o que recusar também de lá fica recusa.</dd>
-      <dt>27/11/2026 · Nível de intensidade lido na portaria e na notícia preservadas</dt>
-      <dd>439 reconhecimentos federais sem tipo de declaração recebem &quot;situação de emergência&quot;, lido no texto preservado da portaria SEDEC/MIDR (106) ou da notícia do MIDR (333, sem estado de calamidade fora da frase padrão). Municípios com nível: 1.020 (II 1.013, III 7); 300 seguem sem nível, 173 deles sem evidência preservada.</dd>
-      <dt>27/11/2026 · Portal recusado com 403 de fora se relê pela cópia da ponte</dt>
-      <dd>O leitor do portal da prefeitura guardava como recusa o 403 visto de fora do país e não o refazia no mesmo dia, mesmo depois de a ponte trazer a página do Brasil. Agora a recusa com 403 cujo domínio tem cópia da ponte se refaz uma vez, pela cópia; recusa confirmada do Brasil e muro de robô continuam recusa.</dd>
-      <dt>27/11/2026 · Buscador 2 reabre as pistas que a busca de 24/11 fechou sem resultado</dt>
-      <dd>Um bug de 24/11 fez a busca no veículo do Buscador 2 devolver zero resultado, e 1.684 links do Google News foram fechados como &quot;redirecionamento não resolvido&quot; sem terem sido lidos. Agora essas pistas voltam à fila uma vez, com o título do arquivo. A busca tentada passa a ficar marcada, para não ser reaberta a cada rodada. Nada é apagado; o dado publicado não muda.</dd>
     </dl>
   </section>
 </main>
