@@ -52,6 +52,14 @@ DESFECHOS = {
         "criterio": "atendimento individual com CIAP-2 D11, D70 ou D73, ou CID-10 A00 a A09",
         "n_parciais": 2,
     },
+    # Quadro 2 do plano de seca (pele e olhos), códigos tirados da lista do formulário em 03/12/2026 (válvula 47198385588):
+    # CIAP-2 F70 e F71 (conjuntivite), S09, S10, S11, S76 e S84 (infecção de pele); CID-10 H10 e L00 a L05, L08.
+    "pele_olhos": {
+        "rotulo": "Conjuntivite e infecções de pele, atendimentos na atenção primária",
+        "codigos": ("F70-4", "F71-4", "S09-4", "S10-4", "S11-4", "S76-4", "S84-4", "H10-1") + tuple(f"L0{i}-1" for i in (0, 1, 2, 3, 4, 5, 8)),
+        "criterio": "atendimento individual com CIAP-2 F70, F71, S09, S10, S11, S76 ou S84, ou CID-10 H10, L00 a L05 ou L08",
+        "n_parciais": 2,
+    },
 }
 ANO_INICIAL = 2019
 SAIDA_MUN = "saude_desfechos/sisab_por_municipio.json"
