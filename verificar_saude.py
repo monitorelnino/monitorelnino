@@ -225,7 +225,7 @@ def autoteste() -> int:
     # O positivo que segura as duas grafias do crédito: sem ele, tirar o alias passaria calado.
     import tempfile
     with tempfile.TemporaryDirectory() as t:   # estado da série: mês e semana do ciclo, série parada antes dele, lacuna
-        arq = {n: (pathlib.Path(t) / n, pathlib.Path(t, n).write_text(json.dumps(c))) for n, c in {"m": {"serie": {"BA": {"2026-07": 1}}},
+        arq = {n: (pathlib.Path(t) / n, pathlib.Path(t, n).write_text(json.dumps(c), newline="\n")) for n, c in {"m": {"serie": {"BA": {"2026-07": 1}}},
                "s": {"uf": {"2026-26": 1, "2026-13": 1}}, "v": {"serie": {"BA": {"2026-05": 1}}}, "l": {"lacuna": "x", "serie": []}}.items()}
         ok = [estado_da_serie(arq[n][0]) for n in "msvl"] == ["no_ciclo", "antes_do_ciclo", "antes_do_ciclo", "lacuna"]
     print(("  ✓ " if ok else "  ✗ ") + "estado da série pelo disco e pela data"); falhas += (not ok)
