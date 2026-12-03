@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Nova Tebas</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de NOVA TEBAS, NOVA TEBAS" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pmnovatebas.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.novatebas.pr.gov.br//assets/images/brasao-ico.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://www.novatebas.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/css/uikit.min.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/css/inga_css.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?%20family=%20Open+Sans:wght@300%20&%20family=%20Poppins%20&%20family=%20Quicksand:wght@300%20&%20display=swap" rel="stylesheet">
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/css/conteudo-interno.css" />
+
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.novatebas.pr.gov.br//cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.novatebas.pr.gov.br//assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.novatebas.pr.gov.br//assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M1B9V9PMYE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-M1B9V9PMYE');
+  </script>
+
+</head>
+
+<body onscroll="botaoLateral()">
+  <header>
+    <div class="cookies-container" id="cookie">
+  <div class="container">
+    <div class="cookies-content">
+
+      <div>
+        <p class="info-cookie"> Este site ultiliza cookies e outras tecnologias semelhantes para
+          melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+          a politica de privacidade?</p>
+      </div>
+      <div class="cookies-pref">
+        <button class="cookies-save btn btn-warning">Sim</button>
+        <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+      </div>
+      <div class="politica">
+        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+      </div>
+
+    </div>
+  </div>
+</div><div class="div-botoes-laterais" id="div-botoes-laterais">
+  <a href="https://novatebas.oxy.elotech.com.br/governo-digital/" target="_blank">
+    <div class="div-botao-lateral">
+      <img class="img-botao-lateral" src="https://www.novatebas.pr.gov.br//assets/images/btn-lateral/cartadeservico.png" alt="Carta de Servico">
+      <p class="p-botao-lateral">CARTA DE <br>SERVI&Ccedil;OS</p>
+    </div>
+  </a>
+</div>
+
+<style>
+.div-botoes-laterais {
+  position: fixed;
+  right: -40px;
+  top: 160px;
+  display: none;
+  z-index: 99;
+}
+.div-botao-lateral {
+  background-color: #f1f1f1;
+  width: 145px;
+  margin-top: 15px;
+  border-radius: 10px 0 0 10px;
+  height: 100px;
+}
+.div-botao-lateral2 {
+  background-color: #f1f1f1;
+  width: 145px;
+  margin-top: 40px;
+  border-radius: 10px 0 0 10px;
+  height: 100px;
+}
+
+.img-botao-lateral {
+  width: 45px;
+  margin: 9px 0 0 34px;
+}
+
+
+.p-botao-lateral{
+  width: 110px;
+  text-align: center;
+  margin: 6px 0 0 0;
+  font-size: 12px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+@media (max-width: 768px){
+  .div-botoes-laterais {
+    right: -60px;
+  }
+
+  .p-botao-lateral {
+    width: 85px !important;
+  }
+
+  .img-botao-lateral {
+    width: 40px !important;
+    margin: 9px 0 0 24px !important;
+  }
+
+  .div-botao-lateral {
+    width: 120px !important;
+    height: 90px !important;
+  }
+}
+
+</style>
+
+<script>
+  function botaoLateral() {
+    document.getElementById("div-botoes-laterais").style.display = "block";
+  }
+</script><div class="fundo-topo">
+    <div class="container no-padding">
+        <div class="controle-topo">
+            <a href="https://www.novatebas.pr.gov.br/" class="img-logo-topo">
+                <img src="https://www.novatebas.pr.gov.br//assets/images/topo/logo-topo.png" alt="" class="img-logo">
+            </a>
+
+            <div class="info-topo">
+                <div class="info-btn acessibilidade">
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/topo/btn-br.svg" alt="" class="img-btn">
+
+                    <button class="btn-a" onClick="fonte('a');">
+                        <img src="https://www.novatebas.pr.gov.br//assets/images/topo/btn-maior.svg" alt="" class="img-btn">
+                    </button>
+
+                    <button class="btn-a" onClick="fonte('d');">
+                        <img src="https://www.novatebas.pr.gov.br//assets/images/topo/btn-menor.svg" alt="" class="img-btn">
+                    </button>
+
+                    <button class="btn-a" id="contrast">
+                        <img src="https://www.novatebas.pr.gov.br//assets/images/topo/btn-contraste.svg" alt="" class="img-btn">
+                    </button>
+
+                    <button class="btn-a" onClick="fonte('n');">
+                        <img src="https://www.novatebas.pr.gov.br//assets/images/topo/btn-reset.svg" alt="" class="img-btn">
+                    </button>
+
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/topo/btn-acessibilidade.svg" alt="" class="img-btn">
+
+                    <span class="dropVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffffffab;">
+                            <img class="img-libras img-btn" src="https://www.novatebas.pr.gov.br//assets/images/topo/btn-libras.svg" alt="Libras">
+                        </a>
+                        <div class="dropVlibras-content">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                            </a>
+                            <p class="infoVlibras">
+                                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                    O conte&uacute;do desse site
+                                    pode ser acess&iacute;vel em Libras usando o <b>VLibras</b>
+                                </a>
+                            </p>
+                        </div>
+                    </span>
+
+                    <a href="https://www.novatebas.pr.gov.br//index.php?sessao=115499dbbbma11" class="btn-a">
+                        <img src="https://www.novatebas.pr.gov.br//assets/images/topo/btn-duvidas.svg" alt="" class="img-btn">
+                    </a>
+                </div>
+
+                <div class="barra-busca">
+                    <form class="form-pesquisa" name="buscanews" action="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                        <div class="controle-lupa">
+                            <input type="text" class="acessibilidade txt-pesquisa" id="ipt-pesquisa" placeholder="" name="busca" value="" title="Campo de pesquisa">
+                            <button type="submit" class="btn-lupa" aria-label="Buscar">
+                                <img class="img_lupa" src="https://www.novatebas.pr.gov.br//assets/images/topo/lupa.png" alt="Lupa">
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-menu">
+    <div class="container no-padding">
+        <div class="controle-menu">
+            <nav class="navbar navbar-default">
+                <div class="responsivo navbar-header hidden-lg hidden-sm hidden-md menuResponsivo">
+                    <button type="button" class="navbar-toggle collapsed bnt-responsivo-menu" data-toggle="collapse" data-target="#bs-example-navbar-collapse-2" aria-expanded="false">
+                        <i class="fa fa-bars img-btn-responsivo" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <div class="dropdown collapse navbar-collapse no-padding acessibilidade" id="bs-example-navbar-collapse-2">
+                    <ul class="nav navbar-nav menu-topo-nav-2">
+                        <li class="dropdown home hidden-xs ">
+                            <a href="https://www.novatebas.pr.gov.br/" class="acessibilidade txt-titulo-menu">
+                                In&iacute;cio
+                            </a>
+                        </li>
+
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade txt-titulo-menu" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">
+                                Munic&iacute;pio
+                                <img src="https://www.novatebas.pr.gov.br//assets/images/menu/icone-lateral.svg" alt="" class="icone-menu">
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1475">
+                                                Bandeira                                             </a>
+                                        <li role="separator" class="divider"></li>
+                                </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1476">
+                                                Bras&atilde;o de Armas                                            </a>
+                                        <li role="separator" class="divider"></li>
+                                </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1474">
+                                                Hino Municipal                                             </a>
+                                        <li role="separator" class="divider"></li>
+                                </li>
+                                                            </ul>
+                        </li>
+
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade txt-titulo-menu" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn" >
+                                Gest&atilde;o Atual
+                                <img src="https://www.novatebas.pr.gov.br//assets/images/menu/icone-lateral.svg" alt="" class="icone-menu">
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a>
+                                </li>
+
+                                <li role="separator" class="divider"></li>
+
+                                <li>
+                                    <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                </li>
+
+                                <li role="separator" class="divider"></li>
+
+                                <li>
+                                    <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade txt-titulo-menu" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">
+                                Secretarias
+                                <img src="https://www.novatebas.pr.gov.br//assets/images/menu/icone-lateral.svg" alt="" class="icone-menu">
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3676">
+                                             Licita&ccedil;&otilde;es e Contratos                                        </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3489">
+                                            Assist&ecirc;ncia Social                                         </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3982">
+                                            Cultura, Comunica&ccedil;&atilde;o e Turismo                                        </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3487">
+                                            Desenvolvimento Rural                                        </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3486">
+                                            Educa&ccedil;&atilde;o e Esporte                                         </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3484">
+                                            Fazenda                                        </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3483">
+                                            Gest&atilde;o e Governo                                        </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3490">
+                                            Infraestrutura e Log&iacute;stica.                                         </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3491">
+                                            Meio Ambiente                                        </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=4190">
+                                            Mulher, Igualdade Racial E Pessoa Idosa                                        </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3482">
+                                            Pa&ccedil;o Municipal                                         </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3485">
+                                            Sa&uacute;de                                         </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368svb0&id=3488">
+                                            Urbanismo, Habita&ccedil;&atilde;o e Obras                                        </a>
+                                    </li>    
+
+                                    <li role="separator" class="divider"></li>
+                                                            </ul>
+                        </li>
+
+                        <li class="acessbilidade dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade txt-titulo-menu" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">
+                                Servi&ccedil;os
+                                <img src="https://www.novatebas.pr.gov.br//assets/images/menu/icone-lateral.svg" alt="" class="icone-menu">
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368d1b0">Di�rio Oficial</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                    <a class="acessibilidade" href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368b4b0">Formul&aacute;rios</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=51&sessao=b0546033683mb0" target="_blank"> Licita&ccedil;&otilde;es - Anteriores a Abril de 2018</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=93aa265efelj93&tela=atos&tipo=3,4,5,22,23,32,50" target="_blank"> Atos Normativos - Anteriores a 2018</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="https://novatebas.oxy.elotech.com.br/governo-digital/servicos/ouvidoria" target="_blank"> Ouvidoria</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="http://www.leismunicipais.com.br/prefeitura/pr/novatebas" target="_blank"> Legisla&ccedil;&atilde;o</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="https://novatebas.oxy.elotech.com.br/portaltransparencia-api/api/files/arquivo/mto7.tpfow0.L3BvcnRhbHRyYW5zcGFyZW5jaWEvMS9wdWJsaWNhY29lcy8xMTUx.bOTw25XJ3AHezmztJ96ML4MbFaiNIM9ANJlXm5BE2mw" target="_blank"> Endere&ccedil;&otilde;es - Telefones - Hor&aacute;rios de atendimento</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="http://177.220.136.34:8091/portaltransparencia/perguntas" target="_blank"> Perguntas Frequentes Portal da Transpar&ecirc;ncia </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="http://www.novatebas.pr.gov.br/index.php?sessao=b054603368b1b0&id=487" target="_blank"> Cotas Concurso - Recomenda&ccedil;&atilde;o Minist&eacute;rio Publico </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="http://177.220.136.34:8091/portaltransparencia/publicacoes/1104" target="_blank"> Medicina Do trabalho </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="http://www.novatebas.pr.gov.br/index.php?sessao=b054603368ixb0&id=3271" target="_blank"> Regulamento do Concurso Agente de Combate &agrave; Dengue</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="https://docs.google.com/forms/d/1zKu4Ac6cxXAP6ynMXDKe7VLUmP9jL-MgktflLX_GURo/edit" target="_blank"> Pesquisa de Satisfa&ccedil;&atilde;o dos Usu&aacute;rios dos Servi&ccedil;os P&uacute;blicos </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li>
+                                        <a class="acessibilidade" href="http://177.220.136.34:8091/portaltransparencia-api/api/files/arquivo/105102" target="_blank"> Manual do Processo de Avalia&ccedil;&atilde;o do Est&aacute;gio Probat&oacute;rio</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                </ul>
+                        </li>
+
+                        <li class="acessbilidade dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade txt-titulo-menu" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">
+                                Imprensa
+                                <img src="https://www.novatebas.pr.gov.br//assets/images/menu/icone-lateral.svg" alt="" class="icone-menu">
+                            </a>
+                            <ul class="dropdown-menu acessibilidade">
+                                <li>
+                                    <a href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                </li>
+
+                                <li role="separator" class="divider"></li>
+
+                                <li>
+                                    <a href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368ipb0">Informativos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="acessbilidade dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade txt-titulo-menu" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">
+                                Turismo
+                                <img src="https://www.novatebas.pr.gov.br//assets/images/menu/icone-lateral.svg" alt="" class="icone-menu">
+                            </a>
+                            <ul class="dropdown-menu acessibilidade">
+                                <li>
+                                    <a href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368ctb0">Atrativos Naturais</a>
+                                </li>
+
+                                <li role="separator" class="divider"></li>
+
+                                <li>
+                                    <a href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368fpb0">Fale Conosco Turismo</a>
+                                </li>
+
+                                <li role="separator" class="divider"></li>
+
+                                <li> 
+                                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=51&sessao=77eb6300cfuv77" target="_blank">Gastronomia</a>
+                                </li>
+
+                                <li role="separator" class="divider"></li>
+
+                                <li> 
+                                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=51&sessao=77eb6300cfuv77" target="_blank">Hospedagem</a>
+                                </li>
+
+                                <li role="separator" class="divider"></li>
+
+                                <li> 
+                                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=51&sessao=77eb6300cfuv77" target="_blank">Multim&iacute;dia</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="acessbilidade dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade txt-titulo-menu" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">
+                                Contato
+                                <img src="https://www.novatebas.pr.gov.br//assets/images/menu/icone-lateral.svg" alt="" class="icone-menu">
+                            </a>
+                            <ul class="dropdown-menu acessibilidade">
+                                <li>
+                                    <a href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368ctb0">Fale Conosco</a>
+                                </li>
+
+                                <li role="separator" class="divider"></li>
+
+                                <li>
+                                    <a href="https://www.novatebas.pr.gov.br/index.php?sessao=b054603368a4b0">Emails da prefeitura</a>
+                                </li>
+
+                                <li role="separator" class="divider"></li>
+
+                                <li> 
+                                    <a href="https://novatebas.oxy.elotech.com.br/governo-digital/servicos/ouvidoria" target="_blank">Ouvidoria Geral</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </div>
+</div>  </header>
+
+  <div class="conteudo-interno">
+    <div class="fundo-banner">
+    <div class="container no-padding">
+        <div class="controle-banner">
+            
+            <div class="owl-carousel owl-banner">
+                                <div class="item-banner">
+                    <a class="link-banner" href="">
+                        <img loading="lazy"
+                            src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/171126085616_geminigeneratedimagent47zznt47zznt47_jpg_jpeg.jpeg"
+                            title="ENTREGA DE MATERIAIS RECICL&amp;Aacute;VEIS"
+                            alt="ENTREGA DE MATERIAIS RECICL&amp;Aacute;VEIS" class="img-banner">
+                    </a>
+                </div>
+                                <div class="item-banner">
+                    <a class="link-banner" href="">
+                        <img loading="lazy"
+                            src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/171126085450_geminigeneratedimage45k3o45k3o45k3o4_jpg_jpeg.jpeg"
+                            title="INFORMA&amp;Ccedil;&amp;Atilde;O AMBIENTAL"
+                            alt="INFORMA&amp;Ccedil;&amp;Atilde;O AMBIENTAL" class="img-banner">
+                    </a>
+                </div>
+                                <div class="item-banner">
+                    <a class="link-banner" href="">
+                        <img loading="lazy"
+                            src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/"
+                            title="Telefone do Hospital HMAP"
+                            alt="Telefone do Hospital HMAP" class="img-banner">
+                    </a>
+                </div>
+                                <div class="item-banner">
+                    <a class="link-banner" href="https://novatebas.oxy.elotech.com.br/governo-digital/servicos/ouvidoria">
+                        <img loading="lazy"
+                            src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/301126164539_capa_ouvidoriav2_png.png"
+                            title="Post Ouvidoria"
+                            alt="Post Ouvidoria" class="img-banner">
+                    </a>
+                </div>
+                            </div>
+        </div>
+    </div>
+</div>
+<div class="fundo-noticia">
+    <div class="container no-padding">
+        <div class="controle-noticias">
+            <div class="titulo-privado">
+                <p class="txt-titulo-privado">Not&iacute;cias</p>
+                <div class="divisoria"></div>
+            </div>
+
+            <div class="controle-item-noticias">
+                <div class="owl-noticia owl-carousel controle-destaque">
+                                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484091" class="img-container">
+                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/gd_011226154308_post_show_felipe_e_rodrigo_png.png" alt="FELIPE & RODRIGO EST&Atilde;O CONFIRMADOS NA FEST SHOW NOVA TEBAS 2026!">
+                        <p class="acessibilidade tituloDestaque">FELIPE & RODRIGO EST&Atilde;O CONFIRMADOS NA FEST SHOW NOVA TEBAS 2026!</p>
+                    </a>
+                                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483822" class="img-container">
+                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/gd_171126132904_capa_proerd_png.png" alt="PROERD celebra a formatura de novos alunos em Nova Tebas">
+                        <p class="acessibilidade tituloDestaque">PROERD celebra a formatura de novos alunos em Nova Tebas</p>
+                    </a>
+                                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483728" class="img-container">
+                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/gd_121126091451_capa_png.png" alt="Uma noite para celebrar a arte, a cultura e os talentos do nosso municipio!">
+                        <p class="acessibilidade tituloDestaque">Uma noite para celebrar a arte, a cultura e os talentos do nosso municipio!</p>
+                    </a>
+                                    </div>
+
+                <div class="noticiaEspecial">
+                                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484095" class="item-especial grid-img-0"
+                        style="text-decoration: none;">
+                                                <img class="img-especial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/gd_011226162410_post_torneio_00_png.png" alt="<p>INAUGURA&Ccedil;&Atilde;O DA NOVA MINI ARENA TER&Aacute; TORNEIO DE FUTEBOL MASCULINO E FEMININO EM NOVA TEBAS</p>
+
+<p>No feriado de ter&ccedil;a-feira, 8 de dezembro, Nova Tebas realiza a inaugura&ccedil;&atilde;o da Nova Mini Arena, com um torneio de futebol nas categorias masculina e feminina.</p>
+
+<p>As inscri&ccedil;&otilde;es s&atilde;o gratuitas e individuais, com as seguintes categorias:</p>
+
+<p>Masculino: 15 anos ou mais</p>
+
+<p>Feminino: 13 anos ou mais</p>
+
+<p>ATEN&Ccedil;&Atilde;O: A FORMA&Ccedil;&Atilde;O DAS EQUIPES SER&Aacute; REALIZADA POR SORTEIO! Cada atleta dever&aacute; fazer sua inscri&ccedil;&atilde;o individualmente. N&atilde;o &eacute; necess&aacute;rio ter uma equipe formada, pois os times ser&atilde;o montados por meio de sorteio.</p>
+
+<p>Data: 8 de dezembro (ter&ccedil;a-feira)<br />
+Local: Nova Mini Arena</p>
+
+<p>Garanta sua inscri&ccedil;&atilde;o pelo link abaixo e venha participar da inaugura&ccedil;&atilde;o de mais um espa&ccedil;o dedicado ao esporte em Nova Tebas!</p>
+
+<p>INSCRI&Ccedil;&Otilde;ES GRATUITAS:<br />
+https://docs.google.com/forms/d/e/1FAIpQLScblaO__5khbK5RBb2DldKYOaO2Hrp3OSHBlnxrERGu9gYNuQ/viewform?usp=header</p>
+">
+                        <p class="acessibilidade artigo-especias t-0 ">INAUGURA&Ccedil;&Atilde;O DA NOVA MINI ARENA                        </p>
+                    </a>
+                                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484092" class="item-especial grid-img-1"
+                        style="text-decoration: none;">
+                                                <img class="img-especial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/gd_011226154527_whatsapp_image_20261201_at_15_29_49_jpeg.jpeg" alt="<p>6&ordf; TROPEADA MUNICIPAL DE NOVA TEBAS ACONTECE NO DIA 13 DE DEZEMBRO</p>
+
+<p>Prepare o cavalo e a tradi&ccedil;&atilde;o, porque vem a&iacute; mais uma grande tropeada em Nova Tebas!</p>
+
+<p>No dia 13 de dezembro, a partir das 9h, acontece a 6&ordf; Tropeada Municipal, reunindo cavaleiros, fam&iacute;lias e apaixonados pela cultura tropeira em um momento de valoriza&ccedil;&atilde;o das nossas ra&iacute;zes e tradi&ccedil;&otilde;es.</p>
+
+<p>Um encontro para celebrar a hist&oacute;ria, a amizade e o orgulho de ser de Nova Tebas.</p>
+
+<p>Marque os amigos e venha participar dessa grande festa da nossa tradi&ccedil;&atilde;o!</p>
+">
+                        <p class="acessibilidade artigo-especias t-1 ">6&ordf; TROPEADA MUNICIPAL DE NOVA TEBAS ACONTECE DIA 13 DE DEZEMBRO                        </p>
+                    </a>
+                                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484088" class="item-especial grid-img-2"
+                        style="text-decoration: none;">
+                                                <img class="img-especial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/gd_011226153732_lixoeletronico_png.png" alt="<p>NOVA TEBAS EM A&Ccedil;&Atilde;O PELO MEIO AMBIENTE!&nbsp;</p>
+
+<p>Est&aacute; na hora de dar o destino correto aos equipamentos eletr&ocirc;nicos que n&atilde;o t&ecirc;m mais utilidade. De 01 a 11 de dezembro, participe da Campanha de Coleta de Lixo Eletr&ocirc;nico e contribua para um descarte consciente e a preserva&ccedil;&atilde;o do meio ambiente.&nbsp;</p>
+
+<p>Pontos de coleta:<br />
+* Secretaria de Meio Ambiente;<br />
+* UVR;<br />
+* Pontos de coleta do caminh&atilde;o.</p>
+
+<p>Para mais informa&ccedil;&otilde;es: (42) 99807-8799.</p>
+
+<p>Fa&ccedil;a sua parte! Descartar corretamente hoje &eacute; cuidar do meio ambiente e construir um futuro mais sustent&aacute;vel para todos!</p>
+">
+                        <p class="acessibilidade artigo-especias t-2 ">NOVA TEBAS EM A&Ccedil;&Atilde;O PELO MEIO AMBIENTE!                         </p>
+                    </a>
+                                    </div>
+            </div>
+
+            <a href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368n5b0" class="btn-ver-todas">
+                <p class="txt-btn-noticias">+NOT&Iacute;CIAS</p>
+            </a>
+        </div>
+    </div>
+</div><!-- UIkit CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.25.13/dist/css/uikit.min.css" />
+
+<!-- UIkit JS -->
+<script src="https://cdn.jsdelivr.net/npm/uikit@3.25.13/dist/js/uikit.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/uikit@3.25.13/dist/js/uikit-icons.min.js"></script>
+<div class="fundo-acesso">
+    <div class="container no-padding">
+        <div class="controle-acesso">
+            <div class="titulo-privado">
+                <p class="txt-titulo-privado">Acesso R&aacute;pido</p>
+                <div class="divisoria"></div>
+            </div>
+
+            <ul class="controle-dos-servicos">
+                <li class="titulo-servicos active">
+                    <a data-toggle="tab" href="#cicadaos" class="acessibilidade-servicos"
+                        style="text-decoration: none;">CIDAD&Atilde;OS
+                    </a>
+                </li>
+
+                <li class="titulo-servicos"><a data-toggle="tab" href="#empresas" class="acessibilidade-servicos"
+                        style="text-decoration: none;">EMPRESAS</a></li>
+
+                <li class="titulo-servicos"><a data-toggle="tab" href="#servidores" class="acessibilidade-servicos"
+                        style="text-decoration: none;">SERVIDORES</a></li>
+            </ul>
+
+            <div class="tab-content">
+                <div id="cicadaos" class="tab-pane fade in active">
+                    <div class="controle_servicos">
+                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=4d1b0" class="acesso-itens"
+                            style="text-decoration: none;">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/diarioOficial.svg" alt=""
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Di&aacute;rio Oficial</p>
+                        </a>
+
+                        <a href="https://novatebas.oxy.elotech.com.br/portaltransparencia/1/" class="acesso-itens"
+                            style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/portalTransparencia.svg" alt=""
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Portal da Transpar&ecirc;ncia</p>
+                        </a>
+
+                        <a href=""
+                            class="acesso-itens" style="text-decoration: none;" target="_blank" uk-toggle="target: #modal-example">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/concursos.svg" alt="Concursos"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Concursos</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=46"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/assistenciaSocial.svg"
+                                alt="Assistencia Social" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Assist&ecirc;ncia Social</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=47"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/saude.svg" alt="Saude"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Sa&uacute;de</p>
+                        </a>
+
+                        <a href="https://novatebas.oxy.elotech.com.br/governo-digital/servicos/ouvidoria"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/ouvidoria.svg" alt="Ouvidoria"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Ouvidoria</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=45"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/educacaoEsporte.svg"
+                                alt="Educacao e Esporte" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Educa&ccedil;&atilde;o e Esposrte</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=41"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/fazenda.svg" alt="Fazenda"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Fazenda</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=48"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/infraLogistica.svg"
+                                alt="Infraestrutura e Logistica" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Infraestrutura e Log&iacute;stica</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=43"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/devRural.svg"
+                                alt="Desenvolvimento Rural" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Desenvolvimento Rural</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=40"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/gestaoGov.svg" alt="Gestao e Governo"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Gest&atilde;o e Governo</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=44"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/meioAmbiente.svg" alt="Meio Ambiente"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Meio Ambiente</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=42"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/urbanismo.svg"
+                                alt="Urbanismo, Habitacao e Obras" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Urbanismo, Habita&ccedil;&atilde;o e Obras</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=151"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/licitacoesContratos.svg"
+                                alt="Licitacoes e contratos" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Licita&ccedil;&otilde;es e Contratos</p>
+                        </a>
+
+                        <a href="https://www.controlemunicipal.com.br/site/secretaria_responsivo/?id_secretaria=193"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/culturaComTurismo.svg"
+                                alt="Cultura, Comunicacao e Turismo" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Cultura, Comunica&ccedil;&atilde;o e Turismo</p>
+                        </a>
+
+                        <a href="https://novatebas.oxy.elotech.com.br/portaltransparencia/1/licitacoes"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/licitacoes.svg" alt="Licitacoes"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Licita&ccedil;&otilde;es</p>
+                        </a>
+
+                        <a href="https://leis.org/municipais/pr/nova-tebas" class="acesso-itens"
+                            style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/legislacoes.svg" alt="Legislacao"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Legisla&ccedil;&atilde;o</p>
+                        </a>
+
+                        <a href="https://novatebas.oxy.elotech.com.br/governo-digital/#error=login_required"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/atendimentoDigital.svg"
+                                alt="Atendimento Digital" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Atendimento Digital</p>
+                        </a>
+
+                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=b054603368ixb0&id=534" class="acesso-itens"
+                            style="text-decoration: none;">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/planosMunicipais.svg"
+                                alt="Planos Municipais" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Planos Municipais</p>
+                        </a>
+
+                        <a href="https://novatebas.oxy.elotech.com.br/portal-contribuinte/inicio" class="acesso-itens"
+                            style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/tributosWeb.svg" alt="Tributos Web"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Tributos Web</p>
+                        </a>
+
+                        <a href="https://www.novatebas.pr.gov.br//index?sessao=b054603368ixb0&id=4285" class="acesso-itens"
+                            style="text-decoration: none;">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/itr.svg" alt="ITR"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">ITR</p>
+                        </a>
+
+                        <a href="http://www.cidadao.pr.gov.br/" class="acesso-itens" style="text-decoration: none;"
+                            target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/govParana.svg"
+                                alt="Governo do Estado do Parana" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Governo do Estado do Paran&aacute;</p>
+                        </a>
+
+                        <a href="https://novatebas-saudetransparente.ids.inf.br/saudetransparente/" class="acesso-itens"
+                            style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/saudeTransparente.svg"
+                                alt="Saude Transparente" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Sa&uacute;de Transparente</p>
+                        </a>
+                        <a href="https://www.novatebas.pr.gov.br//index?sessao=b054603368ixb0&id=4207" class="acesso-itens"
+                            style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/governo.svg"
+                                alt="Saude Transparente" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Governo Digital</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div id="empresas" class="tab-pane fade ">
+                    <div class="controle_servicos">
+                        <a href="https://salas-apps.pr.sebrae.com.br/painelcontrole/administrador.php"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/salaEmpreendedor.svg"
+                                alt="Sala do Empreendedor" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Sala do Empreendedor</p>
+                        </a>
+
+                        <a href="http://177.220.136.34:8091/portal-contribuinte/emissao-certidoes" class="acesso-itens"
+                            style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/empresas.svg" alt="Empresas"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Empresas</p>
+                        </a>
+
+                        <a href="https://www.nfse.gov.br/EmissorNacional/Login?ReturnUrl=%2FEmissorNacional"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/nf-e.svg" alt="Nota Fiscal Eletronica"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Nota Fiscal Eletr&ocirc;nica</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div id="servidores" class="tab-pane fade">
+                    <div class="controle_servicos">
+                        <a href="https://webmail.novatebas.pr.gov.br/" class="acesso-itens"
+                            style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/webmail.svg" alt="WebMail"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">WebMail</p>
+                        </a>
+
+                        <a href="https://novatebas.oxy.elotech.com.br/portal-servidor"
+                            class="acesso-itens" style="text-decoration: none;" target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/portalServidor.svg"
+                                alt="Portal do Servidor" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Portal do Servidor</p>
+                        </a>
+
+                        <a href="https://www.gov.br/pt-br" class="acesso-itens" style="text-decoration: none;"
+                            target="_blank">
+                            <img src="https://www.novatebas.pr.gov.br//assets/images/acesso-rapido/uniaoRec.svg" alt="Uniao e Reconstrucao"
+                                class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Uni&atilde;o e Reconstru&ccedil;&atilde;o</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- This is the modal -->
+<div id="modal-example" uk-modal>
+    <div class="uk-modal-dialog uk-modal-body">
+        <h2 class="uk-modal-title">Concursos / PSS </h2>
+        <a  href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=51&sessao=f60fe991a0csf6" class="titulo-informacao acessibilidade" target="_blank">Concursos</a>
+        <hr>
+        <a  href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=51&sessao=794144b253c879" class="titulo-informacao acessibilidade" target="_blank">PSS - Processo Seletivo Simplificado</a>
+        <hr>
+        <button class="uk-button uk-button-default uk-modal-close" type="button">Fechar</button>
+        </p>
+    </div>
+</div>              
+
+<div class="fundo-tv-acoes">
+  <div class="container no-padding">
+    <div class="controle-tv-acoes">
+      <div class="info-tv">
+        <div class="titulo-tv-acoes">
+          <p class="txt-titulo-tv-acoes">
+            TV Prefeitura Nova Tebas
+          </p>
+          <div class="separador-titulo"></div>
+        </div>
+
+        <div class="itens-tv">
+          <div class="video-principal">
+            <div class="tab-content">
+                              <div id="home0" class="tab-pane fade in active">
+                  <a class="custom" data-flashy-type="video" href="https://www.youtube.com/watch?v=DjTlZg5xj0E" target="_blank">
+                    <figure class="figure controle-img-destaque">
+                      <img src="http://i.ytimg.com/vi/DjTlZg5xj0E/maxresdefault.jpg" class="figure-img img-fluid rounded" alt="Manuten&ccedil;&atilde;o das estradas rurais" title="Manuten&ccedil;&atilde;o das estradas rurais">
+                    </figure>
+                  </a>
+                </div>
+                              <div id="home1" class="tab-pane fade ">
+                  <a class="custom" data-flashy-type="video" href="https://www.youtube.com/watch?v=djovhrm6D9E" target="_blank">
+                    <figure class="figure controle-img-destaque">
+                      <img src="http://i.ytimg.com/vi/djovhrm6D9E/maxresdefault.jpg" class="figure-img img-fluid rounded" alt="TANGAR&Aacute; - Projeto Cultural com transfer&ecirc;ncia de renda em Nova Tebas" title="TANGAR&Aacute; - Projeto Cultural com transfer&ecirc;ncia de renda em Nova Tebas">
+                    </figure>
+                  </a>
+                </div>
+                              <div id="home2" class="tab-pane fade ">
+                  <a class="custom" data-flashy-type="video" href="https://www.youtube.com/watch?v=Q8ODk6HwPq0" target="_blank">
+                    <figure class="figure controle-img-destaque">
+                      <img src="http://i.ytimg.com/vi/Q8ODk6HwPq0/maxresdefault.jpg" class="figure-img img-fluid rounded" alt="Oficinas da PNAB em Nova Tebas - Cultura que se faz com as m&atilde;os!" title="Oficinas da PNAB em Nova Tebas - Cultura que se faz com as m&atilde;os!">
+                    </figure>
+                  </a>
+                </div>
+                              <div id="home3" class="tab-pane fade ">
+                  <a class="custom" data-flashy-type="video" href="https://www.youtube.com/watch?v=DbecZsuEdSs" target="_blank">
+                    <figure class="figure controle-img-destaque">
+                      <img src="http://i.ytimg.com/vi/DbecZsuEdSs/maxresdefault.jpg" class="figure-img img-fluid rounded" alt="1&ordm; ENCONTRO DOS MULADEIROS - NOVA TEBAS CAPITAL DOS MULADEIROS DO PARAN&Aacute;" title="1&ordm; ENCONTRO DOS MULADEIROS - NOVA TEBAS CAPITAL DOS MULADEIROS DO PARAN&Aacute;">
+                    </figure>
+                  </a>
+                </div>
+                          </div>
+          </div>
+
+          <div class="lista-videos">
+            <ul class="nav nav-pills lista-total">
+                              <li class="active">
+                  <a data-toggle="pill" href="#home0" class="image-total">
+                      <img src="https://img.youtube.com/vi/DjTlZg5xj0E/hqdefault.jpg" class="figure-img img-fluid imgs-total" alt="">
+                  </a>
+                </li>
+                              <li >
+                  <a data-toggle="pill" href="#home1" class="image-total">
+                      <img src="https://img.youtube.com/vi/djovhrm6D9E/hqdefault.jpg" class="figure-img img-fluid imgs-total" alt="">
+                  </a>
+                </li>
+                              <li >
+                  <a data-toggle="pill" href="#home2" class="image-total">
+                      <img src="https://img.youtube.com/vi/Q8ODk6HwPq0/hqdefault.jpg" class="figure-img img-fluid imgs-total" alt="">
+                  </a>
+                </li>
+                              <li >
+                  <a data-toggle="pill" href="#home3" class="image-total">
+                      <img src="https://img.youtube.com/vi/DbecZsuEdSs/hqdefault.jpg" class="figure-img img-fluid imgs-total" alt="">
+                  </a>
+                </li>
+                          </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-acoes">
+        <div class="titulo-tv-acoes">
+          <p class="txt-titulo-tv-acoes">
+            A&ccedil;&otilde;es do Governo
+          </p>
+          <div class="separador-titulo"></div>
+        </div>
+
+        <div class="itens-acoes">
+                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=sessao=b054603368exb0&id=371" class="item">
+                <figure>
+                  <div class="item-acao">
+                    <img class="img-acao " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/gd_121126082517_post_novo_onibus_png.png" alt="Nova Tebas recebe novo &ocirc;nibus com investimento de R$ 425.911,33">
+                    <figcaption class="txt-acao acessibilidade">
+                      <p class="txt-titulo-acao acessibilidade">Nova Tebas recebe novo &ocirc;nibus com investimento de R$ 425.911,33</p>
+                      <p class="txt-artigo-acao acessibilidade">Nova Tebas conta com um novo &ocirc;nibus, adquirido por meio de recurso destinado pelo deputado federal Luiz Nishimori, no valor de R$ 425.911,33.
+
+A conquista representa mais um investimento para fortalecer a estrutura do munic&iacute;pio e ampliar a qualidade dos servi&ccedil;os oferecidos &agrave; popula&ccedil;&atilde;o.
+
+A Prefeitura de Nova Tebas agradece ao deputado federal Luiz Nishimori pela destina&ccedil;&atilde;o do recurso e pelo apoio ao desenvolvimento do munic&iacute;pio.
+</p>
+                    </figcaption>
+                  </div>
+                </figure>
+              </a>
+                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=sessao=b054603368exb0&id=367" class="item">
+                <figure>
+                  <div class="item-acao">
+                    <img class="img-acao " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/gd_051026084242_whatsapp_image_20261005_at_08_41_29_jpeg.jpeg" alt="FROTA DA SA&Uacute;DE RENOVADA">
+                    <figcaption class="txt-acao acessibilidade">
+                      <p class="txt-titulo-acao acessibilidade">FROTA DA SA&Uacute;DE RENOVADA</p>
+                      <p class="txt-artigo-acao acessibilidade">A Prefeitura de Nova Tebas renovou a frota de ve&iacute;culos da Secretaria de Sa&uacute;de, com a chegada de 7 novos ve&iacute;culos.
+
+Os novos carros oferecem mais conforto e melhores condi&ccedil;&otilde;es para o transporte de pacientes, contribuindo para o atendimento das demandas da popula&ccedil;&atilde;o e para a qualidade dos servi&ccedil;os de sa&uacute;de do munic&iacute;pio.
+</p>
+                    </figcaption>
+                  </div>
+                </figure>
+              </a>
+                        <a href="https://www.novatebas.pr.gov.br//index.php?sessao=sessao=b054603368exb0&id=355" class="item">
+                <figure>
+                  <div class="item-acao">
+                    <img class="img-acao " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/51/gd_160726150808_whatsapp_image_20260716_at_15_03_00_jpeg.jpeg" alt="MAIS DE 230 MIL ">
+                    <figcaption class="txt-acao acessibilidade">
+                      <p class="txt-titulo-acao acessibilidade">MAIS DE 230 MIL </p>
+                      <p class="txt-artigo-acao acessibilidade">A Prefeitura realizou a aquisi&ccedil;&atilde;o de dois novos ve&iacute;culos para refor&ccedil;ar a frota municipal, proporcionando mais agilidade, seguran&ccedil;a e qualidade no atendimento &agrave; popula&ccedil;&atilde;o. O investimento contribui para a melhoria dos servi&ccedil;os p&uacute;blicos e para um atendimento mais eficiente aos moradores do munic&iacute;pio.
+</p>
+                    </figcaption>
+                  </div>
+                </figure>
+              </a>
+                  </div>
+        
+        <div class="btn-acoes">
+          <a href="https://www.novatebas.pr.gov.br//index?sessao=b054603368owb0" class="btn-todas">
+            <p class="txt-btn-acoes">VER TODAS</p>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>          
+
+<div class="fundo-redes">
+    <div class="container no-padding">
+        <div class="titulo-privado">
+            <span class="txt-titulo-privado acessibilidade">Redes Sociais</span>
+            <div class="divisoria"></div>
+        </div>
+
+        <div class="icones-rede">
+            <a href="https://www.facebook.com/share/1E9wPbHupX/?mibextid=wwXIfr" target="blank" class="btn-rede">
+                <div class="icone-rede" id="face">
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/redes/facebook.svg" alt="" class="img-icone-rede-1">
+                </div>
+                <p class="txt-rede acessibilidade">FACEBOOK</p>
+            </a>
+
+            <a href="https://www.youtube.com/@prefeituradenovatebas3371/videos" target="blank" class="btn-rede">
+                <div class="icone-rede" id="youtube">
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/redes/youtube.svg" alt="" class="img-icone-rede-2">
+                </div>
+                <p class="txt-rede acessibilidade">YOUTUBE</p>
+            </a>
+
+            <a href="https://www.instagram.com/prefsnovatebas?igsh=MTNobGwwc2pxNjE1bA==" target="blank" class="btn-rede">
+                <div class="icone-rede" id="instagram">
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/redes/instagram.svg" alt="" class="img-icone-rede-3">
+                </div>
+                <p class="txt-rede acessibilidade">INSTAGRAM</p>
+            </a>
+        </div>
+    </div>
+</div>  </div>
+
+  <footer>
+    
+<div class="fundo-horario">
+    <div class="container no-padding">
+        <div class="controle-horario">
+            <span class="txt-horario acessibilidade">HOR&Aacute;RIO DE ATENDIMENTO DE SEGUNDA A SEXTA - DAS 8:00HS &Agrave;S 12:00HS, DAS 13:00HS &Agrave;S 17:00HS /  Endere&ccedil;o: Av. Belo Horizonte, 695 - CEP 85250-000  / E-mail: prefeitura@novatebas.pr.gov.br/ Telefone (42) 3141-2281</span>
+        </div>
+    </div>
+</div>
+
+<div class="fundo-rodape">
+    <div class="container no-padding">
+        <div class="controle-rodape">
+            <div class="controle-responsivo-info">
+                <a href="https://www.novatebas.pr.gov.br/" class="logo-rodape">
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/rodape/logo-rodape.png" alt="Logo da Prefeitura" class="img-logo-rodape">
+                </a>
+
+                <img src="https://www.novatebas.pr.gov.br//assets/images/rodape/selo.png" alt="Selo Institucional" class="selo-rodape-responsivo">
+            </div>
+
+            <div class="info-rodape">
+                <a href="https://maps.app.goo.gl/rKN3B6LVBzz6JGSm6" class="endereco-rodape item-rodape" target="_blank">
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/rodape/endereco.svg" alt="Endereço" class="icone-rodape">
+                    <span class="txt-icone-endereco txt-icone"> Av. Belo Horizonte, 695 - CEP 85250-000 - Centro - Nova Tebas - Paran&aacute; </span>
+                </a>
+
+                <div class="separador">|</div>
+
+                <a href="tel:(42) 3141-2281" class="telefone-rodape item-rodape">
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/rodape/fone.svg" alt="Telefone" class="icone-rodape">
+                    <span class="txt-icone-telefone txt-icone">(42) 3141-2281</span>
+                </a>
+
+                <div class="separador">|</div>
+
+                <a href="mailto:prefeitura@novatebas.pr.gov.br" class="email-rodape item-rodape">
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/rodape/mail.svg" alt="E-mail" class="icone-rodape">
+                    <span class="txt-icone-email txt-icone">prefeitura@novatebas.pr.gov.br</span>
+                </a>
+            </div>
+            <div class="icone-selo">
+                <img src="https://www.novatebas.pr.gov.br//assets/images/rodape/selo.png" alt="Selo Institucional" class="selo-rodape">
+            </div>
+        </div>
+
+        <div class="controle-ultima-att">
+            <div class="controle-responsivo-footer">
+                <a href="https://www.novatebas.pr.gov.br//index.php?sessao=115499dbbbma11" class="mapa-site">
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/rodape/mapa-site.svg" alt="Mapa do site" class="-img-mapa">
+                    <span class="txt-mapa acessibilidade">MAPA DO SITE</span>
+                </a>
+
+                <a href="https://ingadigital.com.br/" class="img-inga-responsivo" target="_blank">
+                    <img src="https://www.novatebas.pr.gov.br//assets/images/rodape/inga.svg" alt="Logo Ingá" class="inga-responsivo">
+                </a>
+            </div>
+
+            <span class="ultima-att acessibilidade">&Uacute;ltima atualiza&ccedil;&atilde;o do
+                site:03/12/2026 16:59:08</span>
+
+            <a href="https://ingadigital.com.br/" class="img-inga" target="_blank">
+                <img src="https://www.novatebas.pr.gov.br//assets/images/rodape/inga.svg" alt="Logo Ingá" class="inga">
+            </a>
+        </div>
+    </div>
+</div>
+
+  </footer>
+  
+  <!-- JAVASCRIPT DO SITE -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.novatebas.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.novatebas.pr.gov.br//assets/js/main.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://www.novatebas.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.novatebas.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.novatebas.pr.gov.br//assets/flash/js/main.js"></script>
+  <script src="https://www.novatebas.pr.gov.br//cookie/caixa.js"></script>
+  <script src="https://www.novatebas.pr.gov.br//assets/js/animacao.js"></script>
+  <script src="https://www.novatebas.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_3').modal('show');
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BNYBGSD5ZN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-BNYBGSD5ZN');
+  </script>
+
+  <script>
+    $(function() {
+      // This will select everything with the class smoothScroll
+      // This should prevent problems with carousel, scrollspy, etc...
+      $('.smoothScroll').click(function() {
+        if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+          var target = $(this.hash);
+          target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+          if (target.length) {
+            $('html,body').animate({
+              scrollTop: target.offset().top
+            }, 1000); // The number here represents the speed of the scroll in milliseconds
+            return false;
+          }
+        }
+      });
+    });
+
+    // Change the speed to whatever you want
+    // Personally i think 1000 is too much
+    // Try 800 or below, it seems not too much but it will make a difference
+  </script>
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.novatebas.pr.gov.br//assets/js/alterar-contraste.js"></script>
+  <script src="https://www.novatebas.pr.gov.br//assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+</body>
+
+</html>

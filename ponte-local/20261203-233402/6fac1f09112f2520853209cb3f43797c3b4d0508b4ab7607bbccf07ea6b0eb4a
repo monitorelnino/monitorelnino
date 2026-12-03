@@ -1,0 +1,1518 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR" style="scroll-behavior:smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Brochier - RS</title>
+  <meta name="title" content="Prefeitura Municipal de Brochier | Brochier - RS">
+<meta name="og:title" content="Prefeitura Municipal de Brochier | Brochier - RS">
+<meta name="og:site_name" content="Brochier - RS">
+<meta name="image" content="https://brochier.rs.gov.br/images/logo.png">
+<meta name="og:image" content="https://brochier.rs.gov.br/images/logo.png">
+<meta name="og:image:url" content="https://brochier.rs.gov.br/images/logo.png">
+<meta name="og:image:secure_url" content="https://brochier.rs.gov.br/images/logo.png">
+<meta name="keywords" content="prefeitura, municipal, brochier, portal, voce, pode, consultar, debitos, emitir, guias, pagamento, realizar, parcelamentos, gerar, cnd, imprimir">
+<meta name="abstract" content="No portal, você pode consultar débitos, emitir guias de pagamento, realizar parcelamentos, ...">
+<meta name="description" content="No portal, você pode consultar débitos, emitir guias de pagamento, realizar parcelamentos, gerar CND, imprimir BCI, acessar o sistema de NFSe">
+<meta name="og:description" content="No portal, você pode consultar débitos, emitir guias de pagamento, realizar parcelamentos, gerar CND, imprimir BCI, acessar o sistema de NFSe">
+<meta name="og:type" content="website">
+<meta name="csrf-param" content="_csrf-frontend">
+<meta name="csrf-token" content="31tzJosX_QrBv9lWY_GQzMS6zyOB6fczB5dt6lqHxju2LCZPvnDIbvaK6icLwPe5ivyNUfWtu3xCpDrebs6xeQ==">
+
+<link href="https://brochier.rs.gov.br/images/logo.png" rel="image_src">
+<link href="/assets/15dd0ed0/dist/tiny-slider.css?v=1751302029" rel="stylesheet">
+<link href="/assets/e4735d56/css/bootstrap.css?v=1751301859" rel="stylesheet">
+<link href="/css/grid.css?v=1751301071" rel="stylesheet">
+<link href="/css/estilos.css?v=1751301071" rel="stylesheet">
+<link href="/css/responsivo.css?v=1751301071" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Sans&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Icons+Outlined" rel="stylesheet">
+<link href="/assets/8ce329b9/style.css?v=1751301859" rel="stylesheet">
+<link href="/assets/5ddfe4be/captcha.css?v=1751301859" rel="stylesheet">
+<script src="https://use.fontawesome.com/releases/v5.15.1/js/all.js" defer crossorigin="anonymous"></script>
+<script>var inputmask_7260b05d = {"mask":["[CPF REDIGIDO]","99.999.999\/9999-99"]};</script>
+  <!-- Cookie Consent by TermsFeed https://www.TermsFeed.com -->
+  <script type="text/javascript" src="//www.termsfeed.com/public/cookie-consent/4.1.0/cookie-consent.js" charset="UTF-8"></script>
+  <script type="text/javascript" charset="UTF-8">
+    document.addEventListener('DOMContentLoaded', function() {
+      cookieconsent.run({
+        "notice_banner_type": "simple",
+        "consent_type": "express",
+        "palette": "light",
+        "language": "pt",
+        "page_load_consent_levels": ["strictly-necessary"],
+        "notice_banner_reject_button_hide": false,
+        "preferences_center_close_button_hide": false,
+        "page_refresh_confirmation_buttons": false,
+        "website_name": "Prefeitura Brochier"
+      });
+    });
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script type="text/plain" data-cookie-consent="tracking" async src="https://www.googletagmanager.com/gtag/js?id=G-F39KE2X0NG"></script>
+  <script type="text/plain" data-cookie-consent="tracking">
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-F39KE2X0NG');
+  </script>
+  <!-- end of Unnamed script-->
+
+  <noscript>Free cookie consent management tool by <a href="https://www.termsfeed.com/">TermsFeed</a></noscript>
+  <!-- End Cookie Consent by TermsFeed https://www.TermsFeed.com -->
+</head>
+
+<body>
+  <script>function dynamikacaptchaw12(){loadCaptcha(grecaptcha, "w12_c", "#loginfrontform-recaptcha", "3e244100-4f56-4f04-a412-02d0f316396c")}
+function dynamikacaptchaw14(){loadCaptcha(grecaptcha, "w14_c", "#loginfrontform-recaptcha", "3e244100-4f56-4f04-a412-02d0f316396c")}</script>    <header>
+      <div id="logo">
+        <div class="row container-fluid">
+          <div id="brasao" class="col-ce1-24 col-tb1-24 col-tb2-6 col-pc1-10 text-left nopadding">
+            <a href="/" title="Brochier/RS" class="selo" style="display: flex;">
+              <h1><img src="/images/logo.png" alt="Brochier"></h1>
+            </a>
+            <div class="nome-logo">
+              <span>Município de</span>
+              <h1>Brochier</h1>
+            </div>
+          </div>
+      <!--<div id="busca" class="col-ce1-24 col-tb1-15 col-pc1-6 text-right">
+           <input type="text" class="form-control" id="#" placeholder="Busca ..." aria-label="buscar">
+            <a id="busca" href="/busca/index"><i class="fa fa-search"></i> </a>          </div>-->
+          <div id="botoes-topo" class="col-ce1-24 col-tb1-24 col-tb2-18 col-pc1-14 flex justify-content-end padding-resp-btn-topo">
+            <a href="/cidadao" class="btn-topo">
+              <span class="material-icons-outlined">person_pin</span>Central do Cidadão
+            </a>
+            <a href="/busca/index" class="btn-topo">
+              <span class="material-icons-outlined">search</span>Buscar no Site
+            </a>
+            <a href="/transparencia" class="btn-topo">
+              <span class="material-icons-outlined">info</span>Portal Transparência
+            </a>
+            <a href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/radar-da-transparencia-publica.html" class="btn-topo" target="_blank">
+              <span class="material-icons-outlined">track_changes</span>Radar Transparência
+            </a>
+          </div>
+        </div>
+      </div>
+      <div>
+      </div>
+      <div class="bg-light padding10V">
+        <div class="container-fluid">
+          <div class="row align-items-center">
+            <div class="col-ce1-16 col-tb2-18 col-pc2-20 col-pc3-21 acessibilidade text-left">
+              <a id="acessibilidade" href="javascript:;" title="Acessibilidade" class="d-inline-block">
+    <i><i class="fa fa-wheelchair"></i> </i>
+</a>
+<a id="aumentarFonte" href="javascript:;" title="Aumentar Fonte" class="d-inline-block">
+    <i><i class="fa fa-plus-circle"></i> </i>
+</a>
+<a id="diminuirFonte" href="javascript:;" title="Diminuir Fonte" class="d-inline-block">
+    <i><i class="fa fa-minus-circle"></i> </i>
+</a>
+<a id="fonteOriginal" href="javascript:;" title="Fonte Original" class="d-inline-block">
+    <i><i class="fa fa-fas fa-font"></i> </i>
+</a>
+<a id="corOriginal" href="javascript:;" title="Cor Original" class="d-inline-block">
+    <i><i class="fa fa-fas fa-circle"></i> </i>
+</a>
+<a id="contraste" href="javascript:;" title="Contraste" class="d-inline-block">
+    <i id="contraste"><i class="fa fa-adjust"></i> </i>
+</a>
+
+<a id="mapa-site" href="/site/mapa-site" title="Abrir mapa do site" class="d-inline-block">
+    <i id="mapa-site-icon"><i class="fa fa-map"></i> </i>
+</a>
+            </div>
+            <div id="box-usuario" class="col-ce1-8 col-tb2-5 col-pc2-4 col-pc3-3">
+              <div class="usuario-icone">
+                <a class="login" href="/" title="Login" data-toggle="modal" data-target="#modal-cadastro"><i class="far fa-user"></i> </a>                <a class="logado" href="/conta" title="Área do usuário"><i class="fa fa-user"></i> </a> usuário
+                <a class="logado" href="/conta/logout" title="Logout"><i class="fa fa-sign-out-alt"></i> </a>                              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fundo-menu">
+        <div class="container-fluid">
+          <!--
+DYNAMIKAWEB YII2 ADAPTIVE MENU BEGIN
+
+author: Rodrigo Dornelles <rodrigo@dynamika.com.br>
+copyright: Dynamika Soluções WEB - 2020
+license: BSD-3
+-->
+<section id="menu" class="dynamika-menu-nav-forest">
+    <ul class="dynamika-menu-ul-forest">
+        <!-- MENU ROOT (municipio) -->
+<li class="dynamika-menu-li-root">
+    <a class="dynamika-menu-a-root" href="#" title="Município" target="_self">
+        Município
+    </a> 
+    <!-- span --> <span class="dynamika-menu-span-items"><!-- MENU SUB (sobre-brochier)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Sobre Brochier</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/secretaria/" title="Endereços e Telefones" target="_self">
+        Endereços e Telefones
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://diario.brochier.rs.gov.br/" title="DIÁRIO OFICIAL" target="_blank">
+        DIÁRIO OFICIAL
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://www.brochier.rs.gov.br/pagina/view/17?slug=historico" title="Histórico" target="_self">
+        Histórico
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/pagina/view/3?slug=simbolos-e-hinos" title="Símbolos e Hino" target="_self">
+        Símbolos e Hino
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/campanha" title="Programas e Ações" target="_self">
+        Programas e Ações
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://brochierrs.wixsite.com/website" title="Site antigo para consultas" target="_self">
+        Site antigo para consultas
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (turismo)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="/turismo"><h3>Turismo</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://www.brochier.rs.gov.br/caminhos-de-brochier" title="Caminhos de Brochier" target="_self">
+        Caminhos de Brochier
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="#" title="Expofesta" target="_self">
+        Expofesta
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/turismo/view/2?slug=trilha-do-carvao" title="Trilha do Carvão" target="_self">
+        Trilha do Carvão
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/turismo" title="Turismo" target="_self">
+        Turismo
+    </a>
+</li>
+    </ul>
+</span></span> <!-- span -->
+</li>
+<!-- MENU ROOT (servicos) -->
+<li class="dynamika-menu-li-root">
+    <a class="dynamika-menu-a-root" href="#" title="Serviços" target="_self">
+        Serviços
+    </a> 
+    <!-- span --> <span class="dynamika-menu-span-items"><!-- MENU SUB (brochier-digital)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Brochier Digital</h3></a><!-- H3 -->
+    <!-- P --><p>Tenha acesso aqui a todos os serviços disponíveis da prefeitura de Brochier num único lugar. </p><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/cidadao" title="Central do Cidadão" target="_self">
+        Central do Cidadão
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/sala-do-empreendedor" title="Central do Empresário" target="_self">
+        Central do Empresário
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://www.brochier.rs.gov.br/agricultor" title="Central do Agricultor" target="_self">
+        Central do Agricultor
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://www.brochier.rs.gov.br/meioambiente" title="Central do meio ambiente" target="_self">
+        Central do meio ambiente
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://api.whatsapp.com/send/?phone=555136971212" title="Prefeitura ZAP" target="_blank">
+        Prefeitura ZAP
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (mais-acessados)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Mais Acessados</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://diario.brochier.rs.gov.br/" title="DIÁRIO OFICIAL" target="_blank">
+        DIÁRIO OFICIAL
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/servico/view/1/nota-fiscal-de-servicos-eletronica" title="Nota Fiscal de Serviços Eletrônica" target="_self">
+        Nota Fiscal de Serviços Eletrônica
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/engenharia" title="Engenharia" target="_self">
+        Engenharia
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://aguafacil.brochier.rs.gov.br/" title="Segunda Via da Água" target="_blank">
+        Segunda Via da Água
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://ecidadeonline.brochier.rs.gov.br/portaliptu.php" title="Portal do IPTU" target="_blank">
+        Portal do IPTU
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/servico/view/8/solicitacao-de-itbi" title="Solicitação de ITBI" target="_self">
+        Solicitação de ITBI
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/servico/view/6?slug=certidoes-municipais" title="Certidões" target="_self">
+        Certidões
+    </a>
+</li>
+    </ul>
+</span></span> <!-- span -->
+</li>
+<!-- MENU ROOT (prefeitura) -->
+<li class="dynamika-menu-li-root">
+    <a class="dynamika-menu-a-root" href="#" title="Prefeitura" target="_self">
+        Prefeitura
+    </a> 
+    <!-- span --> <span class="dynamika-menu-span-items"><!-- MENU SUB (secretarias-municipais)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Secretarias Municipais</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/secretaria/view/3?slug=administracao-e-fazenda" title="Administração e Fazenda" target="_self">
+        Administração e Fazenda
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/secretaria/view/1?slug=agricultura-meio-ambiente-industria-e-comercio" title="Agricultura e Meio Ambiente" target="_self">
+        Agricultura e Meio Ambiente
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/secretaria/view/2?slug=educacao-cultura-desporto-e-turismo" title="Educação, Cultura e Desporto" target="_self">
+        Educação, Cultura e Desporto
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/secretaria/view/4?slug=obras-servicos-viarios-e-transito" title="Obras, Serviços Viários e Trânsito" target="_self">
+        Obras, Serviços Viários e Trânsito
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/secretaria/view/8/secretaria-de-desenvolvimento-economico-e-turismo" title="Desenvolvimento Econômico e Turismo" target="_self">
+        Desenvolvimento Econômico e Turismo
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/secretaria/view/5?slug=saude-e-assistencia-social" title="Saúde e Assistência Social" target="_self">
+        Saúde e Assistência Social
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://www.brochier.rs.gov.br/departamento/view/4/junta-de-servico-militar-091-brochierrs" title="Junta de Serviço Militar" target="_self">
+        Junta de Serviço Militar
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://www.brochier.rs.gov.br/departamento/view/17?slug=conselho-municipal-de-educacao" title="Conselho Municipal de Educação" target="_blank">
+        Conselho Municipal de Educação
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (estrutura-administrativa)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Estrutura Administrativa</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/departamento?DepartamentoSearch%5Bid_secretaria%5D=&DepartamentoSearch%5Bid_departamento_categoria%5D=1&DepartamentoSearch%5Bq%5D=" title="Departamentos" target="_self">
+        Departamentos
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/entidade" title="Entidades" target="_self">
+        Entidades
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/escola" title="Escolas" target="_self">
+        Escolas
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/departamento/index?DepartamentoSearch%5Bid_secretaria%5D=&DepartamentoSearch%5Bid_departamento_categoria%5D=3&DepartamentoSearch%5Bq%5D=" title="Órgãos" target="_self">
+        Órgãos
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/departamento/index?DepartamentoSearch%5Bid_secretaria%5D=&DepartamentoSearch%5Bid_departamento_categoria%5D=2&DepartamentoSearch%5Bq%5D=" title="Setores" target="_self">
+        Setores
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/unidade-saude" title="Unidades de Saúde" target="_self">
+        Unidades de Saúde
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/departamento/view/18/educacao-fiscal" title="Programa de Educação Fiscal" target="_self">
+        Programa de Educação Fiscal
+    </a>
+</li>
+    </ul>
+</span></span> <!-- span -->
+</li>
+<!-- MENU ROOT (publicacoes) -->
+<li class="dynamika-menu-li-root">
+    <a class="dynamika-menu-a-root" href="#" title="Publicações" target="_self">
+        Publicações
+    </a> 
+    <!-- span --> <span class="dynamika-menu-span-items"><!-- MENU SUB (licitacoes)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Licitações</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/licitacao?LicitacaoSearch%5Bstatus%5D=AB" title="Abertas" target="_self">
+        Abertas
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/licitacao?LicitacaoSearch%5Bstatus%5D=DE" title="Desertas" target="_self">
+        Desertas
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/licitacao?LicitacaoSearch%5Bstatus%5D=EA" title="Em andamento" target="_self">
+        Em andamento
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/licitacao?LicitacaoSearch%5Bstatus%5D=FI" title="Finalizadas" target="_self">
+        Finalizadas
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/licitacao?LicitacaoSearch%5Bstatus%5D=FR" title="Fracassadas" target="_self">
+        Fracassadas
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:4:::NO::F50500_CD_ORGAO:65400&cs=19yfS7_S775Ury4zt3HRpmEL1Was" title="Licitacon" target="_self">
+        Licitacon
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/licitacao?LicitacaoSearch%5Bstatus%5D=RE" title="Revogadas" target="_self">
+        Revogadas
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/licitacao?LicitacaoSearch%5Bstatus%5D=SU" title="Suspensas" target="_self">
+        Suspensas
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://www.brochier.rs.gov.br/transparencia/filtro?TransparenciaSearch%5Bid_transparencia_categoria%5D=36" title="Plano Anual de Compras" target="_blank">
+        Plano Anual de Compras
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:20:::NO:20,RIR:P20_PAG_RETORNO,F50500_CD_ORGAO:4,65400&cs=1PZr4oWEL61yoQcjddza2fTmYdX8" title="CONTRATOS" target="_blank">
+        CONTRATOS
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (contratacoes)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Contratações</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/contratacao?ContratacaoSearch%5Bid_contratacao_categoria%5D=2" title="Chamamento Público" target="_self">
+        Chamamento Público
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/contratacao?ContratacaoSearch%5Bid_contratacao_categoria%5D=1" title="Concurso Público" target="_self">
+        Concurso Público
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/contratacao?ContratacaoSearch%5Bid_contratacao_categoria%5D=5" title="Contratação Temporária" target="_self">
+        Contratação Temporária
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/contratacao?ContratacaoSearch%5Bid_contratacao_categoria%5D=3" title="Processo Seletivo" target="_self">
+        Processo Seletivo
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/contratacao?ContratacaoSearch%5Bid_contratacao_categoria%5D=4" title="Processo Seletivo Simplificado" target="_self">
+        Processo Seletivo Simplificado
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://www.brochier.rs.gov.br/servico/view/48?slug=devolucao-de-valores-convenioscontratos" title="DEVOLUÇÃO DE VALORES - CONVÊNIOS/CONTRATOS" target="_self">
+        DEVOLUÇÃO DE VALORES - CONVÊNIOS/CONTRATOS
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (publicacoes-oficiais)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>PUBLICAÇÕES OFICIAIS</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://www.brochier.rs.gov.br/emenda-impositiva/index" title="EMENDAS IMPOSITIVAS" target="_self">
+        EMENDAS IMPOSITIVAS
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/legislacao?LegislacaoSearch%5Bid_legislacao_categoria%5D=2" title="Decretos" target="_self">
+        Decretos
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://diario.brochier.rs.gov.br/" title="DIÁRIO OFICIAL" target="_blank">
+        DIÁRIO OFICIAL
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/legislacao?LegislacaoSearch%5Bid_legislacao_categoria%5D=1" title="Leis" target="_self">
+        Leis
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/legislacao/view/7/lei-n-4211996-codigo-tributario-municipal" title="Código Tributário Municipal" target="_self">
+        Código Tributário Municipal
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/legislacao?LegislacaoSearch%5Bid_legislacao_categoria%5D=3" title="Portarias" target="_self">
+        Portarias
+    </a>
+</li>
+    </ul>
+</span></span> <!-- span -->
+</li>
+<!-- MENU ROOT (transparencia) -->
+<li class="dynamika-menu-li-root">
+    <a class="dynamika-menu-a-root" href="#" title="Transparência" target="_self">
+        Transparência
+    </a> 
+    <!-- span --> <span class="dynamika-menu-span-items"><!-- MENU SUB (publicacoes-da-transparencia)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Publicações da Transparência</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://www.camarabrochier.rs.gov.br/imprensa/destaques/Apreciacao-das-Contas-do-Poder-Executivo/1/2023" title="Aprovação de Contas pelo Legislativo" target="_self">
+        Aprovação de Contas pelo Legislativo
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/transparencia/filtro?TransparenciaSearch%5Bid_transparencia_categoria%5D=5" title="Aprovação de Contas TCE" target="_self">
+        Aprovação de Contas TCE
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/transparencia/filtro?TransparenciaSearch%5Bid_transparencia_categoria%5D=26" title="Audiências Públicas" target="_self">
+        Audiências Públicas
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://portaldatransparencia.gov.br/convenios/consulta?convenente=5020228&colunasSelecionadas=linkDetalhamento%2CnumeroConvenio%2Cuf%2CmunicipioConvenente%2Csituacao%2CtipoTransferencia%2Co" title="Convênios com a união" target="_self">
+        Convênios com a união
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://portalfpe.sefaz.rs.gov.br/SefaConv/APL/FPE-Transacao.aspx?/SefaConv/APL/ProgramasNet/FPE-ConvenioFirmado-PESQUISAR_OUT.aspx" title="Convênios com o estado" target="_self">
+        Convênios com o estado
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/transparencia/filtro?TransparenciaSearch%5Bid_transparencia_categoria%5D=6" title="Demonstrativos Contábeis" target="_self">
+        Demonstrativos Contábeis
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://www.brochier.rs.gov.br/emenda-impositiva/index" title="EMENDAS IMPOSITIVAS" target="_self">
+        EMENDAS IMPOSITIVAS
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/transparencia/filtro?TransparenciaSearch%5Bid_transparencia_categoria%5D=27" title="Leis Orçamentarias" target="_self">
+        Leis Orçamentarias
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://www.brochier.rs.gov.br/legislacao/view/2031/lei-n13482012" title="Lei de acesso à informação (LAI)" target="_self">
+        Lei de acesso à informação (LAI)
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://transparencia.brochier.rs.gov.br/#/transferencias" title="Transferências e repasses municipais" target="_self">
+        Transferências e repasses municipais
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (relatorios-e-bens-publicos)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Relatórios e Bens Públicos</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/obra" title="Obras" target="_self">
+        Obras
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/transparencia/filtro?TransparenciaSearch%5Bid_transparencia_categoria%5D=1" title="Patrimônio" target="_self">
+        Patrimônio
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/transparencia/filtro?TransparenciaSearch%5Bid_transparencia_categoria%5D=2" title="Relatório Circunstanciado Ano Anterior - RC" target="_self">
+        Relatório Circunstanciado Ano Anterior - RC
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/transparencia/filtro?TransparenciaSearch%5Bid_transparencia_categoria%5D=4" title="Relatório Resumido da Execução Orçamentária - RGF" target="_self">
+        Relatório Resumido da Execução Orçamentária - RGF
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/transparencia/filtro?TransparenciaSearch%5Bid_transparencia_categoria%5D=3" title="Relatório Resumido da Execução Orçamentária - RREO" target="_self">
+        Relatório Resumido da Execução Orçamentária - RREO
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/transparencia/filtro?TransparenciaSearch%5Bid_transparencia_categoria%5D=7" title="RPPS" target="_self">
+        RPPS
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (canais-de-atendimento)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Canais de Atendimento</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://brochier.1doc.com.br/b.php?pg=wp/detalhes&itd=7" title="e-SIC" target="_self">
+        e-SIC
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://www.brochier.rs.gov.br/servico/view/46?slug=servico-de-informacao-ao-cidadao-sic" title="SIC" target="_self">
+        SIC
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://1doc.brochier.rs.gov.br/b.php?pg=wp/wp&itd=6" title="Ouvidoria" target="_self">
+        Ouvidoria
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/servico/view/2/carta-de-servicos" title="Carta de Serviços" target="_self">
+        Carta de Serviços
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/faq" title="Perguntas Frequentes" target="_self">
+        Perguntas Frequentes
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://transparencia.brochier.rs.gov.br/#/" title="Portal da Transparência" target="_blank">
+        Portal da Transparência
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://api.whatsapp.com/send/?phone=555136971212" title="Prefeitura ZAP" target="_blank">
+        Prefeitura ZAP
+    </a>
+</li>
+    </ul>
+</span></span> <!-- span -->
+</li>
+<!-- MENU ROOT (noticias) -->
+<li class="dynamika-menu-li-root">
+    <a class="dynamika-menu-a-root" href="#" title="NOTÍCIAS" target="_self">
+        NOTÍCIAS
+    </a> 
+    <!-- span --> <span class="dynamika-menu-span-items"><!-- MENU SUB (imprensa)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Imprensa</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/noticia" title="Notícias" target="_self">
+        Notícias
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (multimidia)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Multimídia</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/midia-foto" title="Galeria de Fotos" target="_self">
+        Galeria de Fotos
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="/midia-video" title="Galeria de Vídeos" target="_self">
+        Galeria de Vídeos
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (prefeitura-zap)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="https://api.whatsapp.com/send/?phone=555136971212"><h3>Prefeitura ZAP</h3></a><!-- H3 -->
+    <!-- P --><p>Entre em contato com a prefeitura de Brochier pelo whatsapp. 
+Serviços, autoatendimento, notícias e muito mais.</p><!-- P -->
+    <ul>
+        
+    </ul>
+</span></span> <!-- span -->
+</li>
+<!-- MENU ROOT (contato) -->
+<li class="dynamika-menu-li-root">
+    <a class="dynamika-menu-a-root" href="#" title="Contato" target="_self">
+        Contato
+    </a> 
+    <!-- span --> <span class="dynamika-menu-span-items"><!-- MENU SUB (whatsapp)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Whatsapp</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://govlink.me/atendimento/mdlsplkwdk" title="Gabinete" target="_self">
+        Gabinete
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://govlink.me/atendimento/rqotrcqfwo" title="Tributário / Contas de água / IPTU" target="_self">
+        Tributário / Contas de água / IPTU
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://govlink.me/atendimento/qkzisjjfht" title="Sala do empreendedor / Fiscalização" target="_self">
+        Sala do empreendedor / Fiscalização
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://govlink.me/atendimento/pygpcmcogp" title="Obras" target="_self">
+        Obras
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://govlink.me/atendimento/spyysybtvm" title="Agricultura" target="_self">
+        Agricultura
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://govlink.me/atendimento/owjmuvphst" title="Meio ambiente" target="_self">
+        Meio ambiente
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://govlink.me/atendimento/cjxpuvftdy" title="Saúde" target="_self">
+        Saúde
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://govlink.me/atendimento/auxsdsnawf" title="CRAS" target="_self">
+        CRAS
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://govlink.me/atendimento/iyffycjxth" title="Engenharia" target="_self">
+        Engenharia
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://govlink.me/atendimento/zutwzijyvn" title="Compras / Licitações" target="_self">
+        Compras / Licitações
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (canais-de-atendimento)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Canais de atendimento</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://www.brochier.rs.gov.br/servico/view/46?slug=servico-de-informacao-ao-cidadao-sic" title="SIC" target="_self">
+        SIC
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="https://brochier.1doc.com.br/b.php?pg=wp/detalhes&itd=7" title="E-SIC" target="_self">
+        E-SIC
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://www.brochier.rs.gov.br/servico/view/2/carta-de-servicos" title="Cartas de Serviço" target="_self">
+        Cartas de Serviço
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://1doc.brochier.rs.gov.br/b.php?pg=wp/wp&itd=6" title="Ouvidoria" target="_self">
+        Ouvidoria
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="http://www.brochier.rs.gov.br/faq" title="Perguntas frequentes" target="_self">
+        Perguntas frequentes
+    </a>
+</li>
+    </ul>
+</span>
+<!-- MENU SUB (telefone)-->
+<span class="dynamika-menu-span-sub">
+    <!-- H3 --><a href="#"><h3>Telefone</h3></a><!-- H3 -->
+    <!-- P --><!-- P -->
+    <ul>
+        <!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="#" title="Gabinete - (51) 3697-1212" target="_self">
+        Gabinete - (51) 3697-1212
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="#" title="Posto de saúde - (51) 3697-3073" target="_self">
+        Posto de saúde - (51) 3697-3073
+    </a>
+</li>
+<!-- MENU LINK -->
+<li class="dynamika-menu-li-link">
+    <a class="dynamika-menu-a-link" href="#" title="Secretaria da saúde / farmácia - (51) 3697-1496" target="_self">
+        Secretaria da saúde / farmácia - (51) 3697-1496
+    </a>
+</li>
+    </ul>
+</span></span> <!-- span -->
+</li>
+<!-- MENU ROOT (servidores) -->
+<li class="dynamika-menu-li-root">
+    <a class="dynamika-menu-a-root" href="http://www.brochier.rs.gov.br/servidores" title="Servidores" target="_self">
+        Servidores
+    </a> 
+    <!-- span -->  <!-- span -->
+</li>
+    </ul>
+</section>
+<!--
+DYNAMIKAWEB YII2 ADAPTIVE MENU END
+-->          <span data-menu-toggle="menu" class="menu-fechado"><i><i class="fa fa-bars"></i> </i> menu</span>
+        </div>
+      </div>
+    </header>
+
+    <div id="main">
+      
+      <!-- INICIO DO CONTEÚDO -->
+            <main>
+
+         <div id="dtns0">               <div class="banner-capa" style="background-image:url('/uploads/banner/6547/maior_9cVRuUF5yvEJTP3bNCc-LVtMHvCD1-Kh.png')">
+            <div class="banner-background">
+               <div class="banner-slogan">
+                  <div class="frase">
+                     <a href="https://www.brochier.rs.gov.br/servico/view/49?slug=nota-fiscal-padrao-nacional" target="_self"><h2 class='text-uppercase'><strong>Informamos que, a partir de 01/01/2026, todas as empresas que prestam serviços deverão utilizar o site Nacional para emissão de documentos e notas relacionadas às suas atividades.
+
+CLIQUE PARA SABER MAIS</strong></h2></a>                                       </div>
+               </div>
+            </div>
+         </div>
+            </div>   
+<!-- BLOCO LINKS SERVICOS -->
+   <section>
+      <div class="container-fluid">
+         <div class="row">
+            <div class="col-ce1-24">
+               <div class="box-btn-chamada">
+                                       <a href="/cidadao" target="_self" class="btn-chamada">
+                                                   <span class="material-icons-outlined">group</span>
+                                                <h3><strong>Central do Cidadão</strong></h3>
+                                                   <p>Todos os Serviços de Atendimento ao Cidadão</p>
+                                             </a>
+                                       <a href="/sala-do-empreendedor" target="_self" class="btn-chamada">
+                                                   <span class="material-icons-outlined">work</span>
+                                                <h3><strong>Sala do empreendedor</strong></h3>
+                                                   <p>Todos os Serviços de Atendimento aos Empresários</p>
+                                             </a>
+                                       <a href="/nfg-brochier" target="_self" class="btn-chamada">
+                                                   <span class="material-icons-outlined">mood</span>
+                                                <h3><strong>NFG - Brochier</strong></h3>
+                                                   <p>Conheça aqui o programa que distribui prêmios e ajuda entidades sociais</p>
+                                             </a>
+                                       <a href="/servico/view/12?slug=devolve-icms" target="_self" class="btn-chamada">
+                                                   <span class="material-icons-outlined">refresh</span>
+                                                <h3><strong>Devolve ICMS</strong></h3>
+                                                   <p>O programa visa devolver ICMS para famílias de baixa renda, garantindo maior justiça tributária.</p>
+                                             </a>
+                                       <a href="https://brochier.1doc.com.br/b.php?pg=wp/wp&itd=6c" target="_blank" class="btn-chamada">
+                                                   <span class="material-icons-outlined">support_agent</span>
+                                                <h3><strong>Ouvidoria</strong></h3>
+                                                   <p>Faça aqui pedidos de informação, sugestões, reclamações, denúncias e solicitações</p>
+                                             </a>
+                                       <a href="/agua" target="_blank" class="btn-chamada">
+                                                   <span class="material-icons-outlined">water_drop</span>
+                                                <h3><strong>Serviços de Água</strong></h3>
+                                                   <p>Acesse aqui todos os serviços relacionados ao fornecimento de água.</p>
+                                             </a>
+                                       <a href="https://www.brochier.rs.gov.br/servico/view/49?slug=nota-fiscal-padrao-nacional" target="_blank" class="btn-chamada">
+                                                   <span class="material-icons-outlined">dvr</span>
+                                                <h3><strong>Nota Fiscal de Serviços - Padrão Nacional</strong></h3>
+                                                   <p>Acesse aqui o site para emissão de notas fiscais de serviço eletrônica.</p>
+                                             </a>
+                                       <a href="https://ecidadeonline.brochier.rs.gov.br/digitacontribuinte.php?aWRfdXN1YXJpbz0mbm9tZXVzdWFyaW89" target="_blank" class="btn-chamada">
+                                                   <span class="material-icons-outlined">attach_money</span>
+                                                <h3><strong>Consultar Débitos</strong></h3>
+                                                   <p>Consulte os débitos lançados em seu nome de IPTU, ISSQN, alvará, entre outros.</p>
+                                             </a>
+                                       <a href="/servico/view/6?slug=certidoes-municipais" target="_self" class="btn-chamada">
+                                                   <span class="material-icons-outlined">description</span>
+                                                <h3><strong>Certidões Municipais</strong></h3>
+                                                   <p>Emita aqui Certidões Municipais do tipo negativas, IPTU, cadastrais, entre outras.</p>
+                                             </a>
+                                       <a href="http://www.brochier.rs.gov.br/departamento/view/11?slug=iptu" target="_self" class="btn-chamada">
+                                                   <span class="material-icons-outlined">home</span>
+                                                <h3><strong>IPTU</strong></h3>
+                                                   <p>Consulte débitos, emita segunda via de carnê, solicite informações e demais serviços relacionados ao IPTU.</p>
+                                             </a>
+                                       <a href="https://www.brochier.rs.gov.br/emenda-impositiva/index" target="_blank" class="btn-chamada">
+                                                   <span class="material-icons-outlined">account_balance</span>
+                                                <h3><strong>EMENDAS IMPOSITIVAS</strong></h3>
+                                                   <p>Este menu é destinado à publicação e divulgação das emendas impositivas</p>
+                                             </a>
+                                       <a href="https://api.whatsapp.com/send/?phone=555136971212" target="_blank" class="btn-chamada">
+                                                   <span class="material-icons-outlined">forum</span>
+                                                <h3><strong>Prefeitura ZAP</strong></h3>
+                                                   <p>Adicione o whatsapp da Prefeitura de Brochier e tenha acesso a serviços</p>
+                                             </a>
+                                       <a href="http://www.brochier.rs.gov.br/servico/view/44?slug=parcelamentos-de-debitos" target="_blank" class="btn-chamada">
+                                                   <span class="material-icons-outlined">currency_exchange</span>
+                                                <h3><strong>Parcelamento de débitos</strong></h3>
+                                                   <p>Renegocie suas dívidas diretamente pelo portal da prefeitura clicando aqui</p>
+                                             </a>
+                                 </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+<!-- BLOCO NOTÍCIAS -->
+<section id="noticia-capa" class="bg-secondary">
+   <div class="container-fluid section-padding-fundo">
+      <div class="row">
+         <div class="col-ce1-24">
+            <div class="titulo">
+               <h2>Últimas Notícias</h2>
+               <span class="square"></span>
+            </div>
+         </div>
+      </div>
+      <div class="row" style="">
+                     <div class="col-ce1-24 col-tb1-12">
+                                 <a href="/noticia/view/1465/formatura-do-curso-de-culinaria" class="home-noticia-principal">
+                     <img src="/uploads/noticia/7737/media_WyFDcLDvK1ZLCTCJev65e1GFvoSlE_ec.jpeg" alt="formatura-do-curso-de-culinaria">                     <h3>Formatura do  Curso de Culinária</h3>
+                  </a>
+                           </div>
+            <div class="col-ce1-24 col-tb1-12">
+                                 <div class="row nomargin">
+                                             <div class="col-ce1-24 col-ce3-12 nopadding">
+                           <a href="/noticia/view/1466/projeto-da-emef-leonar-ricardo-bauer-e-finalista-do-1-premio-estadual-de-educacao-fiscal" class="home-noticia-secundaria">
+                              <img src="/uploads/noticia/7738/media_6KUnLD2w-jfs5gNS8wibJY_ZOboaHrST.jpeg" width="100%" alt="projeto-da-emef-leonar-ricardo-bauer-e-finalista-do-1-premio-estadual-de-educacao-fiscal" title="Projeto da E.M.E.F. Leonar Ricardo Bauer é finalista do 1º Prêmio Estadual de Educação Fiscal">                              <h3>Projeto da E.M.E.F. Leonar Ricardo Bauer é finalista do 1º Prêmio Estadual de Educação Fiscal</h3>
+                           </a>
+                        </div>
+                                             <div class="col-ce1-24 col-ce3-12 nopadding">
+                           <a href="/noticia/view/1459/cpf-na-nota-um-gesto-que-ajuda" class="home-noticia-secundaria">
+                              <img src="/uploads/noticia/7600/media_QQ8tENdfOfDBVIx_R35vT-Tr8TUIyQbA.jpg" width="100%" alt="cpf-na-nota-um-gesto-que-ajuda" title="CPF na Nota: um gesto que ajuda!">                              <h3>CPF na Nota: um gesto que ajuda!</h3>
+                           </a>
+                        </div>
+                                             <div class="col-ce1-24 col-ce3-12 nopadding">
+                           <a href="/noticia/view/1450/atencao-tem-r-20-mil-esperando-por-voce" class="home-noticia-secundaria">
+                              <img src="/uploads/noticia/7539/media_Gh93JpRAOX9I0Qfb8XiMU7jAdtNz2F9a.jpg" width="100%" alt="atencao-tem-r-20-mil-esperando-por-voce" title="ATENÇÃO! Tem R$ 20 mil esperando por você!">                              <h3>ATENÇÃO! Tem R$ 20 mil esperando por você!</h3>
+                           </a>
+                        </div>
+                                             <div class="col-ce1-24 col-ce3-12 nopadding">
+                           <a href="/noticia/view/1441/o-que-e-o-programa-nota-fiscal-gaucha" class="home-noticia-secundaria">
+                              <img src="/uploads/noticia/7452/media_uWDkCaMDz-puiZahSe85jef2cQmlcgp_.png" width="100%" alt="o-que-e-o-programa-nota-fiscal-gaucha" title="O que é o Programa Nota Fiscal Gaúcha?">                              <h3>O que é o Programa Nota Fiscal Gaúcha?</h3>
+                           </a>
+                        </div>
+                                       </div>
+                           </div>
+                  <div class="col-ce1-24 text-center">
+            <br /><a class="btn-padrao" href="/noticia/index">Todas</a>            <br /><br />
+         </div>
+      </div>
+   </div>
+</section>
+
+<!-- SERVIÇOS EM DESTAQUE -->
+<section class="margin-section">
+   <div id="servico-destaque-capa" class="row container-fluid">
+      <div class="col-ce1-24">
+         <div class="titulo">
+            <h2>Serviços em Destaque</h2>
+            <span class="square"></span>
+         </div>
+      </div>
+               <div id="dtns1">                           <div class="col-12 col-lg-4 servico-capa">
+                  <br />
+                                       <span class="material-icons-outlined">home</span>
+                                    <a href="/servico/view/2/carta-de-servicos">
+                     <h4><strong>Carta de Serviços</strong></h4>
+                                             <p style="padding: 0px 25px;">A Prefeitura de Brochier está colocando à disposição dos usuários do serviço público municipal, a Carta de Serviços. Conforme os moldes da Lei 13. ...</p>
+                                       </a>
+               </div>
+                           <div class="col-12 col-lg-4 servico-capa">
+                  <br />
+                                       <span class="material-icons-outlined">request_quote</span>
+                                    <a href="/servico/view/7/debitos-e-segundas-vias-de-contas-de-agua">
+                     <h4><strong>Débitos e segundas vias de contas de água</strong></h4>
+                                             <p style="padding: 0px 25px;">Acesse aqui as suas faturas de água, para emissão de boletos e consulta de débitos. </p>
+                                       </a>
+               </div>
+                           <div class="col-12 col-lg-4 servico-capa">
+                  <br />
+                                       <span class="material-icons-outlined">refresh</span>
+                                    <a href="/servico/view/12/devolve-icms">
+                     <h4><strong>Devolve ICMS</strong></h4>
+                                             <p style="padding: 0px 25px;">O Devolve ICMS é viabilizado por meio de recursos próprios do caixa do Estado. Ajude a fazer crescer essa ideia. Peça sempre a Nota Fiscal.</p>
+                                       </a>
+               </div>
+                           <div class="col-12 col-lg-4 servico-capa">
+                  <br />
+                                       <span class="material-icons-outlined">school</span>
+                                    <a href="/servico/view/3/programa-de-educacao-fiscal">
+                     <h4><strong>Programa de Educação Fiscal</strong></h4>
+                                             <p style="padding: 0px 25px;">Uma sociedade consciente de seus direitos e deveres é uma sociedade com o poder de decidir seus rumos. Neste sentido, a Educação Fiscal visa consc ...</p>
+                                       </a>
+               </div>
+                     </div>            <div class="col-ce1-24 text-center">
+         <a class="btn-padrao" href="/servico/index">Todos</a>         <br /><br /><br />
+      </div>
+   </div>
+</section>
+
+<!-- SECRETARIAS -->
+<section id="noticia-capa" class="bg-secondary">
+   <div class="row container-fluid section-padding-fundo">
+      <div class="col-ce1-24">
+         <div class="row">
+            <div class="col-ce1-24">
+               <div class="titulo">
+                  <h2>Secretarias</h2>
+                  <span class="square"></span>
+               </div>
+            </div>
+                           <div class="col-ce1-24 text-center box-home-ultimo-bloco">
+                  <div id="dtns2">                                       <div class="secretario-capa">
+                        <div class="secretario-capa-dados">
+                           <a href="/secretaria/view/3/administracao-e-fazenda">
+                              <h4><strong>Administração e Fazenda</strong></h4>
+                           </a>
+                                                         <p>Telefone: (51) 36971212</p>
+                                                   </div>
+                                                                              <div id="w3" class="list-view"><div data-key="0">
+<div class="row nomargin">
+    <div class="col-ce1-24 text-center">
+                    <img src="/uploads/pessoa/5640/media_1aDgxZCHcKy1QzBfhLTsMsXIsApBHBmO.jpeg" alt="Secretário de Administração e Fazenda - Anésio Silvio Scherer" title="Secretário de Administração e Fazenda - Anésio Silvio Scherer">                            <h6 class="nopadding nomargin"><strong>Anésio Silvio Scherer</strong></h6>
+                            <p id="cargo">Secretário de Administração e Fazenda</p>
+                <br /><br />
+    </div>
+</div></div></div>                                             </div>
+                                       <div class="secretario-capa">
+                        <div class="secretario-capa-dados">
+                           <a href="/secretaria/view/5/saude-e-assistencia-social">
+                              <h4><strong>Saúde e Assistência Social</strong></h4>
+                           </a>
+                                                         <p>Telefone: (51) 36973073</p>
+                                                   </div>
+                                                                              <div id="w4" class="list-view"><div data-key="0">
+<div class="row nomargin">
+    <div class="col-ce1-24 text-center">
+                    <img src="/uploads/pessoa/6544/media_qZ8sVUovRiUPOco_45eOjLA819p4HYrW.jpg" alt="Secretária de saúde e assistência social - Angela Brackmann" title="Secretária de saúde e assistência social - Angela Brackmann">                            <h6 class="nopadding nomargin"><strong>Angela Brackmann</strong></h6>
+                            <p id="cargo">Secretária de saúde e assistência social</p>
+                <br /><br />
+    </div>
+</div></div></div>                                             </div>
+                                       <div class="secretario-capa">
+                        <div class="secretario-capa-dados">
+                           <a href="/secretaria/view/1/agricultura-e-meio-ambiente">
+                              <h4><strong>Agricultura e Meio Ambiente</strong></h4>
+                           </a>
+                                                         <p>Telefone: (51) 36971333</p>
+                                                   </div>
+                                                                              <div id="w5" class="list-view"><div data-key="0">
+<div class="row nomargin">
+    <div class="col-ce1-24 text-center">
+                    <img src="/uploads/pessoa/5645/media_tWtqO2noApwPxnyMBwF8vOdwVQ7ek9Jr.jpg" alt="Secretário Municipal - João Roque da Rosa" title="Secretário Municipal - João Roque da Rosa">                            <h6 class="nopadding nomargin"><strong>João Roque da Rosa</strong></h6>
+                            <p id="cargo">Secretário Municipal</p>
+                <br /><br />
+    </div>
+</div></div></div>                                             </div>
+                                       <div class="secretario-capa">
+                        <div class="secretario-capa-dados">
+                           <a href="/secretaria/view/4/obras-servicos-viarios-e-transito">
+                              <h4><strong>Obras, Serviços Viários e Trânsito</strong></h4>
+                           </a>
+                                                         <p>Telefone: (51) 36971227</p>
+                                                   </div>
+                                                                              <div id="w6" class="list-view"><div data-key="0">
+<div class="row nomargin">
+    <div class="col-ce1-24 text-center">
+                    <img src="/uploads/pessoa/5636/media_8enuTbfqtvpORGR1b4Weke658t7hE0pX.jpeg" alt="Secretário de Obras - João Eusebio de Souza" title="Secretário de Obras - João Eusebio de Souza">                            <h6 class="nopadding nomargin"><strong>João Eusebio de Souza</strong></h6>
+                            <p id="cargo">Secretário de Obras</p>
+                <br /><br />
+    </div>
+</div></div></div>                                             </div>
+                                       <div class="secretario-capa">
+                        <div class="secretario-capa-dados">
+                           <a href="/secretaria/view/6/gabinete">
+                              <h4><strong>Gabinete</strong></h4>
+                           </a>
+                                                         <p>Telefone: (51) 36971212</p>
+                                                   </div>
+                                                                              <div id="w7" class="list-view"><div data-key="0">
+<div class="row nomargin">
+    <div class="col-ce1-24 text-center">
+                    <img src="/uploads/pessoa/5639/media_3iYu8TMoie6BdfOC4IstBxWRBFxAEI9K.jpeg" alt="Prefeito Municipal - José Henrique Dapper" title="Prefeito Municipal - José Henrique Dapper">                            <h6 class="nopadding nomargin"><strong>José Henrique Dapper</strong></h6>
+                            <p id="cargo">Prefeito Municipal</p>
+                <br /><br />
+    </div>
+</div></div></div>                                             </div>
+                                       <div class="secretario-capa">
+                        <div class="secretario-capa-dados">
+                           <a href="/secretaria/view/8/secretaria-de-desenvolvimento-economico-e-turismo">
+                              <h4><strong>Secretaria de Desenvolvimento Econômico e Turismo</strong></h4>
+                           </a>
+                                                         <p>Telefone: (51) 36971212</p>
+                                                   </div>
+                                                                              <div id="w8" class="list-view"><div data-key="0">
+<div class="row nomargin">
+    <div class="col-ce1-24 text-center">
+                    <img src="/uploads/pessoa/6768/media_mRTLseTZdmAz18oG_1P3tKE5bKRQn_Nm.jpeg" alt=" - Marco Roberto Rasche" title=" - Marco Roberto Rasche">                            <h6 class="nopadding nomargin"><strong>Marco Roberto Rasche</strong></h6>
+                        <br /><br />
+    </div>
+</div></div></div>                                             </div>
+                                       <div class="secretario-capa">
+                        <div class="secretario-capa-dados">
+                           <a href="/secretaria/view/2/educacao-cultura-desporto-e-turismo">
+                              <h4><strong>Educação, Cultura, Desporto e Turismo</strong></h4>
+                           </a>
+                                                         <p>Telefone: (51) 36971212</p>
+                                                   </div>
+                                                                              <div id="w9" class="list-view"><div data-key="0">
+<div class="row nomargin">
+    <div class="col-ce1-24 text-center">
+                    <img src="/uploads/pessoa/5642/media_NvH7FCiERZwLFXtfZfHKqS2RQtcZvDR2.jpg" alt="Secretária Municipal - Cristiane Maria Scherer" title="Secretária Municipal - Cristiane Maria Scherer">                            <h6 class="nopadding nomargin"><strong>Cristiane Maria Scherer</strong></h6>
+                            <p id="cargo">Secretária Municipal</p>
+                <br /><br />
+    </div>
+</div></div></div>                                             </div>
+                                    </div>               </div>
+                     </div>
+      </div>
+   </div>
+</section>
+
+<!-- MULTIMÍDIA -->
+<section id="multimidia" class="margin-section">
+   <div class="row container-fluid justify-content-center">
+      <div class="col-ce1-24 col-tb2-12">
+         <div class="row">
+            <div class="col-ce1-24">
+               <div class="titulo">
+                  <h2>Aconteceu em Brochier</h2>
+                  <span class="square"></span>
+               </div>
+            </div>
+            <div class="col-ce1-24 multimidia-capa text-center">
+                           <h5 class="text-center" style="margin:120px 0px;">
+                  <strong>
+                     Nenhum acontecimento em destaque no momento!
+                  </strong>
+               </h5>
+                        </div>
+         </div>
+         <br />
+         <div class="row">
+            <div class="col-ce1-24 text-center">
+               <a class="btn-padrao" href="/midia-foto">Todas Fotos</a>            </div>
+         </div>
+      </div>
+      <div class="col-ce1-24 col-tb2-12">
+         <div class="row licitacao-capa">
+            <div class="col-ce1-24">
+               <div class="titulo">
+                  <h2>Próximas Licitações</h2>
+                  <span class="square"></span>
+               </div>
+            </div>
+            <div class="col-ce1-24">
+                           <h5 class="text-center">Nenhuma licitação aberta no momento.</h5>
+                        </div>
+         </div>
+         <br />
+         <div class="row">
+            <div class="col-ce1-24 text-center">
+               <a class="btn-padrao" href="/licitacao">Todas</a>            </div>
+         </div>
+      </div>
+   </div>
+</section></main>      <!-- FINAL DO CONTEÚDO -->
+    </div>
+
+    <section class="container-fluid">
+      <div class="row">
+        <div class="col-ce1-8 linha"></div>
+        <div class="col-ce1-8 linha"></div>
+        <div class="col-ce1-8 linha"></div>
+      </div>
+    </section>
+    <footer>
+      <section class="container-fluid">
+        <div class="row">
+          <div class="col-ce1-24 col-tb2-10 col-pc1-9 col-pc2-8 col-pc3-7 text-center logo-footer">
+            <img src="/images/logo.png" alt="Brochier">          </div>
+          <div class="col-ce1-24 col-tb2-14 col-pc1-15 col-pc2-16 col-pc3-17 text-footer">
+                          <p><strong>PREFEITURA MUNICIPAL DE BROCHIER<br /></strong>CNPJ: 91.693.309/0001-60<br />Rua Guilherme Hartmann, 260 - Centro, Brochier/RS<br />Telefone: (51) 3697-1212<br />E-mail: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="bcdbddded5d2d9c8d9fcdeced3dfd4d5d9ce92cecf92dbd3ca92dece">[email&#160;protected]</a></p>
+<p><strong>Atendimento</strong><br />Segunda-feira a Sexta-feira: 8:00 às 12:00 e 13:30 às 17:30</p>
+<p><a class="btn-padrao" title="Site Antigo" href="https://brochierrs.wixsite.com/website">Site Antigo</a></p>                        <hr />
+            <div class="row">
+              <div class="col-ce1-12 text-left">
+                              <a href="https://www.facebook.com/prefeiturabrochier" target="_blank" class="midia-footer">
+                  <img src="/images/facebook.png" width="20" alt="Facebook">                </a>
+                                            <a href="https://www.instagram.com/prefeituradebrochier/reels/?locale=%25E5%259C%25A8%25E7%25BA%25BF%25E8%25B4%25AD%25E4%25B9%25B0%25E6%2596%25B0%25E5%258A%25A0%25E5%259D%25A1AT%2526T%25E5%259C%25B0%25E5%259D%2580%25E8%25AF%2581%25E6yalty-free-music%2F%3Fq%3D%25E6%" target="blank" class="midia-footer">
+                  <img src="/images/instagram.png" width="20" alt="Instagram">                </a>
+                                            <a href="https://www.youtube.com/@prefeituradebrochier148" target="_blank" class="midia-footer">
+                  <img src="/images/youtube.png" width="20" alt="Youtube">                </a>
+                                                                    </div>
+            <div class="col-ce1-12 text-right">
+              <a href="/ouvidoria" target="_blank" class="btn-padrao bg-cor2 btn-ouvidoria-rodape"><i class="fa fa-phone"></i> </i>&nbsp;&nbsp;Ouvidoria</a>
+            </div>
+          </div>
+        </div>
+        <br /><br /><br />
+      </div>
+    </section>
+    </footer>
+    <section class="container-fluid dontPrint">
+      <div class="row">
+        <div class="col-ce1-20 text-left barra-inferior">
+          <small>
+            &copy; Copyright 2026 - Todos os direitos reservados à Prefeitura de Brochier/RS
+          </small>
+        </div>
+        <div class="col-ce1-4 barra-inferior">
+          <a href="http://www.dynamika.com.br" target="_blank" title="Dynamika Soluções Web">
+            <img src="/images/selo-dynamika.png" alt="">          </a>
+        </div>
+      </div>
+    </section>
+    
+
+<div id="modal-cadastro" class="fade modal" role="dialog" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-lg" role="document">
+<div class="modal-content">
+<div class="modal-header">
+
+<button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span></button>
+</div>
+<div class="modal-body">
+
+<div class="row">
+    <div class="col-6">
+        <h4>Login</h4>
+        <span>Informe seus dados para acessar</span><br />
+
+        <ul id="w15" class="nav nav-tabs nav-justified" role="tablist"><li class="nav-item"><a class="nav-link active" href="#w15-tab0" data-toggle="tab" role="tab" aria-controls="w15-tab0" aria-selected="true">CPF/CNPJ</a></li>
+<li class="nav-item"><a class="nav-link" href="#w15-tab1" data-toggle="tab" role="tab" aria-controls="w15-tab1" aria-selected="false">E-mail</a></li></ul>
+<div class="tab-content"><div id="w15-tab0" class="tab-pane active"><form id="w11" class="login-form" action="/conta/login" method="post">
+<input type="hidden" name="_csrf-frontend" value="31tzJosX_QrBv9lWY_GQzMS6zyOB6fczB5dt6lqHxju2LCZPvnDIbvaK6icLwPe5ivyNUfWtu3xCpDrebs6xeQ=="><div class="form-group field-input-username-cpfcnpj required">
+<label for="input-username-cpfcnpj">CPF ou CNPJ</label>
+<input type="text" id="input-username-cpfcnpj" class="form-control" name="LoginFrontForm[username]" aria-required="true" data-plugin-inputmask="inputmask_7260b05d">
+
+<div class="invalid-feedback"></div>
+</div><div class="form-group field-loginfrontform-password required">
+<label for="loginfrontform-password">Senha</label>
+<input type="password" id="loginfrontform-password" class="form-control" name="LoginFrontForm[password]" aria-required="true">
+
+<div class="invalid-feedback"></div>
+</div><div class="form-group field-loginfrontform-recaptcha required">
+
+<input type="hidden" id="loginfrontform-recaptcha" class="form-control" name="LoginFrontForm[reCaptcha]" aria-required="true"><div id="w12_c" class="captcha-size captcha-center captcha-no-print " data-sitekey="3e244100-4f56-4f04-a412-02d0f316396c"></div>
+
+<div class="invalid-feedback"></div>
+</div><button type="submit" class="btn btn-success" name="login-button">Acessar</button></form></div>
+<div id="w15-tab1" class="tab-pane"><form id="w13" class="login-form" action="/conta/login" method="post">
+<input type="hidden" name="_csrf-frontend" value="31tzJosX_QrBv9lWY_GQzMS6zyOB6fczB5dt6lqHxju2LCZPvnDIbvaK6icLwPe5ivyNUfWtu3xCpDrebs6xeQ=="><div class="form-group field-loginfrontform-username required">
+<label for="loginfrontform-username">E-mail</label>
+<input type="text" id="loginfrontform-username" class="form-control" name="LoginFrontForm[username]" aria-required="true">
+
+<div class="invalid-feedback"></div>
+</div><div class="form-group field-loginfrontform-password required">
+<label for="loginfrontform-password">Senha</label>
+<input type="password" id="loginfrontform-password" class="form-control" name="LoginFrontForm[password]" aria-required="true">
+
+<div class="invalid-feedback"></div>
+</div><div class="form-group field-loginfrontform-recaptcha required">
+
+<input type="hidden" id="loginfrontform-recaptcha" class="form-control" name="LoginFrontForm[reCaptcha]" aria-required="true"><div id="w14_c" class="captcha-size captcha-center captcha-no-print " data-sitekey="3e244100-4f56-4f04-a412-02d0f316396c"></div>
+
+<div class="invalid-feedback"></div>
+</div><button type="submit" class="btn btn-success" name="login-button">Acessar</button></form></div></div>
+    </div>
+    <div class="col-6">
+        <h4>Cadastro</h4>
+        <p>Faça seu cadastro gratuitamente</p>
+        <br />
+        <a class="btn btn-success" href="/conta/cadastrar?tipo=pf"><i class="fa fa-user-alt"></i> Pessoa Física</a>        <br /><br />
+        <a class="btn btn-info" href="/conta/cadastrar?tipo=pf"><i class="fa fa-building"></i> Pessoa Jurídica</a>    </div>
+</div>
+
+</div>
+
+</div>
+</div>
+</div>  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/js/acessibilidade.js?v=1751301071"></script>
+<script src="//www.google.com/recaptcha/api.js?onload=dynamikacaptchaw12&amp;render=explicit"></script>
+<script src="//www.google.com/recaptcha/api.js?onload=dynamikacaptchaw14&amp;render=explicit"></script>
+<script src="/assets/15dd0ed0/dist/min/tiny-slider.js?v=1751302029"></script>
+<script src="/assets/a65dcce1/jquery.js?v=1751301859"></script>
+<script src="/assets/c1b7ed/yii.js?v=1751301859"></script>
+<script src="/assets/e4735d56/js/bootstrap.bundle.js?v=1751301859"></script>
+<script src="/assets/5bd5e3c2/sweetalert2.all.min.js?v=1751301859"></script>
+<script src="/js/site.js?v=1751301071"></script>
+<script src="/assets/8ce329b9/script.js?v=1751301859"></script>
+<script src="/assets/95371a9b/jquery.inputmask.js?v=1793037816"></script>
+<script src="/assets/c1b7ed/yii.validation.js?v=1751301859"></script>
+<script src="/assets/5ddfe4be/captcha.js?v=1751301859"></script>
+<script src="/assets/c1b7ed/yii.activeForm.js?v=1751301859"></script>
+<script>const slider_dtns0 = tns({"autoplayButtonOutput":false,"controls":false,"autoplay":true,"autoplayTimeout":5000,"items":1,"container":"#dtns0"});
+const slider_dtns1 = tns({"autoplayButtonOutput":false,"controls":false,"autoplay":true,"mouseDrag":true,"autoplayTimeout":5000,"items":1,"nav":false,"responsive":{"0":{"items":1},"576":{"items":1},"768":{"items":2},"1200":{"items":3},"1400":{"items":3}},"container":"#dtns1"});
+const slider_dtns2 = tns({"autoplayButtonOutput":false,"controls":false,"autoplay":true,"autoplayTimeout":5000,"nav":false,"responsive":{"0":{"items":1},"576":{"items":2},"768":{"items":4},"1200":{"items":5},"1400":{"items":6}},"container":"#dtns2"});
+document.addEventListener('DOMContentLoaded', async () => {
+    const scriptElementVlibras = document.createElement('script');
+    scriptElementVlibras.type = 'text/javascript';
+    scriptElementVlibras.src = 'https://vlibras.gov.br/app/vlibras-plugin.js';
+    scriptElementVlibras.addEventListener('load', async () => {
+        await new window.VLibras.Widget('https://vlibras.gov.br/app');
+    });
+
+    await document.body.insertAdjacentHTML('beforeend', `<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>`);
+    await document.head.appendChild(scriptElementVlibras);
+});
+$(function(){
+    $(document).on('submit', '.login-form', function(e){
+        var form = this;
+        e.preventDefault();
+        var postData = new FormData(form);
+
+        $.ajax({
+            url: $(this).prop('action'),
+            type: 'POST',
+            data:  postData,
+            contentType: false,
+            cache: false,
+            processData:false,
+            dataType: 'json',
+            beforeSend: function(){
+                //$.LoadingOverlay("show");
+            },
+            success: function(result) {
+                if (result.success) {
+                    $('#modal-cadastro').modal('hide');
+                    swal("Aviso", result.message, "success");
+                    $(form)[0].reset();
+                    document.querySelectorAll('.login').forEach((el) => { el.style.display = "none"})
+                    document.querySelectorAll('.logado').forEach((el) => { el.style.display = "initial"})
+
+                    if(document.login_rastreio){
+                        const click = new Event("click");
+                        document.login_rastreio.dispatchEvent(click);
+                    } else {
+                        setTimeout(() => {
+                            window.location.href = '/conta';
+                        }, 1500);
+                    }
+                    
+                    return true;
+                }
+                swal("Erro", result.message, "error");
+            },
+            error: function(error) {
+                var msg = 'Não foi possível enviar a requisição. Por favor, tente mais tarde.';
+                swal("Erro", msg , "error");
+                console.log(error.responseText);
+            },
+            complete: function() {
+                //$.LoadingOverlay("hide");
+            }
+        });
+    });
+});
+</script>
+<script>jQuery(function ($) {
+document.querySelectorAll('.logado').forEach((el) => { el.style.display = "none"})
+jQuery("#input-username-cpfcnpj").inputmask(inputmask_7260b05d);
+jQuery('#w11').yiiActiveForm([{"id":"input-username-cpfcnpj","name":"username","container":".field-input-username-cpfcnpj","input":"#input-username-cpfcnpj","error":".invalid-feedback","validate":function (attribute, value, messages, deferred, $form) {yii.validation.required(value, messages, {"message":"\u0022CPF ou CNPJ\u0022 não pode ficar em branco."});}},{"id":"loginfrontform-password","name":"password","container":".field-loginfrontform-password","input":"#loginfrontform-password","error":".invalid-feedback","validate":function (attribute, value, messages, deferred, $form) {yii.validation.required(value, messages, {"message":"\u0022Senha\u0022 não pode ficar em branco."});}},{"id":"loginfrontform-recaptcha","name":"reCaptcha","container":".field-loginfrontform-recaptcha","input":"#loginfrontform-recaptcha","error":".invalid-feedback","validate":function (attribute, value, messages, deferred, $form) {yii.validation.required(value, messages, {"message":"\u0022Verificação\u0022 não pode ficar em branco."});}}], {"errorSummary":".alert.alert-danger","errorCssClass":"is-invalid","successCssClass":"is-valid","validationStateOn":"input"});
+jQuery('#w13').yiiActiveForm([{"id":"loginfrontform-username","name":"username","container":".field-loginfrontform-username","input":"#loginfrontform-username","error":".invalid-feedback","validate":function (attribute, value, messages, deferred, $form) {yii.validation.required(value, messages, {"message":"\u0022E-mail\u0022 não pode ficar em branco."});yii.validation.email(value, messages, {"pattern":/^[a-zA-Z0-9!#$%&'*+\/=?^_`{|}~-]+(?:\.[a-zA-Z0-9!#$%&'*+\/=?^_`{|}~-]+)*@(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?\.)+[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?$/,"fullPattern":/^[^@]*<[a-zA-Z0-9!#$%&'*+\/=?^_`{|}~-]+(?:\.[a-zA-Z0-9!#$%&'*+\/=?^_`{|}~-]+)*@(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?\.)+[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?>$/,"allowName":false,"message":"\u0022E-mail\u0022 não é um endereço de e-mail válido.","enableIDN":false,"skipOnEmpty":1});}},{"id":"loginfrontform-password","name":"password","container":".field-loginfrontform-password","input":"#loginfrontform-password","error":".invalid-feedback","validate":function (attribute, value, messages, deferred, $form) {yii.validation.required(value, messages, {"message":"\u0022Senha\u0022 não pode ficar em branco."});}},{"id":"loginfrontform-recaptcha","name":"reCaptcha","container":".field-loginfrontform-recaptcha","input":"#loginfrontform-recaptcha","error":".invalid-feedback","validate":function (attribute, value, messages, deferred, $form) {yii.validation.required(value, messages, {"message":"\u0022Verificação\u0022 não pode ficar em branco."});}}], {"errorSummary":".alert.alert-danger","errorCssClass":"is-invalid","successCssClass":"is-valid","validationStateOn":"input"});
+jQuery('#w15').tab();
+jQuery('#modal-cadastro').modal({"show":false});
+});</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a64686dcb853ec32',t:'MTc5NjM0MjM4NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a64686dcb853ec32',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</html>

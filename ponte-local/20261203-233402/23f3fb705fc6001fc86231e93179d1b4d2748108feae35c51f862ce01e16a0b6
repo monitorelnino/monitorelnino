@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de S&atilde;o Carlos Do Iva&iacute;</title>
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://saocarlosdoivai.pr.gov.br//js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+
+  <meta charset="utf-8" />
+
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, prefeitura municipal de s&atilde;o carlos do iva&iacute;, s&atilde;o carlos do iva&iacute;" />
+  <meta name="author" content=" Carlos Pessin - Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://saocarlosdoivai.pr.gov.br" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+
+  <link rel="shortcut icon" href="https://saocarlosdoivai.pr.gov.br/images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css?family=Exo:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="https://saocarlosdoivai.pr.gov.br//css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://saocarlosdoivai.pr.gov.br//css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://saocarlosdoivai.pr.gov.br//css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://saocarlosdoivai.pr.gov.br//css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://saocarlosdoivai.pr.gov.br//css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://saocarlosdoivai.pr.gov.br//css/inga_css.css" />
+  <link rel="stylesheet" type="text/css" href="https://saocarlosdoivai.pr.gov.br//css/media.css" />
+  <link rel="stylesheet" type="text/css" href="https://saocarlosdoivai.pr.gov.br//cookie/style.css">
+
+  <link rel="stylesheet" type="text/css" href="https://saocarlosdoivai.pr.gov.br/css/main.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Raleway&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <header>
+    <div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="https://www.saocarlosdoivai.pr.gov.br/index.php?sessao=p0" target="_blank">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://saocarlosdoivai.pr.gov.br//index.php?sessao=b054603368p0b0&id= --><div class="div-topo acessibilidade">
+  <div class="container">
+    <div class="div-topo-content">
+
+      <div class="div-endereco acessibilidade">
+        <i class="fa fa-map-marker" aria-hidden="true"></i>
+        Avenida Iva&iacute;, n&ordm; 890  - CEP 87770-000        <span class="span-traco-left">|</span>
+        <i class="fa fa-phone" aria-hidden="true"></i> <b>(44) 3438-8400</b>
+        <span class="span-traco-left">|</span>
+        <i class="fa fa-envelope" aria-hidden="true"></i> controlemunicipal@saocarlosdoivai.pr.gov.br
+      </div>
+
+
+      <!-- <span class="span-traco-center">|</span> -->
+
+      <!-- <div class="div-email"></div>
+        <i class="fa fa-envelope" aria-hidden="true"></i> controlemunicipal@saocarlosdoivai.pr.gov.br      </div> -->
+
+      <div class="div-acessibilidade">
+        <div class="div-button-acessibilidade">
+          <button class="button-acessibilidade" title="Aumentar fonte dos textos" alt="Aumentar fonte dos textos" onClick="fonte('a');">A+</button>
+          <button class="button-acessibilidade" title="Diminuir fonte dos textos" alt="Aumentar fonte dos textos" onClick="fonte('d');">A-</button>
+          <button class="button-acessibilidade" title="Diminuir fonte dos textos" alt="Aumentar fonte dos textos" onClick="fonte('n');">A</button>
+          <button class="button-acessibilidade" id="item_altocontraste" onClick="alto_contraste('https://saocarlosdoivai.pr.gov.br/css/contraste.css')" title="Ativar/desativar a alto contraste no site"><i class="fa fa-adjust" aria-hidden="true"></i></a>
+        </div>
+        <span class="span-traco-left hidden-sm hidden-xs">|</span>
+        <span class="span-acessibilidade">Acessibilidade</span>
+        <i class="fa fa-wheelchair hidden-sm hidden-xs" aria-hidden="true"></i>
+      </div>
+
+    </div>
+  </div>
+</div><div class="div-logo-menu acessibilidade">
+  <div class="container">
+
+    <div class="div-logo-menu-content">
+      <a class="a-logo" href="https://saocarlosdoivai.pr.gov.br/">
+        <div class="div-logo">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/logo2.png" alt="Logo S&Atilde;O CARLOS DO IVA&Iacute;">
+        </div>
+        <div class="div-logo-nome-menu">
+          <h6 class="h6-div-logo">PREFEITURA MUNICIPAL DE</h6>
+          <p class="p-div-logo">S&Atilde;O CARLOS DO IVA&Iacute;</p>
+        </div>
+      </a>
+
+
+      <div id="conteudo-pesquisa" style="display: flex;">
+        <form name="buscanews" class="" action="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding">
+            <input type="text" class="form-control" id="ipt-pesquisa" name="busca" placeholder="Buscar" title="Campo pesquisar">
+          </div>
+          <!-- <div class="col-lg-offset-0 col-lg-1 col-md-offset-0 col-md-1 col-sm-offset-0 col-sm-1 col-xs-offset-0 col-xs-10"> -->
+          <div class="ico-pesquisa">
+            <button type="submit" class="btn-pesquisa" id="btn-pesquisa" title="Botão Pesquisar"><span class="glyphicon glyphicon-search"></span></button>
+          </div>
+        </form>
+        <button type="button" onclick="exibirFormulario(false)" class="btn-pesquisa pull-right btn-close" title="Botão Cancelar"></button>
+      </div>
+      <div class="redes">
+        <a href=" https://www.facebook.com/share/1EGB2YANnv/?mibextid=wwXIfr" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/prefeiturasci/?hl=pt" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+      </div>
+    </div>
+
+  </div>
+</div>
+<div class="div-menu" style="background-image: url(https://saocarlosdoivai.pr.gov.br//images/menu_background.png);">
+  <div class="container acessibilidade">
+
+    <div class="div-menu">
+
+      <script src="https://saocarlosdoivai.pr.gov.br//partes/2-logo_menu/menu_responsivo/menu.js"></script>
+
+<nav class="nav-menu-responsivo">
+  <ul class="ul-menu">
+
+
+    <li>
+      <div class="div-menu-responsivo">
+
+        <ul class="ul-menu-responsivo" id="navContainer">
+
+          <li class="li-menu" id="button-menu-home">
+            <a href="https://saocarlosdoivai.pr.gov.br/"><i class="fa fa-home icons-ul acessibilidade"></i></a>
+          </li>
+          <li class="dropdown li-menu-responsivo">
+            <a href="#" class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="tamanho">MUNIC&Iacute;PIO
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br//index.php?sessao=b054603368ncb0&id=1934">
+                      Hist&oacute;ria                    </a>
+                  </li>
+                            <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368ppb0">Galeria de Fotos</a>
+              </li>
+            </ul>
+          </li>
+          <li class="dropdown li-menu-responsivo">
+            <a href="#" class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="tamanho">GEST&Atilde;O ATUAL
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368vvb0">Composi&ccedil;&atilde;o da C&acirc;mara</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+              </li>
+              <!-- <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368d0b0">Nosso Compromisso</a>
+              </li> -->
+            </ul>
+          </li>
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="tamanho">SECRETARIAS
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=3824">
+                    SECRETARIA DE ADMINISTRA&Ccedil;&Atilde;O, CONTROLE E FINAN&Ccedil;AS                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=3823">
+                    SECRETARIA DE ASSIST&Ecirc;NCIA SOCIAL                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=4176">
+                    SECRETARIA DE ASSUNTOS JUR&Iacute;DICOS, SEGURAN&Ccedil;A E PROTE&Ccedil;&Atilde;O DE DADOS PESSOAIS                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=3827">
+                    SECRETARIA DE EDUCA&Ccedil;&Atilde;O, CULTURA, ESPORTE E TURISMO                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=4275">
+                    SECRETARIA DE GABINETE                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=3826">
+                    SECRETARIA DE OBRAS, VIA&Ccedil;&Atilde;O E FOMENTOS                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=3825">
+                    SECRETARIA DE SA&Uacute;DE                  </a>
+                </li>
+              
+            </ul>
+
+          </li>
+
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="tamanho">SERVI&Ccedil;OS
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+                              <!-- <li>
+                <a class="acessibilidade" href="https://saocarlosdoivai.pr.gov.br//index.php?sessao=b054603368b4b0">Formul�rios</a>
+                </li> -->
+                
+                            <li>
+                <a class="acessibilidade" href="https://saocarlosdoivai.pr.gov.br//index.php?sessao=b054603368b4b0">Formul&aacute;rios</a>
+              </li>
+              <li role="separator" class="divider"></li>
+                              <li>
+                  <a class="acessibilidade" href="https://saocarlosdoivai.oxy.elotech.com.br/iss" target="_blank"> Livro Eletr&ocirc;nico</a>
+                </li>
+                <li role="separator" class="divider"></li>
+                              <li>
+                  <a class="acessibilidade" href="https://saocarlosdoivai.oxy.elotech.com.br/iss" target="_blank"> Nota Fiscal Eletr&ocirc;nica</a>
+                </li>
+                <li role="separator" class="divider"></li>
+                              <li>
+                  <a class="acessibilidade" href="https://saocarlosdoivai.oxy.elotech.com.br/portal-contribuinte/inicio" target="_blank"> Portal do Contribuinte</a>
+                </li>
+                <li role="separator" class="divider"></li>
+                              <li>
+                  <a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=12241" target="_blank"> Portal da Transpar&ecirc;ncia</a>
+                </li>
+                <li role="separator" class="divider"></li>
+              
+            </ul>
+
+          </li>
+
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="tamanho">IMPRENSA
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+              </li>
+              <!-- <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+              </li> -->
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="tamanho">CONTATO
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12241&sessao=b054603368ctb0" target="_blank">Contato</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12241&sessao=b054603368uvb0" target="_blank">Ouvidoria</a>
+              </li>
+            </ul>
+          </li>
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-front" href="https://leismunicipais.com.br/prefeitura/pr/saocarlosdoivai" target="_blank" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="tamanho"> LEIS MUNICIPAIS
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+              </div>
+            </a>
+        </ul>
+      </div>
+      <div id="div-opacity"></div>
+    </li>
+    <li class="li-menu">
+      <button id="button-menu-responsivo"><i class="fa fa-bars icons-ul" aria-hidden="true"></i></button>
+    </li>
+  </ul>
+</nav>
+    </div>
+
+  </div>
+</div>
+
+<style>
+  .redes {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .fa-facebook,
+  .fa-instagram {
+    color: #FFF;
+    font-size: 40px;
+  }
+
+  @media (max-width: 606px){
+    .redes{
+      display: none;
+    }
+  }
+</style>  </header>
+
+  <section>
+    <!-- Popup -->
+	<div id="popup-modal_1" class="modal fade popup-modal_1" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="#" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/261126093715_whatsapp_image_20261126_at_08_39_07_jpeg.jpeg" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  		<div id="popup-modal_2" class="modal fade popup-modal_2" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="#" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/031226104330_whatsapp_image_20261203_at_09_10_55_jpeg.jpeg" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<div class="div-banner acessibilidade">
+  <div class="container no-padding">
+              <div id="myCarousel" class="carousel slide" data-ride="carousel">
+
+          <div class="carousel-inner">
+
+
+                            <div class="item active">
+                              <ol class="carousel-indicators" style="z-index:1;">
+
+                                <li data-target="#myCarousel" data-slide-to="0" class="active carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="1" class=" carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="2" class=" carousel-indicator-banner"></li>
+                            
+            </ol>
+                  <a href="">
+                    <img class="img-banner" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/021226120952_boasfestasdourado1893x391_png.png" alt="JUNHO">
+                  </a>
+                </div>
+                            <div class="item ">
+                              <ol class="carousel-indicators" style="z-index:1;">
+
+                                <li data-target="#myCarousel" data-slide-to="0" class="active carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="1" class=" carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="2" class=" carousel-indicator-banner"></li>
+                            
+            </ol>
+                  <a href="">
+                    <img class="img-banner" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/290426211338_vtn_sao_carlos_do_ivai_png.png" alt="VTN">
+                  </a>
+                </div>
+                            <div class="item ">
+                              <ol class="carousel-indicators" style="z-index:1;">
+
+                                <li data-target="#myCarousel" data-slide-to="0" class="active carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="1" class=" carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="2" class=" carousel-indicator-banner"></li>
+                            
+            </ol>
+                  <a href="">
+                    <img class="img-banner" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/210224200857_dengue__site_png.png" alt="Dengue">
+                  </a>
+                </div>
+               
+          </div>
+            <!-- Left and right controls -->
+          <a class="left left2 carousel-control" href="#myCarousel" data-slide="prev">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-left" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a class="right right2 carousel-control" href="#myCarousel" data-slide="next">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-right" aria-hidden="true"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+</div><div class="div-icones-centro acessibilidade">
+  <div class="container">
+
+
+    <div class="div-h1">
+      <h1> <span class="tittle-icon">Acesso </span> <span>R&aacute;pido</span></h1>
+    </div>
+    <div class="icones-meio">
+      <!--<div class="div-icones ico-1"> -->
+      <a href="https://saocarlosdoivai.oxy.elotech.com.br/portaltransparencia/1/" target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/ico_transparencia.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+          <p class="acessibilidade">PORTAL <br> TRANSPAR&Ecirc;NCIA</p>
+        </div>
+      </a>
+      <a href="" data-toggle="modal" data-target="#modalProcesso" target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/processos_saocarlos.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+          <p class="acessibilidade">PROCESSOS <br> LICITAT&Oacute;RIOS</p>
+        </div>
+      </a>
+      <a href="https://radardatransparencia.atricon.org.br/" target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/radar_saocarlos.svg" alt="Radar Transpar&ecirc;ncia ">
+          <p class="acessibilidade">RADAR DA<br>TRANSPAR&Ecirc;NCIA</p>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12241&sessao=4f7af6768dd14f"
+        target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/ico_diario.svg" alt="Di&aacute;rio Oficial;">
+          <p class="acessibilidade">DI&Aacute;RIO <br> OFICIAL</p>
+        </div>
+      </a>
+      <!-- <a href="https://e-gov.betha.com.br/e-nota/login.faces" target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/ico_nfe.svg" alt="Icone Nota Fiscal Eletr&ocirc;nica">
+          <p class="acessibilidade">NOTA FISCAL <br> ELETR&Ocirc;NICA</p>
+        </div>
+      </a> -->
+      <!--</div> -->
+      <!-- <div class="div-icones ico-2"> -->
+      <a href="https://saocarlosdoivai.oxy.elotech.com.br/governo-digital/servicos/emissao-do-holerite" target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/ico_holerite.svg" alt="Icone Legisla&ccedil;&atilde;o">
+          <p class="acessibilidade">HOLERITE <br> ONLINE</strong></p>
+        </div>
+      </a>
+      <!-- <a href="https://e-gov.betha.com.br/cdweb/03114-174/contribuinte/con_situacaocontribuinte.faces" target="_blank"> -->
+      <a href="https://saocarlosdoivai.oxy.elotech.com.br/portal-contribuinte/inicio" target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/situacao_contribuinte.svg"
+            alt="Icone Situa&ccedil;&atilde;o do Contribuinte">
+          <p class="acessibilidade">PORTAL DO <br> CONTRIBUINTE</p>
+        </div>
+      </a>
+
+      <!--  <a href="https://concursos.alfaumuarama.edu.br/concursos/concurso/151" target="_blank"> https://www.klcconcursos.com.br/?pag=mco&id=494
+          <div class="div-icone">
+            <img src="https://saocarlosdoivai.pr.gov.br//images/ico_concursos.svg" alt="Icone Concursos">
+            <p class="acessibilidade">CONCURSOS <br> P&Uacute;BLICOS</p>
+          </div>
+        </a> -->
+      <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12241&sessao=077f8d478e0207"
+        target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/ico_informacao.svg" alt="Icone Servidor">
+          <p class="acessibilidade">ACESSO &Agrave; <br> INFORMA&Ccedil;&Atilde;O</p>
+        </div>
+      </a>
+
+      <a href="https://saocarlosdoivai.oxy.elotech.com.br/iss/home" target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/nf.svg" alt="Icone Servidor">
+          <p class="acessibilidade">NOTA FISCAL <br> ELETR&Otilde;NICA</p>
+        </div>
+      </a>
+
+      <a href="https://saocarlosdoivai.oxy.elotech.com.br/iss/home" target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/dms.svg" alt="Icone Servidor">
+          <p>DECLARA&Ccedil;&Atilde;O MENSAL <br>DE SERVI&Ccedil;O</p>
+        </div>
+      </a>
+
+
+      <a href="https://saocarlosdoivai.pr.gov.br/carta_servicos/carta_servico_2026.pdf" target="_blank">
+        <div class="div-icone">
+          <img src="https://saocarlosdoivai.pr.gov.br//images/ico_cartaservico.svg" alt="Icone Servidor">
+          <p class="acessibilidade">CARTA DE <br> SERVI&Ccedil;O</p>
+        </div>
+      </a>
+
+      <!--</div> -->
+
+    </div>
+  </div>
+</div>
+
+
+<!-- Modal Processos -->
+<div class="container">
+  <div class="modal fade" id="modalProcesso" role="dialog">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">PROCESSOS LICITAT&Oacute;RIOS</h4>
+        </div>
+        <div class="modal-body">
+          <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+            <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;"
+              href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12241&sessao=fe09dfc3a33mfe"
+              target="_blank">
+              <span class="download"></span> ING&Aacute; - Anterior &aacute; 2024"
+            </a>
+          </li>
+
+          <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+            <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;"
+              href=" https://transparencia.betha.cloud/#/4BBdvQMVIHebA2h_dGOE6A==/consulta/26952" target="_blank">
+              <span class="download"></span> BETHA - 2024
+            </a>
+          </li>
+
+          <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+            <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;"
+              href=" https://saocarlosdoivai.oxy.elotech.com.br/portaltransparencia/1/licitacoes" target="_blank">
+              <span class="download"></span> ELOTECH - &Aacute; partir de 2025
+            </a>
+          </li>
+
+
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="div-noticias acessibilidade">
+  <div class="container">
+    <div class="div-h1">
+      <h1><span class="tittle-icon">Di&aacute;rio</span><span> de Not&iacute;cias</span></h1>
+    </div>
+    <div class="div-bloco-noticias">
+      <div class="div-outras">
+
+                  <div class="bloco-outras">
+            <a href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484160">
+              <img class="img_noticias" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_031226162940_design_sem_nome_png.png" alt="">
+              <div class="acessibilidade descricao-outras">
+                <h1 class="acessibilidade">Audi&ecirc;ncia P&uacute;blica do Plano Municipal da Primeira Inf&acirc;ncia</h1>
+              </div>
+            </a>
+          </div>
+
+                  <div class="bloco-outras">
+            <a href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484139">
+              <img class="img_noticias" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_031226084009_aviso_sao_carlos_png.png" alt="">
+              <div class="acessibilidade descricao-outras">
+                <h1 class="acessibilidade">Formatura do PROERD 2026</h1>
+              </div>
+            </a>
+          </div>
+
+                  <div class="bloco-outras">
+            <a href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483834">
+              <img class="img_noticias" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_171126220336_conviteaudienciapublica1080x1080_png.png" alt="">
+              <div class="acessibilidade descricao-outras">
+                <h1 class="acessibilidade">Convite Audi&ecirc;ncia P&uacute;blica</h1>
+              </div>
+            </a>
+          </div>
+
+                  <div class="bloco-outras">
+            <a href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483696">
+              <img class="img_noticias" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_101126204252_itp_2025_2_png.png" alt="">
+              <div class="acessibilidade descricao-outras">
+                <h1 class="acessibilidade">S&Atilde;O CARLOS DO IVA&Iacute; &Eacute; OURO EM TRANSPAR&Ecirc;NCIA P&Uacute;BLICA!</h1>
+              </div>
+            </a>
+          </div>
+
+                  <div class="bloco-outras">
+            <a href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483362">
+              <img class="img_noticias" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_241026110904_2027_png.png" alt="">
+              <div class="acessibilidade descricao-outras">
+                <h1 class="acessibilidade">Consulta P&uacute;blica - LOA 2027</h1>
+              </div>
+            </a>
+          </div>
+
+                  <div class="bloco-outras">
+            <a href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483216">
+              <img class="img_noticias" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_201026163959_1_png.png" alt="">
+              <div class="acessibilidade descricao-outras">
+                <h1 class="acessibilidade">Aliste-se</h1>
+              </div>
+            </a>
+          </div>
+
+        
+      </div>
+    </div>
+    <!-- <div class="div-bloco-noticias">
+
+      <div class="div-destaque">
+        <div id="carouselNoticia" class="carousel slide" data-ride="carousel">
+          <div class="carousel-inner">
+
+            
+                <div class="item active">
+                  <a href="https://saocarlosdoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1467150">
+                    <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_221124143548_saveclip_app46697333618933006914075505287045865793372719n_jpg.jpg" alt="Proclama&ccedil;&atilde;o da Rep&uacute;blica" style="width:100%;">
+                    <div class="carousel-caption">
+                      <p>Proclama&ccedil;&atilde;o da Rep&uacute;blica</p>
+                    </div>
+                  </a>
+                  
+                </div>
+
+            
+                <div class="item ">
+                  <a href="https://saocarlosdoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1467148">
+                    <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_221124143501_saveclip_app46488771610940210754565754541611958355512020n_jpg.jpg" alt="Aviso" style="width:100%;">
+                    <div class="carousel-caption">
+                      <p>Aviso</p>
+                    </div>
+                  </a>
+                  
+                </div>
+
+            
+                <div class="item ">
+                  <a href="https://saocarlosdoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1467147">
+                    <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_221124143353_saveclip_app46642426121792974724521157147756552446826550n_jpg.jpg" alt="LIRA" style="width:100%;">
+                    <div class="carousel-caption">
+                      <p>LIRA</p>
+                    </div>
+                  </a>
+                  
+                </div>
+
+                    
+          </div>
+
+           Left and right controls
+          <a class="left carousel-control" href="#carouselNoticia" data-slide="prev">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-left" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a class="right carousel-control" href="#carouselNoticia" data-slide="next">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-right" aria-hidden="true"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="div-outras">
+
+         
+            <div class="bloco-outras">
+              <a href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484160">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_031226162940_design_sem_nome_png.png" alt="">
+                <div class="descricao-outras">
+                  <p>Audi&ecirc;ncia P&uacute;blica do Plano Municipal da Primeira Inf&acirc;ncia</p>
+                </div>
+              </a>
+            </div>
+        
+         
+            <div class="bloco-outras">
+              <a href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484139">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12241/gd_031226084009_aviso_sao_carlos_png.png" alt="">
+                <div class="descricao-outras">
+                  <p>Formatura do PROERD 2026</p>
+                </div>
+              </a>
+            </div>
+        
+        
+      </div>
+    </div> -->
+    <div class="div-button">
+      <a href="https://saocarlosdoivai.pr.gov.br/index.php?sessao=b054603368n5b0">
+        <span>VER TODAS AS NOT&Iacute;CIAS</span>
+      </a>
+    </div>
+  </div>
+</div><div class="div-acesso-rapido acessibilidade">
+  <div class="container">
+    <div class="div-h1">
+      <h1><span class="tittle-icon">Outros</span> <span>Servi&ccedil;os</span></h1>
+    </div>
+
+    <div class="outros-servicos">
+      <div class="div-links">
+        <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12241&sessao=2b55d942c78j2b" target="_blank">
+          <div class="div-icone">
+            <img src="https://saocarlosdoivai.pr.gov.br//images/ico_remume.svg" alt="&Iacute;cone Remume">
+            <p class="acessibilidade">Remume</p>
+            <p class="legenda">Rela&ccedil;&atilde;o Municipal de Medicamentos</p>
+          </div>
+        </a>
+        <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12241&sessao=549eccbea8c154" target="_blank">
+          <div class="div-icone">
+            <img src="https://saocarlosdoivai.pr.gov.br//images/covid_saocarlos.svg" alt="&Iacute;cone Covid">
+            <p class="acessibilidade">Transpar&ecirc;ncia</p>
+            <p class="legenda">Covid-19</p>
+          </div>
+        </a>
+        <a href="https://saocarlosdoivai.oxy.elotech.com.br/portal-contribuinte/emissao-certidoes" target="_blank">
+          <div class="div-icone">
+            <img src="https://saocarlosdoivai.pr.gov.br//images/certidoes.svg" alt="&Iacute;cone Covid">
+            <p class="acessibilidade">Certid&otilde;es</p>
+            <p class="legenda">Negativa de D&eacute;bitos</p>
+          </div>
+        </a>
+
+        <a href="https://webmail.saocarlosdoivai.pr.gov.br/" target="_blank">
+          <div class="div-icone">
+            <img src="https://saocarlosdoivai.pr.gov.br//images/ico_webmail.svg" alt="&Iacute; Webmail">
+            <p class="acessibilidade">WEBMAIL</p>
+            <p class="legenda">Correio Eletr&ocirc;nico</p>
+          </div>
+          <a href="https://saocarlosdoivai.pr.gov.br//index.php?sessao=b054603368ixb0&id=3748" target="_blank">
+            <div class="div-icone">
+              <img src="https://saocarlosdoivai.pr.gov.br//images/ITR.svg" alt="&Iacute; Documentos" style="width: 80%;">
+              <p class="acessibilidade">ITR</p>
+              <p style="width: 90% !important;" class="legenda">Valor da Terra Nua</p>
+            </div>
+          </a>
+      </div>
+    </div>  </section>
+  <footer>
+    
+<div class="fundo-horario-att">
+  <div class="container">
+    <p class="horario-att">Hor&aacute;rio de Atendimento: Segunda &agrave; Sexta 07h30min &agrave;s 11h30min - 13h00min &agrave;s 17h</p>
+  </div>
+</div>
+
+<div class="rodape acessibilidade">
+  <div class="container">
+    <div class="div-rodape">
+      <div class="rodape-responsivo">
+        <a href="https://saocarlosdoivai.pr.gov.br//index.php?sessao=115499dbbbma11" class="mapa-site">
+          <img src="images/mapa-site.svg" alt="Mapa Do Site" class="img-mapa">
+          <p class="txt-mapa">Mapa Do Site</p>
+        </a>
+
+        <a href="http://www.ingadigital.com.br" target="_blank" class="img-inga-responsivo">
+          <img src="https://saocarlosdoivai.pr.gov.br/images/logo-inga.svg" alt="Inga Digital" class="img-inga">
+        </a>
+      </div>
+
+      <p class="ultima-att">&Uacute;ltima atualiza&ccedil;&atilde;o do site:
+          03/12/2026 16:29:49</p>
+
+      <a href="http://www.ingadigital.com.br" target="_blank" class="img-inga-padrao">
+          <img src="https://saocarlosdoivai.pr.gov.br/images/logo-inga.svg" alt="Inga Digital" class="img-inga">
+      </a>
+    </div>
+  </div>
+</div>  </footer>
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.0/dist/jquery.validate.js"></script>
+  <!-- <script src="https://cdnjs.com/libraries/jquery.mask"></script> -->
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.maskedinput-1.1.2.js"></script>
+
+  <script type="text/javascript" src="https://saocarlosdoivai.pr.gov.br//js/bootstrap-dropdownhover.min.js"></script>
+  <script type="text/javascript" src="https://saocarlosdoivai.pr.gov.br//js/owl.carousel.min.js"></script>
+  <script type="text/javascript" src="https://saocarlosdoivai.pr.gov.br//js/main.js"></script>
+  <script type="text/javascript" src="https://saocarlosdoivai.pr.gov.br//js/rafaelmln_acessibilidade.js"></script>
+  <script src="https://saocarlosdoivai.pr.gov.br//cookie/caixa.js"></script>
+
+
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    })
+  </script>
+  </body>
+
+</html>

@@ -1,0 +1,2022 @@
+
+
+
+<!DOCTYPE html>
+<html translate="no">
+
+<head>
+
+    <meta charset="ISO-8859-1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+		<title>TUCUNDUVA</title>
+		<meta name="description" content="TUCUNDUVA">
+		<meta name="author" content="TUCUNDUVA">
+		<meta name="keywords" content="TUCUNDUVA, Prefeitura, rs.gov.br, abase">
+	<meta name="robots" content="index, follow">
+	
+	
+	
+	<link rel="canonical" href="https://tucunduva.rs.gov.br/site"/>
+	 <!-- <meta name="google-site-verification" content="rYZ_VUKgKg_Na5V3EgGbPh6DxAWL29pgWD-QtzicGmo" /> -->
+
+
+    <!-- Favicon -->
+    <link rel="icon" href="../../../Arquivos/690/brasao.png" type="image/png" />
+
+    <!--Bootstrap Framework Version 3.3.7-->
+    <link href="/site/Layout/2019/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="/site/Layout/2019/css/owl.slider.css" rel="stylesheet">
+
+    <!-- Medical Icons -->
+    <link href="/site/Layout/2019/css/medical-icons.css" type="text/css" rel="stylesheet">
+
+
+    <!-- Stylesheets -->
+    <link href="/site/Layout/2019/css/style.css" type="text/css" rel="stylesheet" id="style">
+    <link href="/site/Layout/2019/css/components.css" type="text/css" rel="stylesheet" id="components">
+
+    <!--- Custom CSS Padrao -->
+    <link href="/site/Layout/2019/css/abase.css" type="text/css" rel="stylesheet" id="components">
+
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/2019/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/2019/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/690/custon.css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <!-- JQuery Version 3.1.0 -->
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+    <!--Google Fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Volkhov:400,400i" rel="stylesheet">
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-100068197-10", "auto");
+  ga("send", "pageview");
+
+</script>
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+	
+    <header class="header-1">
+			<!-- Header Style 1 -->
+			<div class="topbar">
+			<!-- Topbar -->
+			<div class="container">
+				<div class="row">
+				
+						<div class="col-md-9">
+							<ul class="social">
+									<li><a href="https://www.facebook.com/PrefeituraTucunduvaOficial"><i class="fa fa-facebook"></i></a></li>
+																	<li><a href=" "><i class="fa fa-twitter"></i></a></li>
+																								<li onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+								<li onclick="rolar('menu');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+								<li onclick="rolar('footer');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+								<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+								<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>	
+								<li id="aumenta_fonte"><a href="javascript:void(0);"> A+</a></li>
+								<li id="reduz_fonte"><a href="javascript:void(0);"> A-</a></li>
+								<li id="altocontraste"><a href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+									<li><a href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+							</ul>
+						</div>
+				</div>		
+			</div>
+		</div> 
+		<nav class="navbar navbar-default">	
+            <!-- Navigation Bar -->	
+            <div class="container">
+                <div class="navbar-header">	
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+								
+					
+						<a class="navbar-brand" href="http://tucunduva.rs.gov.br/site">
+							<img class="brasao" src="/site/Brasoes/690/cabecalho.png" alt="TUCUNDUVA"> <!-- Logo -->
+						</a>
+					
+																		
+                    <div class="titpref">
+					
+                        <span class="left sub-text"></span>
+						
+							<h1 class="number left"></h1>
+                    </div>
+                </div>			
+                <div class="collapse navbar-collapse" id="main-navigation">
+					
+                    <!-- Main Menu -->
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="mega-sub-menu">
+                            <a href="http://tucunduva.rs.gov.br/site"><h2>Início</h2></a>
+                        </li>
+                        
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Departamentos</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/2550-cmdca">
+												<h3>
+													CMDCA
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.tucunduva.rs.gov.br/site/fundeb" target="_blank">
+												<h3>
+													FUNDEB
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1621-psec-da-fazendap">
+												<h3>
+													<p>Sec. da Fazenda</p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1620-psec-de-sauacutede-e-assistecircncia-socialp">
+												<h3>
+													<p>Sec. de Sa&uacute;de e Assist&ecirc;ncia Social</p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.tucunduva.rs.gov.br/site/conteudos/1618-psec-de-administraccedilatildeo-e-recursos-humanosp" target="_blank">
+												<h3>
+													Sec. De Administração e Recursos Humanos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.tucunduva.rs.gov.br/site/conteudos/1624-psec-de-agricultura-e-meio-ambientep" target="_self">
+												<h3>
+													Sec. de Agricultura e Meio Ambiente
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.tucunduva.rs.gov.br/site/conteudos/1619-psec-de-educaccedilatildeo-cultura-e-desportosp" target="_self">
+												<h3>
+													Sec. de Educação, Cultura e Desportos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1623-sec-de-industria-e-comercio">
+												<h3>
+													Sec. de Indústria e Comércio
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.tucunduva.rs.gov.br/site/conteudos/1622-psec-de-obras-viaccedilatildeo-e-serviccedilos-urbanosp" target="_self">
+												<h3>
+													Sec. de Obras, viação e serviços urbanos
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Munic&#237;pio</h2></a>
+							<ul id="menu-base1" class="mega-dropdown">
+
+										<li class="verdelaft">
+											<a href="https://www.tucunduva.rs.gov.br/site/albuns" target="_blank">
+												<h3>
+													Álbuns
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="" target="_blank">
+														<h3>
+															Contatos
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/2502-escolas-no-municipio">
+																<h3>
+																	Escolas no Municipio
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/2632-ramais">
+																<h3>
+																	RAMAIS
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1627-hino-do-municipio">
+												<h3>
+													Hino do Município
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1626-historia">
+												<h3>
+													História
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2558-localidades">
+												<h3>
+													Localidades
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2555-organograma">
+												<h3>
+													Organograma
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://ambientedigital.sebrae-rs.com.br/Download/PerfilCidades/Perfil_Cidades_Gauchas-tucunduva.pdf" target="_blank">
+												<h3>
+													Perfil das Cidades (SEBRAE)
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2574-sistema-de-controle-interno">
+												<h3>
+													Sistema de Controle Interno
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2504-unidades-de-saude">
+												<h3>
+													Unidades de Saúde
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Transpar&#234;ncia</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="http://www.camaratucunduva.rs.gov.br/" target="_blank">
+												<h3>
+													CÂMARA MUNICIPAL DE TUCUNDUVA
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://estado.rs.gov.br/inicial" target="_blank">
+												<h3>
+													GOVERNO DO ESTADO RIO GRANDE DO SUL
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www.brasil.gov.br/" target="_blank">
+												<h3>
+													GOVERNO FEDERAL BRASIL
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="" target="_blank">
+												<h3>
+													Lei do Acesso à Informação
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://transparencia.abase.com.br/home/PNF1TUQvS9I=" target="_blank">
+												<h3>
+													Portal da Transparência
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2561-repasses">
+												<h3>
+													Repasses
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www1.tce.rs.gov.br/portal/page/portal/tcers/" target="_blank">
+												<h3>
+													TCE
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www.camaratucunduva.rs.gov.br/transparencia" target="_blank">
+												<h3>
+													TRANSPARÊNCIA CÂMARA MUNICIPAL DE TUCUNDUVA
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Servi&#231;os</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.sefaz.rs.gov.br/sat/CertidaoSitFiscalSolic.aspx" target="_blank">
+												<h3>
+													Certidão de Situação Fiscal 
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://servicos.receita.fazenda.gov.br/Servicos/certidao/CndConjuntaInter/InformaNICertidao.asp?Tipo=1" target="_blank">
+												<h3>
+													certidão Federal
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www.tst.jus.br/certidao" target="_blank">
+												<h3>
+													Certidão Negativa de Débitos Trabalhistas
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.sifge.caixa.gov.br/Cidadao/Crf/FgeCfSCriteriosPesquisa.asp" target="_blank">
+												<h3>
+													Certificado de regularidade do FGTS
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.tucunduva.rs.gov.br/site/coletaseletiva" target="_blank">
+												<h3>
+													Coleta Seletiva
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www.receita.fazenda.gov.br/PessoaJuridica/CNPJ/cnpjreva/Cnpjreva_Solicitacao.asp" target="_blank">
+												<h3>
+													Emissão do Comprovante de Inscrição e de Situação Cadastral de Pessoa Jurídica
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2551-lista-de-e-mails">
+												<h3>
+													Lista de E-mails
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Perguntas/Respostas</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/2552-coleta-de-lixo">
+												<h3>
+													Coleta de Lixo
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2546-como-solicitar-alvaras">
+												<h3>
+													Como solicitar Alvarás.
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2545-derrubada-de-arvores">
+												<h3>
+													DERRUBADA DE ÁRVORES
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2547-esf---estrategia--saude-da-familia-e-atendimentos">
+												<h3>
+													ESF - Estratégia  Saúde da família e atendimentos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2553-farmacia-municipal">
+												<h3>
+													Farmácia Municipal 
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2554-iluminacao-publica">
+												<h3>
+													Iluminação Pública
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2548-lei-de-acesso-a-informacao">
+												<h3>
+													Lei de Acesso a Informação
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2549-matriculas-e-transportes">
+												<h3>
+													Matriculas e Transportes
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Assessores</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.tucunduva.rs.gov.br/site/conteudos/3465-passessora-de-gabinetep" target="_self">
+												<h3>
+													ASSESSORA DE GABINETE
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.tucunduva.rs.gov.br/site/conteudos/3464-passessor-de-comunicaccedilatildeo-e-imprensap" target="_self">
+												<h3>
+													ASSESSOR DE COMUNICAÇÃO E IMPRENSA
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3463-passessor-de-planejamentop">
+												<h3>
+													<p>ASSESSOR DE PLANEJAMENTO</p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3462-passessor-juriacutedicop">
+												<h3>
+													<p>ASSESSOR JUR&Iacute;DICO</p>
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+                                                <li>
+                            <a href="#"><i class="glyphicon glyphicon-search"></i></a>
+                            <ul class="sub-menu sub-menu2">
+                                <!-- Sub Menu -->
+                                <li class="mega-sub-menu">
+                                    <div class="widget">
+                                        <form class="search" method="get" action="/site/Pesquisa/Index">
+                                            <!-- Search Form -->
+                                            <div class="input-group">
+                                                <input type="text" name="q" class="form-control2" placeholder="Pesquisar">
+                                                <span class="input-group-btn">
+                                                    <button class="btnpesquisa" value="Pesquisar" type="submit"><i class="fa fa-paper-plane"></i></button>
+                                                </span>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <!--
+                        <li>
+                            <div class="mt-10">
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-time"></i>&nbsp8h  s 12h e 13:30h  s 16:30h</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-map-marker"></i>&nbspRua Helmuth Smidt,854</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-phone-alt"></i>&nbspFone:55 3535 4900</span>
+                            </div>
+                        </li>
+                        -->
+                    </ul>
+                </div>
+            </div>		
+        </nav>
+	</header>
+	
+    <!-- Banner --->
+	
+	 <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+            
+    <ul class="abase-flex-row largura pb-30 mt-10 no-padding">
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.tucunduva.rs.gov.br/site/leis?pagina=1&amp;tipo=1&amp;ano=Todos&amp;busca=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-balance-scale"></i>
+								<span class="count">Leis </span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.tucunduva.rs.gov.br/site/leis?pagina=1&amp;tipo=3&amp;ano=Todos&amp;busca=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-file-text-o"></i>
+								<span class="count">Decretos</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.tucunduva.rs.gov.br/site/leis?pagina=1&amp;tipo=4&amp;ano=Todos&amp;busca=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-file-text-o"></i>
+								<span class="count">Portarias</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.tucunduva.rs.gov.br/site/contaspublicas" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-file-text-o"></i>
+								<span class="count">Contas P&#250;blicas</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://transparencia.abase.com.br/licitacoes/PNF1TUQvS9I=?modalidade=&amp;status=0&amp;mes=&amp;ano=2024&amp;finalidade=&amp;numero-licitacao=&amp;fundamentos=&amp;dispensa-licitacao=&amp;tipoLicitacao=0&amp;solicitante=0&amp;entidade=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-legal"></i>
+								<span class="count">Licita&#231;&#245;es</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.tucunduva.rs.gov.br/site/editais" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-pencil-square-o"></i>
+								<span class="count">Editais</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://transparencia.abase.com.br/diarias/PNF1TUQvS9I=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-money"></i>
+								<span class="count">Di&#225;rias  </span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://transparencia.abase.com.br/contratos/PNF1TUQvS9I=?busca=&amp;ano=2021&amp;entidade=0&amp;numero=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-pencil-square-o"></i>
+								<span class="count">Contratos</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://cespro.com.br/visualizarLegislacao.php?cdMunicipio=8022" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-legal"></i>
+								<span class="count">Legisla&#231;&#227;o Municipal</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+    </ul>
+    
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+<div class="col-sm-12">
+
+            <div class="col-sm-12">
+                <div class="img-box">
+                    <a href="https://secretariadeobras.tucunduva.rs.gov.br/site" target="_blank" style="display:inline-table !important">
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/690/LinksDestaque/0/v2abnmoflml8vlh6mehn_Banner-Tuncudva-Aprove-Facil.png" alt="Destaque">                     </a>
+                </div>
+            </div>
+
+
+</div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+<!-- _Noticias2019_1 -->
+
+    <div class="col-sm-12 col-md-12 no-padding pb-10">
+		<div class="col-sm-12 mt-20">
+            <div class="heading-block">
+                <h2 class="heading">NOTÍCIAS </h2>
+            </div>
+        </div>
+            <div class="col-sm-12 col-md-3 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/licitacoes/915843-paviso-de-dispensa-de-licitaccedilatildeo---contrataccedilatildeo-de-seguro-veicularp');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/690/Noticias/2199297/f5crcjfke734h8xthy54_DISPENSAS_min.png" alt="&lt;p&gt;AVISO DE DISPENSA DE LICITA&amp;Ccedil;&amp;Atilde;O - CONTRATA&amp;Ccedil;&amp;Atilde;O DE SEGURO VEICULAR&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>AVISO DE DISPENSA DE LICITA&Ccedil;&Atilde;O - CONTRATA&Ccedil;&Atilde;O DE SEGURO VEICULAR</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 02/12/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Licita&#231;&#245;es">
+                                    <span class="btn btn-primary btn-sm">Licita&#231;&#245;es</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-3 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/licitacoes/915853-paviso-de-sorteionbsppuacuteblico---cpc-012026---credenciamento-de-leiloeiros-as-puacuteblicos-oficiaisp');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/690/Noticias/2199405/zjbiuj6g3iysj4faqe2o_AVISO_SORTEIO_SITE_min.png" alt="&lt;p&gt;AVISO DE SORTEIO&amp;nbsp;P&amp;Uacute;BLICO - CPC 01/2026 - CREDENCIAMENTO DE LEILOEIROS (AS) P&amp;Uacute;BLICOS OFICIAIS.&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>AVISO DE SORTEIO&nbsp;P&Uacute;BLICO - CPC 01/2026 - CREDENCIAMENTO DE LEILOEIROS (AS) P&Uacute;BLICOS OFICIAIS.</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 02/12/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Licita&#231;&#245;es">
+                                    <span class="btn btn-primary btn-sm">Licita&#231;&#245;es</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-3 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/licitacoes/915828-pprestaccedilatildeo-de-serviccedilos-de-exames-laboratoriais_diagnostico---aviso-de-chamamentonbsppuacutebliconbsppara-credenciamento-nordmnbsp022026p');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/690/Noticias/2199190/bh0xw0ym6hc074hxgl6n_CREDENCIAMENTO_min.png" alt="&lt;p&gt;PRESTA&amp;Ccedil;&amp;Atilde;O DE SERVI&amp;Ccedil;OS DE EXAMES LABORATORIAIS_DIAGNOSTICO - AVISO DE CHAMAMENTO&amp;nbsp;P&amp;Uacute;BLICO&amp;nbsp;PARA CREDENCIAMENTO N&amp;ordm;&amp;nbsp;02/2026.&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>PRESTA&Ccedil;&Atilde;O DE SERVI&Ccedil;OS DE EXAMES LABORATORIAIS_DIAGNOSTICO - AVISO DE CHAMAMENTO&nbsp;P&Uacute;BLICO&nbsp;PARA CREDENCIAMENTO N&ordm;&nbsp;02/2026.</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 02/12/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Licita&#231;&#245;es">
+                                    <span class="btn btn-primary btn-sm">Licita&#231;&#245;es</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-3 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/licitacoes/914709-paviso-de-retificaccedilatildeo-e-reabertura_pregatildeo-eletrocircnico-nordm-232026---fornecimento-de-plataforma-integrada-de-gestatildeo-puacuteblicap');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/690/Noticias/2198220/dfkkw2am3lrl3dif62vl_RETIFICACAO_min.png" alt="&lt;p&gt;AVISO DE RETIFICA&amp;Ccedil;&amp;Atilde;O E REABERTURA_PREG&amp;Atilde;O ELETR&amp;Ocirc;NICO N&amp;ordm; 23/2026 - FORNECIMENTO DE PLATAFORMA INTEGRADA DE GEST&amp;Atilde;O P&amp;Uacute;BLICA.&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>AVISO DE RETIFICA&Ccedil;&Atilde;O E REABERTURA_PREG&Atilde;O ELETR&Ocirc;NICO N&ordm; 23/2026 - FORNECIMENTO DE PLATAFORMA INTEGRADA DE GEST&Atilde;O P&Uacute;BLICA.</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 27/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Licita&#231;&#245;es">
+                                    <span class="btn btn-primary btn-sm">Licita&#231;&#245;es</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="widget widget-tags btnNot1Rodape">
+            <ul class="widget-list">
+                <li><a href="/site/noticias">Mais Notícias</a></li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+    <div class="col-md-12 col-sm-12 acesso3 department-single pb-10 mt-30">
+        <!-- Variavel 1 te vira magrão -->
+        <aside class="sidebar acesso3">
+            <div class="widget widget-departments">
+                <h4 class="">Acesso Rápido</h4>
+                <ul class="largura col-md-12">
+                            <li class="col-md-12">
+                                <a href="https://www.tucunduva.rs.gov.br/site/leis?pagina=1&amp;tipo=11&amp;ano=Todos&amp;busca=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-pencil-square-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Resolu&#231;&#245;es</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://iss.abase.com.br/Login?path=%2F">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>NFS-e / ISS Online</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portaldoservidor.gespamweb.com.br/tucunduva">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal Servidor </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://transparencia.abase.com.br/home/PNF1TUQvS9I=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-search"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal da Transpar&#234;ncia</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://leismunicipais.com.br/leis/rs/tucunduva/?o=tcers">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-balance-scale"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Legisla&#231;&#227;o Municipal.BLM</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://sp1-object.adentro.com.br/sites/690/Conteudos/2178223/3egf04jvipcth47utq3x_calendario_de_eventos_2026.pdf">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-classic fa-regular fa-calendar-days"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Calend&#225;rio de Eventos </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://transparencia.abase.com.br/contratos/PNF1TUQvS9I=?busca=&amp;ano=2021&amp;entidade=0&amp;numero=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-pencil-square-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Contratos</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.tucunduva.rs.gov.br/site/conteudos/2574-sistema-de-controle-interno">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-search"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Controle Interno </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://transparencia.abase.com.br/alvaras/PNF1TUQvS9I=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Alvar&#225;s </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.tucunduva.rs.gov.br/site/conteudos/2502-escolas-municipais">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Escolas no Munic&#237;pio   	</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.tucunduva.rs.gov.br/site/conteudos/2504-unidades-de-saude">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-ambulance"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Unidade de Sa&#250;de</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://tucunduva.gespamweb.com.br:1008/gestores">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-user"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Gestores</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://tucunduva.gespamweb.com.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-globe"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Gespam WEB</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.tucunduva.rs.gov.br/site/concursos">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-search"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Conc./Sele&#231;&#245;es P&#250;blicas</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portalcidadaotucunduva.gespamweb.com.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-user"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Cidad&#227;o</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.tucunduva.rs.gov.br/site/conteudos/4642-conselho-tutelar">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Conselho Tutelar</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://fornecedor.gespamweb.com.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Fornecedor </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.tucunduva.rs.gov.br/site/conteudos/5065-lei-paulo-gustavo">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-legal"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Lei Paulo Gustavo</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://sitearquivosbr.s3-sa-east-1.amazonaws.com/690/Conteudos/2005975/5vsjw9x8zguwh6afdmeq_PAC_2025_ATUALIZADO13.06.2025.pdf">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-pencil-square-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Relat&#243;rio PAC</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.tucunduva.rs.gov.br/site/conteudos/5204-bancos-cre">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-money"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Bancos Credenciados</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://transparencia.abase.com.br/licitacoes/PNF1TUQvS9I=?modalidade=&amp;status=0&amp;mes=&amp;ano=2024&amp;finalidade=&amp;numero-licitacao=&amp;fundamentos=&amp;dispensa-licitacao=&amp;tipoLicitacao=0&amp;solicitante=0&amp;entidade=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-list"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Dispensa de Licita&#231;&#227;o</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://tucunduva.rs.gov.br/site/subportais/43">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-laptop"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Sala do Empreendedor</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.tucunduva.rs.gov.br/site/conteudos/5534-ppoliacute">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Pol&#237;tica Aldir Blanc</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://transparencia.abase.com.br/emendas-por-parlamentar/PNF1TUQvS9I=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-classic fa-solid fa-handshake"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Emendas Parlamentares</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+<div class="pb-20 mt-20">
+    <div class="container mt-40">
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="logo-slider">
+                    <div class="slider-items">  
+                        <div>
+                            <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1">
+                                <img src="/site/Layout/2019/images/4.png" alt="Licitacon">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://radardatransparencia.atricon.org.br/index.html">
+                                <img src="/site/Layout/2019/images/TP.png" alt="TP">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="http://tucunduva.rs.gov.br/site/sic">
+                                <img src="/site/Layout/2019/images/3.png" alt="SIC">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa">
+                                <img src="/site/Layout/images/DividaIcone.png" alt="Licitacon">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://receita.fazenda.rs.gov.br/lista/4296/informativo-pit">
+                                <img src="/site/Layout/2019/images/InformativoPitSA.png" alt="INFORMATIVO PIT">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://www.devolveicms.rs.gov.br/inicial">
+                                <img src="/site/Layout/2019/images/DEVOVEICMS.png" alt="DEVOLVE ICMS">
+                            </a>
+                        </div>	
+                        <div>
+                            <a href="http://tucunduva.rs.gov.br/site/ouvidoria">
+                                <img src="/site/Layout/2019/images/1.png" alt="Ouvidoria">
+                            </a>
+                        </div>
+						<div>
+							<a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed" alt="Cadastro">                  
+								<img style="height:50px;" src="/site/Layout/2019/images/5.png" alt="Cadastro" class="img-responsive">
+							</a>
+						</div>
+						<div>
+                            <a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx">
+                                <img src="/site/Layout/2019/images/imgReceitaFed.png" alt="Receita Certa" class="img-responsive">
+                            </a>
+                        </div>
+							<div>
+								<a href="https://play.google.com/store/apps/details?id=br.com.abase.transparencia">
+									<img src="/site/Layout/2019/images/APPTransparencia.png" alt="APP transparencia" class="img-responsive">
+								</a>
+							</div>
+							<div>
+								<a href="http://tucunduva.rs.gov.br/site/faleconosco">
+									<img src="/site/Layout/2019/images/2.png" alt="Fale Conosco" class="img-responsive">
+								</a>
+							</div>
+							<div>
+								<a href="https://nfg.sefaz.rs.gov.br/site/index.aspx">
+									<img src="/site/Layout/2019/images/NotaFiscalGaucha.png" alt="Fale Conosco" class="img-responsive">
+								</a>
+							</div>
+					</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+<div class="col-sm-12 col-md-6 pb-10 mt-30">
+    <div class="department-box-2" style="text-align: left;">
+        <div class="body">
+            <h4 class="heading"> <span class="color1">Informações</span></h4>
+            <ul class="contact-list">
+                <li class="color1">
+                    <i class="fa fa-phone"></i>Telefone:<strong>(55) 3542-1022</strong>
+                </li>
+            </ul>
+            <ul class="contact-list">
+                <li class="color1">
+                    <i class="fa fa-clock-o"></i>Horário de Atendimento:<strong>Hor&#225;rio das 8:00 &#224;s 12:00 e das 13:30 &#224;s 17:30 </strong>
+                </li>
+            </ul>
+            <ul class="contact-list">
+                <li class="color1">
+                    <i class="glyphicon glyphicon-map-marker"></i>Endereço: <strong>RUA SANTA ROSA N&#186; 520 - CENTRO</strong>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div> <div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+        
+            <div class="col-sm-12 mt-30 pb-10 col-md-6 abase-flex-row" id="tempo">
+            </div>
+
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/2019/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+                html += "<div class=\"col-md-4 col-sm-12 AlturaI\">" +
+                    "<div class=\"social-box PrevColor\">" +
+                    "<h5 class=\"heading\">" + diaDaSemana + " - " + dia + "</h5>" +
+                    "<div style=\"font-size: 70px;\">" +
+                    "<div class=\"clearfix bshadow0 pbs\">" +
+                    "<span class=\"icon-ch\">" +
+                  ""+ imagem + "" +
+                    "</span>" +
+                    "</div>" +
+                    "</div>" +
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h5 class=\"heading\">" + tempo + "</h5>" +
+                    "</div>" +
+                    "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+
+    <div class="faq mt-30 pb-10">
+        <div class="col-sm-6">
+                    <a href="../../../../../site/editais/18938-edital-n-1642026---retificacao-do-edital-n-1632026">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    EDITAL N&#186; 164/2026 - RETIFICA&#199;&#195;O DO EDITAL N&#186; 163/2026 - PONTUA&#199;&#195;O PRELIMINAR DOS CANDIDATOS E REABERTURA DO PRAZO PARA RECURSOS.
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 16h08min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/leis/146705-port">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PORTARIA N&#186; 480, DE 02 DE DEZEMBRO DE 2026 -&#160;Designa o servidor Luiz Cl&#225;udio da Cunha Vicente para exercer suas atividades no Parque de M&#225;quinas.
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>02/12/2026 11h25min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/leis/146702-port">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PORTARIA N&#186; 479, DE 02 DE DEZEMBRO DE 2026 - Concede 30 (trinta) dias de licen&#231;a-pr&#234;mio &#224; servidora Joice Micheli Boff Possani.
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>02/12/2026 10h51min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/leis/146701-port">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PORTARIA N&#186; 477, DE 02 DE DEZEMBRO DE 2026 - DISP&#213;E SOBRE A DESIGNA&#199;&#195;O DE GESTORA, FISCAL TITULAR E FISCAL SUPLENTE DO CONTRATO ADMINISTRATIVO N&#186; 102/2026 E D&#193; OUTRAS PROVID&#202;NCIAS.
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>02/12/2026 09h52min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/leis/146700-port">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PORTARIA&#160;N&#186;&#160;478, DE 01 DE DEZEMBRO DE 2026 -&#160;CONCEDE GRATIFICA&#199;&#195;O POR ESCOLARIDADE DE 10% (DEZ POR CENTO) AO SERVIDOR LUIZ CLAUDIO DA CUNHA VICENTE.
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>02/12/2026 09h07min</div>
+                            </div>
+                        </div>
+                    </a>
+        </div>
+
+    </div>
+
+
+
+    <div id="fb-root"></div>
+    <script>
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = "//connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v23.0";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+        $(window).resize(function () {
+            if (this.resizeTO) clearTimeout(this.resizeTO);
+            this.resizeTO = setTimeout(function () {
+                $(this).trigger('resizeEnd');
+            }, 500);
+        });
+        $(window).bind('resizeEnd', function () {
+            var url = $('#$WrapperID').data('refresh');
+            $('#$WrapperID').fadeOut("slow", function () {
+                $('#$WrapperID').load(url, { width: $('#$HTMLID').width() },
+                    function () {
+                        FB.XFBML.parse(document.getElementById('$WrapperID'),
+                            function () {
+                                $('#$WrapperID').fadeIn("slow");
+                            });
+                    })
+            });
+        });
+    </script>
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="sidebar side-bar right-sidebar">
+            <div class="widget most-commented">
+                <div class="col-xs-12 no-padding">
+                    <div class="section-title-center blue-border">
+                        <h2>Facebook</h2>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="fb-page" data-href="https://www.facebook.com/PrefeituraTucunduvaOficial" data-show-posts="true" data-height="550" data-width="650"
+                         data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+                        <div class="fb-xfbml-parse-ignore">
+                            <blockquote cite="https://www.facebook.com/PrefeituraTucunduvaOficial">
+                                <a href="https://www.facebook.com/PrefeituraTucunduvaOficial">TUCUNDUVA</a>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-27.6580','-54.4396'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+        </section>		
+    </div>
+    <!-- Fim  Layout -->
+	
+	<!-- Primary Footer -->	
+
+	<div class="container">
+        <div class="row">
+			<form>
+				<button formaction="../site/mapasite" allign="center">Mapa Do Site</button>
+			</form>	
+		</div>	
+	</div>	
+		<!--------------------- Rodap  ----------------------->
+		
+    <footer id="footer" class="footer-1">
+        <!-- Footer Style 1 -->
+            <div class="footer-pri pt-20 pb-40">
+                <!-- Primary Footer -->
+                <div class="container">
+                    <div class="row">
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Munic&#237;pio</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.tucunduva.rs.gov.br/site/albuns">Álbuns</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1628-contatos">
+                                                            Contatos
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1627-hino-do-municipio">
+                                                            Hino do Município
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1626-historia">
+                                                            História
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2558-localidades">
+                                                            Localidades
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2555-organograma">
+                                                            Organograma
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://ambientedigital.sebrae-rs.com.br/Download/PerfilCidades/Perfil_Cidades_Gauchas-tucunduva.pdf">Perfil das Cidades (SEBRAE)</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2574-sistema-de-controle-interno">
+                                                            Sistema de Controle Interno
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2504-unidades-de-saude">
+                                                            Unidades de Saúde
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Departamentos</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="/site/conteudos/2550-cmdca">
+                                                            CMDCA
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.tucunduva.rs.gov.br/site/fundeb">FUNDEB</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1621-psec-da-fazendap">
+                                                            <p>Sec. da Fazenda</p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1620-psec-de-sauacutede-e-assistecircncia-socialp">
+                                                            <p>Sec. de Sa&uacute;de e Assist&ecirc;ncia Social</p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.tucunduva.rs.gov.br/site/conteudos/1618-psec-de-administraccedilatildeo-e-recursos-humanosp">Sec. De Administração e Recursos Humanos</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.tucunduva.rs.gov.br/site/conteudos/1624-psec-de-agricultura-e-meio-ambientep">Sec. de Agricultura e Meio Ambiente</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.tucunduva.rs.gov.br/site/conteudos/1619-psec-de-educaccedilatildeo-cultura-e-desportosp">Sec. de Educação, Cultura e Desportos</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1623-sec-de-industria-e-comercio">
+                                                            Sec. de Indústria e Comércio
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.tucunduva.rs.gov.br/site/conteudos/1622-psec-de-obras-viaccedilatildeo-e-serviccedilos-urbanosp">Sec. de Obras, viação e serviços urbanos</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Transpar&#234;ncia</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="http://www.camaratucunduva.rs.gov.br/">CÂMARA MUNICIPAL DE TUCUNDUVA</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://estado.rs.gov.br/inicial">GOVERNO DO ESTADO RIO GRANDE DO SUL</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://www.brasil.gov.br/">GOVERNO FEDERAL BRASIL</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="">Lei do Acesso à Informação</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://transparencia.abase.com.br/home/PNF1TUQvS9I=">Portal da Transparência</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2561-repasses">
+                                                            Repasses
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://www1.tce.rs.gov.br/portal/page/portal/tcers/">TCE</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://www.camaratucunduva.rs.gov.br/transparencia">TRANSPARÊNCIA CÂMARA MUNICIPAL DE TUCUNDUVA</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+
+                        <div class="col-sm-3">
+                            <div class="widget widget-flickr">
+                                <h4 class="heading">Links &Uacute;teis</h4>
+                                <ul>
+                                </ul>
+                            </div>
+                            <div class="widget widget-about">
+                                <ul class="social social-2x">
+                                        <li><a href="https://www.facebook.com/PrefeituraTucunduvaOficial"><i class="fa fa-facebook"></i></a></li>
+                                                                            <li><a href=" "><i class="fa fa-twitter"></i></a></li>
+                                                                                                                                                <li><a href=" "><i class="fa fa-envelope"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+		
+		        <div class="footer-sec">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+				
+                    <div class="col-sm-12">
+
+                            <a style="float: left;" class="left" href="http://tucunduva.rs.gov.br/site">
+                                <img src="/site/Brasoes/690/rodape.png" class="left tamanhoB" alt="TUCUNDUVA">  <!-- Logo Municipio  -->
+                            </a>
+						
+
+                        <span>TUCUNDUVA</span><br> <!-- Titulo Site  -->									
+                        <span>RUA SANTA ROSA N&#186; 520 - CENTRO</span><br> <!-- Endere o  -->
+                        <span>(55) 3542-1022 / administracao@tucunduva.rs.gov.br </span><br> <!-- Contato  -->
+						
+						<br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed" style="color: #228B22">Inscreva-se para receber atualizações</a>
+                        <div id="modal-feed" class="modal fade" role="dialog">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <form action="/site/Home/Feed" method="post">
+                                        <div class="modal-header">
+                                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                            <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                        </div>
+                                        <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                            <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                            <button type="submit" class="btn btn-primary">Confirmar</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		        <div class="box-cookies hide">
+            <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.<a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank"> Nossa Política de Privacidade</a></p>
+            <button class="btn-cookies">Aceitar!</button>
+        </div>
+        <div class="footer-sec footer-sec-abase">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <a style="float: left;" class="left" href="http://www.abase.com.br" target="_blank">
+                            <img src="/site/Layout/images/logo-abase512.png" alt="Logo da Abase" style="height: 80px;">         <!-- Logo Abase -->
+                        </a>
+                        <span>Todos direitos reservados 2026 - Abase Sistemas e Solu&ccedil;&otilde;es LTDA</span><br>
+                        <span>Desenvolvido por <a href="http://www.abase.com.br" target="_blank" style="color: #228B22">Abase Sistemas e Solu&ccedil;&otilde;es Ltda</a></span>                        
+						<br />
+                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank" style="color: #228B22">Nossa Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-------------- Fim Rodapé --------------->
+    <div id="back" ><i class="fa fa-angle-up"></i></div>
+
+    <!-- Modal -->
+    
+
+    
+
+
+    <!-- Bootstrap Version 3.3.7 -->
+    <script src="/site/Layout/2019/js/bootstrap.min.js" type="text/javascript"></script>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>
+
+    <!-- Bootstrap Select (Dropdown Styling) -->
+    <script src="/site/Layout/2019/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+    <!-- Appear JS -->
+    <script src="/site/Layout/2019/js/jquery.appear.js" type="text/javascript"></script>
+
+    <!-- Count To JS -->
+    <script src="/site/Layout/2019/js/jquery.countTo.js" type="text/javascript"></script>
+
+    <!-- jQuery UI (Date Picker) -->
+    <script src="/site/Layout/2019/js/jquery-ui.min.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/jquery.prettyPhoto.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/site/Layout/2019/js/script.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/acessibilidade.js"></script>
+
+    <!-- Padrao JS -->
+    <script src="/site/Layout/2019/js/padrao.js"></script>
+
+
+    <script>
+        (() => {
+            if (!localStorage.pureJavaScriptCookies) {
+                document.querySelector(".box-cookies").classList.remove('hide');
+            }
+
+            const acceptCookies = () => {
+                document.querySelector(".box-cookies").classList.add('hide');
+                localStorage.setItem("pureJavaScriptCookies", "accept");
+            };
+
+            const btnCookies = document.querySelector(".btn-cookies");
+
+            btnCookies.addEventListener('click', acceptCookies);
+        })();
+
+        /* AJUSTE DE IMAGENS */
+        resize();
+        window.onresize = resize;
+        window.setTimeout('resize()', 2000);
+        function resize() {
+
+            $('.cp-thumb img').replaceWith(function (i, v) {
+                if (this.src.indexOf('plus.png') == -1) {
+                    return $('<div />', {
+                        style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                    })
+                }
+            })
+        }
+
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+
+        function imprimir(idElemento) {
+            document.getElementById(idElemento).addEventListener("click", function () {
+                var printContents = document.getElementById('impressao').innerHTML;
+                var originalContents = document.body.innerHTML;
+                document.body.innerHTML = printContents;
+                window.print();
+                document.body.innerHTML = originalContents;
+            });
+        }
+		
+		var owl = $('.owl-carousel');
+		owl.owlCarousel({
+				items: 1,
+				loop:true,
+				margin:100,
+				autoplay:true,
+				autoplayTimeout:10000,
+				autoplayHoverPause:true
+		});        
+    </script>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+  </script>
+</body>
+</html>

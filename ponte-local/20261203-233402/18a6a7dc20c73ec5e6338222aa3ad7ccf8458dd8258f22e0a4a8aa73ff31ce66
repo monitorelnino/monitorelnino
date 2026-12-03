@@ -1,0 +1,1775 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Prefeitura Municipal de São Jorge do Patrocínio</title>
+    <meta charset="utf-8" />
+    <meta name="description" content="Prefeitura Municipal de São Jorge do Patrocínio" />
+    <meta name="author" content="Ingá Digital Ltda." />
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="images/favicon_novo.png" type="image/png" />
+    <link rel="stylesheet" type="text/css"
+        href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700,800" rel="stylesheet" />
+    <link rel="stylesheet" href="bower_components/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/lightbox.css">
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/resultado.enquete.css">
+    <link rel="stylesheet" type="text/css" class="acessibilidade" href="/cookie/style.css">
+
+
+
+
+    <script type="text/javascript">
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r;
+            i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date();
+            a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0];
+            a.async = 1;
+            a.src = g;
+            m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+        ga('create', 'UA-66531202-36', 'auto');
+        ga('send', 'pageview');
+    </script>
+
+
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>
+</head>
+
+<body>
+
+    <header class="row">
+
+        <div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=p0" target="_blank">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+        <section>
+            <div id="mini_barra_superior" class="hidden-sm hidden-xs">
+                <div class="container">
+                    <div class="controle_topo">
+                        <div class=" item">
+                            <div>
+                                <img src="images/ico_enderco-min.png" alt="">
+                            </div>
+                            <div class="sub-item" style="font-size: 12px;">
+                                <p class="acessibilidade">AVENIDA CARLOS SPANHOL, N&ordm;164 - CENTRO - SAO JORGE DO PATROCINIO - Paran&aacute; - Cep:87555-000</p>
+                            </div>
+                        </div>
+                        <div class=" item">
+                            <div>
+                                <img src="images/ico_email-min.png" alt="">
+                            </div>
+                            <div class="sub-item">
+                                <p class="acessibilidade">pmsjp@sjpatrocinio.pr.gov.br</p>
+                            </div>
+                        </div>
+                        <div class=" hidden-md hidden-sm hidden-xs">
+                            <div class="acessibilidade-topo">
+                                <div class="acessibilidade-icon">
+                                    <p class="acessibilidade">Acessibilidade</p>
+                                </div>
+                                <div class="font-topo location-AB">
+                                    <button class="btn_acessi" onClick="fonte('a');"><strong>A+</strong></button>
+                                    <button class="btn_acessi" onClick="fonte('d');"><strong>A-</strong></button>
+                                    <button class="btn_acessi" onClick="fonte('n');"><strong>A</strong></button>
+                                    <button class="btn-contraste acessibilidade" id="item_altocontraste"
+                                        onClick="alto_contraste('https://www.sjpatrocinio.pr.gov.br/css/contraste.css')"
+                                        title="Ativar/desativar a alto contraste no site"><i class="fa fa-adjust"
+                                            aria-hidden="true"></i></a>
+                                </div>
+                                <div class="top-libras">
+                                    <span class="dropVlibras">
+                                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank">
+                                            <i class="fa fa-sign-language" aria-hidden="true"></i>
+                                        </a>
+                                        <div class="dropVlibras-content">
+                                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                                <img
+                                                    src="https://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                                            </a>
+                                            <p class="infoVlibras">
+                                                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O
+                                                    conte&uacute;do desse site pode ser acess&iacute;vel em Libras
+                                                    usando o <b>VLibras</b></a>
+                                            </p>
+                                        </div>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="topo">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 col-sm-12">
+                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br">
+                            <img style="width: 100%;" src="images/Logo2025.png" alt="Logo">
+                        </a>
+                    </div>
+
+                    <div class="col-md-6 col-sm-12" id="coluna-esquerda-topo">
+
+                        <div>
+
+                            <div class="row align-end hidden-xs" id="redes-sociais-topo">
+
+                                <div class="item-rede-social">
+                                    <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=fe1a1d0353uvfe&id_cliente=41"
+                                        target="_blank">
+                                        <img src="images/ico_contato.png" alt="Fale conosco" />
+                                    </a>
+                                </div>
+
+                                <div class="item-rede-social">
+                                    <a href="https://www.instagram.com/sjpatrocinio/?hl=pt–br" target="_blank">
+                                        <img src="images/ico_insta.png" alt="Instagram" />
+                                    </a>
+                                </div>
+
+                                <div class="item-rede-social">
+                                    <a href="https://www.facebook.com/sjpatrocinio/" target="_blank">
+                                        <img src="images/ico_facebook-min.png" alt="Facebook" />
+                                    </a>
+                                </div>
+
+                                <div class="item-rede-social">
+                                    <a href="https://www.twitter.com/" target="_blank">
+                                        <img src="images/ico_twitter-min.png" alt="Twitter" />
+                                    </a>
+                                </div>
+
+                                <div class="item-rede-social">
+                                    <a href="https://www.youtube.com/channel/UCyja8XV6J9wXmpUBOL5lCCQ" target="_blank">
+                                        <img src="images/ico_youtube-min.png" alt="Youtube" />
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+            <nav id="menu-topo" class="hidden-xs hidden-sm">
+                <div class="container">
+                    <div id="inner-menu">
+                        <div class="menu-item acessibilidade hidden-xs hidden-sm">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br">
+                                <img src="images/ico_home-min.png" alt="" width="30" height="25">
+                            </a>
+                        </div>
+                        <div class="menu-item acessibilidade visible-xs visible-sm">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br">
+                                HOME
+                            </a>
+                        </div>
+                        <div class="menu-item acessibilidade" data-context="dropdown-menu"
+                            data-target="#dropdown_gestaoatual">
+                            <a href="javascript:void(0)">
+                                GESTÃO ATUAL
+                            </a>
+                            <div class="my-dropdown" id="dropdown_gestaoatual">
+                                <div class="sub-item">
+                                    <a class="acessibilidade"
+                                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368gab0#corpo">
+                                        Conheça o prefeito
+                                    </a>
+                                </div>
+                                <div class="sub-item">
+                                    <a class="acessibilidade"
+                                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368gab0#corpo">
+                                        Composição da câmara
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-item acessibilidade">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368z5b0#corpo">
+                                GALERIA DE EVENTOS
+                            </a>
+                        </div>
+                        <div class="menu-item acessibilidade">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368gub0#corpo">
+                                GUIA COMERCIAL
+                            </a>
+                        </div>
+                        <div class="menu-item acessibilidade">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368ptb0#corpo">
+                                PONTOS TURÍSTICOS
+                            </a>
+                        </div>
+                        <div class="menu-item acessibilidade px-4">
+                            <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=fe1a1d0353uvfe&id_cliente=41"
+                                target="_blank">
+                                FALE CONOSCO
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </section>
+        <nav class="visible-sm visible-xs" id="menu-lateral">
+            <div id="lateral-head">
+                <a href="javascript:void(0)" class="abrir-menu-lateral visible-xs visible-sm"
+                    onclick="MenuLateral.toggle()">
+                    <i class="glyphicon glyphicon-menu-hamburger"></i>
+                </a>
+            </div>
+            <div id="lateral-body">
+                <div class="lateral-item">
+                    <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br">
+                        Página Inicial
+                    </a>
+                </div>
+                <div class="lateral-item">
+                    <a class="acessibilidade"
+                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368gab0#corpo">
+                        Conheça o Prefeito
+                    </a>
+                </div>
+                <div class="lateral-item" data-context="dropdown-menu" data-target="#dropdown_secretarias">
+                    <a class="acessibilidade" href="#">
+                        Secretarias
+                    </a>
+
+                    <div id="dropdown_secretarias" class="dropdown-lateral">
+                                                    <div class="sub-item">
+                                <a class="acessibilidade"
+                                    href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1288#corpo">
+                                    Administra&ccedil;&atilde;o                                </a>
+                            </div>
+                                                            <div class="divider"></div>
+                                                        <div class="sub-item">
+                                <a class="acessibilidade"
+                                    href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1292#corpo">
+                                    Agricultura                                </a>
+                            </div>
+                                                            <div class="divider"></div>
+                                                        <div class="sub-item">
+                                <a class="acessibilidade"
+                                    href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1290#corpo">
+                                    Assist&ecirc;ncia Social                                </a>
+                            </div>
+                                                            <div class="divider"></div>
+                                                        <div class="sub-item">
+                                <a class="acessibilidade"
+                                    href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=2884#corpo">
+                                    Educa&ccedil;&atilde;o, Cultura e Esporte                                </a>
+                            </div>
+                                                            <div class="divider"></div>
+                                                        <div class="sub-item">
+                                <a class="acessibilidade"
+                                    href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1306#corpo">
+                                    Fazenda                                </a>
+                            </div>
+                                                            <div class="divider"></div>
+                                                        <div class="sub-item">
+                                <a class="acessibilidade"
+                                    href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1305#corpo">
+                                    Meio Ambiente                                </a>
+                            </div>
+                                                            <div class="divider"></div>
+                                                        <div class="sub-item">
+                                <a class="acessibilidade"
+                                    href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1302#corpo">
+                                    Sa&uacute;de                                </a>
+                            </div>
+                                                            <div class="divider"></div>
+                                                </div>
+
+                </div>
+                <div class="lateral-item" data-context="dropdown-menu" data-target="#dropdown_servicos">
+                    <a class="acessibilidade" href="#">
+                        Serviços
+                    </a>
+
+                    <div id="dropdown_servicos" class="dropdown-lateral">
+
+                        <div class="sub-item">
+                            <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=16842a3e83cs16"
+                                target="_blank">
+                                Concursos
+                            </a>
+                        </div>
+                        <div class="sub-item">
+                            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=41&sessao=0b60903b00430b&origem=contrato&redir=link"
+                                target="_blank">
+                                Contratos
+                            </a>
+                        </div>
+                        <div class="sub-item">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368obb0#corpo">
+                                Galeria de Obras
+                            </a>
+                        </div>
+                        <div class="sub-item">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368hlb0#corpo">
+                                Hospitais e Postos
+                            </a>
+                        </div>
+                        <div class="sub-item">
+                            <!-- <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=86cef1bad7lj86&ntipo=3,4,5,18,19,20,22,23,32" -->
+                            <a href="https://leismunicipais.com.br/prefeitura/pr/sao-jorge-do-patrocinio"
+                                target="_blank">
+                                Legislação
+                            </a>
+                        </div>
+                        <div class="sub-item">
+                            <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=c69cb44fd03mc6"
+                                target="_blank">
+                                Licitações
+                            </a>
+                        </div>
+                        <div class="sub-item">
+                            <a href="https://www.ingadigital.com.br/transparencia?id_cliente=41"
+                                target="_blank">
+                                Portal da Transparência !!
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="lateral-item">
+                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=b054603368gsb0"
+                        target="_blank">
+                        Demonstrativos Contábeis
+                    </a>
+                </div>
+                <!-- <div class="lateral-item">
+                <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368obb0#corpo">
+                    Galeria de Obras
+                </a>
+            </div> -->
+                <!-- <div class="lateral-item">
+                <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368elb0#corpo">
+                    Escolas Municipais
+                </a>
+            </div> -->
+                <!-- <div class="lateral-item">
+                <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368hlb0#corpo">
+                    Hospitais e Postos
+                </a>
+            </div> -->
+                <!-- <div class="lateral-item">
+                <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368c0b0#corpo">
+                    Cooperativas
+                </a>
+            </div> -->
+                <div class="lateral-item">
+                    <a class="acessibilidade"
+                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368gpb0#corpo">
+                        Galeria de Prefeitos
+                    </a>
+                </div>
+                <div class="lateral-item">
+                    <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=fe1a1d0353uvfe&id_cliente=41"
+                        target="_blank">
+                        Ouvidoria
+                    </a>
+                </div>
+                <div class="lateral-item">
+                    <a class="acessibilidade"
+                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368gfb0#corpo">
+                        Controladoria
+                    </a>
+                </div>
+                <div class="lateral-item">
+                    <a class="acessibilidade"
+                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368csb0#corpo">
+                        Concursos/PSS
+                    </a>
+                </div>
+                <div class="lateral-item">
+                    <a class="acessibilidade"
+                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368ppb0#corpo">
+                        Papéis de Parede
+                    </a>
+                </div>
+                <div class="lateral-item">
+                    <a class="acessibilidade"
+                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368agb0#corpo">
+                        Agenda
+                    </a>
+                </div>
+                <div class="lateral-item">
+                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=8418bbccd0dw84"
+                        target="_blank">
+                        Downloads
+                    </a>
+                </div>
+
+            </div>
+        </nav>
+        <section class="sessao2">
+            <div class="container">
+                <div class="col-md-4 col-lg-3 hidden-xs hidden-sm" id="menu-lateral">
+                    <div id="lateral-head">
+                        <div class="hidden-xs hidden-sm acessibilidade">MENU</div>
+                        <a href="javascript:void(0)" class="abrir-menu-lateral visible-xs visible-sm"
+                            onclick="MenuLateral.toggle()">
+                            <i class="glyphicon glyphicon-menu-hamburger"></i>
+                        </a>
+                    </div>
+                    <div id="lateral-body">
+                        <div class="lateral-item acessibilidade">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br#corpo">
+                                Página Inicial
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368gab0#corpo">
+                                Conheça o Prefeito
+                            </a>
+                        </div>
+                        <div class="lateral-item" data-context="dropdown-menu" data-target="#dropdown_secretarias">
+                            <a class="acessibilidade" href="#">
+                                Secretarias
+                            </a>
+
+                            <div id="dropdown_secretarias" class="dropdown-lateral">
+                                                                    <div class="sub-item">
+                                        <a class="acessibilidade"
+                                            href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1288#corpo">
+                                            Administra&ccedil;&atilde;o                                        </a>
+                                    </div>
+                                                                            <div class="divider"></div>
+                                                                        <div class="sub-item">
+                                        <a class="acessibilidade"
+                                            href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1292#corpo">
+                                            Agricultura                                        </a>
+                                    </div>
+                                                                            <div class="divider"></div>
+                                                                        <div class="sub-item">
+                                        <a class="acessibilidade"
+                                            href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1290#corpo">
+                                            Assist&ecirc;ncia Social                                        </a>
+                                    </div>
+                                                                            <div class="divider"></div>
+                                                                        <div class="sub-item">
+                                        <a class="acessibilidade"
+                                            href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=2884#corpo">
+                                            Educa&ccedil;&atilde;o, Cultura e Esporte                                        </a>
+                                    </div>
+                                                                            <div class="divider"></div>
+                                                                        <div class="sub-item">
+                                        <a class="acessibilidade"
+                                            href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1306#corpo">
+                                            Fazenda                                        </a>
+                                    </div>
+                                                                            <div class="divider"></div>
+                                                                        <div class="sub-item">
+                                        <a class="acessibilidade"
+                                            href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1305#corpo">
+                                            Meio Ambiente                                        </a>
+                                    </div>
+                                                                            <div class="divider"></div>
+                                                                        <div class="sub-item">
+                                        <a class="acessibilidade"
+                                            href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368svb0&id=1302#corpo">
+                                            Sa&uacute;de                                        </a>
+                                    </div>
+                                                                            <div class="divider"></div>
+                                                                </div>
+
+                        </div>
+                        <div class="lateral-item" data-context="dropdown-menu" data-target="#dropdown_servicos">
+                            <a class="acessibilidade" href="#">
+                                Serviços
+                            </a>
+
+                            <div id="dropdown_servicos" class="dropdown-lateral">
+
+                                <!-- <div class="sub-item">
+                                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=16842a3e83cs16" target="_blank">
+                                    Concursos
+                                </a>
+                            </div>
+                            <div class="sub-item">
+                                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=41&sessao=0b60903b00430b&origem=contrato&redir=link" target="_blank">
+                                    Contratos
+                                </a>
+                            </div>
+                            <div class="sub-item">
+                                <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368obb0#corpo">
+                                    Galeria de Obras
+                                </a>
+                            </div> -->
+                                <div class="sub-item">
+                                    <a class="acessibilidade" href="https://www.cmsjpatrocinio.pr.gov.br/"
+                                        target="_blank">
+                                        C&acirc;mara Municipal
+                                    </a>
+                                </div>
+                                <div class="sub-item">
+                                    <a class="acessibilidade"
+                                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368elb0#corpo">
+                                        Escolas Municipais
+                                    </a>
+                                </div>
+                                <div class="sub-item">
+                                    <a class="acessibilidade"
+                                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368c0b0#corpo">
+                                        Cooperativas
+                                    </a>
+                                </div>
+                                <div class="sub-item">
+                                    <a class="acessibilidade"
+                                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368hlb0#corpo">
+                                        Hospitais e Postos
+                                    </a>
+                                </div>
+
+                                <!-- <div class="sub-item">
+                                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=86cef1bad7lj86&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">
+                                    Legislação
+                                </a>
+                            </div>
+                            <div class="sub-item">
+                                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=c69cb44fd03mc6" target="_blank">
+                                    Licitações
+                                </a>
+                            </div>
+                            <div class="sub-item">
+                                <a href="https://www.ingadigital.com.br/transparencia?id_cliente=41"
+                                   target="_blank">
+                                    Portal da Transparência
+                                </a>
+                            </div> -->
+                                <div class="sub-item">
+                                    <a class="acessibilidade"
+                                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368ixb0&id=918#corpo">
+                                        Associações
+                                    </a>
+                                </div>
+                                <div class="sub-item">
+                                    <a class="acessibilidade"
+                                        href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=g165714479gub0#corpo">
+                                        Guia Comercial
+                                    </a>
+                                </div>
+                                <div class="sub-item">
+                                    <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368b4b0">
+                                        Formul&aacute;rios
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="lateral-item">
+                            <!-- <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=86cef1bad7lj86&ntipo=3,4,5,18,19,20,22,23,32" target="_blank"> -->
+                            <a class="acessibilidade"
+                                href="https://leismunicipais.com.br/prefeitura/pr/sao-jorge-do-patrocinio"
+                                target="_blank">
+                                Legislação
+                            </a>
+                        </div>
+                        <!-- <div class="lateral-item">
+                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368obb0#corpo">
+                            Galeria de Obras
+                        </a>
+                    </div> -->
+                        <!-- <div class="lateral-item">
+                            <a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=c69cb44fd03mc6" target="_blank">
+                                Licitações
+                            </a>
+                        </div> -->
+                        <!-- <div class="lateral-item">
+                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368elb0#corpo">
+                            Escolas Municipais
+                        </a>
+                    </div> -->
+                        <!-- <div class="lateral-item">
+                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368hlb0#corpo">
+                            Hospitais e Postos
+                        </a>
+                    </div> -->
+                        <!-- <div class="lateral-item">
+                             <a href="https://www.ingadigital.com.br/transparencia?id_cliente=41" target="_blank">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/transparencia" target="_blank">
+                                Portal da Transparência
+                            </a>
+                        </div> -->
+                        <!-- <div class="lateral-item">
+                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368c0b0#corpo">
+                            Cooperativas
+                        </a>
+                    </div> -->
+                        <div class="lateral-item">
+                            <a class="acessibilidade"
+                                href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=41&sessao=0b60903b00430b&origem=contrato&redir=link"
+                                target="_blank">
+                                Contratos
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade"
+                                href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=b054603368gsb0"
+                                target="_blank">
+                                Demonstrativos Contábeis
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368gpb0#corpo">
+                                Galeria de Prefeitos
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade"
+                                href="https://www.ingadigital.com.br/transparencia/index.php?sessao=fe1a1d0353uvfe&id_cliente=41#corpo"
+                                target="_blank">
+                                Ouvidoria
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368gfb0#corpo">
+                                Controladoria
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368csb0#corpo">
+                                Concursos/PSS
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368ppb0#corpo">
+                                Papéis de Parede
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368agb0#corpo">
+                                Agenda
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade"
+                                href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=8418bbccd0dw84"
+                                target="_blank">
+                                Downloads
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368cmb0"
+                                target="_blank">
+                                Conselhos Municipais
+                            </a>
+                        </div>
+                        <div class="lateral-item">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368ixb0&id=2974"
+                                target="_blank">
+                                Controle Interno
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-8 col-lg-9" id="menu-central">
+                    <div id="menu_central_flutuante">
+                        <div class="row">
+
+                            <!-- <a class="acessibilidade" href="#" data-toggle="modal" data-target="#cidadao_modal"> -->
+                            <a class="acessibilidade"
+                                href="https://saojorgedopatrocinio.oxy.elotech.com.br/portal-contribuinte/inicio"
+                                target="_blank">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                        <img src="images/atendimento_cidadao-min.png" alt="" width="67" height="40">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        PORTAL CONTRIBUINTE, <br> CERTIDÕES, <br> DÉBTOS E IPTU
+                                    </div>
+                                </div>
+                            </a>
+
+                            <a data-toggle="modal" data-target="#concurso" style="cursor: pointer;">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                        <img src="images/concursos_publicos-min.png" alt="" width="41" height="38">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        CONCURSO PÚBLICO /<br>PSS
+                                    </div>
+                                </div>
+                            </a>
+
+                            <!-- <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41" target="_blank"> -->
+                            <!-- <a href="https://www.sjpatrocinio.pr.gov.br/transparencia" target="_blank">
+                                <div class="btn-flutuante">
+                                    <div class="btn-title">
+                                        <img src="images/portal_transparencia-min.png" alt="" width="37" height="35">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        PORTAL <br> TRANSPARÊNCIA <br> PREFEITURA
+                                    </div>
+                                </div>
+                            </a> -->
+
+                            <!-- <a data-toggle="modal" data-target="#portal-transparencia" style="cursor: pointer;">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                         <img src="images/portal_transparencia-min.png" alt="" width="37" height="35">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        PORTAL <br> TRANSPARÊNCIA <br> PREFEITURA
+                                    </div>
+                                </div>
+                            </a> -->
+
+                            <a href="https://saojorgedopatrocinio.oxy.elotech.com.br/portaltransparencia/1/"
+                                target="_blank">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                        <img src="images/portal_transparencia-min.png" alt="" width="37" height="35">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        PORTAL <br> TRANSPARÊNCIA <br> PREFEITURA
+                                    </div>
+                                </div>
+                            </a>
+
+                            <!-- <a class="acessibilidade" href="#" data-toggle="modal" data-target="#certidoes_modal"> -->
+                            <!-- <a class="acessibilidade" href="#" data-toggle="modal" data-target="#manutencao">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                        <img src="images/certidoes-min.png" alt="" width="55" height="36">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        EMISSÃO DE CERTIDÕES
+                                    </div>
+                                </div>
+                            </a> -->
+
+                            <a href="https://www.cmsjpatrocinio.pr.gov.br/" target="_blank">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                        <img src="images/portal_camara_municipal-min.png" alt="" width="41" height="42">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        PORTAL <br> CÂMARA <br> MUNICIPAL
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="row mt-3 justify-content-center">
+
+                            <a href="https://serviprevsjp.com.br/" target="_blank">
+                                <div class="btn-flutuante">
+                                    <div class="btn-title">
+                                        <img src="images/portal_transparencia_prev-min.png" alt="" width="65"
+                                            height="43">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        FUNDO DE <br> PREVIDÊNCIA <br> SERVIPREV
+                                    </div>
+                                </div>
+                            </a>
+
+                            <a href="https://saojorgedopatrocinio.oxy.elotech.com.br/portaltransparencia/1/licitacoes"
+                                target="_blank">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                        <img src="images/licitacoes-min.png" alt="" width="37" height="37">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        LICITAÇÕES
+                                    </div>
+                                </div>
+                            </a>
+
+                            <!-- <a href="https://saojorgedopatrocinio.govbr.cloud/debitos/index.php" target="_blank"> -->
+                            <!-- <a class="acessibilidade" href="#" data-toggle="modal" data-target="#manutencao">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                        <img src="images/iptu-min.png" alt="" width="55" height="36">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        DÉBITOS, IPTU E<br>ESPELHO DE CADASTRO
+                                    </div>
+                                </div>
+                            </a> -->
+
+                            <!-- <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=86cef1bad7lj86&ntipo=3,4,5,18,19,20,22,23,32" target="_blank"> -->
+                            <a href="https://leismunicipais.com.br/prefeitura/pr/sao-jorge-do-patrocinio"
+                                target="_blank">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                        <img src="images/legislacao-min.png" alt="" width="43" height="41">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        LEGISLAÇÃO
+                                    </div>
+                                </div>
+                            </a>
+
+                            <a class="acessibilidade"
+                                href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368obb0#corpo">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                        <img src="images/galeria_de_obras.svg" alt="" width="65" height="55">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        GALERIA <br> DE <br> OBRAS
+                                    </div>
+                                </div>
+                            </a>
+
+                        </div>
+
+                        <div class="row mt-3 justify-content-center">
+
+
+                            <a href="https://openid.oxy.elotech.com.br/auth/realms/saojorgedopatrocinio-externo/protocol/openid-connect/auth?client_id=portal-govdigital-frontend&redirect_uri=https%3A%2F%2Fsaojorgedopatrocinio.oxy.elotech.com.br%2Fgoverno-digital%2Fservidor&state=6e39f001-ee30-4991-8c39-5880722a1148&response_mode=fragment&response_type=code&scope=openid&nonce=bae2161a-984a-4e4d-873b-337f567a1174"
+                                target="_blank">
+                                <div class="btn-flutuante">
+                                    <div class="btn-title">
+                                        <img src="images/portal_servidor-min.png" alt="" width="65" height="56">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        PORTAL <br> DO <br> SERVIDOR
+                                    </div>
+                                </div>
+                            </a>
+
+                            <!-- <a href="https://saojorgedopatrocinio.govbr.cloud/NFSe.Portal/AutenticidadeNota" target="_blank"> -->
+                            <a class="acessibilidade" href="https://saojorgedopatrocinio.oxy.elotech.com.br/iss/home"
+                                target="_blank">
+                                <div class="btn-flutuante mx-3">
+                                    <div class="btn-title">
+                                        <img src="images/icone_nota_eletronica.png" alt="" width="41" height="36">
+                                    </div>
+                                    <div class="btn-description acessibilidade">
+                                        CONSULTA A <br>NOTA FISCAL ELETRÔNICA
+                                    </div>
+                                </div>
+                            </a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-md-8 col-lg-9" id="menu-central">
+                    <!-- <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368spb0&id=1411" target="_blank">
+                        <img src="images/banner_covid_educacao.png" class="img-responsive" alt="Prefeitura Municipal de São Jorge do Patrocínio" style="max-height: 120px;">
+                    </a> -->
+                    <!-- <a href="https://transpref.sjpatrocinio.pr.gov.br/pronimtb/index.asp?acao=21&item=1&visao=paginaprincipalcovid" target="_blank">
+                    <img src="images/covid_portal.png" class="img-responsive" alt="Prefeitura Municipal de São Jorge do Patrocínio" style="max-height: 120px; margin-left: 10px;">
+                </a> -->
+                    <!-- <a class="acessibilidade" href="#" data-toggle="modal" data-target="#transparencia_covid" style="cursor: pointer;">
+                        <img src="images/covid_portal.png" class="img-responsive" alt="Prefeitura Municipal de São Jorge do Patrocínio" style="max-height: 120px;">
+                    </a> -->
+                    <a class="acessibilidade"
+                        href="https://docs.google.com/forms/d/13WRj0N94RGmAQWfOrpArI-suHW777l8abC2YQh2sRQQ/edit">
+                        <img src="images/banner-pesquisa.png" class="img-responsive" alt="Pesquisa de Satisfação"
+                            style="max-height: 120px;">
+                    </a>
+                    <a class="acessibilidade" href="https://saojorgedopatrocinio.oxy.elotech.com.br/governo-digital/">
+                        <img src="images/bannerSJPatrocinio.png" class="img-responsive"
+                            alt="Prefeitura Municipal de São Jorge do Patrocínio" style="max-height: 120px;">
+                    </a>
+                    <!-- <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368b1b0&id=310#corpo-responsivo" target="_blank">
+                        <img src="images/loa2023.png" class="img-responsive" alt="LDO 2023" style="max-height: 120px;">
+                    </a> -->
+
+                </div>
+
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="modal fade" id="manutencao" role="dialog">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                            <h4 class="modal-title">Página em Manutenção</h4>
+                        </div>
+                        <div class="modal-body">
+                            <img src="images/manutencao.png" alt="img-manutencao" style="width: 100%;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="modal fade" id="concurso" role="dialog">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                            <h4 class="modal-title"></h4>
+                        </div>
+                        <div class="modal-body">
+
+                            <li
+                                style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                                <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;"
+                                    href="https://www.ingadigital.com.br/transparencia/?id_cliente=41&sessao=16842a3e83cs16"
+                                    target="_blank">
+                                    <span class="download">Concursos P&uacute;blicos</span>
+                                </a>
+                            </li>
+                            <li
+                                style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                                <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;"
+                                    href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=41&sessao=fe8bd4e4bac8fe"
+                                    target="_blank">
+                                    <span class="download">PSS</span>
+                                </a>
+                            </li>
+
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- <div class="container">
+            <div class="modal fade" id="portal-transparencia" role="dialog">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                            <h4 class="modal-title"></h4>
+                        </div>
+                        <div class="modal-body">
+
+                            <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                                <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://www.sjpatrocinio.pr.gov.br/transparencia" target="_blank">
+                                    <span class="download">Portal Transparência - Ingá</span>
+                                </a>
+                            </li>
+                            <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                                <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://saojorgedopatrocinio.oxy.elotech.com.br/portaltransparencia/1/" target="_blank">
+                                    <span class="download">Portal Transparência - Elotech</span>
+                                </a>
+                            </li>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </header>
+
+    <section class="row">
+        <div class="container rolagem">
+            <!-- Popup -->
+	<div id="popup-modal_1" class="modal" tabindex="-1" role="dialog"  aria-hidden="true" >
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  		<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="#">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/41/271026083043_whatsapp_image_20261019_at_07_44_25_jpeg.jpeg" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+						</div>
+    			</div>
+  		</div>
+	</div>
+  	
+<div class="row">
+    <div class="container no-padding-xs">
+
+        <div class="col-lg-9 col-md-9 col-sm-9 col-xs-12">
+
+            <div class="col-md-12" style="margin-bottom: 20px; z-index: 998!important">
+                <div class="destaque-titulo">
+                    <div class="inner">
+                        EM DESTAQUE
+                    </div>
+                </div>
+                <div>
+                    <form action="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368bxb0" class="col-md-9 col-sm-8 col-xs-8 form-group right" method="post" style="padding:0px;">
+                        <div class="input-group" id="group_busca">
+                            <input type="text" class="form-control" id="input_busca" name="busca" placeholder="Pesquisar por Not&iacute;cias">
+
+                            <span class="input-group-btn">
+                                <button class="btn btn-buscar" type="submit">
+                                    <i class="glyphicon glyphicon-search"></i>
+                                </button>
+                            </span>
+                        </div>
+                    </form>
+                </div>
+                <div class="pull-right">
+                    <a href="#noticia-destaque" data-slide="prev" style="text-decoration: none;"><button class="btn btn-noticias" style="background: #fff; color: #7C9976; border: 1px solid #7C9976"><i class="fa fa-chevron-left"></i></button> </a>
+                    <a href="#noticia-destaque" data-slide="next" style="margin-left: 10px;text-decoration: none;"><button class="btn btn-noticias" style="background: #fff; color: #7C9976; border: 1px solid #7C9976"><i class="fa fa-chevron-right"></i></button> </a>
+                </div>
+            </div>
+
+
+            <div id="noticia-destaque" class="carousel slide carousel-fade" data-ride="carousel">
+
+                <div class="carousel-inner">
+                    
+                        <div class="item active">
+                            <div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12" style="max-height: 350px; overflow: hidden">
+                                    <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484129">
+                                        <img class="img-responsive" style="border-radius: 10px!important" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/41/021226164131_whatsapp_image_20261202_at_15_00_28_jpeg.jpeg" alt="CUIDADO, ACOLHIMENTO E GRATID&Atilde;O MARCAM O ENCERRAMENTO DOS ENCONTROS DE GESTANTES DE 2026" />
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                                    <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484129" style="color: #777; text-decoration: none;">
+                                        <span class="destaque_conteudo_paragrafo" style="font-weight: 900!important; font-size: 24px;text-align: justify;">CUIDADO, ACOLHIMENTO E GRATID&Atilde;O MARCAM O ENCERRAMENTO DOS ENCONTROS DE GESTANTES DE 2026</span>
+                                        <p class="text-justify acessibilidade" style="margin-top: 20px; line-height: 1.7; font-size: 16px"> A Secretaria Municipal de Sa&uacute;de, por meio da equipe da Aten&ccedil;&atilde;o Prim&aacute;ria em Sa&uacute;de, realizou o encerramento dos encontros de gestantes de 2026, proporcionando um momento especial de confraterniza&ccedil;&atilde;o, acolhimento, integra&ccedil;&atilde;o e troca de experi&ecirc;ncias entre gestantes, pu&eacute;rperas que...</p>
+                                    </a>
+                                    <p class="text-center">
+                                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368n5b0#corpo">
+                                            <button class="btn-todas-materias">
+                                                Todas as matérias
+                                            </button>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <div class="item ">
+                            <div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12" style="max-height: 350px; overflow: hidden">
+                                    <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483874">
+                                        <img class="img-responsive" style="border-radius: 10px!important" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/41/191126131129_whatsapp_image_20261118_at_15_28_09_jpg.jpg" alt="S&atilde;o Jorge do Patroc&iacute;nio d&aacute; in&iacute;cio ao Programa Universidade Aberta &agrave; Pessoa Idosa (UNAPI)" />
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                                    <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483874" style="color: #777; text-decoration: none;">
+                                        <span class="destaque_conteudo_paragrafo" style="font-weight: 900!important; font-size: 24px;text-align: justify;">S&atilde;o Jorge do Patroc&iacute;nio d&aacute; in&iacute;cio ao Programa Universidade Aberta &agrave; Pessoa Idosa (UNAPI)</span>
+                                        <p class="text-justify acessibilidade" style="margin-top: 20px; line-height: 1.7; font-size: 16px"> O munic&iacute;pio de S&atilde;o Jorge do Patroc&iacute;nio, por meio da Secretaria de Assist&ecirc;ncia Social deu in&iacute;cio &agrave;s atividades do Programa Universidade Aberta &agrave; Pessoa Idosa (UNAPI), uma importante iniciativa voltada &agrave; promo&ccedil;&atilde;o da educa&ccedil;&atilde;o continuada, do bem-estar e da inclus&atilde;o social...</p>
+                                    </a>
+                                    <p class="text-center">
+                                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368n5b0#corpo">
+                                            <button class="btn-todas-materias">
+                                                Todas as matérias
+                                            </button>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <div class="item ">
+                            <div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12" style="max-height: 350px; overflow: hidden">
+                                    <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483589">
+                                        <img class="img-responsive" style="border-radius: 10px!important" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/41/051126083335_img1228_jpg.jpg" alt="APOIO AO PRODUTOR RURAL &Eacute; INVESTIMENTO NO DESENVOLVIMENTO DO NOSSO MUNIC&Iacute;PIO!" />
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                                    <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483589" style="color: #777; text-decoration: none;">
+                                        <span class="destaque_conteudo_paragrafo" style="font-weight: 900!important; font-size: 24px;text-align: justify;">APOIO AO PRODUTOR RURAL &Eacute; INVESTIMENTO NO DESENVOLVIMENTO DO NOSSO MUNIC&Iacute;PIO!</span>
+                                        <p class="text-justify acessibilidade" style="margin-top: 20px; line-height: 1.7; font-size: 16px"> A Prefeitura Municipal de S&atilde;o Jorge do Patroc&iacute;nio, por meio da Secretaria Municipal de Agricultura, oferece diversos servi&ccedil;os de apoio aos produtores rurais, contribuindo para o fortalecimento das atividades agr&iacute;colas e o desenvolvimento do nosso munic&iacute;pio.
+
+Entre os servi&ccedil;os disponibilizados est&aacute; a...</p>
+                                    </a>
+                                    <p class="text-center">
+                                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368n5b0#corpo">
+                                            <button class="btn-todas-materias">
+                                                Todas as matérias
+                                            </button>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <div class="item ">
+                            <div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12" style="max-height: 350px; overflow: hidden">
+                                    <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483230">
+                                        <img class="img-responsive" style="border-radius: 10px!important" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/41/211026092246_img0421_jpg.jpg" alt="OUTUBRO ROSA | INFORMA&Ccedil;&Atilde;O E CUIDADO COM A SA&Uacute;DE DA MULHER" />
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                                    <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483230" style="color: #777; text-decoration: none;">
+                                        <span class="destaque_conteudo_paragrafo" style="font-weight: 900!important; font-size: 24px;text-align: justify;">OUTUBRO ROSA | INFORMA&Ccedil;&Atilde;O E CUIDADO COM A SA&Uacute;DE DA MULHER</span>
+                                        <p class="text-justify acessibilidade" style="margin-top: 20px; line-height: 1.7; font-size: 16px"> Buscar informa&ccedil;&atilde;o &eacute; um passo fundamental para cuidar da sa&uacute;de, prevenir doen&ccedil;as e garantir mais qualidade de vida.
+
+Na noite da &uacute;ltima ter&ccedil;a-feira (20), aproximadamente 200 mulheres participaram de uma palestra sobre Sa&uacute;de da Mulher, realizada no Centro Cultural, em alus&atilde;o &agrave; campanha...</p>
+                                    </a>
+                                    <p class="text-center">
+                                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368n5b0#corpo">
+                                            <button class="btn-todas-materias">
+                                                Todas as matérias
+                                            </button>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <div class="item ">
+                            <div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12" style="max-height: 350px; overflow: hidden">
+                                    <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482883">
+                                        <img class="img-responsive" style="border-radius: 10px!important" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/41/021026082039_img9334_jpg.jpg" alt="SECRETARIA MUNICIPAL DE SA&Uacute;DE INVESTE EM MELHORIAS E NOVOS EQUIPAMENTOS" />
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                                    <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482883" style="color: #777; text-decoration: none;">
+                                        <span class="destaque_conteudo_paragrafo" style="font-weight: 900!important; font-size: 24px;text-align: justify;">SECRETARIA MUNICIPAL DE SA&Uacute;DE INVESTE EM MELHORIAS E NOVOS EQUIPAMENTOS</span>
+                                        <p class="text-justify acessibilidade" style="margin-top: 20px; line-height: 1.7; font-size: 16px"> A Secretaria Municipal de Sa&uacute;de segue investindo na melhoria da estrutura e na aquisi&ccedil;&atilde;o de novos equipamentos, com o objetivo de oferecer mais qualidade, seguran&ccedil;a, conforto e efici&ecirc;ncia no atendimento &agrave; popula&ccedil;&atilde;o.
+
+Entre as melhorias realizadas recentemente est&atilde;o investimentos na...</p>
+                                    </a>
+                                    <p class="text-center">
+                                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368n5b0#corpo">
+                                            <button class="btn-todas-materias">
+                                                Todas as matérias
+                                            </button>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <div class="item ">
+                            <div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12" style="max-height: 350px; overflow: hidden">
+                                    <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482730">
+                                        <img class="img-responsive" style="border-radius: 10px!important" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/41/230926090420_whatsapp_image_20260922_at_16_49_41_jpeg.jpeg" alt="SERVIPREV &eacute; reconhecido no 24&ordm; Congresso Previdenci&aacute;rio da APEPREV e conquista destaque em evento de alcance nacional" />
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                                    <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482730" style="color: #777; text-decoration: none;">
+                                        <span class="destaque_conteudo_paragrafo" style="font-weight: 900!important; font-size: 24px;text-align: justify;">SERVIPREV &eacute; reconhecido no 24&ordm; Congresso Previdenci&aacute;rio da APEPREV e conquista destaque em evento de alcance nacional</span>
+                                        <p class="text-justify acessibilidade" style="margin-top: 20px; line-height: 1.7; font-size: 16px"> O SERVIPREV &ndash; Fundo de Previd&ecirc;ncia do Munic&iacute;pio de S&atilde;o Jorge do Patroc&iacute;nio foi destaque durante o 24&ordm; Congresso Previdenci&aacute;rio da APEPREV e 3&ordm; Semin&aacute;rio Internacional de Previd&ecirc;ncia, realizado em Foz do Igua&ccedil;u.
+
+Considerado um dos principais eventos do segmento previdenci&aacute;rio no...</p>
+                                    </a>
+                                    <p class="text-center">
+                                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368n5b0#corpo">
+                                            <button class="btn-todas-materias">
+                                                Todas as matérias
+                                            </button>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <div class="item ">
+                            <div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12" style="max-height: 350px; overflow: hidden">
+                                    <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482616">
+                                        <img class="img-responsive" style="border-radius: 10px!important" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/41/160926141230_img8177_jpg.jpg" alt="ALERTA &Agrave; POPULA&Ccedil;&Atilde;O - ELEVA&Ccedil;&Atilde;O DO N&Iacute;VEL DO RIO PARAN&Aacute;" />
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                                    <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482616" style="color: #777; text-decoration: none;">
+                                        <span class="destaque_conteudo_paragrafo" style="font-weight: 900!important; font-size: 24px;text-align: justify;">ALERTA &Agrave; POPULA&Ccedil;&Atilde;O - ELEVA&Ccedil;&Atilde;O DO N&Iacute;VEL DO RIO PARAN&Aacute;</span>
+                                        <p class="text-justify acessibilidade" style="margin-top: 20px; line-height: 1.7; font-size: 16px"> A Prefeitura Municipal, por meio da Secretaria Municipal de Meio Ambiente, alerta a popula&ccedil;&atilde;o sobre a eleva&ccedil;&atilde;o do n&iacute;vel do Rio Paran&aacute;, em decorr&ecirc;ncia das fortes chuvas registradas na regi&atilde;o nos &uacute;ltimos dias.
+
+Com o aumento di&aacute;rio do volume de &aacute;gua, &eacute; maior a presen&ccedil;a...</p>
+                                    </a>
+                                    <p class="text-center">
+                                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368n5b0#corpo">
+                                            <button class="btn-todas-materias">
+                                                Todas as matérias
+                                            </button>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <div class="item ">
+                            <div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12" style="max-height: 350px; overflow: hidden">
+                                    <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1621&cn=20">
+                                        <img class="img-responsive" style="border-radius: 10px!important" src="https://www.sjpatrocinio.pr.gov.br/images/sem-imagem.png" alt="Frio deve voltar a atingir o Brasil nos pr&oacute;ximos dias e coloca 4 regi&otilde;es do pa&iacute;s em alerta; veja quando" />
+                                    </a>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                                    <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1621&cn=20" style="color: #777; text-decoration: none;">
+                                        <span class="destaque_conteudo_paragrafo" style="font-weight: 900!important; font-size: 24px;text-align: justify;">Frio deve voltar a atingir o Brasil nos pr&oacute;ximos dias e coloca 4 regi&otilde;es do pa&iacute;s em alerta; veja quando</span>
+                                        <p class="text-justify acessibilidade" style="margin-top: 20px; line-height: 1.7; font-size: 16px"> Uma frente fria deve causar chuvas intensas em diversas regi&otilde;es do pa&iacute;s nos pr&oacute;ximos dias. Al&eacute;m das chuvas, o sistema &eacute; seguido por uma massa de ar frio intensa que est&aacute; fazendo as temperaturas ca&iacute;rem em algumas regi&otilde;es do Brasil, segundo informa&ccedil;&otilde;es do meteorologista Matheus Manente, da...</p>
+                                    </a>
+                                    <p class="text-center">
+                                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368n5b0#corpo">
+                                            <button class="btn-todas-materias">
+                                                Todas as matérias
+                                            </button>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+
+        <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+            <div id="ultimas-noticias">
+                <div class="ultimas-titulo">
+                    <div class="inner">
+                        ÚLTIMAS NOTÍCIAS
+                    </div>
+                </div>
+                <div class="ultimas-body" style="padding-left: 15px!important">
+                                            <div class="item">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484018#corpo">
+                                Audi&ecirc;ncia P&uacute;blica fortalece a transpar&ecirc;ncia e a participa&ccedil;&atilde;o popular em S&atilde;o Jorge do Patroc&iacute;nio                            </a>
+                        </div>
+                                            <div class="item">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482482#corpo">
+                                INFORMA&Ccedil;&Atilde;O E CIDADANIA | Cart&oacute;rio Eleitoral realiza a&ccedil;&atilde;o com o Grupo da Melhor Idade                            </a>
+                        </div>
+                                            <div class="item">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482389#corpo">
+                                CURSO DE PANIFICA&Ccedil;&Atilde;O RURAL PROMOVE QUALIFICA&Ccedil;&Atilde;O E NOVAS OPORTUNIDADES                            </a>
+                        </div>
+                                            <div class="item">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482374#corpo">
+                                &Eacute; CAMPE&Atilde;! S&atilde;o Jorge do Patroc&iacute;nio comemora mais uma grande conquista no esporte!                            </a>
+                        </div>
+                                            <div class="item">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482345#corpo">
+                                SEMANA DA P&Aacute;TRIA | CIVISMO E CIDADANIA                            </a>
+                        </div>
+                                            <div class="item">
+                            <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482290#corpo">
+                                ACERVO HIST&Oacute;RICO RECEBE RECONHECIMENTO NACIONAL COMO MUSEU                            </a>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<hr style="border-color: transparent!important">
+
+
+
+
+<!-- segunda linha -->
+
+<div class="row">
+    <div class="container no-padding-xs">
+
+
+        <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
+            <div id="previsao-tempo" style="margin-bottom: 15px">
+                <div class="previsao-title">
+                    PREVISÃO DO TEMPO
+                </div>
+                <div class="previsao-body">
+                    <div class="previsao-principal">
+                        <div class="previsao-principal-dia">
+                            Sexta-Feira                        </div>
+                        <div class="previsao-principal-icone">
+                            <img src="http://img0.cptec.inpe.br/~rgrafico/icones_principais/tempo/icones/ci.png" alt="">
+                            21º
+                        </div>
+                    </div>
+                    <div class="previsoes-secundarias">
+                        <div class="previsao-amanha">
+                            <div class="amanha-dia">
+                                Sábado                            </div>
+                            <div class="amanha-icone">
+                                <img src="http://img0.cptec.inpe.br/~rgrafico/icones_principais/tempo/icones/c.png" alt="">
+                            </div>
+                            <div class="amanha-temperatura">
+                                18.5º
+                            </div>
+                        </div>
+                        <div class="previsao-depois-amanha">
+                            <div class="depois-amanha-dia">
+                                Domingo                            </div>
+                            <div class="depois-amanha-icone">
+                                <img src="http://img0.cptec.inpe.br/~rgrafico/icones_principais/tempo/icones/c.png" alt="">
+                            </div>
+                            <div class="depois-amanha-temperatura">
+                                19º
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 col-md-6" style="padding: 0;">
+            <!-- <div class="col-lg-12 no-padding-x" style="margin-bottom: 30px; padding: 0;">
+                <a href="https://www.setembroamarelo.org.br/" target="_blank">
+                    <img src="images/final_ano.png" alt="Final de Ano" class="img-responsive">
+                </a>
+            </div> -->
+            <div class="col-lg-12 no-padding-x" style="margin-bottom: 30px; padding: 0;">
+                <a href="https://radardatransparencia.atricon.org.br/" target="_blank">
+                    <img src="images/radar-sjtriunfo.bmp" alt="Radar" class="img-responsive">
+                </a>
+            </div>
+            <div class="col-lg-12 no-padding-x" style="margin-bottom: 30px; padding: 0;">
+                <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368b1b0&id=490" target="_blank">
+                    <img src="images/Banner_cadcult.png" alt="Dengue" class="img-responsive">
+                </a>
+            </div>
+            <!-- <div class="col-lg-12 no-padding-x" style="margin-bottom: 30px; padding: 0;">
+                <a href="https://www.saude.gov.br/noticias/agencia-saude/45090-picada-de-escorpiao-saiba-os-cuidados-e-o-que-fazer-em-caso-de-acidente" target="_blank">
+                    <img src="images/banner_escorpiao.png" alt="Escorpiao" class="img-responsive">
+                </a>
+            </div> -->
+            <!-- <div class="col-lg-12 no-padding-x" style="margin-bottom: 30px; padding: 0;">
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=41&sessao=0a494430b0ab0a" target="_blank">
+                    <img src="images/aldirBlanc.png" alt="Aldir Blanc" class="img-responsive">
+                </a>
+            </div> -->
+            <!-- <div class="col-lg-12 no-padding-x" style="margin-bottom: 30px; padding: 0;">
+                <a href="https://saojorgedopatrocinio.oxy.elotech.com.br/governo-digital/ " target="_blank">
+                    <img src="images/bannerSJPatrocinio.png" alt="e-SIC Banner" class="img-responsive">
+                </a>
+            </div> -->
+            <div class="col-lg-3 col-md-6 no-padding-x" style="margin-bottom: 10px;">
+                <a href="https://www.coripa.org.br/" target="_blank">
+                    <img src="images/coripa.jpg" alt="Coripa" class="img-responsive">
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6 no-padding-x" style="margin-bottom: 10px;">
+                <!-- <a href="https://www.salasdoempreendedor.com.br/consulta.php?cidade=166" target="_blank">
+                    <img src="images/sala_empreendedor.png" alt="Sala do Empreendedor" class="img-responsive">
+                </a> -->
+                <a href="https://app2.pr.sebrae.com.br/sala-digital/home" target="_blank">
+                    <img src="images/sala002.png" alt="Sala do Empreendedor" class="img-responsive" style="width: 68%;">
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6 no-padding-x" style="margin-bottom: 10px;">
+                <!-- <a href="https://www.portaldoempreendedor.gov.br/" target="_blank">
+                    <img src="images/portal_empreendedor.png" alt="Portal do Empreendedor" class="img-responsive">
+                </a> -->
+                <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor" target="_blank">
+                    <img src="images/PortalMEI.png" alt="Portal do Empreendedor" class="img-responsive" style="width: 65%;">
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6 no-padding-x" style="margin-bottom: 10px;">
+                <a href="https://www.detran.pr.gov.br/" target="_blank">
+                    <img src="images/detran.png" alt="Detran" class="img-responsive" style="padding-right: 10px;">
+                </a>
+            </div>
+
+        </div>
+        <div class="col-lg-3 col-md-3 col-sm-6 col-xs-12">
+            <div id="enquete">
+                <div class="enquete-title">
+                    Dê sua opinião
+                </div>
+                <input type="hidden" id="id_pergunta" value="117">
+                <input type="hidden" id="id_cliente" value="41">
+                <div class="enquete-body">
+                    <div class="enquete-pergunta">
+                        Qual setor do municipio voce considera com maior potencial de crescimento?                    </div>
+                    <div class="enquete-alternativas">
+                                                    <div class="form-check">
+                                <label class="check-1 alternativa">
+                                    <input type="radio" name="alternativa" value="1651">
+                                    Industria e comercio                                </label>
+                            </div>
+
+                                                    <div class="form-check">
+                                <label class="check-1 alternativa">
+                                    <input type="radio" name="alternativa" value="1652">
+                                    Turismo e Ecoturismo                                </label>
+                            </div>
+
+                                                    <div class="form-check">
+                                <label class="check-1 alternativa">
+                                    <input type="radio" name="alternativa" value="1653">
+                                    Agricultura                                </label>
+                            </div>
+
+                                                    <div class="form-check">
+                                <label class="check-1 alternativa">
+                                    <input type="radio" name="alternativa" value="1654">
+                                    Saude                                </label>
+                            </div>
+
+                                                    <div class="form-check">
+                                <label class="check-1 alternativa">
+                                    <input type="radio" name="alternativa" value="1655">
+                                    Educacao                                </label>
+                            </div>
+
+                                                    <div class="form-check">
+                                <label class="check-1 alternativa">
+                                    <input type="radio" name="alternativa" value="1656">
+                                    Cultura                                </label>
+                            </div>
+
+                                                    <div class="form-check">
+                                <label class="check-1 alternativa">
+                                    <input type="radio" name="alternativa" value="1658">
+                                    Esporte                                </label>
+                            </div>
+
+                                                    <div class="form-check">
+                                <label class="check-1 alternativa">
+                                    <input type="radio" name="alternativa" value="3470">
+                                    Cooperativismo                                </label>
+                            </div>
+
+                                            </div>
+                    <div class="enquete-resultados" style="display: none;">
+                                                    <div class="result-item" data-alternativa="1651">
+                                <div class="hidden-xs-up id_alternativa"></div>
+                                <div class="title-item row">
+                                    <div class="nome col">
+                                        Industria e comercio                                    </div>
+                                    <div class="percentagem col-auto">
+                                        50%
+                                    </div>
+                                </div>
+                                <div class="votos-grafico">
+                                    <div class="percentagem-grafico"></div>
+                                </div>
+                            </div>
+                                                    <div class="result-item" data-alternativa="1652">
+                                <div class="hidden-xs-up id_alternativa"></div>
+                                <div class="title-item row">
+                                    <div class="nome col">
+                                        Turismo e Ecoturismo                                    </div>
+                                    <div class="percentagem col-auto">
+                                        50%
+                                    </div>
+                                </div>
+                                <div class="votos-grafico">
+                                    <div class="percentagem-grafico"></div>
+                                </div>
+                            </div>
+                                                    <div class="result-item" data-alternativa="1653">
+                                <div class="hidden-xs-up id_alternativa"></div>
+                                <div class="title-item row">
+                                    <div class="nome col">
+                                        Agricultura                                    </div>
+                                    <div class="percentagem col-auto">
+                                        50%
+                                    </div>
+                                </div>
+                                <div class="votos-grafico">
+                                    <div class="percentagem-grafico"></div>
+                                </div>
+                            </div>
+                                                    <div class="result-item" data-alternativa="1654">
+                                <div class="hidden-xs-up id_alternativa"></div>
+                                <div class="title-item row">
+                                    <div class="nome col">
+                                        Saude                                    </div>
+                                    <div class="percentagem col-auto">
+                                        50%
+                                    </div>
+                                </div>
+                                <div class="votos-grafico">
+                                    <div class="percentagem-grafico"></div>
+                                </div>
+                            </div>
+                                                    <div class="result-item" data-alternativa="1655">
+                                <div class="hidden-xs-up id_alternativa"></div>
+                                <div class="title-item row">
+                                    <div class="nome col">
+                                        Educacao                                    </div>
+                                    <div class="percentagem col-auto">
+                                        50%
+                                    </div>
+                                </div>
+                                <div class="votos-grafico">
+                                    <div class="percentagem-grafico"></div>
+                                </div>
+                            </div>
+                                                    <div class="result-item" data-alternativa="1656">
+                                <div class="hidden-xs-up id_alternativa"></div>
+                                <div class="title-item row">
+                                    <div class="nome col">
+                                        Cultura                                    </div>
+                                    <div class="percentagem col-auto">
+                                        50%
+                                    </div>
+                                </div>
+                                <div class="votos-grafico">
+                                    <div class="percentagem-grafico"></div>
+                                </div>
+                            </div>
+                                                    <div class="result-item" data-alternativa="1658">
+                                <div class="hidden-xs-up id_alternativa"></div>
+                                <div class="title-item row">
+                                    <div class="nome col">
+                                        Esporte                                    </div>
+                                    <div class="percentagem col-auto">
+                                        50%
+                                    </div>
+                                </div>
+                                <div class="votos-grafico">
+                                    <div class="percentagem-grafico"></div>
+                                </div>
+                            </div>
+                                                    <div class="result-item" data-alternativa="3470">
+                                <div class="hidden-xs-up id_alternativa"></div>
+                                <div class="title-item row">
+                                    <div class="nome col">
+                                        Cooperativismo                                    </div>
+                                    <div class="percentagem col-auto">
+                                        50%
+                                    </div>
+                                </div>
+                                <div class="votos-grafico">
+                                    <div class="percentagem-grafico"></div>
+                                </div>
+                            </div>
+                                            </div>
+
+                    <div class="enquete-controls">
+                        <button class="votar" onclick="Enquete.votar()">VOTAR</button>
+                        <button class="ver-resultado" onclick="Enquete.obterResultados()">RESULTADO</button>
+                        <button class="voltar" onclick="Enquete.voltarPergunta()">VOLTAR</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>        </div>
+    </section>
+
+    <footer>
+        <div id="horario-atendimento">
+            <span class="acessibilidade">Horário de atendimento: Segunda &agrave; Sexta-Feira, das 7h30m &agrave;s 11h30m - 13h00m &agrave;s 17h00m </span>
+        </div>
+        <div class="container">
+            <div id="logo-inga">
+                <a href="https://www.ingadigital.com.br" target="_blank">
+                    <img src="images/logo-inga.png" alt="">
+                </a>
+            </div>
+        </div>
+        <div id="rodape">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 col-sm-12 col-xs-12" style="text-align: -webkit-center;">
+                        <a class="acessibilidade" href="https://www.sjpatrocinio.pr.gov.br">
+
+                        </a>
+                    </div>
+                    <div class="col-md-2">
+                        <div class="text-center">
+                            <img src="images/ico-endereco-rodape.png" alt="">
+                        </div>
+                        <div class="text-center" style="padding: 16px 8px 0; font-size: 11px;">
+                            <p class="acessibilidade">AVENIDA CARLOS SPANHOL, N&ordm;164 - CENTRO - SAO JORGE DO PATROCINIO - Paran&aacute; - Cep:87555-000</p>
+                        </div>
+                    </div>
+                    <div class="col-md-offset-0 col-md-2 col-xs-offset-2 col-xs-8 text-center">
+                        <div class="title">
+                            <p class="acessibilidade">Entre em contato</p>
+                        </div>
+                        <div class="body">
+                            <img src="images/ico-telefone-rodape.png" alt="">
+                            <p class="acessibilidade">(44) 3634-8000</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-offset-0 col-md-2 col-xs-offset-2 col-xs-8 text-center">
+                        <div class="title">
+                            <p class="acessibilidade">Redes Sociais</p>
+                        </div>
+                        <div class="body">
+                            <a href="https://www.facebook.com/sjpatrocinio/" target="_blank">
+                                <img src="images/ico-facebook-rodape.png" alt="">
+                            </a>
+                            <a href="https://www.twitter.com" style="margin-left:12px" target="_blank">
+                                <img src="images/ico-twitter-rodape.png" alt="">
+                            </a>
+                            <a href="https://www.instagram.com/sjp_fazendo_historia/" style="margin-left:12px"
+                                target="_blank">
+                                <img src="images/ico_insta_bg.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-2" style="margin-top: 45px;">
+                        <a href="https://webmail.sjpatrocinio.pr.gov.br/static/login/" target="_blank">
+                            <img src="images/ico-webmail.png" alt="" style="margin-top: 45px;">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="cidadao_modal" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Atendimento ao Cidad&atilde;o</h4>
+                </div>
+                <div class="modal-body">
+                    <a href="https://saojorgedopatrocinio.govbr.cloud/nfse.portal/" target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true"
+                            style="color: #000; font-size: 15px; margin-right: 10px;"></i>Emiss&atilde;o de Nota Fiscal
+                        Eletr&ocirc;nica
+                    </a>
+                    <br>
+                    <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=fe1a1d0353uvfe&id_cliente=41"
+                        target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true"
+                            style="color: #000; font-size: 15px; margin-right: 10px;"></i>Ouvidoria
+                    </a>
+                    <br>
+                    <a href="https://saojorgedopatrocinio.govbr.cloud:8443/deiss/servlet/br.com.cetil.ar.gips.hprincipal?XHYvHvw0LR7ksvk2RI32+A=="
+                        target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true"
+                            style="color: #000; font-size: 15px; margin-right: 10px;"></i>Declara&ccedil;&atilde;o de
+                        ISSQN / Acesso Contador
+                    </a>
+                    <br>
+                    <a href="https://saojorgedopatrocinio.govbr.cloud:8443/cidadao/servlet/br.com.cetil.ar.jvlle.hatendimento"
+                        target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true"
+                            style="color: #000; font-size: 15px; margin-right: 10px;"></i>AR Cidad&atilde;o
+                    </a>
+                    <br>
+                    <a href="https://www.sjpatrocinio.pr.gov.br/index.php?sessao=b054603368b1b0&id=310#corpo-responsivo"
+                        target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true"
+                            style="color: #000; font-size: 15px; margin-right: 10px;"></i>Metas e Prioridades LDO 2021
+                    </a>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- <div class="modal fade" id="transparencia_covid" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Transpar&ecirc;ncia COVID-19</h4>
+                </div>
+                <div class="modal-body">
+                    <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=a8f987207fc1a8&id_cliente=41" target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true" style="color: #000; font-size: 15px; margin-right: 10px;"></i>Informações covid–19
+                    </a>
+                    <br>
+                     <a href="https://transpref.sjpatrocinio.pr.gov.br/pronimtb/index.asp?acao=21&item=1&visao=paginaprincipalcovid" target="_blank" >
+                    <a href="https://18.231.64.3/pronimtb/index.asp?acao=21&item=1&visao=paginaprincipalcovid" target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true" style="color: #000; font-size: 15px; margin-right: 10px;"></i>Publicações covid–19 (GOVBR)
+                    </a>
+                    <br>
+                     <a href="https://transpref.sjpatrocinio.pr.gov.br/pronimtb/tacitp/itpc.asp" target="_blank">
+                    <a href="https://18.231.64.3/pronimtb/tacitp/itpc.asp" target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true" style="color: #000; font-size: 15px; margin-right: 10px;"></i>ITP COVID-19
+                    </a>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div> -->
+
+    <div class="modal fade" id="certidoes_modal" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">EMISSÃO DE CERTIDÕES</h4>
+                </div>
+                <div class="modal-body">
+                    <a href="https://saojorgedopatrocinio.govbr.cloud:8443/cidadao/servlet/br.com.cetil.ar.jvlle.hcertidao"
+                        target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true"
+                            style="color: #000; font-size: 15px; margin-right: 10px;"></i>Emissão de Certidão
+                    </a>
+                    <br>
+                    <a href="https://saojorgedopatrocinio.govbr.cloud:8443/cidadao/servlet/br.com.cetil.ar.jvlle.hatendimento"
+                        target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true"
+                            style="color: #000; font-size: 15px; margin-right: 10px;"></i>Imprime Certidão
+                    </a>
+                    <br>
+                    <a href="https://saojorgedopatrocinio.govbr.cloud:8443/cidadao/servlet/br.com.cetil.ar.jvlle.hverificaautenticidadecertidao"
+                        target="_blank">
+                        <i class="fa fa-globe" aria-hidden="true"
+                            style="color: #000; font-size: 15px; margin-right: 10px;"></i>Consulta Autenticidade de
+                        Certidão
+                    </a>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="bower_components/jquery/dist/jquery.min.js"></script>
+    <script src="bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="js/size.screens.min.js"></script>
+    <script src="js/async.images.min.js"></script>
+    <script src="js/dropdown.min.js"></script>
+    <script src="js/inga_lightbox.js"></script>
+    <script src="js/lightbox.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/enquete.js"></script>
+    <script src="https://www.sjpatrocinio.pr.gov.br/cookie/caixa.js"></script>
+
+
+    <script>
+        $(document).ready(function () {
+            showPopup();
+        });
+
+        async function showPopup() {
+            $('#popup-modal_2').modal('show');
+            $('#popup-modal_1').modal('show');
+        }
+    </script>
+    </body>
+<script type="text/javascript" src="https://www.sjpatrocinio.pr.gov.br/js/rafaelmln_acessibilidade.js"></script>
+
+</html>

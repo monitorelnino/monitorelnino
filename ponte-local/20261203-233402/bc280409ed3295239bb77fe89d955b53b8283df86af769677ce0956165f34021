@@ -1,0 +1,2726 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+    <link href="/site/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title> Munic&#237;pio de C&#226;ndido God&#243;i</title>
+		<meta name="description" content=" Munic&#237;pio de C&#226;ndido God&#243;i" />
+		<meta name="keywords" content=" Munic&#237;pio de C&#226;ndido God&#243;i, Prefeitura, rs.gov.br, abase, camara">
+    <meta name="robots" content="index,follow">
+
+    <link rel="shortcut icon" href="../../../Arquivos/1130/brasao.png" type="image/png" />
+
+    <!-- Custom CSS -->
+    <link href="/site/Layout/css/custom.css" rel="stylesheet">
+    <!-- Color CSS -->
+    <link href="../../../Arquivos/1130/custom.css" rel="stylesheet">
+    <!-- Mega Menu -->
+    <link href="/site/Layout/css/mega-menu.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap-theme.min.css" rel="stylesheet">
+    <!-- Materialize CSS -->
+    <link href="/site/Layout/css/materialize.css" rel="stylesheet">
+    
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Owl Slider -->
+    <link href="/site/Layout/css/owl.slider.css" rel="stylesheet">
+    <!-- Abase -->
+    <link href="/site/Layout/css/abase.css" rel="stylesheet">
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/mapsOpen/leaflet.css" rel="stylesheet">
+
+    <script src="/site/Layout/js/jquery-1.11.2.min.js"></script>
+    <script src="/site/Layout/js/jquery.prettyPhoto.js"></script>
+    <script src="/site/Layout/mapsOpen/leaflet.js"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    <style>
+        #salvaContraste {
+            color: black;
+            height: 40px !important;
+            margin-left: 20px !important;
+        }
+
+        .searchBox {
+            padding: 0.05cm;
+        }
+    </style>
+</head>
+<body>
+
+    <!--  .searchBox { width: 50%; } -->
+    <!-- Main Wrapper Start -->
+    <div id="wrapper" class="wrapper">
+
+        <!-- Header Start -->
+        <div id="cp-header" class="cp-header">
+            <!-- BARRA DE ACESSIBILIDADE -->
+            <div class="cp-topbar" id="topo">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12 col-md-6 col-lg-5" style="padding-right:0px !important; padding-left: 0px !important">
+                            <ul class="toplinks">
+                                <li st class="waves-button" onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="fa fa-folder-o"></i> Ir para conteúdo</a></li>
+                                <li class="waves-button" onclick="rolar('menu');"><a href="javascript:void(0);"><i class="fa fa-bars "></i> Ir para menu</a></li>
+                                <li class="waves-button" onclick="rolar('footer');"><a href="javascript:void(0);"><i class="fa fa-angle-double-down"></i> Ir para rodapé</a></li>
+                                <li class="waves-button"><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-hand-paper-o"></i> Libras</a></li>
+								<li class="waves-button" id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-xs-3 col-sm-2 col-md-1" style="padding-right:0px !important; padding-left: 20px !important">
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="aumenta_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-plus"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="reduz_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-minus"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!--    <div class="col-xs-6 col-sm-6 col-md-5" style="padding-right:0px !important; padding-left: 0px !important">-->
+                        <div class="col-xs-9 col-sm-7 col-md-4" style="padding-right:0px !important; padding-left: 20px !important">
+                            <ul class="toplinks">
+                                <li class="waves-button" id="altocontraste"><a href="javascript:void(0);">ALTO CONTRASTE</a></li>
+                                    <li class="waves-button"><a href="/painel" target="_blank">ACESSO RESTRITO</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-2 col-md-1 col-lg-2 right" style="padding-right:0px !important; padding-left: 0px !important">
+                            <div class="searchBox">
+                                <form action="/site/Busca/Index" id="cse-search-box2">
+                                    <input type="hidden" name="cx" value="002068025997486153223:ddvicuzxsly">
+                                    <input type="hidden" name="ie" value="UTF-8">
+
+                                    <!-- Pesquisa Google -->
+                                    <table>
+                                        <tr>
+                                            <td style="color: #000;">
+                                                <input class="input_pesquisa_google" type="text" placeholder="Buscar com Google" name="q" size="15" style="border-style: double;font-family: sans-serif;border-radius: 2px;border-width: 1px;border-color: #E8E8E8;padding: 0px;">
+                                            </td>
+                                            <td>
+                                                <input type="submit" name="sa" value="Ir" style="border: 1px double; padding-top: 2px; padding-bottom: 2px; padding-left: 15px; padding-right: 15px; margin-left: 5px; border-radius: 2px;">
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                </form>
+                            </div>
+                        </div>
+                        <!--   </div>-->
+
+
+                    </div>
+                </div>
+            </div>
+            <!-- FIM BARRA DE ACESSIBILIDADE -->
+            <!-- CABEÇALHO PREFITURA -->
+            <div class="cp-logo-row" style="padding:15px 0;">
+                <div class="container">
+                    <div class="row">
+                            <div class="col-md-1">
+                        <div class="logo">
+                            <a href="http://www.candidogodoi.rs.gov.br/site">
+                                <img class="brasao" src="/site/Brasoes/1130/cabecalho.png" alt=" Munic&#237;pio de C&#226;ndido God&#243;i">
+                            </a>
+                        </div>
+                    </div>					
+                        <div class="col-md-11">
+                    <div class="col-md-12 no-padding">
+                        <h1 class="pull-right"> Munic&#237;pio de C&#226;ndido God&#243;i</h1>
+                    </div>
+
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+                                 Endereço: Rua Liberato Salzano, 387
+                        </h4>
+
+                    </div>
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+
+
+
+
+                                 Horário de Atendimento: 8h &#224;s 11h30min - 13h30min &#224;s 17h
+
+                                 Telefone: (55) 3548-1200 e (55) 99609-2082
+                        </h4>
+							
+
+                    </div>
+
+				
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <ul class="pull-right margin-off no-padding">
+							
+							<!-- covid mauricio 
+-->
+							                                                                                                                                                                                                                                                                                            <!-- <li class="">
+                                    <a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank"><img id="DevolveIcms" src="~/Layout/images/DEVOVEICMS.png" style="height:40px !important; margin-left:20px !important" /></a>
+                                </li> -->
+                                    <li class="">
+                                        <a href="/site/sic" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/acesso a informação.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+                                    <li class="">
+                                        <a href="/site/faleconosco" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/faleConosco.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+
+                                <li class="">
+                                    <a href="https://leismunicipais.com.br/leis/rs/candidogodoi/?o=tcers" target="_blank"><img id="salvaContraste" src="/site/Layout/images/CandidoBLM.png" /></a>
+                                </li>
+                                                            <li class="">
+                                    <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Licitacon.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                </li>
+														                                                                    <li class="">
+                                            <a href="https://falabr.cgu.gov.br/publico/RS/candidogodoi/Manifestacao/RegistrarManifestacao" target="_blank"><img src="/site/Layout/images/gallery/EOuv.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                        </li>
+                                    <li class="">
+                                        <a href="/site/ouvidoria" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Ouvidoria75.png" style="height:40px !important; margin-left:5px !important;" /></a>
+                                    </li>
+
+                                <li class=""><a href="https://www.facebook.com/prefeituracandidogodoi/" target="_blank"><i id="salvaContraste" class="fa fa-facebook" style="height:40px !important; margin-left:5px !important;"></i></a></li>
+                                                                                                                                        </ul>
+
+                    </div>
+                </div>
+                <!-- FIM col-md-10 -->
+            </div>
+        </div>
+    </div>
+    <!-- FIM CABEÇALHO PREFITURA -->
+    <!-- Mega Menu Start -->
+    <div class="cp-megamenu" id="menu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="cp-mega-menu">
+                        <label for="mobile-button"><i class="fa fa-bars"></i></label>
+                        <!-- mobile click button to show menu -->
+                        <input id="mobile-button" type="checkbox">
+                        <ul class="collapse main-menu">
+                            <!-- Brasão menor quando rola a pag
+                            <li class="slogo">
+                                <a href="javascript:void(0);" onclick="rolar('topo');">
+                                    <img src="~/Brasoes/1130/menu.png" alt="">
+                                </a>
+                            </li>
+                                -->
+
+                            <li>
+                                <a href="http://www.candidogodoi.rs.gov.br/site">
+                                    Início
+                                </a>
+                            </li>
+
+							
+                                <li>
+                                    <a href="javascript:void(0);">LEGISLA&#199;&#195;O </a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/leis?pagina=1&amp;tipo=3&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_self">
+                                                            DECRETOS
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/leis?pagina=1&amp;tipo=1&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_self">
+                                                            LEIS MUNICIPAIS 
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/leis?pagina=1&amp;tipo=4&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_self">
+                                                            PORTARIAS
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">PERGUNTAS FREQUENTES</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2961-perguntas-frequentes" target="_blank">
+                                                            Perguntas e Respostas
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Servidores</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="/site/conteudos/2967-comodato-vivo">
+                                                            Comodato Vivo
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2978-estagio-probatorio">
+                                                            Estágio Probatório
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2970-ferias">
+                                                            Férias
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														FUNDO FAPBSM
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=21&amp;busca=" target="_blank">
+                                                                    INFORMATIVOS
+                                                                </a>
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=22&amp;busca=" target="_blank">
+                                                                    RELATÓRIOS MENSAIS RPPS
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2974-pmodelos-de-requerimentosp" target="_self">
+                                                            Modelos de Requerimentos
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2966-nova-lei-do-fundo---rpps">
+                                                            Nova Lei do Fundo - RPPS
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2963-plano-de-carreira-do-magisterio">
+                                                            Plano de Carreira do Magistério
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2969-salario-familia">
+                                                            Salário Família
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Secretarias </a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2956-psecretari" target="_blank">
+                                                            Secretaria da Agricultura, Meio Ambiente e Expansão Econômica
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                   <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2953-psecretari" target="_blank">
+														Secretaria da Educação e Cultura
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/conteudos/6248-ata-nordf02-e-plano-de-accedilatildeo-paar">
+                                                                    Ata n&ordf;02 e Plano de A&ccedil;&atilde;o PAAR
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2954-psecretari" target="_blank">
+                                                            Secretaria da Saúde
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2950-psecretari" target="_blank">
+                                                            Secretaria de Administração
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2951-psecretari" target="_blank">
+                                                            Secretaria de Finanças
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2955-psecretari" target="_blank">
+                                                            Secretaria de Obras, Viação, Serviços Urbanos e Trânsito
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2952-psecretari" target="_blank">
+                                                            Secretaria de Planejamento, Desenvolvimento Econômico e Habitação
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2957-psecretari" target="_blank">
+                                                            Secretaria do Desenvolvimento Social e da Pessoa Idosa
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Munic&#237;pio </a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2948-pcompetecircncias-das-secretariasp" target="_self">
+                                                            Competências das Secretarias
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://cidades.ibge.gov.br/brasil/rs/candido-godoi/panorama" target="_blank">
+                                                            Dados IBGE 
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2980-estacionamento">
+                                                            Estacionamento 
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2949-pgabinete-do-prefeitop" target="_self">
+                                                            Gabinete do Prefeito
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2947-hino-de-cacircndido-godoacutei">
+                                                            Hino de C&acirc;ndido God&oacute;i
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2946-historico">
+                                                            Histórico
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/3309-medalhao">
+                                                            Medalhão
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/parcerias" target="_blank">
+                                                            Parcerias
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2981-ptelefones-uacuteteisp" target="_self">
+                                                            Telefones Úteis
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Conselhos Municipais</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                   <a href="" target="_self">
+														COMDICA e Conselho Tutelar
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/3000-eleicoes-d" target="_self">
+                                                                    Eleições do Conselho Tutelar - 2019
+                                                                </a>
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/4631-eleicoes-d" target="_self">
+                                                                    Eleições do Conselho Tutelar  - 2023
+                                                                </a>
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/5060-conselho--" target="_self">
+                                                                    Escolha Suplementar e Emergencial 2023
+                                                                </a>
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/3001-legislacao-comdica-e-conselho-tutelar" target="_self">
+                                                                    LEGISLAÇÃO COMDICA E CONSELHO TUTELAR
+                                                                </a>
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/6345-portaria" target="_self">
+                                                                    Portaria
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														Conselho da Assistência Social
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/conteudos/3697-legislacao">
+                                                                    Legislação
+                                                                </a>
+                                                                <a href="" target="_blank">
+                                                                    Resoluções
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href=" " target="_blank">
+														Conselho Municipal da Educação
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/publicacoesdiversas/364-composicao-e-organizacao" target="_blank">
+                                                                    COMPOSIÇÃO E ORGANIZAÇÃO
+                                                                </a>
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/publicacoesdiversas/362-legislacao-e-resolucoes" target="_blank">
+                                                                    LEGISLAÇÃO E RESOLUÇÕES
+                                                                </a>
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/publicacoesdiversas/363-pareceres" target="_blank">
+                                                                    PARECERES
+                                                                </a>
+                                                                <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/3314-projetos-politicos-pedagogicos" target="_blank">
+                                                                    PROJETOS POLÍTICOS PEDAGÓGICOS
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/5840-conselho-saude" target="_blank">
+                                                            Conselho Municipal da Saúde
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/6344-processo-de-escolha-dos-suplentes-do-conselho-tutelar---2025nbsp">
+                                                            Processo de Escolha dos Suplentes do Conselho Tutelar - 2025.&nbsp;
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                            <li class="search-bar">
+                                <i class="fa fa-search"></i>
+                                <ul class="" style="margin-top: 20px;">
+                                    <li>
+                                        <form method="get" action="/site/Pesquisa/Index">
+                                            <table>
+                                                <tr>
+                                                    <td>
+                                                        <input type="text" name="q" placeholder="Faça sua pesquisa aqui" required="required">
+                                                    </td>
+                                                    <td>
+                                                        <input type="submit" value="Pesquisar">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </form>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Mega Menu End -->
+</div>
+<!-- Header End -->
+<!-- Main Featured Slider -->
+    <div class="cp-banner-container">
+        <div class="owl-carousel owl-theme full-news-slider">
+
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/1130/Indefinido/2111947/w1ybjjbkqwif6woq0eva_CAPASITEPREFEITURA.png" alt=" Munic&#237;pio de C&#226;ndido God&#243;i"></a>
+                        </div>
+
+        </div>
+    </div>
+
+<!-- Main Featured End -->
+<!-- Main Content Start -->
+<div class="main-content" id="conteudo">
+
+    
+    <section>
+        
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+<!-- _NoticiasOK -->
+
+        <div class="col-sm-12 col-md-8 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                    <h2>Notícias</h2>
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Noticias">+ Notícias </a> </div>
+            </div>
+            <ul class="grid">
+
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-educacao/915318-pdia-do-diretor-escolarp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193853/x4kxvgqksfo1kn7elgeo_901566005_17939379999407226_5336485939982518292_n.jfif" alt="&lt;p&gt;Dia do Diretor Escolar!&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-blue3 waves-effect waves-button" href="/site/noticias/secretaria-da-educacao">Secretaria da Educa&#231;&#227;o </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-educacao/915318-pdia-do-diretor-escolarp">
+                                                      <p>Dia do Diretor Escolar!</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/cmd/915315-pcampeonato-de-cacircmbiop');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193845/80nvmruoduk59qlz43kw_905350805_3032143980456374_26199317553908526_n.jfif" alt="&lt;p&gt;Campeonato de C&amp;acirc;mbio&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/cmd">CMD</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/cmd/915315-pcampeonato-de-cacircmbiop">
+                                                      <p>Campeonato de C&acirc;mbio</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-educacao/915316-pprograma-a-uniatildeo-faz-a-vidap');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193850/j4ltjm2mife0l84m2m4t_904472504_1204812048701560_4909003371530041646_n.jfif" alt="&lt;p&gt;Programa A Uni&amp;atilde;o Faz a Vida&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-blue3 waves-effect waves-button" href="/site/noticias/secretaria-da-educacao">Secretaria da Educa&#231;&#227;o </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-educacao/915316-pprograma-a-uniatildeo-faz-a-vidap">
+                                                      <p>Programa A Uni&atilde;o Faz a Vida</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915314-pcampanha-de-troca-oacuteleo-de-cozinha-usado-e-sebo-por-sabatildeo-em-barrap');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193844/3nd2k3q3xxv849u2nlho_904097759_28895692103433181_4939912367927311403_n.jfif" alt="&lt;p&gt;CAMPANHA DE TROCA: &amp;Oacute;LEO DE COZINHA USADO E SEBO POR SAB&amp;Atilde;O EM BARRA!&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-SteelBlue waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915314-pcampanha-de-troca-oacuteleo-de-cozinha-usado-e-sebo-por-sabatildeo-em-barrap">
+                                                      <p>CAMPANHA DE TROCA: &Oacute;LEO DE COZINHA USADO E SEBO POR SAB&Atilde;O EM BARRA!</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-educacao/915313-pa-leitura-ganhou-um-espaccedilo-especialp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193840/cqu98cx41tz7sy4lb3tk_901546346_1086882657499424_6705516335973748566_n.jfif" alt="&lt;p&gt;A leitura ganhou um espa&amp;ccedil;o especial!&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-blue3 waves-effect waves-button" href="/site/noticias/secretaria-da-educacao">Secretaria da Educa&#231;&#227;o </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-educacao/915313-pa-leitura-ganhou-um-espaccedilo-especialp">
+                                                      <p>A leitura ganhou um espa&ccedil;o especial!</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-saude/915312-pnovembro-azul-cuidar-da-sauacutede-tambeacutem-eacute-coisa-de-homemp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193828/5yfyp9xdt0h27sz1vxzp_905523529_1638773457698690_3351200903658343392_n.jfif" alt="&lt;p&gt;NOVEMBRO AZUL: CUIDAR DA SA&amp;Uacute;DE TAMB&amp;Eacute;M &amp;Eacute; COISA DE HOMEM!&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-blue3 waves-effect waves-button" href="/site/noticias/secretaria-da-saude">SECRETARIA DA SA&#218;DE</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-saude/915312-pnovembro-azul-cuidar-da-sauacutede-tambeacutem-eacute-coisa-de-homemp">
+                                                      <p>NOVEMBRO AZUL: CUIDAR DA SA&Uacute;DE TAMB&Eacute;M &Eacute; COISA DE HOMEM!</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/cras/915311-psolidariedade-e-uniatildeo-em-apoio-a-porto-vera-cruzp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193824/6spsg7p3a3zhscma3eug_901924519_2317169775800457_2351674055628346227_n.jfif" alt="&lt;p&gt;Solidariedade e uni&amp;atilde;o em apoio a Porto Vera Cruz&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-purple waves-effect waves-button" href="/site/noticias/cras">CRAS </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/cras/915311-psolidariedade-e-uniatildeo-em-apoio-a-porto-vera-cruzp">
+                                                      <p>Solidariedade e uni&atilde;o em apoio a Porto Vera Cruz</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-saude/915309-ppaparico-bacchi-destina-r50mil-para-agriculturap');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193818/h5b4rd2o54idr99qzf5q_902143214_40411616288452508_4712055294995737278_n.jfif" alt="&lt;p&gt;Paparico Bacchi destina R$50mil para agricultura&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-blue3 waves-effect waves-button" href="/site/noticias/secretaria-da-saude">SECRETARIA DA SA&#218;DE</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-saude/915309-ppaparico-bacchi-destina-r50mil-para-agriculturap">
+                                                      <p>Paparico Bacchi destina R$50mil para agricultura</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915308-pposse-da-sra-sandra-regina-thewesp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193814/wmiuzymdkz5c784hucpk_903470908_1888358192344897_2263968412280452999_n.jfif" alt="&lt;p&gt;posse da Sra. Sandra Regina Thewes&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-SteelBlue waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915308-pposse-da-sra-sandra-regina-thewesp">
+                                                      <p>posse da Sra. Sandra Regina Thewes</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915304-pagenda-de-reuniotildees-em-brasiacuteliap');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193658/fqhjndh1aef8an8v3xyf_901330760_1641322827366481_4709351840401048136_n.jfif" alt="&lt;p&gt;agenda de reuni&amp;otilde;es em Bras&amp;iacute;lia&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-SteelBlue waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915304-pagenda-de-reuniotildees-em-brasiacuteliap">
+                                                      <p>agenda de reuni&otilde;es em Bras&iacute;lia</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915302-pnatal-encantado-na-terra-dos-gecircmeos-2026p');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193646/xw2os05qvldf63efwe86_1.jfif" alt="&lt;p&gt;NATAL ENCANTADO NA TERRA DOS G&amp;Ecirc;MEOS 2026&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-SteelBlue waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915302-pnatal-encantado-na-terra-dos-gecircmeos-2026p">
+                                                      <p>NATAL ENCANTADO NA TERRA DOS G&Ecirc;MEOS 2026</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 12/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/cmd/915301-pinstalaccedilatildeo-de-postes-para-cercamento-de-aacuterea-esportivap');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193640/l3ixfmdnpw9dsichm9dt_894460980_17998572006064681_4473640806994610853_n.jpg" alt="&lt;p&gt;instala&amp;ccedil;&amp;atilde;o de postes para cercamento de &amp;aacute;rea esportiva&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/cmd">CMD</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/cmd/915301-pinstalaccedilatildeo-de-postes-para-cercamento-de-aacuterea-esportivap">
+                                                      <p>instala&ccedil;&atilde;o de postes para cercamento de &aacute;rea esportiva</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 11/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915300-pevento-comemorativo-do-sindicato-dos-trabalhadores-ruraisp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2193628/8a8bikj17ydzdztyahl3_900856104_1773253783980555_4368323876104091892_n.jfif" alt="&lt;p&gt;evento comemorativo do Sindicato dos Trabalhadores Rurais&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-SteelBlue waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915300-pevento-comemorativo-do-sindicato-dos-trabalhadores-ruraisp">
+                                                      <p>evento comemorativo do Sindicato dos Trabalhadores Rurais</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 10/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-educacao/915140-patenccedilatildeo-pais-e-responsaacuteveisp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2190013/igwe3sfnghlvj125vg8t_Rematriculas_e_Matriculas_2027.png" alt="&lt;p&gt;Aten&amp;ccedil;&amp;atilde;o, pais e respons&amp;aacute;veis!&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-blue3 waves-effect waves-button" href="/site/noticias/secretaria-da-educacao">Secretaria da Educa&#231;&#227;o </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-educacao/915140-patenccedilatildeo-pais-e-responsaacuteveisp">
+                                                      <p>Aten&ccedil;&atilde;o, pais e respons&aacute;veis!</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 06/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915139-pavisos-de-licitaccedilatildeo--cacircndido-godoacuteip');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2190012/ngg45r9pdcyiqz2k0v4j_890353679_1744380346658622_8314264104439823063_n.jfif" alt="&lt;p&gt;AVISOS DE LICITA&amp;Ccedil;&amp;Atilde;O | C&amp;Acirc;NDIDO GOD&amp;Oacute;I&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-SteelBlue waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915139-pavisos-de-licitaccedilatildeo--cacircndido-godoacuteip">
+                                                      <p>AVISOS DE LICITA&Ccedil;&Atilde;O | C&Acirc;NDIDO GOD&Oacute;I</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 06/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/cras/915138-pdoaccedilotildees-para-porto-vera-cruzp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2190010/73ca061bmbjqm9xnrvmi_854568054_2271538260086820_3190684106393794275_n.jfif" alt="&lt;p&gt;Doa&amp;ccedil;&amp;otilde;es para Porto Vera Cruz&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-purple waves-effect waves-button" href="/site/noticias/cras">CRAS </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/cras/915138-pdoaccedilotildees-para-porto-vera-cruzp">
+                                                      <p>Doa&ccedil;&otilde;es para Porto Vera Cruz</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 06/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-educacao/915137-pturismo-talks-ndash-noroeste-rsp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2190008/w5hkczeuv0f9vca1jvkd_892998426_2177263346252459_3441968032515966060_n.jfif" alt="&lt;p&gt;Turismo Talks &amp;ndash; Noroeste RS&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-blue3 waves-effect waves-button" href="/site/noticias/secretaria-da-educacao">Secretaria da Educa&#231;&#227;o </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-educacao/915137-pturismo-talks-ndash-noroeste-rsp">
+                                                      <p>Turismo Talks &ndash; Noroeste RS</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 06/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-educacao/915135-psec-da-educaccedilatildeo-promove-confraternizaccedilatildeop');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2190002/iuesxyb6qqabka8rhq82_886578344_4102210080074887_5592181824058916637_n.jfif" alt="&lt;p&gt;Sec da Educa&amp;ccedil;&amp;atilde;o promove confraterniza&amp;ccedil;&amp;atilde;o&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-blue3 waves-effect waves-button" href="/site/noticias/secretaria-da-educacao">Secretaria da Educa&#231;&#227;o </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-educacao/915135-psec-da-educaccedilatildeo-promove-confraternizaccedilatildeop">
+                                                      <p>Sec da Educa&ccedil;&atilde;o promove confraterniza&ccedil;&atilde;o</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 06/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915136-pnota-fiscal-gauacutechap');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2190007/3oymev5r25kkuzyu4qgx_885671070_17997796248064681_8424201960676177760_n.jpg" alt="&lt;p&gt;NOTA FISCAL GA&amp;Uacute;CHA&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-SteelBlue waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915136-pnota-fiscal-gauacutechap">
+                                                      <p>NOTA FISCAL GA&Uacute;CHA</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 05/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915134-pdesligamento-programadop');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2189997/t0u9qido0oyrqp23rae1_888725060_1670767868037260_8997114213584256126_n.jfif" alt="&lt;p&gt;DESLIGAMENTO PROGRAMADO&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-SteelBlue waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915134-pdesligamento-programadop">
+                                                      <p>DESLIGAMENTO PROGRAMADO</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 05/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-saude/915133-pnovembro-azul-secretaria-municipal-de-sauacutede-promove-palestra-sobre-a-sauacutede-do-homemp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/1130/Noticias/2189996/y0o4n4lfzsc4oa1reigt_890197443_1933647971377280_7621297293737931930_n.jfif" alt="&lt;p&gt;Novembro Azul: Secretaria Municipal de Sa&amp;uacute;de promove palestra sobre a sa&amp;uacute;de do homem&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-blue3 waves-effect waves-button" href="/site/noticias/secretaria-da-saude">SECRETARIA DA SA&#218;DE</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-saude/915133-pnovembro-azul-secretaria-municipal-de-sauacutede-promove-palestra-sobre-a-sauacutede-do-homemp">
+                                                      <p>Novembro Azul: Secretaria Municipal de Sa&uacute;de promove palestra sobre a sa&uacute;de do homem</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 04/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+
+            </ul>
+        </div>
+    </div>
+
+
+<div id="acesso-rapido-custom-btn">
+
+    <center>
+            <style>
+            .margin-acesso-rapido {
+                margin-left: 0px !important;
+                margin-right: 0px !important;
+            }
+            </style>
+                <div class="col-sm-12 col-md-4  m30">
+                    <div class="cp-news-grid-style-1">
+                        <div class="col-xs-12 no-padding">
+                                            <div class="abase2 no-padding col-xs-12">
+                                                <div class="abase2 section-title-center blue-border">
+                                                    <h2>Acesso Rápido</h2>
+                                                </div>
+                                            </div>
+                                            <div class="col-xs-12 no-padding AlturaIgual">
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://webapp1-candidogodoi.cidade360.cloud:8443/cidadao/servlet/br.com.cetil.ar.jvlle.hatendimento" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    AR Cidad&#227;o
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://candidogodoi.cidade360.cloud/portal-servicos/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-paper-plane"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Protocolos
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/7383-pqualificaccedilatildeomaacutequinaspesadasp" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-truck"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Qualifica&#231;&#227;o M&#225;quinas Pesadas
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="/site/conteudos/7208-aldirblanc" target="_self">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-scale-balanced"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Aldir Blanc
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=153&amp;busca=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Atendimentos Sec. de Obras
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/concursos" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Concursos e Sele&#231;&#245;es
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/contaspublicas" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-money"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Conta P&#250;blicas
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/contratos" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Contratos
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/convenios" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Conv&#234;nios 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/6115-plegislacc" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Legisla&#231;&#227;o Municipal
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/alvaras" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Alvar&#225;s
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/contaspublicas?pagina=1&amp;tipo=1255&amp;busca=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Relat&#243;rio Patrimonial Executivo 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/contaspublicas?pagina=1&amp;tipo=1256&amp;busca=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Relat&#243;rio Patrimonial Legislativo
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://webapp1-candidogodoi.cidade360.cloud/pronimtb/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-magnifying-glass"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal da Transpar&#234;ncia
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://pronim.govbrsul.com.br:3050/rcl5/indexme.aspx?1420" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-pagelines"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Licenciamento Ambiental 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://webapp1-candidogodoi.cidade360.cloud/PortalServidor#/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal do Servidor
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://leismunicipais.com.br/leis/rs/candidogodoi/?o=tcers" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Legisla&#231;&#227;o Municipal BLM
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/licitacoes" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-legal"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Licita&#231;&#245;es
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://ti.saude.rs.gov.br/covid19/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-globe"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Mapa do RS
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.sefaz.rs.gov.br/Site/MontaMenu.aspx?MenuAlias=m_insc_div" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-money"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    ICMS - Consulta Divida Ativa
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/3255-pnota-fisc" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-money"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    NOTA FISCAL ELETR&#212;NICA
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/Parcerias/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Parcerias
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/3282-plano-estr" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    PLANO ESTRAT&#201;GICO
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/CartasServico" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Carta de Servi&#231;os
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://webapp1-candidogodoi.cidade360.cloud/PortalServidorCamara#/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal Servidor C&#226;mara 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/3705-plano-municipal-de-saneamento-basico" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Saneamento B&#225;sico
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/3762-servico-de" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Servi&#231;o de Inspe&#231;&#227;o Municipal 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/3883-sala-do-empreendedor" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Sala do Empreendedor 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/vacinas-covid" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-ban"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Vacinas Covid
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://candidogodoi.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=47&amp;busca=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-ban"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    DespesasCOVID
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://candidogodoi.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=32&amp;busca=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-ban"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    CoronaVirus
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/4834-estagiarios" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Estagi&#225;rios 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/4835-terceirizados" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Terceirizados 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/4836-tabela-de-diarias" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Tabela de Di&#225;rias
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/5046-reurb" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Reurb
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/5275-pstrongfun" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    RPPS
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://candidogodoi.educarweb.net.br/servicoexterno/matricula-2027" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-user-graduate"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Solicita&#231;&#227;o de Matr&#237;cula Escolar
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/editais" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Editais
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/fundeb" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    FUNDEB
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.candidogodoi.rs.gov.br/site/conteudos/6318-sspmcg" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Sindicato dos Servidores
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                            </div>
+                                            </div>
+                                    </div>
+                                </div>
+
+    </center>
+</div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+        <div style="margin: 10px 0;" class="col-xs-12 inner-title">
+            <div class="col-xs-12 no-padding lnkDesq1">
+            <a href="http://www.famurs.com.br/" target="_blank" class="col-sm-6 col-md-6 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/1130/LinksDestaque/2291/7tj83ow9oetbg7g9b277_Famurs_2515..png" alt="Destaque">         </a>
+            <a href="https://nfg.sefaz.rs.gov.br/site/index.aspx?m=1" target="_blank" class="col-sm-6 col-md-6 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/1130/LinksDestaque/2290/dla4eqhfp57yv6cah4gy_nota-fiscal-gaucha-banner-site_2333_279K..jpg" alt="Destaque">         </a>
+    </div>
+    </div>
+<br />
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Últimas Atualizações</h2>
+                </div>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="no-padding">
+
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146747-edit" style="font-size: 15px">EDITAL DE NOTIFICA&#199;&#195;O DE INSTAURA&#199;&#195;O DE PROCESSO REURB 02/2026 - VILA ESPERAN&#199;A</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 12h16min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/licitacoes/54162-preg" style="font-size: 15px">PREG&#195;O ELETR&#212;NICO N&#186; 31/2026 AQUISI&#199;&#195;O DE EQUIPAMENTOS AGR&#205;COLAS RECURSOS DA EMENDA PARLAMENTAR 202590480003 E EMENDA PARLAMENTAR 202528630002</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 11h54min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/contratos/32225-dispensa-de-licitacao-n-492026---topografia-para-a" style="font-size: 15px">Dispensa de Licita&#231;&#227;o N.&#186; 49/2026 - TOPOGRAFIA PARA A NOVA &#193;REA INDUSTRIAL </a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 02/12/2026 11h19min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146699-port" style="font-size: 15px">PORTARIA N&#186; 580/2026 - FAZ NOMEA&#199;&#195;O.</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 02/12/2026 08h56min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146698-port" style="font-size: 15px">PORTARIA N&#186; 624/2026 - CONCEDE F&#201;RIAS REGULAMENTARES.</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 02/12/2026 08h56min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146697-port" style="font-size: 15px">PORTARIA N&#186; 612/2026 - CONCEDE ADICIONAL DE INSALUBRIDADE.</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 02/12/2026 08h55min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146696-port" style="font-size: 15px">PORTARIA N&#186; 608/2026 - CONCEDE F&#201;RIAS REGULAMENTARES.</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 02/12/2026 08h55min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146695-port" style="font-size: 15px">PORTARIA N&#186; 634/2026 - FAZ CONVOCA&#199;&#195;O.</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 02/12/2026 08h47min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                </ul>
+
+            </div>
+        </div>
+
+        
+    </div>
+
+
+
+    <div id="fb-root"></div>
+    <script>
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = "//connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v23.0";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+        $(window).resize(function () {
+            if (this.resizeTO) clearTimeout(this.resizeTO);
+            this.resizeTO = setTimeout(function () {
+                $(this).trigger('resizeEnd');
+            }, 500);
+        });
+        $(window).bind('resizeEnd', function () {
+            var url = $('#$WrapperID').data('refresh');
+            $('#$WrapperID').fadeOut("slow", function () {
+                $('#$WrapperID').load(url, { width: $('#$HTMLID').width() },
+                    function () {
+                        FB.XFBML.parse(document.getElementById('$WrapperID'),
+                            function () {
+                                $('#$WrapperID').fadeIn("slow");
+                            });
+                    })
+            });
+        });
+    </script>
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="sidebar side-bar right-sidebar">
+            <div class="widget most-commented">
+                <div class="col-xs-12 no-padding">
+                    <div class="section-title-center blue-border">
+                        <h2>Facebook</h2>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="fb-page" data-href="https://www.facebook.com/prefeituracandidogodoi/" data-show-posts="true" data-height="550" data-width="650"
+                         data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+                        <div class="fb-xfbml-parse-ignore">
+                            <blockquote cite="https://www.facebook.com/prefeituracandidogodoi/">
+                                <a href="https://www.facebook.com/prefeituracandidogodoi/"> Munic&#237;pio de C&#226;ndido God&#243;i</a>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+<!-- _Albuns -->
+
+        <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Álbuns</h2>
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Albuns">+ Álbuns </a> </div>
+            </div>
+            <ul class="grid">
+
+                        <li class="col-xs-6 col-sm-6">
+                        <div class="cp-news-post-excerpt" style="cursor: pointer;">
+                            <ul class="cp-gallery-grid gallery">
+
+
+
+                                        <li>
+                                            <div class="cp-thumb">
+
+
+                                                        <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8104/xe4hwqqo2nqup8h2htyg_635138205559567294325830_320U..jpg" alt="&#193;lbum">
+                                                        <div class="gallery-hover">
+                                                            <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8104/xe4hwqqo2nqup8h2htyg_635138205559567294325830_320U..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                <a id="abrirAlbum-708" href="javascript:void();" onclick="carregarImagens('708', 'https://sp1-object.adentro.com.br/sites/1130/Albuns/8104/xe4hwqqo2nqup8h2htyg_635138205559567294325830_320U..jpg635138205559567294325830_320U.jpg')">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </a>
+                                                        </div>
+
+
+                                            </div>
+                                        </li>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8104/xe4hwqqo2nqup8h2htyg_635138205559567294325830_320U..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8104/xe4hwqqo2nqup8h2htyg_635138205559567294325830_320U..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8105/6gx8gbeq1j2bz5ysvkqv_635138205676723294538386_2757..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8105/6gx8gbeq1j2bz5ysvkqv_635138205676723294538386_2757..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8106/mt8lx6gt198v6nxt1rvu_63513820568655129482470_281M..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8106/mt8lx6gt198v6nxt1rvu_63513820568655129482470_281M..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8107/hkp80feta75yzxg6gc86_635138205725551294541195_293I..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8107/hkp80feta75yzxg6gc86_635138205725551294541195_293I..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8108/ts3cnkcmxhdjpr1rou1k_635138205742243294469044_273P..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8108/ts3cnkcmxhdjpr1rou1k_635138205742243294469044_273P..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8109/y9kdn77f5x5186789leq_635138205878431294379398_301D..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8109/y9kdn77f5x5186789leq_635138205878431294379398_301D..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8110/bemnubaqkragco9opuyb_635138206148311294593778_232K..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8110/bemnubaqkragco9opuyb_635138206148311294593778_232K..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8111/f0v1wxu9augj0rxp090f_635138206156891294834697_2821..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8111/f0v1wxu9augj0rxp090f_635138206156891294834697_2821..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8112/zsyb9gr1wpc9in1qyff8_635138206174675294229331_289G..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8112/zsyb9gr1wpc9in1qyff8_635138206174675294229331_289G..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8113/a95zl1kyl54pp2wjz3zv_635138206203847294143973_307V..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8113/a95zl1kyl54pp2wjz3zv_635138206203847294143973_307V..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8114/kkpb1r2enwd7sr6pcndv_635138209406059294745358_273J..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8114/kkpb1r2enwd7sr6pcndv_635138209406059294745358_273J..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8115/noje8biz6i9iru1kztio_635138209421503294892468_2670..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8115/noje8biz6i9iru1kztio_635138209421503294892468_2670..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8116/2867090kv2ownzcgkvvv_635138209436791294158349_262M..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8116/2867090kv2ownzcgkvvv_635138209436791294158349_262M..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-708">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8117/igbn7zfgugkyb7209e4l_635138209445683294116879_2483..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8117/igbn7zfgugkyb7209e4l_635138209445683294116879_2483..jpg" data-rel="prettyPhoto" title="" rel="album[708]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+
+                            </ul>
+                            <div class="cp-post-content">
+                                <div class="catname"></div>
+                                <div style="overflow: hidden;height:50px;">
+                                    <h3>
+                                        <a href="javascript:void(0);" onclick="$('#abrirAlbum-708').click()">
+                                                    &#193;lbum
+                                        </a>
+                                    </h3>
+                                </div>
+                                    <ul class="cp-post-tools">
+                                        <li><i class="icon-1"></i> 20/05/2019</li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </li>
+                        <li class="col-xs-6 col-sm-6">
+                        <div class="cp-news-post-excerpt" style="cursor: pointer;">
+                            <ul class="cp-gallery-grid gallery">
+
+
+
+                                        <li>
+                                            <div class="cp-thumb">
+
+
+                                                        <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8123/0mwl3lafjytzsvqjswli_635138212721059294781862_242U..jpg" alt="&#193;lbum">
+                                                        <div class="gallery-hover">
+                                                            <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8123/0mwl3lafjytzsvqjswli_635138212721059294781862_242U..jpg" data-rel="prettyPhoto" title="" rel="album[709]">
+                                                                <a id="abrirAlbum-709" href="javascript:void();" onclick="carregarImagens('709', 'https://sp1-object.adentro.com.br/sites/1130/Albuns/8123/0mwl3lafjytzsvqjswli_635138212721059294781862_242U..jpg635138212721059294781862_242U.jpg')">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </a>
+                                                        </div>
+
+
+                                            </div>
+                                        </li>
+                                        <noscript class="alb-709">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8118/x0e5jzxz7gxw70ms422r_635138209436791294158349_275S..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8118/x0e5jzxz7gxw70ms422r_635138209436791294158349_275S..jpg" data-rel="prettyPhoto" title="" rel="album[709]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-709">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8119/deip9618lakd4r99a6x8_635138209445683294116879_298O..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8119/deip9618lakd4r99a6x8_635138209445683294116879_298O..jpg" data-rel="prettyPhoto" title="" rel="album[709]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-709">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8120/rdpmbff8zw4300qp9ur6_635138209481875294774090_259C..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8120/rdpmbff8zw4300qp9ur6_635138209481875294774090_259C..jpg" data-rel="prettyPhoto" title="" rel="album[709]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-709">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8121/vm3c6d03ahaekuj2nnso_635138212464283294467070_2490..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8121/vm3c6d03ahaekuj2nnso_635138212464283294467070_2490..jpg" data-rel="prettyPhoto" title="" rel="album[709]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-709">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8122/r4a3vzmc5nxcuvh2x0oi_635138212526995294596215_282F..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8122/r4a3vzmc5nxcuvh2x0oi_635138212526995294596215_282F..jpg" data-rel="prettyPhoto" title="" rel="album[709]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-709">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8123/0mwl3lafjytzsvqjswli_635138212721059294781862_242U..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8123/0mwl3lafjytzsvqjswli_635138212721059294781862_242U..jpg" data-rel="prettyPhoto" title="" rel="album[709]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-709">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8124/nak8569aldgr1slts4rl_635138217720391294526162_295Q..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8124/nak8569aldgr1slts4rl_635138217720391294526162_295Q..jpg" data-rel="prettyPhoto" title="" rel="album[709]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-709">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/1130/Albuns/8125/wzsorg2aohkjwhhtuugt_635138218192447294135544_298L..jpg" alt="&#193;lbum">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/1130/Albuns/8125/wzsorg2aohkjwhhtuugt_635138218192447294135544_298L..jpg" data-rel="prettyPhoto" title="" rel="album[709]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+
+                            </ul>
+                            <div class="cp-post-content">
+                                <div class="catname"></div>
+                                <div style="overflow: hidden;height:50px;">
+                                    <h3>
+                                        <a href="javascript:void(0);" onclick="$('#abrirAlbum-709').click()">
+                                                    &#193;lbum
+                                        </a>
+                                    </h3>
+                                </div>
+                                    <ul class="cp-post-tools">
+                                        <li><i class="icon-1"></i> 20/05/2019</li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </li>
+            </ul>
+        </div>
+    </div>
+
+<script>
+    function carregarImagens(codigo, arquivo) {
+        $('.alb-' + codigo).each(function (index) {
+            $(this).replaceWith(function () {
+                return this.textContent || this.innerText;
+            });
+        });
+        $("a[rel^='album[" + codigo + "']").prettyPhoto({
+            inline_markup: '<div class="pp_inline">{content}</div></br><a href="../../' + arquivo + '">Download</a>',
+        });
+        $("a[rel^='album[" + codigo + "']")[0].click();
+    }
+</script><div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3 ; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+
+                  html += "<div class=\"col-md-4 col-sm-12 AlturaIgual\">" +
+                    "<div class=\"social-box PrevColor\">" +
+                    "<h5 class=\"heading\">" + diaDaSemana + " - " + dia + "</h5>" +
+                    "<div style=\"font-size: 70px;\">" +
+                    "<div class=\"clearfix bshadow0 pbs\">" +
+                    "<span class=\"icon-ch\">" +
+                  ""+ imagem + "" +
+                    "</span>" +
+                    "</div>" +
+                    "</div>" +
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h5 class=\"heading\">" + tempo + "</h5>" +
+                    "</div>" +
+                    "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-27.95120','-54.75205'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+    </section>
+
+</div>
+<!-- Main Content End -->
+	<div class="container">
+		<div class="col-xs-12 cp-topsocial no-padding">
+			<ul class="margin-off" style="text-align:center;">
+					<li class="" style="height:fit-content">
+						<a href="http://www.educacaofiscal.rs.gov.br/media/yfvjptly/informativo-35.pdf" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/InformativoPitSA.png" style="height:89px; width:250px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/imgReceitaFed.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://www.devolveicms.rs.gov.br/inicial" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/DEVOVEICMS.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://radardatransparencia.atricon.org.br/index.html" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/TP.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://receita.fazenda.rs.gov.br/conteudo/16753/informativo-pit-n%C2%BA-9---fevereiro-2022" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/receita-estadual.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+									<li class="" style="height:fit-content">
+						<a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa" style="height:fit-content" target="_blank"><img id="salvaContraste" src="/site/Layout/images/DividaIcone.png" style="height:89px !important; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+																							</ul>
+		</div>
+	</div>
+<!-- Footer Start -->
+<footer id="footer" class="footer">
+        <div class="footer-three">
+            <div class="container">
+                <div class="row">
+                    <form>
+                        <button formaction="../site/mapasite" allign="left">Mapa Do Site</button>
+                    </form>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Conselhos Municipais</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="" target="_blank">
+                                                COMDICA e Conselho Tutelar
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Conselho da Assistência Social
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href=" " target="_blank">
+                                                Conselho Municipal da Educação
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/5840-conselho-saude" target="_blank">
+                                                Conselho Municipal da Saúde
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/6344-processo-de-escolha-dos-suplentes-do-conselho-tutelar---2025nbsp">
+                                                Processo de Escolha dos Suplentes do Conselho Tutelar - 2025.&nbsp;
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Servidores</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="/site/conteudos/2967-comodato-vivo">
+                                                Comodato Vivo
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2978-estagio-probatorio">
+                                                Estágio Probatório
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2970-ferias">
+                                                Férias
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                FUNDO FAPBSM
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2974-pmodelos-de-requerimentosp" target="_blank">
+                                                Modelos de Requerimentos
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2966-nova-lei-do-fundo---rpps">
+                                                Nova Lei do Fundo - RPPS
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2963-plano-de-carreira-do-magisterio">
+                                                Plano de Carreira do Magistério
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2969-salario-familia">
+                                                Salário Família
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Secretarias </span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2956-psecretari" target="_blank">
+                                                Secretaria da Agricultura, Meio Ambiente e Expansão Econômica
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2953-psecretari" target="_blank">
+                                                Secretaria da Educação e Cultura
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2954-psecretari" target="_blank">
+                                                Secretaria da Saúde
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2950-psecretari" target="_blank">
+                                                Secretaria de Administração
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2951-psecretari" target="_blank">
+                                                Secretaria de Finanças
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2955-psecretari" target="_blank">
+                                                Secretaria de Obras, Viação, Serviços Urbanos e Trânsito
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2952-psecretari" target="_blank">
+                                                Secretaria de Planejamento, Desenvolvimento Econômico e Habitação
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.candidogodoi.rs.gov.br/site/conteudos/2957-psecretari" target="_blank">
+                                                Secretaria do Desenvolvimento Social e da Pessoa Idosa
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+
+                    <div class="col-xs-12 col-sm-6 col-md-2">
+                        <div class="col-xs-12 no-padding">
+                            <div class="titulo-rodape">
+                                <span>Link Úteis</span>
+                            </div>
+                        </div>
+                        <ul class="cp-post-content">
+
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+<div class="footer-one footer-widgets">
+    <div class="box-cookies hide">
+        <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.</p>
+        <button class="btn-cookies">Aceitar!</button>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-2">
+                <a href="javascript:void(0);" onclick="rolar('topo');">
+                    <img src="/site/Brasoes/1130/rodape.png" class="brasao-rp" alt="LOGO PREFEITURA">
+                </a>
+            </div>
+            <div class="col-md-8 marTB-Rodape texto-info-rodape">
+                <span>
+                     Munic&#237;pio de C&#226;ndido God&#243;i
+                    <br />
+Rua Liberato Salzano, 387                    <br />
+(55) 3548-1200 e (55) 99609-2082                                             / adm@candidogodoi.rs.gov.br
+                    <br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>				
+                    <div id="modal-feed" class="modal fade" role="dialog">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <form action="/site/Home/Feed" method="post">
+                                    <div class="modal-header">
+                                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                        <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                    </div>
+                                    <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                        <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                        <button type="submit" class="btn btn-primary">Confirmar</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+                                                                                    </div>
+    </div>
+</div>
+    <div class="footer-four">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2">
+                    <a href="http://www.abase.com.br" target="_blank">
+						<img src="/site/Layout/images/logo-abase512.png" alt="Abase Sistemas" style="height: 80px;">
+                    </a>
+                </div>
+                <div class="col-md-8">
+                    <p>
+                        Todos direitos reservados 2026 © Abase Sistemas e Soluções LTDA
+                        <br />
+                        Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Soluções Ltda</a>                        
+						<br />
+                        Nossa <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Política de Privacidade</a>
+                    </p>
+                </div>
+                <div class="col-md-2">
+                        <a href="/painel" style="float:right;">
+                            <img src="/site/Layout/images/cadeado.png" style="height: 32px; " alt="Acesso Administrativo" />
+                        </a>
+                                                        </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer End -->
+
+</div>
+<!-- Main Wrapper End -->
+<!-- Js Files-->
+<script src="/site/Layout/js/jquery-migrate-1.2.1.min.js"></script>
+<script src="/site/Layout/js/bootstrap.min.js"></script>
+<script src="/site/Layout/js/materialize.min.js"></script>
+<script src="/site/Layout/js/owl.carousel.min.js"></script>
+<script src="/site/Layout/js/custom.js"></script>
+<script src="/site/Layout/js/acessibilidade.js"></script>
+<script src="/site/Scripts/jquery.jqprint-0.3.js"></script>
+
+
+<script>
+    (() => {
+        if (!localStorage.pureJavaScriptCookies) {
+            document.querySelector(".box-cookies").classList.remove('hide');
+        }
+
+        const acceptCookies = () => {
+            document.querySelector(".box-cookies").classList.add('hide');
+            localStorage.setItem("pureJavaScriptCookies", "accept");
+        };
+
+        const btnCookies = document.querySelector(".btn-cookies");
+
+        btnCookies.addEventListener('click', acceptCookies);
+    })();
+
+    /* AJUSTE DE IMAGENS */
+    resize();
+    window.onresize = resize;
+    window.setTimeout('resize()', 2000);
+    function resize() {
+
+        $('.cp-thumb img').replaceWith(function (i, v) {
+            if (this.src.indexOf('plus.png') == -1) {
+                return $('<div />', {
+                    style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                })
+            }
+        })
+    }
+</script>
+
+
+<script>
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+        function imprimir(idElemento) {
+            $("#" + idElemento).jqprint();
+            return (false);
+        }
+
+            
+        if ($(".full-news-slider").length) {
+            $(".full-news-slider").owlCarousel({
+                autoPlay: 10000,
+                autoplayHoverPause: true,
+                navigation: true,
+                slideSpeed: 2000,
+                paginationSpeed: 2000,
+                pagination: false,
+                singleItem: true
+            });
+        }
+        
+</script>
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+	  $('.search-bar > i').on('click', function (e) {
+		e.stopPropagation();
+	
+		let menu = $(this).siblings('ul');
+	
+		$('.search-bar ul').not(menu).hide();
+	
+		menu.stop(true, true).slideToggle(150);
+	});
+	
+	$(document).on('click', function () {
+		$('.search-bar ul').hide();
+	});
+	
+	$('.search-bar ul').on('click', function (e) {
+		e.stopPropagation();
+	});
+  </script>
+  
+</body>
+
+</html>

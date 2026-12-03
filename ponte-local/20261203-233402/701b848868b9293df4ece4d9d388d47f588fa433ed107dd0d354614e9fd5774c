@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Lindoeste</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de LINDOESTE, LINDOESTE" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pmlindoeste.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.lindoeste.pr.gov.br//assets/images/brasao-ico.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <!-- <link rel="stylesheet" href="https://www.lindoeste.pr.gov.br//assets/css/animate.min.css"> -->
+  <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/css/lightbox.css">
+  <!-- <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/css/animate.min.css"> -->
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/css/uikit.min.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/css/inga_css.css">
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" /> -->
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?%20family=%20Open+Sans:wght@300%20&%20family=%20Poppins%20&%20family=%20Quicksand:wght@300%20&%20display=swap" rel="stylesheet">
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/css/conteudo-interno.css" />
+
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.lindoeste.pr.gov.br//cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.lindoeste.pr.gov.br//assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.lindoeste.pr.gov.br//assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-60XWR6KVDF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-60XWR6KVDF');
+  </script>
+
+</head>
+
+<body onscroll="btnlateral()">
+  <header>
+    <div class="fundo_topo">
+    <div class="container containerTopo">
+        <div class="topo_informacao uk-scrollspy-inview" uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+            <div class="info">
+                <div class="informacao">
+                    <img class="img_info" src="https://www.lindoeste.pr.gov.br//assets/images/localizacao.svg" alt="localizacao">
+                    <a target="_blank" href="https://www.google.com/maps/place/25%C2%B016'07.2%22S+53%C2%B034'20.1%22W/@-25.2701508,-53.5705342,226a,35y,310.77h,45t/data=!3m1!1e3!4m12!1m7!3m6!1s0x94f16fdfd3f166eb:0xf48e95e9875a6af1!2sConselho+Tutelar+de+Lindoeste!8m2!3d-25.2690232!4d-53.5720646!16s%2Fg%2F11qj754gyv!3m3!8m2!3d-25.268667!4d-53.572258?entry=ttu">
+                        <p class="titulo_info acessibilidade">Avenida Marechal Rondon,500,  Centro</p>
+                    </a>
+
+                </div>
+                <span class="espaco_div hidden-xs">|</span>
+                <div class="informacao">
+                    <img class="img_info" src="https://www.lindoeste.pr.gov.br//assets/images/telefone.svg" alt="localizacao">
+                    <a href="tel:(45) 3122-3131">
+                        <p class="titulo_info acessibilidade"><strong>(45) 3122-3131</strong></p>
+                    </a>
+
+                </div>
+
+            </div>
+            <div class="info_acessibilidade">
+                <a href="https://transparencia.e-publica.net/epublica-portal/#/lindoeste/portal/accessibility?entidade=2008" target="_blank" ><img src="https://www.lindoeste.pr.gov.br//assets/images/cadeira.svg" alt="cadeira" class="img_cadeira"></a>
+                <span class="espaco_div">|</span>
+                <div class="font-topo location-AB" style="cursor: pointer;">
+                    <a class="acessibilidade-font acessibilidade" onClick="fonte('a');">A+</a>
+                    <a class="acessibilidade-font acessibilidade" onClick="fonte('d');">A-</a>
+                </div>
+                <span class="espaco_div">|</span>
+                <div class="contraste-topo">
+                    <a id="contrast"><img src="https://www.lindoeste.pr.gov.br//assets/images/contraste.svg" alt="Contraste"></a>
+                </div>
+                <span class="espaco_div">|</span>
+                <a href="https://www.facebook.com/prefeituralindoeste" target="_blank" class="link_infos">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/facebook.svg" alt="facebook" class="img_facebook">
+                </a>
+
+                <span class="espaco_div">|</span>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=324e43dfbc0232" target="_blank" class="link_infos">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/acesso.svg" alt="" class="acesso_info">
+                </a>
+
+            </div>
+        </div>
+    </div>
+</div><div class="fundoLogo">
+    <div class="container containerLogo">
+        <div class="brasao_menu">
+            <a href="https://www.lindoeste.pr.gov.br/" class="linkLogo" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/brasao2.png" alt="" class="img_logo">
+            </a>
+            <nav class="navbar navbar-default controle_menu" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <a href="" class="img_home hidden-xs"><img src="https://www.lindoeste.pr.gov.br//assets/images/home2.svg" alt=""></a>
+                <div class="container-fluid">
+                    <!-- Brand and toggle get grouped for better mobile display -->
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        <a class="img_home hidden-lg hidden-sm hidden-md" data-toggle="modal" data-target="#Noticias"><img src="https://www.lindoeste.pr.gov.br//assets/images/lupa.svg" alt=""></a>
+                    </div>
+                    <!-- Brand and toggle get grouped for better mobile display -->
+
+                    <!-- Collect the nav links, forms, and other content for toggling -->
+                    <div class="collapse navbar-collapse nav_controle" id="bs-example-navbar-collapse-1">
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle tituloMenu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Munic&iacute;pio</a>
+                                <ul class="dropdown-menu acessibilidade">
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=2024">Sobre o Munic&iacute;pio</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                    </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle tituloMenu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Gest&atilde;o Atual</a>
+                                <ul class="dropdown-menu acessibilidade">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle tituloMenu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Secretarias</a>
+                                <ul class="dropdown-menu acessibilidade">
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4157">Administra&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4042">Agricultura</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4041">Assist&ecirc;ncia Social</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4043">Educa&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4040">Esportes</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4039">Finan&ccedil;as</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4158">Gabinete e Governo</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4038">Ind&uacute;stria e Com&eacute;rcio</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4037">Planejamento e Urbanismo</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4036">Sa&uacute;de</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4035">Via&ccedil;&atilde;o e Obras</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                    </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle tituloMenu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Servi&ccedil;os</a>
+                                <ul class="dropdown-menu acessibilidade">
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368sib0" target="_blank"> Carta de Servi&ccedil;os</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.lindoeste.pr.gov.br//index.php?sessao=b054603368xab0">Telefones Úteis</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.lindoeste.pr.gov.br//index.php?sessao=b054603368#b0">Serviços</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                    
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav ">
+                            <li class="dropdown">
+                                <!-- <a href="https://transparencia.e-publica.net/epublica-portal/#/lindoeste/portal?entidade=2008" target="_blank" class="dropdown-toggle tituloMenu acessibilidade">Transpar&ecirc;ncia</a> -->
+                                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12278" target="_blank" class="dropdown-toggle tituloMenu acessibilidade">Transpar&ecirc;ncia</a>
+                            </li>
+                        </ul>
+
+                        <ul class="nav navbar-nav navbar-right">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle tituloMenu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Contato</a>
+                                <ul class="dropdown-menu acessibilidade">
+                                    <li><a href="http://ingainformatica.com.br/lindoeste/www/index.php?sessao=b054603368ctb0">Fale Conosco</a></li>
+                                    <li role="separator" class="divider"></li>
+                                    <li><a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=9c2c53f993uv9c">Ouvidoria</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div><!-- /.navbar-collapse -->
+                </div><!-- /.container-fluid -->
+                <a href="#" class="img_home hidden-xs" data-toggle="modal" data-target="#Noticias">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/lupa.svg" alt="">
+                </a>
+            </nav>
+        </div>
+    </div>
+</div>
+
+
+<!-- Modal Noticias -->
+<div class="container">
+    <div class="modal fade" id="Noticias" role="dialog">
+        <div class="modal-dialog corpoModal">
+            <div class="modal-content fundo_modal">
+                <div class="modal-header">
+                    <button type="button" class="close fechar" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title tituloModal">Busca Not&iacute;cias</h4>
+                </div>
+                <div class="modal-body">
+                    <div id="conteudo-pesquisa">
+                        <form class="form-pesquisa" name="buscanews" action="https://www.lindoeste.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                            <div class="input-group">
+                                <input type="text" class="acessibilidade form-control placeholder1" id="ipt-pesquisa" placeholder="Busca Not&iacute;cias" name="busca" value="" title="Campo pesquisar">
+                                <span class="input-group-addon">
+                                    <button class="btn-lupa">
+                                        <i class="fa fa-search" aria-hidden="true"></i>
+                                    </button>
+                                </span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .fundo_modal {
+        background: #005E83;
+    }
+
+    .tituloModal {
+        color: #fff;
+        font-size: 30px;
+        font-weight: 600;
+        font-family: 'Roboto';
+    }
+
+    .corpoModal {
+        width: 25%;
+    }
+
+    .fechar {
+        background: #ff0000b8 !important;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        font-size: 20px;
+        color: #fff;
+        opacity: 1;
+    }
+
+    .btn-lupa {
+        background: transparent;
+        border: none;
+    }
+
+    .input-group-addon {
+        padding: 0 12px;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 1;
+        color: #000;
+        text-align: center;
+        background-color: #fff;
+        border: none;
+        border-radius: 4px;
+    }
+</style>  </header>
+  <div class="conteudo-interno">
+    <!-- Popup -->
+	<div id="popup-modal_1" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="#" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12278/251126104734_whatsapp_image_20261125_at_10_36_45_jpeg.jpeg" alt=" Audi&ecirc;ncia P&uacute;blica de apresenta&ccedil;&atilde;o e discuss&atilde;o da Lei Or&ccedil;ament&aacute;ria Anual (LOA) 2026." class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<div class="fundo_acessoRapido">
+    <div class="container containerAcesso">
+        <div class="tituloAcesso">
+            <p class="titulo1">Acesso</p>
+            <p class="titulo2">R&aacute;pido</p>
+        </div>
+        <div class="btn_responsivo">
+            <a class="btn btn-primary  btn_acesso" role="button" data-toggle="collapse" href="#menuResponsivo" aria-expanded="false" aria-controls="collapseExample">
+                <p class="titulo_respo1">Acesso</p>
+                <p class="titulo_respo2">R&aacute;pido</p>
+            </a>
+        </div>
+
+        <div class="iconesAcesso">
+            <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12278" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/transparencia.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">PORTAL DA TRANSPAR&Ecirc;NCIA</span>
+            </a>
+            <a href="https://radardatransparencia.atricon.org.br/radar-da-transparencia-publica.html" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/radar_lindoeste.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">RADAR DA TRANSPAR&Ecirc;NCIA</span>
+            </a>
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=324e43dfbc0232" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/acesso_informacao.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">ACESSO A INFORMA&Ccedil;&Atilde;O</span>
+            </a>
+            <a href="https://publicacoesmunicipais.com.br/eatos/lindoeste" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/diario_oficial.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">DI&Aacute;RIO OFICIAL ELETR&Ocirc;NICO</span>
+            </a>
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=8711471040sf87" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/siafic.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">SIAFIC</span>
+            </a>
+            <a href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368a1b0" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/sala_empreendedor.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">SALA DO EMPREENDEDOR</span>
+            </a>
+            <a href="https://transparencia.e-publica.net/epublica-portal/#/lindoeste/portal/compras/licitacaoTable?entidade=2008" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/licitatorio.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">PROCESSOS LICITAT&Oacute;RIOS</span>
+            </a>
+            <a href="https://transparencia.e-publica.net/epublica-portal/#/lindoeste/portal/publicacaoarquivoGroupFile?params=%7B%22parent%22:%22117%22,%22property%22:%22publicacaoArquivo.nivel02Id%22%7D&entidade=2008" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/leis.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">LEIS MUNICIPAIS</span>
+            </a>
+            <a href="https://transparencia.e-publica.net/epublica-portal/#/lindoeste/portal/publicacaoarquivoGroupFile?params=%7B%22parent%22:%22117%22,%22property%22:%22publicacaoArquivo.nivel02Id%22%7D&entidade=2008" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/portarias.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">PORTARIAS, DECRETOS E OUTROS</span>
+            </a>
+            <a href="http://177.153.8.211:8080/CadastroRural/" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/cadastro_rural.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">CADASTRO T&Eacute;NICO RURAL<br>MULTIFINALIT&Aacute;RIO</span>
+            </a>
+            <a href="https://cidadao.e-publica.net/cidadao/lindoeste/portal/home" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/cidadao_web.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">IPTU, Lixo, Taxas e Certid&otilde;es</span>
+            </a>
+            <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12278&sessao=b054603368csb0" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/concursos.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">CONCURSOS P&Uacute;BLICOS</span>
+            </a>
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=01c610d140od01" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/parcerias.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">PARCERIAS CELEBRADAS</span>
+            </a>
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=3d50bf8291c13d" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/covid.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">COVID-19</span>
+            </a>
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=c6ac59ffbf3kc6&nc=12278&situacao=F" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/leilao.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">LEIL&Atilde;O P&Uacute;BLICO DA<br>PREFEITURA MUNICIPAL<br>DE LINDOESTE</span>
+            </a>
+            <a href="https://lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4043" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/sec_educacao.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">SECRETARIA DE EDUCA&Ccedil;&Atilde;O</span>
+            </a>
+            <a href="https://lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4037" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/sec_planejamento.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">SECRETARIA DE PLANEJAMENTO<br>E URBANISMO</span>
+            </a>
+            <a href="https://lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4036" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/sec_saude.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">SECRETARIA DA SA&Uacute;DE</span>
+            </a>
+            <a href="https://www.saude.pr.gov.br/Pagina/Fale-com-Ouvidoria#" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/ouvidoria_saude.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">OUVIDORIA SUS LINDOESTE</span>
+            </a>
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=569e8e534f0856" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/organograma.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">ORGANOGRAMA</span>
+            </a>
+            <a href="https://lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4038" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/sec_industria.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">SECRETARIA IND&Uacute;STRIA<br>E COM&Eacute;RCIO</span>
+            </a>
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=529e8e8ac9pd52" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/plano_municipal.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">1&ordf; REVIS&Atilde;O PLANO<br>DIRETOR MUNICIPAL</span>
+            </a>
+            <a href="https://lindoeste.pr.gov.br/index.php?sessao=b054603368ixb0&id=3653" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/portal_servidor.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">PORTAL DO SERVIDOR</span>
+            </a>
+
+            <!-- https://transparencia.e-publica.net/epublica-portal/#/lindoeste/portal/publicacaoarquivoGroupFile?params=%7B%22parent%22:%22161%22,%22property%22:%22publicacaoArquivo.nivel02Id%22%7D&entidade=2008 
+            Link antigo --->
+            <a href="https://nfse1.publica.inf.br/lindoeste_nfse/controlador.jsp" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/nota_fiscal.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">NOTA FISCAL DE<br>SERVI&Ccedil;O ELETR&Ocirc;NICA</span>
+            </a>
+            <!-- https://www.controlemunicipal.com.br/inga/sistema/arquivos/12278/290724140142_texto_para_site_lindoeste_2024_pdf.pdf -->
+            <a href="https://www.lindoeste.pr.gov.br//arquivos/ITR2026-Lindoeste.pdf" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/imposto_rural.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">IMPOSTO TERRITORIAL RURAL</span>
+            </a>
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=9c2c53f993uv9c" target="_blank" class="icon_btn" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/ouvidoria.svg" alt="" class="img_icon">
+                <span class="icon_titulo acessibilidade">OUVIDORIA</span>
+            </a>
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=2dff5e8d8aci2d" class="icon_btn">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/pasta.svg" alt="" class="img_icon" style="width: 15%;">
+                <span class="icon_titulo acessibilidade">COMPLIANCE E CONTROLE INTERNO</span>
+            </a>
+            <a href="https://lindoeste.ctmgeo.com.br/mapa/modulos/cadastro-imobiliario/" class="icon_btn">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/geo-verde.svg" alt="" class="img_icon" style="width: 18%;">
+                <span class="icon_titulo acessibilidade">GEO PORTAL LINDOESTE</span>
+            </a>
+        </div>
+
+        <!-- RESPONSIVO -->
+        <div class="collapse" id="menuResponsivo">
+            <div class="iconesAcesso1">
+                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12278" class="icon_btn" >
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/transparencia.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">PORTAL DA TRANSPAR&Ecirc;NCIA</span>
+                </a>
+                <a href="https://transparencia.e-publica.net/epublica-portal/#/lindoeste/portal/sitemap?entidade=2008" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/acesso_informacao.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">ACESSO A INFORMA&Ccedil;&Atilde;O</span>
+                </a>
+                <a href="https://publicacoesmunicipais.com.br/eatos/lindoeste" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/diario_oficial.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">DI&Aacute;RIO OFICIAL ELETR&Ocirc;NICO</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=8711471040sf87" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/siafic.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">SIAFIC</span>
+                </a>
+                <a href="https://www.lindoeste.pr.gov.br/index.php?sessao=b054603368a1b0" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/sala_empreendedor.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">SALA DO EMPREENDEDOR</span>
+                </a>
+                <a href="https://transparencia.e-publica.net/epublica-portal/#/lindoeste/portal/compras/licitacaoTable?entidade=2008" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/licitatorio.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">PROCESSOS LICITAT&Oacute;RIOS</span>
+                </a>
+                <a href="https://transparencia.betha.cloud/#/F5xKHKB81KGGJjivZ_jFUw==/consulta/24638?esconderCabecalho=N&esconderMenu=N&esconderRodape=N" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/leis.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">LEIS MUNICIPAIS</span>
+                </a>
+                <a href="https://transparencia.betha.cloud/#/F5xKHKB81KGGJjivZ_jFUw==/consulta/24651?esconderCabecalho=N&esconderMenu=N&esconderRodape=N" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/portarias.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">PORTARIAS, DECRETOS E OUTROS</span>
+                </a>
+                <a href="http://177.153.8.211:8080/CadastroRural/" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/cadastro_rural.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">CADASTRO T&Eacute;NICO RURAL<br>MULTIFINALIT&Aacute;RIO</span>
+                </a>
+                <a href="https://tmi-apps.e-publica.net/lindoeste_cidadaoweb/" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/cidadao_web.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">CIDAD&Atilde;O WEB</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12278&sessao=b054603368csb0" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/concursos.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">CONCURSOS P&Uacute;BLICOS</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=01c610d140od01" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/parcerias.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">PARCERIAS CELEBRADAS</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=3d50bf8291c13d" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/covid.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">COVID-19</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=c6ac59ffbf3kc6&nc=12278&situacao=F" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/leilao.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">LEIL&Atilde;O P&Uacute;BLICO DA<br>PREFEITURA MUNICIPAL<br>DE LINDOESTE</span>
+                </a>
+                <a href="https://lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4043" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/sec_educacao.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">SECRETARIA DE EDUCA&Ccedil;&Atilde;O</span>
+                </a>
+                <a href="https://lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4037" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/sec_planejamento.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">SECRETARIA DE PLANEJAMENTO<br>E URBANISMO</span>
+                </a>
+                <a href="https://lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4036" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/sec_saude.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">SECRETARIA DA SA&Uacute;DE</span>
+                </a>
+                <a href="https://www.saude.pr.gov.br/Pagina/Fale-com-Ouvidoria#" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/ouvidoria_saude.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">OUVIDORIA SUS LINDOESTE</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=6c1496f5b8w86c" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/organograma.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">ORGANOGRAMA</span>
+                </a>
+                <a href="https://lindoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4038" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/sec_industria.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">SECRETARIA IND&Uacute;STRIA<br>E COM&Eacute;RCIO</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=529e8e8ac9pd52" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/plano_municipal.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">1&ordf; REVIS&Atilde;O PLANO<br>DIRETOR MUNICIPAL</span>
+                </a>
+                <a href="https://lindoeste.pr.gov.br/index.php?sessao=b054603368ixb0&id=3653" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/portal_servidor.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">PORTAL DO SERVIDOR</span>
+                </a>
+                <a href="https://transparencia.e-publica.net/epublica-portal/#/lindoeste/portal/publicacaoarquivoGroupFile?params=%7B%22parent%22:%22161%22,%22property%22:%22publicacaoArquivo.nivel02Id%22%7D&entidade=2008" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/nota_fiscal.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">NOTA FISCAL DE<br>SERVI&Ccedil;O ELETR&Ocirc;NICA</span>
+                </a>
+
+                <!-- https://lindoeste.pr.gov.br/index.php?sessao=b054603368ixb0&id=3637 -->
+                <a href="https://www.lindoeste.pr.gov.br//arquivos/ITR2026-Lindoeste.pdf" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/imposto_rural.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">IMPOSTO TERRITORIAL RURAL</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=9c2c53f993uv9c" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/ouvidoria.svg" alt="" class="img_icon">
+                    <span class="icon_titulo acessibilidade">OUVIDORIA</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=2dff5e8d8aci2d" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/pasta.svg" alt="" class="img_icon" style="width:20%">
+                    <span class="icon_titulo acessibilidade">CONTROLE INTERNO</span>
+                </a>
+                 <a href="https://lindoeste.ctmgeo.com.br/mapa/modulos/cadastro-imobiliario/" class="icon_btn">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/geo-verde.svg" alt="" class="img_icon" style="width: 20%;">
+                    <span class="icon_titulo acessibilidade">GEO PORTAL LINDOESTE</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div><div class="controleBanner">
+    <div class="fundoBanner">
+        <div class="container containerBanner">
+            <div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
+
+                
+                <!-- Wrapper for slides -->
+                                    <div class="carousel-inner" role="listbox">
+                        
+                    </div>
+                                <!-- Indicators -->
+                <ol class="carousel-indicators" id="incadoresBanner">
+                                    </ol>
+                
+                <!-- Controls -->
+                <a  class="left seta_esquerda carousel-control" href="#carousel-example-generic" role="button" data-slide="next">
+                    <img class="imgSetas" src="https://www.lindoeste.pr.gov.br//assets/images/seta_esquerda.svg" alt="">
+                </a>
+                <a class="right seta_direita carousel-control" href="#carousel-example-generic" role="button" data-slide="prev">
+                    <img  class="imgSetas" src="https://www.lindoeste.pr.gov.br//assets/images/seta_direita.svg" alt="">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<div class="fundo_noticias">
+    <div class="container container_Noticias">
+        <div class="tituloNoticia ">
+            <h3 class="noticias_titulo acessibilidade">Not&iacute;cias</h3>
+            <div class="barra"></div>
+        </div>
+        <div class="ultimas_noticias">
+                            <a class="controle_img" href="https://www.lindoeste.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483948" style="text-decoration: none;">
+                    <img class="img_noticias" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12278/251126105552_whatsapp_image_20261125_at_10_36_45_jpeg.jpeg" alt="" title=" Audi&ecirc;ncia P&uacute;blica de apresenta&ccedil;&atilde;o e discuss&atilde;o da Lei..." >
+                    <div class="fonte">
+                        <p class="acessibilidade titulo_fonte">
+                             ...                         </p>
+                    </div>
+
+                    <div class="titulo_img">
+                        <p class="acessibilidade titulo"> Audi&ecirc;ncia P&uacute;blica de apresenta&ccedil;&atilde;o e discuss&atilde;o da Lei...</p>
+                    </div>
+                </a>
+                            <a class="controle_img" href="https://www.lindoeste.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482624" style="text-decoration: none;">
+                    <img class="img_noticias" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12278/160926162357_whatsapp_image_20260916_at_16_21_11_jpeg.jpeg" alt="" title="Festa da Comunidade S&atilde;o Vicente-Linha Tangar&aacute;" >
+                    <div class="fonte">
+                        <p class="acessibilidade titulo_fonte">
+                             ...                         </p>
+                    </div>
+
+                    <div class="titulo_img">
+                        <p class="acessibilidade titulo">Festa da Comunidade S&atilde;o Vicente-Linha Tangar&aacute;</p>
+                    </div>
+                </a>
+                            <a class="controle_img" href="https://www.lindoeste.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482532" style="text-decoration: none;">
+                    <img class="img_noticias" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12278/110926160105_blank_3_panel_landscape_comic_strip_1_png.png" alt="" title="Apoia a 13&ordf; Expolin" >
+                    <div class="fonte">
+                        <p class="acessibilidade titulo_fonte">
+                             ...                         </p>
+                    </div>
+
+                    <div class="titulo_img">
+                        <p class="acessibilidade titulo">Apoia a 13&ordf; Expolin</p>
+                    </div>
+                </a>
+                            <a class="controle_img" href="https://www.lindoeste.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482121" style="text-decoration: none;">
+                    <img class="img_noticias" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12278/200826154258_whatsapp_image_20260820_at_15_40_51_jpeg.jpeg" alt="" title="OITIVA P&Uacute;BLICA E REUNI&Atilde;O EXTRAORDIN&Aacute;RIA DO CONSELHO MUNICIPAL DE CULTURA PARA..." >
+                    <div class="fonte">
+                        <p class="acessibilidade titulo_fonte">
+                             ...                         </p>
+                    </div>
+
+                    <div class="titulo_img">
+                        <p class="acessibilidade titulo">OITIVA P&Uacute;BLICA E REUNI&Atilde;O EXTRAORDIN&Aacute;RIA DO CONSELHO MUNICIPAL DE CULTURA PARA...</p>
+                    </div>
+                </a>
+                    </div>
+        <div class="div_vertodas" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+            <a id="btnVertodas" href="https://www.lindoeste.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOT&Iacute;CIAS</a>
+        </div>
+    </div>
+</div>
+  </div>
+  <footer>
+    <div class="fundo_rodape">
+    <div class="container container_rodape">
+        <div class="horario">
+            <span class="acessibilidade tituloHorario">HOR&Aacute;RIO DE
+                ATENDIMENTO: das 08h &agrave;s 12h - 13h &agrave;s 17h</span>
+        </div>
+        <div class="collapse div_mapa" id="localizacao">
+        
+            <div class="well mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1516.9877974416256!2d-53.57193525159658!3d-25.269732192690853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f16fd2986d9ea3%3A0x62d49892187cf2f0!2sPREFEITURA%20MUNICIPAL%20DE%20LINDOESTE!5e0!3m2!1spt-BR!2sbr!4v1712577728004!5m2!1spt-BR!2sbr"  width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+        <div class="infoRodape">
+            <div class="logo_rodape">
+                <a href="https://www.lindoeste.pr.gov.br/" class="link_logo">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/logo_rodape.png" alt="Logo" class="imgLogorodape">
+                </a>
+            </div>
+            <div class="faleConosco">
+                <div class="fala_titulo">
+                    <p class="tituloFala1 acessibilidade">Fale</p>
+                    <p class="tituloFala2 acessibilidade">Conosco</p>
+                </div>
+                <div class="barra2"></div>
+                <div class="infosRadape">
+                    <div class="infos_rodape">
+                        <img class="imgRodape_info" src="https://www.lindoeste.pr.gov.br//assets/images/local_rodape.svg" alt="localizacao">
+                        <a style="text-decoration: none;" role="button" data-toggle="collapse" href="#localizacao" aria-expanded="false" aria-controls="collapseExample">
+                            <p class="titulo_info_rodape acessibilidade">Avenida Marechal Rondon,500,  Centro</p>
+                        </a>
+                    </div>
+                    <div class="infos_rodape">
+                        <img class="imgRodape_info" src="https://www.lindoeste.pr.gov.br//assets/images/tele_rodape.svg" alt="localizacao">
+                        <a style="text-decoration: none;" href="tel:(45) 3122-3131">
+                            <p class="titulo_info acessibilidade"><strong>(45) 3122-3131</strong></p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="seloRodape">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/selo_rodape.png" alt="selo" class="selo">
+            </div>
+            <div class="contatos">
+                <a target="_blank" href="http://ingainformatica.com.br/lindoeste/www/index.php?sessao=b054603368ctb0" style="text-decoration: none;" class="linkContatos">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/email_rodape.svg" alt="" class="emailRodape">
+                    <p class="pContato acessibilidade">ENTRE EM CONTATO</p>
+                </a>
+                <a target="_blank" href="http://www.lindoeste.pr.gov.br/index.php?sessao=b054603368xab0" style="text-decoration: none;" class="linkContatos">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/tele2_rodape.svg" alt="" class="TelefoneRodape">
+                    <p class="pContato acessibilidade">TELEFONES &Uacute;TEIS</p>
+                </a>
+                <a target="_blank" href="https://www.facebook.com/prefeituralindoeste" target="_blank" style="text-decoration: none;" class="linkContatos"><img src="https://www.lindoeste.pr.gov.br//assets/images/face_rodape.svg" alt="" class="FacebookRodape">
+                    <p class="pContato acessibilidade">FACEBOOK</p>
+                </a>
+                <a target="_blank" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12278&sessao=324e43dfbc0232" target="_blank" style="text-decoration: none;" class="linkContatos">
+                    <img src="https://www.lindoeste.pr.gov.br//assets/images/informa_rodape.svg" alt="" class="InformacaoRodape">
+                    <p class="pContato acessibilidade">INFORMA&Ccedil;&Otilde;ES</p>
+                </a>
+            </div>
+        </div>
+        <div class="mapa_atualizacao">
+            <a href="https://lindoeste.pr.gov.br/index.php?sessao=115499dbbbma11" style="text-decoration: none;" class="linkMapa">
+                <img src="https://www.lindoeste.pr.gov.br//assets/images/mapa_site.svg" alt="mapa site">
+                <span class="mapaSite acessibilidade">MAPA DO SITE</span>
+            </a>
+            <span class="atualizacao acessibilidade">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 14:33:04</span>
+            <a href="https://ingadigital.com.br" style="text-decoration: none;" class="linkMapa"><img src="https://www.lindoeste.pr.gov.br//assets/images/logo_inga.png" alt="Inga" style="width: 50px"></a>
+        </div>
+    </div>
+</div>  </footer>
+  <!-- JAVASCRIPT DO SITE -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.lindoeste.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.lindoeste.pr.gov.br//assets/js/main.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://www.lindoeste.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.lindoeste.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.lindoeste.pr.gov.br//assets/flash/js/main.js"></script>
+  <script src="https://www.lindoeste.pr.gov.br//cookie/caixa.js"></script>
+  <!-- <script src="https://www.lindoeste.pr.gov.br//assets/js/animacao.js"></script> -->
+  <script src="https://www.lindoeste.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_1').modal('show');
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_3').modal('show');
+      $('#popup-modal_4').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+
+  <script>
+    $(function() {
+      // This will select everything with the class smoothScroll
+      // This should prevent problems with carousel, scrollspy, etc...
+      $('.smoothScroll').click(function() {
+        if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+          var target = $(this.hash);
+          target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+          if (target.length) {
+            $('html,body').animate({
+              scrollTop: target.offset().top
+            }, 1000); // The number here represents the speed of the scroll in milliseconds
+            return false;
+          }
+        }
+      });
+    });
+
+    // Change the speed to whatever you want
+    // Personally i think 1000 is too much
+    // Try 800 or below, it seems not too much but it will make a difference
+  </script>
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.lindoeste.pr.gov.br//assets/js/alterar-contraste.js"></script>
+  <script src="https://www.lindoeste.pr.gov.br//assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+</body>
+
+</html>

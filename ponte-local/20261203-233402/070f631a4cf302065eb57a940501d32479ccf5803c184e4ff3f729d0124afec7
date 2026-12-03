@@ -1,0 +1,2050 @@
+
+
+
+<!DOCTYPE html>
+<html translate="no">
+
+<head>
+
+    <meta charset="ISO-8859-1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+		<title>Prefeitura Municipal de S&#227;o Martinho</title>
+		<meta name="description" content="Prefeitura Municipal de S&#227;o Martinho">
+		<meta name="author" content="Prefeitura Municipal de S&#227;o Martinho">
+		<meta name="keywords" content="Prefeitura Municipal de S&#227;o Martinho, Prefeitura, rs.gov.br, abase">
+	<meta name="robots" content="index, follow">
+	
+	
+	
+	<link rel="canonical" href="https://www.saomartinho.rs.gov.br/site"/>
+	 <!-- <meta name="google-site-verification" content="rYZ_VUKgKg_Na5V3EgGbPh6DxAWL29pgWD-QtzicGmo" /> -->
+
+
+    <!-- Favicon -->
+    <link rel="icon" href="../../../Arquivos/320/brasao.png" type="image/png" />
+
+    <!--Bootstrap Framework Version 3.3.7-->
+    <link href="/site/Layout/2019/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="/site/Layout/2019/css/owl.slider.css" rel="stylesheet">
+
+    <!-- Medical Icons -->
+    <link href="/site/Layout/2019/css/medical-icons.css" type="text/css" rel="stylesheet">
+
+
+    <!-- Stylesheets -->
+    <link href="/site/Layout/2019/css/style.css" type="text/css" rel="stylesheet" id="style">
+    <link href="/site/Layout/2019/css/components.css" type="text/css" rel="stylesheet" id="components">
+
+    <!--- Custom CSS Padrao -->
+    <link href="/site/Layout/2019/css/abase.css" type="text/css" rel="stylesheet" id="components">
+
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/2019/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/2019/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/320/custon.css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <!-- JQuery Version 3.1.0 -->
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+    <!--Google Fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Volkhov:400,400i" rel="stylesheet">
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-98880668-21", "auto");
+  ga("send", "pageview");
+
+</script>
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+	
+    <header class="header-1">
+			<!-- Header Style 1 -->
+			<div class="topbar">
+			<!-- Topbar -->
+			<div class="container">
+				<div class="row">
+				
+						<div class="col-md-9">
+							<ul class="social">
+									<li><a href="https://www.facebook.com/municipiodesaomartinhors"><i class="fa fa-facebook"></i></a></li>
+																	<li><a href=" "><i class="fa fa-twitter"></i></a></li>
+																	<li><a href="https://www.instagram.com/municipiodesaomartinhors/"><i class="fa fa-instagram"></i></a></li>
+																<li onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+								<li onclick="rolar('menu');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+								<li onclick="rolar('footer');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+								<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+								<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>	
+								<li id="aumenta_fonte"><a href="javascript:void(0);"> A+</a></li>
+								<li id="reduz_fonte"><a href="javascript:void(0);"> A-</a></li>
+								<li id="altocontraste"><a href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+									<li><a href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+							</ul>
+						</div>
+				</div>		
+			</div>
+		</div> 
+		<nav class="navbar navbar-default">	
+            <!-- Navigation Bar -->	
+            <div class="container">
+                <div class="navbar-header">	
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+								
+					
+						<a class="navbar-brand" href="http://www.saomartinho.rs.gov.br/site">
+							<img class="brasao" src="/site/Brasoes/320/cabecalho.png" alt="Prefeitura Municipal de S&#227;o Martinho"> <!-- Logo -->
+						</a>
+					
+																		
+                    <div class="titpref">
+					
+                        <span class="left sub-text">Prefeitura Municipal de</span>
+						
+							<h1 class="number left"> S&#227;o Martinho</h1>
+                    </div>
+                </div>			
+                <div class="collapse navbar-collapse" id="main-navigation">
+					
+                    <!-- Main Menu -->
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="mega-sub-menu">
+                            <a href="http://www.saomartinho.rs.gov.br/site"><h2>Início</h2></a>
+                        </li>
+                        
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Munic&#237;pio</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/976-pspan-style&quot;font-size-10pt&quot;prefeito-e-vice-prefeito-municipalspanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Prefeito e Vice-Prefeito Municipal</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/978-pspan-style&quot;font-size-10pt&quot;histoacuteria-do-municiacutepiospanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Hist&oacute;ria do Munic&iacute;pio</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1211-dados-estatisticos">
+												<h3>
+													Dados Estatísticos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/7557-pspan-style&quot;font-size-10pt&quot;feriados-municipaisspanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Feriados Municipais</span></p>
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Estrutura Administrativa</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/7556-pspan-style&quot;font-size-10pt&quot;gabinete-do-prefeito-e-do-vice-prefeitospanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Gabinete do Prefeito e do Vice-Prefeito</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2634-pspan-style&quot;font-size-10pt&quot;procuradoria-geral-do-municiacutepiospanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Procuradoria-Geral do Munic&iacute;pio</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1003-pspan-style&quot;font-size-10pt-font-family-verdana-geneva-sans-serif&quot;secretaria-municipal-de-administraccedilatildeospanp">
+												<h3>
+													<p><span style="font-size: 10pt; font-family: verdana, geneva, sans-serif;">Secretaria Municipal de Administra&ccedil;&atilde;o</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1001-pspan-style&quot;font-size-10pt&quot;secretaria-municipal-de-planejamento-e-gestatildeospanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Secretaria Municipal de Planejamento e Gest&atilde;o</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1054-pspan-style&quot;font-family-verdana-geneva-sans-serif-font-size-10pt&quot;secretaria-municipal-da-fazenda-e-desenvolvimento-econocircmicospanp">
+												<h3>
+													<p><span style="font-family: verdana, geneva, sans-serif; font-size: 10pt;">Secretaria Municipal da Fazenda e Desenvolvimento Econ&ocirc;mico</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1062-pspan-style&quot;font-size-10pt-font-family-verdana-geneva-sans-serif&quot;secretaria-municipal-de-agricultura-pecuaacuteria-e-meio-ambientespanp">
+												<h3>
+													<p><span style="font-size: 10pt; font-family: verdana, geneva, sans-serif;">Secretaria Municipal de Agricultura, Pecu&aacute;ria e Meio Ambiente</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1000-pspan-style&quot;font-family-verdana-geneva-sans-serif-font-size-10pt&quot;secretaria-municipal-de-desenvolvimento-social-e-habitaccedilatildeospanp">
+												<h3>
+													<p><span style="font-family: verdana, geneva, sans-serif; font-size: 10pt;">Secretaria Municipal de Desenvolvimento Social e Habita&ccedil;&atilde;o</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1005-pspan-style&quot;font-size-10pt&quot;secretaria-municipal-de-obras-viaccedilatildeo-e-serviccedilos-urbanosspanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Secretaria Municipal de Obras, Via&ccedil;&atilde;o e Servi&ccedil;os Urbanos</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/6361-pspan-style&quot;font-size-10pt&quot;secretaria-municipal-de-sauacutedespanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Secretaria Municipal de Sa&uacute;de</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1004-pspan-style&quot;font-family-verdana-geneva-sans-serif-font-size-10pt&quot;secretaria-municipal-de-educaccedilatildeo-e-culturaspanp">
+												<h3>
+													<p><span style="font-family: verdana, geneva, sans-serif; font-size: 10pt;">Secretaria Municipal de Educa&ccedil;&atilde;o e Cultura</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/6322-pspan-style&quot;font-size-10pt&quot;secretaria-municipal-de-desporto-e-turismospanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Secretaria Municipal de Desporto e Turismo</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/6325-pspan-style&quot;font-size-10pt-font-family-verdana-geneva-sans-serif&quot;secretaria-municipal-de-induacutestria-e-comeacuterciospanp">
+												<h3>
+													<p><span style="font-size: 10pt; font-family: verdana, geneva, sans-serif;">Secretaria Municipal de Ind&uacute;stria e Com&eacute;rcio</span></p>
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Canais de Atendimento </h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/7554-pspan-style&quot;font-size-10pt&quot;contatosspanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Contatos</span></p>
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/7555-pspan-style&quot;font-size-10pt&quot;horaacuterio-de-atendimentospanp">
+												<h3>
+													<p><span style="font-size: 10pt;">Hor&aacute;rio de atendimento</span></p>
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Fale Conosco</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://saomartinho.rs.gov.br/site/faleconosco" target="_self">
+												<h3>
+													Fale Conosco
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>PERGUNTAS E RESPOSTAS</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://saomartinho.rs.gov.br/site/sic" target="_blank">
+												<h3>
+													ACESSO A INFORMAÇÃO
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3080-perguntas-mais-frequentes">
+												<h3>
+													PERGUNTAS MAIS FREQUENTES
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>D&#237;vida Ativa</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.saomartinho.rs.gov.br/arquivos/divida/" target="_blank">
+												<h3>
+													Consulta Dívida Ativa ICMS/IPVA
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+                                                <li>
+                            <a href="#"><i class="glyphicon glyphicon-search"></i></a>
+                            <ul class="sub-menu sub-menu2">
+                                <!-- Sub Menu -->
+                                <li class="mega-sub-menu">
+                                    <div class="widget">
+                                        <form class="search" method="get" action="/site/Pesquisa/Index">
+                                            <!-- Search Form -->
+                                            <div class="input-group">
+                                                <input type="text" name="q" class="form-control2" placeholder="Pesquisar">
+                                                <span class="input-group-btn">
+                                                    <button class="btnpesquisa" value="Pesquisar" type="submit"><i class="fa fa-paper-plane"></i></button>
+                                                </span>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <!--
+                        <li>
+                            <div class="mt-10">
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-time"></i>&nbsp8h  s 12h e 13:30h  s 16:30h</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-map-marker"></i>&nbspRua Helmuth Smidt,854</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-phone-alt"></i>&nbspFone:55 3535 4900</span>
+                            </div>
+                        </li>
+                        -->
+                    </ul>
+                </div>
+            </div>		
+        </nav>
+	</header>
+	
+    <!-- Banner --->
+	
+			<div class="anything-slider">			
+				<div class="slider-items owl-carousel">					
+						<!-- Slide -->
+						<div class="banner-container">						
+								<a href="" target="_blank">
+									<img src="https://sp1-object.adentro.com.br/sites/320/Concursos/1986821/t8u0s2czrbrc66lv79yi_SM1.png" class="img-responsive banner" alt="Prefeitura Municipal de S&#227;o Martinho">
+								</a>
+							
+						</div>
+						<!-- Slide -->
+						<div class="banner-container">						
+								<a href="" target="_blank">
+									<img src="https://sp1-object.adentro.com.br/sites/320/Concursos/1986821/oi1z2yd2z44giec8ljok_SM2.png" class="img-responsive banner" alt="Prefeitura Municipal de S&#227;o Martinho">
+								</a>
+							
+						</div>
+						<!-- Slide -->
+						<div class="banner-container">						
+								<a href="" target="_blank">
+									<img src="https://sp1-object.adentro.com.br/sites/320/Concursos/1986822/zhhf6czz0uua3mr7abyf_SM3.png" class="img-responsive banner" alt="Prefeitura Municipal de S&#227;o Martinho">
+								</a>
+							
+						</div>
+						<!-- Slide -->
+						<div class="banner-container">						
+								<a href="" target="_blank">
+									<img src="https://sp1-object.adentro.com.br/sites/320/Concursos/1986823/nbolkirh7t3k8kp8o926_SM4.png" class="img-responsive banner" alt="Prefeitura Municipal de S&#227;o Martinho">
+								</a>
+							
+						</div>
+						<!-- Slide -->
+						<div class="banner-container">						
+								<a href="" target="_blank">
+									<img src="https://sp1-object.adentro.com.br/sites/320/Concursos/1986824/1twfcqv07fxpgmpsykf3_SM5.png" class="img-responsive banner" alt="Prefeitura Municipal de S&#227;o Martinho">
+								</a>
+							
+						</div>
+						<!-- Slide -->
+						<div class="banner-container">						
+								<a href="" target="_blank">
+									<img src="https://sp1-object.adentro.com.br/sites/320/Concursos/1986825/8x1jfamlzsnju5iywmda_SM6.png" class="img-responsive banner" alt="Prefeitura Municipal de S&#227;o Martinho">
+								</a>
+							
+						</div>
+				</div>
+			</div>
+	 <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+    <div class="col-md-12 col-sm-12 acesso3 department-single">
+
+        <!-- Variavel 1 te vira magrão -->
+        <aside class="sidebar acesso3">
+            <div class="widget widget-departments">
+                <h4 class="">Acesso Rápido</h4>
+                <ul class="largura col-md-12">
+                            <li class="col-md-12">
+                                <a href="https://www.saomartinho.rs.gov.br/site/CartasServico/Detalhes?codigo=641">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fas fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Carta de Servi&#231;os</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://saomartinho.rs.gov.br/site/concursos">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-pencil-square-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Concursos e Sele&#231;&#245;es</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://saomartinho.rs.gov.br/site/contaspublicas">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-list"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Contas P&#250;blicas</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://transparencia.abase.com.br/contratos/DWtONTq06RA=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Contratos</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://transparencia.abase.com.br/convenios/DWtONTq06RA=?&amp;ano=&amp;tipo=1&amp;numero=&amp;entidade=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Conv&#234;nios </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://transparencia.abase.com.br/diarias/DWtONTq06RA=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-money"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Di&#225;rias</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.saomartinho.rs.gov.br/site/editais">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-archive"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Editais</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://www.saomartinho.cespro.com.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-classic fa-solid fa-scale-balanced"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Leis e Decretos</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.saomartinho.rs.gov.br/site/licitacoes">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-legal"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Licita&#231;&#245;es</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://transparencia.abase.com.br/home/DWtONTq06RA=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-search"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal da Transpar&#234;ncia</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portaldoservidor.gespamweb.com.br/sm">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fas fa-user"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Servidor Municipal</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://fornecedor.gespamweb.com.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Fornecedor </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://iss.abase.com.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-money"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>ISS-e/NFS-e</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://desif.abase.com.br">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-money"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>DESIF</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                </ul>
+            </div>
+        </aside>
+
+    </div>
+
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+<!-- _Noticias2019_1 -->
+
+    <div class="col-sm-12 col-md-12 no-padding pb-10">
+		<div class="col-sm-12 mt-20">
+            <div class="heading-block">
+                <h2 class="heading">NOTÍCIAS </h2>
+            </div>
+        </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/esportes/915545-pfinais-do-campeonato-municipal-de-bocha-2026p');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/320/Noticias/2196212/84ex8gycdc4snw87c05y_WhatsApp_Image_2026-11-23_at_10.00.35_min.jpeg" alt="&lt;p&gt;FINAIS DO CAMPEONATO MUNICIPAL DE BOCHA 2026!&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>FINAIS DO CAMPEONATO MUNICIPAL DE BOCHA 2026!</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 23/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Esportes">
+                                    <span class="btn btn-primary btn-sm">Esportes</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/educacao/913401-projeto-de-prevenccedilatildeo-agraves-violecircncias-nas-escolas-daacute-continuidade-agraves-accedilotildees-em-satildeo-martinho');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/320/Noticias/2168183/kx18jiajxew2w59i15dn_793070565_1773541713890724_7982415775353578883_n_min.jfif" alt="PROJETO DE PREVEN&amp;Ccedil;&amp;Atilde;O &amp;Agrave;S VIOL&amp;Ecirc;NCIAS NAS ESCOLAS D&amp;Aacute; CONTINUIDADE &amp;Agrave;S A&amp;Ccedil;&amp;Otilde;ES EM S&amp;Atilde;O MARTINHO">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">PROJETO DE PREVEN&Ccedil;&Atilde;O &Agrave;S VIOL&Ecirc;NCIAS NAS ESCOLAS D&Aacute; CONTINUIDADE &Agrave;S A&Ccedil;&Otilde;ES EM S&Atilde;O MARTINHO</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 08/09/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Educa&#231;&#227;o">
+                                    <span class="btn btn-primary btn-sm">Educa&#231;&#227;o</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/planejamento/913399-setrem-apresenta-preacutevia-do-plano-municipal-de-desenvolvimento-rural');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/320/Noticias/2168171/y3vq7v5z3nlq81bg6ye1_792148805_1987754288464145_2638692068799090303_n_min.jfif" alt="SETREM APRESENTA PR&amp;Eacute;VIA DO PLANO MUNICIPAL DE DESENVOLVIMENTO RURAL">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">SETREM APRESENTA PR&Eacute;VIA DO PLANO MUNICIPAL DE DESENVOLVIMENTO RURAL</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 08/09/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Planejamento">
+                                    <span class="btn btn-primary btn-sm">Planejamento</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/fazenda/912521-vtn-para-declaraccedilatildeo-do-itr-2026');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/320/Noticias/2157400/76zkyjvd7his0twawx89_ChatGPTImage7deago.de202607_54_05_min.png" alt="VTN PARA DECLARA&amp;Ccedil;&amp;Atilde;O DO ITR 2026">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">VTN PARA DECLARA&Ccedil;&Atilde;O DO ITR 2026</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 07/08/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Fazenda">
+                                    <span class="btn btn-primary btn-sm">Fazenda</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/assistencia-social/912495-encerramento-do-curso-qualifica-rs-marca-a-conclusatildeo-de-mais-uma-capacitaccedilatildeo-em-satildeo-martinho');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/320/Noticias/2157104/yvx0ddw0wgpz5ja4oz30_QUALIFICARS_min.jfif" alt="ENCERRAMENTO DO CURSO QUALIFICA RS MARCA A CONCLUS&amp;Atilde;O DE MAIS UMA CAPACITA&amp;Ccedil;&amp;Atilde;O EM S&amp;Atilde;O MARTINHO">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">ENCERRAMENTO DO CURSO QUALIFICA RS MARCA A CONCLUS&Atilde;O DE MAIS UMA CAPACITA&Ccedil;&Atilde;O EM S&Atilde;O MARTINHO</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 06/08/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Assist&#234;ncia Social">
+                                    <span class="btn btn-primary btn-sm">Assist&#234;ncia Social</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/educacao/912494-educaccedilatildeo-de-satildeo-martinho-investe-em-uniformes-para-estudantes-da-rede-municipal');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/320/Noticias/2157103/369xe854t3vndd6j9hn2_763927518_4649831075240549_7520293132466642764_n_min.jfif" alt="EDUCA&amp;Ccedil;&amp;Atilde;O DE S&amp;Atilde;O MARTINHO INVESTE EM UNIFORMES PARA ESTUDANTES DA REDE MUNICIPAL!">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">EDUCA&Ccedil;&Atilde;O DE S&Atilde;O MARTINHO INVESTE EM UNIFORMES PARA ESTUDANTES DA REDE MUNICIPAL!</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 06/08/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Educa&#231;&#227;o">
+                                    <span class="btn btn-primary btn-sm">Educa&#231;&#227;o</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="widget widget-tags btnNot1Rodape">
+            <ul class="widget-list">
+                <li><a href="/site/noticias">Mais Notícias</a></li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+<div class="col-md-12 col-sm-12 pb-10 mt-30">
+    <!-- Variavel 1 te vira magrão -->
+    <ul class="department-list">
+        <!-- Troca cor do botao e a distancia da altura -->
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://transparencia.abase.com.br/folha-de-pagamento/DWtONTq06RA=?entidade=0" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fas fa-credit-card"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Cargos e Sal&#225;rios</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/Arquivos/320/helpCidadaoMobile/Index.html" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-user"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Cidad&#227;o Mobile</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="http://www.saomartinho.rs.gov.br/site/contribuicoes" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa far fa-money-bill-alt"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Contribui&#231;&#227;o de Melhoria</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=186&amp;busca=" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fas fa-users"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Conselhos Municipais</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.diariomunicipal.com.br/famurs/" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-book"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Di&#225;rio Oficial</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://saomartinho.rs.gov.br/site/conteudos/6374-peducaccedilatildeop" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-graduation-cap"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Educa&#231;&#227;o</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://transparencia.abase.com.br/emendas-por-parlamentar/DWtONTq06RA=" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-classic fa-solid fa-handshake"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Emenda Parlamentar</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/fundoaposentadoria" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fas fa-edit"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Fundo de Aposentadoria - FPSM</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://saomartinho.gespamweb.com.br" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa "></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Gespam Web</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/julgamentos" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-legal"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Julgamento de Contas</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=206&amp;busca=" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-classic fa-solid fa-scale-balanced"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Lei Aldir Blanc</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=267&amp;busca=" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-classic fa-solid fa-scale-balanced"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Lei Paulo Gustavo</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="http://177.190.118.131:2000/" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-brands fa-pagelines"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Licenciamento Ambiental</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://ouvidor.saude.gov.br/public/form-web/registrar" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-classic fa-solid fa-kit-medical"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Ouvidoria Sa&#250;de</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=187&amp;busca=" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fas fa-folder-open"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Planos Municipais</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/parcerias" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-classic fa-solid fa-handshake"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Parcerias</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="http://transparencia.abase.com.br/patrimonio/DWtONTq06RA=" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fas fa-landmark"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Patrim&#244;nio P&#250;blico</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://portalcidadaosaomartinho.gespamweb.com.br" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fas fa-user"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Portal do Cidad&#227;o</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/publicacoesdiversas" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-classic fa-regular fa-newspaper"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Publica&#231;&#245;es Diversas</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/conteudos/6361-psauacutedep" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-ambulance"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Sa&#250;de</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/conteudos/6365-ppoliacute" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-cubes"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Tratamento de Dados</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/conteudos/7639-pplanodecontingecircnciadomunicipiacuteop" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa far fa-file-alt"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Plano de Conting&#234;ncia</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/conteudos/7641-pdefesacivilmunicipalp" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fas fa-shield-alt"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Defesa Civil Municipal</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saomartinho.rs.gov.br/site/conteudos/7642-pnormativanordm012026smecp" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fas fa-book"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Normativa N&#176; 01/2026 - SMEC</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+    </ul>
+</div>
+
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+<div class="pb-20 mt-20 no-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 no-padding">
+                <!-- variavel 1 Naruto -->
+                <ul class="abase-flex-row largura2">
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1">
+                                <img style="height:50px;" src="/site/Layout/2019/images/4.png" class="img-responsive" alt="Licitacon">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://atendimento.receita.rs.gov.br/informativos-pit">
+                                <img style="height:50px;" src="/site/Layout/2019/images/InformativoPitSA.png" class="img-responsive" alt="INFORMATIVO PIT">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="http://www.saomartinho.rs.gov.br/site/sic">
+                                <img style="height:50px;" src="/site/Layout/2019/images/3.png" class="img-responsive" alt="Sic">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://radardatransparencia.atricon.org.br/index.html">
+                                <img style="height:50px;" src="/site/Layout/2019/images/TP.png" class="img-responsive" alt="TP">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://www.devolveicms.rs.gov.br/inicial">
+                                <img style="height:50px;" src="/site/Layout/2019/images/DEVOVEICMS.png" class="img-responsive" alt="DEVOLVE ICMS">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx">
+                                <img style="height:50px;" src="/site/Layout/2019/images/imgReceitaFed.png" class="img-responsive" alt="Receita Certa">
+                            </a>
+                        </div>
+                    </li>
+
+                                            <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://play.google.com/store/apps/details?id=br.com.abase.transparencia">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/APPTransparencia.png" class="img-responsive" alt="Ouvidoria">
+                                </a>
+                            </div>
+                        </li>
+                                        <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="http://www.saomartinho.rs.gov.br/site/faleconosco">
+                                <img style="height:50px;" src="/site/Layout/2019/images/2.png" class="img-responsive" alt="Fale Conosco">
+                            </a>
+                        </div>
+                    </li>
+                        <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa" target="_blank">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/DividaIcone.png" class="img-responsive" alt="News Leader">
+                                </a>
+                            </div>
+                        </li>
+					
+										                        <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="http://www.saomartinho.rs.gov.br/site/ouvidoria" target="_blank">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/1.png" class="img-responsive" alt="Ouvidoria">
+                                </a>
+							</div>
+						</li>	
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+    <div class="col-md-12">
+
+                <div class="col-md-4">
+                    <div class="img-box">
+                        <a href="https://www.saomartinho.rs.gov.br/site/leis?pagina=1&amp;tipo=8&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_blank" style="display:inline-table !important">
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/320/LinksDestaque/0/ywgcvsgcbycz5hu9ujev_9u5jrrsj0z8k1iks68t5_LOA_2344..png" alt="Destaque">                         </a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="img-box">
+                        <a href="https://www.saomartinho.rs.gov.br/site/leis?pagina=1&amp;tipo=16&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_blank" style="display:inline-table !important">
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/320/LinksDestaque/0/1qlyzif6c9c9iaolg0yo_m2r07uvw5ccwhddbl3wi_LDOPX_279U_2213..png" alt="Destaque">                         </a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="img-box">
+                        <a href="https://www.saomartinho.rs.gov.br/site/leis/103205-lei-municipal-n%C2%B032532021-dispoe-sobre-o-plano-plurianual-para-o-quadrienio-2022-2025-e-da-outras-p" target="_blank" style="display:inline-table !important">
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/320/LinksDestaque/1990084/e8ermj9zus0fl1rmkfzf_WhatsAppImage2025-04-29at3.10.54PM.jpeg" alt="Destaque">                         </a>
+                    </div>
+                </div>
+
+
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+    <div class="faq mt-30 pb-10">
+        <div class="col-sm-12">
+                    <a href="../../../../../site/licitacoes/54318-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PREG&#195;O ELETR&#212;NICO N&#186; 040/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 11h45min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54333-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PREG&#195;O ELETR&#212;NICO N&#186; 041/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 09h44min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/editais/18928-edital-n-0172026---homologacao-preliminar-das-insc">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Edital N&#176; 017.2026 - Homologa&#231;&#227;o preliminar das inscri&#231;&#245;es do Processo Seletivo Simplificado para contrata&#231;&#227;o por prazo determinado para o cargo de Oper&#225;rio
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>01/12/2026 11h37min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54301-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PREG&#195;O ELETR&#212;NICO N&#186; 039/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>01/12/2026 10h44min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54175-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PREG&#195;O ELETR&#212;NICO N&#186; 038/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>30/11/2026 11h37min</div>
+                            </div>
+                        </div>
+                    </a>
+        </div>
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+<div class="col-sm-12 col-md-6">
+    <div class="department-box-1">
+        <h4 class="heading"> <span class="color1">Informações</span></h4>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="fa fa-phone"></i>Telefone:<strong> (55) 2211-0070  ou 2211-0071</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="fa fa-clock-o"></i>Horário de Atendimento:<strong>Segunda &#224; quinta: 08h &#224;s 11h45min, 13h30m &#224;s 17h09min. Sexta: 07h00min &#224;s 13h00min</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="glyphicon glyphicon-map-marker"></i>Endereço: <strong>Av. Osvaldo de Souza, n&#186; 124, S&#227;o Martinho/RS</strong>
+            </li>
+        </ul>
+    </div>
+</div>   <div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+        
+            <div class="col-sm-12 mt-30 pb-10 col-md-6 abase-flex-row" id="tempo">
+            </div>
+
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/2019/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+                html += "<div class=\"col-md-4 col-sm-12 AlturaI\">" +
+                    "<div class=\"social-box PrevColor\">" +
+                    "<h5 class=\"heading\">" + diaDaSemana + " - " + dia + "</h5>" +
+                    "<div style=\"font-size: 70px;\">" +
+                    "<div class=\"clearfix bshadow0 pbs\">" +
+                    "<span class=\"icon-ch\">" +
+                  ""+ imagem + "" +
+                    "</span>" +
+                    "</div>" +
+                    "</div>" +
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h5 class=\"heading\">" + tempo + "</h5>" +
+                    "</div>" +
+                    "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+
+    <div class="col-md-12">
+
+            <div class="col-md-6">
+                <div class="img-box">
+                    <a href="https://nfg.sefaz.rs.gov.br/site/index.aspx" target="_blank" style="display:inline-table !important">
+                        
+						<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/320/LinksDestaque/377/vcbbc9vgfzbu81qd65ei_nota_gaucha_289A_277F..png" alt="Destaque"> 
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="img-box">
+                    <a href="http://www.educacaofiscal.rs.gov.br" target="_blank" style="display:inline-table !important">
+                        
+						<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/320/LinksDestaque/484/4s6iblioizo0vdguf4eb_Programa_de_Educacao_Fiscal_251V..png" alt="Destaque"> 
+                    </a>
+                </div>
+            </div>
+
+
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-8">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-27.7063','-53.9603'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+        </section>		
+    </div>
+    <!-- Fim  Layout -->
+	
+	<!-- Primary Footer -->	
+
+	<div class="container">
+        <div class="row">
+			<form>
+				<button formaction="../site/mapasite" allign="center">Mapa Do Site</button>
+			</form>	
+		</div>	
+	</div>	
+		<!--------------------- Rodap  ----------------------->
+		
+    <footer id="footer" class="footer-1">
+        <!-- Footer Style 1 -->
+            <div class="footer-pri pt-20 pb-40">
+                <!-- Primary Footer -->
+                <div class="container">
+                    <div class="row">
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Estrutura Administrativa</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="/site/conteudos/7556-pspan-style&quot;font-size-10pt&quot;gabinete-do-prefeito-e-do-vice-prefeitospanp">
+                                                            <p><span style="font-size: 10pt;">Gabinete do Prefeito e do Vice-Prefeito</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2634-pspan-style&quot;font-size-10pt&quot;procuradoria-geral-do-municiacutepiospanp">
+                                                            <p><span style="font-size: 10pt;">Procuradoria-Geral do Munic&iacute;pio</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1003-pspan-style&quot;font-size-10pt-font-family-verdana-geneva-sans-serif&quot;secretaria-municipal-de-administraccedilatildeospanp">
+                                                            <p><span style="font-size: 10pt; font-family: verdana, geneva, sans-serif;">Secretaria Municipal de Administra&ccedil;&atilde;o</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1001-pspan-style&quot;font-size-10pt&quot;secretaria-municipal-de-planejamento-e-gestatildeospanp">
+                                                            <p><span style="font-size: 10pt;">Secretaria Municipal de Planejamento e Gest&atilde;o</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1054-pspan-style&quot;font-family-verdana-geneva-sans-serif-font-size-10pt&quot;secretaria-municipal-da-fazenda-e-desenvolvimento-econocircmicospanp">
+                                                            <p><span style="font-family: verdana, geneva, sans-serif; font-size: 10pt;">Secretaria Municipal da Fazenda e Desenvolvimento Econ&ocirc;mico</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1062-pspan-style&quot;font-size-10pt-font-family-verdana-geneva-sans-serif&quot;secretaria-municipal-de-agricultura-pecuaacuteria-e-meio-ambientespanp">
+                                                            <p><span style="font-size: 10pt; font-family: verdana, geneva, sans-serif;">Secretaria Municipal de Agricultura, Pecu&aacute;ria e Meio Ambiente</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1000-pspan-style&quot;font-family-verdana-geneva-sans-serif-font-size-10pt&quot;secretaria-municipal-de-desenvolvimento-social-e-habitaccedilatildeospanp">
+                                                            <p><span style="font-family: verdana, geneva, sans-serif; font-size: 10pt;">Secretaria Municipal de Desenvolvimento Social e Habita&ccedil;&atilde;o</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1005-pspan-style&quot;font-size-10pt&quot;secretaria-municipal-de-obras-viaccedilatildeo-e-serviccedilos-urbanosspanp">
+                                                            <p><span style="font-size: 10pt;">Secretaria Municipal de Obras, Via&ccedil;&atilde;o e Servi&ccedil;os Urbanos</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/6361-pspan-style&quot;font-size-10pt&quot;secretaria-municipal-de-sauacutedespanp">
+                                                            <p><span style="font-size: 10pt;">Secretaria Municipal de Sa&uacute;de</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1004-pspan-style&quot;font-family-verdana-geneva-sans-serif-font-size-10pt&quot;secretaria-municipal-de-educaccedilatildeo-e-culturaspanp">
+                                                            <p><span style="font-family: verdana, geneva, sans-serif; font-size: 10pt;">Secretaria Municipal de Educa&ccedil;&atilde;o e Cultura</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/6322-pspan-style&quot;font-size-10pt&quot;secretaria-municipal-de-desporto-e-turismospanp">
+                                                            <p><span style="font-size: 10pt;">Secretaria Municipal de Desporto e Turismo</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/6325-pspan-style&quot;font-size-10pt-font-family-verdana-geneva-sans-serif&quot;secretaria-municipal-de-induacutestria-e-comeacuterciospanp">
+                                                            <p><span style="font-size: 10pt; font-family: verdana, geneva, sans-serif;">Secretaria Municipal de Ind&uacute;stria e Com&eacute;rcio</span></p>
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Munic&#237;pio</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="/site/conteudos/976-pspan-style&quot;font-size-10pt&quot;prefeito-e-vice-prefeito-municipalspanp">
+                                                            <p><span style="font-size: 10pt;">Prefeito e Vice-Prefeito Municipal</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/978-pspan-style&quot;font-size-10pt&quot;histoacuteria-do-municiacutepiospanp">
+                                                            <p><span style="font-size: 10pt;">Hist&oacute;ria do Munic&iacute;pio</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/1211-dados-estatisticos">
+                                                            Dados Estatísticos
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/7557-pspan-style&quot;font-size-10pt&quot;feriados-municipaisspanp">
+                                                            <p><span style="font-size: 10pt;">Feriados Municipais</span></p>
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Canais de Atendimento </h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="/site/conteudos/7554-pspan-style&quot;font-size-10pt&quot;contatosspanp">
+                                                            <p><span style="font-size: 10pt;">Contatos</span></p>
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/7555-pspan-style&quot;font-size-10pt&quot;horaacuterio-de-atendimentospanp">
+                                                            <p><span style="font-size: 10pt;">Hor&aacute;rio de atendimento</span></p>
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+
+                        <div class="col-sm-3">
+                            <div class="widget widget-flickr">
+                                <h4 class="heading">Links &Uacute;teis</h4>
+                                <ul>
+                                        <li>
+                                            <a href="http://www.cnm.org.br/" target="_blank">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/320/LinksDestaque/815/08gz21f03z1v1reg0r7b_cnm_295U_258L_2638..pngcnm_295U_258L_2638.png" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="http://www.tce.rs.gov.br" target="_blank">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/320/LinksDestaque/485/29p4rwgraeolhor4u9h4_tce_256B_250P_254I..pngtce_256B_250P_254I.png" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="http://www.famurs.com.br" target="_blank">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/320/LinksDestaque/816/soi0ttwmbi9sjkl1ja4e_famurs_2855_265Q_278Z..pngfamurs_2855_265Q_278Z.png" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/320/LinksDestaque/3341/hkwegrfc203jncgnnpdz_ICMSSS.pngICMSSS" alt="">
+                                            </a>
+                                        </li>
+                                </ul>
+                            </div>
+                            <div class="widget widget-about">
+                                <ul class="social social-2x">
+                                        <li><a href="https://www.facebook.com/municipiodesaomartinhors"><i class="fa fa-facebook"></i></a></li>
+                                                                            <li><a href=" "><i class="fa fa-twitter"></i></a></li>
+                                                                            <li><a href="https://www.instagram.com/municipiodesaomartinhors/"><i class="fa fa-instagram"></i></a></li>
+                                                                                                            <li><a href=" "><i class="fa fa-envelope"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+		
+		        <div class="footer-sec">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+				
+                    <div class="col-sm-12">
+
+                            <a style="float: left;" class="left" href="http://www.saomartinho.rs.gov.br/site">
+                                <img src="/site/Brasoes/320/rodape.png" class="left tamanhoB" alt="Prefeitura Municipal de S&#227;o Martinho">  <!-- Logo Municipio  -->
+                            </a>
+						
+
+                        <span>Prefeitura Municipal de S&#227;o Martinho</span><br> <!-- Titulo Site  -->									
+                        <span>Av. Osvaldo de Souza, n&#186; 124, S&#227;o Martinho/RS</span><br> <!-- Endere o  -->
+                        <span>(55) 2211-0070  ou 2211-0071 /  </span><br> <!-- Contato  -->
+						
+						<br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>
+                        <div id="modal-feed" class="modal fade" role="dialog">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <form action="/site/Home/Feed" method="post">
+                                        <div class="modal-header">
+                                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                            <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                        </div>
+                                        <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                            <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                            <button type="submit" class="btn btn-primary">Confirmar</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		        <div class="box-cookies hide">
+            <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.<a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank"> Nossa Política de Privacidade</a></p>
+            <button class="btn-cookies">Aceitar!</button>
+        </div>
+        <div class="footer-sec footer-sec-abase">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <a style="float: left;" class="left" href="http://www.abase.com.br" target="_blank">
+                            <img src="/site/Layout/images/logo-abase512.png" alt="Logo da Abase" style="height: 80px;">         <!-- Logo Abase -->
+                        </a>
+                        <span>Todos direitos reservados 2026 - Abase Sistemas e Solu&ccedil;&otilde;es LTDA</span><br>
+							<span>Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Solu&ccedil;&otilde;es Ltda</a></span>                        
+						<br />
+                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Nossa Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-------------- Fim Rodapé --------------->
+    <div id="back" ><i class="fa fa-angle-up"></i></div>
+
+    <!-- Modal -->
+    
+
+    
+
+
+    <!-- Bootstrap Version 3.3.7 -->
+    <script src="/site/Layout/2019/js/bootstrap.min.js" type="text/javascript"></script>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>
+
+    <!-- Bootstrap Select (Dropdown Styling) -->
+    <script src="/site/Layout/2019/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+    <!-- Appear JS -->
+    <script src="/site/Layout/2019/js/jquery.appear.js" type="text/javascript"></script>
+
+    <!-- Count To JS -->
+    <script src="/site/Layout/2019/js/jquery.countTo.js" type="text/javascript"></script>
+
+    <!-- jQuery UI (Date Picker) -->
+    <script src="/site/Layout/2019/js/jquery-ui.min.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/jquery.prettyPhoto.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/site/Layout/2019/js/script.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/acessibilidade.js"></script>
+
+    <!-- Padrao JS -->
+    <script src="/site/Layout/2019/js/padrao.js"></script>
+
+
+    <script>
+        (() => {
+            if (!localStorage.pureJavaScriptCookies) {
+                document.querySelector(".box-cookies").classList.remove('hide');
+            }
+
+            const acceptCookies = () => {
+                document.querySelector(".box-cookies").classList.add('hide');
+                localStorage.setItem("pureJavaScriptCookies", "accept");
+            };
+
+            const btnCookies = document.querySelector(".btn-cookies");
+
+            btnCookies.addEventListener('click', acceptCookies);
+        })();
+
+        /* AJUSTE DE IMAGENS */
+        resize();
+        window.onresize = resize;
+        window.setTimeout('resize()', 2000);
+        function resize() {
+
+            $('.cp-thumb img').replaceWith(function (i, v) {
+                if (this.src.indexOf('plus.png') == -1) {
+                    return $('<div />', {
+                        style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                    })
+                }
+            })
+        }
+
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+
+        function imprimir(idElemento) {
+            document.getElementById(idElemento).addEventListener("click", function () {
+                var printContents = document.getElementById('impressao').innerHTML;
+                var originalContents = document.body.innerHTML;
+                document.body.innerHTML = printContents;
+                window.print();
+                document.body.innerHTML = originalContents;
+            });
+        }
+		
+		var owl = $('.owl-carousel');
+		owl.owlCarousel({
+				items: 1,
+				loop:true,
+				margin:100,
+				autoplay:true,
+				autoplayTimeout:10000,
+				autoplayHoverPause:true
+		});        
+    </script>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+  </script>
+</body>
+</html>

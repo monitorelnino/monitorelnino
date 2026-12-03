@@ -1,0 +1,1781 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Igaracy - Prefeitura Municipal</title>
+    <style>
+        :root {
+            --top: #202326;
+            --pink: #f456b2;
+            --pink-dark: #d83296;
+            --blue: #095be8;
+            --green: #06347d;
+            --menu-line: #e5e7eb;
+            --ink: #1d1f24;
+            --muted: #6c7280;
+            --line: #e4e6ea;
+            --soft: #f2f2f2;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #fff; color: var(--ink); }
+        a { color: inherit; text-decoration: none; }
+        img { display: block; max-width: 100%; }
+        .container { width: min(1690px, calc(100% - 210px)); margin: 0 auto; }
+        .access-top { background: var(--top); color: #f4f4f4; font-size: 11px; }
+        .access-top .container { min-height: 34px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+        .skip-links, .utility-links { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+        .skip-links a, .utility-links a { font-weight: 800; line-height: 1.15; }
+        .brand-bar { position: relative; z-index: 30; background: var(--pink); color: #141414; }
+        .brand-bar .container { min-height: 112px; display: grid; grid-template-columns: minmax(220px, 285px) minmax(0, 1fr) 178px; align-items: center; gap: 18px; overflow: visible; padding: 10px 0; }
+        .head-row { display: contents; }
+        .brand-mark { grid-column: 1; grid-row: 1; display: flex; align-items: center; min-width: 0; }
+        .brand-logo { width: 285px; height: 82px; object-fit: contain; object-position: left center; filter: drop-shadow(0 3px 0 rgba(0,0,0,.08)); }
+        .mobile-menu-toggle { display: none; min-height: 42px; border: 1px solid rgba(255,255,255,.58); border-radius: 8px; background: rgba(255,255,255,.2); padding: 0 14px; color: #111827; font-weight: 900; }
+        .main-menu { grid-column: 2; grid-row: 1; display: flex; align-items: center; justify-content: center; gap: 6px 12px; flex-wrap: wrap; width: 100%; min-width: 0; overflow: visible; }
+        .menu-item { position: relative; }
+        .menu-link { display: inline-flex; align-items: center; min-height: 34px; border-radius: 999px; padding: 0 6px; font-size: clamp(12px, .66vw, 14px); font-weight: 900; letter-spacing: 0; transition: background-color .18s ease, color .18s ease, transform .18s ease; }
+        .menu-link::after { content: "▾"; margin-left: 5px; font-size: 10px; transition: transform .18s ease; }
+        .menu-link.no-arrow::after { content: none; }
+        .menu-item:hover > .menu-link,
+        .menu-item:focus-within > .menu-link { background: rgba(255,255,255,.22); color: #111827; transform: translateY(-1px); }
+        .menu-item:hover > .menu-link::after,
+        .menu-item:focus-within > .menu-link::after { transform: rotate(180deg); }
+        .dropdown { position: absolute; top: 100%; left: 0; width: 360px; max-height: min(72vh, 640px); overflow: visible; background: rgba(255,255,255,.98); padding: 24px 10px 10px; box-shadow: 0 24px 60px rgba(15,23,42,.22); z-index: 50; border: 1px solid rgba(15,23,42,.08); border-top: 5px solid var(--green); border-radius: 0 0 10px 10px; opacity: 0; visibility: hidden; transform: translateY(8px) scale(.98); transform-origin: top center; pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; backdrop-filter: blur(10px); }
+        .dropdown::before { content: ""; position: absolute; left: 24px; top: -10px; width: 18px; height: 18px; background: var(--green); transform: rotate(45deg); z-index: -1; }
+        .menu-item:nth-last-child(-n+3) .dropdown { left: auto; right: 0; }
+        .menu-item:nth-last-child(-n+3) .dropdown::before { left: auto; right: 24px; }
+        .menu-item:hover .dropdown, .menu-item:focus-within .dropdown { opacity: 1; visibility: visible; transform: translateY(0) scale(1); pointer-events: auto; }
+        .dropdown a, .submenu-label { display: flex; align-items: center; min-height: 42px; padding: 10px 14px; border-radius: 7px; color: #1f2937; font-weight: 800; font-size: 13px; line-height: 1.2; white-space: normal; transition: background-color .16s ease, color .16s ease, transform .16s ease; }
+        .dropdown a + a, .dropdown .submenu-item + a, .dropdown a + .submenu-item, .dropdown .submenu-item + .submenu-item { margin-top: 2px; }
+        .dropdown a:hover, .submenu-label:hover, .dropdown a:focus, .submenu-label:focus { background: #eef4ff; color: var(--green); transform: translateX(3px); }
+        .submenu-item { position: relative; }
+        .submenu-label { cursor: default; padding-right: 25px; }
+        .submenu-label::after { content: "›"; position: absolute; right: 12px; font-weight: 900; }
+        .submenu-item::before { content: ""; position: absolute; top: -8px; bottom: -8px; left: 100%; width: 24px; }
+        .menu-item:nth-last-child(-n+3) .submenu-item::before { left: auto; right: 100%; }
+        .submenu { position: absolute; top: -10px; left: calc(100% + 10px); width: 320px; max-height: min(70vh, 620px); overflow-y: auto; background: rgba(255,255,255,.98); padding: 10px; box-shadow: 0 24px 50px rgba(15,23,42,.18); border: 1px solid rgba(15,23,42,.08); border-top: 5px solid var(--green); border-radius: 0 0 10px 10px; opacity: 0; visibility: hidden; transform: translateX(-6px); pointer-events: none; transition: opacity .18s ease, transform .18s ease, visibility .18s ease; }
+        .menu-item:nth-last-child(-n+3) .submenu { left: auto; right: calc(100% + 8px); }
+        .submenu-item:hover > .submenu, .submenu-item:focus-within > .submenu { opacity: 1; visibility: visible; transform: translateX(0); pointer-events: auto; }
+        .search-area { grid-column: 3; grid-row: 1; display: grid; justify-items: stretch; gap: 5px; width: 178px; min-width: 0; }
+        .search-area form { display: grid; grid-template-columns: minmax(0, 1fr) 34px; border-radius: 4px; overflow: hidden; background: #fff; border: 1px solid rgba(0,0,0,.14); }
+        .search-area input { min-width: 0; min-height: 32px; border: 0; padding: 0 10px; font-size: 13px; font-weight: 700; color: #777; }
+        .search-area button { border: 0; border-left: 1px solid #d4d4d4; background: #fff; font-size: 15px; font-weight: 900; color: #666; }
+        .updated { color: #fff; font-size: 10px; line-height: 1.15; font-weight: 900; text-align: left; }
+        .showcase { padding: 42px 0 40px; }
+        .showcase-grid { min-height: 610px; display: grid; grid-template-columns: minmax(0, 2.08fr) minmax(320px, .92fr); grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 10px; }
+        .story { position: relative; overflow: hidden; background: #ddd center / cover no-repeat; min-height: 0; isolation: isolate; }
+        .story-main { grid-row: 1 / -1; }
+        .main-slide { position: absolute; inset: 0; display: block; background: #ddd center / cover no-repeat; opacity: 0; pointer-events: none; transition: opacity .45s ease; }
+        .main-slide.is-active { opacity: 1; pointer-events: auto; }
+        .story::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.12); }
+        .story::after { content: ""; position: absolute; inset: auto 0 0; height: 45%; background: linear-gradient(transparent, rgba(0,0,0,.62)); }
+        .main-slide::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.12); }
+        .main-slide::after { content: ""; position: absolute; inset: auto 0 0; height: 45%; background: linear-gradient(transparent, rgba(0,0,0,.62)); }
+        .story-caption { position: absolute; left: 70px; right: 34px; bottom: 34px; z-index: 2; color: #fff; background: rgba(20,20,20,.68); backdrop-filter: blur(10px); border-radius: 9px; padding: 18px 22px; max-height: calc(100% - 70px); overflow: hidden; min-width: 0; }
+        .story-small .story-caption { left: 26px; right: 20px; bottom: 20px; padding: 13px 16px; max-height: calc(100% - 40px); }
+        .date-badge { display: inline-flex; background: var(--blue); color: #fff; border-radius: 4px; padding: 5px 7px; font-size: 24px; line-height: 1; font-weight: 900; }
+        .story-small .date-badge { font-size: 18px; }
+        .story h2, .story h3 { margin: 12px 0 0; line-height: 1.12; letter-spacing: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; overflow-wrap: break-word; }
+        .story h2 { font-size: clamp(27px, 2.1vw, 34px); -webkit-line-clamp: 3; }
+        .story h3 { font-size: clamp(22px, 1.65vw, 30px); -webkit-line-clamp: 4; }
+        .story-small h3 { font-size: clamp(18px, 1.22vw, 24px); -webkit-line-clamp: 3; }
+        .arrow { position: absolute; z-index: 3; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; border: 0; border-radius: 999px; background: rgba(255,255,255,.34); display: grid; place-items: center; color: #fff; font-size: 44px; font-weight: 200; cursor: pointer; }
+        .arrow.left { left: 42px; }
+        .arrow.right { right: 42px; }
+        .below-news { padding: 42px 0 54px; }
+        .news-layout { display: grid; grid-template-columns: minmax(0, 1fr) 600px; gap: 48px; align-items: start; }
+        .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+        .service-card { position: relative; min-height: 182px; height: 100%; background: #fff; border: 1px solid #edf0f5; border-radius: 6px; display: grid; grid-template-rows: 70px minmax(76px, auto); justify-items: stretch; align-content: center; gap: 12px; padding: 17px 16px; text-align: center; box-shadow: 0 2px 0 rgba(15, 23, 42, .06), 0 18px 36px rgba(15, 23, 42, .035); overflow: hidden; transform: translateY(0); transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease, background .22s ease; animation: service-rise .45s ease both; }
+        .service-card::before { content: ""; position: absolute; left: 22px; right: 22px; bottom: 0; height: 3px; background: linear-gradient(90deg, #8ecae6, #9bd5a6, #c4a0cf); transform: scaleX(.18); transform-origin: center; transition: transform .22s ease; opacity: .85; }
+        .service-card:hover,
+        .service-card:focus-visible { border-color: #d7e1ee; background: #fff; box-shadow: 0 3px 0 rgba(15, 23, 42, .05), 0 24px 45px rgba(15, 23, 42, .09); transform: translateY(-5px); }
+        .service-card:hover::before,
+        .service-card:focus-visible::before { transform: scaleX(1); }
+        .service-card:focus-visible { outline: 3px solid rgba(21, 99, 231, .25); outline-offset: 3px; }
+        .service-card:nth-child(2) { animation-delay: .04s; }
+        .service-card:nth-child(3) { animation-delay: .08s; }
+        .service-card:nth-child(4) { animation-delay: .12s; }
+        .service-card:nth-child(5) { animation-delay: .16s; }
+        .service-card:nth-child(6) { animation-delay: .2s; }
+        .service-icon { width: 100%; height: 70px; border-radius: 6px; display: grid; place-items: center; color: #06347d; background: transparent; border: 0; transition: transform .22s ease; }
+        .service-icon svg { width: 58px; height: 58px; filter: drop-shadow(0 6px 5px rgba(15, 23, 42, .07)); transition: transform .22s ease, filter .22s ease; }
+        .service-card:hover .service-icon,
+        .service-card:focus-visible .service-icon { transform: translateY(-3px); }
+        .service-card:hover .service-icon svg,
+        .service-card:focus-visible .service-icon svg { filter: drop-shadow(0 10px 8px rgba(15, 23, 42, .12)); transform: scale(1.08); }
+        .service-card span { display: block; width: 100%; min-width: 0; }
+        .service-card span:last-child { display: grid; grid-template-rows: minmax(42px, auto) minmax(36px, auto); align-content: start; justify-items: center; gap: 7px; }
+        .service-card strong { display: flex; align-items: flex-end; justify-content: center; min-height: 42px; max-width: 180px; font-size: 17px; line-height: 1.08; text-transform: uppercase; letter-spacing: 0; text-wrap: balance; overflow-wrap: normal; word-break: normal; hyphens: none; }
+        .service-card small { display: block; max-width: 174px; min-height: 36px; margin: 0 auto; color: var(--muted); font-size: 13px; line-height: 1.25; overflow-wrap: normal; word-break: normal; }
+        @keyframes service-rise {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .latest-box { background: #ededed; padding: 38px 42px 44px; min-height: 540px; }
+        .block-title { margin: 0 0 32px; font-size: 31px; text-transform: uppercase; letter-spacing: 0; }
+        .block-title::after { content: ""; display: block; width: 70px; height: 4px; background: var(--pink); margin-top: 13px; }
+        .latest-card { position: relative; min-height: 350px; background: #ccc center / cover no-repeat; overflow: hidden; display: block; }
+        .latest-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent, rgba(0,0,0,.74)); }
+        .latest-card .story-caption { left: 24px; right: 24px; bottom: 22px; padding: 14px 18px; }
+        .latest-card h3 { margin: 10px 0 0; color: #fff; font-size: 25px; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: break-word; }
+        .transparency { background: #fff; padding: 24px 0 52px; }
+        .transparency-copy { margin: 0 0 28px; color: #343434; font-size: 22px; }
+        .trans-grid { display: grid; grid-template-columns: repeat(8, minmax(120px, 1fr)); gap: 22px 18px; align-items: start; }
+        .trans-item { display: grid; justify-items: center; gap: 9px; text-align: center; color: #333; font-weight: 800; font-size: 13px; line-height: 1.2; min-width: 0; transition: transform .2s ease, color .2s ease; }
+        .trans-item:hover,
+        .trans-item:focus-visible { color: #0b3763; transform: translateY(-3px); }
+        .trans-icon { width: 76px; height: 76px; border-radius: 999px; display: grid; place-items: center; background: #fff; border: 1px solid #edf0f5; color: #06347d; overflow: hidden; box-shadow: 0 2px 0 rgba(15, 23, 42, .06); transition: box-shadow .2s ease, border-color .2s ease; }
+        .trans-item:hover .trans-icon,
+        .trans-item:focus-visible .trans-icon { border-color: #d7e1ee; box-shadow: 0 14px 28px rgba(15, 23, 42, .09); }
+        .trans-icon svg { width: 48px; height: 48px; }
+        .content-sections { padding: 34px 0 56px; background: #fff; }
+        .content-grid { display: grid; grid-template-columns: minmax(0, 1fr) 520px; gap: 34px; align-items: start; }
+        .panel { background: #fff; border-top: 5px solid var(--pink); box-shadow: 0 7px 24px rgba(0,0,0,.07); padding: 26px; }
+        .department-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+        .dept-card { border: 1px solid var(--line); padding: 14px; min-width: 0; }
+        .dept-card h3 { margin: 0 0 8px; color: var(--pink-dark); }
+        .dept-card a, .doc-row { display: block; padding: 9px 0; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.25; overflow-wrap: break-word; }
+        .doc-row { display: flex; justify-content: space-between; gap: 14px; min-width: 0; }
+        .doc-row span:first-child { min-width: 0; }
+        .pill { align-self: flex-start; background: #eef4ff; color: var(--blue); border-radius: 999px; padding: 4px 8px; font-weight: 900; font-size: 12px; white-space: nowrap; }
+        footer { background: #111; color: #e9e9e9; padding: 42px 0; }
+        .footer-grid { display: grid; grid-template-columns: 1.4fr repeat(5, 1fr); gap: 26px; }
+        footer strong { display: block; color: #fff; margin-bottom: 12px; font-size: 17px; }
+        footer a { display: block; color: #e9e9e9; margin: 8px 0; font-size: 14px; }
+        footer p { margin: 0; color: #c8c8c8; font-size: 14px; line-height: 1.55; }
+        .template-search-hero { display: none; }
+        .home-template-servicos-destaque { background: #f5f6f7; }
+        .home-template-servicos-destaque .access-top { background: #f8fafc; color: #475569; border-bottom: 1px solid #e5e7eb; }
+        .home-template-servicos-destaque .brand-bar { background: #fff; color: #394150; border-bottom: 1px solid #e5e7eb; box-shadow: 0 6px 22px rgba(15, 23, 42, .06); }
+        .home-template-servicos-destaque .brand-bar .container { min-height: 78px; grid-template-columns: minmax(190px, 245px) 40px minmax(0, 1fr); }
+        .home-template-servicos-destaque .brand-logo { width: 238px; height: 64px; }
+        .home-template-servicos-destaque .menu-link { color: #374151; }
+        .home-template-servicos-destaque .menu-item:hover > .menu-link,
+        .home-template-servicos-destaque .menu-item:focus-within > .menu-link { background: #eef2f7; color: #111827; }
+        .home-template-servicos-destaque .updated { color: #64748b; }
+        .home-template-servicos-destaque .search-area { grid-column: 2; width: 40px; position: relative; }
+        .home-template-servicos-destaque .main-menu { grid-column: 3; }
+        .header-search-toggle { width: 40px; height: 40px; display: grid; place-items: center; border: 0; background: transparent; color: #49515a; cursor: pointer; }
+        .header-search-toggle svg { width: 22px; height: 22px; }
+        .header-search-panel { position: absolute; top: calc(100% + 12px); left: 0; width: min(340px, calc(100vw - 48px)); padding: 12px; background: #fff; border: 1px solid #d5dadd; box-shadow: 0 8px 24px #00000018; opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .2s ease, transform .2s ease, visibility .2s ease; }
+        .search-area.is-search-open .header-search-panel { opacity: 1; visibility: visible; transform: translateY(0); }
+        .home-template-servicos-destaque .menu-link { position: relative; border-radius: 0; }
+        .home-template-servicos-destaque .menu-link::before { content: ''; position: absolute; bottom: 0; left: 6px; right: 6px; height: 2px; background: #66707a; transform: scaleX(0); transition: transform .2s ease; }
+        .home-template-servicos-destaque .menu-link:hover::before,
+        .home-template-servicos-destaque .menu-link:focus-visible::before { transform: scaleX(1); }
+        .home-template-servicos-destaque .showcase { display: none; }
+        .city-hero { display: none; }
+        .home-template-servicos-destaque .city-hero { display: block; height: var(--hero-height, 300px); position:relative; overflow:hidden; background:#d1d5db; border-bottom: 1px solid #d6d9de; }
+        .city-hero img { width:100%; height:100%; object-fit:cover; object-position:var(--hero-x, 50%) var(--hero-y, 50%); transform:scale(var(--hero-zoom, 1)); transform-origin:var(--hero-x, 50%) var(--hero-y, 50%); }
+        .service-area { display: contents; }
+        .service-area-search,
+        .service-area-title { display: none; }
+        .home-template-servicos-destaque .below-news { padding: 0 0 42px; background: #f5f6f7; }
+        .home-template-servicos-destaque .news-layout { grid-template-columns: 1fr; gap: 34px; }
+        .home-template-servicos-destaque .service-area { position: relative; z-index: 3; display: block; width: min(1390px, 100%); justify-self: center; margin-top: -88px; background: #e5e8eb; border: 1px solid #d1d5db; box-shadow: 0 16px 38px rgba(15, 23, 42, .1); }
+        .home-template-servicos-destaque .service-area-search { display: grid; grid-template-columns: 64px minmax(0, 1fr) 54px; align-items: center; min-height: 88px; background: #f6f7f8; color: #8a929b; }
+        .home-template-servicos-destaque .service-area-search::before { content: "⌕"; display: grid; place-items: center; font-size: 38px; color: #727c85; }
+        .home-template-servicos-destaque .service-area-search input { min-height: 54px; border: 0; background: transparent; color: #66707a; font-size: 22px; font-style: italic; font-weight: 500; }
+        .home-template-servicos-destaque .service-area-search button { width: 40px; height: 40px; border: 0; border-radius: 999px; background: #d7dce1; color: #3d454d; font-weight: 900; cursor: pointer; }
+        .home-template-servicos-destaque .service-area-title { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 24px; background: #d9dde2; color: #66707a; font-size: 12px; font-weight: 900; text-transform: uppercase; }
+        .home-template-servicos-destaque .service-area-title a { color: #66707a; }
+        .home-template-servicos-destaque .service-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px 4px; border: 0; background: #e5e8eb; padding: 22px 18px 26px; }
+        .home-template-servicos-destaque .service-card { min-height: 112px; border: 0; border-radius: 0; background: transparent; box-shadow: none; grid-template-rows: 54px minmax(32px, auto); align-content: center; gap: 6px; padding: 10px 8px; }
+        .home-template-servicos-destaque .service-card { animation: none; }
+        .home-template-servicos-destaque .service-card::before { background: #9aa2aa; left: 45px; right: 45px; height: 2px; transform: scaleX(.46); }
+        .home-template-servicos-destaque .service-card .service-icon { display: grid; place-items: center; height: 54px; color: #7f8891; }
+        .home-template-servicos-destaque .service-icon svg { width: 46px; height: 46px; }
+        .home-template-servicos-destaque .service-card strong { font-size: 13px; min-height: 30px; color: #49515a; }
+        .home-template-servicos-destaque .service-card span:last-child { grid-template-rows: 1fr; }
+        .home-template-servicos-destaque .service-card strong { text-transform: none; align-items: center; font-weight: 500; }
+        .home-template-servicos-destaque .service-card small,
+        .home-template-servicos-destaque .service-card::before { display: none; }
+        .home-template-servicos-destaque .service-card:hover,
+        .home-template-servicos-destaque .service-card:focus-visible { background: rgba(255,255,255,.55); box-shadow: none; transform: none; }
+        .home-template-servicos-destaque .service-card:hover .service-icon,
+        .home-template-servicos-destaque .service-card:focus-visible .service-icon { transform: translateY(-8px); }
+        .home-template-servicos-destaque .service-card:hover .service-icon svg,
+        .home-template-servicos-destaque .service-card:focus-visible .service-icon svg { transform: none; }
+        .home-template-servicos-destaque .latest-box { min-height: 0; padding: 42px 0 0; background: transparent; border: 0; }
+        .home-template-servicos-destaque .latest-news-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 220px; gap: 18px; }
+        .home-template-servicos-destaque .latest-news-grid .latest-card:first-child { grid-column: span 2; grid-row: span 2; }
+        .home-template-servicos-destaque .latest-card { min-height: 0; background-color: #15191d; }
+        .home-template-servicos-destaque .latest-card::after { background: linear-gradient(transparent 16%, rgba(0,0,0,.94) 62%); }
+        .home-template-servicos-destaque .latest-card .story-caption { left: 0; right: 0; bottom: 0; border-radius: 0; background: transparent; padding: 20px 24px; }
+        .home-template-servicos-destaque .latest-news-grid .date-badge { display: none; }
+        .home-template-servicos-destaque .latest-more { background: #333739; color: white; font-size: 19px; }
+        .home-template-servicos-destaque .latest-more::after { display: none; }
+        .home-template-servicos-destaque .latest-news-grid .latest-card:not(:first-child) .story-caption { padding: 16px 18px; }
+        .home-template-servicos-destaque .latest-news-grid .latest-card:not(:first-child) .date-badge { display: none; }
+        .home-template-servicos-destaque .latest-news-grid .latest-card:not(:first-child) h3 { margin: 0; font-size: 19px; -webkit-line-clamp: 4; }
+        .home-template-servicos-destaque .latest-news-grid .latest-card:first-child h3 { font-size: 32px; }
+        .home-template-servicos-destaque .latest-card h3 { transition: transform .25s ease; }
+        .home-template-servicos-destaque .latest-card:hover h3,
+        .home-template-servicos-destaque .latest-card:focus-visible h3 { transform: translateY(-5px); }
+        .home-template-servicos-destaque .latest-card:focus-visible { outline: 3px solid #095be8; outline-offset: 3px; }
+        @media (prefers-reduced-motion: reduce) {
+            .home-template-servicos-destaque *, .home-template-servicos-destaque *::before { animation: none !important; transition: none !important; }
+        }
+        .home-template-servicos-destaque .transparency { background: #fff; }
+        .home-template-servicos-destaque .trans-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+        .home-template-servicos-destaque footer { background: #2f3438; }
+        .home-template-servicos-destaque .panel { min-width: 0; border-top: 0; box-shadow: none; background: #e9ebec; }
+        .home-template-servicos-destaque .dept-card { min-width: 0; border: 0; background: transparent; }
+        .home-template-servicos-destaque .dept-card a,
+        .home-template-servicos-destaque .doc-row { overflow-wrap: anywhere; }
+        .home-template-servicos-destaque .dept-card h3 { color: #49515a; }
+        .home-template-servicos-destaque .block-title::after { background: #959da4; }
+        .home-template-cidade-verde { --pink: #1ca64c; --pink-dark: #0f7f36; --blue: #14883e; --green: #0d7d35; background: #f2f8f4; }
+        .home-template-cidade-verde .access-top { background: #0b7d35; color: #eafff0; }
+        .home-template-cidade-verde .brand-bar { background: #fff; color: #1f2937; border-bottom: 1px solid #e5efe8; }
+        .home-template-cidade-verde .brand-bar .container { min-height: 78px; grid-template-columns: minmax(220px, 285px) minmax(0, 1fr); }
+        .home-template-cidade-verde .brand-logo { height: 66px; }
+        .home-template-cidade-verde .menu-link { color: #1f2937; }
+        .home-template-cidade-verde .menu-item:hover > .menu-link,
+        .home-template-cidade-verde .menu-item:focus-within > .menu-link { background: #e8f8ee; color: #0b7d35; }
+        .home-template-cidade-verde .search-area { display: none; }
+        .home-template-cidade-verde .template-search-hero { display: block; background: #050505; color: #fff; padding: 34px 0 42px; }
+        .template-search-hero .container { display: grid; justify-items: center; gap: 13px; }
+        .template-search-hero strong { font-size: 20px; }
+        .template-search-hero form { width: min(720px, 100%); display: grid; grid-template-columns: minmax(0, 1fr) 48px; overflow: hidden; border: 2px solid rgba(34, 197, 94, .85); border-radius: 999px; background: #fff; box-shadow: 0 18px 45px rgba(0, 0, 0, .25); }
+        .template-search-hero input { min-height: 48px; border: 0; padding: 0 22px; font-size: 15px; }
+        .template-search-hero button { border: 0; background: #20b455; color: #fff; font-size: 20px; font-weight: 900; }
+        .template-search-hero span { color: #d1fae5; font-size: 12px; font-weight: 900; }
+        .home-template-cidade-verde .showcase { display: none; }
+        .home-template-cidade-verde .below-news { padding: 34px 0 36px; background: #f2f8f4; }
+        .home-template-cidade-verde .news-layout { grid-template-columns: minmax(0, 1fr) 460px; gap: 28px; }
+        .home-template-cidade-verde .service-grid { border-radius: 16px; background: linear-gradient(135deg, #20b455, #13a348); border: 1px solid #0f8f3d; padding: 18px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .home-template-cidade-verde .service-card { min-height: 142px; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .25); color: #fff; box-shadow: none; }
+        .home-template-cidade-verde .service-card::before { background: linear-gradient(90deg, #fff, #f9d65c); opacity: 1; }
+        .home-template-cidade-verde .service-icon { color: #fff; }
+        .home-template-cidade-verde .service-card small { color: rgba(255, 255, 255, .82); }
+        .home-template-cidade-verde .latest-box { min-height: 450px; border-radius: 16px; background: #fff; box-shadow: 0 12px 35px rgba(15, 23, 42, .08); }
+        .home-template-cidade-verde .transparency { background: #fff; }
+        .home-template-cidade-verde .trans-icon { background: #eafbf0; color: #14883e; }
+        .home-template-cidade-verde .panel { border-top-color: #20b455; border-radius: 12px; }
+        .home-template-cidade-verde footer { background: #111820; }
+        @media (max-width: 1280px) {
+            .container { width: min(100% - 48px, 1690px); }
+            .brand-bar .container { grid-template-columns: 220px minmax(0, 1fr) 160px; gap: 14px; }
+            .home-template-servicos-destaque .brand-bar .container { grid-template-columns: 220px 40px minmax(0, 1fr); }
+            .home-template-servicos-destaque .service-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+            .home-template-cidade-verde .brand-bar .container { grid-template-columns: 220px minmax(0, 1fr); }
+            .brand-logo { width: 220px; height: 72px; }
+            .main-menu { justify-content: center; gap: 6px 10px; }
+            .search-area { width: 160px; }
+            .showcase-grid { grid-template-columns: minmax(0, 1.3fr) minmax(260px, .85fr); grid-template-rows: repeat(3, minmax(0, 1fr)); }
+            .story-main { grid-row: 1 / -1; }
+            .news-layout, .content-grid { grid-template-columns: 1fr; }
+            .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+            .home-template-servicos-destaque .latest-news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .home-template-servicos-destaque .latest-news-grid .latest-card:first-child { grid-column: span 2; }
+            .home-template-cidade-verde .news-layout { grid-template-columns: 1fr; }
+            .trans-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+            .footer-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media (max-width: 760px) {
+            .container { width: min(100% - 28px, 1720px); }
+            .access-top .container { display: grid; grid-template-columns: 1fr; gap: 8px; padding: 8px 0; }
+            .brand-bar .container { min-height: 0; display: flex; flex-direction: column; gap: 10px; padding: 12px 0; }
+            .head-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand toggle" "search search"; gap: 10px 14px; }
+            .brand-mark { grid-area: brand; }
+            .brand-logo { width: 230px; height: auto; }
+            .mobile-menu-toggle { grid-area: toggle; display: inline-flex; align-items: center; justify-content: center; }
+            .search-area { grid-area: search; width: 100%; max-width: none; min-width: 0; flex-basis: auto; }
+            .search-area input { min-height: 38px; font-size: 15px; }
+            .search-area button { font-size: 18px; }
+            .updated { font-size: 13px; }
+            .main-menu { display: none; flex-direction: column; align-items: stretch; justify-content: flex-start; width: 100%; border-top: 1px solid rgba(255,255,255,.36); padding-top: 12px; gap: 6px; }
+            .brand-bar.is-mobile-open .main-menu { display: flex; }
+            .menu-item { white-space: normal; }
+            .menu-link { display: flex; justify-content: space-between; width: 100%; border-radius: 8px; background: rgba(255,255,255,.15); padding: 10px 12px; font-size: 14px; }
+            .dropdown,
+            .submenu { position: static; width: auto; max-height: none; padding: 0; border: 0; background: transparent; box-shadow: none; opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
+            .dropdown { display: none; margin: 4px 0 8px; }
+            .menu-item.is-open > .dropdown,
+            .menu-item:focus-within > .dropdown { display: block; }
+            .submenu { margin: 4px 0 4px 10px; }
+            .submenu-label::after,
+            .submenu-item::before,
+            .dropdown::before { display: none; }
+            .dropdown a,
+            .submenu-label { min-height: 36px; padding: 8px 10px; font-size: 13px; }
+            .showcase { padding-top: 28px; }
+            .showcase-grid, .service-grid, .department-list, .trans-grid, .footer-grid { grid-template-columns: 1fr; }
+            .story, .story-main, .story-small:last-child { grid-column: auto; grid-row: auto; min-height: 360px; }
+            .story-caption, .story-small .story-caption { left: 18px; right: 18px; }
+            .date-badge { font-size: 18px; }
+            .service-card { min-height: 168px; grid-template-rows: 64px minmax(70px, auto); padding: 14px; }
+            .service-icon { height: 64px; }
+            .service-icon svg { width: 50px; height: 50px; }
+            .service-card strong { min-height: 36px; font-size: 16px; }
+            .latest-box { padding: 24px; }
+            .home-template-servicos-destaque .brand-bar .container,
+            .home-template-cidade-verde .brand-bar .container { min-height: 0; }
+            .home-template-servicos-destaque .search-area { width: 40px; }
+            .home-template-servicos-destaque .main-menu { grid-column: auto; }
+            .home-template-servicos-destaque .header-search-panel { left: auto; right: 0; }
+            .home-template-servicos-destaque .city-hero { height:var(--hero-mobile-height, 250px); }
+            .city-hero img { object-position:var(--hero-mobile-x, 50%) var(--hero-mobile-y, 50%); transform:scale(var(--hero-mobile-zoom, 1)); transform-origin:var(--hero-mobile-x, 50%) var(--hero-mobile-y, 50%); }
+            .home-template-servicos-destaque .service-area { margin-top: -52px; }
+            .home-template-servicos-destaque .service-area-search { grid-template-columns: 48px minmax(0, 1fr) 48px; min-height: 66px; }
+            .home-template-servicos-destaque .service-area-search input { min-height: 48px; font-size: 15px; }
+            .home-template-servicos-destaque .service-area-search::before { font-size: 28px; }
+            .home-template-servicos-destaque .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .home-template-cidade-verde .service-grid { grid-template-columns: 1fr; }
+            .home-template-servicos-destaque .latest-news-grid { grid-template-columns: 1fr; }
+            .home-template-servicos-destaque .latest-news-grid .latest-card:first-child { grid-column: auto; grid-row: auto; }
+            .home-template-cidade-verde .template-search-hero { padding: 26px 0 32px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .service-card,
+            .service-card::before,
+            .service-icon,
+            .service-icon svg { animation: none; transition: none; }
+            .service-card:hover,
+            .service-card:focus-visible,
+            .service-card:hover .service-icon,
+            .service-card:focus-visible .service-icon { transform: none; }
+        }
+    </style>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=igaracy-1">
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png?v=1">
+<link rel="icon" type="image/png" sizes="192x192" href="/brand/favicon-192.png?v=1">
+<link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon.png?v=1">
+<link rel="manifest" href="/portal.webmanifest">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Igaracy">
+            <link rel="stylesheet" href="/theme/portal-pwa.css?v=1">
+        <template id="portal-pwa-invite">
+            <aside class="portal-pwa-invite" aria-label="Instalar Igaracy">
+                <img src="/brand/pwa-192.png" alt="" width="36" height="36">
+                <div><strong>Igaracy</strong><span>Prefeitura Municipal</span></div>
+                <button type="button" data-pwa-install>Instalar</button>
+                <button type="button" class="pwa-dismiss" data-pwa-dismiss aria-label="Dispensar convite" title="Dispensar convite"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m6 6 12 12M6 18 18 6"/>
+    </g>
+</svg>
+</button>
+            </aside>
+            <dialog class="portal-pwa-help" aria-labelledby="pwa-help-title">
+                <header><h2 id="pwa-help-title">Adicionar Igaracy</h2><button type="button" data-pwa-close aria-label="Fechar"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m6 6 12 12M6 18 18 6"/>
+    </g>
+</svg>
+</button></header>
+                <ol><li>No Safari, toque em <strong>Compartilhar</strong>.</li><li>Escolha <strong>Adicionar à Tela de Início</strong>.</li><li>Mantenha <strong>Abrir como App</strong> ativado, caso apareça, e toque em <strong>Adicionar</strong>.</li></ol>
+                <button type="button" data-pwa-close>Entendi</button>
+            </dialog>
+        </template>
+    <script id="portal-pwa" src="/theme/portal-pwa.js?v=1" data-enabled="1" data-worker="/portal-sw.js" defer></script>
+<link rel="stylesheet" href="/theme/portal.css?v=20261019-18">
+<link rel="stylesheet" href="/theme/filter-controls.css?v=1">
+<link rel="stylesheet" href="/theme/footer.css?v=8">
+<script src="/theme/portal.js?v=20261101-1" defer></script>
+<script src="/theme/search-filters.js?v=1" defer></script>
+<style>
+body.portal-theme-servicos-destaque {
+     --theme-primary: #17599a;  --theme-secondary: #80bce0;  --theme-header: #caf0fe;  --theme-background: #ffffff;  --theme-footer: #002e7a;  --theme-heading: #174b74;  --theme-text: #272b2e;      --theme-primary-ink: #ffffff;  --theme-header-ink: #000000;  --theme-footer-ink: #ffffff;     --portal-accent:var(--theme-primary); --portal-heading:var(--theme-heading); --portal-background:var(--theme-background); --portal-footer:var(--theme-footer);
+    --pink:var(--theme-secondary); --pink-dark:var(--theme-primary); --blue:var(--theme-primary); --green:var(--theme-primary);
+    background:var(--theme-background); color:var(--theme-text);
+}
+body[class*="portal-theme-"] .portal-brand-bar { background:var(--theme-header); color:var(--theme-header-ink); }
+body[class*="portal-theme-"] .portal-menu-link { color:var(--theme-header-ink); }
+body[class*="portal-theme-"] footer { background:var(--theme-footer); color:var(--theme-footer-ink); }
+body[class*="portal-theme-"] footer :is(a,h2,h3,p,strong) { color:inherit; }
+body[class*="portal-theme-"] :is(h1,h2,h3) { color:var(--theme-heading); }
+body[class*="portal-theme-"] .story-caption :is(h1,h2,h3) { color:#fff; text-shadow:0 1px 3px rgba(0,0,0,.7); }
+body.home-template-servicos-destaque .latest-card::after { background:linear-gradient(transparent 30%,rgba(0,0,0,.32) 55%,rgba(0,0,0,.82) 100%); }
+body.home-template-servicos-destaque .latest-card .story-caption { backdrop-filter:none; }
+body[class*="home-template-"] .below-news { background:var(--theme-background); }
+body.home-template-cidade-verde .service-grid { background:var(--theme-primary); border-color:var(--theme-secondary); }
+body.home-template-cidade-verde .service-card, body.home-template-cidade-verde .service-card small { color:var(--theme-primary-ink); }
+body.home-template-cidade-verde .template-search-hero button { background:var(--theme-primary); color:var(--theme-primary-ink); }
+body.home-template-cidade-verde .template-search-hero form { border-color:var(--theme-secondary); }
+body.home-template-cidade-verde .template-search-hero { position:relative; isolation:isolate; overflow:hidden; min-height:var(--hero-height,300px); display:grid; align-items:center; padding:24px 0; box-sizing:border-box; }
+.search-panorama { position:absolute; inset:0; z-index:-2; width:100%; height:100%; object-fit:cover; object-position:var(--hero-x,50%) var(--hero-y,50%); transform:scale(var(--hero-zoom,1)); transform-origin:var(--hero-x,50%) var(--hero-y,50%); }
+body.home-template-cidade-verde .template-search-hero::before { content:""; position:absolute; inset:0; z-index:-1; background:rgba(0,0,0,.28); }
+body.home-template-cidade-verde .template-search-hero strong, body.home-template-cidade-verde .template-search-hero span { color:#fff; text-shadow:0 1px 4px #000; }
+@media(max-width:760px) {
+    body.home-template-cidade-verde .template-search-hero { min-height:var(--hero-mobile-height,250px); }
+    .search-panorama { object-position:var(--hero-mobile-x,50%) var(--hero-mobile-y,50%); transform:scale(var(--hero-mobile-zoom,1)); transform-origin:var(--hero-mobile-x,50%) var(--hero-mobile-y,50%); }
+}
+</style>
+    <link rel="stylesheet" href="/theme/home-news.css?v=12">
+    <script src="/theme/home-news.js?v=4" defer></script>
+</head>
+<body class="portal-theme-servicos-destaque home-template-servicos-destaque">
+    <style>
+    :root {
+        --portal-top: #202326;
+        --portal-pink: #f456b2;
+        --portal-blue: #06347d;
+    }
+
+    .portal-container { width: min(1690px, calc(100% - 210px)); margin: 0 auto; }
+    .portal-access-top { background: var(--portal-top); color: #f4f4f4; font-size: 11px; }
+    .portal-access-top .portal-container { min-height: 34px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .portal-skip-links, .portal-utility-links { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .portal-skip-links a, .portal-utility-links a { color: inherit; text-decoration: none; font-weight: 800; line-height: 1.15; }
+    .portal-brand-bar { position: relative; z-index: 30; background: var(--portal-pink); color: #141414; }
+    .portal-brand-bar .portal-container { min-height: 112px; display: grid; grid-template-columns: minmax(220px, 285px) minmax(0, 1fr) 178px; align-items: center; gap: 18px; padding: 10px 0; overflow: visible; }
+    .portal-head-row { display: contents; }
+    .portal-brand-mark { grid-column: 1; grid-row: 1; display: flex; align-items: center; min-width: 0; flex: 0 0 auto; }
+    .portal-brand-logo { width: 285px; height: 82px; object-fit: contain; object-position: left center; filter: drop-shadow(0 3px 0 rgba(0,0,0,.08)); }
+    .portal-mobile-toggle { display: none; min-height: 42px; border: 1px solid rgba(255,255,255,.58); border-radius: 8px; background: rgba(255,255,255,.2); padding: 0 14px; color: #111827; font-weight: 900; }
+    .portal-search-area { grid-column: 3; grid-row: 1; display: grid; justify-items: stretch; gap: 5px; width: 178px; min-width: 0; position: relative; z-index: 1; }
+    .portal-search-area form { display: grid; grid-template-columns: minmax(0, 1fr) 34px; border-radius: 4px; overflow: hidden; background: #fff; border: 1px solid rgba(0,0,0,.14); }
+    .portal-search-area input { min-width: 0; min-height: 32px; border: 0; padding: 0 10px; color: #777; font-size: 13px; font-weight: 700; }
+    .portal-search-area button { border: 0; border-left: 1px solid #d4d4d4; background: #fff; color: #666; font-size: 15px; font-weight: 900; }
+    .portal-updated { color: #fff; font-size: 10px; line-height: 1.15; font-weight: 900; text-align: left; }
+    .portal-main-menu { grid-column: 2; grid-row: 1; display: flex; align-items: center; justify-content: center; gap: 6px 12px; flex-wrap: wrap; width: 100%; min-width: 0; overflow: visible; padding-top: 0; }
+    .portal-menu-item { position: relative; white-space: nowrap; }
+    .portal-menu-link { position: relative; display: inline-flex; align-items: center; min-height: 34px; border-radius: 999px; padding: 0 6px; color: inherit; text-decoration: none; font-size: clamp(12px, .66vw, 14px); font-weight: 900; letter-spacing: 0; transition: background-color .2s ease, color .2s ease, transform .2s ease; }
+    .portal-menu-link::after { content: "▾"; margin-left: 5px; font-size: 10px; transition: transform .2s ease; }
+    .portal-menu-link.no-arrow::after { content: none; }
+    .portal-menu-item:hover > .portal-menu-link,
+    .portal-menu-item:focus-within > .portal-menu-link,
+    .portal-menu-item.is-open > .portal-menu-link { background: rgba(255,255,255,.22); color: #111827; transform: translateY(-1px); }
+    .portal-menu-item:hover > .portal-menu-link::after,
+    .portal-menu-item:focus-within > .portal-menu-link::after,
+    .portal-menu-item.is-open > .portal-menu-link::after { transform: rotate(180deg); }
+    .portal-dropdown { position: absolute; top: 100%; left: 50%; z-index: 90; width: 380px; padding-top: 14px; opacity: 0; visibility: hidden; pointer-events: none; transform: translate(-50%, 8px); transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s; }
+    .portal-dropdown-panel { position: relative; overflow: visible; border: 1px solid rgba(15,23,42,.1); border-top: 5px solid var(--portal-blue); border-radius: 0 0 12px 12px; background: rgba(255,255,255,.99); padding: 10px; box-shadow: 0 24px 54px rgba(15,23,42,.22); backdrop-filter: blur(10px); }
+    .portal-dropdown-panel::before { content: ""; position: absolute; left: 50%; top: -12px; width: 16px; height: 16px; background: var(--portal-blue); transform: translateX(-50%) rotate(45deg); z-index: -1; }
+    .portal-menu-item:nth-last-child(-n+3) .portal-dropdown { left: auto; right: 0; transform: translateY(8px); }
+    .portal-menu-item:nth-last-child(-n+3) .portal-dropdown-panel::before { left: auto; right: 24px; transform: rotate(45deg); }
+    .portal-menu-item:hover > .portal-dropdown,
+    .portal-menu-item:focus-within > .portal-dropdown,
+    .portal-menu-item.is-open > .portal-dropdown { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); transition-delay: 0s; }
+    .portal-menu-item:nth-last-child(-n+3):hover > .portal-dropdown,
+    .portal-menu-item:nth-last-child(-n+3):focus-within > .portal-dropdown,
+    .portal-menu-item:nth-last-child(-n+3).is-open > .portal-dropdown { transform: translateY(0); }
+    .portal-dropdown a,
+    .portal-submenu-label { display: flex; align-items: center; min-height: 42px; border-radius: 7px; padding: 10px 14px; color: #1f2937; text-decoration: none; font-size: 13px; font-weight: 800; line-height: 1.2; white-space: normal; transition: background-color .16s ease, color .16s ease, transform .16s ease; }
+    .portal-dropdown a + a,
+    .portal-dropdown .portal-submenu-item + a,
+    .portal-dropdown a + .portal-submenu-item,
+    .portal-dropdown .portal-submenu-item + .portal-submenu-item { margin-top: 2px; }
+    .portal-dropdown a:hover,
+    .portal-submenu-label:hover,
+    .portal-dropdown a:focus,
+    .portal-submenu-label:focus { background: #eef4ff; color: var(--portal-blue); transform: translateX(3px); }
+    .portal-submenu-item { position: relative; }
+    .portal-submenu-item::after { content: ""; position: absolute; top: -8px; bottom: -8px; left: 100%; width: 24px; }
+    .portal-menu-item:nth-last-child(-n+3) .portal-submenu-item::after { left: auto; right: 100%; }
+    .portal-submenu-label { cursor: pointer; padding-right: 25px; }
+    .portal-submenu-label::after { content: "›"; position: absolute; right: 12px; font-weight: 900; }
+    .portal-submenu { position: absolute; top: -10px; left: 100%; z-index: 92; width: 320px; max-height: min(70vh, 620px); overflow-y: auto; border: 1px solid rgba(15,23,42,.08); border-top: 5px solid var(--portal-blue); border-radius: 0 0 10px 10px; background: rgba(255,255,255,.98); padding: 10px; box-shadow: 0 24px 50px rgba(15,23,42,.18); opacity: 0; visibility: hidden; pointer-events: none; transform: translateX(8px); transition: opacity .16s ease, transform .16s ease, visibility 0s linear .16s; }
+    .portal-menu-item:nth-last-child(-n+3) .portal-submenu { left: auto; right: 100%; transform: translateX(-8px); }
+    .portal-submenu-item:hover > .portal-submenu,
+    .portal-submenu-item:focus-within > .portal-submenu,
+    .portal-submenu-item.is-open > .portal-submenu { opacity: 1; visibility: visible; pointer-events: auto; transform: translateX(0); transition-delay: 0s; }
+
+    @media (min-width: 901px) {
+        body.portal-theme-servicos-destaque .portal-brand-bar .portal-container { grid-template-columns: minmax(200px, 1fr) 40px max-content; }
+        body.portal-theme-servicos-destaque .portal-search-area { width: 40px; }
+        .portal-dropdown-panel.is-scrollable { max-height: var(--dropdown-available-height); overflow-y: auto; overscroll-behavior: contain; backdrop-filter: none; }
+        .portal-dropdown-panel.is-scrollable .portal-submenu { position: fixed; top: var(--submenu-top, 14px); left: var(--submenu-left, 100%); right: auto; max-height: var(--submenu-height, 70vh); transform: none; overscroll-behavior: contain; }
+    }
+
+    @media (max-width: 1280px) {
+        .portal-container { width: min(100% - 48px, 1690px); }
+        .portal-brand-bar .portal-container { grid-template-columns: 220px minmax(0, 1fr) 160px; gap: 14px; }
+        .portal-brand-logo { width: 220px; height: 72px; }
+        .portal-search-area { width: 160px; }
+        .portal-main-menu { gap: 6px 10px; }
+    }
+
+    @media (min-width: 901px) {
+        body.portal-theme-servicos-destaque .portal-main-menu { flex-wrap: nowrap; }
+        body.portal-theme-servicos-destaque .portal-menu-link { white-space: nowrap; }
+    }
+    @media (min-width: 901px) and (max-width: 1450px) {
+        body.portal-theme-servicos-destaque .portal-brand-bar .portal-container { grid-template-columns: minmax(200px, 1fr) 40px max-content; gap: 10px; }
+        body.portal-theme-servicos-destaque .portal-brand-logo { width: 200px; }
+        body.portal-theme-servicos-destaque .portal-search-area { width: 40px; }
+        body.portal-theme-servicos-destaque .is-search-open .portal-expand-search { position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: max-content; }
+        body.portal-theme-servicos-destaque .portal-main-menu { gap: 4px; }
+        body.portal-theme-servicos-destaque .portal-menu-link { font-size: 14px; padding-inline: 5px; }
+    }
+    @media (min-width: 901px) and (max-width: 1100px) {
+        body.portal-theme-servicos-destaque .portal-brand-bar .portal-container { grid-template-columns: minmax(160px, 1fr) 40px max-content; gap: 8px; }
+        body.portal-theme-servicos-destaque .portal-brand-logo { width: 160px; }
+        body.portal-theme-servicos-destaque .portal-menu-link { font-size: 12px; padding-inline: 4px; }
+    }
+
+    @media (max-width: 900px) {
+        .portal-container { width: min(100% - 28px, 1720px); }
+        .portal-access-top .portal-container { display: grid; grid-template-columns: 1fr; gap: 8px; padding: 8px 0; }
+        .portal-brand-bar .portal-container { min-height: 0; display: flex; flex-direction: column; gap: 10px; padding: 12px 0; }
+        .portal-head-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand toggle" "search search"; gap: 10px 14px; }
+        .portal-brand-mark { grid-area: brand; }
+        .portal-brand-logo { width: 230px; height: auto; }
+        .portal-mobile-toggle { grid-area: toggle; display: inline-flex; align-items: center; justify-content: center; }
+        .portal-search-area { grid-area: search; width: 100%; max-width: none; min-width: 0; flex-basis: auto; }
+        .portal-search-area input { min-height: 38px; font-size: 15px; }
+        .portal-search-area button { font-size: 18px; }
+        .portal-updated { font-size: 13px; }
+        .portal-main-menu { display: none; flex-direction: column; align-items: stretch; justify-content: flex-start; border-top: 1px solid rgba(255,255,255,.36); padding-top: 12px; gap: 6px; }
+        .portal-brand-bar.is-mobile-open .portal-main-menu { display: flex; }
+        .portal-menu-item { white-space: normal; }
+        .portal-menu-link { display: flex; justify-content: space-between; width: 100%; border-radius: 8px; background: rgba(255,255,255,.15); padding: 10px 12px; font-size: 14px; }
+        .portal-dropdown,
+        .portal-submenu { position: static; width: auto; max-height: none; padding: 0; border: 0; background: transparent; box-shadow: none; opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
+        .portal-dropdown { display: none; margin: 4px 0 8px; }
+        .portal-menu-item.is-open > .portal-dropdown,
+        .portal-menu-item:focus-within > .portal-dropdown { display: block; }
+        .portal-dropdown-panel,
+        .portal-submenu { border: 1px solid rgba(15,23,42,.08); border-radius: 8px; background: rgba(255,255,255,.86); padding: 6px; }
+        .portal-dropdown-panel::before,
+        .portal-submenu-label::after,
+        .portal-submenu-item::after { display: none; }
+        .portal-submenu { margin: 4px 0 4px 10px; }
+        .portal-dropdown a,
+        .portal-submenu-label { min-height: 36px; padding: 8px 10px; font-size: 13px; }
+    }
+</style>
+<link rel="stylesheet" href="/theme/mobile-navigation.css?v=3">
+<script src="/theme/portal-dropdown-sizing.js?v=2" defer></script>
+
+<link rel="stylesheet" href="/theme/header-accessibility.css?v=4">
+<script src="/theme/header-accessibility.js?v=1" defer></script>
+<div class="portal-access-top" >
+    <div class="portal-container">
+        <div class="portal-skip-links">
+            <a href="#conteudo">IR PARA O CONTEÚDO [1]</a>
+            <a href="#menu">IR PARA O MENU [2]</a>
+        </div>
+        <div class="portal-utility-links">
+                                                                                        <a href="/transparencia/temas/estrutura">Telefones</a>
+                                                                                                                            <a href="/index.php/transparencia/ouvidoria">Ouvidoria</a>
+                                                                                                                                            <a href="/index.php/transparencia/portal-da-transparencia">Transparência</a>
+                                                                                                                            <button type="button" data-access-action="contrast"  aria-pressed="false" >Contraste</button>
+                                                                                                                            <button type="button" data-access-action="increase" >A+</button>
+                                                                                                                            <button type="button" data-access-action="decrease" >A-</button>
+                                                        </div>
+    </div>
+</div>
+
+<link rel="stylesheet" href="/theme/portal-identity.css?v=5">
+<header class="portal-brand-bar">
+    <div class="portal-container">
+        <div class="portal-head-row">
+            <a class="portal-brand-mark  has-campaign-ribbon    ribbon-overlay " href="/" aria-label="Prefeitura Municipal de Igaracy" style="--ribbon-color:#1766b3;--ribbon-second:#1766b3;--ribbon-size:52px;--ribbon-x:100%;--ribbon-y:41%;--ribbon-rotation:-13deg">
+                <span class="portal-logo-canvas">
+                <img class="portal-brand-logo" src="/brand/igaracy-logo-nova.png" alt="Prefeitura Municipal de Igaracy"  style="width:259px" >
+                <svg class="campaign-ribbon" viewBox="0 0 48 64" aria-label="Laço de campanha" role="img" focusable="false">
+    <path fill="var(--ribbon-color,#c02673)" d="M24 3C11 3 8 15 15 27l7 12 6-7-7-12C17 13 19 9 24 9s7 4 3 11l-7 12 6 7 7-12C40 15 37 3 24 3Z"/>
+    <path fill="var(--ribbon-color,#c02673)" d="M16 25 4 51l12 8 13-23Z"/>
+    <path fill="var(--ribbon-second,var(--ribbon-color,#c02673))" d="m30 24 14 27-12 8-14-23Z"/>
+</svg>
+                </span>
+            </a>
+
+            <button class="portal-mobile-toggle" type="button" aria-controls="menu" aria-expanded="false">Menu</button>
+
+            <div class="portal-search-area">
+                                    <form class="portal-expand-search" action="/buscar" method="get" role="search" aria-label="Busca do cabeçalho">
+                        <div class="portal-search-field" id="portal-search-field" inert>
+                            <input type="search" name="q" placeholder="Buscar no portal" aria-label="Buscar no portal" maxlength="150">
+                        </div>
+                        <button class="portal-search-toggle" type="button" aria-controls="portal-search-field" aria-expanded="false" aria-label="Abrir busca" title="Buscar"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+    </g>
+</svg>
+</button>
+                    </form>
+                            </div>
+        </div>
+
+        <nav id="menu" class="portal-main-menu" aria-label="Menu principal">
+            <div class="portal-mobile-menu-heading"><strong>Explore o portal</strong><button type="button" data-mobile-menu-close aria-label="Fechar menu" title="Fechar menu">×</button></div>
+                                            <div class="portal-menu-item">
+                    <a class="portal-menu-link  no-arrow " href="/" >INÍCIO</a>
+
+                                    </div>
+                                            <div class="portal-menu-item">
+                    <a class="portal-menu-link " href="/secoes/a-cidade"  aria-haspopup="true" aria-expanded="false" >A CIDADE</a>
+
+                                            <div class="portal-dropdown">
+                            <div class="portal-dropdown-panel">
+                                <a class="portal-mobile-overview" href="/secoes/a-cidade">Visão geral · A CIDADE</a>
+                                                                    
+                                                                                                                    <a href="/a-cidade/historia" >HISTÓRIA</a>
+                                                                                                        
+                                                                                                                    <a href="/a-cidade/geografia" >GEOGRAFIA</a>
+                                                                                                        
+                                                                                                                    <a href="/a-cidade/simbolos" >SÍMBOLOS</a>
+                                                                                                        
+                                                                                                                    <a href="/a-cidade/camara" >A CÂMARA</a>
+                                                                                                        
+                                                                                                                    <a href="/a-cidade/prefeito" >PREFEITO</a>
+                                                                                                        
+                                                                                                                    <a href="/a-cidade/vice-prefeito" >VICE-PREFEITO</a>
+                                                                                                        
+                                                                                                                    <a href="/a-cidade/relacao-dos-prefeitos" >RELAÇÃO DOS PREFEITOS</a>
+                                                                                                        
+                                                                                                                    <a href="/a-cidade/turismo-e-cultura" >TURISMO E CULTURA</a>
+                                                                                                </div>
+                        </div>
+                                    </div>
+                                            <div class="portal-menu-item">
+                    <a class="portal-menu-link " href="/secoes/secretarias"  aria-haspopup="true" aria-expanded="false" >SECRETARIAS</a>
+
+                                            <div class="portal-dropdown">
+                            <div class="portal-dropdown-panel">
+                                <a class="portal-mobile-overview" href="/secoes/secretarias">Visão geral · SECRETARIAS</a>
+                                                                    
+                                                                                                                    <a href="/secretarias/gabinete" >GABINETE</a>
+                                                                                                        
+                                                                                                                    <a href="/secretarias/administracao" >ADMINISTRAÇÃO</a>
+                                                                                                        
+                                                                                                                    <a href="/secretarias/financas" >FINANÇAS</a>
+                                                                                                        
+                                                                            <div class="portal-submenu-item">
+                                            <a class="portal-submenu-label" href="/secretarias/acao-social" aria-haspopup="true" aria-expanded="false">AÇÃO SOCIAL</a>
+                                            <div class="portal-submenu">
+                                                <a class="portal-mobile-overview" href="/secretarias/acao-social">Visão geral · AÇÃO SOCIAL</a>
+                                                                                                    
+                                                                                                            <a href="/index.php/estrutura-organizacional/acao-social/conselho-municipal-de-assistencia-social">CONSELHO MUNICIPAL DE ASSISTÊNCIA SOCIAL</a>
+                                                                                                                                                </div>
+                                        </div>
+                                                                                                        
+                                                                            <div class="portal-submenu-item">
+                                            <a class="portal-submenu-label" href="/secretarias/educacao" aria-haspopup="true" aria-expanded="false">EDUCAÇÃO</a>
+                                            <div class="portal-submenu">
+                                                <a class="portal-mobile-overview" href="/secretarias/educacao">Visão geral · EDUCAÇÃO</a>
+                                                                                                    
+                                                                                                            <a href="/transparencia/temas/educacao">PLANO ANUAL DE EDUCAÇÃO</a>
+                                                                                                                                                        
+                                                                                                            <a href="/index.php/estrutura-organizacional/educacao/conselho-municipal-de-educacao">CONSELHO MUNICIPAL DE EDUCAÇÃO</a>
+                                                                                                                                                </div>
+                                        </div>
+                                                                                                        
+                                                                            <div class="portal-submenu-item">
+                                            <a class="portal-submenu-label" href="/secretarias/saude" aria-haspopup="true" aria-expanded="false">SAÚDE</a>
+                                            <div class="portal-submenu">
+                                                <a class="portal-mobile-overview" href="/secretarias/saude">Visão geral · SAÚDE</a>
+                                                                                                    
+                                                                                                            <div class="portal-submenu-item">
+                                                            <a class="portal-submenu-label" href="/index.php/estrutura-organizacional/saude/coronavirus" aria-haspopup="true" aria-expanded="false">CORONAVÍRUS</a>
+                                                            <div class="portal-submenu">
+                                                                <a class="portal-mobile-overview" href="/index.php/estrutura-organizacional/saude/coronavirus">Visão geral · CORONAVÍRUS</a>
+                                                                                                                                    <a href="/index.php/estrutura-organizacional/saude/coronavirus/coronavirus-decretos-decretos">CORONAVÍRUS DECRETOS</a>
+                                                                                                                                    <a href="/index.php/estrutura-organizacional/saude/coronavirus/coronavirus-contratos">CORONAVÍRUS CONTRATOS</a>
+                                                                                                                                    <a href="/index.php/estrutura-organizacional/saude/coronavirus/coronavirus-boletim">CORONAVIRUS BOLETIM</a>
+                                                                                                                                    <a href="/servicos/coronavirus-transparencia-saude">CORONAVÍRUS TRANSPARÊNCIA</a>
+                                                                                                                                    <a href="/servicos/coronavirus-licitacoes-httpstransparenciaelmartecnologiacombrlicitacaotab4ismodalfalsehtab12c22c3filtercovid19ctx201086">CORONAVÍRUS LICITAÇÕES</a>
+                                                                                                                            </div>
+                                                        </div>
+                                                                                                                                                        
+                                                                                                            <a href="/index.php/estrutura-organizacional/saude/plano-de-saude">PLANO DE SAÚDE</a>
+                                                                                                                                                        
+                                                                                                            <a href="/index.php/estrutura-organizacional/saude/servicos-de-saude">SERVIÇOS DE SAÚDE</a>
+                                                                                                                                                        
+                                                                                                            <a href="/index.php/estrutura-organizacional/saude/servicos-terceirizado-escalas">SERVIÇOS TERCEIRIZADO - ESCALAS</a>
+                                                                                                                                                </div>
+                                        </div>
+                                                                                                        
+                                                                            <div class="portal-submenu-item">
+                                            <a class="portal-submenu-label" href="/secretarias/agricultura" aria-haspopup="true" aria-expanded="false">AGRICULTURA</a>
+                                            <div class="portal-submenu">
+                                                <a class="portal-mobile-overview" href="/secretarias/agricultura">Visão geral · AGRICULTURA</a>
+                                                                                                    
+                                                                                                            <a href="/index.php/util/webmail">VTN/RFB - LAUDO TÉCNICO</a>
+                                                                                                                                                </div>
+                                        </div>
+                                                                                                        
+                                                                                                                    <a href="/secretarias/infra-estrutura" >INFRAESTRUTURA</a>
+                                                                                                        
+                                                                            <div class="portal-submenu-item">
+                                            <a class="portal-submenu-label" href="/secretarias/cultura" aria-haspopup="true" aria-expanded="false">CULTURA, ESPORTE E TURISMO</a>
+                                            <div class="portal-submenu">
+                                                <a class="portal-mobile-overview" href="/secretarias/cultura">Visão geral · CULTURA, ESPORTE E TURISMO</a>
+                                                                                                    
+                                                                                                            <a href="/index.php/estrutura-organizacional/cultura/lei-paulo-gustavo2">LEI PAULO GUSTAVO</a>
+                                                                                                                                                        
+                                                                                                            <a href="/index.php/estrutura-organizacional/cultura/lei-aldir-blanc">LEI ALDIR BLANC</a>
+                                                                                                                                                        
+                                                                                                            <a href="/index.php/estrutura-organizacional/cultura/conselho-municipal-de-cultura">CONSELHO MUNICIPAL DE CULTURA</a>
+                                                                                                                                                </div>
+                                        </div>
+                                                                                                </div>
+                        </div>
+                                    </div>
+                                            <div class="portal-menu-item">
+                    <a class="portal-menu-link " href="/secoes/legislacao"  aria-haspopup="true" aria-expanded="false" >LEGISLAÇÃO</a>
+
+                                            <div class="portal-dropdown">
+                            <div class="portal-dropdown-panel">
+                                <a class="portal-mobile-overview" href="/secoes/legislacao">Visão geral · LEGISLAÇÃO</a>
+                                                                    
+                                                                                                                    <a href="/index.php/legislacao/estatuto-do-servidor" >ESTATUTO DO SERVIDOR</a>
+                                                                                                        
+                                                                                                                    <a href="/index.php/legislacao/lai-municipal" >LEI DE ACESSO A INFORMAÇÃO MUNICIPAL</a>
+                                                                                                        
+                                                                                                                    <a href="/documentos/jornal-oficial-19" >JORNAL OFICIAL</a>
+                                                                                                        
+                                                                                                                    <a href="/documentos/leis-28" >LEIS ORDINÁRIAS</a>
+                                                                                                        
+                                                                                                                    <a href="/documentos/leis-complementares" >LEIS COMPLEMENTARES</a>
+                                                                                                        
+                                                                                                                    <a href="/documentos/decretos-31" >DECRETOS</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/ppa-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzeppa" >PPA</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/ldo-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzeldo" >LDO</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/loa-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzeloa" >LOA</a>
+                                                                                                        
+                                                                                                                    <a href="/documentos/projeto-de-lei-134" >PROJETO DE LEI</a>
+                                                                                                </div>
+                        </div>
+                                    </div>
+                                            <div class="portal-menu-item">
+                    <a class="portal-menu-link " href="/secoes/transparencia-fiscal"  aria-haspopup="true" aria-expanded="false" >TRANSPARÊNCIA FISCAL</a>
+
+                                            <div class="portal-dropdown">
+                            <div class="portal-dropdown-panel">
+                                <a class="portal-mobile-overview" href="/secoes/transparencia-fiscal">Visão geral · TRANSPARÊNCIA FISCAL</a>
+                                                                    
+                                                                            <div class="portal-submenu-item">
+                                            <a class="portal-submenu-label" href="/index.php/transparencia/portal-da-transparencia" aria-haspopup="true" aria-expanded="false">PORTAL DA TRANSPARÊNCIA</a>
+                                            <div class="portal-submenu">
+                                                <a class="portal-mobile-overview" href="/index.php/transparencia/portal-da-transparencia">Visão geral · PORTAL DA TRANSPARÊNCIA</a>
+                                                                                                    
+                                                                                                            <a href="/servicos/despesas-orcamentaria-httpssiteseticonscombrportalwsempresamdg4oduxmzkwmdaxnzedespesas">DESPESAS ORÇAMENTÁRIA</a>
+                                                                                                                                                        
+                                                                                                            <a href="/servicos/despesa-extra-orcamentaria-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzedespesa-extra">DESPESA EXTRA ORÇAMENTÁRIA</a>
+                                                                                                                                                        
+                                                                                                            <a href="/servicos/despesas-pagamento-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzepagamentos-empenho">DESPESAS PAGAMENTO</a>
+                                                                                                                                                        
+                                                                                                            <a href="/servicos/receitas-orcamentaria-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzearrecadacao-orcamentaria">RECEITAS ORÇAMENTÁRIA</a>
+                                                                                                                                                        
+                                                                                                            <a href="/servicos/receitas-extra-orcamentarias-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzearrecadacao-extra-orcamentaria">RECEITAS EXTRA ORÇAMENTÁRIAS</a>
+                                                                                                                                                        
+                                                                                                            <a href="/servicos/convenios-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzedados-convenios">CONVÊNIOS</a>
+                                                                                                                                                        
+                                                                                                            <a href="/servicos/pessoal-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzeservidores">PESSOAL</a>
+                                                                                                                                                        
+                                                                                                            <a href="/servicos/contratos-httpstransparenciaelmartecnologiacombrlicitacaoindexcontratostab2ismodalfalsectx201086">CONTRATOS</a>
+                                                                                                                                                </div>
+                                        </div>
+                                                                                                        
+                                                                                                                    <a href="/servicos/coronavirus-transparencia-fiscal" >CORONAVÍRUS TRANSPARÊNCIA</a>
+                                                                                                        
+                                                                                                                    <a href="/index.php/transparencia/e-sic" >e-SIC</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/controle-de-combustivel-httpsiteseticonscombrportalwsempresamdg4oduxmzkwmdaxnze" >CONTROLE DE COMBUSTÍVEL</a>
+                                                                                                        
+                                                                                                                    <a href="/transparencia/temas/estrutura" >ESTRUTURA ORGANIZACIONAL</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/licitacoes-httpstransparenciaelmartecnologiacombrlicitacaoe201086tab1ismodalfalsectx201086" >LICITAÇÕES</a>
+                                                                                                        
+                                                                                                                    <a href="/index.php/transparencia/lai-municipal" >LEI DE ACESSO A INFORMAÇÃO - LAI MUNICIPAL</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/lei-organica-httpscamaraigaracypbgovbrimagesarquivosdocumentos1677675002pdf" >LEI ORGÂNICA</a>
+                                                                                                        
+                                                                                                                    <a href="/index.php/transparencia/mapa-do-site" >MAPA DO SITE</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/rreo-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzerreo" >RREO</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/rgf-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzergf" >RGF</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/pessoal-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzeservidores" >QUADRO DE PESSOAL</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/lai-federal-httpswwwplanaltogovbrccivil-03-ato2019-20222021leil14129htm" >LAI FEDERAL</a>
+                                                                                                        
+                                                                                                                    <a href="/index.php/transparencia/servicos-terceirizado-escalas" >SERVIÇOS TERCEIRIZADO - ESCALAS</a>
+                                                                                                        
+                                                                            <div class="portal-submenu-item">
+                                            <a class="portal-submenu-label" href="/index.php/transparencia/prestacao-de-contas-anual-pca" aria-haspopup="true" aria-expanded="false">PRESTAÇÃO DE CONTAS ANUAL - PCA</a>
+                                            <div class="portal-submenu">
+                                                <a class="portal-mobile-overview" href="/index.php/transparencia/prestacao-de-contas-anual-pca">Visão geral · PRESTAÇÃO DE CONTAS ANUAL - PCA</a>
+                                                                                                    
+                                                                                                            <a href="/index.php/transparencia/prestacao-de-contas-anual-pca/2023">2023</a>
+                                                                                                                                                </div>
+                                        </div>
+                                                                                                </div>
+                        </div>
+                                    </div>
+                                            <div class="portal-menu-item">
+                    <a class="portal-menu-link " href="/secoes/util"  aria-haspopup="true" aria-expanded="false" >ÚTIL</a>
+
+                                            <div class="portal-dropdown">
+                            <div class="portal-dropdown-panel">
+                                <a class="portal-mobile-overview" href="/secoes/util">Visão geral · ÚTIL</a>
+                                                                    
+                                                                                                                    <a href="/servicos/contra-cheque-httpseticonscomcconlinefacespagesinicioxhtml" >CONTRA CHEQUE</a>
+                                                                                                        
+                                                                                                                    <a href="https://www.eticons.com/nfse/api/instituicao/38"  target="_blank" rel="noopener noreferrer" >NOTA FISCAL ELETRÔNICA</a>
+                                                                                                        
+                                                                                                                    <a href="/index.php/util/glossario-e-termos-tecnicos" >GLOSSÁRIO</a>
+                                                                                                        
+                                                                                                                    <a href="/servicos/webmail-httpswwwultramailcombr" >WEBMAIL</a>
+                                                                                                        
+                                                                                                                    <a href="/certidoes" >CERTIDÕES LINKS</a>
+                                                                                                        
+                                                                                                                    <a href="https://igaracy.eticons.net.br/" >PORTAL DO CONTRIBUINTE</a>
+                                                                                                </div>
+                        </div>
+                                    </div>
+                                        <details class="portal-access-menu">
+                    <summary aria-label="Acessibilidade" title="Acessibilidade"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="4" r="2" fill="currentColor" stroke="none"/><path d="M11 8v7h6l3 6 2-1"/><path d="M11 11h5"/><path d="M8 11a5.5 5.5 0 1 0 6.5 7.5"/>
+    </g>
+</svg>
+</summary>
+                    <div class="portal-access-panel">
+                        <div><span>Tamanho da fonte</span><div class="portal-access-controls"><button type="button" data-access-action="decrease" aria-label="Diminuir fonte" title="Diminuir fonte">−</button><button type="button" data-access-action="reset" aria-label="Restaurar fonte" title="Restaurar fonte">Tt</button><button type="button" data-access-action="increase" aria-label="Aumentar fonte" title="Aumentar fonte">+</button></div></div>
+                        <div><span>Alto contraste</span><button type="button" data-access-action="contrast" aria-pressed="false">Ativar</button></div>
+                                                    <button type="button" data-access-action="assistant">Mais recursos de acessibilidade</button>
+                                            </div>
+                </details>
+                    </nav>
+    </div>
+</header>
+<div class="portal-mobile-backdrop" data-mobile-menu-close hidden></div>
+<nav class="portal-bottom-nav" aria-label="Atalhos do portal">
+                <a href="/"  aria-current="page" ><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>
+    </g>
+</svg>
+<span>Início</span></a>
+            <a href="/noticias" ><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+<span>Notícias</span></a>
+            <a href="/documentos" ><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M3 10h18"/>
+    </g>
+</svg>
+<span>Documentos</span></a>
+            <a href="/secoes/transparencia-fiscal" ><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+    </g>
+</svg>
+<span>Transparência</span></a>
+        <button type="button" data-bottom-menu aria-controls="menu" aria-expanded="false" title="Abrir menu"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/>
+    </g>
+</svg>
+<span>Menu</span></button>
+</nav>
+
+<script>
+    (() => {
+        const header = document.querySelector('.portal-brand-bar');
+        const mobileToggle = document.querySelector('.portal-mobile-toggle');
+        const openClass = 'is-open';
+        const menuItems = document.querySelectorAll('.portal-menu-item, .portal-submenu-item');
+        const mobileMedia = window.matchMedia('(max-width: 900px)');
+        const menu = document.querySelector('#menu');
+        const bottomToggle = document.querySelector('[data-bottom-menu]');
+        const backdrop = document.querySelector('.portal-mobile-backdrop');
+        let returnFocus;
+
+        const panelFor = (item) => item.querySelector(':scope > .portal-dropdown, :scope > .portal-submenu');
+        const triggerFor = (item) => item.querySelector(':scope > .portal-menu-link, :scope > .portal-submenu-label');
+
+        const setOpen = (item, isOpen) => {
+            const trigger = triggerFor(item);
+
+            item.classList.toggle(openClass, isOpen);
+            trigger?.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            const panel = panelFor(item);
+            if (panel) panel.inert = mobileMedia.matches && !isOpen;
+        };
+
+        const closeBranch = (item) => {
+            item.querySelectorAll(`.${openClass}`).forEach((child) => setOpen(child, false));
+            setOpen(item, false);
+        };
+
+        const closeSiblings = (item) => {
+            item.parentElement?.querySelectorAll(':scope > .portal-menu-item.is-open, :scope > .portal-submenu-item.is-open').forEach((openItem) => {
+                if (openItem !== item) {
+                    closeBranch(openItem);
+                }
+            });
+        };
+
+        const keepOpen = (item) => {
+            if (! panelFor(item)) {
+                return;
+            }
+
+            closeSiblings(item);
+            setOpen(item, true);
+        };
+
+        menuItems.forEach((item) => {
+            const trigger = triggerFor(item);
+
+            trigger?.addEventListener('click', (event) => {
+                if (! panelFor(item) || ! mobileMedia.matches) {
+                    return;
+                }
+
+                event.preventDefault();
+
+                if (item.classList.contains(openClass)) {
+                    closeBranch(item);
+                    return;
+                }
+
+                keepOpen(item);
+            });
+
+            item.addEventListener('focusin', () => {
+                if (! mobileMedia.matches) {
+                    keepOpen(item);
+                }
+            });
+        });
+
+        const setMobileOpen = (isOpen, source) => {
+            if (isOpen) returnFocus = source || document.activeElement;
+            header?.classList.toggle('is-mobile-open', isOpen);
+            document.body.classList.toggle('portal-menu-visible', isOpen);
+            mobileToggle?.setAttribute('aria-expanded', String(isOpen));
+            bottomToggle?.setAttribute('aria-expanded', String(isOpen));
+            backdrop.hidden = !isOpen;
+            if (isOpen) {
+                menu.setAttribute('role', 'dialog');
+                menu.setAttribute('aria-modal', 'true');
+                menu.querySelector('[data-mobile-menu-close]').focus();
+            } else {
+                menu.removeAttribute('role');
+                menu.removeAttribute('aria-modal');
+                menuItems.forEach(item => closeBranch(item));
+                if (mobileMedia.matches) returnFocus?.focus();
+            }
+        };
+        [mobileToggle, bottomToggle].forEach(toggle => toggle?.addEventListener('click', () => {
+            setMobileOpen(!header.classList.contains('is-mobile-open'), toggle);
+        }));
+        document.querySelectorAll('[data-mobile-menu-close]').forEach(button => button.addEventListener('click', () => setMobileOpen(false)));
+        menuItems.forEach(item => setOpen(item, false));
+        mobileMedia.addEventListener('change', () => setMobileOpen(false));
+
+        document.addEventListener('pointerdown', (event) => {
+            if (event.target.closest('.portal-main-menu') || event.target.closest('.portal-mobile-toggle') || event.target.closest('.portal-bottom-nav')) {
+                return;
+            }
+
+            document.querySelectorAll(`.${openClass}`).forEach((item) => closeBranch(item));
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Tab' && header.classList.contains('is-mobile-open')) {
+                const focusable = [...menu.querySelectorAll('a[href],button')].filter(element => !element.closest('[inert]') && element.getClientRects().length);
+                const first = focusable[0], last = focusable[focusable.length - 1];
+                if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+                else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+            }
+            if (event.key !== 'Escape') {
+                return;
+            }
+
+            document.querySelectorAll(`.${openClass}`).forEach((item) => closeBranch(item));
+            if (header.classList.contains('is-mobile-open')) setMobileOpen(false);
+        });
+    })();
+</script>
+
+    <main id="conteudo">
+        <section class="template-search-hero" aria-label="Busca no portal" style="  --hero-x:50%;  --hero-y:25%;  --hero-zoom:1;  --hero-height:357px;    --hero-mobile-x:50%;  --hero-mobile-y:50%;  --hero-mobile-zoom:1;  --hero-mobile-height:250px;  ">
+                        <div class="container">
+                <strong>O que você procura?</strong>
+                <form action="/buscar" method="get">
+                    <input type="search" name="searchword" placeholder="Digite uma palavra-chave, serviço ou documento" aria-label="Buscar no portal">
+                    <button type="submit">⌕</button>
+                </form>
+                <span>Portal atualizado em 03 de dezembro de 2026 às 20:58</span>
+            </div>
+        </section>
+                    <section class="city-hero" style="  --hero-x:50%;  --hero-y:25%;  --hero-zoom:1;  --hero-height:357px;    --hero-mobile-x:50%;  --hero-mobile-y:50%;  --hero-mobile-zoom:1;  --hero-mobile-height:250px;  " aria-label="Imagem panorâmica de Igaracy">
+                <div class="hero-carousel-layers" data-hero-carousel data-mode="visit" data-interval="5" role="group" aria-label="Fotos de Igaracy">
+            <img class="hero-carousel-image   is-active "
+             src="/theme/servicos-destaque-hero-De8YaW5d1PinKIFox4SGqipHwtdhuwfPEwHoHwDm.png" srcset="/theme/optimized/servicos-destaque-hero-De8YaW5d1PinKIFox4SGqipHwtdhuwfPEwHoHwDm.png.1200.webp 1200w, /theme/optimized/servicos-destaque-hero-De8YaW5d1PinKIFox4SGqipHwtdhuwfPEwHoHwDm.png.1672.webp 1672w" sizes="100vw" fetchpriority="high"             alt="Vista panorâmica de Igaracy" decoding="async"
+            style="  --photo-x:50%;  --photo-y:12%;  --photo-zoom:1;    --photo-mobile-x:50%;  --photo-mobile-y:50%;  --photo-mobile-zoom:1;  ">
+            <img class="hero-carousel-image  "
+             data-src="/theme/servicos-destaque-hero-noite.jpg" data-srcset="/theme/optimized/servicos-destaque-hero-noite.jpg.1200.webp 1200w, /theme/optimized/servicos-destaque-hero-noite.jpg.1672.webp 1672w" aria-hidden="true"             alt="Vista panorâmica de Igaracy" decoding="async"
+            style="  --photo-x:50%;  --photo-y:25%;  --photo-zoom:1;    --photo-mobile-x:50%;  --photo-mobile-y:50%;  --photo-mobile-zoom:1;  ">
+    </div>
+<style>
+    .hero-carousel-layers { position:absolute; inset:0; overflow:hidden; }
+    .template-search-hero .hero-carousel-layers { z-index:0; }
+    body.home-template-cidade-verde .template-search-hero::before { z-index:1; pointer-events:none; }
+    .template-search-hero > .container { position:relative; z-index:2; pointer-events:none; }
+    .template-search-hero > .container :is(input,button,a) { pointer-events:auto; }
+    .hero-carousel-layers .hero-carousel-image { position:absolute; inset:0; z-index:auto; width:100%; height:100%; max-width:none; object-fit:cover; object-position:var(--photo-x,50%) var(--photo-y,50%); transform:scale(var(--photo-zoom,1)); transform-origin:var(--photo-x,50%) var(--photo-y,50%); opacity:0; transition:opacity 700ms ease; }
+    .hero-carousel-layers .hero-carousel-image.is-active { opacity:1; }
+    @media(max-width:760px) {
+        .hero-carousel-layers .hero-carousel-image { object-position:var(--photo-mobile-x,50%) var(--photo-mobile-y,50%); transform:scale(var(--photo-mobile-zoom,1)); transform-origin:var(--photo-mobile-x,50%) var(--photo-mobile-y,50%); }
+    }
+    @media(prefers-reduced-motion:reduce) { .hero-carousel-layers .hero-carousel-image { transition:none; } }
+</style>
+            </section>
+                
+                                    <div class="container hero-search-anchor" style="--hero-search-height: 50px; --hero-search-width: 100%; --hero-search-opacity: 1;">
+                        <form class="service-area-search" action="/buscar" method="get" role="search" aria-label="Busca de serviços e conteúdos">
+                            <button class="service-search-icon" type="submit" aria-label="Pesquisar" title="Pesquisar"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+    </g>
+</svg>
+</button>
+                            <input type="search" name="q" placeholder="O que você está procurando?" aria-label="Buscar serviços e conteúdos" maxlength="150">
+                        </form>
+                </div>
+                        <div class="container home-modules">
+                                                                                <div class="home-module-break" aria-hidden="true"></div>
+                                        <section class="home-module" data-home-module="news" data-module-width="100" style="--module-gap: 32px">
+                        <aside class="latest-box managed-home-news  home-news-without-title " data-managed-news>
+        <div class="latest-news-grid">
+                    <section class="news-feature" data-news-feature aria-label="Notícias em destaque" aria-roledescription="carrossel">
+                                    <a class="latest-card news-feature-slide  is-active " href="/noticias/igaracy-conquista-o-selo-ouro-em-alfabetizacao" style="background-image:url('/storage/contents/gallery/vqmqKlAEAB4GBOsNLZZSuIXhIaX8MMk1wc9aSxKm.jpg');background-position:51% 69%;background-size:cover;background-repeat:no-repeat;background-color:#20282e" data-home-news-id="935" >
+                        <div class="story-caption"><h3>Igaracy conquista o Selo Ouro em Alfabetização!</h3></div>
+                    </a>
+                                    <a class="latest-card news-feature-slide " href="/noticias/prefeitura-de-igaracy-realiza-entrega-de-palmas-aos-agricultores-nesta-sexta-feira-6" style="background-image:url('/storage/contents/gallery/0BkVjOCfSeNFRDhRhC4spQP9cEJEr03onp8wNhcm.jpg');background-position:47% 84%;background-size:cover;background-repeat:no-repeat;background-color:#20282e" data-home-news-id="932"  inert aria-hidden="true" >
+                        <div class="story-caption"><h3>Prefeitura de Igaracy realiza entrega de palmas aos agricultores nesta sexta-feira (6)</h3></div>
+                    </a>
+                                    <a class="latest-card news-feature-slide " href="/noticias/prefeitura-de-igaracy-homenageia-servidores-publicos-pelo-seu-dia" style="background-image:url('/theme/optimized/home-news-B5y3jv6Sp0tM5aoyV14S4kXn72t9RrvN3u4bJa6K.jpg.webp');background-position:51% 85%;background-size:cover;background-repeat:no-repeat;background-color:#20282e" data-home-news-id="931"  inert aria-hidden="true" >
+                        <div class="story-caption"><h3>Prefeitura de Igaracy homenageia servidores públicos pelo seu dia</h3></div>
+                    </a>
+                                                    <div class="news-feature-controls">
+                        <button type="button" data-feature-prev aria-label="Notícia anterior" title="Notícia anterior"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m15 18-6-6 6-6"/>
+    </g>
+</svg>
+</button>
+                        <button type="button" data-feature-next aria-label="Próxima notícia" title="Próxima notícia"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m9 18 6-6-6-6"/>
+    </g>
+</svg>
+</button>
+                    </div>
+                            </section>
+                            <a class="latest-card " href="/noticias/prefeitura-de-igaracy-transfere-ponto-facultativo-para-sexta-feira-30" style="background-image:url('/theme/optimized/home-news-XUOPvM3RJQy6BaEwm0icwAuYQaw6n0FhquQ9Ylf3.png.webp');background-position:50% 13%;background-size:cover;background-repeat:no-repeat;background-color:#20282e" data-home-news-id="927" >
+                                    <img class="news-secondary-photo" src="/theme/optimized/home-news-XUOPvM3RJQy6BaEwm0icwAuYQaw6n0FhquQ9Ylf3.png.webp" style="object-position:50% 13%;object-fit:cover" alt="" width="320" height="180" loading="lazy" decoding="async">
+                                <div class="story-caption"><span class="date-badge">28/10/2026</span><h3>Prefeitura de Igaracy informa alterações no expediente dos dias 29 e 30 de outubro e 2 de novembro</h3></div>
+            </a>
+                    <a class="latest-card " href="/noticias/igaracy-realiza-reuniao-do-forum-municipal-de-educacao" style="background-image:url('/theme/optimized/home-news-rybH3n1UV87qakWyFUgnfOiQrb2uAJzST3l6n2e0.jpg.webp');background-position:50% 50%;background-size:cover;background-repeat:no-repeat;background-color:#20282e" data-home-news-id="925" >
+                                    <img class="news-secondary-photo" src="/theme/optimized/home-news-rybH3n1UV87qakWyFUgnfOiQrb2uAJzST3l6n2e0.jpg.webp" style="object-position:50% 50%;object-fit:cover" alt="" width="320" height="180" loading="lazy" decoding="async">
+                                <div class="story-caption"><span class="date-badge">26/10/2026</span><h3>Igaracy realiza reunião do Fórum Municipal de Educação</h3></div>
+            </a>
+                    <a class="latest-card " href="/noticias/prefeitura-de-igaracy-homenageia-professores-pelo-seu-dia" style="background-image:url('/theme/optimized/home-news-axNjovZVib4afqKDSCdtKjNDFsbGKGzXaTy9Tt4s.png.webp');background-position:50% 50%;background-size:cover;background-repeat:no-repeat;background-color:#20282e" data-home-news-id="928" >
+                                    <img class="news-secondary-photo" src="/theme/optimized/home-news-axNjovZVib4afqKDSCdtKjNDFsbGKGzXaTy9Tt4s.png.webp" style="object-position:50% 50%;object-fit:cover" alt="" width="320" height="180" loading="lazy" decoding="async">
+                                <div class="story-caption"><span class="date-badge">15/10/2026</span><h3>Prefeitura de Igaracy homenageia professores pelo seu dia</h3></div>
+            </a>
+                            <a class="latest-card latest-more" href="/noticias">
+                <span class="latest-more-icon" aria-hidden="true"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                <strong>Central de Notícias</strong>
+                <span class="latest-more-action">Ver mais notícias <span aria-hidden="true">&rarr;</span></span>
+            </a>
+                    </div>
+    </aside>
+                    </section>
+                                                                                <div class="home-module-break" aria-hidden="true"></div>
+                                        <section class="home-module" data-home-module="services" data-module-width="100" style="--module-gap: 32px">
+                        <div class="service-area service-area-without-search">
+                        <div class="service-area-title">
+                            <strong>Serviços mais procurados</strong>
+                            <a href="/index.php/util/carta-de-servicos">Ver mais</a>
+                        </div>
+                    <div class="service-grid">
+                                                                                <a class="service-card" href="/index.php/transparencia/e-sic" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#d1fae5" opacity=".55"/>
+        <g stroke="#79c7b8" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 11v2a2 2 0 0 0 2 2h2l4 4v-4l8-3V8l-8-3v4H5a2 2 0 0 0-2 2Z"/><path d="M19 8a4 4 0 0 1 0 4"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Ouvidoria</strong><small>Solicitações e informação ao cidadão</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/index.php/transparencia/portal-da-transparencia" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#e5e7eb" opacity=".55"/>
+        <g stroke="#9aa0a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9h18"/><path d="M5 9v9"/><path d="M9 9v9"/><path d="M15 9v9"/><path d="M19 9v9"/><path d="M4 18h16"/><path d="M12 3 4 7h16Z"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Portal da Transparência</strong><small>Contas públicas do município</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/servicos/licitacoes-httpstransparenciaelmartecnologiacombrlicitacaoe201086tab1ismodalfalsectx201086" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#f3e8ff" opacity=".55"/>
+        <g stroke="#c4a0cf" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m14 5 5 5"/><path d="m6 13 5 5"/><path d="m8 15 8-8"/><path d="m4 21 5-5"/><path d="m12 3 9 9"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Licitações</strong><small>Editais e procedimentos</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/servicos/contra-cheque-httpseticonscomcconlinefacespagesinicioxhtml" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#e5e7eb" opacity=".55"/>
+        <g stroke="#9aa0a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="4" y="4" width="16" height="6" rx="2"/><rect x="4" y="14" width="16" height="6" rx="2"/><path d="M8 7h.01"/><path d="M8 17h.01"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Portal do Servidor</strong><small>Contracheque e serviços internos</small></span>
+                            </a>
+                                                                                <a class="service-card" href="https://www.eticons.com/nfse/api/instituicao/38"  target="_blank" rel="noopener" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#e5e7eb" opacity=".55"/>
+        <g stroke="#9aa0a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 3h12v18l-3-2-3 2-3-2-3 2Z"/><path d="M9 8h6"/><path d="M9 12h6"/><path d="M9 16h3"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Nota Fiscal</strong><small>NFS-e municipal</small></span>
+                            </a>
+                                                                                <a class="service-card" href="https://radardatransparencia.atricon.org.br/"  target="_blank" rel="noopener" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#e5e7eb" opacity=".55"/>
+        <g stroke="#9aa0a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 19h16"/><path d="M7 16V9"/><path d="M12 16V5"/><path d="M17 16v-4"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Radar da Transparência</strong><small>Transparência pública</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/certidoes" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#dbeafe" opacity=".55"/>
+        <g stroke="#8ecae6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Certidões</strong><small>Pessoa Física e Pessoa Jurídica</small></span>
+                            </a>
+                                                                                <a class="service-card" href="https://igaracy.eticons.net.br/"  target="_blank" rel="noopener" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#dbeafe" opacity=".55"/>
+        <g stroke="#8ecae6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Portal do Contribuinte</strong><small>IPTU, boletos e serviços tributários</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/index.php/transparencia/e-sic" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#d1fae5" opacity=".55"/>
+        <g stroke="#79c7b8" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 17v-6"/><path d="M12 8h.01"/><circle cx="12" cy="12" r="8.5"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>e-SIC</strong><small>Transparência e controle social</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/servicos/despesas-orcamentaria-httpssiteseticonscombrportalwsempresamdg4oduxmzkwmdaxnzedespesas" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#e5e7eb" opacity=".55"/>
+        <g stroke="#9aa0a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 7h16v12H4z"/><path d="M4 11h16"/><path d="M8 15h.01"/><path d="M12 15h4"/><path d="m9 4 3-2 3 2"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Despesa Orçamentária</strong><small>Transparência e controle social</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/servicos/receitas-orcamentaria-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzearrecadacao-orcamentaria" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#e5e7eb" opacity=".55"/>
+        <g stroke="#9aa0a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v14"/><path d="m7 8 5-5 5 5"/><path d="M5 21h14"/><path d="M7 17h10"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Receita Orçamentária</strong><small>Transparência e controle social</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/servicos/contratos-httpstransparenciaelmartecnologiacombrlicitacaoindexcontratostab2ismodalfalsectx201086" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#f3e8ff" opacity=".55"/>
+        <g stroke="#c4a0cf" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h4"/><path d="M4 7v14h11"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Contratos</strong><small>Transparência e controle social</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/servicos/pessoal-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzeservidores" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#d1fae5" opacity=".55"/>
+        <g stroke="#79c7b8" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 21v-2a4 4 0 0 0-8 0v2"/><circle cx="12" cy="8" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 4.13a4 4 0 0 1 0 7.75"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Pessoal</strong><small>Transparência e controle social</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/documentos/prestacao-de-contas-anual-pca-144" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#dbeafe" opacity=".55"/>
+        <g stroke="#8ecae6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>PCA</strong><small>Transparência e controle social</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/servicos/ldo-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzeldo" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#f3e8ff" opacity=".55"/>
+        <g stroke="#c4a0cf" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v18"/><path d="M5 6h14"/><path d="m6 6-3 7h6Z"/><path d="m18 6-3 7h6Z"/><path d="M8 21h8"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>LDO</strong><small>Transparência e controle social</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/servicos/ppa-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzeppa" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#e5e7eb" opacity=".55"/>
+        <g stroke="#9aa0a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 4h14v16H5z"/><path d="M8 8h8"/><path d="M8 12h8"/><path d="M8 16h4"/><path d="M16 16l2 2 3-4"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>PPA</strong><small>Transparência e controle social</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/servicos/loa-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzeloa" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#e5e7eb" opacity=".55"/>
+        <g stroke="#9aa0a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 3h12v18l-3-2-3 2-3-2-3 2Z"/><path d="M9 8h6"/><path d="M9 12h6"/><path d="M9 16h3"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>LOA</strong><small>Transparência e controle social</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/servicos/convenios-httpssiteseticonscombrapiportalmdg4oduxmzkwmdaxnzedados-convenios" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#e5e7eb" opacity=".55"/>
+        <g stroke="#9aa0a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10 6V5a2 2 0 0 1 2-2h0a2 2 0 0 1 2 2v1"/><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 12h16"/><path d="M10 12v2h4v-2"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Convênios</strong><small>Transparência e controle social</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/documentos/jornal-oficial-19" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#dbeafe" opacity=".55"/>
+        <g stroke="#8ecae6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Jornal Oficial</strong><small>Publicações oficiais</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/documentos/leis-28" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#f3e8ff" opacity=".55"/>
+        <g stroke="#c4a0cf" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v18"/><path d="M5 6h14"/><path d="m6 6-3 7h6Z"/><path d="m18 6-3 7h6Z"/><path d="M8 21h8"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Leis Municipais</strong><small>Consulta de leis e normas</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/documentos/decretos-31" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#dbeafe" opacity=".55"/>
+        <g stroke="#8ecae6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M3 10h18"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Decretos</strong><small>Atos e decretos municipais</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/secretarias/educacao" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#dcfce7" opacity=".55"/>
+        <g stroke="#9bd5a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m3 8 9-5 9 5-9 5Z"/><path d="M7 10v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5"/><path d="M21 8v7"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Educação</strong><small>Ações e informações da rede</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/secretarias/saude" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#dcfce7" opacity=".55"/>
+        <g stroke="#9bd5a6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 21s-7-4.5-9-9a5 5 0 0 1 8-5 5 5 0 0 1 8 5c-2 4.5-9 9-9 9Z"/><path d="M12 8v6"/><path d="M9 11h6"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Saúde</strong><small>Serviços, programas e avisos</small></span>
+                            </a>
+                                                                                <a class="service-card" href="/index.php/transparencia/mapa-do-site" >
+                                <span class="service-icon service-icon-color"><svg class="portal-icon portal-icon-color" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 5.5c0 2.2-1.8 4-4 4s-4-1.8-4-4 1.8-4 4-4 4 1.8 4 4Z" fill="#e0f2fe" opacity=".55"/>
+        <g stroke="#8ecae6" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3Z"/><path d="M9 3v15"/><path d="M15 6v15"/>
+    </g>
+</svg>
+</span>
+                                <span><strong>Mapa do site</strong><small>Encontre áreas do portal</small></span>
+                            </a>
+                                            </div>
+</div>
+                    </section>
+                                                                                <div class="home-module-break" aria-hidden="true"></div>
+                                        <section class="home-module" data-home-module="general" data-module-width="0" style="--module-gap: 32px">
+                        <section class="panel editorial-panel">
+                    <h2 class="block-title">Notícias por secretaria</h2>
+                    <div class="department-list">
+                                                    <article class="dept-card">
+                                <h3>Gabinete</h3>
+                                                                    <a class="department-news" href="/index.php/gabinete/igaracy-celebra-64-anos-de-emancipacao-politica">
+                                                                                    <img src="/noticias/913/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Igaracy celebra 64 anos de emancipação política</span>
+                                            <time datetime="2025-12-22">22/12/2025</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/gabinete/torneio-intermunicipal-de-igaracy-inscricoes-abertas">
+                                                                                    <img src="/noticias/908/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>TORNEIO INTERMUNICIPAL DE IGARACY - INSCRIÇÕES ABERTAS!</span>
+                                            <time datetime="2025-05-24">24/05/2025</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/gabinete/prefeito-ednailton-sabino-participa-de-evento-promovido-pelo-tribunal-de-contas-da-uniao">
+                                                                                    <img src="/noticias/907/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Prefeito Ednailton Sabino participa de evento promovido pelo Tribunal de Contas da União</span>
+                                            <time datetime="2025-03-26">26/03/2025</time>                                        </span>
+                                    </a>
+                                                            </article>
+                                                    <article class="dept-card">
+                                <h3>Educação</h3>
+                                                                    <a class="department-news" href="/index.php/educacao/igaracy-conquista-selo-nacional-de-alfabetizacao-e-se-destaca-no-compromisso-com-a-educacao-de-qualidade">
+                                                                                    <img src="/noticias/917/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Rede Municipal de Ensino de Igaracy é contemplada com Selo Ouro de Compromisso com a Alfabetização</span>
+                                            <time datetime="2026-02-10">10/02/2026</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/educacao/aniversario-de-um-ano-do-pacto-alfabetiza-mais-paraiba-e-entrega-do-premio-escola-referencia-em-aprendizagem-e-do-selo-municipio-referencia-em-aprendizagem">
+                                                                                    <img src="/noticias/892/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>ANIVERSÁRIO DE UM ANO DO PACTO ALFABETIZA MAIS PARAÍBA E ENTREGA DO PRÊMIO ESCOLA REFERÊNCIA EM APRENDIZAGEM E DO SELO MUNICÍPIO REFERÊNCIA EM APRENDIZAGEM</span>
+                                            <time datetime="2024-05-10">10/05/2024</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/educacao/conferencia-municipal-de-educacao-igaracy-pb">
+                                                                                    <img src="/noticias/886/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>CONFERÊNCIA MUNICIPAL DE EDUCAÇÃO /IGARACY-PB</span>
+                                            <time datetime="2023-11-02">02/11/2023</time>                                        </span>
+                                    </a>
+                                                            </article>
+                                                    <article class="dept-card">
+                                <h3>Saúde</h3>
+                                                                    <a class="department-news" href="/index.php/saude/coronavirus/2022/thalita-souto-maciel-da-costa">
+                                                                                <span class="department-news-copy"><span>THALITA_SOUTO_MACIEL_DA_COSTA</span>
+                                            <time datetime="2022-04-20">20/04/2022</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/saude/coronavirus/2022/maria-chakla-chagas-silva">
+                                                                                <span class="department-news-copy"><span>MARIA_CHAKLA_CHAGAS_SILVA</span>
+                                            <time datetime="2022-04-20">20/04/2022</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/saude/coronavirus/2022/jose-vicente-de-araujo">
+                                                                                <span class="department-news-copy"><span>JOSE_VICENTE_DE_ARAUJO</span>
+                                            <time datetime="2022-04-20">20/04/2022</time>                                        </span>
+                                    </a>
+                                                            </article>
+                                                    <article class="dept-card">
+                                <h3>Ação Social</h3>
+                                                                    <a class="department-news" href="/index.php/acao-social/prefeitura-de-igaracy-promove-palestra-sobre-combate-e-ao-abuso-sexual-em-criancas-e-adolescentes">
+                                                                                    <img src="/noticias/871/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Prefeitura de Igaracy promove palestra sobre combate e ao abuso sexual em crianças e adolescentes</span>
+                                            <time datetime="2023-05-17">17/05/2023</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/acao-social/prefeitura-de-igaracy-promove-evento-em-homenagem-ao-dia-das-criancas">
+                                                                                    <img src="/noticias/757/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Prefeitura de Igaracy promove evento em homenagem ao Dia das Crianças</span>
+                                            <time datetime="2021-11-09">09/11/2021</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/acao-social/prefeito-de-igaracy-inaugura-um-novo-espaco-anexo-cras">
+                                                                                    <img src="/noticias/758/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Prefeito de Igaracy inaugura um novo espaço anexo CRAS</span>
+                                            <time datetime="2021-10-31">31/10/2021</time>                                        </span>
+                                    </a>
+                                                            </article>
+                                                    <article class="dept-card">
+                                <h3>Cultura</h3>
+                                                                    <a class="department-news" href="/noticias/final-do-campeonato-municipal-de-igaracy-tera-show-de-yuri-alves">
+                                                                                    <img src="/noticias/930/miniatura" style="object-position:47% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Final do Campeonato Municipal de Igaracy terá show de Yuri Alves</span>
+                                            <time datetime="2026-10-07">07/10/2026</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/uncategorised/conselho-municipal-de-cultura">
+                                                                                <span class="department-news-copy"><span>CONSELHO MUNICIPAL DE CULTURA</span>
+                                            <time datetime="2026-06-18">18/06/2026</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/cultura/igaracy-sai-na-frente-e-garante-pagamento-da-pnab-aos-fazedores-de-cultura">
+                                                                                    <img src="/noticias/921/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Igaracy sai na frente e garante pagamento da PNAB aos fazedores de cultura</span>
+                                            <time datetime="2026-05-21">21/05/2026</time>                                        </span>
+                                    </a>
+                                                            </article>
+                                                    <article class="dept-card">
+                                <h3>Administração</h3>
+                                                                    <a class="department-news" href="/index.php/administracao/audiencia-publica-para-elaboracao-da-ldo-e-loa-2027">
+                                                                                    <img src="/noticias/920/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>AUDIÊNCIA PÚBLICA PARA ELABORAÇÃO DA LDO E LOA, 2027</span>
+                                            <time datetime="2026-05-12">12/05/2026</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/administracao/prefeitura-de-igaracy-decreta-ponto-facultativo-nos-dias-16-17-e-18-de-fevereiro">
+                                                                                    <img src="/noticias/918/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Prefeitura de Igaracy decreta Ponto Facultativo nos dias 16, 17 e 18 de fevereiro</span>
+                                            <time datetime="2026-02-13">13/02/2026</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/administracao/prefeitura-de-igaracy-realiza-audiencia-publica-para-debataer-ldo-2024">
+                                                                                    <img src="/noticias/872/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Prefeitura de Igaracy realiza Audiência Pública para debataer LDO 2024</span>
+                                            <time datetime="2023-05-20">20/05/2023</time>                                        </span>
+                                    </a>
+                                                            </article>
+                                                    <article class="dept-card">
+                                <h3>Agricultura</h3>
+                                                                    <a class="department-news" href="/noticias/conselho-municipal-de-desenvolvimento-rural-de-igaracy-elege-nova-diretoria-para-o-bienio-20262027">
+                                                                                    <img src="/noticias/929/miniatura" style="object-position:49% 11%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Conselho Municipal de Desenvolvimento Rural de Igaracy elege nova diretoria para o biênio 2026/2027</span>
+                                            <time datetime="2026-10-09">09/10/2026</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/agricultura/igaracy-marca-presenca-no-encontro-estadual-das-defesas-civis-municipais">
+                                                                                    <img src="/noticias/904/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Igaracy marca presença no Encontro Estadual das Defesas Civis Municipais</span>
+                                            <time datetime="2025-03-07">07/03/2025</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/agricultura/prefeitura-de-igaracy-paga-em-dia-aportes-do-seguro-safra">
+                                                                                    <img src="/noticias/686/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Prefeitura de Igaracy paga em dia aportes do Seguro Safra</span>
+                                            <time datetime="2021-09-08">08/09/2021</time>                                        </span>
+                                    </a>
+                                                            </article>
+                                                    <article class="dept-card">
+                                <h3>Infraestrutura</h3>
+                                                                    <a class="department-news" href="/index.php/infra-estrutura/prefeitura-de-igaracy-entrega-novos-uniformes-para-os-garis">
+                                                                                    <img src="/noticias/768/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Prefeitura de Igaracy entrega novos uniformes para os garis</span>
+                                            <time datetime="2021-11-11">11/11/2021</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/infra-estrutura/comecaram-as-obras-da-2-etapa-do-estadio-municipal-de-futebol-de-igaracy">
+                                                                                    <img src="/noticias/642/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Começaram as obras da 2ª etapa do estádio municipal de futebol de Igaracy</span>
+                                            <time datetime="2021-08-02">02/08/2021</time>                                        </span>
+                                    </a>
+                                                                    <a class="department-news" href="/index.php/infra-estrutura/prefeitura-de-igaracy-realiza-servicos-de-limpezas-e-tapa-buracos-pela-cidade">
+                                                                                    <img src="/noticias/570/miniatura" style="object-position:50% 50%;object-fit:cover" width="56" height="40" alt="" loading="lazy" decoding="async" onerror="this.hidden=true">
+                                                                                <span class="department-news-copy"><span>Prefeitura de Igaracy realiza serviços de limpezas e tapa buracos pela cidade</span>
+                                            <time datetime="2021-06-04">04/06/2021</time>                                        </span>
+                                    </a>
+                                                            </article>
+                                            </div>
+                </section>
+                <section class="portal-instagram" aria-labelledby="portal-instagram-title">
+    <div class="container">
+        <div class="portal-instagram__heading">
+            <h2 id="portal-instagram-title">Instagram da Prefeitura</h2>
+            <a href="https://www.instagram.com/prefeituradeigaracy/" target="_blank" rel="noopener noreferrer">@prefeituradeigaracy</a>
+        </div>
+        <div class="portal-instagram__feed" data-instagram-widget="https://n246.grip.space/api/v1/instagram/widget/178f69102010af3030b062f7f3dbd3cf"></div>
+    </div>
+</section>
+<style>
+    .portal-instagram { padding: 20px 0 0; min-width: 0; }
+    .portal-instagram > .container { width: 100%; margin: 0; }
+    .portal-instagram__heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .portal-instagram__heading h2 { margin: 0; font-size: 20px; line-height: 1.3; }
+    .portal-instagram__heading a { color: var(--portal-accent); font-size: 14px; overflow-wrap: anywhere; }
+    .portal-instagram .container { min-width: 0; }
+    .portal-instagram__feed { width:100%; min-width:0; min-height:240px; }
+    .portal-instagram__feed .grip-ig-widget { max-width:100% !important; }
+    .portal-instagram__feed .grip-ig-gallery { display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px !important; }
+    .portal-instagram__feed .grip-ig-gallery > .grip-ig-item { width:100% !important; min-width:0; aspect-ratio:1 / 1 !important; }
+    .portal-instagram__feed .grip-ig-gallery > .grip-ig-item:nth-child(n+5) { display:none !important; }
+    .portal-instagram__feed .grip-ig-header { flex-wrap:wrap; }
+    @media (max-width: 650px) {
+        .portal-instagram__heading { align-items: flex-start; flex-direction: column; }
+    }
+</style>
+<script src="/theme/portal-instagram.js?v=1" defer></script>
+                    </section>
+                                                                            <section class="home-module" data-home-module="publications" data-module-width="0" style="--module-gap: 32px">
+                        <section class="panel publications-panel">
+                    <h2 class="block-title">Publicações</h2>
+                            <a class="doc-row" href="/documentos/2026-10-27-semana-xliv-edicao-extraordinaria">
+                            <span class="publication-icon" aria-hidden="true"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                            <span class="publication-copy"><span>2026 10 27 Semana XLIV Edição Extraordinária</span><small>2026</small></span>
+                        </a>
+                            <a class="doc-row" href="/documentos/lei-no-766-dispoe-sobre-a-cotratacao-por-tempo-determinado">
+                            <span class="publication-icon" aria-hidden="true"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                            <span class="publication-copy"><span>Lei nº 766 Dispoe sobre a cotratação por tempo determinado</span><small>2026</small></span>
+                        </a>
+                            <a class="doc-row" href="/documentos/2026-10-23-semana-xliii">
+                            <span class="publication-icon" aria-hidden="true"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                            <span class="publication-copy"><span>2026 10 23 Semana XLIII</span><small>2026</small></span>
+                        </a>
+                            <a class="doc-row" href="/documentos/2026-10-16-semana-xlii">
+                            <span class="publication-icon" aria-hidden="true"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                            <span class="publication-copy"><span>2026 10 16 Semana XLII</span><small>2026</small></span>
+                        </a>
+                            <a class="doc-row" href="/documentos/2026-09-25-semana-xxxix-2888">
+                            <span class="publication-icon" aria-hidden="true"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                            <span class="publication-copy"><span>2026 09 25 Semana XXXIX</span><small>2026</small></span>
+                        </a>
+                            <a class="doc-row" href="/documentos/2026-09-17-semana-xxxviii-2887">
+                            <span class="publication-icon" aria-hidden="true"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                            <span class="publication-copy"><span>2026 09 17 Semana XXXVIII</span><small>2026</small></span>
+                        </a>
+                            <a class="doc-row" href="/documentos/2026-09-04-semana-xxxvi-2886">
+                            <span class="publication-icon" aria-hidden="true"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                            <span class="publication-copy"><span>2026 09 04 Semana XXXVI</span><small>2026</small></span>
+                        </a>
+                            <a class="doc-row" href="/documentos/2026-09-01-semana-xxxvi-edicao-extraordinaria-2885">
+                            <span class="publication-icon" aria-hidden="true"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6"/><path d="M10 17h6"/>
+    </g>
+</svg>
+</span>
+                            <span class="publication-copy"><span>2026 09 01 Semana XXXVI Edição Extraordinária</span><small>2026</small></span>
+                        </a>
+                                        <p><a class="publication-more" href="/documentos">Ver todas as publicações</a></p>
+                </section>
+                <section class="panel portal-tv" style="margin-top: 32px" aria-label="TV IGARACY">
+    <h2 class="block-title">TV IGARACY <a class="tv-live-badge" data-live-link hidden target="_blank" rel="noopener">AO VIVO</a></h2>
+    <link rel="stylesheet" href="/theme/tv-live.css?v=1">
+    <div class="tv-live-slot" data-live-slot hidden>
+        <div class="tv-live-player" data-live-player hidden role="region" aria-label="Transmissão ao vivo da Prefeitura">
+            <div class="tv-live-toolbar">
+                <span class="tv-live-badge">AO VIVO</span>
+                <span data-live-title>TV Igaracy</span>
+                <button type="button" data-live-close title="Fechar transmissão" aria-label="Fechar transmissão"><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m6 6 12 12M6 18 18 6"/>
+    </g>
+</svg>
+</button>
+            </div>
+            <div class="tv-live-screen"><div id="tv-live-embed"></div></div>
+            <div class="tv-live-actions">
+                <button type="button" data-live-sound disabled>Ativar som</button>
+                <button type="button" data-live-play hidden>Reproduzir</button>
+                <a data-live-watch target="_blank" rel="noopener">Assistir no YouTube</a>
+            </div>
+        </div>
+    </div>
+    <div class="tv-grid" data-tv-feed="/tv-igaracy/videos" data-live-feed="/tv-igaracy/live">
+                <a class="tv-video" href="https://www.youtube.com/watch?v=FqtWFKuvPeA" target="_blank" rel="noopener">
+            <img src="https://i.ytimg.com/vi/FqtWFKuvPeA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+            <strong>CONCORRÊNCIA PRESENCIAL LICITAÇÃO Nº. 00008/2026</strong>
+        </a>
+                <a class="tv-video" href="https://www.youtube.com/watch?v=5bWUxIK0fZ8" target="_blank" rel="noopener">
+            <img src="https://i.ytimg.com/vi/5bWUxIK0fZ8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+            <strong>PREGÃO PRESENCIAL 00025/2026</strong>
+        </a>
+                <a class="tv-video" href="https://www.youtube.com/watch?v=XIwsQ7XI8-8" target="_blank" rel="noopener">
+            <img src="https://i.ytimg.com/vi/XIwsQ7XI8-8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+            <strong>PREGÃO PRESENCIAL 00024/2026</strong>
+        </a>
+                <a class="tv-video" href="https://www.youtube.com/watch?v=tM-qU8NGkDA" target="_blank" rel="noopener">
+            <img src="https://i.ytimg.com/vi/tM-qU8NGkDA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+            <strong>PREGÃO PRESENCIAL 00023/2026</strong>
+        </a>
+            </div>
+    <p><a class="pill" href="https://www.youtube.com/channel/UCA2vI06b_iY598scWNXZFVQ" target="_blank" rel="noopener">Ver canal no YouTube</a></p>
+</section>
+                <style>
+    @media (min-width: 1024px) {
+        .publications-panel ~ .culture-banners .culture-banner { padding-block: 12px; }
+        .publications-panel ~ .culture-banners .culture-banner img { width: 140px; height: 140px; }
+    }
+</style>
+<section class="container culture-banners" style="margin-top: 32px" aria-label="Destaques institucionais">
+            <a href="/cultura/incentivos/aldir-blanc" class="culture-banner culture-banner-aldir-blanc">
+        <img src="/theme/cultura-aldir-blanc-transparente.webp" alt="" width="225" height="225" loading="lazy">
+        <span class="culture-banner-content"><span class="culture-banner-label">Incentivo à cultura</span><strong>Lei Aldir Blanc</strong><small>Editais, resultados e documentos</small><span class="culture-banner-access">Acessar publicações <span aria-hidden="true">&rarr;</span></span></span>
+    </a>
+        <a href="/cultura/incentivos/paulo-gustavo" class="culture-banner culture-banner-paulo-gustavo">
+        <img src="/theme/cultura-paulo-gustavo-transparente.webp" alt="" width="225" height="225" loading="lazy">
+        <span class="culture-banner-content"><span class="culture-banner-label">Incentivo à cultura</span><strong>Lei Paulo Gustavo</strong><small>Editais, resultados e documentos</small><span class="culture-banner-access">Acessar publicações <span aria-hidden="true">&rarr;</span></span></span>
+    </a>
+            <a href="https://radardatransparencia.atricon.org.br/" class="culture-banner radar-banner" target="_blank" rel="noopener noreferrer">
+        <img src="/theme/radar-transparencia-publica.webp" alt="" width="225" height="225" loading="lazy">
+        <span class="culture-banner-content">
+            <span class="culture-banner-label">Transparência pública</span>
+            <strong>Radar da Transparência Pública</strong>
+            <small>Programa Nacional de Transparência Pública (PNTP)</small>
+            <span class="culture-banner-access">Acessar Radar <span aria-hidden="true">↗</span></span>
+        </span>
+    </a>
+</section>
+                    </section>
+                            </div>
+            </main>
+        <script src="/theme/hero-carousel.js?v=4" defer></script>
+                <script src="/theme/tv-live.js?v=1" defer></script>
+        <script src="/theme/tv-igaracy.js?v=4" defer></script>
+    
+    <footer id="rodape" class="portal-footer">
+    <div class="portal-footer__brand">
+        <a href="/" aria-label="Prefeitura Municipal de Igaracy - início">
+            <img src="/theme/optimized/brasao-transparente.png.540.webp" alt="Brasão oficial de Igaracy" width="270" height="100" loading="lazy">
+        </a>
+    </div>
+    <div class="portal-footer__grid">
+        <div class="portal-footer__institutional">
+            <strong>Institucional</strong>
+            <a href="/informacoes-publicas">Informações públicas</a>
+            <a href="/transparencia/temas/privacidade">Privacidade e proteção de dados</a>
+            <a href="https://radardatransparencia.atricon.org.br/" target="_blank" rel="noopener noreferrer">Radar da Transparência</a>
+            <a href="/secretarias/gabinete">Gabinete</a>
+            <a href="/secretarias/administracao">Administração</a>
+            <a href="/secretarias/educacao">Educação</a>
+            <a href="/secretarias/saude">Saúde</a>
+        </div>
+        <div><strong>Transparência Fiscal</strong><a href="/index.php/transparencia">Transparência</a><a href="/index.php/transparencia/portal-da-transparencia">Portal da Transparência</a><a href="/index.php/transparencia/e-sic">e-SIC</a><a href="/index.php/transparencia/ouvidoria">Ouvidoria</a><a href="/servicos/licitacoes-httpstransparenciaelmartecnologiacombrlicitacaoe201086tab1ismodalfalsectx201086">Licitações</a><a href="/index.php/transparencia/mapa-do-site">Mapa do site</a></div>
+        <div><strong>Legislação</strong><a href="/index.php/legislacao/jornal-oficial">Jornal Oficial</a><a href="/index.php/legislacao/leis">Leis</a><a href="/index.php/legislacao/decretos">Decretos</a><a href="/index.php/legislacao/projeto-de-lei">Projeto de Lei</a></div>
+        <div><strong>A Cidade</strong><a href="/a-cidade/historia">História</a><a href="/a-cidade/simbolos">Símbolos Oficiais</a><a href="/a-cidade/geografia">Geografia</a></div>
+                <div><strong>Útil</strong><a href="/portaldeservicos">Carta de Serviços</a><a href="https://www.eticons.com/nfse/api/instituicao/38" target="_blank" rel="noopener noreferrer">Nota Fiscal Eletrônica</a><a href="/servicos/contra-cheque-httpseticonscomcconlinefacespagesinicioxhtml">Contra Cheque</a><a href="/index.php/util/glossario-e-termos-tecnicos">Acessibilidade</a><a href="/index.php/util/perguntas-frequentes">Perguntas frequentes</a><a href="/transparencia/temas/dados-abertos">Dados abertos</a><a href="/servicos/webmail-httpswwwultramailcombr">Webmail</a></div>
+    </div>
+    <div class="portal-footer__contact">
+        <div><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+    </g>
+</svg>
+<strong>Endereço</strong><p>Rua Pedro Lopes Brasileiro, s/n, Igaracy/PB. CEP: 58775-000.</p></div>
+        <div>
+            <svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 4h10v16H7z"/><path d="M11 17h2"/><path d="M9 7h6"/>
+    </g>
+</svg>
+            <strong>Contato</strong>
+                            <a href="/transparencia/temas/estrutura">Telefones úteis</a>
+                        <a href="/cdn-cgi/l/email-protection#ec8f8382988d9883ac858b8d9e8d8f95c29c8ec28b839ac28e9e"><span class="__cf_email__" data-cfemail="93f0fcfde7f2e7fcd3faf4f2e1f2f0eabde3f1bdf4fce5bdf1e1">[email&#160;protected]</span></a>        </div>
+        <div><svg class="portal-icon portal-icon-line" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+    </g>
+</svg>
+<strong>Horário de atendimento</strong><p>Das 07h às 13h</p></div>
+    </div>
+    <div class="portal-footer__bottom"><p>Prefeitura Municipal de Igaracy</p><a href="#top" data-back-to-top>Voltar ao topo ↑</a></div>
+</footer>
+                    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/theme/accessibility-bridge.js" defer></script>
+        <script id="portal-sienna" src="https://cdn.jsdelivr.net/npm/sienna-accessibility@2.2.333/dist/sienna-accessibility.umd.js" data-asw-lang="pt" data-asw-position="bottom-left" defer></script>
+                <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+        <script src="/theme/vlibras-position.js?v=1" defer></script>
+        <script>
+        (() => {
+
+            if (window.location.hash === '#rodape') {
+                history.replaceState(null, '', window.location.pathname + window.location.search);
+                window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+            }
+
+            const root = document.querySelector('.js-main-news');
+            if (!root) {
+                return;
+            }
+
+            const slides = Array.from(root.querySelectorAll('[data-main-slide]'));
+            if (slides.length <= 1) {
+                return;
+            }
+
+            let current = 0;
+            let timer = null;
+
+            const show = (index) => {
+                current = (index + slides.length) % slides.length;
+                slides.forEach((slide, slideIndex) => {
+                    slide.classList.toggle('is-active', slideIndex === current);
+                });
+            };
+
+            const start = () => {
+                timer = window.setInterval(() => show(current + 1), 5200);
+            };
+
+            const restart = () => {
+                window.clearInterval(timer);
+                start();
+            };
+
+            root.querySelector('[data-main-prev]')?.addEventListener('click', () => {
+                show(current - 1);
+                restart();
+            });
+
+            root.querySelector('[data-main-next]')?.addEventListener('click', () => {
+                show(current + 1);
+                restart();
+            });
+
+            start();
+        })();
+    </script>
+</body>
+</html>

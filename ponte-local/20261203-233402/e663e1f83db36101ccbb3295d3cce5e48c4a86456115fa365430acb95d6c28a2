@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de S&atilde;o Tom&eacute;</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de SAO TOME, SAO TOME" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pmsaotome.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <!-- <link rel="icon" href="https://www.saotome.pr.gov.br/assets/images/brasao-ico.svg" type="image/x-icon" /> -->
+  <link rel="icon" href="https://www.saotome.pr.gov.br/assets/images/brasao_sao_tome.png" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://www.saotome.pr.gov.br/assets/css/animate.min.css">
+  <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/css/uikit.min.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/css/inga_css.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?%20family=%20Open+Sans:wght@300%20&%20family=%20Poppins%20&%20family=%20Quicksand:wght@300%20&%20display=swap" rel="stylesheet">
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/css/conteudo-interno.css" />
+
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.saotome.pr.gov.br/cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.saotome.pr.gov.br/assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.saotome.pr.gov.br/assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M1B9V9PMYE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-M1B9V9PMYE');
+  </script>
+
+</head>
+
+<body style="padding-left: 0; padding-right: 0;">
+  <header>
+    <div class="fundo-topo">
+    <div class="container ">
+        <div class="row topo" uk-scrollspy="cls: uk-animation-slide-right; delay: 300; repeat: false">
+            <div class="infomacao-topo acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 600; repeat: false">
+                <div class="informacao acessibilidade col-lg-12 col-md-10 col-sm-12">
+                    <div class="endereco-topo col-lg-7 col-md-8 col-sm-9 acessibilidade">
+                        <img class="img-endereco" src="https://www.saotome.pr.gov.br/assets/images/local.svg" alt="Endereço">
+                        <span class="titulo-info acessibilidade">PRA&Ccedil;A PROFESSOR PEDRO FECCHIO, 248 - CENTRO - CEP: 87220-000</span>
+                    </div>
+                    <span class="espaco-endereco hidden-sm hidden-xs" style="color:#ffffffa6;">|</span>
+                    <div class="telefone-topo acessibilidade">
+                        <img class="img-telefone" src="https://www.saotome.pr.gov.br/assets/images/telefone.svg" alt="Telefone">
+                        <span class="titulo-info acessibilidade"><strong>(44) 3607.1280</strong></span>
+                    </div>
+                </div>
+                <div class="acessibilidade-topo acessibilidade col-lg-4 col-md-4 col-sm-6">
+                    <div class="space"></div>
+                    <div class="topo-libras">
+                        <span class="dropVlibras">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                                <img class="img-libras" src="https://www.saotome.pr.gov.br/assets/images/libras.svg" alt="Libras">
+                            </a>
+                            <div class="dropVlibras-content">
+                                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                    <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                                </a>
+                                <p class="infoVlibras">
+                                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                                </p>
+                            </div>
+                        </span>
+                    </div>
+                    <span class="espaco-libras hidden-xs" style="color:#ffffffa6;">|</span>
+                    <div class="font-topo location-AB acessibilidade">
+                        <button class="btn-acessibilidade acessibilidade" onClick="fonte('a');"><strong>A+</strong></button>
+                        <button class="btn-acessibilidade acessibilidade" onClick="fonte('d');"><strong>A-</strong></button>
+                    </div>
+                    <div class="contraste-topo acessibilidade">
+                        <button class="btn-acessibilidade" id="contrast"><img class="img-contraste acessibilidade" src="https://www.saotome.pr.gov.br/assets/images/contraste.svg" alt=""></i></button>
+                    </div>
+                    <span class="espaco-contraste hidden-xs" style="color:#ffffffa6;">|</span>
+                    <div class="acessibilidade-icon acessibilidade">
+                        Acessibilidade
+                        <img class="img-cadeira acessibilidade" src="https://www.saotome.pr.gov.br/assets/images/cadeira.svg" alt="Cadeira">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-brasao">
+    <div class="container topo-brasao">
+        <div class="controle-brasao">
+            <div class="pesquisa-topo hidden-xs" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false">
+                <div class="busca-noticia hidden-xs">
+                    <div id="conteudo-pesquisa">
+                        <form class="form-pesquisa" name="buscanews" action="https://www.saotome.pr.gov.br/index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                            <div class="input-group">
+                                <input type="text" class="acessibilidade form-control placeholder1" id="ipt-pesquisa" name="busca" value="" title="Busca Not&iacute;cia">
+                                <span class="input-group-addon">
+                                    <button class="btn-lupa">
+                                        <i class="fa fa-search" aria-hidden="true"></i>
+                                    </button>
+                                </span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+          <!--  <div  uk-scrollspy="cls: uk-animation-slide-bottom; delay: 800; repeat: false">
+                <a href="https://www.saotome.pr.gov.br">
+                    <img src="https://www.saotome.pr.gov.br/assets/images/brasao.png" alt="Brasao" class="img-brasao">
+                </a>
+            </div> -->
+            <div class="acesso-menu" uk-scrollspy="cls: uk-animation-slide-right; delay: 800; repeat: false">
+                <div class="acesso-rapido ">
+                    <li class="dropdown" style="list-style: none;">
+                        <a href="#" class="titulo-acesso dropdown-toggle acessibilidade" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn" style="list-style: none; text-decoration:none">
+                            <span class="titulo-acesso-rapido acessibilidade">ACESSO R&Aacute;PIDO</span>
+                            <i class="fa fa-bars" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="sub-menu">
+                                <a class="sub-titulo" href="https://saotomepr.equiplano.com.br:7430/transparencia/" target="_blank">
+                                    <figure class="titulo-sub-menu">
+                                        <figcaption>Portal da Transpar&ecirc;ncia</figcaption>
+                                    </figure>
+                                    <div class="img">
+                                        <i class="fa fa-bar-chart" aria-hidden="true"></i>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="sub-menu">
+                                <a class="sub-titulo" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1064&sessao=4beaa84aa7d14b" target="_blank">
+                                    <figure class="titulo-sub-menu">
+                                        <figcaption>Di&aacute;rio Oficial</figcaption>
+                                    </figure>
+                                    <div class="img">
+                                        <i class="fa fa-book" aria-hidden="true"></i>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="sub-menu">
+                                <a class="sub-titulo" href="http://177.5.50.196:7477/SysPortal/public/paginaConteudo.xhtml?categoriaId=301" target="_blank">
+                                    <figure class="titulo-sub-menu">
+                                        <figcaption>Licita&ccedil;&otilde;es</figcaption>
+                                    </figure>
+                                    <div class="img">
+                                        <i class="fa fa-file-text" aria-hidden="true"></i>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="sub-menu">
+                                <a class="sub-titulo" href="https://leismunicipais.com.br/prefeitura/pr/sao-tome" target="_blank">
+                                    <figure class="titulo-sub-menu">
+                                        <figcaption>Legisla&ccedil;&atilde;o</figcaption>
+                                    </figure>
+                                    <div class="img">
+                                        <i class="fa fa-clipboard" aria-hidden="true"></i>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="sub-menu">
+                                <a class="sub-titulo" href="http://www.ingadigital.com.br/transparencia/?id_cliente=1064&sessao=b054603368csb0" target="_blank">
+                                    <figure class="titulo-sub-menu">
+                                        <figcaption>Concursos</figcaption>
+                                    </figure>
+                                    <div class="img">
+                                        <i class="fa fa-pencil-square-o" aria-hidden="true"></i>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="sub-menu">
+                                <a class="sub-titulo" href="https://saotomepr.equiplano.com.br:7430/esportal/esportalprincipal.index.logic" target="_blank">
+                                    <figure class="titulo-sub-menu">
+                                        <figcaption>Hollerith</figcaption>
+                                    </figure>
+                                    <div class="img">
+                                        <i class="fa fa-file-text-o" aria-hidden="true"></i>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="sub-menu">
+                                <a class="sub-titulo" href="https://webmail.saotome.pr.gov.br/" target="_blank">
+                                    <figure class="titulo-sub-menu">
+                                        <figcaption>Webmail</figcaption>
+                                    </figure>
+                                    <div class="img">
+                                        <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="sub-menu">
+                                <a class="sub-titulo" href="https://www.esnfs.com.br/" target="_blank">
+                                    <figure class="titulo-sub-menu">
+                                        <figcaption>Iss Online</figcaption>
+                                    </figure>
+                                    <div class="img">
+                                        <i class="fa fa-usd" aria-hidden="true"></i>
+
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="sub-menu">
+                                <a class="sub-titulo" href="https://saotomepr.equiplano.com.br:7430/contribuinte/#/" target="_blank">
+                                    <figure class="titulo-sub-menu">
+                                        <figcaption>Auto Atendimento</figcaption>
+                                    </figure>
+                                    <div class="img">
+                                        <i class="fa fa-user-plus" aria-hidden="true"></i>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="sub-menu">
+                                <a class="sub-titulo" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1064&sessao=c5b3f71a4duvc5" target="_blank">
+                                    <figure class="titulo-sub-menu">
+                                        <figcaption>Ouvidoria</figcaption>
+                                    </figure>
+                                    <div class="img">
+                                        <i class="fa fa-volume-control-phone" aria-hidden="true"></i>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script><div class="fundo-container">
+    <div class="container container-menu">
+        <nav class="navbar navbar-default">
+            <div class="responsivo navbar-header hidden-lg hidden-md">
+                <a href="#openModal" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i class="fa fa-search" aria-hidden="true"></i></a>
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+            <div class="dropdown collapse navbar-collapse no-padding" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav menu-topo-nav">
+                    <li class="dropdown home hidden-sm hidden-xs">
+                        <a href=" https://www.saotome.pr.gov.br"><img src="https://www.saotome.pr.gov.br/assets/images/home1.png"></img></a>
+                    </li>
+                    <li class="acessbilidade dropdown">
+                        <a href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Munic&iacute;pio <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessbilidade dropdown-menu" acessbilidade>
+                                                                <li>
+                                        <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368ncb0&id=1151">
+                                            História                                        </a>
+                                    </li>
+                                                    </ul>
+                    </li>
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Gest&atilde;o Atual <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessbilidade dropdown-menu">
+                            <li><a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+                        </ul>
+                    </li>
+
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Secretarias <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessbilidade dropdown-menu">
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3861">Assessoria Executiva do Gabinete</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=4142">Assessoria Jur&iacute;dica do Gabinete</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3860">Chefe de Gabinete do Prefeito</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3870">Controladoria Interna</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3871">Procuradoria Jur&iacute;dica do Munic&iacute;pio</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3862">Secretaria Municipal de Administra&ccedil;&atilde;o</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3868">Secretaria Municipal de Agricultura, Pecu&aacute;ria, Meio Ambiente e Bem Estar Animal</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3865">Secretaria Municipal de Assist&ecirc;ncia Social</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=4218">Secretaria Municipal de Cultura, Esporte e Turismo</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3866">Secretaria Municipal de Educa&ccedil;&atilde;o</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3864">Secretaria Municipal de Fazenda</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3978">Secretaria Municipal de Obras, Via&ccedil;&atilde;o e Servi&ccedil;os Urbanos</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3863">Secretaria Municipal de Planejamento e Desenvolvimento</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3867">Secretaria Municipal de Sa&uacute;de</a>
+
+                                </li>
+
+                                                    </ul>
+                    </li>
+
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Servi&ccedil;os <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368agb0">Agenda.</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368agb0" target="_blank"> Agenda Cultural</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="https://www.sistemas.cohapar.pr.gov.br/pretendentesOnline/#B" target="_blank"> COHAPAR</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368z5b0" target="_blank"> Galeria de Eventos</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="http://177.5.50.196:7474/esportal/slclicitacao.load.logic" target="_blank"> Licita&ccedil;&otilde;es</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368a2b0" target="_blank"> Links &Uacute;teis</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="http://www.saotome.pr.gov.br/index.php?sessao=b054603368ixb0&id=1283" target="_blank"> Lista de Espera - CMEIS</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368ppb0" target="_blank"> Pap&eacute;is de Parede</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368pdb0" target="_blank"> Plano Diretor</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368ptb0" target="_blank"> Pontos Tur&iacute;sticos</a>
+                                </li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368xab0" target="_blank"> Telefones &Uacute;teis</a>
+                                </li>
+                            
+
+                        </ul>
+                    </li>
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Imprensa <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessibilidade dropdown-menu">
+
+                            <li>
+                                <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368n5b0"></i>&nbsp;Not&iacute;cias</a>
+                            </li>
+                            <li>
+                                <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368ipb0"></i>&nbsp;Informativos</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Contato <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1064&sessao=24e0f33ca7ei24">e-SIC</a></li>
+                            <!-- <li><a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1064&sessao=6d4e437c9euv6d" target="_blank">&nbsp;Ouvidoria</a></li>
+                            <li><a href="https://webmail.saotome.pr.gov.br/">&nbsp;Webmail</a></li> -->
+                        </ul>
+                    </li>
+                    <div class="pesquisa hidden-lg hidden-md hidden-sm hidden-xs">
+                        <a href="#openModal hidden-xs">
+                            <img src="https://www.saotome.pr.gov.br/assets/images/procurar.svg">
+                        </a>
+                    </div>
+                </ul>
+
+            </div>
+
+            <div id="openModal" class="modalDialog">
+                <div> <a href="#close" title="Close" class="close">X</a>
+
+                    <div class="overlay-content">
+                        <form name="buscanews" class="" action="https://www.saotome.pr.gov.brindex.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+                            <div class="col-lg-12 busca">
+                                <input type="text" class="input-text" placeholder="Busca Not&iacute;cia" name="search">
+                                <button type="submit btn-default"><i class="fa fa-search" aria-hidden="true"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    <!-- Popup -->
+	<div id="popup-modal_1" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="#" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/251126170555_cacs_fundeb_jpeg.jpeg" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<div class="fundo-icones">
+    <div class="container container-acesso">
+        <div class="fundo-abas">
+            <div class="lista-item-acesso">
+                <ul class="nav nav-tabs menu-acesso">
+                    <li class="nav-item active"><a data-toggle="tab" href="#cidadao" class=" nav-link acessibilidade menu-acesso-rapido fonte-aba">CIDAD&Atilde;O</a></li>
+                    <li class="nav-item"><a data-toggle="tab" href="#empresa" class=" nav-link acessibilidade menu-acesso-rapido fonte-aba">EMPRESA</a></li>
+                    <li class="nav-item"><a data-toggle="tab" href="#servidor" class=" nav-link acessibilidade menu-acesso-rapido fonte-aba">SERVIDOR</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="icones-fundo">
+        <div class="container icones-container">
+            <div class="tab-content">
+                <div id="cidadao" class="tab-pane fade in active ">
+                    <div class="controle-aba">
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1064&sessao=4beaa84aa7d14b" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/diario.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">DI&Aacute;RIO OFICIAL</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="https://saotomepr.equiplano.com.br:7430/transparencia/" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/transparencia.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">TRANSPAR&Ecirc;NCIA</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="https://saotomepr.equiplano.com.br:7430/transparencia/licitacoes" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/licitacoes.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">LICITA&Ccedil;&Otilde;ES</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="https://leismunicipais.com.br/prefeitura/pr/sao-tome" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/legislacao.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">LEGISLA&Ccedil;&Atilde;O</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1064&sessao=b054603368csb0" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/concursos.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">CONCURSOS</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="https://webmail.saotome.pr.gov.br/" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/webmail.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">WEBMAIL</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="https://saotomepr.equiplano.com.br:7430/contribuinte/#/" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/auto.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">AUTO ATENDIMENTO</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1064&sessao=c5b3f71a4duvc5" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/ouvidoria.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">OUVIDORIA</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/radar-da-transparencia-publica.html" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/radar-saotome.svg" alt="Radar" class="img-icones">
+                                    <p class="titulo-icones">RADAR DA TRANSPAR&Ecirc;NCIA</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368ixb0&id=4351" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/defesa-civil-icon.svg" alt="Radar" class="img-icones">
+                                    <p class="titulo-icones">DEFESA CIVIL</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="empresa" class="tab-pane">
+                    <div class="controle-aba-empresas">
+                        <div class="acesso">
+                            <div class="controle-icones-empresas">
+                                <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368a1b0" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/sala_empreendedor.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">SALA DO EMPREENDEDOR</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones-empresas">
+                                <a href="https://saotomepr.equiplano.com.br:7430/contribuinte/#/" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/auto.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">AUTO ATENDIMENTO</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones-empresas">
+                                <a href="https://www.esnfs.com.br/" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/iss.svg" alt="ISS" class="img-icones">
+                                    <p class="titulo-icones">ISS ONLINE</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="servidor" class="tab-pane">
+                    <div class="controle-aba-servidor">
+                        <div class="acesso">
+                            <div class="controle-icones-servidor">
+                                <a href="https://webmail.saotome.pr.gov.br/" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/webmail.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">WEBMAIL</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones-servidor">
+                                <a href="https://saotomepr.equiplano.com.br:7430/esportal/esportalprincipal.index.logic" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/holerite.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">HOLLERITH</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="https://saotomepr.equiplano.com.br:7430/contribuinte/#/" target="_blank" class="icones">
+                                    <img src="https://www.saotome.pr.gov.br/assets/images/auto.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">AUTO ATENDIMENTO</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="acesso">
+                            <div class="controle-icones">
+                                <a href="http://saotomeprscp.equiplano.com.br:5430/tramitacaoProcesso/#/abertura-processo/entidade/430" target="_blank" class="icones">
+                                    <img style="padding-bottom: 1.1rem;" src="https://www.saotome.pr.gov.br/assets/images/ferias.svg" alt="" class="img-icones">
+                                    <p class="titulo-icones">SOLICITA&Ccedil;&Atilde;O DE F&Eacute;RIAS</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-banner ">
+    <div class="container no-padding ">
+        <div class="row-banner">
+                            <div id="banner-carousel" class="carousel slide" data-ride="carousel" data-anima="esquerda">
+                                        <ol class="carousel-indicators">
+                                                    <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                                                    <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                                            </ol>
+
+                    <div class="carousel-inner">
+                        
+                            <div class="item active" id="banner">
+                                <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368ixb0&id=4346">
+
+
+                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/141026143738_banner_pnab_jpeg.jpeg" title="Banner de Alto Paran&aacute;" class="img-responsive imgBanner" alt="Edital de Chamamento P&uacute;blico N&ordm; 003/2026 - PNAB CICLO 02" style="width: 100%; height: 340px;">
+                                </a>
+                            </div>
+
+                        
+                            <div class="item " id="banner">
+                                <a href="">
+
+
+                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/131025130508_123397585102154164577583996246866353144784280n_jpg.jpg" title="Banner de Alto Paran&aacute;" class="img-responsive imgBanner" alt="pA&Ccedil;O MUNICIPAL" style="width: 100%; height: 340px;">
+                                </a>
+                            </div>
+
+                        
+                    </div>
+                </div>
+                    </div>
+    </div>
+</div>
+<div class="container">
+    <div class="carousel-button-slider btn-slider hidden-xs">
+        <a class="left-slider" href="#banner-carousel" data-slide="prev">
+            <img src="https://www.saotome.pr.gov.br/assets/images/seta_esquerda.svg" alt="Seta para a esquerda do Banner">
+        </a>
+        <a class="right-slider" href="#banner-carousel" data-slide="next">
+            <img src="https://www.saotome.pr.gov.br/assets/images/seta_direita.svg" alt="Seta para a direita do Banner">
+        </a>
+    </div>
+</div>
+<div class="fundo-noticias">
+    <div class="container noticias-container acessibilidade">
+        <div class="titulo-noticia acessibilidade">
+            <h1 class="acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">NOT&Iacute;CIAS EM DESTAQUE</h1>
+        </div>
+        <div class="noticias-lista col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+            <div class="noticias-destaque col-xs-12 col-sm-12 col-md-8 col-lg-8 no-padding">
+                <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                            <div class="item img-container">
+                            <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481530">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/gd_230726114439_jpeg_5_jpg.jpg" alt="Prefeitura de S&atilde;o Tom&eacute; promove caminhada e refor&ccedil;a compromisso com a prote&ccedil;&atilde;o &agrave;s mulheres">
+                                    <figcaption class="acessibilidade">Prefeitura de S&atilde;o Tom&eacute; promove caminhada e refor&ccedil;a compromisso com a prote&ccedil;&atilde;o &agrave;s mulheres</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481529">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/gd_230726103940_jpeg_png.png" alt=" Jovens vereadores tomam posse em S&atilde;o Tom&eacute; e fortalecem a participa&ccedil;&atilde;o da juventude na democracia">
+                                    <figcaption class="acessibilidade"> Jovens vereadores tomam posse em S&atilde;o Tom&eacute; e fortalecem a participa&ccedil;&atilde;o da juventude na democracia</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481489">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/gd_210726123518_assistencia_jpg.jpg" alt="S&Atilde;O TOM&Eacute; APRESENTA O PLANO MUNICIPAL DE ASSIST&Ecirc;NCIA SOCIAL 2026-2029">
+                                    <figcaption class="acessibilidade">S&Atilde;O TOM&Eacute; APRESENTA O PLANO MUNICIPAL DE ASSIST&Ecirc;NCIA SOCIAL 2026-2029</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481475">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/gd_200726110903_whatsapp_image_20260720_at_10_59_44_jpeg.jpeg" alt="S&atilde;o Tom&eacute; avan&ccedil;a com sinaliza&ccedil;&atilde;o e adequa&ccedil;&otilde;es nas ruas recapeadas">
+                                    <figcaption class="acessibilidade">S&atilde;o Tom&eacute; avan&ccedil;a com sinaliza&ccedil;&atilde;o e adequa&ccedil;&otilde;es nas ruas recapeadas</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481435">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/gd_150726170714_forms_1_png.png" alt="Copa itaipu S&atilde;o Tom&eacute; de futsal &eacute; encerrada com sucesso e refor&ccedil;a a import&acirc;ncia das parcerias institucionais">
+                                    <figcaption class="acessibilidade">Copa itaipu S&atilde;o Tom&eacute; de futsal &eacute; encerrada com sucesso e refor&ccedil;a a import&acirc;ncia das parcerias institucionais</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481302">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/gd_090726122737_whatsapp_image_20260708_at_12_02_15_1_jpeg.jpeg" alt="Prefeitura de S&atilde;o Tom&eacute; inicia nova etapa de recapeamento asf&aacute;ltico">
+                                    <figcaption class="acessibilidade">Prefeitura de S&atilde;o Tom&eacute; inicia nova etapa de recapeamento asf&aacute;ltico</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1480765">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/gd_160626135131_whatsapp_image_20260615_at_19_04_30_2_jpeg.jpeg" alt="Escola Municipal 25 de Julho realiza animada Festa Junina em S&atilde;o Tom&eacute;">
+                                    <figcaption class="acessibilidade">Escola Municipal 25 de Julho realiza animada Festa Junina em S&atilde;o Tom&eacute;</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1479334">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/gd_040526154551_whatsapp_image_20260504_at_15_00_36_1_jpeg.jpeg" alt="S&atilde;o Tom&eacute; comemora o dia do trabalhador com inaugura&ccedil;&atilde;o, shows e encontro de carros rel&iacute;quia">
+                                    <figcaption class="acessibilidade">S&atilde;o Tom&eacute; comemora o dia do trabalhador com inaugura&ccedil;&atilde;o, shows e encontro de carros rel&iacute;quia</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1478933">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/gd_090426120025_66666656413519542802986952977554188035434687n_jpg.jpg" alt="Encontro de carros antigos promete movimentar S&atilde;o Tom&eacute; no dia do trabalhador">
+                                    <figcaption class="acessibilidade">Encontro de carros antigos promete movimentar S&atilde;o Tom&eacute; no dia do trabalhador</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1478896">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/gd_080426120056_whatsapp_image_20260408_at_11_43_25_jpeg.jpeg" alt="S&atilde;o Tom&eacute; discute seguran&ccedil;a e monitoramento em reuni&atilde;o com a pol&iacute;cia militar">
+                                    <figcaption class="acessibilidade">S&atilde;o Tom&eacute; discute seguran&ccedil;a e monitoramento em reuni&atilde;o com a pol&iacute;cia militar</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+            <div class="ultimas-noticias col-xs-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="item-ultimas hidden-xs hidden-sm col-md-12 col-lg-4 no-padding">
+
+
+                    <div class="grid-ultimas">
+
+                        
+
+                            <div class="grid-img-0 img-container">
+                                <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1460954"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/161123125257_4021705847235172898090677362763747503570476n_jpg.jpg" alt="">
+                                    <figcaption class="acessibilidade">Teatro educativo ensina crian&ccedil;as sobre alimenta&ccedil;&atilde;o e higiene </figcaption>
+                                </a>
+                            </div>
+                        
+
+                            <div class="grid-img-1 img-container">
+                                <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1460359"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/211023191205_arte_lei_paulo_gustavo_png.png" alt="">
+                                    <figcaption class="acessibilidade">EDITAL DE PREMIA&Ccedil;&Atilde;O/SELE&Ccedil;&Atilde;O DE AGENTES CULTURAIS</figcaption>
+                                </a>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="botao-ver-todas" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+        <div class="custom-btn btn-10">
+            <a id="btn" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">
+                <img class="btn-noticias" src="https://www.saotome.pr.gov.br/assets/images/btn.svg" alt="botao">
+            </a>
+        </div>
+    </div>
+</div>
+<div class="ultimas hidden-xs">
+    <div class="container">
+        <div class="titulo-noticia acessibilidade">
+            <h1 class="especiais acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">&Uacute;LTIMAS NOT&Iacute;CIAS</h1>
+        </div>
+        <div class="noticias-destaques">
+            <div class="ultimas-noticias no-padding">
+                <div class="item-ultimas-destaque no-padding">
+
+
+                    <div class="grid-ultimas-destaque">
+
+                        
+                            <div class="grid-imagem-0 " uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                                <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483861"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/191126101926_jpeg_11_jpg.jpg" alt="">
+                                    <figcaption class="acessibilidade">Defesa Civil de S&atilde;o Tom&eacute; realiza a&ccedil;&atilde;o educativa na Escola Municipal 25 de Julho</figcaption>
+                                </a>
+                            </div>
+                        
+                            <div class="grid-imagem-1 " uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                                <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483154"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/161026152534_cats_jpg.jpg" alt="">
+                                    <figcaption class="acessibilidade">Defesa civil de S&atilde;o Tom&eacute; alerta popula&ccedil;&atilde;o sobre chuvas fortes e riscos de alagamentos</figcaption>
+                                </a>
+                            </div>
+                        
+                            <div class="grid-imagem-2 " uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                                <a href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482645"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1064/170926213522_informcoes_familia_acolhedora_1_png.png" alt="">
+                                    <figcaption class="acessibilidade">Inscri&ccedil;&otilde;es abertas - Fam&iacute;lia acolhedora!</figcaption>
+                                </a>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="botao-ver-todas" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+        <div class="custom-btn btn-10">
+            <a id="btn" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">
+                <img class="btn-noticias" src="https://www.saotome.pr.gov.br/assets/images/btn.svg" alt="botao">
+            </a>
+        </div>
+    </div>
+</div>  </div>
+  <footer>
+    <div class="fundo-rodape-info">
+    <div class="container no-padding">
+        <div class="informacoes-rodape">
+            <div class="alinha-center text-center">
+                <span class="acessibilidade titulo-rodape">Hor&aacute;rio de atendimento das 07:30 &agrave;s 11:30 e das 13:00 &agrave;s 17:00</span>
+            </div>
+        </div>
+    </div>
+</div><div class="rodape-fundo">
+    <div class="container rodape-container">
+        <div class="rodape-menu" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false">
+            <div class="coluna-rodape">
+                <li style="list-style: none" class="acessibilidade rodape-titulo acessibilidade">O MUNIC&Iacute;PIO</li>
+                <ul class="sub-rodape" style="list-style: none;">
+                    
+                            <li class="sub-rodape-titulo">
+                                <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368ncb0&id=1151">
+                                    História                                </a>
+                            </li>
+                                    </ul>
+                <li style="list-style: none" class="acessibilidade rodape-titulo acessibilidade">GEST&Atilde;O ATUAL</li>
+                <ul class="sub-rodape" style="list-style: none;">
+                    <li class="sub-rodape-titulo"><a class="acessibilidade" href="https://www.saotome.pr.gov.brindex.php?sessao=b054603368vpb0">CONHE&Ccedil;A O PREFEITO</a></li>
+                </ul>
+            </div>
+            <div class="coluna-rodape">
+                <li style="list-style: none;" class="acessibilidade  rodape-titulo acessibilidade">SECRETARIAS</li>
+                <ul class="sub-rodape" style="list-style: none;">
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3861">Assessoria Executiva do Gabinete</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=4142">Assessoria Jur&iacute;dica do Gabinete</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3860">Chefe de Gabinete do Prefeito</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3870">Controladoria Interna</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3871">Procuradoria Jur&iacute;dica do Munic&iacute;pio</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3862">Secretaria Municipal de Administra&ccedil;&atilde;o</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3868">Secretaria Municipal de Agricultura, Pecu&aacute;ria, Meio Ambiente e Bem Estar Animal</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3865">Secretaria Municipal de Assist&ecirc;ncia Social</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=4218">Secretaria Municipal de Cultura, Esporte e Turismo</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3866">Secretaria Municipal de Educa&ccedil;&atilde;o</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3864">Secretaria Municipal de Fazenda</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3978">Secretaria Municipal de Obras, Via&ccedil;&atilde;o e Servi&ccedil;os Urbanos</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3863">Secretaria Municipal de Planejamento e Desenvolvimento</a>
+
+                        </li>
+
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368svb0&id=3867">Secretaria Municipal de Sa&uacute;de</a>
+
+                        </li>
+
+                                    </ul>
+            </div>
+            <div class="coluna-rodape">
+                <li style="list-style: none;" class="rodape-titulo acessibilidade">SERVI&Ccedil;OS</a></li>
+                <ul class="sub-rodape" style="list-style: none;">
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368agb0">Agenda.</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368agb0" target="_blank"> Agenda Cultural</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="https://www.sistemas.cohapar.pr.gov.br/pretendentesOnline/#B" target="_blank"> COHAPAR</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368z5b0" target="_blank"> Galeria de Eventos</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="http://177.5.50.196:7474/esportal/slclicitacao.load.logic" target="_blank"> Licita&ccedil;&otilde;es</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368a2b0" target="_blank"> Links &Uacute;teis</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="http://www.saotome.pr.gov.br/index.php?sessao=b054603368ixb0&id=1283" target="_blank"> Lista de Espera - CMEIS</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368ppb0" target="_blank"> Pap&eacute;is de Parede</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368pdb0" target="_blank"> Plano Diretor</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368ptb0" target="_blank"> Pontos Tur&iacute;sticos</a>
+                        </li>
+                                            <li class="sub-rodape-titulo">
+                            <a class="acessibilidade dpdown-font" href="http://ingainformatica.com.br/pmsaotome/www/index.php?sessao=b054603368xab0" target="_blank"> Telefones &Uacute;teis</a>
+                        </li>
+                    
+                </ul>
+            </div>
+            <div class="coluna-rodape">
+                <a href="#" class="rodape-titulo-1 acessibilidade" data-toggle="modal" data-target="#imprensa">IMPRENSA</a>
+                <a href="#" class="rodape-titulo-1 acessibilidade" data-toggle="modal" data-target="#contato">CONTATO</a>
+            </div>
+        </div>
+        <div class="redes">
+            <a href="https://www.facebook.com/pmsaotome" class="facebook">
+                <img src="https://www.saotome.pr.gov.br/assets/images/face.svg" alt="" class="face-img">
+            </a>
+            <a href="" class="twitter">
+                <img src="https://www.saotome.pr.gov.br/assets/images/twiter.svg" alt="" class="twitter-img">
+            </a>
+        </div>
+
+    </div>
+</div>
+<!-- modal imprensa -->
+<div class="container">
+    <div class="modal fade" id="imprensa" role="dialog">
+        <div class="modal-dialog" style="width:150px;">
+            <div class="modal-content" style="width:150px;">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">IMPRENSA</h4>
+                </div>
+                <div class="modal-body">
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368n5b0" target="_blank">
+                            <span class="download">Not&iacute;cias</span>
+                        </a>
+                    </li>
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368ipb0" target="_blank">
+                            <span class="download">Informativos</span>
+                        </a>
+                    </li>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- modal contato -->
+<div class="container">
+    <div class="modal fade" id="contato" role="dialog">
+        <div class="modal-dialog" style="width:150px;">
+            <div class="modal-content" style="width:150px;">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Contato</h4>
+                </div>
+                <div class="modal-body">
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://www.saotome.pr.gov.br/index.php?sessao=b054603368ctb0" target="_blank">
+                            <span class="download">e-SIC</span>
+                        </a>
+                    </li>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="cor-fundo-rodape">
+    <div class="container">
+        <div class="atualiza-rodape">
+            <div class="atualizacao-rodape">
+                <div>
+                    <span>&Uacute;ltima atualiza&ccedil;&atilde;o do site: 25/11/2026 17:05:55</span>
+                </div>
+
+            </div>
+            <div class="logo-inga">
+                <a href="http://www.ingadigital.com.br/">
+                    <img class="img-inga" src="https://www.saotome.pr.gov.br/assets/images/inga-digital.svg" alt="IngaDigital">
+                </a>
+            </div>
+        </div>
+    </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p class="titulo-cookie">
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+      </p>
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="https://www.saotome.pr.gov.br/index.php?sessao=p0" target="_blank">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://www.saotome.pr.gov.br/index.php?sessao=b054603368p0b0&id= -->  </footer>
+  <!-- JAVASCRIPT DO SITE -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.saotome.pr.gov.brassets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.saotome.pr.gov.br/assets/js/main.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://www.saotome.pr.gov.br/assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.saotome.pr.gov.br/assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.saotome.pr.gov.br/assets/flash/js/main.js"></script>
+  <script src="https://www.saotome.pr.gov.br/cookie/caixa.js"></script>
+  <script src="https://www.saotome.pr.gov.br/cookie/main.js"></script>
+  <script src="https://www.saotome.pr.gov.br/assets/js/animacao.js"></script>
+  <script src="https://www.saotome.pr.gov.br/assets/js/bootstrap-dropdownhover.min.js"></script>
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- GOOGLE ANALITICS -->
+  <script>
+    (function(i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r;
+      i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date();
+      a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0];
+      a.async = 1;
+      a.src = g;
+      m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', '', 'auto');
+    ga('send', 'pageview');
+  </script>
+  <script>
+    $(function() {
+      // This will select everything with the class smoothScroll
+      // This should prevent problems with carousel, scrollspy, etc...
+      $('.smoothScroll').click(function() {
+        if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+          var target = $(this.hash);
+          target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+          if (target.length) {
+            $('html,body').animate({
+              scrollTop: target.offset().top
+            }, 1000); // The number here represents the speed of the scroll in milliseconds
+            return false;
+          }
+        }
+      });
+    });
+
+    // Change the speed to whatever you want
+    // Personally i think 1000 is too much
+    // Try 800 or below, it seems not too much but it will make a difference
+  </script>
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.saotome.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://www.saotome.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+</body>
+
+</html>

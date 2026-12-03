@@ -1,0 +1,853 @@
+
+
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Prefeitura Municipal de Pérola D' Oeste - PR - Brasil</title>
+    <link rel="stylesheet" href="/static/uswds/uswds.css">
+    <link rel="stylesheet" href="/static/uswds/custom.css">
+    <link rel="icon" type="image/png" href="/static/uswds/favicon.png" />
+    <script src="/static/uswds/uswds-init.min.js"></script>
+    <script src="/static/jquery-3.3.1.slim.min.js"></script>
+   <script src="/static/js/yearpicker.js" async></script>
+    <link rel="stylesheet" href="/static/css/yearpicker.css">
+    <style>
+.usa-hero {
+    position: relative;
+linear-gradient(to bottom right, 
+rgba(0, 239, 106, 1),      /* #00EF6A - Verde opaco */
+rgba(0, 214, 122, 0.83),   /* #00D67A - Verde menos opaco */
+rgba(0, 190, 141, 0.67),   /* #00BE8D - Verde ainda mais transparente */
+rgba(0, 165, 165, 0.5),    /* #00A5A5 - A metade do caminho para transparente */
+rgba(0, 138, 190, 0.33),   /* #008ABE - Mais para o azul e mais transparente */
+rgba(0, 107, 158, 0.17),   /* #006B9E - Ainda mais azul e quase transparente */
+rgba(0, 76, 127, 0))       /* #004C7F - Azul completamente transparente */
+}
+
+.usa-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0);  /* Camada preta com 30% de opacidade */
+    z-index: 1;
+}
+
+.button-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* You can adjust the space between buttons by modifying this value */
+    flex-wrap: wrap;
+}
+
+.whatsapp:hover{
+    width: 80px;
+}
+.dropdownC {
+  position: relative;
+  display: inline-block;
+  cursor: pointer; /* Indica que é clicável */
+}
+
+.dropdownC:hover {
+  background-color: #f2f2f2; /* Cor de fundo leve no hover */
+}
+
+.dropdown-contentC {
+  display: none;
+  position: absolute;
+  top: 100%; /* Coloca o menu suspenso imediatamente abaixo do botão */
+  left: 0;
+  background-color: #f9f9f9;
+  min-width: 400px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  border-radius: 4px; /* Cantos arredondados */
+  z-index: 1;
+}
+
+.dropdown-item {
+  display: block;
+  padding: 12px 16px; /* Padding maior para facilitar o clique */
+  text-decoration: none; /* Remove o sublinhado */
+  color: #333; /* Cor escura padrão */
+  text-align: left;
+  transition: background-color 0.2s; /* Transição suave */
+  line-height: 1.5;
+}
+
+.dropdown-item:hover {
+  background-color: #e6e6e6; /* Cor de fundo leve no hover */
+}
+
+.dropdownC:hover .dropdown-contentC {
+  display: block;
+}
+    </style>
+  </head>
+  <body>
+<section class="usa-banner" aria-label="Official government website">
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img class="usa-banner__header-flag" src="/static/uswds/br_flag_small.svg" alt="Bandeira do Brasil">
+        </div>
+        <div class="grid-col-fill tablet:grid-col-auto">
+          <p class="usa-banner__header-text">Website oficial da Prefeitura Municipal de Pérola D' Oeste - Paraná - Brasil</p>
+          <p class="usa-banner__header-action" aria-hidden="true">Como saber</p>
+        </div>
+        <button class="usa-accordion__button usa-banner__button"
+          aria-expanded="false" aria-controls="gov-banner">
+          <span class="usa-banner__button-text">Como saber</span>
+        </button>
+      </div>
+    </header>
+    <div class="usa-banner__content usa-accordion__content" id="gov-banner">
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/static/uswds/icon-dot-gov.svg" role="img" alt="" aria-hidden="true">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>
+               Website governamentais oficiais usam .gov
+</strong>
+              <br/>
+              Um website <strong>.gov</strong> pertence a uma organização governamental oficial.
+
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/static/uswds/icon-https.svg" role="img" alt="" aria-hidden="true">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>
+                Websites .gov seguros utilizam HTTPS
+</strong>
+              <br/>
+              Um <strong>cadeado</strong> (
+<span class="icon-lock"><svg xmlns="http://www.w3.org/2000/svg" width="52" height="64" viewBox="0 0 52 64" class="usa-banner__lock-image" role="img" aria-labelledby="banner-lock-title banner-lock-description" focusable="false"><title id="banner-lock-title">Lock</title><desc id="banner-lock-description">A locked padlock</desc><path fill="#000000" fill-rule="evenodd" d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z"/></svg></span>
+) ou <strong>https://</strong> significa que você se conectou com segurança ao site .gov. Compartilhe informações confidenciais apenas em sites oficiais e seguros.
+
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="usa-overlay"></div>
+<section class="usa-nav-container" style="margin-top:5px;margin-bottom:5px;width:100%;display:flex;justify-content:right;padding-bottom: 0; padding-top: 0;">
+  <form class="usa-search" role="search" action="/buscar/" method="get">
+  <label class="usa-sr-only" for="search-field-es"> Buscar </label>
+  <input class="usa-input" id="search-field-es" type="search" name="q" placeholder="Digite um termo" autocomplete="off">
+  <button class="usa-button" type="submit">
+  <span class="usa-search__submit-text">Buscar</span>
+  </button>
+  </form>
+  </section>
+<header class="usa-header usa-header--basic usa-header--megamenu">
+  <div class="usa-nav-container">
+    <div class="usa-navbar">
+  <div class="usa-logo" id="basic-mega-logo">
+    <img src="/static/uswds/logo.png" width="60"/><!--<em style="font-size: 2vh" class="usa-logo__text"><a href="/" title="Página Inicial" aria-label="Página Inicial" class="usa-tooltip" data-position="top" title="Bottom">Pérola D' Oeste</a></em> -->
+  </div>
+  <button class="usa-menu-btn">Menu</button>
+</div>
+<nav aria-label="Primary navigation" class="usa-nav">
+      <button class="usa-nav__close"><img src="/static/uswds/close.svg" role="img" alt="close"></button>
+<ul class="usa-nav__primary usa-accordion">
+    <li class="usa-nav__primary-item">
+        <a class="usa-nav__link usa-current" href="/" ><span>Início</span></a>
+    </li>
+    <li class="usa-nav__primary-item">
+    <button class="usa-accordion__button usa-nav__link" aria-expanded="false" aria-controls="basic-mega-nav-section-one"><span>Atos Públicos</span></button>
+    <div id="basic-mega-nav-section-one" class="usa-nav__submenu usa-megamenu"><div class="grid-row grid-gap-4"><div class="usa-col">
+              <ul class="usa-nav__submenu-list">
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=3m2ffrc3MBXILkGsYB3m4uoIEuBfaKXHkCBjL4YQ60Vh8IlBaTJ952uCEOdMBSwv&ato=aditivo&dt_year_field=2026" class="">Aditivos</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=6idabpMm2PUTskgIVY0xDCdUxAkuUJRWJvY3EIXgt1rAQ4viUqfjQ3N6gkDSqhUn&ato=bolsa+fam%C3%ADlia&dt_year_field=2026" class="">Bolsa Família</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=6VlL3bZg5musaiLatvhNbsDVk0nyhCqaVdIFtL9NHNpEQlo1BG82JOYvWe3ARWGO&ato=concurso&dt_year_field=2026" class="">Concursos</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=6VlL3bZg5musaiLatvhNbsDVk0nyhCqaVdIFtL9NHNpEQlo1BG82JOYvWe3ARWGO&ato=contrato&dt_year_field=2026" class="">Contratos</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=agKu1jqbDU2UrE7Jw98exV9IZ43i1mmTZy7orTAIflX67HKAEkZt5huiBiJkBGCx&ato=conv%C3%AAnio&dt_year_field=2026" class="">Convênios</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=kMV9F0DX7fmLpdgRF2BpNT8yEjfy7Pb794i35ANuJGhX5gTINdsElft8gxVAH9rL&ato=decreto&dt_year_field=2026" class="">Decretos</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=4kkoCgq3YxOMnp6aEaPkuJ5FPwwgu40s7l9bXEfQg04ex5ohRlgRTHvnqpdNJmHO&ato=defesa+civil&dt_year_field=2026" class="">Defesa Civil</a>
+                  </li>
+              </ul>
+            </div><div class="usa-col">
+              <ul class="usa-nav__submenu-list">
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=lL3XnefBI1FBMMruwqOpsyWYqRmJdTjFa3qRNOp8ksANsP4lEBFE0Uhy252LNdzj&ato=di%C3%A1rias&dt_year_field=2026" class="">Diárias</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=PPd55PZxJQ0Y2mLcbWbciyePUVB5bUiBE7AZvp94lhVaIpo3j72rQUzpw9h7Leyf&ato=edital&dt_year_field=2026" class="">Editais</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=zXoF1J3Y1hDxWVivKyAinELfQejU9vgrofLzrjdvDIyJCYVmSJrxV06PssZWJPw5&ato=estagi%C3%A1rios&dt_year_field=2026" class="">Estagiários</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=A8gIZFnalvGtbDo0CowuAN2LXH5PrSFDpqDCpfxHXWBFRG1RKznJ89nlzVLR1cVh&ato=JOVEM+APRENDIZ&dt_year_field=2026" class="">Jovem Aprendiz</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=0qzMKqzcMR3vyLKT4wUlWgnebikAJHvyPIWGa0JJoiYHeOnKcHLAuCIONw0Cj1Lc&ato=lei&dt_year_field=2026" class="">Leis</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=bEhKPOVZziqCthBMCvdJxjxBQoClEBt40WEEfo5wbJlO9keDKG4Y5FSbsCineVJI&ato=licita%C3%A7%C3%A3o&dt_year_field=2026" class="">Licitações</a>
+                  </li>
+                </ul>
+            </div><div class="usa-col">
+              <ul class="usa-nav__submenu-list">
+		   <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=AES2icZks8J1jayTBJTPG8UnshVYowmRLTDw2MTHSoTndVg862Ffzu1SDFpZlVde&ato=plano+diretor&dt_year_field=2026">Plano Diretor</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=AES2icZks8J1jayTBJTPG8UnshVYowmRLTDw2MTHSoTndVg862Ffzu1SDFpZlVde&ato=plano+educacao&dt_year_field=2026" class="">Plano Educação</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=heg6heFFHb2rXD0rgymyxHH5JAyh9sHl6wD0HOPcjCXDDGDioJdN532FlOejJMXZ&ato=portaria&dt_year_field=2026" class="">Portarias</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=GiEzJc3bUnEOt19dbvgClfbGfAwjvshcvA1t9MdIwOz094M4jG7RTBwgROcl5MxQ&ato=resolu%C3%A7%C3%A3o&dt_year_field=2026" class="">Resoluções</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=iceKPgVau7NGj3Iw9KooReguXGYUI32E7uBEfQ5H6yISZ6lnhVfDpAB4zUEWinii&ato=teste+seletivo&dt_year_field=2026" class="">Teste Seletivo</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=094Uat5Jn5Hkr7N6vuZgxbw6Wjqo9MGTPrrOA3fgZwCw7aqXDFQv5xRGyx6qJ6Wx&ato=outro&dt_year_field=2026" class="">Outros</a>
+                  </li>
+                </ul>
+            </div></div></div></li>
+            <li class="usa-nav__primary-item">
+    <button class="usa-accordion__button usa-nav__link" aria-expanded="false" aria-controls="basic-mega-nav-section-two"><span>Conselhos</span></button>
+    <div id="basic-mega-nav-section-two" class="usa-nav__submenu usa-megamenu"><div class="grid-row grid-gap-4"><div class="usa-col">
+              <ul class="usa-nav__submenu-list">
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=eHdp2gdxNrj3G4aiAYxk2OAwy4gRrFKRqj8SFituAilrVolKK97RW93u3iH8SP2Y&conselho=8&dt_year_field=2026" class="">Acompanhamento e Controle do Fundo de Manutenção e Desenvolvimento</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=ETNesSIh0GxjFyXKQQu0Y4Bu3FkUiZJsQvIH5UYeNxzHUS8c014xSp4syTLbJ91z&conselho=7&dt_year_field=2026" class="">Agricultura</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=XDHHyT1Xsbm3miAdadUkhTqG3XbhKBWF9fCabVhUf2orBCLFkouRbeTEybCybLeM&conselho=13&dt_year_field=2026" class="">Alimentação Escolar</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=0S2LgUR9RDNIOCOPdLmpLcQh2D1h4gkDcuXeTW76EuP63WZhnWWWFxjfxRsyvqCK&conselho=15&dt_year_field=2026" class="">AntiDrogas</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=DyreoEBeAa85bqPfxszEICQG9B2v8z0TPamH1GRbn1atqK0HHD9bCXjEEPtMzJi0&conselho=5&dt_year_field=2026" class="">Assistência Social</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=5kMmwqaUzYaw9dePAx83Tg4RY658gZw8hWHP9sqRmPcUoxphKIIANBxPtkwpH9Of&conselho=19&dt_year_field=2026" class="">Defesa Civil</a>
+                  </li>
+                </ul>
+            </div><div class="usa-col">
+              <ul class="usa-nav__submenu-list">
+                <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=dDole93G2RmsP18D3J4GxgdzeFGRoMv9pfjORbjDPIoQ4lj5dUEdrBGxJT78PWNg&conselho=16&dt_year_field=2026" class="">Direitos da Criança e do Adolescente</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=ncnM6onDcz5ts0NliESKz62X2tcWpphlzOifJqDAZq7RHkYNsPshtrvVxHDdQzzs&conselho=12&dt_year_field=2026" class="">Direitos da Mulher</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=HqJd3XGxSd5wn3oJyZ5shi8vqvTZx7RYT2EGGZWuF47UCnzbIaFZbDBtVJkgYh95&conselho=18&dt_year_field=2026" class="">Direitos do Idoso</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=czyQBbiJeWfU6PbRmG9iWqM1fdaEtkCRobtjedyG1Nhil9mjwRJPQLfZKrBVUuUY&conselho=3&dt_year_field=2026" class="">Educação</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=9vI0eRcDqngHn0CXVkzC2ZeLAsEdgFZ8l7DtRTsAdei5CkNp5v99WkHJ5G5uHPhf&conselho=10&dt_year_field=2026" class="">Habitação e Interesse Social</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=5X0NPJwnI6JXewBGMqDBEdRasLf9GvkqhzVgsLMkvXLltQM8WBd8yyk8XZGq7FCx&conselho=6&dt_year_field=2026" class="">Meio Ambiente</a>
+                  </li>
+                </ul>
+            </div>
+            <div class="usa-col">
+              <ul class="usa-nav__submenu-list">
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=Zdlzg8B68VgqQIJXVdL5XXQ6quycZadRbPg2TaR3VMiO52Up5olCRij4VIZtqkvY&conselho=17&dt_year_field=2026" class="">Pessoa com Deficiência</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=0fhXPwTL2vCynV5EWd6VLMSlfrhxUcbbcRcqsy9IPmEWCfg66oGsF7ljKFIOlmti&conselho=11&dt_year_field=2026" class="">Saneamento Básico</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=lFWxlZhLYcYMoghUq32y3S6J6p5nx481xhR0Y1xIL30aDAsmAeC5XdzHBDwEYeq8&conselho=2&dt_year_field=2026" class="">Saúde</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=RnA7XjwnarDWFJcVzLXHdwsRuumhNR993ZvAAlMkXiFkU3nnJWxe7RVPZINye1rg&conselho=4&dt_year_field=2026" class="">Saúde Mental</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=bAipVXrhPopcB1xge055ZbU6POizjmzancdSyZHeCfrAQlIIobFCTwn4k2JQKwRh&conselho=9&dt_year_field=2026" class="">Segurança Alimentar e Nutricional - CONSEA</a>
+                  </li>
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/conselhos/?csrfmiddlewaretoken=HTJN8yE6QlggpCwwpKm75WGwUCdXYHhXTvEgLAU3DciEEWHYzVWEZh9upQEepRz4&conselho=14&dt_year_field=2026" class="">Transporte Escolar</a>
+                  </li>
+                </ul>
+            </div>
+          </div></div></li>
+           <li class="usa-nav__primary-item">
+<button class="usa-accordion__button usa-nav__link" aria-expanded="false" aria-controls="basic-mega-nav-section-four"><span>Secretarias</span></button>
+<div id="basic-mega-nav-section-four" class="usa-nav__submenu usa-megamenu" hidden="">
+<div class="grid-row grid-gap-4">
+<div class="usa-col">
+              <ul class="usa-nav__submenu-list">
+                  <li class="usa-nav__submenu-item">
+                    <a href="https://peroladoeste.pr.gov.br/secretarias/assessoria-de-comunicacao/">Assessoria de comunicação</a>
+                  </li>
+                  <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/assessoria-juridicaprocuradoria-geral/">Assessoria jurídica/procuradoria geral</a></li>
+                  <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/chefia-de-gabinete/">Chefia de gabinete</a></li>
+                  <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/prefeito/">Prefeito</a></li>
+                  <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/secretaria-de-administracaoplanejamento/">Administração/planejamento</a></li>
+                  <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/secretaria-de-agricultura-e-meio-ambiente/">Agricultura e meio ambiente</a></li>
+            </ul>
+</div>
+<div class="usa-col">
+  <ul class="usa-nav__submenu-list">
+     <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/secretaria-de-assistencia-social/">Assistência social</a></li>
+     <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/secretaria-de-educacao/">Educação, cultura e turismo</a></li>
+     <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/secretaria-de-cultura-esporte-e-turismo/">Esporte</a></li>
+     <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/secretaria-de-obras-e-servicos-urbanos/">Obras e serviços urbanos</a></li>
+     <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/secretaria-de-saude/">Saúde</a></li>
+     <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/secretaria-de-servicos-rodoviarios/">Serviços rodoviários</a></li>
+  </ul>
+</div>
+<div class="usa-col">
+   <ul class="usa-nav__submenu-list">
+      <li class="usa-nav__submenu-item"><a href="https://peroladoeste.pr.gov.br/secretarias/vice-prefeito/">Vice-prefeito</a></li>
+   </ul>
+</div></div>
+</li>
+            <li class="usa-nav__primary-item">
+                <a class="usa-nav__link" href="https://peroladoeste.pr.gov.br/atendimento/"><span>Ouvidoria</span></a>
+            </li>
+<!--
+            <li class="usa-nav__primary-item">
+              <a class="usa-nav__link" href="https://peroladoeste.pr.gov.br/atendimento/pronunciamentos"><span>Contato</span></a>
+          </li>
+-->
+	    <li class="usa-nav__primary-item">
+                <a class="usa-nav__link" href="/cemiterio"><span>Cemitério</span></a>
+            </li>
+<!--
+	    <li class="usa-nav__primary-item">
+                <a class="usa-nav__link" href="https://webmail.peroladoeste.pr.gov.br"><span>Webmail</span></a>
+            </li>
+--> 
+       </ul>
+</nav>
+  </div>
+</header>
+
+<main id="main-content">
+    <section class="usa-hero" aria-label="Introduction">
+    <div class="grid-container">
+      <div class="usa-hero__callout">
+        <h1 class="usa-hero__heading"><span class="usa-hero__heading--alt">Terra querida:</span>Pérola D' Oeste.<br/>
+        </h1><p>Uma jóia rara e tão formosa, tão pujante que outra igual não há.</p><!--<br><a class="usa-button usa-tooltip" data-position="top" title="Conheça a nossa história" href="javascript:void(0)">Conheça a nossa história</a>-->
+      </div>
+    </div>
+  </section>
+  <!-- Covid begin -->
+  <section class="usa-site-alert usa-site-alert--mint usa-site-alert--slim" aria-label="Site alert">
+      <div class="usa-alert">
+        <div class="usa-alert__body">
+          <p class="usa-alert__text"><strong>COMUNICADO IMPORTANTE</strong>: Emissão de Notas Fiscais de Serviços (NFS-e) <a class="usa-link usa-tooltip" data-position="top" title="Ver comunicado" href="/media/COMUNICADO.pdf" target="_blank">veja aqui</a>
+      </div>
+    </section>
+    <section class="usa-site-alert usa-site-alert--mint usa-site-alert--slim border-top" aria-label="Site Alert">
+      <div class="usa-alert">
+          <div class="usa-alert__body">
+             <p class="usa-alert__text"><strong>CONSULTA PÚBLICA</strong>: Plano Municipal de Educação <a class="usa-link usa-tooltip" data-postion="top" title="Responda aqui" target="_blank" href="https://sicade.lovable.app/formulario/consulta-pme">responda aqui</a>
+          </div>
+      </div>
+    </section> 
+    <!-- Covid end -->
+
+<div class="button-row" style="text-align: center; padding-top: 1rem;">
+    <a class="usa-button usa-button--outline  usa-tooltip" data-position="bottom" title="Leis Municipais" target="_blank" href="https://leismunicipais.com.br/camara/pr/peroladoeste">Leis Municipais</a>
+    
+<!--
+<div class="dropdownC usa-button usa-button--outline usa-tooltip__trigger" data-position="bottom">
+    <span>Secretarias</span>
+    <div class="dropdown-contentC">
+        
+        <a class="dropdown-item" href="/secretarias/assessoria-de-comunicacao">Assessoria De Comunicação</a>
+        
+        <a class="dropdown-item" href="/secretarias/assessoria-juridicaprocuradoria-geral">Assessoria Jurídica/Procuradoria Geral</a>
+        
+        <a class="dropdown-item" href="/secretarias/chefia-de-gabinete">Chefia De Gabinete</a>
+        
+        <a class="dropdown-item" href="/secretarias/prefeito">Prefeito</a>
+        
+        <a class="dropdown-item" href="/secretarias/secretaria-de-administracaoplanejamento">Secretaria De Administração/Planejamento</a>
+        
+        <a class="dropdown-item" href="/secretarias/secretaria-de-agricultura-e-meio-ambiente">Secretaria De Agricultura E Meio Ambiente</a>
+        
+        <a class="dropdown-item" href="/secretarias/secretaria-de-assistencia-social">Secretaria De Assistência Social</a>
+        
+        <a class="dropdown-item" href="/secretarias/secretaria-de-educacao">Secretaria De Educação, Cultura E Turismo</a>
+        
+        <a class="dropdown-item" href="/secretarias/secretaria-de-cultura-esporte-e-turismo">Secretaria De Esporte</a>
+        
+        <a class="dropdown-item" href="/secretarias/secretaria-de-obras-e-servicos-urbanos">Secretaria De Obras E Serviços Urbanos</a>
+        
+        <a class="dropdown-item" href="/secretarias/secretaria-de-saude">Secretaria De Saúde</a>
+        
+        <a class="dropdown-item" href="/secretarias/secretaria-de-servicos-rodoviarios">Secretaria De Serviços Rodoviários</a>
+        
+        <a class="dropdown-item" href="/secretarias/vice-prefeito">Vice-Prefeito</a>
+        
+    </div>
+</div>
+-->
+
+    <a class="usa-button usa-button--outline usa-tooltip" data-position="bottom" title="Holerites" href="https://perolaoeste.e-publica.net/e-servidor/web/">Holerites</a>
+<!--    
+    <a class="usa-button usa-button--outline usa-tooltip" data-position="bottom" title="Transparência Consórcio" href="https://transparencia.e-publica.net/">Transparência Consórcio</a>
+-->
+</div>
+<!--
+  <section class="grid-container" style="background-color: #1c892d; margin-top: 20px;">
+    <a href="https://peroladoeste.pr.gov.br/media/Rel.RDR_ADM_PDO_03-2025_-_1.pdf" target="_blank" style="text-decoration: none">
+    <div class="grid-row" style="width: 100%;display: flex; justify-content: center; align-items: center; width: 100%;">
+      <div class="tablet:grid-col"> 
+        <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; color:white">          
+          <h2 style="margin: 0;">PESQUISA DE OPINIÃO 2025</h2>
+<h3 style="margin: 0;text-align: center; margin-top:10px;">Avaliação da Administração Municipal</h3>
+        </div>
+      </div>
+      <div class="tablet:grid-col"> 
+        <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap;">          
+          <svg class="usa-icon" aria-hidden="true" focusable="false" role="img" style="font-size: 10vh; color: white">
+            <use xlink:href="/static/uswds/sprite.svg#people"></use>
+          </svg>
+         <h1 style="color: white">CLIQUE AQUI</h1>         
+        </div>
+      </div>      
+    </div>  
+    </a>
+  </section>
+-->   
+<!-- <section class="grid-container" style="margin-top: 2rem;">    
+    <div class="grid-row" style="display: flex; justify-content: center; align-items: center; width: 100%;">
+      <h3>VACINÔMETRO </h3>
+      <div class="tablet:grid-col"> 
+        <div style="display: flex; justify-content: center; align-items: center;  flex-wrap: wrap;">          
+          <span style="font-size: 1.5vh;">1º DOSE</span>
+          <div style="flex-basis: 100%; height: 0;"></div>          
+          <span style="font-size: 3vh; font-weight: bold;">5257</span>
+        </div>
+      </div>
+      <div class="tablet:grid-col"> 
+        <div style="display: flex; justify-content: center; align-items: center;  flex-wrap: wrap;">          
+          <span style="font-size: 1.5vh;">2º DOSE</span>
+          <div style="flex-basis: 100%; height: 0;"></div>          
+          <span style="font-size: 3vh; font-weight: bold;">5059</span>
+        </div>
+      </div>
+<div class="tablet:grid-col">
+        <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap;">
+          <span style="font-size: 1.5vh;">3º DOSE</span>
+          <div style="flex-basis: 100%; height: 0;"></div>
+          <span style="font-size: 3vh; font-weight: bold;">3103</span>
+        </div>
+      </div>
+
+<div class="tablet:grid-col">
+        <div style="display: flex; justify-content: center; align-items: center;  flex-wrap: wrap;">
+          <span style="font-size: 1.5vh;">4º DOSE</span>
+          <div style="flex-basis: 100%; height: 0;"></div>
+          <span style="font-size: 3vh; font-weight: bold;">904</span>
+        </div>
+      </div>
+      <div class="tablet:grid-col"> 
+        <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap;">          
+          <span style="font-size: 1.5vh;">CONFIRMADOS</span>
+          <div style="flex-basis: 100%; height: 0;"></div>          
+          <span style="font-size: 3vh; font-weight: bold;">1557</span>
+        </div>
+      </div>
+      <div class="tablet:grid-col"> 
+        <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap;">          
+          <span style="font-size: 1.5vh;">CURADOS</span>
+          <div style="flex-basis: 100%; height: 0;"></div>          
+          <span style="font-size: 3vh; font-weight: bold;">1530</span>
+        </div>
+      </div>
+      <div class="tablet:grid-col"> 
+        <div style="display: flex; justify-content: center; align-items: center;  flex-wrap: wrap;">          
+          <span style="font-size: 1.5vh;">ATIVOS</span>
+          <div style="flex-basis: 100%; height: 0;"></div>          
+          <span style="font-size: 3vh; font-weight: bold;">27</span>
+        </div>
+      </div>
+      <div class="tablet:grid-col"> 
+        <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap;">          
+          <span style="font-size: 1.5vh;">ÓBITOS</span>
+          <div style="flex-basis: 100%; height: 0;"></div>          
+          <span style="font-size: 3vh; font-weight: bold;">14</span>
+        </div>
+      </div>
+    </div>
+  </section> -->
+     <section class="grid-container usa-section" >
+      <div class="grid-row grid-gap">
+        <div class="tablet:grid-col-4">
+          <h2 class="font-heading-xl margin-top-0 tablet:margin-bottom-0">Serviços para o Cidadão</h2>
+          <img src="/static/uswds/services-texture.svg" />
+        </div>
+    <div class="tablet:grid-col-8 usa-prose">
+          <div class="grid-container">
+              <div class="grid-row">
+                <div class="tablet:grid-col">                  
+                  <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Consulte ou emita alvarás" onclick="window.open('http://cidadao-peroladooeste.e-publica.net/peroladooeste_cidadaoweb/jsp/alvara/emissao.jsp', '_blank')">
+                  <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                      <use xlink:href="/static/uswds/sprite.svg#account_balance"></use>
+                  </svg>
+                  <span>Alvará</span>
+                  </button>
+                </div>
+                <div class="tablet:grid-col">                  
+                  <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Consulte ou emita boletos" onclick="window.open('http://cidadao-peroladooeste.e-publica.net/peroladooeste_sefaz/jsp/externo/debitoContigencia/consulta.jsp', '_blank')">
+                      <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#attach_money"></use>
+                        </svg>
+                  <span>Boletos</span>
+                  </button>
+                </div>
+                <div class="tablet:grid-col">                  
+                  <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Acesse o diário eletrônico" onclick="window.open('http://www.diariomunicipal.com.br/amp/pesquisar?entidadeUsuaria=Prefeitura+Municipal+de+P%C3%A9rola+D%27Oeste&titulo=&nome_orgao=&dataInicio=&dataFim=&Enviar=&_token=KnPC3f-df894OHMMsmJnxcuocr5tOyN385LqXdEs-oU', '_blank')">
+                      <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#local_library"></use>
+                        </svg>
+                  <span>Diário Eletrônico</span>
+                  </button>
+                </div>
+              </div>
+          </div>
+          <div class="grid-container padtop2">
+              <div class="grid-row">
+                <div class="tablet:grid-col">                  
+                  <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Acesse o e-SIC" onclick="window.open('https://peroladoeste.pr.gov.br/atendimento/', '_blank')">
+                      <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#info_outline"></use>
+                        </svg>
+                  <span>e-SIC</span>
+                  </button>
+                </div>
+                <div class="tablet:grid-col">                  
+                  <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Consulte licitações" onclick="window.open('https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=bEhKPOVZziqCthBMCvdJxjxBQoClEBt40WEEfo5wbJlO9keDKG4Y5FSbsCineVJI&ato=licita%C3%A7%C3%A3o&dt_year_field=2020', '_blank')">
+                      <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#priority_high"></use>
+                        </svg>
+                  <span>Licitações</span>
+                  </button>
+                </div>
+                <div class="tablet:grid-col">                  
+                  <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Consulte negativas" onclick="window.open('http://cidadao-peroladooeste.e-publica.net/peroladooeste_sefaz/jsp/cnd/index.jsp', '_blank')">
+                      <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#check"></use>
+                        </svg>
+                  <span>Negativas</span>
+                  </button>
+                </div>
+              </div>
+          </div>
+          <div class="grid-container padtop2">
+              <div class="grid-row">
+                <div class="tablet:grid-col">                  
+                  <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Consulta ou emita notas" onclick="window.open('http://nfse1.publica.inf.br/peroladooeste_nfse/', '_blank')">
+                      <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#credit_card"></use>
+                        </svg>
+                  <span>Nota Eletrônica</span>
+                  </button>
+                </div>
+                <div class="tablet:grid-col">                  
+                  <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Acesse o portal" onclick="window.open('https://transparencia.e-publica.net/epublica-portal/#/perola_oeste/portal?entidade=1510', '_blank')">
+                        <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#search"></use>
+                        </svg>
+                  <span>Transparência</span>
+                  </button>
+                </div>
+                <div class="tablet:grid-col">                  
+                  <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Acesse os tributos" onclick="window.open('http://cidadao-peroladooeste.e-publica.net/peroladooeste_cidadaoweb/', '_blank')">
+                      <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#topic"></use>
+                        </svg>
+                  <span>Tributos</span>
+                  </button>
+                </div>
+              </div>
+</div>
+<div class="grid-container padtop2">
+<div class="grid-row">
+          <div class="tablet:grid-col">
+              <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Acesse o plano diretor" onclick="window.open('https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=AES2icZks8J1jayTBJTPG8UnshVYowmRLTDw2MTHSoTndVg862Ffzu1SDFpZlVde&ato=plano+diretor&dt_year_field=2023', '_blank')">
+                      <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#topic"></use>
+                        </svg>
+                  <span>Plano Diretor</span>
+                  </button>
+      </div>          
+<div class="tablet:grid-col">
+              <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Sala do Empreendedor" onclick="window.open('https://salas-apps.pr.sebrae.com.br/consulta.php?cidade=203', '_blank')">
+                      <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#topic"></use>
+                        </svg>
+                  <span>Sala do Empreendedor</span>
+                  </button>
+      </div>
+<div class="tablet:grid-col">
+              <button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="Acesse o plano de contratação anual" onclick="window.open('https://peroladoeste.pr.gov.br/media/PLANO_DE_CONTRATACAO_ANUAL_2026_novembro_.pdf', '_blank')" >
+                      <svg class="usa-icon--size-6" aria-hidden="true" focusable="false" role="img">
+                          <use xlink:href="/static/uswds/sprite.svg#topic"></use>
+                        </svg>
+                  <span>Plano de Contratação Anual</span>
+                  </button>
+      </div>
+</div>
+</div>
+<!-- SAFE -->
+<div class="grid-container padtop2"><div class="grid-row"><div class="">
+<!--
+<button class="usa-button usa-button--accent-cool center sizedb usa-tooltip" data-position="top" title="PMGIRS" onclick="window.open('https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=6VlL3bZg5musaiLatvhNbsDVk0nyhCqaVdIFtL9NHNpEQlo1BG82JOYvWe3ARWGO&ato=pmgirs&dt_year_field=2025', '_blank')">
+<span>PMGIRS</span>
+<-->
+</div> </div></div>
+<!-- SAFE -->
+    </section>
+
+<!-- <section class="grid-container" id="news">
+
+<h2 class="font-heading-xl margin-top-0">Notícias</h2>
+
+<ul class="usa-card-group">
+  
+  <li class="tablet:grid-col-4 usa-card">
+    <div class="usa-card__container">
+      <header class="usa-card__header">
+        <h3><a style="text-decoration: none;color:#162e51" href="https://www.peroladoeste.pr.gov.br/pub/3a-audiencia-publica-plano-diretor">3ª Audiência Pública - Plano Diretor</a></h3>
+      </header>
+      <div class="usa-card__media">
+        <div class="usa-card__img">
+          <img
+            src="/media/imagens/CONVITE_PLANO_DIRETOR_4.png"
+            alt="3ª Audiência Pública - Plano Diretor"
+          />
+        </div>
+      </div>
+
+      <div class="usa-card__body">
+        <p> Participe da 2ª audiência sobre o plano diretor do município ...</p>
+      </div>
+      <div class="usa-card__footer">
+        <a href="https://www.peroladoeste.pr.gov.br/pub/3a-audiencia-publica-plano-diretor"><button class="usa-button">Leia Mais</button></a>
+      </div>
+    </div>
+  </li>
+  
+  <li class="tablet:grid-col-4 usa-card">
+    <div class="usa-card__container">
+      <header class="usa-card__header">
+        <h3><a style="text-decoration: none;color:#162e51" href="https://www.peroladoeste.pr.gov.br/pub/utlidade-publica-saude">Utlidade Pública - Saúde</a></h3>
+      </header>
+      <div class="usa-card__media">
+        <div class="usa-card__img">
+          <img
+            src="/media/imagens/420103724_891638789420748_6106990345078721703_n_1_5ON0jRM.jpg"
+            alt="UTLIDADE PÚBLICA - SAÚDE"
+          />
+        </div>
+      </div>
+
+      <div class="usa-card__body">
+        <p>CONFIRA OS TELEFONES DO SETOR DE SAÚDE DO NOSSO MUNICÍPIO</p>
+      </div>
+      <div class="usa-card__footer">
+        <a href="https://www.peroladoeste.pr.gov.br/pub/utlidade-publica-saude"><button class="usa-button">Leia Mais</button></a>
+      </div>
+    </div>
+  </li>
+  
+  <li class="tablet:grid-col-4 usa-card">
+    <div class="usa-card__container">
+      <header class="usa-card__header">
+        <h3><a style="text-decoration: none;color:#162e51" href="https://www.peroladoeste.pr.gov.br/pub/programa-bem-estar">Programa Bem Estar</a></h3>
+      </header>
+      <div class="usa-card__media">
+        <div class="usa-card__img">
+          <img
+            src="/media/imagens/post_idosos_bem_estar.png"
+            alt="PROGRAMA BEM ESTAR"
+          />
+        </div>
+      </div>
+
+      <div class="usa-card__body">
+        <p> cONFIRA OS DIAS E HORÁRIOS DAS ATIVIDADES FÍSICAS PARA NOSSA ...</p>
+      </div>
+      <div class="usa-card__footer">
+        <a href="https://www.peroladoeste.pr.gov.br/pub/programa-bem-estar"><button class="usa-button">Leia Mais</button></a>
+      </div>
+    </div>
+  </li>
+  
+</ul>
+<div style="width:100%;text-align: center">
+
+
+<a href="?pub=2#news"><button class="usa-button usa-button--outline usa-button--hover center usa-tooltip" data-position="top" title="Próxima">Próxima</button></a>
+
+</div>
+
+<br/>
+
+<h2 class="font-heading-xl margin-top-0">PDO TV</h2>
+<br/>
+<div class="grid-row grid-gap">
+    
+    <div class="tablet:grid-col-6 margin-y-2">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/yEvBiKPVfi4" frameborder="0" allowfullscreen></iframe>
+    </div>
+    
+    <div class="tablet:grid-col-6 margin-y-2">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/pYVhNifqKYE" frameborder="0" allowfullscreen></iframe>
+    </div>
+    
+    <div class="tablet:grid-col-6 margin-y-2">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/DiwdlQwNQkA" frameborder="0" allowfullscreen></iframe>
+    </div>
+    
+    <div class="tablet:grid-col-6 margin-y-2">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/CJt_55duP48" frameborder="0" allowfullscreen></iframe>
+    </div>
+    
+</div>
+<br/>
+<div style="width:100%;text-align: center; padding-bottom: 1rem">
+    <a href="https://www.youtube.com/channel/UCK2MbSTsJ3ngs5m-zXJqIYw" target="_blank" class="usa-button usa-button--outline usa-button--hover center usa-tooltip" data-position="top">Mais vídeos</a>
+</div>
+<br/>
+<div style="width:100%;text-align: center">
+  <a href="https://www.rededecontrole.gov.br/verifique-adesao-pnpc/" target="_blank"><img src="/media/prevcorr.jpg" style="max-width:25%"/></a>
+</div>
+<br/>
+</section> --> 
+  </main>
+  
+<footer class="usa-footer">
+<section class="grid-container"><font style="background-color: #005ea2; color: white">&nbsp;ACESSO RÁPIDO&nbsp;</font>
+<hr style="border-top: 2px solid #005ea2"/>
+</section>
+  <div class="usa-footer__primary-section">
+    <nav class="usa-footer__nav" aria-label="Footer navigation">
+      <ul class="grid-row grid-gap" style="padding-top: 4px;">
+        <li class="mobile-lg:grid-col-4 desktop:grid-col-auto usa-footer__primary-content">
+          <a class="usa-footer__primary-link usa-tooltip" data-position="bottom" title="Consulte ou emita alvarás" href="http://cidadao-peroladooeste.e-publica.net/peroladooeste_cidadaoweb/jsp/alvara/emissao.jsp" target="_blank">Alvará</a>
+        </li>
+        <li class="mobile-lg:grid-col-4 desktop:grid-col-auto usa-footer__primary-content">
+          <a class="usa-footer__primary-link usa-tooltip" data-position="bottom" title="Consulte ou emita boletos" href="http://cidadao-peroladooeste.e-publica.net/peroladooeste_sefaz/jsp/externo/debitoContigencia/consulta.jsp" target="_blank">Boletos</a>
+        </li>
+        <li class="mobile-lg:grid-col-4 desktop:grid-col-auto usa-footer__primary-content">
+          <a class="usa-footer__primary-link usa-tooltip" data-position="bottom" title="Acesse o diário eletrônico" href="http://www.diariomunicipal.com.br/amp/pesquisar?entidadeUsuaria=Prefeitura+Municipal+de+P%C3%A9rola+D%27Oeste&titulo=&nome_orgao=&dataInicio=&dataFim=&Enviar=&_token=KnPC3f-df894OHMMsmJnxcuocr5tOyN385LqXdEs-oU" target="_blank">Diário Eletrônico</a>
+        </li>
+        <li class="mobile-lg:grid-col-4 desktop:grid-col-auto usa-footer__primary-content">
+          <a class="usa-footer__primary-link usa-tooltip" data-position="bottom" title="Acesse o e-SIC" href="https://peroladoeste.pr.gov.br/atendimento/" target="_blank">e-SIC</a>
+        </li>
+        <li class="mobile-lg:grid-col-4 desktop:grid-col-auto usa-footer__primary-content">
+          <a class="usa-footer__primary-link usa-tooltip" data-position="bottom" title="Consulte licitações" href="https://peroladoeste.pr.gov.br/atos/?csrfmiddlewaretoken=bEhKPOVZziqCthBMCvdJxjxBQoClEBt40WEEfo5wbJlO9keDKG4Y5FSbsCineVJI&ato=licita%C3%A7%C3%A3o&dt_year_field=2023" target="_blank">Licitações</a>
+        </li>
+        <li class="mobile-lg:grid-col-4 desktop:grid-col-auto usa-footer__primary-content">
+          <a class="usa-footer__primary-link usa-tooltip" data-position="bottom" title="Consulte negativas" href="http://cidadao-peroladooeste.e-publica.net/peroladooeste_sefaz/jsp/cnd/index.jsp" target="_blank">Negativas</a>
+        </li>
+        <li class="mobile-lg:grid-col-4 desktop:grid-col-auto usa-footer__primary-content">
+          <a class="usa-footer__primary-link usa-tooltip" data-position="bottom" title="Consulta ou emita notas" href="http://nfse1.publica.inf.br/peroladooeste_nfse/" target="_blank">Nota Eletrônica</a>
+        </li>
+        <li class="mobile-lg:grid-col-4 desktop:grid-col-auto usa-footer__primary-content">
+          <a class="usa-footer__primary-link usa-tooltip" data-position="bottom" title="Acesse o portal" href="http://cloud.publica.inf.br/clientes/peroladoeste_pm/portaltransparencia/" target="_blank">Transparência</a>
+        </li>
+        <li class="mobile-lg:grid-col-4 desktop:grid-col-auto usa-footer__primary-content">
+          <a class="usa-footer__primary-link usa-tooltip" data-position="bottom" title="Acesse os tributos" href="http://cidadao-peroladooeste.e-publica.net/peroladooeste_cidadaoweb/" target="_blank">Tributos</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="usa-footer__secondary-section">
+    <div class="grid-container">
+      <div class="grid-row grid-gap">
+        <div class="usa-footer__logo grid-row mobile-lg:grid-col-6 mobile-lg:grid-gap-2">
+          <div class="mobile-lg:grid-col-auto">
+            <img class="usa-footer__logo-img" src="/static/uswds/logo.png" alt="" style="filter: grayscale(100%);">
+          </div>
+          <div class="mobile-lg:grid-col-auto">
+            <p class="usa-footer__logo-heading">Prefeitura Municipal de Pérola D' Oeste</p>
+          </div>
+        </div>
+        <div class="usa-footer__contact-links mobile-lg:grid-col-6">
+          <div class="usa-footer__social-links grid-row grid-gap-1">
+            <div class="grid-col-auto">
+              <a class="usa-social-link usa-social-link--facebook" href="https://www.facebook.com/prefeituradeperoladoeste" target="_blank">
+                <span>Facebook</span>
+              </a>
+            </div>
+            <div class="grid-col-auto">
+              <a class="usa-social-link usa-social-link--youtube" href="javascript:void(0);">
+                <span>YouTube</span>
+              </a>
+            </div>
+          </div>
+          <h3 class="usa-footer__contact-heading">Entre em contato</h3>
+          <address class="usa-footer__address">
+            <div class="usa-footer__contact-info grid-row grid-gap">
+              <div class="grid-col-auto">
+                <a href="tel:+554635561223" class="usa-tooltip" data-position="top" title="Ligar">(46) 3556-1223</a>
+              </div>
+              <div class="grid-col-auto">
+                <a href="/cdn-cgi/l/email-protection#ec8f8382988d9883ac9c899e83808d8883899f9889c29c9ec28b839ac28e9e" class="usa-tooltip" data-position="top" title="Enviar e-mail"><span class="__cf_email__" data-cfemail="187b77766c796c7758687d6a7774797c777d6b6c7d36686a367f776e367a6a">[email&#160;protected]</span></a>
+              </div>
+              <div class="grid-col-auto">
+                07:30h até 17:00h | Rua Presidente Costa e Silva, 290 - Centro</div>
+            </div>
+          </address>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<!--
+<div class="whatsapp">
+  <a href="https://www.facebook.com/saudeperoladoeste"><img class="whatsapp" src="/static/uswds/covid.svg" /></a>
+</div>
+-->
+<!--
+<div style="text-align:center; width:100%; display: flex; justify-content: center;">
+    <a style="color: black;" target="blank" href="https://techraptors.com.br" class="usa-tooltip" data-position="top" title="Acessar site">Desenvolvido por <b>TECHRAPTORS</b></a>
+</div>
+-->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/static/uswds/uswds.min.js"></script>
+<!-- USERWAY -->
+<script>(function(d){var s = d.createElement("script");s.setAttribute("data-account", "7fvGcTnnYO");s.setAttribute("src", "https://cdn.userway.org/widget.js");(d.body || d.head).appendChild(s);})(document)</script><noscript>Please ensure Javascript is enabled for purposes of <a href="https://userway.org">website accessibility</a></noscript>
+  </body>
+</html>
+

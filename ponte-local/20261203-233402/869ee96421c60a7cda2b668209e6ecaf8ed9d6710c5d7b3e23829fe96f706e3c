@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Sertaneja</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de SERTANEJA, SERTANEJA" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pmsertaneja.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.sertaneja.pr.gov.br//assets/images/iconsite.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <!-- <link rel="stylesheet" href="https://www.sertaneja.pr.gov.br//assets/css/animate.min.css"> -->
+  <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/css/lightbox.css">
+  <!-- <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/css/animate.min.css"> -->
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/css/uikit.min.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/css/inga_css.css">
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" /> -->
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?%20family=%20Open+Sans:wght@300%20&%20family=%20Poppins%20&%20family=%20Quicksand:wght@300%20&%20display=swap" rel="stylesheet">
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/css/conteudo-interno.css" />
+
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.sertaneja.pr.gov.br//cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.sertaneja.pr.gov.br//assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.sertaneja.pr.gov.br//assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M1B9V9PMYE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-M1B9V9PMYE');
+  </script>
+
+</head>
+
+<body onscroll="btn_lateral()">
+  <header>
+    <div class="div_lateral" id="Btn_lateral">
+
+  <div class="btn_topo_acess acessibilidade ">
+    <div class="top-libras">
+      <span class="dropVlibras">
+        <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank">
+          <img class="img-libras" src="https://www.sertaneja.pr.gov.br//assets/images/mao.svg" alt="Libras">
+        </a>
+        <div class="dropVlibras-content">
+          <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+            <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+          </a>
+          <p class="infoVlibras">
+            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site
+              pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+          </p>
+        </div>
+      </span>
+    </div>
+    <div class="font-topo location-AB">
+      <button class="btnA acessibilidade" onClick="fonte('a');">A+</button>
+      <button class="btnA acessibilidade" onClick="fonte('d');">A-</button>
+    </div>
+    <div class="contraste-topo">
+      <button id="contrast"><img class="img-contraste acessibilidade" src="https://www.sertaneja.pr.gov.br//assets/images/contraste.svg" alt=""></button>
+    </div>
+    <div class="acessibilidade-icon acessibilidade">
+      <img class="img-cadeira" src="https://www.sertaneja.pr.gov.br//assets/images/cadeira.svg" alt="Cadeira">
+    </div>
+    <a href="" class="informacao" data-toggle="modal" data-target="#AcessoInfo">
+      <img src="https://www.sertaneja.pr.gov.br//assets/images/acesso.svg" alt="">
+    </a>
+  </div>
+
+</div>
+
+<style>
+  .div_lateral {
+    position: fixed;
+    right: 19.5%;
+    top: auto;
+    z-index: 99;
+
+  }
+
+  .btn_topo_acess {
+    display: flex;
+    background: #F0F0F0;
+    padding: 0.4rem 0.6rem;
+    align-items: center;
+    justify-content: center;
+    border: solid 2px #00000029;
+    border-radius: 0px 0px 15px 15px;
+    border-top: none;
+    gap: 1.3rem;
+  }
+
+  .btnA,
+  #contrast {
+    background: transparent;
+    border: none;
+    padding: 0;
+    color: #3C3C3C;
+    font-weight: 700;
+  }
+
+  /* CONFIGURAÃ‡Ã•ES LIBRAS */
+  .dropVlibras-content {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    padding: 10px;
+    box-shadow: 0px 1px 1px 0px rgb(0 0 0 / 20%);
+    z-index: 99;
+  }
+
+  .dropVlibras-content a {
+    color: black;
+    text-decoration: none;
+  }
+
+  .infoVlibras {
+    text-align: center;
+    margin: 3px 0 0 0;
+  }
+
+  .dropVlibras-content a {
+    color: black;
+    text-decoration: none;
+  }
+
+  a:focus,
+  a:hover {
+    color: #23527c;
+    text-decoration: underline;
+  }
+
+  a:active,
+  a:hover {
+    outline: 0;
+    text-decoration: auto;
+  }
+
+  .dropVlibras {
+    position: relative;
+    display: inline-block;
+  }
+
+  .dropVlibras:hover .dropVlibras-content {
+    display: block;
+  }
+
+  .dropVlibras-content {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    padding: 10px;
+    box-shadow: 0px 1px 1px 0px rgb(0 0 0 / 20%);
+    z-index: 99;
+  }
+
+  .dropVlibras-content a {
+    color: black;
+    text-decoration: none;
+  }
+
+  .infoVlibras {
+    text-align: center;
+    margin: 3px 0 0 0;
+  }
+
+  /* FINAL CONFIGURAÃ‡Ã•ES LIBRAS*/
+
+  @media(max-width: 1200px) {
+    .btn_topo_acess {
+      background: #F0F0F0;
+    }
+  }
+
+  @media(max-width: 480px) {
+
+    .top-libras,
+    .acessibilidade-icon {
+      display: none;
+    }
+
+    .btn_topo_acess {
+
+      flex-direction: column;
+    }
+
+    .div_lateral {
+      position: fixed;
+      right: auto;
+      top: auto;
+      z-index: 99;
+    }
+
+    .font-topo {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+</style>
+
+<script>
+  function btn_lateral() {
+    document.getElementById("Btn_lateral").style.display = "block";
+  }
+</script><div class="fundoTopo">
+    <div class="container containerTopo">
+        <div class="logo_menu">
+            <a class="linkTitulo" style="text-decoration: none;" href="https://www.sertaneja.pr.gov.br/">
+                <img class="img_logo" src="https://www.sertaneja.pr.gov.br//assets/images/2.svg" alt="">
+                <img class="img_titulo" src="https://www.sertaneja.pr.gov.br//assets/images/5.svg" alt="">
+            </a>
+
+            <div class="controle-topo-menu">
+                <div class="selo-itp-2025">
+                    <img src="https://www.sertaneja.pr.gov.br//assets/images/selo-ouro-2025.png" alt="Selo ITP 2025" class="img-selo-itp">
+                </div>
+
+                <nav class="navbar navbar-default topo_nav">
+                    <a href="" class="imgHome hidden-xs"><img src="https://www.sertaneja.pr.gov.br//assets/images/home.svg" alt=""></a>
+                    <div class="container-fluid">
+                        <!-- Brand and toggle get grouped for better mobile display -->
+                        <div class="navbar-header">
+                            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+                                data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                                <span class="sr-only">Toggle navigation</span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                            </button>
+                            <a href="" class="imgLupa hidden-lg hidden-sm hidden-md" data-toggle="modal"
+                                data-target="#Noticias"><img src="https://www.sertaneja.pr.gov.br//assets/images/lupa.svg" alt=""></a>
+                        </div>
+
+                        <!-- Collect the nav links, forms, and other content for toggling -->
+                        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                            <ul class="nav navbar-nav">
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle acessibilidade tituloMenu" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                        data-animations="zoomIn">Munic&iacute;pio<i
+                                            class="fa fa-chevron-down pull-right"></i></a>
+                                    <ul class="dropdown-menu acessibilidade acessibilidade">
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368ncb0&id=1279">Aspectos Econ&ocirc;micos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368ncb0&id=1278">Aspectos Geogr&aacute;ficos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368ncb0&id=1284">Fatos Relevantes</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368ncb0&id=1277">Fauna e Flora</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368ncb0&id=1282">Hist&oacute;ria</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368ncb0&id=1283">Nossos Prefeitos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368ncb0&id=1280">Popula&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368ncb0&id=1285">Simbolos Municipais</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            </ul>
+                                </li>
+                            </ul>
+                            <ul class="nav navbar-nav">
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle acessibilidade tituloMenu" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                        data-animations="zoomIn">Gest&atilde;o Atual<i
+                                            class="fa fa-chevron-down pull-right"></i></a>
+                                    <ul class="dropdown-menu acessibilidade">
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a
+                                                o Prefeito</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria
+                                                de Prefeitos</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                            <ul class="nav navbar-nav">
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle acessibilidade tituloMenu" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                        data-animations="zoomIn">Secretarias<i
+                                            class="fa fa-chevron-down pull-right"></i></a>
+                                    <ul class="dropdown-menu acessibilidade">
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=1461">Administra&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=1474">Agricultura e Meio Ambiente</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=1464">Assist&ecirc;ncia Social</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=4126">Chefia de Gabinete</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=3124">Controladoria</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=1466">Educa&ccedil;&atilde;o e Cultura</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=4279">Esporte</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=1467">Obras e Urbaniza&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=1462">Sa&uacute;de</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=1470">SAMAE</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368svb0&id=1465">Turismo</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            </ul>
+                                </li>
+                            </ul>
+                            <ul class="nav navbar-nav">
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle acessibilidade tituloMenu" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                        data-animations="zoomIn">Servi&ccedil;os<i
+                                            class="fa fa-chevron-down pull-right"></i></a>
+                                    <ul class="dropdown-menu acessibilidade">
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368hlb0">Hospitais e Postos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368m9b0">Cemitério</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368eqb0">Enquetes</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368xab0">Telefones Úteis</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368a2b0">Links Úteis</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368pdb0">Plano Diretor</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368ptb0">Pontos Turísticos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368ppb0">Papéis de Parede</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                                <li>
+                                            <a class="acessibilidade" href="http://sertaneja.pr.gov.br/index.php?sessao=b054603368sib0" target="_blank">
+                                                Carta de Servi&ccedil;os</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                        
+                                    </ul>
+                                </li>
+                            </ul>
+                            <ul class="nav navbar-nav">
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle acessibilidade tituloMenu" data-toggle="dropdown"
+                                        role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                        data-animations="zoomIn">Imprensa<i
+                                            class="fa fa-chevron-down pull-right"></i></a>
+                                    <ul class="dropdown-menu acessibilidade">
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368agb0">Agenda
+                                                Cultural</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria
+                                                de Eventos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria
+                                                de V&iacute;deos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                            <ul class="nav navbar-nav navbar-right">
+                                <li class="dropdown ">
+                                    <a href="" id="Contato" class="dropdown-toggle acessibilidade tituloMenu"
+                                        data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"
+                                        data-hover="dropdown" data-animations="zoomIn">Contato<i
+                                            class="fa fa-chevron-down pull-right"></i></a>
+                                    <ul class="dropdown-menu acessibilidade">
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="http://www.ingadigital.com.br/transparencia/?id_cliente=38&sessao=b054603368ctb0"
+                                                target="_blank">Contato</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368fpb0">Fale
+                                                com o Prefeito</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="https://www.sertaneja.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                        <li class="li-submenu">
+                                            <a class="a-submenu"
+                                                href="http://www.ingadigital.com.br/transparencia/?id_cliente=38&sessao=b054603368uvb0"
+                                                target="_blank">Ouvidoria</a>
+                                        </li>
+                                    </ul>
+                                </li>
+
+                            </ul>
+
+
+                        </div><!-- /.navbar-collapse -->
+                    </div><!-- /.container-fluid -->
+                    <a href="#" class="imgLupa hidden-xs" data-toggle="modal" data-target="#Noticias"><img
+                            src="https://www.sertaneja.pr.gov.br//assets/images/lupa.svg" alt=""></a>
+                </nav>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modal -->
+<div class="container">
+    <div class="modal fade" id="Noticias" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title tituloModal">Busca Not&iacute;cias</h4>
+                </div>
+                <div class="modal-body">
+                    <div id="conteudo-pesquisa">
+                        <form class="form-pesquisa" name="buscanews"
+                            action="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368bxb0"
+                            method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                            <div class="input-group">
+                                <input type="text" class="acessibilidade form-control placeholder1" id="ipt-pesquisa"
+                                    placeholder="Busca Not&iacute;cias" name="busca"
+                                    value="" title="Campo pesquisar">
+                                <span class="input-group-addon">
+                                    <button class="btn-lupa">
+                                        <img class="bnt_lupa_modal" src="https://www.sertaneja.pr.gov.br//assets/images/lupa.svg"
+                                            alt="lupa">
+                                    </button>
+                                </span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    <!-- Popup -->
+<style>
+.padding-teste1{
+    padding-right: 50% !important;
+}
+.padding-teste2{
+    padding-left: 50% !important;
+}
+
+@media screen and (min-width: 450px){
+	#modal-popup{
+		width: 100%;
+		object-fit: contain;
+		height: 680px;
+	}
+}
+
+</style>
+    
+
+    		
+			<div id="popup-modal_1" class="modal fade padding-1" tabindex="-1" role="dialog"  aria-hidden="true">
+				<div class="modal-dialog">
+					<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+						<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+						<div class="modal-body" style="padding: 0;">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+								<a href="https://alleiloes.com.br/leilao/423/leilao-do-municipio-de-sertaneja-pr">
+									<img id="modal-popup" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/231126164239_imgleilao_png.PNG" class="img-responsive" style="padding-top: 18px; padding-right: 18px;">
+								</a>
+							</div>
+						</div>
+					</div>
+				</div> 
+			</div>
+		
+		  <div class="controleBanner">
+    <div class="fundoBanner">
+        <div class="container containerBanner">
+            <div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
+
+                
+                <!-- Wrapper for slides -->
+                                    <div class="carousel-inner" role="listbox">
+                                                    <div class="item active" id="banner">
+                                <a class="linkBanner" href="">
+                                    <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/100926150403_img1096_png.PNG" title="DIGA N&Atilde;O &Agrave; DENGUE" class="imgBanner" alt="DIGA N&Atilde;O &Agrave; DENGUE">
+                                </a>
+                            </div>
+                                                    <div class="item " id="banner">
+                                <a class="linkBanner" href="">
+                                    <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/100926135424_img1088_png.PNG" title="SERTANEJA PR" class="imgBanner" alt="SERTANEJA PR">
+                                </a>
+                            </div>
+                                                    <div class="item " id="banner">
+                                <a class="linkBanner" href="https://e-gov.betha.com.br/cdweb/resource.faces?params=aKEt5TtJtJBxmNB7bLWfMg==">
+                                    <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/190426194730_carne_png.png" title="IPTU Digital" class="imgBanner" alt="IPTU Digital">
+                                </a>
+                            </div>
+                                                    <div class="item " id="banner">
+                                <a class="linkBanner" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=38&sessao=0baa52b65bpf0b">
+                                    <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/270325161615_areas_png.png" title="LOTEAMENTOS EMBARGADOS" class="imgBanner" alt="LOTEAMENTOS EMBARGADOS">
+                                </a>
+                            </div>
+                                            </div>
+                    <!-- Controls -->
+                    <a class="left seta_esquerda carousel-control" href="#carousel-example-generic" role="button" data-slide="prev">
+                        <img class="imgSetas" src="https://www.sertaneja.pr.gov.br//assets/images/esquerda.svg" alt="">
+                    </a>
+                    <a class="right seta_direita carousel-control" href="#carousel-example-generic" role="button" data-slide="next">
+                        <img class="imgSetas" src="https://www.sertaneja.pr.gov.br//assets/images/direita.svg" alt="">
+                    </a>
+
+                    <!-- Indicators -->
+                    <ol class="carousel-indicators" id="incadoresBanner">
+                                                    <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                                                    <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                                                    <li data-target="#banner-carousel" data-slide-to="2" class=""></li>
+                                                    <li data-target="#banner-carousel" data-slide-to="3" class=""></li>
+                                            </ol>
+                            </div>
+        </div>
+    </div>
+</div><div class="fundoIcones">
+    <div class="container containerIcones">
+        <p class="tituloIcones">O que est&aacute; procurando?</p>
+        <nav class="navbar navbar-default ">
+            <div class="container-fluid containerNav">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed btnIcones" data-toggle="collapse" data-target="#bs-example-navbar-collapse-2" aria-expanded="false">
+                        <p class="btn_icones"> Servi&ccedil;os</p>
+                    </button>
+                </div>
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse collapseIcones" id="bs-example-navbar-collapse-2">
+                    <div class="icones">
+                        <a class="linkIcones" href="https://www.ingadigital.com.br/transparencia/?id_cliente=38" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/transparencia.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Portal Transpar&ecirc;ncia</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.ingadigital.com.br/transparencia/?id_cliente=38&sessao=b054603368d1b0" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/diarioOficial.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Di&aacute;rio Oficial</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.ingadigital.com.br/transparencia/index.php?sessao=725d91ebc03m72&id_cliente=38" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/licitacao.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Licita&ccedil;&otilde;es</p>
+                        </a>
+                        <a class="linkIcones" href="" data-toggle="modal" data-target="#legislacao">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/legislacao.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Legisla&ccedil;&atilde;o</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.ingadigital.com.br/transparencia/?id_cliente=38&sessao=b054603368csb0" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/concursos.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Concursos</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=38&sessao=4fdcd2325dc84f" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/pasta_pss.svg" alt="" style="width: 26%;">
+                            <p class="titulo_icones acessibilidade">PSS</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=38&sessao=8cf5ffc8babf8c" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/bolsa.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Bolsa Fam&iacute;lia</p>
+                        </a>
+                        <a class="linkIcones" href="https://transparencia.betha.cloud/#/l9wlLagkQopOvAcARjvy3Q==" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/samae.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Transpar&ecirc;ncia SAMAE</p>
+                        </a>
+                        <a class="linkIcones" href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/panel.html" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/radar.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Radar da Transpar&ecirc;ncia</p>
+                        </a>
+                        <a class="linkIcones" href="https://login.betha.cloud/servicelogin/login.faces?app=1c8315b6-1fb9-4a4c-b545-9f585d9fbd10&continue=dUt3pl7deSJcIfYbNgSBvyszrVx7CtLXMQ8SyjaTDIyAxIspOkXzLADGEjv59FmVkDvvSbpRV9h8ufTnTBpXO7RI651ay-4WmGKXeVTIjMkChFiJp09kXAw470h7bbL8oUHjYCAXMXlECtofVqS6JH_AsUaEICqRqBtvHR3H6EaV7xj-zMFKvctuq3OpBd0D2bm7ZGKL5FW87THOHVMFfKa78RGLE1rHG4-C9orarg3P6FWJxPv3ECi_-6l9Bk1p6H2lZLFDkaYqMaknTip-yIqNvEXBB5m_rT9djaI6-xVfpbEl6XvGlmmv0Ys5W3G800KXcdR3de07j3Zd4EffI5RW-_2EfDE5dS7z1UqPjzCG1GR7_U0Qh-_a_IKV5zzIe3RelIaxIAMqGnBWm1QcSGMqD_qvzLN4c0OqZvSoi2TkmEkXaMw5g2AK3hroF5r1lx0Z-q5JR9_pZ5QKRCeLErzjRO7V5iy57tVTQsEmgO7jmOvo4M1PJ03hFP4cj3shMhnfeZnzKu015H9xdnO5nyTcSfXRLopmSIGMOvH9NIy_rZAeb-3xsG-33KP16JJTyjaLxG3rat7Hx3bHeR8K5BJDOgeQnXi0&mobile=false" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/areaDoServidor.svg" alt="">
+                            <p class="titulo_icones acessibilidade">&Aacute;rea do Servidor</p>
+                        </a>
+                        <a class="linkIcones" href="https://salas-apps.pr.sebrae.com.br/" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/sala.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Sala do Empreendedor</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368cmb0" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/conselhosMunicipais.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Conselhos Municipais</p>
+                        </a>
+                        <a class="linkIcones" href="https://www1.consignet.com.br/portal/#!/sertaneja" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/consignet.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Consignet</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368ixb0&id=1683" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/escala.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Escala dos Profissionais<br>de Sa&uacute;de</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368hlb0" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/hospitaisePostos.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Hospitais e Postos</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368elb0" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/instituicao.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Institui&ccedil;&otilde;es de Ensino</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.sertaneja.pr.gov.br//index.php?sessao=a874e1d688b1a8&id=326" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/iluminacaoPublica.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Ilumina&ccedil;&atilde;o P&uacute;blica</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368m9b0" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/cemiterio.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Cemit&eacute;rio</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368ixb0&id=1676" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/covid.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Transpar&ecirc;ncia COVID-19</p>
+                        </a>
+                        <a class="linkIcones" href="" data-toggle="modal" data-target="#tributacao">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/tributacao.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Tributa&ccedil;&atilde;o</p>
+                        </a>
+                        <a class="linkIcones" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=38&sessao=0d19932c2dei0d" target="_blank">
+                            <img class="imgIcones" src="https://www.sertaneja.pr.gov.br//assets/images/acessoInforma.svg" alt="">
+                            <p class="titulo_icones acessibilidade">Acesso &agrave; Informa&ccedil;&atilde;o</p>
+                        </a>
+                    </div>
+                </div><!-- /.navbar-collapse -->
+            </div><!-- /.container-fluid -->
+        </nav>
+    </div>
+</div>
+
+<!-- Modal Legislacao -->
+<div class="container">
+    <div class="modal fade" id="legislacao" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header topo_modal">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title titulo_Modal">LEGISLA&Ccedil;&Atilde;O</h4>
+                </div>
+                <div class="modal-body corpo_modal">
+                    <div class="conteudo">
+                        <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=38&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Legisla&ccedil;&atilde;o Prefeitura</p>
+                        </a>
+                        <div role="separator" class="divider"></div>
+                        <a href="https://leismunicipais.com.br/camara/pr/sertaneja" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Legisla&ccedil;&atilde;o C&acirc;mara Municipal</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modal Legislacao -->
+
+
+
+<!-- Modal Tributacao -->
+<div class="container">
+    <div class="modal fade" id="tributacao" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header topo_modal">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title titulo_Modal">TRIBUTA&Ccedil;&Atilde;O</h4>
+                </div>
+                <div class="modal-body corpo_modal">
+                    <div class="conteudo">
+                        <a href="https://e-gov.betha.com.br/centraldousuario/processrequest?action=newUser&url=hXywvEMnnWrmRzziRWzHjfcxekN1vk8bOQkyNdbLBJO5gVHQ_ztNp-Wwk2DduaIKZRth7B5voR0%3D" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Cria&ccedil;&atilde;o de Usu&aacute;rio</p>
+                        </a>
+                        <div role="separator" class="divider"></div>
+                        <a href="https://e-gov.betha.com.br/e-nota/solicitacaoacesso/pesquisa_entidade.faces" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Solicita&ccedil;&atilde;o de Acesso ao Nota</p>
+                        </a>
+                        <div role="separator" class="divider"></div>
+                        <a href="https://e-gov.betha.com.br/e-nota/login.faces" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Acesso Nota Eletr&ocirc;nica</p>
+                        </a>
+                        <div role="separator" class="divider"></div>
+                        <a href="https://e-gov.betha.com.br/livroeletronico2/02022-038/solicitacaoacesso/pesquisa_entidade.faces" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Solicita&ccedil;&atilde;o de Acesso ao Livro Eletr&ocirc;nico</p>
+                        </a>
+                        <div role="separator" class="divider"></div>
+                        <a href="https://e-gov.betha.com.br/livroeletronico2/02022-038/login.faces" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Acesso ao Livro Eletr&ocirc;nico</p>
+                        </a>
+                        <div role="separator" class="divider"></div>
+                        <a href="https://e-gov.betha.com.br/e-nota/denuncia_fiscal.faces" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Den&uacute;ncia Fiscal</p>
+                        </a>
+                        <div role="separator" class="divider"></div>
+                        <a href="https://e-gov.betha.com.br/e-nota-test/ambienteteste.faces" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Manual de Integra&ccedil;&atilde;o ao Nota Fiscal Eletr&ocirc;nica</p>
+                        </a>
+                        <div role="separator" class="divider"></div>
+                        <a href="https://e-gov.betha.com.br/e-nota-test/login.faces" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Ambiente Teste do Nota Fiscal Eletr&ocirc;nica</p>
+                        </a>
+                        <div role="separator" class="divider"></div>
+                        <a href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/38/140119164414_passo_a_passo_emissao_de_nota_pdf.pdf" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Manual para Emiss&atilde;o de Nota</p>
+                        </a>
+                        <div role="separator" class="divider"></div>
+                        <a href="https://e-gov.betha.com.br/cdweb/03114-414/main.faces;jsessionid=8655D64A604726DC83E804423D493C82.p1node2" target="_blank" class="linkModal">
+                            <p class="titulo_modal"><i class="fa fa-external-link" aria-hidden="true"></i>Servi&ccedil;os Online</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modal Tributacao -->
+
+<style>
+    .topo_modal {
+        background: linear-gradient(153deg, rgba(217, 0, 0, 1) 50%, rgba(242, 234, 234, 1) 50%);
+    }
+
+    .titulo_Modal {
+        color: #fff;
+        font-weight: 700;
+    }
+
+    .corpo_modal {
+        padding: 10px;
+        background: #F0F0F0;
+    }
+
+    .conteudo {
+        display: flex;
+        gap: 0.3rem;
+        flex-direction: column;
+    }
+
+    .titulo_modal {
+        font-size: 20px;
+        color: #000;
+        transition: all 0.3s;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .divider {
+        border: solid 0.1px #ff00006e;
+    }
+
+    .titulo_modal:hover {
+        transform: translateX(30px);
+    }
+</style>
+<div class="fundo_noticias">
+    <div class="container container_noticias acessibilidade no-padding">
+        <div class="tituloNoticia acessibilidade ">
+            <p class="noticiaDestaque acessibilidade">Ag&ecirc;ncia de Not&iacute;cias</p>
+        </div>
+
+        <div class="controleNoticias">
+                            <div class="controle-item-ntc">
+                    <div class="controle-interno-ntc ">
+                        <div class="img-ntc">
+                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_140926135916_whatsapp_image_20260510_at_20_03_42_1_jpeg.jpeg" alt="MUNIC&Iacute;PIO DE SERTANEJA INICIA A SUA MAIOR OBRA DE INFRAESTRUTURA DA SUA HIST&Oacute;RIA">
+                        </div>
+                        <div class="conteudo-ntc">
+                            <div class="inf-ntc">
+                                <div class="vizualizacao-ntc">
+                                    <p class="acessibilidade num-vizualizacao">60</p>
+                                    <img src="https://www.sertaneja.pr.gov.br//assets/images/visualizacao-cinza.svg" alt="" class="icone-visualizacao">
+                                </div>
+                                <p class="acessibilidade data-ntc">14/09/2026 </p>
+                            </div>
+                            <div class="txt-ntc">
+                                <p class="acessibilidade titulo-ntc">MUNIC&Iacute;PIO DE SERTANEJA INICIA A SUA MAIOR OBRA DE INFRAESTRUTURA DA SUA HIST&Oacute;RIA</p>
+                                <p class="acessibilidade artigo-ntc">O Munic&iacute;pio de Sertaneja deu in&iacute;cio &agrave; execu&ccedil;&atilde;o da pavimenta&ccedil;&atilde;o poli&eacute;drica...</p>
+                            </div>
+                            <div class="disoria-ntc"></div>
+                            <a href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482577" class="ver-mais-ntc">
+                                <p class="acessibilidade txt-ver-mais">Continuar lendo</p>
+                                <div class="btn-ver-mais">
+                                    <img src="https://www.sertaneja.pr.gov.br//assets/images/seta-direita-cinza.svg" alt="" class="seta-ver-mais">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            
+                            <div class="controle-item-ntc">
+                    <div class="controle-interno-ntc ">
+                        <div class="img-ntc">
+                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_140926132239_instagram_post_dengue_moderno_vermelho_e_branco__1_png.PNG" alt="DIGA N&Atilde;O &Agrave; DENGUE!">
+                        </div>
+                        <div class="conteudo-ntc">
+                            <div class="inf-ntc">
+                                <div class="vizualizacao-ntc">
+                                    <p class="acessibilidade num-vizualizacao">18</p>
+                                    <img src="https://www.sertaneja.pr.gov.br//assets/images/visualizacao-cinza.svg" alt="" class="icone-visualizacao">
+                                </div>
+                                <p class="acessibilidade data-ntc">14/09/2026 </p>
+                            </div>
+                            <div class="txt-ntc">
+                                <p class="acessibilidade titulo-ntc">DIGA N&Atilde;O &Agrave; DENGUE!</p>
+                                <p class="acessibilidade artigo-ntc">&nbsp;DIGA N&Atilde;O &Agrave; DENGUE!
+
+A preven&ccedil;&atilde;o contra a dengue come&ccedil;a com atitudes simples no dia a...</p>
+                            </div>
+                            <div class="disoria-ntc"></div>
+                            <a href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482573" class="ver-mais-ntc">
+                                <p class="acessibilidade txt-ver-mais">Continuar lendo</p>
+                                <div class="btn-ver-mais">
+                                    <img src="https://www.sertaneja.pr.gov.br//assets/images/seta-direita-cinza.svg" alt="" class="seta-ver-mais">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            
+                            <div class="controle-item-ntc">
+                    <div class="controle-interno-ntc ">
+                        <div class="img-ntc">
+                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_271126155408_image4_jpeg.jpeg" alt="Sertaneja conquista 3&ordm; lugar no Pr&ecirc;mio Band Cidades Excelentes 2026!">
+                        </div>
+                        <div class="conteudo-ntc">
+                            <div class="inf-ntc">
+                                <div class="vizualizacao-ntc">
+                                    <p class="acessibilidade num-vizualizacao">7</p>
+                                    <img src="https://www.sertaneja.pr.gov.br//assets/images/visualizacao-cinza.svg" alt="" class="icone-visualizacao">
+                                </div>
+                                <p class="acessibilidade data-ntc">27/11/2026 </p>
+                            </div>
+                            <div class="txt-ntc">
+                                 <p class="acessibilidade titulo-ntc">Sertaneja conquista 3&ordm; lugar no Pr&ecirc;mio Band Cidades Excelentes 2026!</p>
+                                <p class="acessibilidade artigo-ntc">Sertaneja conquista 3&ordm; lugar no Pr&ecirc;mio Band Cidades Excelentes 2026!
+
+O Munic&iacute;pio de Sertaneja foi...</p>
+                            </div>
+                            <div class="disoria-ntc"></div>
+                            <a href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484026" class="ver-mais-ntc">
+                                <p class="acessibilidade txt-ver-mais">Continuar lendo</p>
+                                <div class="btn-ver-mais">
+                                    <img src="https://www.sertaneja.pr.gov.br//assets/images/seta-direita-cinza.svg" alt="" class="seta-ver-mais">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                            <div class="controle-item-ntc">
+                    <div class="controle-interno-ntc ntc-segunda">
+                        <div class="img-ntc">
+                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_251126112829_curso_aqua_png.png" alt="Sertaneja recebe Curso de Forma&ccedil;&atilde;o de Aquavi&aacute;rios">
+                        </div>
+                        <div class="conteudo-ntc">
+                            <div class="inf-ntc">
+                                <div class="vizualizacao-ntc">
+                                    <p class="acessibilidade num-vizualizacao">14</p>
+                                    <img src="https://www.sertaneja.pr.gov.br//assets/images/visualizacao-cinza.svg" alt="" class="icone-visualizacao">
+                                </div>
+                                <p class="acessibilidade data-ntc">25/11/2026 </p>
+                            </div>
+                            <div class="txt-ntc">
+                                 <p class="acessibilidade titulo-ntc">Sertaneja recebe Curso de Forma&ccedil;&atilde;o de Aquavi&aacute;rios</p>
+                                <p class="acessibilidade artigo-ntc">O munic&iacute;pio de Sertaneja recebeu o Curso de Forma&ccedil;&atilde;o de Aquavi&aacute;rios &ndash; Marinheiro Fluvial...</p>
+                            </div>
+                            <div class="disoria-ntc"></div>
+                            <a href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483959" class="ver-mais-ntc">
+                                <p class="acessibilidade txt-ver-mais">Continuar lendo</p>
+                                <div class="btn-ver-mais">
+                                    <img src="https://www.sertaneja.pr.gov.br//assets/images/seta-direita-cinza.svg" alt="" class="seta-ver-mais">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+
+        <div class="div_vertodas" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+            <a id="btnVertodas" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade btnVEr">VER TODAS AS NOT&Iacute;CIAS</a>
+        </div>
+
+    </div>
+</div>
+
+<div class="fundo_galeria">
+
+    <div class="container containerGaleria">
+
+        <div class="controleGaleria">
+
+            <div class="galeriaEventos" id="galeria">
+                <p class="tituloEventos">Galeria de Eventos</p>
+                <div class="galeria_eventos">
+                                            <div class="item eventos">
+                            <a class="linkEventos" data-toggle="tooltip" data-placement="top" title="CANTATA DE NATAL - ESCOLA MUNICIPAL PREFEITO ANTONIO STELLATO!" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122548">
+                                                                <img class="imgEvento" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/tb_021226165008_img8296_jpg.jpg" alt="CANTATA DE NATAL - ESCOLA MUNICIPAL PREFEITO ANTONIO STELLATO" />
+                                <p class="txtEvento acessibilidade">CANTATA DE NATAL - ESCOLA MUNICIPAL PREFEITO ANTONIO STELLATO </p>
+                            </a>
+                        </div>
+                                    </div>
+                <div class="outrosEventos">
+                                                                    <a class="link_outros_evenos" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122548">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_021226164321_01_1_jpg.jpg" class="img_outros_eventos" />
+                            <p class="titulo_eventos">CANTATA DE NATAL - ESCOLA MUNICIPAL PREFEITO ANTONIO STELLATO</p>
+                        </a>
+                                                                    <a class="link_outros_evenos" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122546">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_041126084049_img6179_jpg.jpg" class="img_outros_eventos" />
+                            <p class="titulo_eventos">SERTANEJA INAUGURA O TERCEIRO E-F&Oacute;RUM DO PARAN&Aacute; E AMPLIA O ACESSO DA POPULA&Ccedil;&Atilde;O &Agrave; JUSTI&Ccedil;A</p>
+                        </a>
+                                                                    <a class="link_outros_evenos" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122534">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_141026160820_img5110_jpg.jpg" class="img_outros_eventos" />
+                            <p class="titulo_eventos">FESTA DIA DAS CRIAN&Ccedil;AS</p>
+                        </a>
+                                    </div>
+                <div class="botao_galeria">
+                    <a href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368z5b0">
+                        <button class="btnGaleria acessibilidade">VER TODOS OS EVENTOS</button>
+                    </a>
+                </div>
+            </div><!-- GALERIA EVENTOS -->
+
+            <div class="galeriaObras" id="galeria">
+                <p class="tituloEventos">Galeria de Obras</p>
+                <div class="galeria_obras">
+                                                                <div class="item obras">
+                            <a href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368ovb0&id=3592">
+
+                                <div>
+                                    
+                                    <img class="imgObras" class="item-obra" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_140926135146_praca_2_jpg.jpg" alt="">
+                                    <div>
+                                        <p class="txt_obras acessibilidade">Pra&ccedil;a da B&iacute;blia</p>
+                                    </div>
+
+                                </div>
+                            </a>
+                        </div>
+                                    </div><!-- OBRAS -->
+
+                <div class="outras_obras">
+                                            <a class="link_outras_obras" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368ovb0&id=1614">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_110720111421_tb040719165610img20190703wa0010jpg_jpg.jpg" class="img_outras_obras" />
+                            <p class="titulo_obras">Programa &quot;Cal&ccedil;ada para Todos&quot;</p>
+                        </a>
+                                            <a class="link_outras_obras" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368ovb0&id=3560">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_030626141852_img0558_jpg_jpeg.jpeg" class="img_outras_obras" />
+                            <p class="titulo_obras">Pra&ccedil;a da Bandeira - Vereador Jos&eacute; Kiataque</p>
+                        </a>
+                                            <a class="link_outras_obras" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368ovb0&id=3561">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_080626162048_img1067_jpg_jpeg.jpeg" class="img_outras_obras" />
+                            <p class="titulo_obras">Pra&ccedil;a &Aacute;lvaro Silvestre Lanza</p>
+                        </a>
+                                            <a class="link_outras_obras" href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368ovb0&id=3592">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/38/gd_140926135146_praca_jpg.jpg" class="img_outras_obras" />
+                            <p class="titulo_obras">Pra&ccedil;a da B&iacute;blia</p>
+                        </a>
+                                    </div><!-- OUTRAS OBRAS -->
+                <div class="botao_galeria">
+                    <a href="https://www.sertaneja.pr.gov.br//index.php?sessao=b054603368obb0">
+                        <button class="btnGaleria acessibilidade">VER TODAS AS OBRAS</button>
+                    </a>
+                </div>
+            </div>
+
+        </div><!-- CONTROLE -->
+
+    </div><!-- CONTAINER -->
+
+</div><!-- FUNDO -->  </div>
+  <footer>
+    <div class="fundoAtendimento">
+    <div class="container containerRodape">
+        <div class="horario" uk-scrollspy="cls: uk-animation-slide-rigth; delay: 600; repeat: false">
+            <p class="tituloHorario">HOR&Aacute;RIO DE ATENDIMENTO AO P&Uacute;BLICO : SEGUNDA A SEXTA DAS 07H30 &Agrave;S 11H30 E DAS 13H &Agrave;S 15H</p>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <div class="collapse" id="collapseExample3">
+        <div class="well">
+            <iframe class="maps" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2183.1590842670144!2d-50.81732008186721!3d-23.03767313372277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1spm%20sertaneja!5e0!3m2!1spt-BR!2sbr!4v1713470389681!5m2!1spt-BR!2sbr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</div>
+
+<div class="info_redes">
+    <div class="container containerInfo">
+        <div class="logoRodape">
+            <div class="logoInfoma">
+                <a href="https://www.sertaneja.pr.gov.br/" target="_blank" class="linkLogo">
+                    <img src="https://www.sertaneja.pr.gov.br//assets/images/brasao.png" alt="" class="imgLogo">
+                    <div class="textPm">
+                        <p class="t1">SERTANEJA</p>
+                        <p class="t2">PREFEITURA MUNICIPAL</p>
+                    </div>
+                </a>
+
+                <div class="infoRodape">
+                    <a style="text-decoration:none" target="_blank" class="linkInfo" role="button" data-toggle="collapse" href="#collapseExample3" aria-expanded="false" aria-controls="collapseExample">
+                        <img src="https://www.sertaneja.pr.gov.br//assets/images/local_radape.svg" alt="">
+                        <p class="txtInfo">Av. Nossa Senhora do Rocio, 233 - CEP 86340-000 - Sertaneja - Paran&aacute;</p>
+                        </img>
+                    </a>
+                    <a style="text-decoration:none" href="tel:(43) 3562-1172" class="linkInfo">
+                        <img src="https://www.sertaneja.pr.gov.br//assets/images/whatsapp.svg" alt="">
+                        <p class="txtInfo"><strong> (43) 3562-1172</strong></p>
+                        </img>
+                    </a>
+                    <a style="text-decoration:none" href="https://webmail.sertaneja.pr.gov.br/" target="_blank" class="linkInfo">
+                        <img src="https://www.sertaneja.pr.gov.br//assets/images/eMail2.svg" alt="">
+                        <p class="txtInfo">prefeitura@sertaneja.pr.gov.br</p>
+                        </img>
+                    </a>
+                </div>
+            </div>
+            <div class="seloRedes">
+                <div class="icone-selo"><img src="https://www.sertaneja.pr.gov.br//assets/images/selo-ouro-2025.png" alt="Selo ITP 2025" class="img-selo" style="width:60px;"></div>
+                <a href="https://sites.tcu.gov.br/verifique-adesao-pnpc/" target="_blank"><img src="https://www.sertaneja.pr.gov.br//assets/images/seloRodape.png" alt=""></a>
+                <a class="imgInsta" href="https://www.instagram.com/prefeituradesertaneja/" target="_blank"><img src="https://www.sertaneja.pr.gov.br//assets/images/insta.svg" alt=""></a>
+                <a class="imgEnvelope" href="https://www.ingadigital.com.br/transparencia/?id_cliente=38&sessao=b054603368ctb0" target="_blank"><img src="https://www.sertaneja.pr.gov.br//assets/images/envelope.svg" alt=""></a>
+                <a class="imgFace" href="https://www.facebook.com/profile.php?id=61572572736523" target="_blank"><img src="https://www.sertaneja.pr.gov.br//assets/images/face.svg" alt=""> </a>
+                <a class="imgYoutube" href="https://www.youtube.com/channel/UCe7dXuILPjYCpoNyNupkUXQ/featured" target="_blank"><img src="https://www.sertaneja.pr.gov.br//assets/images/youtube.svg" alt=""></a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="mapa_atualiza">
+    <div class="container containerMapa">
+        <div class="controleMapa">
+            <a class="linkMapa" href="https://www.sertaneja.pr.gov.br//index.php?sessao=115499dbbbma11">
+                <img src="https://www.sertaneja.pr.gov.br//assets/images/mapa.svg" alt="">
+                <p class="tMapa">MAPA DO SITE</p>
+            </a>
+            <p class="atualizacao">&Uacute;tima atualiza&ccedil;&atilde;o do site: 03/12/2026 18:55:10</p>
+            <a class="linkInga" href="https://ingadigital.com.br/" target="_blank">
+                <img src="https://www.sertaneja.pr.gov.br//assets/images/inga.svg" alt="" class="imgInga">
+            </a>
+        </div>
+    </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="https://www.sertaneja.pr.gov.br//index.php?sessao=p0"><strong>Ver nossa pol&iacute;tica de privacidade?</strong></a>
+    </div>
+  </div>
+</div>
+
+
+  </footer>
+  <!-- JAVASCRIPT DO SITE -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.sertaneja.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.sertaneja.pr.gov.br//assets/js/main.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://www.sertaneja.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.sertaneja.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.sertaneja.pr.gov.br//assets/flash/js/main.js"></script>
+  <script src="https://www.sertaneja.pr.gov.br//cookie/caixa.js"></script>
+  <!-- <script src="https://www.sertaneja.pr.gov.br//assets/js/animacao.js"></script> -->
+  <script src="https://www.sertaneja.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_1').modal('show');
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_3').modal('show');
+      $('#popup-modal_4').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-60XWR6KVDF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-60XWR6KVDF');
+  </script>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+
+  <script>
+    $(function() {
+      // This will select everything with the class smoothScroll
+      // This should prevent problems with carousel, scrollspy, etc...
+      $('.smoothScroll').click(function() {
+        if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+          var target = $(this.hash);
+          target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+          if (target.length) {
+            $('html,body').animate({
+              scrollTop: target.offset().top
+            }, 1000); // The number here represents the speed of the scroll in milliseconds
+            return false;
+          }
+        }
+      });
+    });
+
+    // Change the speed to whatever you want
+    // Personally i think 1000 is too much
+    // Try 800 or below, it seems not too much but it will make a difference
+  </script>
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.sertaneja.pr.gov.br//assets/js/alterar-contraste.js"></script>
+  <script src="https://www.sertaneja.pr.gov.br//assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+</body>
+
+</html>

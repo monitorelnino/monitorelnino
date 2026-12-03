@@ -1,0 +1,1687 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Prefeitura de Santo Inacio</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de SANTO INACIO, SANTO INACIO" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pmsantoinacio.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://santoinacio.pr.gov.br//assets/images/brasao-ico.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/css/inga_css.css" />
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/css/uikit.min.css" />
+  <link href="https://santoinacio.pr.gov.br//assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://santoinacio.pr.gov.br//assets/css/animate.min.css" rel="stylesheet">
+  <link href="https://santoinacio.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css" rel="stylesheet">
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&family=Roboto:wght@900&display=swap" rel="stylesheet">
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/css/conteudo-interno.css" />
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://santoinacio.pr.gov.br//cookie/style.css">
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://santoinacio.pr.gov.br/assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://santoinacio.pr.gov.br/assets/css/claro.css" title="1">
+  <style>
+
+  </style>
+  <!-- ACESSIBILIDADE -->
+</head>
+
+<body onscroll="botaoLateral()">
+  <header>
+    <div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11998&sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://santoinacio.pr.gov.br//index.php?sessao=b054603368p0b0&id= -->
+<style>
+  .div-botoes-laterais {
+    position: fixed;
+    right: -40px;
+    top: 160px;
+    display: none;
+    z-index: 9999999;
+  }
+
+  .div-botao-lateral {
+    background-color: white;
+    width: 145px;
+    margin-top: 15px;
+    border-radius: 10px 0 0 10px;
+    height: 100px;
+  }
+
+  .div-botao-lateral1 {
+    background-color: white;
+    width: 145px;
+    margin-top: 40px;
+    border-radius: 10px 0 0 10px;
+    height: 100px;
+  }
+
+  .div-botao-lateral2 {
+    background-color: white;
+    width: 149px;
+    margin-top: 40px;
+    border-radius: 10px 0 0 10px;
+    height: 106px;
+  }
+
+  .img-botao-lateral {
+    width: 55px;
+    margin: 9px 0 0 34px;
+  }
+
+  .img-botao-lateral1 {
+    width: 60px;
+    margin: 9px 0 0 34px;
+  }
+
+  .img-botao-lateral2 {
+    width: 44px;
+    margin: 9px 0 0 34px;
+  }
+
+  .img-botao-lateral:hover {
+    -webkit-filter: drop-shadow(15px 10px 5px rgba(0, 0, 0, .5));
+    filter: drop-shadow(15px 10px 5px rgba(0, 0, 0, .5));
+  }
+
+  .img-botao-lateral1:hover {
+    -webkit-filter: drop-shadow(15px 10px 5px rgba(0, 0, 0, .5));
+    filter: drop-shadow(15px 10px 5px rgba(0, 0, 0, .5));
+  }
+
+  .img-botao-lateral2:hover {
+    -webkit-filter: drop-shadow(15px 10px 5px rgba(0, 0, 0, .5));
+    filter: drop-shadow(15px 10px 5px rgba(0, 0, 0, .5));
+  }
+
+
+  .p-botao-lateral {
+    width: 112px;
+    text-align: center;
+    margin: 6px 0 0 0;
+    font-size: 09px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: black;
+    font: normal normal bold 13px/15px Roboto;
+  }
+
+  .p-botao-lateral1 {
+    width: 112px;
+    text-align: center;
+    margin: 6px 0 0 0;
+    font-size: 09px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: black;
+    font: normal normal bold 13px/15px Roboto;
+  }
+
+  .p-botao-lateral2 {
+    width: 112px;
+    text-align: center;
+    margin: 6px 0 0 0;
+    font-size: 09px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: black;
+    font: normal normal bold 13px/13px Roboto;
+  }
+
+  @media(max-width: 768px) {
+    .img-botao-lateral2 {
+      width: 35px;
+    }
+
+    .p-botao-lateral2 {
+      width: 100px;
+      height: 25px;
+      font: normal normal bold 11px/13px Roboto;
+    }
+
+    .div-botao-lateral2 {
+      width: 130px;
+      height: 90px;
+    }
+  }
+
+  @media(max-width: 600px) {
+    .img-botao-lateral2 {
+      width: 35px;
+    }
+
+    .p-botao-lateral2 {
+      width: 100px;
+      height: 25px;
+      font: normal normal bold 11px/13px Roboto;
+    }
+
+    .div-botao-lateral2 {
+      width: 130px;
+      height: 90px;
+    }
+  }
+
+  @media(max-width: 414px) {
+    .img-botao-lateral2 {
+      width: 35px;
+    }
+
+    .p-botao-lateral2 {
+      width: 100px;
+      height: 25px;
+      font: normal normal bold 11px/13px Roboto;
+    }
+
+    .div-botao-lateral2 {
+      width: 130px;
+      height: 90px;
+    }
+  }
+
+  @media(max-width: 375px) {
+    .img-botao-lateral2 {
+      width: 35px;
+    }
+
+    .p-botao-lateral2 {
+      width: 100px;
+      height: 25px;
+      font: normal normal bold 11px/13px Roboto;
+    }
+
+    .div-botao-lateral2 {
+      width: 130px;
+      height: 90px;
+    }
+  }
+</style>
+
+
+
+<!-- <div class="div-botoes-laterais" id="div-botoes-laterais" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+
+  <a href="http://coronavirus.santoinacio.pr.gov.br/" target="_blank">  <!-- http://santoinaciopr.equiplano.com.br:7474/transparencia/publicacoesCovid19 
+    <div class="div-botao-lateral2">
+      <img class="img-botao-lateral2" src="https://santoinacio.pr.gov.br//assets/images/covid-19.svg" alt="Covid-19">
+      <p class="p-botao-lateral2">COVID-19</p>
+    </div>
+  </a>
+
+  <a href="http://dengue.santoinacio.pr.gov.br/" target="_blank">
+    <div class="div-botao-lateral2">
+      <img class="img-botao-lateral" src="https://santoinacio.pr.gov.br//assets/images/dengue1.svg" alt="Dengue">
+      <p class="p-botao-lateral">PORTAL DA <br>DENGUE</p>
+    </div>
+  </a>
+
+
+</div> -->
+
+
+
+<script>
+  function botaoLateral() {
+    document.getElementById("div-botoes-laterais").style.display = "block";
+  }
+</script><div class="cor-topo">
+    <div class="container topo">
+        <div class="row icones-topo">
+            <div class="acessibilidade-topo no-padding" uk-scrollspy="cls: uk-animation-slide-top; delay: 200; repeat: false">
+                <div class="libras-topo  location-acessibilidade">
+                    <span class="dropVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                            <img src="https://santoinacio.pr.gov.br//assets/images/libras.svg" alt="Libras">
+                        </a>
+                        <div class="dropVlibras-content">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                            </a>
+                            <p class="infoVlibras">
+                                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                            </p>
+                        </div>
+                </div>
+                </span>
+                <div class="font-topo location-AB">
+                    <button onClick="fonte('a');">A+</button>
+                    <button onClick="fonte('d');">A-</button>
+                    <button id="contrast"><i class="fa fa-adjust" aria-hidden="true"></i></button>
+                </div>
+                <div class="acessibilidade-icon">
+                    <i class="fa fa-wheelchair" aria-hidden="true">Acessibilidade.</i>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="cor-fundo">
+  <div class="container topo-bandeira">
+    <div class="topo-pref">
+      <div class="logo-pref" uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+        <a href="https://santoinacio.pr.gov.br/">
+          <img data-anima="bandeira" src="https://santoinacio.pr.gov.br//assets/images/pmsanto.png" class="responsive-img" style="width: 70%;"/>
+        </a>
+      </div>
+      <div class="busca-redes" uk-scrollspy="cls: uk-animation-slide-right; delay: 300; repeat: false">
+
+        <div id="conteudo-pesquisa" class="col-lg-12 col-md-10 hidden-sm hidden-xs no-padding" >
+
+          <form name="buscanews" action="https://santoinacio.pr.gov.br/index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+            <div class="input-group">
+              <input type="text" class="acessibilidade form-control placeholder1" placeholder="Busca" id="ipt-pesquisa" name="busca" value="" title="Campo pesquisar">
+              <span class="input-group-addon">
+                <button class="fa fa-search busca-icon" style="background:transparent;border:none;color: #c3b6b6;" aria-label="Pesquisar"></button>
+              </span>
+            </div>
+          </form>
+        </div>
+        <div class="pesquisa hidden-lg hidden-md hidden-xs">
+          <a href="#openModal">
+            <img src="https://santoinacio.pr.gov.br//assets/images/procurar.png">
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="openModal" class="modalDialog">
+    <div> <a href="#close" title="Close" class="close">X</a>
+
+      <div class="overlay-content">
+        <form name="buscanews" class="" action="https://santoinacio.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+          <div class="col-lg-12 busca">
+            <input type="text" class="input-text" placeholder="Buscar" name="search">
+            <button type="submit btn-default"><i class="fa fa-search " aria-hidden="true"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="fundo-container">
+    <div class="container menu-topo">
+        <nav class="navbar navbar-default">
+            <div class="responsivo navbar-header hidden-lg hidden-md">
+                <a href="#openModal" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa">&nbsp;.<i class="fa fa-search busca-icon" aria-hidden="true">&nbsp;.</i></a>
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#menu-responsivo" aria-expanded="false">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+            <div class="dropdown collapse navbar-collapse no-padding" id="menu-responsivo">
+                <ul class="nav navbar-nav menu-topo-nav">
+                    <li class="dropdown home hidden-xs hidden-sm ">
+                        <a href="https://santoinacio.pr.gov.br/"><img src="https://santoinacio.pr.gov.br//assets/images/home-page.png"></img></a>
+                    </li>
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">INSTITUCIONAL
+                        </a>
+                        <ul class="acessibilidade dropdown-menu">
+                            
+                                    <li>
+                                        <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ncb0&id=1437">
+                                            1 - Hist&oacute;ria de Santo In&aacute;cio                                        </a>
+                                    </li>
+
+                            
+                                    <li>
+                                        <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ncb0&id=1469">
+                                            2 - Santo In&aacute;cio Rodeio Show                                        </a>
+                                    </li>
+
+                            
+                                    <li>
+                                        <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ncb0&id=1449">
+                                            3 - Museu Hist&oacute;rico de Santo In&aacute;cio                                        </a>
+                                    </li>
+
+                            
+                                    <li>
+                                        <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ncb0&id=1470">
+                                            4 - Banda Marcial de Santo In&aacute;cio                                        </a>
+                                    </li>
+
+                            
+                                    <li>
+                                        <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ncb0&id=1471">
+                                            5 - Santo In&aacute;cio FM 87,9                                        </a>
+                                    </li>
+
+                            
+                                    <li>
+                                        <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ncb0&id=1441">
+                                            7 - IDHM - Índice do Desenvolvimento Humano Munici                                        </a>
+                                    </li>
+
+                            
+                                    <li>
+                                        <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ncb0&id=2000">
+                                            8 - Hino de Santo In&aacute;cio                                        </a>
+                                    </li>
+
+                            
+                                    <li>
+                                        <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ncb0&id=1956">
+                                            Gabinete da Prefeita                                        </a>
+                                    </li>
+
+                                                        <li>
+                                <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ncb0">
+                                    Nossa cidade
+                                </a>
+                            </li>
+                            <li>
+                                <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Servi&ccedil;os
+                        </a>
+                        <ul class=" dropdown-menu">
+                                                            <li><a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368xab0">Telefones Úteis</a></li>
+                                                            <li><a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368dwb0">Downloads</a></li>
+                                                            <li><a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ptb0">Pontos Turísticos</a></li>
+                                                            <li><a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368cmb0">Conselhos Municipais</a></li>
+                                                            <li><a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368i8b0">Atrativos Naturais</a></li>
+                                                            <li><a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ttb0">Gastronomia</a></li>
+                                                            <li><a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368rtb0">Hospedagem</a></li>
+                                                            <li><a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368fyb0">Multimídia</a></li>
+                                                            <li><a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b05460336899b0">Fale Conosco Turismo</a></li>
+                                                            <li><a class="acessibilidade" href="http://192.168.1.230:7474/transparencia/" target="_blank">Intranet</a></li>
+                                                            <li><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=11998&sessao=b05460336843b0&origem=diario&redir=link" target="_blank">Di&aacute;rio Oficial Eletr&ocirc;nico</a></li>
+                                                            <li><a class="acessibilidade" href="http://esus.santoinacio.pr.gov.br:58081/consultapaciente" target="_blank">Controle de Medicamentos</a></li>
+                                                            <li><a class="acessibilidade" href="http://www.justica.pr.gov.br/Pagina/Sistema-de-Agendamento-do-Trabalhador-Seguro-Desemprego" target="_blank">Agendamento WEB - Seguro Desemprego - Ag&ecirc;ncia do Trabalhador de Santo In&aacute;cio Pr</a></li>
+                                                            <li><a class="acessibilidade" href="http://santoinacio.pr.gov.br/index.php?sessao=b054603368dwb0" target="_blank">Formul&aacute;rio Di&aacute;rias </a></li>
+                                                    </ul>
+                    </li>
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Secretarias
+                        </a>
+                        <ul class="acessbilidade dropdown-menu">
+                                                            <li>
+                                    <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368svb0&id=1892">Chefia de Gabinete</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368svb0&id=4155">Secretaria da Agricultura, Pecu&aacute;ria, Meio Ambiente e Bem estar Animal</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368svb0&id=3906">Secretaria de Cultura e Turismo</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368svb0&id=1867">Secretaria de Educa&ccedil;&atilde;o</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368svb0&id=3905">Secretaria de Esportes</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368svb0&id=3442">Secretaria de Obras, Urbanismo e Transporte</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368svb0&id=1878">Secretaria de Sa&uacute;de</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368svb0&id=1942">Secretaria Municipal de Assist&ecirc;ncia Social</a>
+
+                                </li>
+
+                                                    </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Imprensa
+                        </a>
+                        <ul class="acessibilidade dropdown-menu">
+                            <li>
+                                <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368agb0"></i>&nbsp;Agenda Cultural</a>
+                            </li>
+
+                            <li>
+                                <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368h5b0"></i>&nbsp;Eventos Hist&oacute;ricos</a>
+                            </li>
+
+                            <li>
+                                <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ipb0"></i>&nbsp;Informativos</a>
+                            </li>
+
+                            <li>
+                                <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368z5b0"></i></img>&nbsp;Galeria de Eventos</a>
+                            </li>
+
+                            <li>
+                                <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368l0b0"></i>&nbsp;Galeria de V&iacute;deos</a>
+                            </li>
+
+                            <li>
+                                <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368n5b0"></i>&nbsp;Not&iacute;cias</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Fala cidad&atilde;o
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="acessibilidade" href="http://177.128.17.100:7476/SysPortal_pm/public/acessoInformacao.xhtml"></i>&nbsp;Lei de Acesso &agrave; Informa&ccedil;&atilde;o</a>
+                            </li>
+                            <li>
+                                <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ctb0"></i>&nbsp;Fale Conosco</a>
+                            </li>
+                            <li>
+                                <a class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368fpb0"></i>&nbsp;Fale com o Prefeito</a>
+                            </li>
+                            <li>
+                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=11998&sessao=6d4e437c9euv6d" target="_blank"></i>&nbsp;Ouvidoria</a>
+                            </li>
+                            <li>
+                                <a class="acessibilidade" href="http://webmail.santoinacio.pr.gov.br/"></i>&nbsp;Webmail</a>
+                            </li>
+                        </ul>
+
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="https://www.oregionaljornal.com.br/edicoes/" target="_blank" class="acessbilidade dropdown-toggle" type="button" data-animations="zoomIn">DI&Aacute;RIO OFICIAL
+                        </a>
+                        <!-- <ul class="dropdown-menu">
+                            <li>
+                                <a class="acessibilidade" href=""></i>&nbsp;DI&Aacute;RIO OFICIAL</a>
+                            </li>
+                        </ul> -->
+
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="https://santoinaciopr.equiplano.com.br:7609/transparencia/" target="_blank" class="acessbilidade dropdown-toggle" type="button" data-animations="zoomIn">TRANSPAR&Ecirc;NCIA
+                        </a>
+                        <!-- <ul class="dropdown-menu">
+                            <li>
+                                <a class="acessibilidade" href=""></i>Portal da Transpar&ecirc;ncia</a>
+                            </li>
+                        </ul> -->
+
+                    </li>
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Gest&atilde;o Atual
+                        </a>
+                        <ul class="acessbilidade dropdown-menu">
+                            <li><a class="acessibilidade" class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a a Prefeita</a></li>
+
+                            <li><a class="acessibilidade" class="acessibilidade" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com a Prefeita</a></li>
+                            <li>
+                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=1b17ee9f4ew81b&id_cliente=11998" target="_blank">Organograma</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="acessbilidade dropdown">
+                        <a href="https://leismunicipais.com.br/prefeitura/pr/santo-inacio" target="_blank" class="acessbilidade dropdown-toggle" type="button" data-animations="zoomIn">LEIS MUNICIPAIS</a>
+                    </li>
+
+
+                    <div class="pesquisa hidden-xs hidden-lg hidden-sm hidden-md">
+                        <a class="acessibilidade" href="#openModal hidden-xs">
+                            <img src="https://santoinacio.pr.gov.br//assets/images/procurar.svg">
+                        </a>
+                    </div>
+                </ul>
+
+            </div>
+
+
+
+
+
+            <div id="openModal" class="modalDialog">
+                <div> <a class="acessibilidade" href="#close" title="Close" class="close">X</a>
+
+                    <div class="overlay-content">
+                        <form name="buscanews" class="" action="https://santoinacio.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+                            <div class="col-lg-12 busca">
+                                <input type="text" class="input-text" placeholder="O que voc&ecirc; est&aacute; procurando?" name="search">
+                                <button type="submit btn-default"><i class="fa fa-search" aria-hidden="true"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    <!-- Popup -->
+<style>
+.padding-teste1{
+    padding-right: 50% !important;
+}
+.padding-teste2{
+    padding-left: 50% !important;
+}
+
+@media screen and (min-width: 450px){
+	#modal-popup{
+		width: 100%;
+		object-fit: contain;
+		height: 680px;
+	}
+}
+
+</style>
+    
+
+        
+        <div id="popup-modal_1" class="modal fade padding-teste1" tabindex="-1" role="dialog"  aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+                    <button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+                    <div class="modal-body" style="padding: 0;">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+                            <a href="#">
+                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/261125123504_whatsapp_image_20251124_at_08_58_02_jpeg.jpeg" class="img-responsive" style="padding-top: 18px; padding-right: 18px;">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    
+  	    
+        <div id="popup-modal_2" class="modal fade padding-teste2" tabindex="-1" role="dialog"  aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+                    <button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+                    <div class="modal-body" style="padding: 0;">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+                            <a href="https://www.youtube.com/watch?v=XT9fdvhfgVI">
+                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/190325133642_banner_png.png" class="img-responsive" style="padding-top: 18px; padding-right: 18px;">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    
+  	<div class="container-fluid banner hidden-xs">
+  <div class="row">
+          <div id="banner-carousel" class="carousel slide" data-ride="carousel">
+                
+        <ol class="carousel-indicators" >
+                        <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                            <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                            <li data-target="#banner-carousel" data-slide-to="2" class=""></li>
+                        </ol>
+
+        <div class="carousel-inner">
+                          
+              <div class="item active" id="banner">
+                <a href="https://www.youtube.com/watch?v=XT9fdvhfgVI">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/190325133452_banner_png.png" 
+                    title="Document&aacute;rio Santo In&aacute;cio - Terra das Miss&otilde;es" 
+                    class="img-responsive banner"
+                    alt="Document&aacute;rio Santo In&aacute;cio - Terra das Miss&otilde;es" style="width: 100%;"> 
+                </a>  
+              </div>  
+            
+                          
+              <div class="item " id="banner">
+                <a href="">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/260423123033_venha_conferir_nossas_novidades__banner_5_png.png" 
+                    title="santo in&aacute;cio" 
+                    class="img-responsive banner"
+                    alt="santo in&aacute;cio" style="width: 100%;"> 
+                </a>  
+              </div>  
+            
+                          
+              <div class="item " id="banner">
+                <a href="">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/240522121653_2_png.png" 
+                    title="Santo In&aacute;cio" 
+                    class="img-responsive banner"
+                    alt="Santo In&aacute;cio" style="width: 100%;"> 
+                </a>  
+              </div>  
+            
+                        <div class="carousel-button-slider">
+              <a class="left-slider" href="#banner-carousel" data-slide="prev">
+                  <img src="https://santoinacio.pr.gov.br//assets/images/seta-esquerda.png" class="img-responsive">
+              </a>
+              <a class="right-slider" href="#banner-carousel" data-slide="next">
+                  <img src="https://santoinacio.pr.gov.br//assets/images/seta-direita.png" class="img-responsive">
+              </a>
+            </div>
+        </div>
+      </div>
+      </div>
+</div><div class="container">
+    <div class="titulo-acesso-rapido">
+        <h1>Acesso<h2>R&aacute;pido</h2>
+        </h1>
+    </div>
+
+    <div class="botao-acesso-rapido">
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-left; delay: 200; repeat: false">
+            <a href="http://portaldocontribuinte.pmsantoinacio.sysmar.com.br/login.xhtml" target="_blank"> 
+                <div class="imagem-acesso">
+                    <img src="https://santoinacio.pr.gov.br//assets/images/atendimento.svg" alt="atendimento">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">Auto-Atendimento</p>
+                </div>
+                <div class="sub-titulo">
+                    <span>Habita&ccedil;&atilde;o, IPTU, Habite-se</span>
+                </div>
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-left; delay: 350; repeat: false">
+            <a href="#" target="_blank">
+                <div class="imagem-acesso">
+                    <img src="https://santoinacio.pr.gov.br//assets/images/falacidadao.svg" alt="falacidadao">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">#FalaCidad&atilde;o</p>
+                </div>
+                <div class="sub-titulo">
+                    <span>Atendimento e protocolos</span>
+                </div>
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false">
+            <a href="http://santoinacio.pr.gov.br/index.php?sessao=b054603368hlb0" target="_blank">
+                <div class="imagem-acesso">
+                    <img src="https://santoinacio.pr.gov.br//assets/images/saude.svg" alt="saude">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">Sa&uacute;de 24h</p>
+                </div>
+                <div class="sub-titulo">
+                    <span>Hor&aacute;rios de Atendimento</span>
+                </div>
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-left; delay: 650; repeat: false">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11998&sessao=b054603368csb0" target="_blank">
+                <div class="imagem-acesso">
+                    <img src="https://santoinacio.pr.gov.br//assets/images/concursos.svg" alt="concursos">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">Concursos<br>P&uacute;blicos</p>
+                </div>
+                
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false">
+            <!-- <a href="https://www.justica.pr.gov.br/Pagina/Sistema-de-Agendamento-do-Trabalhador-Seguro-Desemprego" target="_blank"> -->
+            <a href="https://www.agendamento.pr.gov.br/age/pages/publico/iniciar?dswid=-5771o" target="_blank">
+                <div class="imagem-acesso">
+
+                    <img src="https://santoinacio.pr.gov.br//assets/images/portaltrabalhador.svg" alt="portal tranalhador">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">Portal do Trabalhador</p>
+                </div>
+                <div class="sub-titulo">
+                    <span>Vagas e Agendamento Web</span>
+                </div>
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-left; delay: 1000; repeat: false">
+            <a href="http://santoinacio.pr.gov.br//index.php?sessao=b054603368cmb0" target="_blank">
+                <div class="imagem-acesso">
+
+                    <img src="https://santoinacio.pr.gov.br//assets/images/conselhos.svg" alt="conselhos">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">Conselhos</p>
+                </div>
+               
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-right; delay: 1000; repeat: false">
+            <a href="http://santoinacio.pr.gov.br/index.php?sessao=b054603368ixb0&id=2840">
+                <div class="imagem-acesso">
+
+                    <img src="https://santoinacio.pr.gov.br//assets/images/dengue.svg" alt="xodengue">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">#X&ocirc;Dengue</p>
+                </div>
+               
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-right; delay: 800; repeat: false">
+            <a href="http://portaldocontribuinte.pmsantoinacio.sysmar.com.br/emissao-iptu/" target="_blank">
+                <div class="imagem-acesso">
+
+                    <img src="https://santoinacio.pr.gov.br//assets/images/iptu.svg" alt="iptu">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">#IPTU2022</p>
+                </div>
+                
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-right; delay: 650; repeat: false">
+            <a href="http://santoinacio.pr.gov.br/index.php?sessao=b054603368ixb0&id=2866">
+                <div class="imagem-acesso">
+
+                    <img src="https://santoinacio.pr.gov.br//assets/images/imuniza.svg" alt="imuniza">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">#ImunizaSto</p>
+                </div>
+                
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false">
+            <a href="http://nfse.pmsantoinacio.sysmar.com.br/#/login" target="_blank">
+                <div class="imagem-acesso">
+
+                    <img src="https://santoinacio.pr.gov.br//assets/images/nfse.svg" alt="nfs-e">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">NFS-e</p>
+                </div>
+               
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-right; delay: 350; repeat: false">
+            <a href="https://santoinaciopr.equiplano.com.br:7609/esportal/esportalprincipal.index.logic" target="_blank">
+                <div class="imagem-acesso">
+
+                    <img src="https://santoinacio.pr.gov.br//assets/images/holerite.svg" alt="holerite">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">Holerite</p>
+                </div>
+                
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-right; delay: 200; repeat: false">
+            <a href="http://webmail.santoinacio.pr.gov.br/" target="_blank">
+                <div class="imagem-acesso">
+
+                    <img src="https://santoinacio.pr.gov.br//assets/images/webmail.svg" alt="webmail">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">Webmail</p>
+                </div>
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-right; delay: 200; repeat: false">
+            <a href="http://santoinacio.pr.gov.br/index.php?sessao=b054603368ixb0&id=3883" target="_blank">
+                <div class="imagem-acesso">
+
+                    <img src="https://santoinacio.pr.gov.br//assets/images/aldir_blanc.svg" alt="aldir blanc">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">Lei Aldir Blanc</p>
+                </div>
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-right; delay: 200; repeat: false">
+            <a href="http://santoinacio.pr.gov.br/index.php?sessao=b054603368ixb0&id=3884" target="_blank">
+                <div class="imagem-acesso">
+
+                    <img src="https://santoinacio.pr.gov.br//assets/images/lei_paulo_gustavo.svg" alt="paulo gustavo">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">Lei Paulo Gustavo</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-right; delay: 200; repeat: false">
+            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368ixb0&id=4082" target="_blank">
+                <div class="imagem-acesso">
+                    <img src="https://santoinacio.pr.gov.br//assets/images/pnab-azul.svg" alt="pnab">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">PNAB 2025</p>
+                </div>
+            </a>
+        </div>
+        <div class="icone-acesso-rapido" uk-scrollspy="cls: uk-animation-slide-right; delay: 200; repeat: false">
+            <a href="http://santoinacio.sisamhil.com.br:58081/consultapaciente" target="_blank">
+                <div class="imagem-acesso">
+                    <img src="https://santoinacio.pr.gov.br//assets/images/medicamentos.svg" alt="pnab">
+                </div>
+                <div class="titulo-acesso">
+                    <p class="acessibilidade">Estoque de<br> Medicamentos</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+<div class="fundo-noticias">
+    <div class="container noticias acessibilidade">
+        <div class="titulo-noticia acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 600; repeat: false">
+            <h1 class="acessibilidade"> Not&iacute;cias e <span>Destaques</span> </h1>
+        </div>
+        <div class="noticias-lista col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+            <div class="noticias-destaque col-xs-12 col-sm-12 col-md-12 col-lg-8 no-padding" uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                            <div class="item img-container">
+                            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1475869">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/gd_261125130341_whatsapp_image_20251124_at_08_58_02_jpeg.jpeg" alt="Telefones Atualizados">
+                                    <figcaption class="acessibilidade">Telefones Atualizados</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1475687">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/gd_171125161736_cohapar_jpg.jpg" alt="NOVOS CADASTROS E ATUALIZA&Ccedil;&Otilde;ES - COHAPAR">
+                                    <figcaption class="acessibilidade">NOVOS CADASTROS E ATUALIZA&Ccedil;&Otilde;ES - COHAPAR</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1455580">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/gd_120523135711_esta_disponivel_no_site_da_prefeitura_de_santo_inacio_a_lista_dos_candidatos_inscritos_para_concorrer_as_vagas_para_o_cargo_de_conselheiro_tutelar_nas_eleicoes_deste_ano_do_conselho_tutelar__png.png" alt="RELA&Ccedil;&Atilde;O DOS NOMES DOS CANDIDATOS A CONSELHEIROS TUTELARES DE SANTO IN&Aacute;CIO - ELEI&Ccedil;&Otilde;ES/2023">
+                                    <figcaption class="acessibilidade">RELA&Ccedil;&Atilde;O DOS NOMES DOS CANDIDATOS A CONSELHEIROS TUTELARES DE SANTO IN&Aacute;CIO - ELEI&Ccedil;&Otilde;ES/2023</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1455457">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/gd_090523133047_snapinsta_app3452659745943511193396918371355312408733070n1080_jpg.jpg" alt="Carreta do Hospital de Amor realiza atendimentos em Santo In&aacute;cio">
+                                    <figcaption class="acessibilidade">Carreta do Hospital de Amor realiza atendimentos em Santo In&aacute;cio</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1455404">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/gd_080523103426_dsc0001_jpg.JPG" alt="2&ordm; Encontro de Carros Antigos &eacute; realizado em Santo In&aacute;cio">
+                                    <figcaption class="acessibilidade">2&ordm; Encontro de Carros Antigos &eacute; realizado em Santo In&aacute;cio</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1455217">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/gd_020523152804_img7788_jpeg.JPEG" alt="2&ordf; Festa do Trabalhador &eacute; realizada Santo In&aacute;cio ">
+                                    <figcaption class="acessibilidade">2&ordf; Festa do Trabalhador &eacute; realizada Santo In&aacute;cio </figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1455088">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/gd_260423114912_4f7a8d40389246a1937583003cb9f008_png.PNG" alt="Homologa&ccedil;&atilde;o da Classifica&ccedil;&atilde;o Final do PSS 2023">
+                                    <figcaption class="acessibilidade">Homologa&ccedil;&atilde;o da Classifica&ccedil;&atilde;o Final do PSS 2023</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1455024">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/gd_240423151120_dsc0001_jpg.JPG" alt="3&ordm; Encontro dos Amigos de Santo In&aacute;cio">
+                                    <figcaption class="acessibilidade">3&ordm; Encontro dos Amigos de Santo In&aacute;cio</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1454923">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/gd_200423122037_4f7a8d40389246a1937583003cb9f008_png.PNG" alt="Classifica&ccedil;&atilde;o dos inscritos no Processo Seletivo Simplificado (PSS) 2023 da Secretaria de Educa&ccedil;&atilde;o">
+                                    <figcaption class="acessibilidade">Classifica&ccedil;&atilde;o dos inscritos no Processo Seletivo Simplificado (PSS) 2023 da Secretaria de Educa&ccedil;&atilde;o</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1454685">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/gd_140423112920_348ed1e98ff7458f99b884b6893784b4_jpg.JPG" alt="Edital de Elei&ccedil;&atilde;o do Conselho Tutelar 2023">
+                                    <figcaption class="acessibilidade">Edital de Elei&ccedil;&atilde;o do Conselho Tutelar 2023</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+            <div class="ultimas-noticias col-xs-12 col-sm-12 col-md-12 col-lg-4" uk-scrollspy="cls: uk-animation-slide-right; delay: 300; repeat: false">
+                <div class="item-ultimas hidden-xs hidden-sm col-md-4 col-lg-4 no-padding">
+
+
+                    <div class="grid-ultimas">
+
+                                                    <div class="grid-img-0 img-container">
+                                <div>
+                                    <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484063"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/301126160753_setorazul_jpeg.jpeg" alt="MAPA COM &Aacute;REA DE COBERTURA DAS UNIDADES 2026">
+                                </div>
+                                <div>
+                                    <figcaption class="acessibilidade">MAPA COM &Aacute;REA DE COBERTURA DAS UNIDADES 2026</figcaption>
+                                </div>
+                                </a>
+                            </div>
+                                                    <div class="grid-img-1 img-container">
+                                <div>
+                                    <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1478215"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/200326130318_pss2026_png.png" alt="PSS N&ordm; 02/2026 - EDITAL N&ordm; 01/2026 PROCESSO SELETIVO SIMPLIFICADO - SECRETARIA MUNICIPAL DE ADMINISTRA&Ccedil;&Atilde;O E PLANEJAMENTO">
+                                </div>
+                                <div>
+                                    <figcaption class="acessibilidade">PSS N&ordm; 02/2026 - EDITAL N&ordm; 01/2026 PROCESSO SELETIVO SIMPLIFICADO - SECRETARIA MUNICIPAL DE ADMINISTRA&Ccedil;&Atilde;O E PLANEJAMENTO</figcaption>
+                                </div>
+                                </a>
+                            </div>
+                                                    <div class="grid-img-2 img-container">
+                                <div>
+                                    <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1477456"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/240226155506_whatsapp_image_20260224_at_15_41_14_jpeg.jpeg" alt="PROCESSO SELETIVO SIMPLIFICADO - SECRETARIA MUNICIPAL DE EDUCA&Ccedil;&Atilde;O 01/2026 - CLASSIFICA&Ccedil;&Atilde;O">
+                                </div>
+                                <div>
+                                    <figcaption class="acessibilidade">PROCESSO SELETIVO SIMPLIFICADO - SECRETARIA MUNICIPAL DE EDUCA&Ccedil;&Atilde;O 01/2026 - CLASSIFICA&Ccedil;&Atilde;O</figcaption>
+                                </div>
+                                </a>
+                            </div>
+                                                    <div class="grid-img-3 img-container">
+                                <div>
+                                    <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1475870"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/261125130447_whatsapp_image_20251124_at_08_58_02_jpeg.jpeg" alt="Telefones Atualizados">
+                                </div>
+                                <div>
+                                    <figcaption class="acessibilidade">Telefones Atualizados</figcaption>
+                                </div>
+                                </a>
+                            </div>
+                                                    <div class="grid-img-4 img-container">
+                                <div>
+                                    <a href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368vfb0&id=1474673"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11998/031025164304_brasaopm_jpg.jpg" alt="PROCESSO DE SELE&Ccedil;&Atilde;O DE PESSOAL - PSP EDITAL DE CONCURSO P&Uacute;BLICO N&ordm; 001/2025">
+                                </div>
+                                <div>
+                                    <figcaption class="acessibilidade">PROCESSO DE SELE&Ccedil;&Atilde;O DE PESSOAL - PSP EDITAL DE CONCURSO P&Uacute;BLICO N&ordm; 001/2025</figcaption>
+                                </div>
+                                </a>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="botao-ver-todas" uk-scrollspy="cls: uk-animation-slide-bottom; delay: 300; repeat: false">
+    <div class="custom-btn btn-10">
+        <a id="btn" href="https://santoinacio.pr.gov.br/index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOT&Iacute;CIAS</a>
+    </div>
+</div>
+
+<div class="container fundo-explore">
+    <div class="explore-santo-inacio">
+        <div class="titulo-explore">
+            <h1>Explore Santo Inacio</h1>
+        </div>
+        <div class="icones-explore">
+            <div class="icone-explore" uk-scrollspy="cls: uk-animation-slide-left; delay: 200; repeat: false">
+                <a href="http://portaldocontribuinte.pmsantoinacio.sysmar.com.br/login.xhtml" target="_blank">
+                    <div class="imagem-explore">
+                        <img src="https://santoinacio.pr.gov.br//assets/images/baneario.svg" alt="balnerio">
+                    </div>
+                    <div class="descricao-icones-explore">
+                        <p>Balne&aacute;rios</p>
+                    </div>
+                </a>
+            </div>
+            <div class="icone-explore" uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                <a href="http://portaldocontribuinte.pmsantoinacio.sysmar.com.br/login.xhtml" target="_blank">
+                    <div class="imagem-explore">
+                        <img src="https://santoinacio.pr.gov.br//assets/images/escolas.svg" alt="escolas">
+                    </div>
+                    <div class="descricao-icones-explore">
+                        <p>Escolas</p>
+                    </div>
+                </a>
+            </div>
+            <div class="icone-explore" uk-scrollspy="cls: uk-animation-slide-left; delay: 400; repeat: false">
+                <a href="http://portaldocontribuinte.pmsantoinacio.sysmar.com.br/login.xhtml" target="_blank">
+                    <div class="imagem-explore">
+                        <img src="https://santoinacio.pr.gov.br//assets/images/saude1.svg" alt="saude24h">
+                    </div>
+                    <div class="descricao-icones-explore">
+                        <p>Sa&uacute;de 24h</p>
+                    </div>
+                </a>
+            </div>
+            <div class="icone-explore" uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false">
+                <a href="http://portaldocontribuinte.pmsantoinacio.sysmar.com.br/login.xhtml" target="_blank">
+                    <div class="imagem-explore">
+                        <img src="https://santoinacio.pr.gov.br//assets/images/cultura.svg" alt="cultura">
+                    </div>
+                    <div class="descricao-icones-explore">
+                        <p>+Cultura</p>
+                    </div>
+                </a>
+            </div>
+            <div class="icone-explore" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                <a href="http://portaldocontribuinte.pmsantoinacio.sysmar.com.br/login.xhtml" target="_blank">
+                    <div class="imagem-explore">
+                        <img src="https://santoinacio.pr.gov.br//assets/images/lazer.svg" alt="lazer">
+                    </div>
+                    <div class="descricao-icones-explore">
+                        <p>Lazer</p>
+                    </div>
+                </a>
+            </div>
+            <div class="icone-explore" uk-scrollspy="cls: uk-animation-slide-left; delay: 700; repeat: false">
+                <a href="http://portaldocontribuinte.pmsantoinacio.sysmar.com.br/login.xhtml" target="_blank">
+                    <div class="imagem-explore">
+                        <img src="https://santoinacio.pr.gov.br//assets/images/delegacia.svg" alt="delegacia">
+                    </div>
+                    <div class="descricao-icones-explore">
+                        <p>Delegacia</p>
+                    </div>
+                </a>
+            </div>
+            <div class="icone-explore" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false">
+                <a href="http://portaldocontribuinte.pmsantoinacio.sysmar.com.br/login.xhtml" target="_blank">
+                    <div class="imagem-explore">
+                        <img src="https://santoinacio.pr.gov.br//assets/images/rodoviaria.svg" alt="rodoviaria">
+                    </div>
+                    <div class="descricao-icones-explore">
+                        <p>Rodovi&aacute;ria</p>
+                    </div>
+                </a>
+            </div>
+            <div class="icone-explore" uk-scrollspy="cls: uk-animation-slide-left; delay: 900; repeat: false">
+                <a href="http://portaldocontribuinte.pmsantoinacio.sysmar.com.br/login.xhtml" target="_blank">
+                    <div class="imagem-explore">
+                        <img src="https://santoinacio.pr.gov.br//assets/images/esporte.svg" alt="esporte">
+                    </div>
+                    <div class="descricao-icones-explore">
+                        <p>Esporte</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container cards">
+    <div class="cards-pai col-lg-12">
+        <div class="empreendedor col-lg-4 col-md-4 col-sm-4 " uk-scrollspy="cls: uk-animation-slide-right; delay: 300; repeat: false">
+            <div class="titulo-empreendedor">
+                <h1>#SouEmpreendedor</h1>
+            </div>
+            <div class="empreendedor-card">
+                <div class="empreendedor-drop">
+                    <a data-toggle="collapse" data-parent="#accordion" href="#formento">
+                        <p> Fomento Paran&aacute;</p>
+                    </a>
+                    <div>
+                        <span class="glyphicon glyphicon-menu-right text-success"></span>
+                    </div>
+                </div>
+                <div id="formento" class="panel-collapse collapse">
+                    <div class="panel-body descricao-colpase no-padding">
+                        <a href="https://www.fomento.pr.gov.br/" target="_blank">
+                            <p>Fomento Paran&aacute;</p>
+                        </a>
+                        <br>
+                        <a href="https://www.fomento.pr.gov.br/microcredito" target="_blank">
+                            <p>Microcr&eacute;dito F&aacute;cil</p>
+                        </a>
+                        <br>
+                        <a href="https://www.fomento.pr.gov.br/#mapa-form" target="_blank">
+                            <p>Mapa Fomento</p>
+                        </a>
+                        <br>
+                        <a href="https://www.fomento.pr.gov.br/Pagina/Banco-da-Mulher-MPE" target="_blank">
+                            <p>Banco da Mulher Paranaense - MPE</p>
+                        </a>
+                        <br>
+                        <a href="https://www.fomentonet.pr.gov.br/fomentonet/consultar_boleto_ext.do?action=loadConsultarBoletoExterno" target="_blank">
+                            <p>Emiss&atilde;o de Boletos</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="empreendedor-drop">
+                    <div>
+                        <a data-toggle="collapse" data-parent="#accordion" href="#comercial">
+                            <div>
+                                <p>Associa&ccedil;&atilde;o Comercial</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div>
+                        <span class="glyphicon glyphicon-menu-right text-success"></span>
+                    </div>
+                </div>
+                <div id="comercial" class="panel-collapse collapse">
+                    <div class="panel-body descricao-colpase no-padding"></div>
+                </div>
+
+                <div class="empreendedor-drop">
+                    <a data-toggle="collapse" data-parent="#accordion" href="#sala">
+                        <p>Sala do Empreendedor </p>
+                    </a>
+                    <div>
+                        <span class="glyphicon glyphicon-menu-right text-success"></span>
+                    </div>
+                </div>
+                <div id="sala" class="panel-collapse collapse">
+                    <div class="panel-body descricao-colpase no-padding">
+                        <a href="http://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao" target="_blank">
+                            <p>Imprimir boleto DAS</p>
+                        </a>
+                        <br>
+                        <a href="http://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/dasnsimei.app/Identificacao" target="_blank">
+                            <p>Fa&ccedil;a sua declara&ccedil;&atilde;o anual(DASN)</p>
+                        </a>
+                        <br>
+                        <a href="https://www8.receita.fazenda.gov.br/SimplesNacional/controleAcesso/Autentica.aspx?id=48" target="_blank">
+                            <p>Parcelamento de d&iacute;vidas</p>
+                        </a>
+                        <br>
+                        <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/emissao-de-comprovante-ccmei" target="_blank">
+                            <p>Imprimir seu certificado MEI</p>
+                        </a>
+                        <br>
+                        <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/emissao-de-comprovante-ccmei" target="_blank">
+                            <p>Imprimir cart&atilde;o CNPJ</p>
+                        </a>
+                        <br>
+                        <a href="https://www8.receita.fazenda.gov.br/SimplesNacional/Servicos/Grupo.aspx?grp=16" target="_blank">
+                            <p>D&eacute;bito autom&aacute;tico DAS</p>
+                        </a>
+                        <br>
+                        <a href="https://www8.receita.fazenda.gov.br/SimplesNacional/Servicos/Grupo.aspx?grp=18" target="_blank">
+                            <p>Pedido de restitui&ccedil;&atilde;o pagamento da DAS duplicada</p>
+                        </a>
+                        <br>
+                        <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/atualizacao-cadastral-de-mei" target="_blank">
+                            <p>Altere seus dados</p>
+                        </a>
+                        <br>
+                        <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/quero-ser-mei" target="_blank">
+                            <p>Formaliza&ccedil;&atilde;o (Abra sua empresa)</p>
+                        </a>
+                        <br>
+                        <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/baixa-de-mei" target="_blank">
+                            <p>Feche sua empresa</p>
+                        </a>
+                    </div>
+                </div>
+                <div class="empreendedor-drop">
+                    <a data-toggle="collapse" data-parent="#accordion" href="#servicos">
+                        <p> Outros Servi&ccedil;os</p>
+                    </a>
+                    <div>
+                        <span class="glyphicon glyphicon-menu-right text-success"></span>
+                    </div>
+                </div>
+                <div id="servicos" class="panel-collapse collapse">
+                    <div class="panel-body descricao-colpase no-padding"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sou-jovem col-lg-4 col-md-4 com-sm-4" uk-scrollspy="cls: uk-animation-slide-right; delay: 450; repeat: false">
+            <div class="titulo-empreendedor">
+                <h1>#SouJovem</h1>
+            </div>
+            <div class="empreendedor-card">
+                <div class="empreendedor-drop">
+                    <a data-toggle="collapse" data-parent="#accordion" href="#cursos">
+                        <p>Cursos</p>
+                    </a>
+                    <div>
+                        <span class="glyphicon glyphicon-menu-right text-success"></span>
+                    </div>
+                </div>
+                <div id="cursos" class="panel-collapse collapse">
+                    <div class="panel-body descricao-colpase no-padding"></div>
+                </div>
+                <div class="empreendedor-drop">
+                    <a data-toggle="collapse" data-parent="#accordion" href="#primeiro">
+                        <p> Primeiro emprego</p>
+                    </a>
+                    <div>
+                        <span class="glyphicon glyphicon-menu-right text-success"></span>
+                    </div>
+                </div>
+                <div id="primeiro" class="panel-collapse collapse">
+                    <div class="panel-body descricao-colpase no-padding"></div>
+                </div>
+                <div class="empreendedor-drop">
+                    <a data-toggle="collapse" data-parent="#accordion" href="#jovem">
+                        <p>Jovem Aprendiz</p>
+                    </a>
+                    <div>
+                        <span class="glyphicon glyphicon-menu-right text-success"></span>
+                    </div>
+                </div>
+                <div id="jovem" class="panel-collapse collapse">
+                    <div class="panel-body descricao-colpase no-padding"></div>
+                </div>
+                <div class="empreendedor-drop">
+                    <a data-toggle="collapse" data-parent="#accordion" href="#servicos1">
+                        <p> Outros Servi&ccedil;os</p>
+                    </a>
+                    <div>
+                        <span class="glyphicon glyphicon-menu-right text-success"></span>
+                    </div>
+                </div>
+                <div id="servicos1" class="panel-collapse collapse">
+                    <div class="panel-body descricao-colpase no-padding"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="fala-cidadao col-lg-4 col-md-4 com-sm-4" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+            <div class="titulo-empreendedor">
+                <h1>#FalaCidad&atilde;o</h1>
+            </div>
+            <div class="cidadao-descricao">
+                <span>Denuncie todos os tipos de crimes e irregularidade.</span>
+            </div>
+            <div class="input-group col-lg-12 form-cidadao">
+                <input type="text" class="form-control form-cidadao" placeholder="Seu nome" aria-describedby="basic-addon2">
+            </div>
+            <div class="input-group form-telefone">
+                <input type="text" class="form-control col-lg-8" placeholder="Telefone" aria-describedby="basic-addon2">
+                <button> <img src="https://santoinacio.pr.gov.br/assets/images/form-envia-cidadao.png" alt="cidadao"></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container emergencia-container">
+    <div class="emergencia col-lg-4">
+        <div class="numero-emergencia">
+            <span>N&uacute;meros de emerg&ecirc;ncia:</span>
+        </div>
+    </div>
+    <div class="icones-emergencia col-lg-8">
+        <div class="policia col-lg-4" uk-scrollspy="cls: uk-animation-slide-bottom; delay: 300; repeat: false">
+            <a class="dedcription-btn policia-btn">
+                <span class="name-descripeion">Pol&iacute;cia Militar <strong>190 </strong></span>
+                <div class="btn-icon">
+                    <img src="https://santoinacio.pr.gov.br/assets/images/policia-icon.svg" alt="policia">
+                </div>
+            </a>
+        </div>
+        <div class="samu col-lg-4" uk-scrollspy="cls: uk-animation-slide-bottom; delay: 400; repeat: false">
+            <a class="dedcription-btn samu-btn">
+                <span class="icone-samu">SAMU <strong> 192</strong></span>
+                <div class="btn-icon">
+                    <img src="https://santoinacio.pr.gov.br/assets/images/samu-icon.svg" alt="samu">
+                </div>
+            </a>
+        </div>
+        <div class="bombeiro col-lg-4" uk-scrollspy="cls: uk-animation-slide-bottom; delay: 500; repeat: false">
+            <a class="dedcription-btn bombeiros">
+                <span class="bombeiro-icon">Bombeiros <strong>193</span>
+                <div class="btn-icon">
+                    <img src="https://santoinacio.pr.gov.br/assets/images/bombeiro-icon.svg" alt="bombeiros">
+                </div>
+            </a>
+        </div>
+    </div>
+
+</div>  </div>
+  <footer>
+    <div class="fundo-menu-rodape">
+    <div class="container">
+        <div class=" container-titulo-rodape">
+            <div class="titulo-menu-rodape">
+                <h1>EXPEDIENTE: SEGUNDA A SEXTA DAS 08HS &Agrave;S 12HS E DAS 13HS &AgraveS 17HS</h1>
+            </div>
+        </div>
+        <div class="info-menu-rodape">
+            <div class="menu-rodape-bandeira col-lg-1">
+                <img src="https://santoinacio.pr.gov.br/assets/images/logo-pref-rodape.png" alt="Prefeitura Municipal de Santo In&aacute;cio">
+            </div>
+            <div class="menu-rodape-contato col-lg-11">
+                <div class="endereco-rodape  no-padding">
+                    <div>
+                        <i class="fa fa-map-marker" aria-hidden="true"></i>
+                    </div>
+                    <div>
+                        <p class="acessibilidade">Rua Marcelino Alves de Alc&acirc;ntara, 133 - CEP: 86650-000 - PA&Ccedil;O MUNICIPAL</p>
+                    </div>
+                </div>
+                <div class="telefone-rodape  no-padding">
+                    <div>
+                        <i class="fa fa-phone" aria-hidden="true"></i>
+                    </div>
+                    <div class="tel-rpdape">
+                        <p class="acessibilidade">(44) 92005-7336</p>
+                    </div>
+                </div>
+                <div class="email-rodape  no-padding">
+                    <div>
+                        <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                    </div>
+                    <div class="mail-rodape">
+                        <p class="acessibilidade">gabinete@santoinacio.pr.gov.br</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="menu-rodape-menu">
+
+        </div>
+
+        <div class="menu-rodape-baixo">
+            <div class="rodape-secretaria col-lg-4 col-md-4 col-sm-4">
+                <div class="titulo-rodape-baixo">
+                    Secretarias e Departamentos
+                </div>
+                <div class="desc-rodape">
+                    <a class="acessibilidade" href="http://ingainformatica.com.br/santoinacio/www/index.php?sessao=b054603368svb0&id=1892" target="_blank">
+                        <li class="acessibilidade">GAPRE - Gabinete da Prefeita</li>
+                    </a>
+                    <a class="acessibilidade" href="http://ingainformatica.com.br/santoinacio/www/index.php?sessao=b054603368svb0&id=1942" target="_blank">
+                        <li class="acessibilidade">SAS - Assist&ecirc;ncia Social</li>
+                    </a>
+                    <a class="acessibilidade" href="http://ingainformatica.com.br/santoinacio/www/index.php?sessao=b054603368svb0&id=1842" target="_blank">
+                        <li class="acessibilidade">SEDEM - Desenvolvimento Municipal</li>
+                    </a>
+                    <a class="acessibilidade" href="http://ingainformatica.com.br/santoinacio/www/index.php?sessao=b054603368svb0&id=1867" target="_blank">
+                        <li class="acessibilidade">SEDU - Educa&ccedil;&atilde;o </li>
+                    </a>
+                    <a class="acessibilidade" href="http://ingainformatica.com.br/santoinacio/www/index.php?sessao=b054603368svb0&id=1878" target="_blank">
+                        <li class="acessibilidade">NOSSA SA&Uacute;DE</li>
+                    </a>
+                    <a class="acessibilidade" href="http://ingainformatica.com.br/santoinacio/www/index.php?sessao=b054603368svb0&id=3442" target="_blank">
+                        <li class="acessibilidade">SEURB - Servi&ccedil;os Urbanos</li>
+                    </a>
+                    <a class="acessibilidade" href="">
+                        <li class="acessibilidade">Santo In&aacute;cio +Digital</li>
+                    </a>
+                    <a class="acessibilidade" href="">
+                        <li class="acessibilidade">Santo In&aacute;cio +Sustent&aacute;vel</li>
+                    </a>
+                </div>
+            </div>
+            <div class="acesse col-lg-4 col-md-3 col-sm-3">
+                <div class="titulo-rodape-baixo">
+                    Acesse
+                </div>
+                <div class="desc-rodape">
+                    <a class="acessibilidade" href="https://santoinaciopr.equiplano.com.br:7609/transparencia/" target="_blank">
+                        <li class="acessibilidade">Portal da Transpar&ecirc;ncia</li>
+                    </a>
+                    <a class="acessibilidade" href="">
+                        <li class="acessibilidade">Carta de Servi&ccedil;os</li>
+                    </a>
+                    <a class="acessibilidade" href="http://santoinaciopr.equiplano.com.br:7474/transparencia/publicacoesCovid19" target="_blank">
+                        <li class="acessibilidade">Portal do COVID-19</li>
+                    </a>
+                    <a class="acessibilidade" href="http://177.128.17.100:7476/SysPortal_pm/public/acessoInformacao.xhtml" target="_blank">
+                        <li class="acessibilidade">Lei de Acesso &agrave; Informa&ccedil;&atilde;o</li>
+                    </a>
+                    <a class="acessibilidade" href="http://nfse.pmsantoinacio.sysmar.com.br/#/login" target="_blank">
+                        <li class="acessibilidade">Nota Fiscal Eletr&ocirc;nica</li>
+                    </a>
+                    <a class="acessibilidade" href="http://ingainformatica.com.br/santoinacio/www//index.php?sessao=b054603368n5b0" target="_blank">
+                        <li class="acessibilidade">Imprensa</li>
+                    </a>
+                    <a class="acessibilidade" href="http://ingainformatica.com.br/santoinacio/www//index.php?sessao=b054603368ncb0&id=1437" target="_blank">
+                        <li class="acessibilidade">Hist&oacute;ria da Cidade</li>
+                    </a>
+                    <a class="acessibilidade" href="http://ingainformatica.com.br/santoinacio/www//index.php?sessao=b054603368ptb0" target="_blank">
+                        <li class="acessibilidade">Turismo</li>
+                    </a>
+                    <a class="acessibilidade" href="https://webmail.santoinacio.pr.gov.br/" target="_blank">
+                        <li class="acessibilidade">Webmail</li>
+                    </a>
+                </div>
+            </div>
+            <div class="facebook-rodape col-lg-4 col-md-5 col-sm-5">
+                <div id="fb-root"></div>
+                <script async defer crossorigin="anonymous" src="https://connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v13.0" nonce="3LZBlZ1g"></script>
+                <div class="fb-page" data-href="https://www.facebook.com/prefeituradesantoinaciopr" data-tabs="timeline" data-width="" data-height="" data-small-header="true" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+                    <blockquote cite="https://www.facebook.com/prefeituradesantoinaciopr" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/prefeituradesantoinaciopr">Prefeitura Municipal De Santo InÃ¡cio</a></blockquote>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="acessibilidade colorir-container">
+  <div class="rodape-estilo" class="container-fluid att-download no-padding">
+    <div class="container no-padding">
+      <div class="rodape-estilo" class="row no-padding" style="background-color:#B49B36;">
+        <div  class="hidden-xs">
+          <span >Prefeitura de Santo In&aacute;cio-PR &copy 2022 - Todos os Direitos Reservados <span>
+        </div>
+
+        <div>
+          <span class="text-center">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 01/12/2026 14:42:28</span>
+        </div>
+
+        <div class="inga-digital ">
+          <div>
+            <a href="http://www.ingadigital.com.br" target="_blank">
+              <img src="https://santoinacio.pr.gov.br/assets/images/inga.svg" alt="Inga Digital">
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>  </footer>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://santoinacio.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://santoinacio.pr.gov.br//assets/js/main.js"></script>
+
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+
+  <!-- JS DE CONFIG CDNS -->
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+
+  <script>
+    $(function() {
+      // This will select everything with the class smoothScroll
+      // This should prevent problems with carousel, scrollspy, etc...
+      $('.smoothScroll').click(function() {
+        if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+          var target = $(this.hash);
+          target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+          if (target.length) {
+            $('html,body').animate({
+              scrollTop: target.offset().top
+            }, 1000); // The number here represents the speed of the scroll in milliseconds
+            return false;
+          }
+        }
+      });
+    });
+
+    // Change the speed to whatever you want
+    // Personally i think 1000 is too much
+    // Try 800 or below, it seems not too much but it will make a difference
+  </script>
+
+  <script>
+    $('.owl-media').owlCarousel({
+      loop: false,
+      margin: 10,
+      nav: true,
+      dots: false,
+      navText: ["<img src='assets/images/seta-esquerda-media.svg'>", "<img src='assets/images/seta-direita-media.svg'>"],
+      responsive: {
+        0: {
+          items: 1
+        },
+        600: {
+          items: 2,
+          margin: 10
+        },
+        1024: {
+          items: 4,
+          margin: 2
+        },
+        1100: {
+          items: 5,
+          margin: 2
+        }
+      }
+    })
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- GOOGLE ANALITICS -->
+  <script>
+    (function(i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r;
+      i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date();
+      a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0];
+      a.async = 1;
+      a.src = g;
+      m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', '', 'auto');
+    ga('send', 'pageview');
+  </script>
+  <!-- GOOGLE ANALITICS -->
+
+  <!-- scripts-section lightbox-->
+  <!-- <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script> -->
+  <script type="text/javascript" src="https://santoinacio.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://santoinacio.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://santoinacio.pr.gov.br//assets/flash/js/main.js"></script>
+  <!-- <script src="https://santoinacio.pr.gov.br//assets/js/bootstrap.min.js"></script> -->
+  <script src="https://santoinacio.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+  <script src="https://santoinacio.pr.gov.br//assets/js/animacao.js"></script>
+  <script src="https://santoinacio.pr.gov.br//cookie/caixa.js"></script>
+  <!-- /end scripts-section lightbox-->
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://santoinacio.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://santoinacio.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+</body>
+
+</html>
