@@ -1,7 +1,7 @@
 import re, sys
 sys.path.insert(0, ".")
-from coletar_sisab import formulario, RELATORIO
-from coletores_base import Sessao
+from coletar_sisab import formulario, RELATORIO, Sessao
+
 s = Sessao(timeout=300)
 f = formulario(s.pedir(RELATORIO).decode("utf-8", "replace"))
 cods = f.get("codigos")
