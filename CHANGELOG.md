@@ -12,6 +12,9 @@ não pontuados permanecem na versão corrente.
 ## 2026-12-03 · #2347 · Saúde: catálogo de desfechos pelo disco
 
 O status de cada desfecho de saúde passa a sair do arquivo em disco e da data do dado. Entram conjuntivite e infecções de pele (atenção primária), abandono do tratamento da tuberculose e surtos de doenças de transmissão hídrica e alimentar, e cada desfecho diz o plano e a página que o nomeiam.
+## 2026-12-03 · #2346 · Saúde: alertas e informes do Ministério
+
+Alertas epidemiológicos, informes de incêndios florestais, informes da Sala Nacional de Emergências Climáticas e centros de operações de emergência do Ministério da Saúde passam a ser lidos toda noite pela listagem pública, com o dia sem item novo registrado. Camada de pesquisa, sem página. Os diários municipais de quatro provedores passam a usar um laço só.
 
 ## 2026-12-03 · #2343 · Log que só acrescenta passa no portão de tamanho
 
