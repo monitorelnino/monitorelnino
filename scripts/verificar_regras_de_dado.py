@@ -32,6 +32,7 @@ AS REGRAS
   ancoras     âncora interna citada por página ou script existe no destino (01/10 e 16/10/2026).
   paridade_qd `cobertura_qd.json` e `verificacao_resumo.json` contam o mesmo acervo; indefinido nunca
               é `false`; partição de três parcelas (§256, §280).
+  prioridade  `data/prioridade/` (índice de prioridade, 03/12/2026) só é lido pelo coletor: nenhuma página nem índice.
   log         o log de buscas só cresce (marca d'água total e por mês), sem linha inválida, com
               data ISO e decisão do vocabulário (item 4, 28/09/2026; `--marcar-log` atualiza a marca).
 
@@ -1343,6 +1344,30 @@ CASOS_JSON = [
 ]
 
 
+LEITORES_DA_PRIORIDADE = ("coletar_prioridade.py", "scripts/verificar_regras_de_dado.py")
+
+
+def problemas_prioridade(textos: dict) -> list:
+    """D1 e D2 (03/12/2026): só o coletor lê `data/prioridade/`; página, gerador, feed e motor de índice não. Pura."""
+    return [f"{c} lê data/prioridade/ — a camada de prioridade não aparece no site nem pesa em índice"
+            for c, t in sorted(textos.items()) if c not in LEITORES_DA_PRIORIDADE and re.search(r"\bprioridade/", t)]
+
+
+def real_prioridade():
+    import subprocess
+    textos = {n: (RAIZ / n).read_text(encoding="utf-8", errors="replace") for n in subprocess.run(["git", "ls-files", "*.py", "*.js", "*.html", "*.yml", "*.xml"],
+              cwd=RAIZ, capture_output=True, text=True).stdout.split() if (RAIZ / n).exists() and not n.startswith("evidencias/")}
+    return problemas_prioridade(textos), f"{len(textos)} arquivo(s): nenhum lê data/prioridade/ além do coletor"
+
+
+CASOS_PRIORIDADE = [
+    ("o coletor e este portão podem citar o diretório", problemas_prioridade({"coletar_prioridade.py": "gravar('prioridade/x.json')"}) == []),
+    ("página ou motor de índice que lê o diretório reprova",
+     len(problemas_prioridade({"assets/js/x.js": "fetch('data/prioridade/censo2022.json')", "recalcular_mare.py": "ler('prioridade/a.json')"})) == 2),
+    ("palavra solta sem barra não é leitura", problemas_prioridade({"x.py": "índice de prioridade de investimento"}) == []),
+]
+
+
 REGRAS = [("ausencia", False, real_ausencia), ("rotulo", False, real_rotulo),
           ("camada", True, real_camada), ("esquema", True, real_esquema),
           ("proveniencia", False, real_proveniencia), ("redes", False, real_redes),
@@ -1350,7 +1375,7 @@ REGRAS = [("ausencia", False, real_ausencia), ("rotulo", False, real_rotulo),
           ("versao", False, real_versao), ("pdf", False, real_pdf),
           ("semana", False, real_semana), ("ancoras", False, real_ancoras),
           ("paridade_qd", False, real_paridade), ("log", False, real_log),
-          ("jargao", True, real_jargao), ("json", True, real_json)]
+          ("jargao", True, real_jargao), ("json", True, real_json), ("prioridade", False, real_prioridade)]
 
 
 def autoteste() -> int:
@@ -1363,7 +1388,8 @@ def autoteste() -> int:
                                              ("semana", _casos_semana()),
                                              ("ancoras", _casos_ancoras()),
                                              ("paridade_qd", CASOS_PARIDADE), ("log", CASOS_LOG),
-                                             ("jargao", CASOS_JARGAO), ("json", CASOS_JSON))
+                                             ("jargao", CASOS_JARGAO), ("json", CASOS_JSON),
+                                             ("prioridade", CASOS_PRIORIDADE))
              for r, ok in cs]
     for n, ok in casos:
         print(f"  {'OK  ' if ok else 'FALHA'} {n}")

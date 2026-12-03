@@ -516,12 +516,6 @@ def _teste_funcoes_puras():
     return True
 
 
-def _teste_fonte_nao_escreve_banco():
-    """Trava estrutural: este coletor nunca escreve nos arquivos do índice."""
-    from desfechos_sus import fonte_cita_banco
-    return not fonte_cita_banco(__file__)
-
-
 def _teste_arquivo_vazio_recusa():
     lst = {f"{SINAN}/FINAIS": [("LEPTBR19.dbc", 1)], f"{SINAN}/PRELIM": []}
     vazio = _dbc_de_teste([], _CAMPOS_LEPT)
@@ -546,7 +540,7 @@ TESTES = {
     "DBF truncado é recusado, nunca lido pela metade": _teste_dbf_truncado_recusa,
     "DBC com cabeçalho implausível é recusado": _teste_dbc_invalido_recusa,
     "leitor é função pura (sem rede, sem disco)": _teste_funcoes_puras,
-    "trava estrutural: não escreve nos arquivos do índice": _teste_fonte_nao_escreve_banco,
+    "trava estrutural: não escreve nos arquivos do índice": lambda: not __import__("desfechos_sus").fonte_cita_banco(__file__),
 }
 
 

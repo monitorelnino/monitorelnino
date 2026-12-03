@@ -49,6 +49,7 @@ import time
 
 from coletores_base import (RAIZ, buscar, hoje, ler, gravar, log_busca,
                             rodar_autoteste)
+from descobrir_planos import _hash_pista   # a mesma identidade de pista, uma definição só (03/12/2026)
 
 FILA = "pistas_paineis.json"
 
@@ -116,11 +117,6 @@ def carregar_fila():
         "documento primário (promoção = regra R7, §106). Um item nesta fila NÃO é plano: é um "
         "lugar onde ainda não olhamos."),
         "itens": []})
-
-
-def _hash_pista(p: dict) -> str:
-    import hashlib
-    return hashlib.sha256(f"{p['uf']}|{p['setor']}|{p['url']}".encode()).hexdigest()[:16]
 
 
 def registrar(fila: dict, achados: list) -> list:
