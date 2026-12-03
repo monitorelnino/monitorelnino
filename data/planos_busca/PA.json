@@ -3830,6 +3830,20 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=1507151&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "erro",
+    "consulta": "https://web.archive.org/cdx/search/cdx?url=saodomingosdoaraguaia.pa.gov.br&matchType=domain&output=json&fl=original%2Ctimestamp%2Cmimetype&filter=statuscode%3A200&filter=original%3A.%2A%28plancon%7Cplacon%7Ccontingenc%29.%2A&collapse=urlkey&limit=30",
+    "motivo": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "dominio": "saodomingosdoaraguaia.pa.gov.br"
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "sem_resultado",
+    "consulta": "https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=saodomingosdoaraguaia.pa.gov.br%2F%2A&output=json&fl=url%2Cstatus%2Cmime&filter=%3Dstatus%3A200&filter=url%3A.%2A%28plancon%7Cplacon%7Ccontingenc%29.%2A&limit=30",
+    "motivo": null,
+    "dominio": "saodomingosdoaraguaia.pa.gov.br"
    }
   },
   "1506351": {
@@ -3838,6 +3852,27 @@
     "situacao": "sem_resultado",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=1506351&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
+    "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: santabarbaradopara.pa.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.santabarbaradopara.pa.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradesantabarbaradopara.pa.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeiturasantabarbaradopara.pa.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; pm",
+    "dominio": null
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: santabarbaradopara.pa.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.santabarbaradopara.pa.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradesantabarbaradopara.pa.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeiturasantabarbaradopara.pa.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; pm",
+    "dominio": null
+   },
+   "S24": {
+    "consultado_em": "2026-12-03",
+    "situacao": "erro",
+    "consulta": "\"Santa Bárbara do Pará\" PA (\"redução de riscos\" OR PMRR OR \"saneamento básico\" OR \"plano municipal de saúde\" OR consórcio OR \"comitê de bacia\") \"plano de contingência\"",
+    "motivo": "ValueError: metabuscador sem cobertura completa, não vale como ausência; motores: [['google cse', 'too many requests']]",
     "dominio": null
    }
   },
@@ -3983,6 +4018,20 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=1507102&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "sem_resultado",
+    "consulta": "https://web.archive.org/cdx/search/cdx?url=saocaetanodeodivelas.pa.gov.br&matchType=domain&output=json&fl=original%2Ctimestamp%2Cmimetype&filter=statuscode%3A200&filter=original%3A.%2A%28plancon%7Cplacon%7Ccontingenc%29.%2A&collapse=urlkey&limit=30",
+    "motivo": null,
+    "dominio": "saocaetanodeodivelas.pa.gov.br"
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "sem_resultado",
+    "consulta": "https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=saocaetanodeodivelas.pa.gov.br%2F%2A&output=json&fl=url%2Cstatus%2Cmime&filter=%3Dstatus%3A200&filter=url%3A.%2A%28plancon%7Cplacon%7Ccontingenc%29.%2A&limit=30",
+    "motivo": null,
+    "dominio": "saocaetanodeodivelas.pa.gov.br"
    }
   },
   "1506583": {

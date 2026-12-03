@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-26",
+ "gerado_em": "2026-12-03",
  "municipios": {
   "2111300": {
    "S16": {
@@ -4355,6 +4355,20 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2107357&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: novaolindadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.novaolindadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradenovaolindadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituranovaolindadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not kn",
+    "dominio": null
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: novaolindadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.novaolindadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradenovaolindadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituranovaolindadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not kn",
+    "dominio": null
    }
   },
   "2110302": {
@@ -4363,6 +4377,20 @@
     "situacao": "lido",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2110302&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": null,
+    "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: santoantoniodoslopes.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.santoantoniodoslopes.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradesantoantoniodoslopes.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeiturasantoantoniodoslopes.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not kn",
+    "dominio": null
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: santoantoniodoslopes.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.santoantoniodoslopes.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradesantoantoniodoslopes.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeiturasantoantoniodoslopes.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not kn",
     "dominio": null
    }
   },
@@ -4373,6 +4401,20 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2107209&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": null,
     "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "erro",
+    "consulta": "https://web.archive.org/cdx/search/cdx?url=ninarodrigues.ma.gov.br&matchType=domain&output=json&fl=original%2Ctimestamp%2Cmimetype&filter=statuscode%3A200&filter=original%3A.%2A%28plancon%7Cplacon%7Ccontingenc%29.%2A&collapse=urlkey&limit=30",
+    "motivo": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "dominio": "ninarodrigues.ma.gov.br"
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "sem_resultado",
+    "consulta": "https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=ninarodrigues.ma.gov.br%2F%2A&output=json&fl=url%2Cstatus%2Cmime&filter=%3Dstatus%3A200&filter=url%3A.%2A%28plancon%7Cplacon%7Ccontingenc%29.%2A&limit=30",
+    "motivo": null,
+    "dominio": "ninarodrigues.ma.gov.br"
    }
   },
   "2106805": {
@@ -4418,6 +4460,20 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2106300&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "sem_resultado",
+    "consulta": "https://web.archive.org/cdx/search/cdx?url=magalhaesdealmeida.ma.gov.br&matchType=domain&output=json&fl=original%2Ctimestamp%2Cmimetype&filter=statuscode%3A200&filter=original%3A.%2A%28plancon%7Cplacon%7Ccontingenc%29.%2A&collapse=urlkey&limit=30",
+    "motivo": null,
+    "dominio": "magalhaesdealmeida.ma.gov.br"
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "sem_resultado",
+    "consulta": "https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=magalhaesdealmeida.ma.gov.br%2F%2A&output=json&fl=url%2Cstatus%2Cmime&filter=%3Dstatus%3A200&filter=url%3A.%2A%28plancon%7Cplacon%7Ccontingenc%29.%2A&limit=30",
+    "motivo": null,
+    "dominio": "magalhaesdealmeida.ma.gov.br"
    }
   },
   "2100808": {
@@ -4444,6 +4500,20 @@
     "situacao": "sem_resultado",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2110278&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
+    "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: santoamarodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.santoamarodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradesantoamarodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeiturasantoamarodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not kn",
+    "dominio": null
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: santoamarodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.santoamarodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradesantoamarodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeiturasantoamarodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not kn",
     "dominio": null
    }
   },
@@ -5003,6 +5073,20 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2109759&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: santafilomenadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.santafilomenadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradesantafilomenadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeiturasantafilomenadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or se",
+    "dominio": null
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: santafilomenadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.santafilomenadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradesantafilomenadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeiturasantafilomenadomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or se",
+    "dominio": null
    }
   },
   "2100402": {
@@ -5038,6 +5122,20 @@
     "situacao": "sem_resultado",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2109056&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
+    "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: portoricodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.portoricodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradeportoricodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituraportoricodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>",
+    "dominio": null
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: portoricodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; www.portoricodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituradeportoricodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituraportoricodomaranhao.ma.gov.br URLError: <urlopen error [Errno -2] Name or service not known>",
     "dominio": null
    }
   },
@@ -5093,6 +5191,20 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2101806&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "sem_resultado",
+    "consulta": "https://web.archive.org/cdx/search/cdx?url=beneditoleite.ma.gov.br&matchType=domain&output=json&fl=original%2Ctimestamp%2Cmimetype&filter=statuscode%3A200&filter=original%3A.%2A%28plancon%7Cplacon%7Ccontingenc%29.%2A&collapse=urlkey&limit=30",
+    "motivo": null,
+    "dominio": "beneditoleite.ma.gov.br"
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "sem_resultado",
+    "consulta": "https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=beneditoleite.ma.gov.br%2F%2A&output=json&fl=url%2Cstatus%2Cmime&filter=%3Dstatus%3A200&filter=url%3A.%2A%28plancon%7Cplacon%7Ccontingenc%29.%2A&limit=30",
+    "motivo": null,
+    "dominio": "beneditoleite.ma.gov.br"
    }
   },
   "2101350": {
