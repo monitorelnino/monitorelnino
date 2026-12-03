@@ -2,7 +2,7 @@
 
 Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolidação (meta: ≤ 50 mil linhas de .py/.js, mesma proteção).
 
-- **108.520 linhas** em **310 arquivos** .py/.js; **42 workflows**.
+- **108.514 linhas** em **310 arquivos** .py/.js; **42 workflows**.
 - **66 comandos de portão**: dados/portão 19, paginas/autoteste 2, paginas/portão 45.
 - **168 nomes de função** definidos em mais de um arquivo.
 
@@ -10,7 +10,7 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 
 | pasta | linhas |
 |---|---:|
-| `(raiz)` | 63336 |
+| `(raiz)` | 63330 |
 | `scripts` | 38143 |
 | `assets` | 6773 |
 | `.claude` | 268 |
@@ -28,7 +28,7 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | `julgar_saude.py` | 1606 |
 | `scripts/ensaio_da_noite.py` | 1480 |
 | `assets/js/monitor-de-riscos.js` | 1443 |
-| `descobrir_planos.py` | 1438 |
+| `descobrir_planos.py` | 1437 |
 | `scripts/verificar_regras_de_dado.py` | 1426 |
 | `julgar_e_aplicar_descobertas.py` | 1354 |
 | `coletar_edicoes_doe.py` | 1342 |
@@ -39,7 +39,7 @@ Gerado por `python3 scripts/medir_codigo.py --gravar`. Linha de base da consolid
 | `aplicar_promocoes_do_juiz.py` | 1027 |
 | `coletar_diarios_consorciados.py` | 992 |
 | `recalcular_mare.py` | 960 |
-| `seguir_pistas.py` | 941 |
+| `seguir_pistas.py` | 936 |
 | `gerar_pacote_blog.py` | 913 |
 | `coletar_s2id.py` | 876 |
 | `scripts/pistas.py` | 865 |
