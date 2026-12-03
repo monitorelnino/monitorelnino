@@ -68,13 +68,23 @@
      "estagio": "Mobilização",
      "texto": "Aumento da incidência de agravos associados à escassez de água",
      "arquivo": "data/saude_desfechos/sisab_por_municipio.json",
-     "motivo": "a série municipal do SISAB cobre os municípios de 100 mil habitantes ou mais, não o conjunto com seca reconhecida no ciclo; a série semanal do Sivep-DDA (dda_serie.json, depósito de 18/06/2026) para antes do ciclo",
+     "motivo": "atendimentos individuais na atenção primária por diarreias (SISAB: CIAP-2 D11, D70, D73 ou CID-10 A00–A09) nos municípios com seca reconhecida, meses inteiros e consolidados do ciclo contra os mesmos meses do ano anterior; a série semanal do Sivep-DDA (depósito de 18/06/2026) para antes do ciclo",
      "situacao": "indeterminada",
      "data_do_dado": "2026-12-03",
      "valor": {
       "municipios_com_seca_reconhecida": 701,
       "com_serie_sisab": 13,
-      "no_painel_amostral_sinan_sivep": 46
+      "no_painel_amostral_sinan_sivep": 46,
+      "atendimentos_no_ciclo_e_no_ano_anterior_por_mes": {
+       "2026-07": [
+        3997,
+        4358
+       ],
+       "2026-08": [
+        4418,
+        4377
+       ]
+      }
      }
     },
     "a1": {
@@ -90,13 +100,23 @@
      "estagio": "Alerta",
      "texto": "Aumento de atendimentos da atenção primária por doenças relacionadas, contra o ano anterior ou a série histórica",
      "arquivo": "data/saude_desfechos/sisab_por_municipio.json",
-     "motivo": "a série municipal do SISAB cobre os municípios de 100 mil habitantes ou mais, não o conjunto com seca reconhecida no ciclo",
+     "motivo": "a mesma leitura de m6, que cobre as doenças diarreicas; desidratação e infecção respiratória não têm série municipal da atenção primária no Monitor",
      "situacao": "indeterminada",
      "data_do_dado": "2026-12-03",
      "valor": {
       "municipios_com_seca_reconhecida": 701,
       "com_serie_sisab": 13,
-      "no_painel_amostral_sinan_sivep": 46
+      "no_painel_amostral_sinan_sivep": 46,
+      "atendimentos_no_ciclo_e_no_ano_anterior_por_mes": {
+       "2026-07": [
+        3997,
+        4358
+       ],
+       "2026-08": [
+        4418,
+        4377
+       ]
+      }
      }
     },
     "a3": {

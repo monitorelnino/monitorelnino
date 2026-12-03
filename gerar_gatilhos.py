@@ -109,9 +109,9 @@ LEITURAS = {"decretos_seca": ler_decretos_seca, "decretos_seca_regiao": ler_decr
             "registro": lambda ind, d: {"situacao": ind["situacao"], "desde": ind.get("desde"), "valor": ind.get("valor")}}
 
 
-def dados(decretados=None) -> dict:
+def dados(ler=ler) -> dict:
     s = "saude_desfechos/"
-    return {"decretados": decretados or ler("resposta/municipios_decretados.json", {}),
+    return {"decretados": ler("resposta/municipios_decretados.json", {}),
             "referencia": ler("municipios_ibge_referencia.json", []), "sisab": ler(s + "sisab_por_municipio.json", {}),
             "completude": ler(s + "completude.json", {}), "diarreias": ler(s + "diarreias.json", {}),
             "mortalidade": ler(s + "mortalidade_comparada.json", {}), "avisos": ler("alertas/historico_avisos.json", {}),
@@ -132,9 +132,10 @@ def montar(cfg: dict, d: dict) -> dict:
 
 def _autoteste() -> int:
     cfg = json.load(open(RAIZ / "config/gatilhos_planos.json", encoding="utf-8"))
-    ref = subprocess.run(["git", "show", "4d0e46e:data/resposta/municipios_decretados.json"], cwd=RAIZ,
-                         capture_output=True, text=True).stdout
-    g = montar(cfg, dados(json.loads(ref) if ref else None))["planos"]["ms_plano_seca_2026"]["indicadores"]
+    def no_commit(nome, padrao):   # o dado de 03/12 (commit 4d0e46e), para o teste não mudar com a coleta
+        t = subprocess.run(["git", "show", f"4d0e46e:data/{nome}"], cwd=RAIZ, capture_output=True, text=True).stdout
+        return json.loads(t) if t else padrao
+    g = montar(cfg, dados(no_commit))["planos"]["ms_plano_seca_2026"]["indicadores"]
     e4, cob = g["e4"]["valor"], g["m6"]["valor"]
     casos = {
         "os 22 indicadores do Quadro 5": len(g) == 22,
