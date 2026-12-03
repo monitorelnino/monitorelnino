@@ -28,7 +28,7 @@ USO   python3 seguir_pistas.py [--limite 60] [--refazer-dias 7]
       python3 seguir_pistas.py --arquivo --limite 2000       # os links do Google News arquivados (B2)
       python3 seguir_pistas.py --autoteste
 """
-import argparse, collections, datetime, json, re, sys, urllib.parse
+import argparse, collections, datetime, json, re, sys, urllib.error, urllib.parse
 import buscador2 as b2
 from coletores_base import ler, gravar, rodar_autoteste, hoje_editorial
 from scripts.pistas import id_da_pista
@@ -369,7 +369,10 @@ def seguir(fila, hoje, abrir=None, abrir_final=None, consultar_qd_=None, buscar_
                 corpo = abrir(url) if abrir else None
             except Exception as e:  # noqa: BLE001 — recusa e queda viram falha nomeada, nunca contorno
                 corpo = None
-                falhas.append(f"pagina: {type(e).__name__}" + (f" {e.code}" if getattr(e, "code", None) else ""))
+                if getattr(e, "code", None) in (404, 410):   # página ausente: fato datado, não queda de rede
+                    lacuna = b2.lacuna_datada(f"página ausente (HTTP {e.code})", hoje_iso)
+                else:
+                    falhas.append(f"pagina: {type(e).__name__}" + (f" {e.code}" if getattr(e, "code", None) else ""))
             if corpo is not None:
                 r = b2.candidatos_da_pagina(p, corpo, abrir=abrir, buscar_web=buscar_web_, hoje_iso=hoje_iso)
                 cands, via, lacuna = r["candidatos"], r["via"], r["lacuna"]
@@ -673,10 +676,9 @@ def autoteste():
         return len(chamadas) == 1 and e["rotas_falharam"] >= 1
 
     def t_gravar_rodada_pela_porta():
-        import json as _j
         disco = {"pistas_imprensa.json": base()}
-        l = lambda n, padrao=None: _j.loads(_j.dumps(disco[n])) if n in disco else padrao
-        def g(n, o, compacto=False): disco[n] = _j.loads(_j.dumps(o))
+        l = lambda n, padrao=None: json.loads(json.dumps(disco[n])) if n in disco else padrao
+        def g(n, o, compacto=False): disco[n] = json.loads(json.dumps(o))
         f = l("pistas_imprensa.json"); e = seguir(f, "26/10/2026", abrir=abrir, abrir_final=lambda u: u)
         gravar_rodada(f, e, ler_fn=l, gravar_fn=g)
         fila = disco["pistas_imprensa.json"]["pistas"]
@@ -698,7 +700,6 @@ def autoteste():
             "id": "p", "municipio": "Taió", "uf": "SC", "ibge": "4217808", "alvo": "4217808", "registrado_em": reg,
             "url": "https://taio.sc.gov.br/noticia", "status": "pista — recusada pelo juiz: citacao_incompleta",
             "seguimento": {"data": quando, "via": "", "falhas": [falha], "tentativas": n}}
-        import urllib.error
         def cai(u): raise urllib.error.HTTPError(u, 503, "x", None, None)
         f = {"pistas": [pag("pagina: HTTPError", "26/10/2026")]}
         seguir(f, "15/11/2026", abrir=cai)
@@ -710,6 +711,17 @@ def autoteste():
                 and restantes({"pistas": [pag("pagina: URLError", "26/10/2026")]}, "15/11/2026") == 0
                 and f["pistas"][0]["seguimento"]["falhas"] == ["pagina: HTTPError 503"]       # a falha diz o código
                 and f["pistas"][0]["seguimento"]["tentativas"] == 2)
+
+    def t_pagina_ausente_fecha_com_lacuna_sem_laco():
+        ok = True
+        for c in (404, 410):
+            def sumiu(u): raise urllib.error.HTTPError(u, c, "x", None, None)
+            f = {"pistas": [{"id": "a", "municipio": "Taió", "uf": "SC", "ibge": "4217808", "alvo": "4217808", "registrado_em": "2026-10-01", "url": "https://taio.sc.gov.br/sumido", "status": "pista — recusada pelo juiz: citacao_incompleta"}]}
+            seguir(f, "25/11/2026", abrir=sumiu, reprocessar=True)
+            p = f["pistas"][0]
+            ok = ok and p["seguimento"].get("lacuna", "").startswith(f"página ausente (HTTP {c})") \
+                and not p["seguimento"]["falhas"] and not falha_de_rede(p)
+        return ok
 
     def t_classe_sem_via_separa_recusa_de_rede():
         return (classe_sem_via(["pagina: HTTPError 403"]) == "recusa_da_fonte"
@@ -770,7 +782,6 @@ def autoteste():
             "registrado_em": "2026-10-01", "url": "https://taio.sc.gov.br/noticia",
             "status": "pista — recusada pelo juiz: citacao_incompleta", "buscador2_em": "2026-11-25",
             "seguimento": {"data": buscada_em, "via": via, "falhas": [falha] if falha else [], "tentativas": 3}}
-        import urllib.error
         def cai(u): raise urllib.error.URLError("rede")
         f = {"pistas": [pag("pagina: URLError")]}
         seguir(f, "25/11/2026", abrir=cai, reprocessar=True)
@@ -782,7 +793,6 @@ def autoteste():
                 and a_seguir(f["pistas"][0], d, reprocessar=True))                    # e a próxima rodada a pega
 
     def t_rodada_nao_repete_pista_que_caiu_na_rede():
-        import urllib.error
         d = datetime.date(2026, 11, 25)
         def cai(u): raise urllib.error.URLError("rede")
         q = lambda i: {"id": f"q{i}", "municipio": "Taió", "uf": "SC", "ibge": "4217808", "alvo": "4217808",
@@ -803,6 +813,8 @@ def autoteste():
             "reprocessamento: queda de rede não conta como vista (recusa e busca que terminou contam)":
                 t_falha_de_rede_volta_ao_reprocesso_e_recusa_nao,
             "queda de rede não se repete no mesmo run (laço de 01/12)": t_rodada_nao_repete_pista_que_caiu_na_rede,
+            "página ausente (404/410) fecha com lacuna datada, não volta por queda de rede (sem laço)":
+                t_pagina_ausente_fecha_com_lacuna_sem_laco,
             "sem via, o resumo separa recusa da fonte, queda de rede e página sem candidato":
                 t_classe_sem_via_separa_recusa_de_rede,
             "arquivo: só link de agregador ainda não tentado, sem repetição": t_arquivo_so_agregador_ainda_nao_tentado,

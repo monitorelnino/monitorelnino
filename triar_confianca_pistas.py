@@ -34,6 +34,7 @@ import json, re, sys, unicodedata
 from urllib.parse import urlparse
 from coletores_base import ler, gravar, rodar_autoteste, hoje_editorial
 from scripts.pistas import id_da_pista
+from buscador2 import sem_acento
 
 # --- sinais literais ---------------------------------------------------------------------
 HOSTS_OFICIAIS = (r"\.gov\.br$", r"\.leg\.br$", r"\.jus\.br$", r"\.mp\.br$", r"\.def\.br$",
@@ -56,11 +57,8 @@ RE_UF_HOST = re.compile(r"\.(ac|al|ap|am|ba|ce|df|es|go|ma|mt|ms|mg|pa|pb|pr|pe|
 RE_LISTA = re.compile(r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ][\wÀ-ÿ\.\- ]{2,40}(?:/|\s\(|,\s)(?:AC|AL|AP|AM|BA|CE|DF|ES|GO|MA|MT|MS|MG|PA|PB|PR|PE|PI|RJ|RN|RS|RO|RR|SC|SP|SE|TO)\b")
 
 
-def _norm(s):
-    # 22/09/2026 (calibração contra as 172 pistas reais): sem tirar acento, "Petrópolis" nunca
-    # casava com "petropolis" na URL — plano real do g1 caía em C. Nomes têm acento; URLs, nunca.
-    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
-    return re.sub(r"\s+", " ", s).lower()
+def _norm(s):   # sem acento: "Petrópolis" casa com "petropolis" na URL (22/09/2026, plano do g1 caía em C)
+    return re.sub(r"\s+", " ", sem_acento(s))
 
 
 def _host(url):
