@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2318 · Portões de código só depois de publicação que rodou
+
+O job `portoes_de_codigo` do `Publicar dados` rodava também com `publicar` pulado, sobre a `main` ainda aguardando selo, e reprovava `mudancas.html` e derivados que só o publicador sela: 49 avisos abre-e-fecha no repositório privado. Agora roda só depois de publicação concluída.
+
 ## 2026-12-03 · #2317 · Portal da prefeitura: todas as rotas antes de desistir
 A leitura do site da prefeitura passa a exigir metabuscador e renderizador no executor (a falta deles gravava falha falsa em 193 municípios), renderiza toda home que responde sem se identificar, aceita pela busca domínio fora de `.gov.br` com o nome do município e não deixa a cópia arquivada antiga apagar a recusa nem as falhas do site vivo; o 403 diz se a ponte viu a recusa também do Brasil.
 
