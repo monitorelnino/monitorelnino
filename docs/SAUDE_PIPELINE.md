@@ -9,17 +9,18 @@ erra, o site publica um estado que não corresponde ao dado — reprova o portã
 fonte fora do ar é rotina, e uma falha isolada não é defeito do pipeline; erro em duas
 rodadas seguidas vira alerta, porque aí não é a fonte, é o coletor.
 
-Janela: 2026-11-26 a 2026-12-03 (1334 execução(ões) registrada(s), 7 dias de histórico).
+Janela: 2026-11-26 a 2026-12-03 (1348 execução(ões) registrada(s), 7 dias de histórico).
 
 ## Alertas
 
 - coletar_diarios_piaui.py: erro em 2 rodadas seguidas — interrompido pelo prazo do elo
 - coletar_saude_estadual.py: erro em 3 rodadas seguidas — interrompido pelo prazo do elo
+- julgar_saude.py: erro em 2 rodadas seguidas — interrompido pelo prazo do elo
 - verificar_links.py: erro em 2 rodadas seguidas — erro: https://xanxere.sc.gov.br/uploads/sites/92/2025/05/PLANO-DE-CONTINGENCIA-XXE.pdf
 
 ## Cobertura em 15 dias
 
-cobertura 15d: 4959/5571 com verificação real até 2026-12-03 · por canal: web 172 · QD 527 · consorciado 1826 · DOE 4713
+cobertura 15d: 4959/5571 com verificação real até 2026-12-03 · por canal: web 180 · QD 527 · consorciado 1826 · DOE 4713
 
 ## Última execução de cada script
 
@@ -35,7 +36,7 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-03 · por canal: we
 | `gerar_resposta.py` | essencial | 2026-11-29 07:19 | 1 s | — | ok | — |
 | `gerar_saude_municipio.py` | essencial | 2026-12-02 01:34 | 1 s | — | ok | — |
 | `gerar_selos.py` | essencial | 2026-11-29 07:17 | 1 s | — | ok | — |
-| `recalcular_mare.py` | essencial | 2026-12-03 04:11 | 5 s | — | ok | — |
+| `recalcular_mare.py` | essencial | 2026-12-03 05:55 | 5 s | — | ok | — |
 | `analisar_decretos.py` | coletor | 2026-11-29 06:39 | 723 s | — | ok | — |
 | `aplicar_promocoes_do_juiz.py` | coletor | 2026-12-02 02:44 | 2 s | 0 | ok | — |
 | `atualizar.py` | coletor | 2026-11-29 04:42 | 9450 s | 150 | ok | — |
@@ -70,7 +71,7 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-03 · por canal: we
 | `coletar_diarios_municipais.py` | coletor | 2026-12-02 01:30 | 3 s | 0 | ok | — |
 | `coletar_diarios_piaui.py` | coletor | 2026-12-03 03:10 | 1201 s | — | **erro** (2 seguidas) | interrompido pelo prazo do elo |
 | `coletar_doe.py` | coletor | 2026-12-03 03:30 | 2057 s | — | ok | — |
-| `coletar_edicoes_doe.py` | coletor | 2026-12-02 01:17 | 77 s | — | ok | — |
+| `coletar_edicoes_doe.py` | coletor | 2026-12-03 05:11 | 300 s | — | **erro** | interrompido pelo prazo do elo |
 | `coletar_espin.py` | coletor | 2026-12-01 02:53 | 2 s | — | ok | — |
 | `coletar_execucao_mps.py` | coletor | 2026-11-29 06:28 | 20 s | — | ok | — |
 | `coletar_financiamento.py` | coletor | 2026-11-29 06:28 | 1 s | — | ok | — |
@@ -85,7 +86,7 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-03 · por canal: we
 | `coletar_recursos_resposta.py` | coletor | 2026-12-03 04:05 | 8 s | — | ok | — |
 | `coletar_s2id.py` | coletor | 2026-12-03 04:04 | 9 s | — | ok | — |
 | `coletar_saude.py` | coletor | 2026-12-02 01:17 | 84 s | — | ok | — |
-| `coletar_saude_estadual.py` | coletor | 2026-12-02 03:09 | 360 s | — | **erro** (3 seguidas) | interrompido pelo prazo do elo |
+| `coletar_saude_estadual.py` | coletor | 2026-12-03 05:05 | 361 s | — | **erro** (3 seguidas) | interrompido pelo prazo do elo |
 | `coletar_semiarido_sudene.py` | coletor | 2026-11-28 01:14 | 3 s | — | ok | — |
 | `coletar_sg_esus.py` | coletor | 2026-12-02 02:37 | 8 s | — | ok | — |
 | `coletar_siconfi_182.py` | coletor | 2026-11-29 06:28 | 1 s | — | ok | — |
@@ -105,11 +106,11 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-03 · por canal: we
 | `detectar_marcos_federais.py` | coletor | 2026-12-02 08:13 | 1 s | — | ok | — |
 | `julgar_e_aplicar_descobertas.py` | coletor | 2026-12-02 08:55 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `julgar_filas.py` | coletor | 2026-12-02 02:39 | 344 s | — | ok | — |
-| `julgar_saude.py` | coletor | 2026-12-01 02:16 | 1321 s | — | **erro** | interrompido pelo prazo do elo |
+| `julgar_saude.py` | coletor | 2026-12-03 04:12 | 1320 s | — | **erro** (2 seguidas) | interrompido pelo prazo do elo |
 | `julgar_saude_municipal.py` | coletor | 2026-12-02 05:28 | 140 s | — | ok | — |
 | `ler_planos_arboviroses.py` | coletor | 2026-12-02 05:28 | 4 s | — | ok | — |
 | `monitorar_atos_resposta.py` | coletor | 2026-12-02 08:10 | 146 s | 25980 | ok | — |
-| `monitorar_busca_web.py` | coletor | 2026-12-02 02:49 | 0 s | — | ok | — |
+| `monitorar_busca_web.py` | coletor | 2026-12-03 05:45 | 1 s | — | ok | — |
 | `monitorar_imprensa_regional.py` | coletor | 2026-12-02 08:01 | 478 s | 40 | ok | — |
 | `monitorar_imprensa_saude.py` | coletor | 2026-12-02 08:09 | 103 s | 27 | ok | — |
 | `monitorar_politica_por_inteiro.py` | coletor | 2026-12-02 08:13 | 4 s | 19883 | ok | — |
@@ -130,11 +131,11 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-03 · por canal: we
 | `scripts/amostra_auditoria_semanal.py` | coletor | 2026-12-02 08:55 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `scripts/busca_dirigida_do_ato.py` | coletor | 2026-12-02 08:25 | 60 s | — | ok | — |
 | `scripts/corrigir_atribuicao_por_dominio.py` | coletor | 2026-12-02 08:55 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `scripts/fechar_saude.py` | coletor | 2026-12-02 03:20 | 1 s | — | ok | — |
+| `scripts/fechar_saude.py` | coletor | 2026-12-03 05:16 | 1 s | — | ok | — |
 | `scripts/ponte_brasil.py` | coletor | 2026-12-02 08:55 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `scripts/preservar_textos_integrais.py` | coletor | 2026-12-02 07:54 | 2 s | — | ok | — |
 | `scripts/proveniencia_estadual.py` | coletor | 2026-12-01 02:53 | 1 s | — | ok | — |
-| `scripts/reavaliar_fontes_suspensas.py` | coletor | 2026-12-02 05:07 | 781 s | — | ok | — |
+| `scripts/reavaliar_fontes_suspensas.py` | coletor | 2026-12-03 05:06 | 860 s | — | ok | — |
 | `scripts/sondar_boletim_infogripe.py` | coletor | 2026-11-28 01:15 | 98 s | — | ok | — |
 | `scripts/sondar_credenciais.py` | coletor | 2026-12-02 01:17 | 2 s | — | ok | — |
 | `scripts/triar_fila.py` | coletor | 2026-12-02 02:39 | 2 s | — | ok | — |
