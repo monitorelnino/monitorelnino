@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>03/12/2026 · Portão de tamanho aceita o log unido</dt>
+      <dd>O registro de buscas unido pela base comum, com as linhas dos dois lados intercaladas, deixa de ser tomado por duplicação: vale que todo o registro antigo siga no novo.</dd>
       <dt>03/12/2026 · Saúde: alertas e informes do Ministério</dt>
       <dd>Alertas epidemiológicos, informes de incêndios florestais, informes da Sala Nacional de Emergências Climáticas e centros de operações de emergência do Ministério da Saúde passam a ser lidos toda noite pela listagem pública, com o dia sem item novo registrado. Camada de pesquisa, sem página. Os diários municipais de quatro provedores passam a usar um laço só.</dd>
       <dt>03/12/2026 · Log que só acrescenta passa no portão de tamanho</dt>
@@ -162,8 +164,6 @@
       <dd>Novo `coletar_diarios_io.py` lê o diário oficial das 23 prefeituras (22 na Bahia, uma em Alagoas) que publicam na plataforma do IO, pelo link do site de cada prefeitura. Procura emergência, calamidade e plano de contingência no sumário das edições desde 29/06/2026 e lê o PDF de cada edição achada: decreto vai a `atos_resposta`, plano vira pista.</dd>
       <dt>30/11/2026 · Leitor do diário dos municípios do ES</dt>
       <dd>Novo `coletar_diarios_amunes.py` lê o Diário Oficial dos Municípios do Espírito Santo (AMUNES) pela busca pública da Imprensa Oficial do ES, que traz o texto de cada página. Decreto de emergência vai a `atos_resposta` com o município do cabeçalho ou do próprio ato; sem município, não entra. Plano de contingência vira pista.</dd>
-      <dt>30/11/2026 · Fila paralela J18: pista só-URL entra no lote</dt>
-      <dd>Causa raiz: `decisoes_da_fila_18` e `alvos_do_lote_18(&quot;fila&quot;)` só aceitavam pista com `hash_evidencia`, e o hash só existe depois da leitura. Resultado: 649 pistas com URL nunca foram lidas pelo juiz 1.8. Correção na seleção: pista só-URL entra no lote, uma por URL; o hash nasce na leitura (SHA-256 do documento lido) e a URL já julgada não é relida. Nada do índice publicado muda; grava só em `data/paralelo_*`. Autoteste do juiz: 143 verificações, incluindo o caso da pista só-URL.</dd>
     </dl>
   </section>
 </main>
