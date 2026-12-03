@@ -27,13 +27,11 @@ AS DUAS RÉGUAS
 O que o portão NÃO cobra: o que está no `.gitignore`. `evidencias/` tem 4,1 GB e não é versionado;
 cobrar tamanho dele seria cobrar o que o git não carrega.
 
-USO
-  python3 scripts/verificar_tamanho_dos_dados.py --autoteste
-  python3 scripts/verificar_tamanho_dos_dados.py
-  python3 scripts/verificar_tamanho_dos_dados.py --contra HEAD~1
+USO: python3 scripts/verificar_tamanho_dos_dados.py [--autoteste | --contra HEAD~1]
 """
 import json
 import pathlib
+from collections import Counter
 from _versionados import git as _git
 import sys
 
@@ -41,8 +39,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 
 TETO_MB = 50.0
 CRESCIMENTO_MAXIMO = 0.20
-# Abaixo deste tamanho, variação percentual não diz nada: um arquivo de 2 KB que vira 4 KB dobrou,
-# e isso é rotina. A régua do crescimento só vale onde o tamanho já importa.
+# Abaixo deste tamanho a variação percentual não diz nada (2 KB que viram 4 KB é rotina).
 PISO_PARA_CRESCIMENTO_MB = 1.0
 
 
@@ -129,8 +126,9 @@ def tamanhos_em(revisao: str) -> dict:
 
 
 def acrescimo_de_log(antes: str, agora: str) -> bool:
-    """Log .jsonl: o novo começa pelo antigo e o acréscimo não é o antigo repetido (linha igual é outra tentativa). Pura."""
-    return bool(antes) and agora.startswith(antes) and agora[len(antes):] != antes
+    """Log .jsonl: toda linha do antigo segue no novo (a união intercala os lados) e o acréscimo não é o antigo repetido. Pura."""
+    a, b = Counter(antes.splitlines()), Counter(agora.splitlines())
+    return bool(a) and not (a - b) and bool(b - a) and (b - a) != a
 
 
 def _json_em(revisao: str, caminho: str):
@@ -158,7 +156,7 @@ def _autoteste() -> int:
        "187.0 MB" in acima_do_teto({"x.json": 187 * MB})[0])
     ok("árvore vazia não acusa nada", acima_do_teto({}) == [])
     ok("log: acréscimo com linhas repetidas absolve; log concatenado a si mesmo e reescrita, não",
-       acrescimo_de_log("a\nb\n", "a\nb\nb\nc\n") and not acrescimo_de_log("a\nb\n", "a\nb\na\nb\n")
+       acrescimo_de_log("a\nb\n", "a\nb\nb\nc\n") and acrescimo_de_log("a\nb\n", "a\nx\nb\n") and not acrescimo_de_log("a\nb\n", "a\nb\na\nb\n")
        and not acrescimo_de_log("a\nb\n", "x\nb\nc\n"))
 
     # A primeira duplicação: 28 → 56. É aqui que o portão tinha de pegar, e pega.
