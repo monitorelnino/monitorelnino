@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2328 · Buscador 2: dado do reprocessamento da fila
+
+Reprocessamento da fila de pistas pelo Buscador 2 (válvula, 2.000 URLs). Pistas 26.075 → 26.079, nenhuma removida; 1.874 pistas atualizadas (busca, fechamento, seguimento). 455 pistas fechadas como lacuna após três noites sem resposta do motor de busca; rejeitadas 90.271 → 90.727. Só dado; nenhum código alterado.
+
 ## 2026-12-03 · #2324 · Prioridade: CAPAG e Atlas de Desastres
 A camada de dado do índice de prioridade passa a ler a Capacidade de Pagamento dos municípios (Tesouro, posição de 01/09/2026) e o Atlas Digital de Desastres 1991–2025 por município, ano e tipo, com o ano do primeiro registro no S2iD. A MUNIC e o ICM passam a usar o mesmo leitor de planilha.
 
