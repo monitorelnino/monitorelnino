@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2318 · Portões de código só depois de publicação que rodou
+
+O job `portoes_de_codigo` do `Publicar dados` rodava também com `publicar` pulado, sobre a `main` ainda aguardando selo, e reprovava `mudancas.html` e derivados que só o publicador sela: 49 avisos abre-e-fecha no repositório privado. Agora roda só depois de publicação concluída.
+
 ## 2026-12-03 · #2319 · Fontes abertas: rotas que não passam pelo site que recusa
 O arquivo da web (S16) e o Common Crawl (S25) passam a usar o endereço já confirmado pelo portal da prefeitura, sem pedir nada ao site que recusa o robô; os diários por associação (S19) incluem o DOM/SC e o da AMUNES; nova fonte S28 lê documentos publicados nas plataformas dos fornecedores de transparência.
 
