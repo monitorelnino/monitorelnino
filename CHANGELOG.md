@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-02 · #2314 · Rodada J18: rejulgamento local pelo juiz 1.8 (paralelo)
+
+Rejulgamento local das promoções da produção e da fila com o codebook 1.8, gravado só em `data/paralelo_juiz18.json` e `data/paralelo_fila18.json`. Nada do índice, de `municipios.json` nem de `promocoes_automaticas.json` muda. Efeito parcial: 3 municípios entram e 37 saem na conta local; 10.633 decisões de produção e 6.078 da fila aguardam documento pela válvula. Código: 0 linhas.
 ## 2026-12-03 · #2316 · Buscador 2: página ausente fecha com lacuna datada
 
 Página 404 ou 410 no seguidor do Buscador 2 vira lacuna datada, e não queda de rede. Antes, a pista voltava ao reprocessamento a cada noite. Recusa da fonte e queda de rede continuam como estavam. Código: saldo de −1 linha de .py/.js, com imports duplicados e helpers copiados trocados pelo `buscador2`.
