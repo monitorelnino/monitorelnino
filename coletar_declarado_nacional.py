@@ -114,34 +114,20 @@ def parse_munic_xlsx(bruto: bytes, aba: str, col_ibge: str, col_plano: str,
     risco costuma vir depois de "Recursos humanos" e outras, então pegar por nome
     evita repetir o defeito da sonda §126, que só olhava as 3 primeiras abas).
     """
-    import openpyxl
-    out = {}
-    wb = openpyxl.load_workbook(io.BytesIO(bruto), read_only=True, data_only=True)
+    return _ler(bruto, aba, 0, col_ibge, {"munic_plano_contingencia": col_plano, "munic_plano_contingencia_seca": col_plano_seca},
+                normalizar_sim_nao, {"munic_edicao": edicao})
+
+
+def _ler(bruto: bytes, aba: str, cabecalho: int, col_ibge: str, cols: dict, normalizar, base: dict) -> dict:
+    """{ibge7: {**base, campo: valor normalizado}} pelo leitor único de planilha (03/12/2026); aba ou coluna de código
+    ausente devolve {}, coluna de variável ausente fica fora do registro. Pura."""
+    from coletar_prioridade import ler_planilha
     try:
-        if aba not in wb.sheetnames:
-            return out
-        ws = wb[aba]
-        linhas = ws.iter_rows(values_only=True)
-        cabecalho = list(next(linhas))
-        try:
-            idx_ibge = cabecalho.index(col_ibge)
-        except ValueError:
-            return out
-        idx_plano = cabecalho.index(col_plano) if col_plano in cabecalho else None
-        idx_seca = cabecalho.index(col_plano_seca) if col_plano_seca in cabecalho else None
-        for linha in linhas:
-            cod = str(linha[idx_ibge] or "").strip()
-            if len(cod) != 7 or not cod.isdigit():
-                continue
-            d = {"munic_edicao": edicao}
-            if idx_plano is not None:
-                d["munic_plano_contingencia"] = normalizar_sim_nao(linha[idx_plano])
-            if idx_seca is not None:
-                d["munic_plano_contingencia_seca"] = normalizar_sim_nao(linha[idx_seca])
-            out[cod] = d
-    finally:
-        wb.close()
-    return out
+        lido = ler_planilha(bruto, {"aba": aba, "cabecalho": cabecalho, "chave": col_ibge, "variaveis": {
+            k: {"coluna": str(c).strip(), "opcional": True} for k, c in {"_cod": col_ibge, **cols}.items() if str(c).strip()}})
+    except (KeyError, ValueError):
+        return {}
+    return {cod: {**base, **{k: normalizar(v[cod]) for k, v in lido.items() if k != "_cod"}} for cod in lido.get("_cod", {})}
 
 
 def parse_munic_bloco_risco(bruto: bytes, aba: str, col_ibge: str, aba_dic: str = "Dicionário") -> dict:
@@ -230,46 +216,8 @@ def parse_icm_xlsx(bruto: bytes, aba: str, col_ibge: str, col_var: str, edicao,
     variável 8 é "Plano de Contingência" (confirmado na página oficial do MDR/Sedec,
     gov.br/mdr/.../icm — não suposto). `col_var` aqui é o cabeçalho '8', não um nome
     descritivo — o próprio ICM não nomeia as colunas, só numera."""
-    import openpyxl
-    out = {}
-    wb = openpyxl.load_workbook(io.BytesIO(bruto), read_only=True, data_only=True)
-    try:
-        if aba not in wb.sheetnames:
-            return out
-        ws = wb[aba]
-        linhas = ws.iter_rows(values_only=True)
-        next(linhas, None)  # linha 1: título da planilha, não é cabeçalho
-        cabecalho = list(next(linhas, []))
-        try:
-            idx_ibge = cabecalho.index(col_ibge)
-        except ValueError:
-            return out
-        def indice_de(rotulo):
-            """A coluna do ICM é o cabeçalho LITERAL '8' ou '11', não um nome descritivo."""
-            if not str(rotulo).strip():
-                return None
-            for i, c in enumerate(cabecalho):
-                if str(c).strip() == str(rotulo).strip():
-                    return i
-            return None
-
-        idx_var = indice_de(col_var)
-        idx_dot = indice_de(col_dotacao)
-        for linha in linhas:
-            if idx_ibge >= len(linha):
-                continue
-            cod = str(linha[idx_ibge] or "").strip().zfill(7)
-            if len(cod) != 7 or not cod.isdigit():
-                continue
-            d = {"icm_edicao": edicao}
-            if idx_var is not None and idx_var < len(linha):
-                d["icm_var8_plano_contingencia"] = normalizar_binario_icm(linha[idx_var])
-            if idx_dot is not None and idx_dot < len(linha):
-                d["icm_var11_dotacao_loa"] = normalizar_binario_icm(linha[idx_dot])
-            out[cod] = d
-    finally:
-        wb.close()
-    return out
+    return _ler(bruto, aba, 1, col_ibge, {"icm_var8_plano_contingencia": col_var, "icm_var11_dotacao_loa": col_dotacao},
+                normalizar_binario_icm, {"icm_edicao": edicao})   # linha 1 é título; o cabeçalho é a 2
 
 
 # 25/09/2026 (§219): piso de sanidade para base NACIONAL. MUNIC e ICM cobrem os 5.570
