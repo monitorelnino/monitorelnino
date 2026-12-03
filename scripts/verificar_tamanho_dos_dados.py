@@ -137,10 +137,11 @@ def tamanhos_em(revisao: str) -> dict:
 
 
 def _json_em(revisao: str, caminho: str):
-    """O JSON do arquivo naquela revisão, ou None se não for JSON legível. Lê o git; não escreve."""
+    """O JSON do arquivo naquela revisão (o .jsonl, como lista das linhas), ou None se ilegível. Lê o git; não escreve."""
     import json
     try:
-        return json.loads(_git("show", f"{revisao}:{caminho}").stdout)
+        t = _git("show", f"{revisao}:{caminho}").stdout
+        return [json.loads(x) for x in t.splitlines() if x.strip()] if caminho.endswith(".jsonl") else json.loads(t)
     except ValueError:
         return None
 
@@ -235,7 +236,7 @@ def main(argv: list) -> int:
     antes = tamanhos_em(contra)
     if antes:
         def legitimo(caminho, taxa):
-            return caminho.endswith(".json") and novidade_real(
+            return caminho.endswith((".json", ".jsonl")) and novidade_real(
                 _json_em(contra, caminho), _json_em("HEAD", caminho), taxa)
         problemas += cresceu_demais(antes, agora, legitimo=legitimo)
 
