@@ -13,6 +13,13 @@ não pontuados permanecem na versão corrente.
 
 Alertas epidemiológicos, informes de incêndios florestais, informes da Sala Nacional de Emergências Climáticas e centros de operações de emergência do Ministério da Saúde passam a ser lidos toda noite pela listagem pública, com o dia sem item novo registrado. Camada de pesquisa, sem página. Os diários municipais de quatro provedores passam a usar um laço só.
 
+## 2026-12-03 · #2343 · Log que só acrescenta passa no portão de tamanho
+
+O registro mensal de buscas que cresce por acréscimo deixa de ser reprovado como duplicação, mesmo com linhas iguais (cada uma é uma tentativa). Arquivo concatenado a si mesmo continua reprovado.
+
+## 2026-12-03 · #2338 · Prioridade: SICONFI por município
+
+A camada de dado do índice de prioridade ganha, por município e para 2025, a receita corrente líquida, a receita tributária própria e a despesa liquidada em defesa civil, saneamento e gestão ambiental, como o Tesouro as publica. Ausência tem nome: não entregou, ou entregou sem lançar.
 ## 2026-12-03 · #2340 · Renderizador de páginas: cada falha diz a causa
 
 `_renderizar` (descobrir_planos.py) chamava de "saída não é JSON" todo erro: prazo de 180 s, node ausente, queda do Chromium. Agora a exceção traz o tipo, a falta de JSON traz o código e o fim do stderr, e o JSON é lido na última linha. Autoteste novo; saldo −1.
