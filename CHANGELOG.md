@@ -12,6 +12,9 @@ não pontuados permanecem na versão corrente.
 ## 2026-12-03 · #2338 · Prioridade: SICONFI por município
 
 A camada de dado do índice de prioridade ganha, por município e para 2025, a receita corrente líquida, a receita tributária própria e a despesa liquidada em defesa civil, saneamento e gestão ambiental, como o Tesouro as publica. Ausência tem nome: não entregou, ou entregou sem lançar.
+## 2026-12-03 · #2340 · Renderizador de páginas: cada falha diz a causa
+
+`_renderizar` (descobrir_planos.py) chamava de "saída não é JSON" todo erro: prazo de 180 s, node ausente, queda do Chromium. Agora a exceção traz o tipo, a falta de JSON traz o código e o fim do stderr, e o JSON é lido na última linha. Autoteste novo; saldo −1.
 
 ## 2026-12-03 · #2333 · Redução: história de juiz, motor e diários ao HISTORICO
 Setenta e cinco blocos de comentário de história em `juiz.py`, `recalcular_mare.py` e nos coletores de diários municipais e consorciados viram uma linha de regra cada; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. AST idêntica à da `main`; nenhuma constante, peso ou régua tocada. Código +95/−402 (−307).
