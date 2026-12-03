@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-27",
+ "gerado_em": "2026-12-03",
  "municipios": {
   "1200401": {
    "S16": {
@@ -1091,6 +1091,27 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=1200054&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: assisbrasil.ac.gov.br responde, mas não se diz a prefeitura; www.assisbrasil.ac.gov.br responde, mas não se diz a prefeitura; prefeituradeassisbrasil.ac.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituraassisbrasil.ac.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; pmassisbrasil.ac.gov.br URLError: <urlopen error [Errno -2] Name or service not ",
+    "dominio": null
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: assisbrasil.ac.gov.br responde, mas não se diz a prefeitura; www.assisbrasil.ac.gov.br responde, mas não se diz a prefeitura; prefeituradeassisbrasil.ac.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeituraassisbrasil.ac.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; pmassisbrasil.ac.gov.br URLError: <urlopen error [Errno -2] Name or service not ",
+    "dominio": null
+   },
+   "S24": {
+    "consultado_em": "2026-12-03",
+    "situacao": "erro",
+    "consulta": "\"Assis Brasil\" AC (\"redução de riscos\" OR PMRR OR \"saneamento básico\" OR \"plano municipal de saúde\" OR consórcio OR \"comitê de bacia\") \"plano de contingência\"",
+    "motivo": "ValueError: metabuscador sem cobertura completa, não vale como ausência; motores: [['google cse', 'too many requests']]",
+    "dominio": null
    }
   },
   "1200435": {
@@ -1099,6 +1120,27 @@
     "situacao": "sem_resultado",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=1200435&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
+    "dominio": null
+   },
+   "S16": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: santarosadopurus.ac.gov.br responde, mas não se diz a prefeitura; www.santarosadopurus.ac.gov.br responde, mas não se diz a prefeitura; prefeituradesantarosadopurus.ac.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeiturasantarosadopurus.ac.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; pmsantarosadopurus.ac.gov.br URLError: <urlopen error [Errno",
+    "dominio": null
+   },
+   "S25": {
+    "consultado_em": "2026-12-03",
+    "situacao": "dominio_nao_verificado",
+    "consulta": null,
+    "motivo": "tentados: santarosadopurus.ac.gov.br responde, mas não se diz a prefeitura; www.santarosadopurus.ac.gov.br responde, mas não se diz a prefeitura; prefeituradesantarosadopurus.ac.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; prefeiturasantarosadopurus.ac.gov.br URLError: <urlopen error [Errno -2] Name or service not known>; pmsantarosadopurus.ac.gov.br URLError: <urlopen error [Errno",
+    "dominio": null
+   },
+   "S24": {
+    "consultado_em": "2026-12-03",
+    "situacao": "erro",
+    "consulta": "\"Santa Rosa do Purus\" AC (\"redução de riscos\" OR PMRR OR \"saneamento básico\" OR \"plano municipal de saúde\" OR consórcio OR \"comitê de bacia\") \"plano de contingência\"",
+    "motivo": "ValueError: metabuscador sem cobertura completa, não vale como ausência; motores: [['google cse', 'too many requests']]",
     "dominio": null
    }
   }
