@@ -1375342,6 +1375342,521 @@
    "pista_id": "b35cabe16d",
    "origem": "descoberta",
    "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1600105",
+   "municipio": "Amapá",
+   "uf": "AP",
+   "url": "https://sigdoc.ap.gov.br/public/arquivo/37cd2f8c-d50c-4f60-9bee-f870ebb852b4",
+   "regras_18": [],
+   "pista_id": "2d55f43b11",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1600105",
+   "municipio": "Amapá",
+   "uf": "AP",
+   "url": "https://iapen.portal.ap.gov.br/noticia/09-03-2026-aviso-de-contratacao-direta-para-fornecimento-de-generos-alimenticios-para-o-sistema-penitenciario-do-amapa",
+   "regras_18": [],
+   "pista_id": "200989e45f",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1600105",
+   "municipio": "Amapá",
+   "uf": "AP",
+   "url": "https://sigdoc.ap.gov.br/public/arquivo/6ab269b0-9a62-4e91-8c90-11ed4d9e0613",
+   "regras_18": [],
+   "pista_id": "61035d3c37",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1600105",
+   "municipio": "Amapá",
+   "uf": "AP",
+   "url": "https://sigdoc.ap.gov.br/public/arquivo/5a536cf4a500f25b2195c5d7",
+   "regras_18": [],
+   "pista_id": "4968dd9c6b",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "2122 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "nomeia \"São Gonçalo\" (UF não citada no texto; identidade pelo nome)"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "19/02/1998",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "19/02/1998",
+   "natureza": null,
+   "ibge": "3304904",
+   "municipio": "São Gonçalo",
+   "uf": "RJ",
+   "url": "https://www.pmsg.rj.gov.br/defesa-civil-2/plano-de-contingencia/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "4673ba35d6",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "87446f352b7ab2f968cd04529dac9f5dc24d36ce15891ada2572e58c165a1730",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://www.pmsg.rj.gov.br/defesa-civil-2/plano-de-contingencia/",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304904",
+   "municipio": "São Gonçalo",
+   "uf": "RJ",
+   "url": "https://www.pmsg.rj.gov.br/wp-content/uploads/2024/12/PLAMCON-2024-2025.pdf",
+   "regras_18": [],
+   "pista_id": "d37fa748ff",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304904",
+   "municipio": "São Gonçalo",
+   "uf": "RJ",
+   "url": "https://www.pmsg.rj.gov.br/defesa-civil-de-sao-goncalo-reforca-plano-municipal-de-contingencia-para-secretarias-com-acao-imediata-em-casos-de-desastres/",
+   "regras_18": [],
+   "pista_id": "c87bd00c99",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "145 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3301702",
+   "municipio": "Duque de Caxias",
+   "uf": "RJ",
+   "url": "https://portal.duquedecaxias.rj.gov.br/noticia/prefeitura-de-duque-de-caxias-faz-limpeza-do-rio-saracuruna-e-reforca-prevencao-contra-chuvas-e-el-nino-7408",
+   "regras_18": [],
+   "pista_id": "67cb4995dd",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3301702",
+   "municipio": "Duque de Caxias",
+   "uf": "RJ",
+   "url": "https://www.rj.gov.br/radioroquettepinto/node/19544",
+   "regras_18": [],
+   "pista_id": "526ac58c37",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "90 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3301702",
+   "municipio": "Duque de Caxias",
+   "uf": "RJ",
+   "url": "https://portal.duquedecaxias.rj.gov.br/noticia/defesa-civil-municipal-alerta-para-onda-de-calor-7211",
+   "regras_18": [],
+   "pista_id": "6216b0397d",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": true,
+   "motivo": null,
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "146609 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Sumário PLANCON-NI 2025/2026 – PLANO DE CONTINGÊNCIAS DE NOVA IGUAÇU ................................. 6 Mensagem do Prefeito .................................."
+    },
+    "2_citacao": {
+     "ok": true,
+     "trecho": "Sumário PLANCON-NI 2025/2026 – PLANO DE CONTINGÊNCIAS DE NOVA IGUAÇU ................................. 6 Mensagem do Prefeito ..................................",
+     "dados": {
+      "tipo": "plano publicado sem ato de aprovação localizado",
+      "numero": null,
+      "data": "2025",
+      "data_origem": "capa",
+      "data_trecho": "-NI 2025/2026",
+      "sem_ato_de_aprovacao": true,
+      "orgao": "ESTADO DE CALAMIDADE",
+      "titulo": "PLANCON",
+      "trecho": "Sumário PLANCON-NI 2025/2026 – PLANO DE CONTINGÊNCIAS DE NOVA IGUAÇU ................................. 6 Mensagem do Prefeito ..................................",
+      "prova_de_que_e_o_plano": "a URL é o documento publicado pelo ente"
+     }
+    },
+    "3_autoridade": {
+     "ok": true,
+     "trecho": "Defesa Civil O PLANCON-NI 2025/2026 é fruto do trabalho técnico e integrado da Secretaria Municipal de Defesa Civil e dos órgãos que compõem o Sistema Municipa"
+    },
+    "4_natureza": {
+     "ok": true,
+     "trecho": "o documento é plano pelo cabeçalho (J1)"
+    },
+    "5_familia_de_risco": {
+     "ok": true,
+     "familia": "chuvas_inundacao_deslizamento",
+     "trecho": "eventos meteorológicos, hidrológicos e geológicos. O volume e a intensidade das chuvas e outros fenômenos climáticos têm provocado inundações, alagamentos, enxu"
+    },
+    "6_categoria": {
+     "ok": true,
+     "trecho": "plano publicado de 2025, anterior ao ciclo; ato de aprovação não localizado"
+    }
+   },
+   "categoria": "plano_antigo",
+   "data": "2025",
+   "natureza": "EX_ANTE",
+   "ibge": "3303500",
+   "municipio": "Nova Iguaçu",
+   "uf": "RJ",
+   "url": "https://www.novaiguacu.rj.gov.br/smdc/wp-content/uploads/sites/27/2025/12/plancon-25-26-final.pdf",
+   "regras_18": [
+    "J1"
+   ],
+   "data_origem": "capa",
+   "sem_ato_de_aprovacao": true,
+   "vigencia_declarada_encerrada": null,
+   "familia_de_risco": "chuvas_inundacao_deslizamento",
+   "pista_id": "383b9b0be2",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "bfb9e71aa51ef681b1eb451d305c92cef9626fdfae0dc88f0c43dc56af3af085",
+   "data_da_edicao": "2025-12-31",
+   "indicado_ao_cadastro_art3A": true,
+   "atualizacao_anual_localizada": true,
+   "nao_aplicado": {
+    "em": "2026-12-02",
+    "motivo": "já consta no banco — mesmo documento, ou registro igual ou mais forte"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "118 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3205309",
+   "municipio": "Vitória",
+   "uf": "ES",
+   "url": "https://m.vitoria.es.gov.br/cidadao/defesa-civil-plano-de-contingencia-para-desastre-e-emergencia",
+   "regras_18": [],
+   "pista_id": "7168e66e84",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304201",
+   "municipio": "Resende",
+   "uf": "RJ",
+   "url": "https://resende.rj.gov.br/conteudo/boletim_oficial/2026/Boletim_6ab6f3b7d8c7c.pdf",
+   "regras_18": [],
+   "pista_id": "92180b807e",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4311130",
+   "municipio": "Jari",
+   "uf": "RS",
+   "url": "https://www.jari.rs.gov.br/arqs/33109.pdf",
+   "regras_18": [],
+   "pista_id": "4e3688352e",
+   "origem": "seguimento",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107206",
+   "municipio": "Rio Branco",
+   "uf": "MT",
+   "url": "https://riobranco.mt.gov.br/imprimir.php?id=4015&formato=pdf",
+   "regras_18": [],
+   "pista_id": "312db79540",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107206",
+   "municipio": "Rio Branco",
+   "uf": "MT",
+   "url": "https://riobranco.mt.gov.br/download-anexo.php?id=4061",
+   "regras_18": [],
+   "pista_id": "2592e74d06",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5005251",
+   "municipio": "Laguna Carapã",
+   "uf": "MS",
+   "url": "https://lagunacarapa.ms.gov.br/arquivo/1586/download",
+   "regras_18": [],
+   "pista_id": "f5631df225",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1508001",
+   "municipio": "Tomé-Açu",
+   "uf": "PA",
+   "url": "https://www.pm.pa.gov.br/images/PM1/catagola%C3%A7%C3%A3o_06_12_2023.pdf",
+   "regras_18": [],
+   "pista_id": "346efb04e1",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1503309",
+   "municipio": "Igarapé-Miri",
+   "uf": "PA",
+   "url": "https://www.pm.pa.gov.br/images/PM1/CATALOGA%C3%87%C3%83O_31_AGO_2023.pdf",
+   "regras_18": [],
+   "pista_id": "e94eb545ee",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3556206",
+   "municipio": "Valinhos",
+   "uf": "SP",
+   "url": "https://www.valinhos.sp.gov.br/portal/leis_decretos/20365/",
+   "regras_18": [],
+   "pista_id": "b35cabe16d",
+   "origem": "descoberta",
+   "leu_documento": false
   }
  ]
 }
