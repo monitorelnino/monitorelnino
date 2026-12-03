@@ -82,20 +82,9 @@ FORMULA_RS_HAB = "despesa liquidada na subfunção 06.182 ÷ população do Cens
 TRABALHADORES = 6
 RESSALVA_OBRIGATORIA = "inclui preparação e resposta"
 
-# Capital de cada UF pelo CÓDIGO IBGE, que é a chave canônica. A mesma tabela existe em
-# coletar_sinais_risco.py (`CAPITAL_IBGE`), e o autoteste compara as duas QUANDO aquele módulo a
-# tem — assim este coletor não depende dele para rodar, e uma divergência entre as duas cópias
-# reprova em vez de passar em silêncio. Nome e coordenada saem sempre do arquivo de referência.
-CAPITAL_IBGE = {
-    "1200401", "2704302", "1302603", "1600303", "2927408", "2304400", "5300108", "3205309",
-    "5208707", "2111300", "3106200", "5002704", "5103403", "1501402", "2507507", "2611606",
-    "2211001", "4106902", "3304557", "2408102", "1100205", "1400100", "4314902", "4205407",
-    "2800308", "3550308", "1721000",
-}
-
-
-def hoje() -> str:
-    return hoje_editorial().strftime("%d/%m/%Y")
+# Capital de cada UF pelo código IBGE: a tabela única vive em coletar_sinais_risco.py.
+from coletar_sinais_risco import CAPITAL_IBGE as _CAPITAL_POR_UF, hoje  # noqa: E402
+CAPITAL_IBGE = {str(c).zfill(7) for c in _CAPITAL_POR_UF.values()}
 
 
 def parse_dca_182(dados, exercicio: int = None) -> dict:
@@ -221,7 +210,6 @@ def gravar_registro(registro: dict) -> None:
     """
     registro["gerado_em"] = hoje()
     registro["resumo"] = calcular_resumo(registro)
-    DESTINO.parent.mkdir(parents=True, exist_ok=True)
     gravar(DESTINO.relative_to(RAIZ / "data").as_posix(), registro)   # §229
     r = registro["resumo"]
     print(f"→ {DESTINO.relative_to(RAIZ)}: {r['consultados']} consultado(s), "
@@ -415,13 +403,6 @@ def autoteste() -> int:
         return (len(CAPITAL_IBGE) == 27 and len(achadas) == 27 and set(achadas) == set(UFS)
                 and achadas["DF"] == "Brasília" and achadas["RJ"] == "Rio de Janeiro")
 
-    def t12():  # a cópia desta tabela não divergiu da de coletar_sinais_risco.py
-        try:
-            from coletar_sinais_risco import CAPITAL_IBGE as canonica
-        except ImportError:
-            return True                     # o outro módulo ainda não tem a tabela: nada a comparar
-        return {str(c).zfill(7) for c in canonica.values()} == CAPITAL_IBGE
-
     _SNAP = DESTINO.read_bytes() if DESTINO.exists() else b""
     return rodar_autoteste({
         "DCA: lê as cinco colunas da subfunção 182 (valores reais do RJ em 2025)": t1,
@@ -436,7 +417,6 @@ def autoteste() -> int:
         "fórmula e ressalva declaradas no dado": t9,
         "negativo: autoteste não escreve em data/": t10,
         "capitais: os 27 códigos resolvem no arquivo de referência, um por UF": t11,
-        "capitais: esta tabela não divergiu da de coletar_sinais_risco.py": t12,
     })
 
 
@@ -446,7 +426,6 @@ def main() -> int:
         return autoteste()
     if "--semear" in args:
         reg = esqueleto()
-        DESTINO.parent.mkdir(parents=True, exist_ok=True)
         gravar(DESTINO.relative_to(RAIZ / "data").as_posix(), reg)   # §229
         print(f"→ {DESTINO.relative_to(RAIZ)} semeado (vazio, com a governança declarada).")
         return 0

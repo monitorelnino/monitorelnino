@@ -135,10 +135,7 @@ UF_SIGPUB = {
     "PR": [{"slug": "amp", "nome": "Diário Oficial dos Municípios do Paraná (AMP)"}],
     "RS": [{"slug": "famurs", "nome": "Diário Oficial dos Municípios do Rio Grande do Sul (FAMURS)"}],
     "RN": [{"slug": "femurn", "nome": "Diário Oficial dos Municípios do Rio Grande do Norte (FEMURN)"}],
-    # 26/09/2026: as nove abaixo vieram do `<select>` da página inicial, com o nome da entidade
-    # lido no `alt` do logo de cada uma e o calendário testado em 24 e 25/09/2026 com token real.
-    # O número no comentário é quantas edições cada uma devolveu nesses dois dias — prova de que
-    # o canal entrega, não promessa de que deveria.
+    # As nove abaixo vêm do `<select>` da página inicial; o número é quantas edições cada uma devolveu em 24 e 25/09/2026.
     "PE": [{"slug": "amupe", "nome": "Diário Oficial dos Municípios de Pernambuco (AMUPE)"}],       # 2 e 2
     "AM": [{"slug": "aam", "nome": "Diário Oficial dos Municípios do Amazonas (AAM)"}],             # 1 e 1
     "PA": [{"slug": "famep", "nome": "Diário Oficial dos Municípios do Pará (FAMEP)"}],             # 1 e 1
@@ -150,15 +147,9 @@ UF_SIGPUB = {
     "AL": [{"slug": "ama", "nome": "Diário Oficial dos Municípios Alagoanos (AMA)"}],               # 1 e 1
 }
 
-# Entidades que EXISTEM na plataforma e cuja publicação ali ENCERROU. Não entram no varrimento:
-# pedir o calendário delas hoje devolve `{"error":"Ocorreu um erro inesperado!"}` em todo dia útil,
-# e chamar isso de "fonte fora do ar" — como se fez em 25/09/2026 com os dois slugs da Bahia — é
-# nomear a recusa errado. A data é a da ÚLTIMA EDIÇÃO lida na página da entidade em 26/09/2026.
-#
-# Elas ficam declaradas aqui, e não apagadas, por dois motivos: o arquivo histórico é acessível por
-# data (serve a uma pergunta retroativa, se um dia houver), e cada linha destas é uma UF cujo
-# diário CORRENTE está em outro lugar — lacuna de descoberta, que é trabalho a fazer, e não
-# bloqueio de acesso, que seria trabalho impossível.
+# Entidades cuja publicação na plataforma ENCERROU (data = última edição lida): o calendário delas devolve erro em
+# todo dia útil, e isso não é fonte fora do ar. Ficam declaradas: o acervo serve a pergunta retroativa, e o diário
+# corrente da UF está em outro lugar (lacuna de descoberta, não bloqueio).
 SIGPUB_ENCERRADO = {
     "BA": [{"slug": "bahia", "nome": "Associação dos Municípios do Recôncavo Baiano", "ultima_edicao": None},
            {"slug": "amurc", "nome": "Diário Oficial dos Municípios do Sul/Extremo Sul/Sudoeste da Bahia (AMURC)",
@@ -301,11 +292,7 @@ def localizar_municipio(texto: str, posicao: int, candidatos_uf: dict) -> tuple:
 def classificar_trechos_consorciado(texto: str, candidatos_uf: dict) -> tuple:
     """(decretos, pistas), cada item já com município candidato (ou None) e posição para evidência."""
     decretos, pistas = [], []
-    # 08/10/2026 (A6-01): `findall` + `texto.find(numero)` atribuía o decreto ao município
-    # ERRADO em 31% dos casos testados. `find` procura a primeira ocorrência da STRING do número
-    # no diário inteiro — "31" está num CNPJ, "633" numa data, "011" em outra portaria —, e o
-    # cabeçalho mais próximo antes daquela posição falsa é de outro município. `finditer` dá a
-    # posição do PRÓPRIO decreto, que é o que a atribuição precisa.
+    # `finditer` dá a posição do PRÓPRIO decreto; `find` do número achava a primeira ocorrência da string no diário (A6-01).
     for d in decretos_declaratorios(texto):
         numero, tipo, pos = d["numero"], d["tipo"], d["pos"]
         nome_mun, ibge = localizar_municipio(texto, pos, candidatos_uf)
@@ -523,11 +510,8 @@ def coletar_fonte(uf: str, slug: str, nome_fonte: str, desde_iso: str, ate_iso: 
                                                  for m in PAD_CABECALHO.finditer(texto)) if n in candidatos)
             decretos, pistas = classificar_trechos_consorciado(texto, candidatos)
             for d in decretos:
-                # 08/10/2026 (A3-08): toda data sai pela porta, em dd/mm/aaaa. `data_publicacao`
-                # e a da EDICAO do diario, sempre presente; `data_ato` e a do proprio decreto,
-                # lida do trecho quando ele a traz. `data` segue sendo a da edicao, agora no
-                # formato unico - trocar o significado dela mudaria a chave de deduplicacao e
-                # duplicaria os 97 eventos ja gravados.
+                # Toda data sai pela porta em dd/mm/aaaa (A3-08): `data_publicacao` = edição, `data_ato` = a do decreto quando o
+                # trecho a traz; `data` segue sendo a da edição, porque é a chave de deduplicação.
                 d.update({"data": data_br_de(dia), "data_publicacao": data_br_de(dia),
                           "url": ed["url_pdf"], "hash_evidencia": h,
                           "fonte": nome_fonte, "uf": uf})
@@ -548,11 +532,8 @@ def coletar_fonte(uf: str, slug: str, nome_fonte: str, desde_iso: str, ate_iso: 
             uteis_sem_edicao += 1
     marcar_fonte_consultada(sorted(lidos), nome_fonte, "nao_verificado",
                             resultado=f"atos lidos em {dias_com_edicao} edição(ões), {desde_iso} a {ate_iso}")
-    # 25/09/2026: um diário de associação municipal publica em dia útil. Nenhuma edição em
-    # `TETO_UTEIS_SEM_EDICAO` dias úteis não é "não publicaram": é a fonte fora do ar, ou o slug
-    # que mudou. Medido: os dois slugs da Bahia erram em TODA data testada, enquanto MG, GO, CE,
-    # PR, RS e RN entregam. Antes isso saía como "0 dia(s) com edição, 0 erro(s)" — fonte inteira
-    # ausente relatada como ausência de publicação.
+    # Diário de associação publica em dia útil: nenhuma edição em `TETO_UTEIS_SEM_EDICAO` dias úteis é fonte fora do
+    # ar ou slug mudado, não ausência de publicação.
     if dias_com_edicao == 0 and uteis_sem_edicao >= TETO_UTEIS_SEM_EDICAO:
         raise FonteForaDoAr(f"nenhuma edição em {uteis_sem_edicao} dia(s) útil(eis)")
     return {"pistas": pistas_todas, "decretos": decretos_todos, "dias_com_edicao": dias_com_edicao,
@@ -566,11 +547,7 @@ def coletar(desde_iso: str, ate_iso: str, apenas_uf: str = "") -> int:
     pistas_reg.setdefault("pistas", [])
     atos = ler("atos_resposta.json")
     vistos = {(e["nome"], e["uf"], e["data"], e.get("causa")) for e in atos["eventos"]}
-    # 21/09/2026 (achado real na revisão da fila, mesmo bug encontrado e corrigido em
-    # coletar_diarios_municipais.py): append sem dedup — aqui ainda não se manifestou porque o
-    # canal está bloqueado (§130), mas duplicaria a cada rodada no dia em que for desbloqueado.
-    # Chave: (ibge ou município quando não identificado, url do PDF, trecho) — mesma menção no
-    # mesmo documento não deveria virar duas entradas só por rodar de novo sobre um dia já visto.
+    # Dedup por (ibge ou município, url do PDF, trecho): rodar de novo sobre um dia já visto não duplica a menção.
     vistos_pistas = {(p.get("ibge") or p.get("municipio"), p.get("url"), p.get("trecho"))
                      for p in pistas_reg["pistas"]}
     total_pistas = total_decretos_novos = total_bloqueadas = total_fontes = total_fora_do_ar = 0
@@ -583,10 +560,7 @@ def coletar(desde_iso: str, ate_iso: str, apenas_uf: str = "") -> int:
             try:
                 r = coletar_fonte(uf, f["slug"], f["nome"], desde_iso, ate_iso, por_cod)
             except FonteForaDoAr as e:
-                # 25/09/2026: os dois slugs da Bahia respondem 200 com "Ocorreu um erro
-                # inesperado!" em toda data testada. Antes isso era contado como "0 dia(s) com
-                # edição, 0 erro(s)" — fonte inteira fora do ar relatada como ausência de
-                # publicação. Agora encerra cedo, com lacuna declarada e nome próprio.
+                # Erro em toda data testada: encerra cedo, com lacuna declarada e nome próprio.
                 total_fora_do_ar += 1
                 registrar_lacuna(f["nome"], f"fonte fora do ar: {e}", canal="DOM-consorciado",
                                  camada=2, uf=uf, strings=[BASE.format(slug=f["slug"])])
@@ -600,12 +574,7 @@ def coletar(desde_iso: str, ate_iso: str, apenas_uf: str = "") -> int:
                 if not d.get("ibge"):
                     continue  # sem município identificado: registrado como pista, não como ato (regra 2)
                 ref = por_cod[d["ibge"]]
-                # 29/09/2026: a chave saía do nome extraído do PDF (`d["municipio"]`) e o registro
-                # gravava o nome da referência do IBGE (`ref["nome"]`). Quando os dois diferem —
-                # acentuação, caixa, "CORACAO DE JESUS" contra "Coração de Jesus" —, a chave nunca
-                # casava com o que já estava no arquivo, e o MESMO ato entrava de novo a cada
-                # rodada. Foram 14 duplicatas na `main`, todas idênticas, hash de evidência
-                # incluído. A chave passa a ser a do registro: comparar pelo que se grava.
+                # A chave é a do registro (nome da referência do IBGE), não o nome extraído do PDF: compara-se pelo que se grava.
                 chave = (ref["nome"], uf, d["data"], d.get("tipo"))
                 if chave in vistos:
                     continue
@@ -623,10 +592,7 @@ def coletar(desde_iso: str, ate_iso: str, apenas_uf: str = "") -> int:
                 if chave_pista in vistos_pistas:
                     continue
                 pistas_reg["pistas"].append(p); vistos_pistas.add(chave_pista); total_pistas += 1
-            # 25/09/2026: grava a cada FONTE que termina. A varredura do ciclo leva horas — medido,
-            # cerca de duas por fonte — e gravar só no fim significava que uma interrupção na
-            # última hora jogaria fora todas as anteriores. É a mesma lição do §212, aplicada ao
-            # que se COLETOU e não ao que se registrou: rodada longa não pode depender de terminar.
+            # Grava a cada FONTE que termina: rodada longa não pode depender de terminar (§212).
             sincronizar_pistas("pistas_imprensa.json", pistas_reg, origem="diarios_consorciados",
                        ler_fn=ler, gravar_fn=gravar); gravar("atos_resposta.json", carimbar_atos(atos))
             print(f"  {r['dias_com_edicao']} dia(s) com edição, {r['dias_com_erro']} erro(s), "
@@ -1018,11 +984,8 @@ if __name__ == "__main__":
     if "--autoteste" in sys.argv:
         sys.exit(autoteste())
     a = sys.argv
-    # 28/09/2026 (§276): `--ultimos-dias N` é janela CORRIDA, contada do corte editorial para trás. Existe
-    # porque o workflow noturno precisa de uma janela que não envelheça: uma data fixa no YAML vira, com
-    # o passar das semanas, uma revarredura de meses a cada noite — foi o que consumiu 87 dos 90 min do
-    # job e o fez ser cancelado. `--desde` continua valendo e ganha precedência, para reprocessar um
-    # período nomeado à mão.
+    # `--ultimos-dias N`: janela corrida contada do corte para trás, que não envelhece no YAML da noite (§276);
+    # `--desde` tem precedência, para reprocessar um período nomeado.
     desde = desde_de(a, (hoje_editorial() - timedelta(days=30)).isoformat())
     ate = a[a.index("--ate") + 1] if "--ate" in a else hoje_editorial().isoformat()
     uf = a[a.index("--uf") + 1] if "--uf" in a else ""

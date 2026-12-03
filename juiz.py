@@ -64,48 +64,10 @@ from classificador_natureza import (JANELA_DA_DATA_DO_ATO, RE_DATA_COMPLETA, RE_
 RAIZ = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ / "scripts"))   # municipio_do_dominio (etapa 3, 1.6)
 
-# 1.1 (28/09/2026): a Etapa 4 passou a exigir VERBO e INSTRUMENTO na mesma vizinhança. A versão sobe
-# porque o critério mudou, e porque `pendente()` usa a versão para decidir o que volta à fila: subir
-# aqui devolve ao juiz toda pista já julgada sob a regra frouxa — inclusive as quatro que ela
-# promoveu por engano.
+# A versão decide o que volta à fila (`pendente()` em `julgar_filas.py`): critério novo sobe a versão para alcançar
+# o que o velho decidiu; regra que só alcança recusas conhecidas entra sem subir, com rejulgamento por lista.
 CODEBOOK_VERSAO = "1.8 (30/10/2026)"
-# 15/11/2026: J21 (título no cabeçalho corrido) entra sem subir a versão, porque só alcança o que o J15 recusou
-# (39 documentos, rejulgados por lista: `julgar_filas.py --rejulgar --urls-de`); subir devolveria a fila inteira.
-# 17/11/2026: a declaração de minuta passa a ser lida só no cabeçalho, também sem subir a versão: alcança só as
-# 29 pistas recusadas como minuta, rejulgadas por lista (`julgar_filas.py --rejulgar --ids`).
-# 1.8 (30/10/2026, central): a segunda leva (J14, J16, J19, J20) entra no padrão; a data sobe para devolver à fila
-# o que o 1.8 de 29/10 julgou sem ela. Só J8 e J9 seguem em `propostas`.
-# 1.8 (29/10/2026, central): regras J1–J7, J10, J11 e J15 do rejulgamento de 26/10 passam a ser o juiz (medidas em 28/10:
-# MARÉ Legal nacional 40,2 → 40,7). J8 e J9 (crédito) e a segunda leva seguiam fora, só em `propostas`.
-# 1.7 (24/10/2026, central): documento do repositório estadual declarado (ES, SE, RS) é o plano publicado pelo
-# canal do estado: lei ou portaria citada no corpo não é o ato dele (etapa 2) e a autoridade vem do repositório (etapa 3).
-# 1.6 (15/10/2026, central): plano sem ato vale só no domínio do PRÓPRIO município (etapa 3; caso
-# Cubatão/SP, relatório do BNDES), e plano de contingência de setor — rede de ensino, escola,
-# unidade de saúde, hospital — não é o plano do município (etapa 5; caso Toledo/PR, METODOLOGIA §222).
-# 1.5 (14/10/2026, régua da central): o nome do ente casa como palavra inteira com inicial maiúscula
-# (etapa 1), e a autoridade do ato tem de ser da esfera do ente (etapa 3). Só aperta: o que o 1.4
-# recusou continua recusado; o que promoveu é rejulgado (Primavera/PA).
-# 1.4 (09/10/2026, lote 2): atribuição pelo domínio do ente (2.1), classificação com fronteira de
-# palavra e instrução normativa numa régua só (2.3), recorte do ato no texto colapsado e corte de
-# 20.000 depois do recorte (2.2). A versão sobe para que `pendente()` devolva ao juiz tudo o que o
-# 1.3 decidiu — inclusive as pistas que o prazo fechou depois de uma leitura (2.5, A1-16).
-# 1.3 — primeira rodada real do caminho novo, no mesmo dia: cinco promoções em sessenta pistas, e
-# DUAS eram notícia institucional no domínio do ente ("Prefeitura apresenta plano de contingência
-# para emergências"). A notícia satisfazia as três condições por acidente — está em domínio oficial,
-# cita o órgão, o título e o ano, e não é minuta. Faltava a condição que o handover do garimpo já
-# dizia com outras palavras: **a URL tem de ser o documento**. Sem isto, o caminho novo creditaria
-# preparação a quem publicou um release. Falso positivo é pior que falso negativo.
-#
-# 1.2 — DECISÃO DA EDITORIA de 03/10/2026: **plano publicado sem ato de aprovação localizado**
-# conta no degrau que a leitura do documento indicar, nos DOIS índices, com três condições
-# (domínio oficial do ente; órgão, título e ano identificados; não ser minuta, rascunho, versão
-# para consulta ou apresentação) e a marca "sem ato de aprovação localizado" na ficha.
-#
-# Por que a versão sobe: `pendente()` em `julgar_filas.py` compara a versão do codebook com a do
-# veredito guardado na pista. Subir a versão é o que faz um critério novo ALCANÇAR o que o critério
-# velho já decidiu — sem isso, as centenas de pistas recusadas por "citacao_incompleta" e
-# "autoridade_nao_confirmada" ficariam fora da fila para sempre, com uma recusa que a editoria
-# acabou de revogar.
+# Histórico das versões 1.1–1.8, do J21 e da minuta lida no cabeçalho: docs/HISTORICO_DE_REGIMES.md.
 
 # --- Etapa 0 ---------------------------------------------------------------------------------
 # Padrões de fonte provável oficial. Mesma lista que `descobrir_planos.py` usa desde 18/09/2026;
@@ -131,9 +93,7 @@ RE_TIPO_E_NUMERO = re.compile(
     r"[^\n\d]{0,40}?(\d{1,6}(?:[.\s]\d{3})*(?:/\d{2,4})?)", re.I)
 
 # --- Etapa 3 ---------------------------------------------------------------------------------
-# Autoridade do Executivo DO ENTE DA PISTA (14/10/2026, régua da central): documento federal ou de
-# outra esfera não vale como ato do município — "Secretaria de Vigilância em Saúde" casava o genérico
-# "secretári[oa] de" e fez de uma nota técnica do MS o ato de Primavera/PA. Na dúvida, não classifica.
+# Autoridade do Executivo DO ENTE DA PISTA: ato de outra esfera não vale como ato do município; na dúvida, não classifica.
 RE_AUTORIDADE_EXECUTIVO = {
     "municipal": re.compile(
         r"\b(prefeit[oa]|secret[áa]ri[oa]\s+municipal|coordenador[ia]*\s+municipal\s+de\s+"
@@ -154,12 +114,8 @@ RE_APROVACAO_COLEGIADA = re.compile(
     r"\b(aprova(?:d[oa]|r|do\s+ad\s+referendum)?|homologa(?:d[oa]|r)?|referenda(?:d[oa]|r)?)\b", re.I)
 
 # --- Etapas 2 e 3, caminho do PLANO SEM ATO (decisão da editoria, 03/10/2026) ----------------
-# Condição 3 da decisão: **não ser minuta, rascunho, versão para consulta ou apresentação**. É a
-# trava assimétrica deste caminho — sem ato de aprovação, o que separa o documento publicado de um
-# esboço é o próprio documento dizer que é esboço. Falso positivo aqui creditaria preparação a quem
-# publicou uma minuta. A declaração é a do próprio documento, na capa e no cabeçalho (CABECALHO_18):
-# no corpo, "minuta" e "consulta pública" descrevem outras coisas ("permitindo sua consulta pública",
-# "minuta de decreto em anexo") — o Rio de Janeiro, 2025/2026, foi recusado assim em 17/11/2026.
+# Condição 3: não ser minuta, rascunho, versão para consulta ou apresentação — declaração do próprio documento, lida
+# só na capa e no cabeçalho (CABECALHO_18); no corpo essas palavras descrevem outras coisas.
 RE_MINUTA = re.compile(
     r"\b(minuta|rascunho|vers[ãa]o\s+preliminar|vers[ãa]o\s+para\s+consulta|(?:em|para)\s+consulta\s+p[úu]blica|"
     r"em\s+elabora[çc][ãa]o|documento\s+de\s+trabalho|draft|apresenta[çc][ãa]o\s+em\s+slides|"
@@ -312,22 +268,8 @@ def plano_sem_ato(texto: str, url: str = None, documento: str = None, municipio:
 
 
 # --- Etapa 4 ---------------------------------------------------------------------------------
-# Objeto ex-ante: o que o ato FAZ. Origem: METODOLOGIA §5.2.1 (teste do objeto), 03/09/2026.
-#
-# 28/09/2026: a regra era UMA alternância só, e entre as alternativas estava o verbo solto
-# `institu[ií]`. Numa edição inteira de diário — vinte mil caracteres, dezenas de atos — sempre há
-# um "institui" em algum lugar, e quase sempre há um "comitê gestor" de outra coisa. Na primeira
-# passada real do juiz isso promoveu **quatro registros falsos de cinco**: em Salto/SP, Apucarana/PR
-# e Goiânia/GO não havia NENHUMA ocorrência de termo de plano nos 20.000 caracteres julgados
-# (Apucarana casou em "Comitê Gestor do Programa Sandbox"; Goiânia saiu com data de 21/08/1959), e
-# Alagoinhas/BA casou em "Plano de Contingência / PGR" dentro de condicionante de licença ambiental
-# de estabelecimento privado — obrigação imposta a um licenciado, não plano do município.
-#
-# O objeto passa a exigir DUAS coisas, e perto uma da outra: o VERBO que cria ou atualiza, e o
-# INSTRUMENTO nomeado. "Institui" sozinho não diz o que foi instituído; "plano de contingência"
-# sozinho pode ser exigência feita a terceiro. A vizinhança é o que liga um ao outro — em Serra/ES,
-# o único caso verdadeiro dos cinco, eles são vizinhos imediatos: "Fica instituído o Plano Municipal
-# de Proteção e Defesa Civil".
+# Objeto ex-ante (METODOLOGIA §5.2.1): o VERBO que cria ou atualiza e o INSTRUMENTO nomeado, perto um do outro
+# ("Fica instituído o Plano Municipal de Proteção e Defesa Civil"); nenhum dos dois basta sozinho.
 JANELA_OBJETO = 300   # caracteres entre o verbo e o instrumento
 
 RE_VERBO_EX_ANTE = re.compile(
@@ -385,15 +327,9 @@ RE_DECLARA_ANORMALIDADE = re.compile(
     r"(?:situa[çc][ãa]o\s+de\s+emerg[êe]ncia|estado\s+de\s+calamidade|calamidade\s+p[úu]blica)", re.I)
 
 # --- Etapa 5 ---------------------------------------------------------------------------------
-# As três famílias de risco do ciclo. Refinamentos de 03/09 e 22/09/2026: a família é julgada
-# pela exposição do PRÓPRIO município, nunca pela família dominante da UF — foi um teste com
-# Salvador que travou por causa disso.
-# 09/10/2026 (A1-26). Os termos eram SUBSTRING solta e casavam dentro de outra palavra: "secagem
-# de graos" virava seca, "fogo de artificio" virava fogo, "cheirava" virava cheia. Medido no juiz
-# de hoje, antes da correcao: `maquina de secagem de graos` -> seca_estiagem_fogo. Agora cada termo
-# fechado tem fronteira de palavra, e "fogo" exige nao ser fogo de artificio. Os termos que sao
-# RADICAL de proposito (`inunda`, `desliza`, `alagad`, `desertifica`) seguem abertos a direita, que
-# e o que os faz pegar "inundacao", "inundacoes" e "inundado": ali a abertura e a regra.
+# As três famílias de risco do ciclo, julgadas pela exposição do PRÓPRIO município, nunca pela família da UF.
+# Termo fechado tem fronteira de palavra ("fogo" não é fogo de artifício); os radicais de propósito (`inunda`,
+# `desliza`, `alagad`, `desertifica`) ficam abertos à direita.
 B = chr(92) + "b"   # a fronteira de palavra, montada sem escape no fonte
 S = chr(92) + "s"   # o espaço, idem
 
@@ -489,26 +425,15 @@ RE_SO_DETERMINA_ELABORACAO = re.compile(
     r"(?!\s+(?:aprovado|institu))", re.I)
 
 
-# Cabeçalho de ato dentro de uma edição de diário. Uma edição do Querido Diário traz dezenas de atos
-# num arquivo só; o documento primário do §5.2.1 é o ATO, não a edição.
-#
-# 09/10/2026 (lote 2.2, A1-03): a versão anterior era ancorada em `^…$` com `re.M`, e o texto que o
-# juiz recebe em produção chega com o espaço colapsado (`buscar_texto` faz `\s+ -> " "`). Sem quebra
-# de linha, o único "início de linha" era o começo do arquivo: o recorte devolvia a edição inteira
-# em 5.499 de 5.499 decisões, e a lei de rua do topo do diário virava a citação do plano (Sobral/CE).
-# Agora o cabeçalho é reconhecido pela FORMA, em qualquer posição: tipo do ato em CAIXA ALTA (como
-# os diários o compõem) + marca de número + número. A citação no corpo ("nos termos da Lei nº
-# 12.608") vem em caixa mista e não corta o recorte. Cabeçalho em caixa mista não é reconhecido: o
-# recorte devolve o texto inteiro, que é o erro tolerado (o juiz lê tudo e provavelmente recusa).
+# Cabeçalho de ato dentro de uma edição de diário: o documento primário (§5.2.1) é o ATO, não a edição. O texto
+# chega com o espaço colapsado, e o cabeçalho se reconhece pela FORMA, em qualquer posição: tipo em CAIXA ALTA +
+# marca de número + número. Caixa mista não corta (citação no corpo); sem cabeçalho, o recorte devolve o texto inteiro.
 RE_CABECALHO_DE_ATO = re.compile(
     r"(?<![A-Za-zÀ-ÿ])((?:DECRETO|PORTARIA|LEI|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O\s+NORMATIVA)"
     r"(?:\s+(?:MUNICIPAL|ESTADUAL|COMPLEMENTAR|ORDIN[ÁA]RI[AO]))?"
     r"\s+N\s*[º°o.]{0,2}\s*\d[\d.]*(?:/\d{2,4})?)")
 
-# O juiz julga no máximo isto. O corte existia em `buscar_texto`, ANTES do recorte: 185 das 197
-# recusas `ente_nao_confirmado` do codebook 1.3 leram um diário truncado, com o ato além do corte
-# (A1-20). Agora a leitura traz o documento inteiro, o recorte acha o ato no texto integral, e o
-# corte se aplica ao que vai ser julgado.
+# O juiz julga no máximo isto, cortado DEPOIS do recorte do ato no texto integral (A1-20).
 TETO_DO_JULGAMENTO = 20000
 
 
@@ -601,17 +526,8 @@ def etapa0_documento_primario(url: str, texto: str, proveniencia: dict = None) -
     junto de "url fora dos padrões de fonte oficial" sob o mesmo nome, e as duas coisas são
     opostas: a segunda é estável (a URL é o que é), a primeira é uma noite ruim de rede. Separá-las
     é o que permite recusar uma e adiar a outra."""
-    # 04/10/2026 — DOCUMENTO ENTREGUE PELO PRÓPRIO ÓRGÃO.
-    #
-    # Até aqui a proveniência era sempre uma URL: fonte oficial se reconhecia pelo domínio. Mas o
-    # handover de LAI (03/10) decidiu que "documento anexado ou vinculado vai ao juiz, como qualquer
-    # documento oficial" — e os quatro primeiros, de AM e RO, chegaram por e-mail do órgão, sem
-    # endereço público. Recusá-los por falta de URL seria recusar a prova MAIS forte que existe:
-    # o documento entregue pelo órgão que o escreveu, em resposta a um pedido formal.
-    #
-    # A proveniência de LAI exige as três coisas que a tornam verificável — órgão, data da resposta
-    # e hash do arquivo guardado no repositório privado —, e nenhuma delas é presumida: sem as três,
-    # a recusa continua. O hash é o que liga o veredito ao byte julgado.
+    # Documento entregue pelo próprio órgão por LAI: vale sem URL pública, com órgão, data da resposta e hash do
+    # arquivo guardado no repositório privado — nenhum presumido; sem os três, a recusa continua.
     if not url and e_proveniencia_de_lai(proveniencia):
         if texto is None:
             return False, "documento_inacessivel", "documento não obtido nesta tentativa"
@@ -702,13 +618,8 @@ def etapa1_identidade(texto: str, nome: str, uf: str, homonimos=None) -> tuple:
     achado = mencao_do_ente(texto, nome)
     if not achado:
         return False, "ente_nao_confirmado", f'o texto não nomeia "{nome}"'
-    # homônimos: o nome aparece, mas a UF da pista não.
-    #
-    # 09/10/2026 (A1-09). Antes isto passava com uma nota, e a nota não impedia nada: "Bom Jesus"
-    # existe em seis estados, e um diário consorciado nomeia dezenas de municípios na mesma
-    # página. Quando o nome é homônimo — está em mais de uma UF na referência do IBGE —, sem a UF
-    # no texto NÃO HÁ COMO SABER qual deles é, e o juiz não classifica: recusa, com motivo.
-    # Nome único segue passando pelo nome, que é identidade suficiente.
+    # Homônimo (nome em mais de uma UF no IBGE) sem a UF no texto: não há como saber qual é, e o juiz recusa (A1-09).
+    # Nome único passa pelo nome.
     u = normalizar(uf)
     sem_uf = bool(u) and u not in t and normalizar(f"/{uf}") not in t and f" {u}" not in f" {t}"
     conjunto = nomes_homonimos() if homonimos is None else homonimos
@@ -974,12 +885,8 @@ def etapa6_categoria(texto: str, data: str, eh_estadual: bool = False,
     relação ao Boletim nº 1 (29/06/2026). A distinção novo · readaptado · recorrente e os
     créditos por documento continuam onde estão, em `CRED_POP`/`PESO_DOC` e, no estadual, em
     `verificar_recorrencia_uf` — mudar peso, régua ou escada exige a editoria (METODOLOGIA §12)."""
-    # O ato que só MANDA elaborar não institui plano nenhum: é `plano_elaboracao` (§3). O teste é
-    # pela ausência de verbo de instituição, não por subtração de texto — `RE_OBJETO_EX_ANTE` passou
-    # a reconhecer "determina a elaboração" (é objeto ex-ante), então descontá-lo do texto e
-    # perguntar de novo devolvia "plano".
-    # 1.8 (J1): o documento que É o plano não "determina a elaboração" de nada; a equipe de elaboração
-    # citada no corpo do PLANCON não o rebaixa a `plano_elaboracao` (lote 7 da J18, pasta do RS).
+    # O ato que só MANDA elaborar é `plano_elaboracao` (§3), pela ausência de verbo de instituição. O documento que
+    # É o plano não "determina a elaboração" (J1): a equipe de elaboração citada no corpo não o rebaixa.
     if (RE_SO_DETERMINA_ELABORACAO.search(texto) and not RE_INSTITUI.search(texto)) and not como_plano:
         return "plano_elaboracao", "o ato determina a elaboração do plano, não o institui"
     if sem_ato_de_aprovacao:
@@ -1036,11 +943,8 @@ PLATAFORMAS_OFICIAIS_DE_DIARIO = (("voxtecnologia.com.br", "sigpub.publicacao"),
 
 
 def fonte_oficial(url) -> bool:
-    # 10/11/2026: imprensa oficial estadual fora de `.gov.br` (ioerj.com.br) é fonte oficial; sem ela o
-    # Decreto RJ 50.357/2026 foi recusado como `sem_documento_primario` sem ser baixado.
-    # 17/11/2026: e o sítio oficial do município fora de `.gov.br` (`prefeitura.rio`, portais em plataforma) — a
-    # definição é a de `coletores_base._dominio_publico`, a mesma da porta e do formulário; o plano do Rio de
-    # Janeiro saía `sem_documento_primario` sem ser baixado.
+    # Imprensa oficial estadual e sítio oficial do município fora de `.gov.br` são fonte oficial: a definição é a de
+    # `coletores_base._dominio_publico`, a mesma da porta e do formulário.
     from coletores_base import _dominio_publico
     from municipio_do_dominio import _host, diarios_estaduais
     u = str(url or "").lower()
@@ -1333,11 +1237,8 @@ def ente_do_repositorio_18(texto, url):
 # =============================================================================================
 # O juiz
 # =============================================================================================
-# J13 (proposta, 26/10): a data do ATO é a que vem colada ao número ("nº 1341/2021 de 31 de março de 2021"),
-# não a da edição. `data_do_ato` lia "134" (o número sem o ano) e, na janela, preferia a data numérica da
-# edição à data por extenso do ato. Aqui a janela começa depois de "número/ano" e vence a data mais próxima
-# do número, numérica ou por extenso. Sem data própria, em diário datado, a data é a da edição, com origem marcada.
-# O número inteiro e o "/ano" (RE_NUMERO_ATO corta "1341" em "134": a alternativa de 3 dígitos vem antes).
+# J13: a data do ATO é a colada ao número ("nº 1341/2021 de 31 de março de 2021"), não a da edição: a janela começa
+# depois de "número/ano" e vence a data mais próxima; sem data própria, em diário datado, vale a da edição, marcada.
 RE_NUMERO_COM_ANO_18 = re.compile(
     r"(decreto|portaria|lei|resolu[çc][ãa]o|instru[çc][ãa]o\s+normativa)\s*(estadual|municipal|est\.)?"
     r"\s*[nº°.\s]*\d+(?:\.\d{3})*(?:/\d{2,4})?", re.I)
@@ -1433,11 +1334,8 @@ def julgar(texto: str, nome: str, uf: str, ibge: str = None, url: str = None,
         veredito["encaminhar"] = destino
         return recusa("documento_estadual", "J14")
 
-    # Edição de diário traz dezenas de atos; o documento primário é o ATO que contém o excerto.
-    # 09/10/2026 (lote 2.2): a identidade do ente se lê na CABEÇA da edição ("Diário Oficial do
-    # Município de Bonito - MS") somada ao ato recortado — o ato sozinho costuma não repetir a UF, e
-    # o homônimo seria recusado por um corte nosso, não pelo documento. Citação, autoridade e objeto
-    # continuam lidos só no ato.
+    # Edição de diário traz dezenas de atos; o documento primário é o ATO que contém o excerto. O ente se lê na CABEÇA
+    # da edição somada ao ato recortado; citação, autoridade e objeto, só no ato.
     texto_da_identidade = None
     if trecho:
         recorte = recortar_ato(texto, trecho)
@@ -1447,10 +1345,7 @@ def julgar(texto: str, nome: str, uf: str, ibge: str = None, url: str = None,
             texto_da_identidade = texto[:600] + "\n" + recorte
             texto = recorte
         elif len(RE_CABECALHO_DE_ATO.findall(texto)) >= 2:
-            # 03/11/2026 (Mogi Guaçu/SP): o excerto aponta um ato, mas ele não foi achado na edição de
-            # vários atos. Lida inteira, cada etapa passava num ato diferente (a lei do expediente na
-            # citação, o sumário na autoridade, um sobrenome na família) e o plano de frio virou plano
-            # de 2021. Sem o ato isolado não há citação dele: busca dirigida, nunca a edição inteira.
+            # Excerto aponta ato não achado na edição: sem o ato isolado não há citação dele — busca dirigida, nunca a edição inteira.
             veredito["criterios"]["2_citacao"] = {"ok": False, "trecho": "", "dados": {
                 "detalhe": "ato do excerto não localizado na edição com vários atos"}}
             return recusa("citacao_incompleta")
@@ -1729,10 +1624,8 @@ para o período de estiagem, com pré-posicionamento de carro-pipa e alerta ante
 Este decreto tem caráter preventivo e não configura situação de emergência. Publicado sem número
 e sem data no expediente."""),
 
-    # 28/09/2026 — as duas formas que promoveram registro FALSO na primeira passada real. Elas não
-    # são hipóteses: são o resumo do que estava nos 20.000 caracteres julgados em Salto/SP,
-    # Apucarana/PR, Goiânia/GO (verbo solto em edição inteira, sem instrumento nenhum) e em
-    # Alagoinhas/BA (instrumento presente, mas como obrigação imposta a um licenciado).
+    # As duas formas que promoveram registro falso na primeira passada real: verbo solto sem instrumento, e
+    # instrumento como obrigação imposta a um licenciado.
     "edicao_inteira_com_verbo_solto": dict(
         esperado={"promove": False, "motivo": "natureza_duvidosa"},
         nome="Bonito", uf="MS", url="https://bonito.ms.gov.br/diariooficial/edicao-1400.pdf",

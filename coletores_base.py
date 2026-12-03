@@ -581,6 +581,7 @@ def gravar_em(p, obj, compacto: bool = False):
     # navegador baixa por completo ela custa 38% do peso. A decisão já tinha sido tomada uma vez,
     # para o clima municipal — só que lá o arquivo era escrito por fora desta função, e por isso
     # ficava sem a escrita atômica e sem a espera do cadeado do Windows. Agora é a mesma porta.
+    p.parent.mkdir(parents=True, exist_ok=True)   # 03/12/2026: pasta nova fazia a primeira escrita falhar
     tmp = p.with_name(f"{p.name}.tmp{os.getpid()}")
     # 12/10/2026: um `.tmp<pid>` de 1,5 MB (`pistas_rejeitadas.json.tmp4182`) entrou no commit da
     # descoberta de 04:04: a escrita falhou no meio e o `git add -A` do elo levou o resto. Falha na
