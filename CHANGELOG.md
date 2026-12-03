@@ -9,6 +9,17 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2343 · Log que só acrescenta passa no portão de tamanho
+
+O registro mensal de buscas que cresce por acréscimo deixa de ser reprovado como duplicação, mesmo com linhas iguais (cada uma é uma tentativa). Arquivo concatenado a si mesmo continua reprovado.
+
+## 2026-12-03 · #2338 · Prioridade: SICONFI por município
+
+A camada de dado do índice de prioridade ganha, por município e para 2025, a receita corrente líquida, a receita tributária própria e a despesa liquidada em defesa civil, saneamento e gestão ambiental, como o Tesouro as publica. Ausência tem nome: não entregou, ou entregou sem lançar.
+## 2026-12-03 · #2340 · Renderizador de páginas: cada falha diz a causa
+
+`_renderizar` (descobrir_planos.py) chamava de "saída não é JSON" todo erro: prazo de 180 s, node ausente, queda do Chromium. Agora a exceção traz o tipo, a falta de JSON traz o código e o fim do stderr, e o JSON é lido na última linha. Autoteste novo; saldo −1.
+
 ## 2026-12-03 · #2333 · Redução: história de juiz, motor e diários ao HISTORICO
 Setenta e cinco blocos de comentário de história em `juiz.py`, `recalcular_mare.py` e nos coletores de diários municipais e consorciados viram uma linha de regra cada; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. AST idêntica à da `main`; nenhuma constante, peso ou régua tocada. Código +95/−402 (−307).
 
@@ -18,6 +29,10 @@ O log mensal de buscas que cresce com execuções novas deixa de ser reprovado c
 
 ## 2026-12-03 · #2334 · Gravação cria a pasta do arquivo
 A gravação atômica dos dados passa a criar a pasta de destino quando ela ainda não existe; a primeira coleta da camada de prioridade falhava por isso. Três coletores que criavam a pasta por conta própria deixam de fazê-lo.
+
+## 2026-12-03 · #2336 · Saúde: os 22 indicadores do plano de seca
+
+Os indicadores dos estágios do plano de seca do Ministério da Saúde passam a ser lidos toda noite no dado do Monitor, com situação, data e fonte, ou o motivo da ausência. É camada de pesquisa: nenhuma página a lê. Sai um script de página que não desenhava nada.
 
 ## 2026-12-03 · #2326 · Buscador 2: motor mudo não fecha pista
 

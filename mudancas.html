@@ -44,6 +44,18 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>03/12/2026 · Prioridade: SICONFI por município</dt>
+      <dd>A camada de dado do índice de prioridade ganha, por município e para 2025, a receita corrente líquida, a receita tributária própria e a despesa liquidada em defesa civil, saneamento e gestão ambiental, como o Tesouro as publica. Ausência tem nome: não entregou, ou entregou sem lançar.</dd>
+      <dt>03/12/2026 · Renderizador de páginas: cada falha diz a causa</dt>
+      <dd>`_renderizar` (descobrir_planos.py) chamava de &quot;saída não é JSON&quot; todo erro: prazo de 180 s, node ausente, queda do Chromium. Agora a exceção traz o tipo, a falta de JSON traz o código e o fim do stderr, e o JSON é lido na última linha. Autoteste novo; saldo −1.</dd>
+      <dt>03/12/2026 · Redução: história de juiz, motor e diários ao HISTORICO</dt>
+      <dd>Setenta e cinco blocos de comentário de história em `juiz.py`, `recalcular_mare.py` e nos coletores de diários municipais e consorciados viram uma linha de regra cada; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. AST idêntica à da `main`; nenhuma constante, peso ou régua tocada. Código +95/−402 (−307).</dd>
+      <dt>03/12/2026 · Portão de tamanho lê o log .jsonl</dt>
+      <dd>O log mensal de buscas que cresce com execuções novas deixa de ser reprovado como duplicação: o portão passa a ler o `.jsonl` linha a linha, e só linhas únicas novas absolvem.</dd>
+      <dt>03/12/2026 · Gravação cria a pasta do arquivo</dt>
+      <dd>A gravação atômica dos dados passa a criar a pasta de destino quando ela ainda não existe; a primeira coleta da camada de prioridade falhava por isso. Três coletores que criavam a pasta por conta própria deixam de fazê-lo.</dd>
+      <dt>03/12/2026 · Saúde: os 22 indicadores do plano de seca</dt>
+      <dd>Os indicadores dos estágios do plano de seca do Ministério da Saúde passam a ser lidos toda noite no dado do Monitor, com situação, data e fonte, ou o motivo da ausência. É camada de pesquisa: nenhuma página a lê. Sai um script de página que não desenhava nada.</dd>
       <dt>03/12/2026 · Buscador 2: motor mudo não fecha pista</dt>
       <dd>O Buscador 2 não fecha mais pista porque o motor de busca ficou sem resposta. Antes, cada busca vazia contava como tentativa, e 455 pistas fecharam como &quot;sem resposta em três noites&quot; numa rodada em que o motor não devolveu nada. Agora a decisão vai para o fim da rodada: só conta tentativa se o motor respondeu algo nela; motor mudo na rodada inteira volta no dia seguinte. Registro F112 nas falhas da noite.</dd>
       <dt>03/12/2026 · Portão de prioridade não lê a página de mudanças</dt>
@@ -152,18 +164,6 @@
       <dd>Os leitores de diário municipal voltam a reconhecer decreto com a sigla do órgão depois do número (comum no Pará) e ementa com &quot;decreta&quot;. A citação do próprio decreto conta quando traz a data dele, dentro do ciclo; sem data, revogação, Covid ou SRAG ficam fora. Os três leitores gravam a data do próprio decreto.</dd>
       <dt>30/11/2026 · Leitor do diário DiOE</dt>
       <dd>Novo `coletar_diarios_dosp.py` lê o diário oficial das 137 prefeituras que publicam na plataforma DiOE (136 em SP, uma em MG), pelo link do site de cada prefeitura. Busca situação de emergência, calamidade e plano de contingência desde 29/06/2026: decreto vai a `atos_resposta`, plano vira pista, falha vira lacuna. Os três leitores de diário passam a contar só o próprio decreto que declara emergência; citação, revogação e Covid ficam fora.</dd>
-      <dt>30/11/2026 · Buscador 2: tranche do reprocessamento só sem título</dt>
-      <dd>O reprocessamento das pistas antigas passa a ter a flag `--sem-titulo`: a tranche de 1.456 pistas sem título roda sem busca no veículo, que precisa do título. As 162 com título seguem suspensas até haver rota de busca.</dd>
-      <dt>30/11/2026 · Relógio da nuvem mudo vira aviso</dt>
-      <dd>O relógio da nuvem ficou mudo 13 h (29→30/11) e ninguém soube: a função que mede o silêncio existia, com teste, sem chamador. O despacho que não vem do relógio passa a chamá-la e abre a Issue &quot;Relógio da nuvem silencioso&quot; no repositório privado, fechada no primeiro tique; o alarme de temporizador atrasado passa a usar `avisos.py` (uma Issue por causa). Falha F107.</dd>
-      <dt>29/11/2026 · Canal 2: o recente de toda UF antes do atraso</dt>
-      <dd>A recuperação dos diários estaduais lia o atraso inteiro de cada UF antes de passar à seguinte: em 27/11, MS releu 103 edições e RO 46, o prazo acabou e o DF ficou sem edição lida desde 18/11. Agora a primeira passada lê os últimos 14 dias de toda UF e a segunda, o atraso. Falha F106.</dd>
-      <dt>29/11/2026 · Juiz 1.8: cada regra J1–J20 com caso de teste</dt>
-      <dd>O autoteste do juiz (codebook 1.8, modo da rodada paralela J18) passa a ter ao menos um caso para cada regra das tabelas do handover de 26/10. A J17 (plano de 2017 ou 2020 sem prova de vigência) ganhou caso próprio. Nenhuma decisão, índice ou página muda: o 1.7 segue em produção.</dd>
-      <dt>29/11/2026 · Catálogo de falhas: F105</dt>
-      <dd>Registro da falha da semanal de sinais e links de 29/11 (painel dos coletores de saúde sem resolução declarada na união), corrigida no #2205, com o caso de teste do autoteste da união.</dd>
-      <dt>29/11/2026 · União: painel dos coletores de saúde é log que só cresce</dt>
-      <dd>A semanal de sinais e links de 29/11 não comitou: a união recusou `data/saude_desfechos/coletores_painel.json`, arquivo de vários coletores sem resolução declarada. Entra em `LOGS_QUE_SO_CRESCEM` (chave `tentativas`), unido pela base comum, com autoteste.</dd>
     </dl>
   </section>
 </main>

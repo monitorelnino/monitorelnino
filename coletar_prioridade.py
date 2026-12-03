@@ -15,7 +15,7 @@ CONFIG = RAIZ / "config" / "prioridade_fontes.json"
 SIDRA = "https://apisidra.ibge.gov.br/values"
 # Convenção de sinais do IBGE: "-" é zero absoluto; ".." não se aplica; "..." não disponível; "X" omitido por sigilo.
 SINAIS = {"-": 0, "..": "nao_se_aplica", "...": "nao_publicado", "X": "nao_publicado"}
-MOTIVOS = ("nao_publicado", "nao_se_aplica", "fonte_indisponivel")
+MOTIVOS = ("nao_publicado", "nao_se_aplica", "fonte_indisponivel", "sem_lancamento")
 
 
 def url_sidra(v: dict, referencia: str) -> str:
@@ -74,8 +74,21 @@ def ler_atlas(corpo: bytes, decl: dict) -> dict:
 
 
 # tipo -> pedidos de uma fonte: [(endereço, leitor do corpo -> {variável: {código: valor}})]
-LEITORES = {"sidra": lambda d: [(url_sidra(v, d["referencia"]), lambda c, var=var: {var: ler_sidra(c)}) for var, v in d["variaveis"].items()],
-            "planilha": lambda d: [(d["url"], lambda c: ler_planilha(c, d))], "atlas": lambda d: [(d["url"], lambda c: ler_atlas(c, d))]}
+def ler_siconfi(corpo: bytes, decl: dict, consulta: str) -> dict:
+    """{variável: valor} de uma resposta do SICONFI para um município: sem itens, o ente não entregou o demonstrativo
+    (`nao_publicado`); entregou sem a conta, `sem_lancamento` (nunca zero). Pura."""
+    itens = json.loads(corpo).get("items") or []
+    achado = lambda v: next((i["valor"] for i in itens if i["conta"].startswith(v["conta"]) and i["coluna"] == v["coluna"]), "sem_lancamento")
+    return {n: achado(v) if itens else "nao_publicado" for n, v in decl["variaveis"].items() if v["consulta"] == consulta}
+
+
+# (endereço, leitor, consulta, o que a falha quer dizer); por município (SICONFI): uma consulta, o hash de cada resposta.
+LEITORES = {"sidra": lambda d, _m: [(u := url_sidra(v, d["referencia"]), lambda c, var=var: {var: ler_sidra(c)}, u, {}) for var, v in d["variaveis"].items()],
+            "planilha": lambda d, _m: [(d["url"], lambda c: ler_planilha(c, d), d["url"], {})],
+            "atlas": lambda d, _m: [(d["url"], lambda c: ler_atlas(c, d), d["url"], {})],
+            "siconfi": lambda d, m: [(u.format(ibge=c), lambda b, c=c, k=k: {v: {c: x} for v, x in ler_siconfi(b, d, k).items()}, u,
+                                      {v: {c: "fonte_indisponivel"} for v, x in d["variaveis"].items() if x["consulta"] == k})
+                                     for k, u in d["consultas"].items() for c in m]}
 
 
 def montar(nome: str, decl: dict, lidos: dict, consultas: list, codigos: list, hoje: str) -> dict:
@@ -99,15 +112,24 @@ def linhas_de_fontes(arquivos: dict) -> list:
 
 def coletar(nome: str, decl: dict, hoje: str, codigos: list) -> dict:
     """Uma fonte inteira; falha de uma variável é `fonte_indisponivel` nela, nunca a queda das outras."""
-    lidos, consultas = {}, []
-    for url, leitor in LEITORES[decl["tipo"]](decl):
-        consultas.append(c := {"endpoint": url, "parametros": {}, "data": hoje, "variaveis": []})
+    from concurrent.futures import ThreadPoolExecutor
+    def um(pedido):
         try:
-            lidos.update(novo := leitor(corpo := buscar(url, timeout=300, origem="coletar_prioridade")))
-            c.update(variaveis=list(novo), hash_resposta=sha256(corpo), bytes=len(corpo), fonte=decl["fonte"], versao=decl["referencia"])
+            return pedido, (corpo := buscar(pedido[0], timeout=300, origem="coletar_prioridade")), pedido[1](corpo), None
         except Exception as e:  # noqa: BLE001 — a variável fica nula com motivo; a consulta falha fica registrada
-            c["erro"] = f"{type(e).__name__}: {str(e)[:160]}"
-    return montar(nome, decl, lidos, consultas, codigos, hoje)
+            return pedido, None, pedido[3], f"{type(e).__name__}: {str(e)[:160]}"
+    lidos, consultas = {}, {}
+    with ThreadPoolExecutor(4) as ex:
+        for (url, _l, chave, _f), corpo, novo, erro in ex.map(um, LEITORES[decl["tipo"]](decl, codigos)):
+            c = consultas.setdefault(chave, {"endpoint": chave, "parametros": {}, "data": hoje, "variaveis": []})
+            for v, m in novo.items():
+                lidos.setdefault(v, {}).update(m)
+            if erro:
+                c.update(erro=erro) if url == chave else c.setdefault("erros", {}).update({url.rsplit("=", 1)[1]: erro})
+                continue
+            c.update(variaveis=sorted(set(c["variaveis"]) | set(novo)), fonte=decl["fonte"], versao=decl["referencia"])
+            c.update(hash_resposta=sha256(corpo), bytes=len(corpo)) if url == chave else c.setdefault("respostas", {}).update({url.rsplit("=", 1)[1]: sha256(corpo)})
+    return montar(nome, decl, lidos, list(consultas.values()), codigos, hoje)
 
 
 def autoteste() -> int:
@@ -119,6 +141,7 @@ def autoteste() -> int:
     arq = montar("x", decl, {"a": lido}, [{"variaveis": ["a"], "endpoint": "e"}], ["1100015", "1100023", "1100031", "1100049"], "2026-12-03")
     atlas = ler_atlas("Cod_IBGE_Mun;Data_Registro;Data_Evento;Cod_Cobrade;grupo_de_desastre;DH_MORTOS\n1100015;03/02/2020;01/02/2019;14110;Seca;1\n"
                       "1100015;04/02/2021;;14110;Seca;\n;1;1;1;1;1\n".encode("latin-1"), {"codificacao": "latin-1", "somas": ["DH_MORTOS"]})
+    sic = {"variaveis": {"d17": {"consulta": "dca", "conta": "17 - ", "coluna": "Despesas Liquidadas"}, "r": {"consulta": "rreo"}}}
     return rodar_autoteste({
         "endereço do SIDRA com categorias somadas": lambda: url_sidra(decl["variaveis"]["a"], "2022") == f"{SIDRA}/t/1/n6/all/v/2/p/2022/c287/3,4",
         "categorias somam; '-' é zero; '...' é nulo com motivo": lambda: lido == {"1100015": 15, "1100023": 0, "1100031": "nao_publicado"},
@@ -132,6 +155,10 @@ def autoteste() -> int:
             [["título"], ["Código", "CAPAG"], [1100015, "A"], [1100023, "n.d."], ["Total", "x"]]), {"aba": "a", "cabecalho": 1, "chave": "Código",
             "variaveis": {"capag": {"coluna": "CAPAG"}}}) == {"capag": {"1100015": "A", "1100023": "nao_publicado"}},
         "número em formato brasileiro": lambda: (numero("1.234,56"), numero("12.5"), numero("")) == (1234.56, 12.5, 0),
+        "SICONFI: sem itens é nao_publicado; entregou sem a conta é sem_lancamento, nunca zero": lambda: (
+            ler_siconfi(b'{"items": []}', sic, "dca") == {"d17": "nao_publicado"} and ler_siconfi(json.dumps({"items": [
+                {"conta": "17 - Saneamento", "coluna": "Despesas Liquidadas", "valor": 5.5}]}).encode(), sic, "dca") == {"d17": 5.5}
+            and ler_siconfi(b'{"items": [{"conta": "04 - x", "coluna": "Despesas Liquidadas", "valor": 1}]}', sic, "dca") == {"d17": "sem_lancamento"}),
     })
 
 

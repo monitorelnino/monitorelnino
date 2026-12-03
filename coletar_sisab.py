@@ -217,20 +217,21 @@ def coletar_municipios(nome: str, baixar=None, ler_fn=None, gravar_fn=None, hoje
     import desfechos_sus as ds
     from coletores_base import ler, gravar, data_da_edicao
     ler_fn = ler_fn or ler; gravar_fn = gravar_fn or gravar
-    acomp = ds.municipios_acompanhados(ler_fn("populacao_censo2022.json") or {})
-    ant = (ler_fn(SAIDA_MUN) or {}).get("arquivos") or {}
-    novos = (baixar or baixar_municipios)(DESFECHOS[nome]["codigos"], acomp, {k.split("|")[1] for k in ant})
-    arquivos = {**ant, **novos}
-    if arquivos == ant:
+    acomp, anterior = ds.municipios_coletados(ler_fn), ler_fn(SAIDA_MUN) or {}
+    ant, conjunto = anterior.get("arquivos") or {}, sorted(acomp)
+    # Conjunto que cresceu (portaria nova) relê o histórico: o município que entrou precisa da série desde 2019.
+    lidos = {k.split("|")[1] for k in ant} if set(acomp) <= set(anterior.get("conjunto") or ()) else set()
+    arquivos = {**ant, **(baixar or baixar_municipios)(DESFECHOS[nome]["codigos"], acomp, lidos)}
+    if arquivos == ant and anterior.get("conjunto") == conjunto:
         print(f"{nome}: série municipal do SISAB igual à última leitura; nada a regravar"); return False
     gravar_fn(SAIDA_MUN, {
         "_governanca": ("Atendimentos individuais na atenção primária (SISAB, relatório público de produção) com "
                         + DESFECHOS[nome]["criterio"].split("com ", 1)[1] + ", por município (linha Município do "
-                        "relatório) e competência, nos municípios de 100.000 habitantes ou mais (Censo 2022), um "
-                        "arquivo por UF e ano lido. Município sem linha no ano lido teve zero; célula vazia é lacuna; "
+                        "relatório) e competência, nos municípios de 100.000 habitantes ou mais (Censo 2022) e nos com "
+                        "seca reconhecida no ciclo (`conjunto`), um arquivo por UF e ano lido. Município sem linha no ano lido teve zero; célula vazia é lacuna; "
                         "ano não lido não é zero. Peso zero."),
         "gerado_em": hoje or data_da_edicao().isoformat(), "sistema": "SISAB (Ministério da Saúde/SAPS), relatório público de produção",
-        "url": RELATORIO, "arquivos": dict(sorted(arquivos.items()))}, compacto=True)
+        "url": RELATORIO, "conjunto": conjunto, "arquivos": dict(sorted(arquivos.items()))}, compacto=True)
     return True
 
 
@@ -354,7 +355,9 @@ def _t_municipios_offline_e_idempotente():
         return ler_csv_municipal(_CSV_MUN, codigos, acomp)
     kw = dict(baixar=baixar, ler_fn=banco.get, gravar_fn=gravar_falso, hoje="2026-11-17")
     ok1, ok2 = coletar_municipios("diarreias", **kw), coletar_municipios("diarreias", **kw)
-    return ok1 and not ok2 and escritos == [SAIDA_MUN] and pedidos == [[], ["2025", "2026"]]
+    banco["resposta/municipios_decretados.json"] = {"municipios": {"1200500": {"evento_declarado": ["seca"], "primeiro_reconhecimento": "26/09/2026"}}}
+    coletar_municipios("diarreias", **kw)   # município com seca reconhecida entra no conjunto: relê o histórico
+    return ok1 and not ok2 and pedidos == [[], ["2025", "2026"], []] and banco[SAIDA_MUN]["conjunto"] == ["120040", "120050"]
 
 
 TESTES = {
