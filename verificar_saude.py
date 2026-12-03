@@ -26,12 +26,10 @@ PREDITIVAS = re.compile(r"\b(prevemos|projetamos|estimamos|acreditamos que (?:ha
 def estado_da_serie(p) -> str:
     """ausente, lacuna (só lacuna declarada), antes_do_ciclo ou no_ciclo, pela maior chave AAAA-NN do arquivo, em qualquer nível;
     a série é semanal se alguma chave passa de 12. O ciclo começa em 29/06/2026 (mês 07, semana 27)."""
-    if not p.exists():
-        return "ausente"
-    c, chaves, pilha = json.loads(p.read_text(encoding="utf-8")), set(), []
-    if c.get("lacuna") and not c.get("serie"):
-        return "lacuna"
-    pilha.append(c)
+    c = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+    if not c or (c.get("lacuna") and not c.get("serie")):
+        return "lacuna" if c else "ausente"
+    chaves, pilha = set(), [c]
     while pilha:
         x = pilha.pop()
         chaves |= {k for k in x if re.fullmatch(r"20\d\d-\d\d", k)} if isinstance(x, dict) else set()
@@ -129,11 +127,10 @@ def checar(html: str, suf: dict, ssin: dict, sfed: dict, motor: str, indice: dic
                 # O status sai do disco e da data do dado (29/09 e 02/10/2026; leva 4 do handover de saúde, 03/12/2026): desfecho
                 # com rota ou "coletado" declara o arquivo; "coletado" exige série em disco com dado no ciclo; série no ciclo que o
                 # catálogo não chama de coletada, ou parada antes dele e não chamada de `fonte_desatualizada`, reprova.
-                _i, _st = d.get("id"), d.get("status_coleta")
+                _i, _st, _estado = d.get("id"), d.get("status_coleta"), estado_da_serie(_sd / d.get("arquivo", "-"))
                 if ((d.get("rota") or {}).get("coletor") or _st == "coletado") and not d.get("arquivo"):
                     erros.append(f"(o) catálogo: {_i} tem rota ou diz 'coletado' e não declara o arquivo")
                 if d.get("arquivo"):
-                    _estado = estado_da_serie(_sd / d["arquivo"])
                     _certo = {"no_ciclo": "coletado", "antes_do_ciclo": "fonte_desatualizada"}.get(_estado)
                     if (_st == "coletado" and _estado in ("ausente", "lacuna")) or (_certo and _st != _certo):
                         erros.append(f"(o) catálogo: {_i} diz {_st!r} e data/saude_desfechos/{d['arquivo']} está "

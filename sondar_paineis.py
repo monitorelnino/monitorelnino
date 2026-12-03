@@ -49,7 +49,7 @@ import time
 
 from coletores_base import (RAIZ, buscar, hoje, ler, gravar, log_busca,
                             rodar_autoteste)
-from descobrir_planos import _hash_pista   # a mesma identidade de pista, uma definição só (03/12/2026)
+from descobrir_planos import registrar as _registrar   # a mesma identidade de pista e a mesma porta da fila (03/12/2026)
 
 FILA = "pistas_paineis.json"
 
@@ -119,23 +119,6 @@ def carregar_fila():
         "itens": []})
 
 
-def registrar(fila: dict, achados: list) -> list:
-    vistos = {i["hash"] for i in fila["itens"]}
-    ineditos = []
-    for a in achados:
-        a["hash"] = _hash_pista(a)
-        if a["hash"] in vistos:
-            continue
-        a["documento_oficial_confirmado"] = None
-        a["promovivel"] = False
-        a["status"] = "pendente_abertura_em_navegador"
-        a["descoberto_em"] = hoje()
-        fila["itens"].append(a)
-        vistos.add(a["hash"])
-        ineditos.append(a)
-    return ineditos
-
-
 def classificar_falha(e) -> tuple:
     """(decisao, motivo) de uma falha de busca. §181 (23/09/2026): a versão anterior chamava TODA
     falha de "acesso recusado", e isso mentia em duas direções. Dos 235 registros de falha da
@@ -173,7 +156,7 @@ def sondar(uf: str, setor: str, fila: dict) -> list:
             achados.append({"uf": uf, "setor": setor, "dominio": dominio,
                             "pagina_origem": url, **ref})
         time.sleep(2.0)                 # backoff: nunca mais de 1 req/2s por domínio
-    novos = registrar(fila, achados)
+    novos = _registrar(fila, achados, "pendente_abertura_em_navegador")
     if achados:
         log_busca("sonda de painéis", 1, [dominio], "pista",
                   resultados="; ".join(sorted({a["tipo"] for a in achados})),
@@ -245,8 +228,8 @@ def autoteste() -> int:
         item = {"uf": "XX", "setor": "defesa_civil", "dominio": "d", "pagina_origem": "p",
                 "hospedeiro": "app.powerbi.com", "tipo": "painel Power BI",
                 "url": "https://app.powerbi.com/view?r=1"}
-        a = registrar(fila, [dict(item)])
-        b = registrar(fila, [dict(item)])
+        a = _registrar(fila, [dict(item)], "pendente_abertura_em_navegador")
+        b = _registrar(fila, [dict(item)], "pendente_abertura_em_navegador")
         if not (len(a) == 1 and len(b) == 0):
             return False
         i = fila["itens"][0]
