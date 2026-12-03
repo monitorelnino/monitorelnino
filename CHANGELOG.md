@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2322 · Fila não humana: sai o prazo do estoque vencido
+
+O prazo do estoque de pistas de 09/10 venceu em 15/11/2026; o ramo "passivo declarado" de `verificar_fila_nao_humana.py` nunca mais executa. Removido, com os casos de teste que só o exerciam. Pendente há mais de 21 dias ou sem data reprova, como já reprovava. Código: −14 linhas.
+
 ## 2026-12-03 · #2320 · Fontes abertas: alvos inexistente é erro
 O buscador de fontes abertas para o run quando o arquivo de alvos não existe em `data/`, em vez de terminar verde com nenhum município lido.
 ## 2026-12-03 · #2318 · Portões de código só depois de publicação que rodou
