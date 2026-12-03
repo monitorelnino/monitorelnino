@@ -28,11 +28,7 @@ def checar(html: str, suf: dict, ssin: dict, sfed: dict, motor: str, indice: dic
     # (a) crédito por figura: cada cartão com svg/canvas precisa de chamada fonteFigura(id)
     caixas = re.findall(r'<figure class="figura[^"]*" id="([^"]+)"', html)
     for cid in caixas:
-        # 27/09/2026 (§258): `fonteFigura` é ALIAS de `MonitorMapas.credito` — em
-        # `assets/js/proveniencia.js` está literalmente `const fonteFigura = MonitorMapas.credito`.
-        # O JS que veio da página Pesquisadores arquivada usa as duas grafias, e exigir só a primeira
-        # acusava três figuras creditadas (#boxAreas, #boxCatalogo, #boxGatilhos) como sem crédito.
-        # `verificar_texto_publico.js` (componente de figura) confere o mesmo em tempo de execução, no DOM: lá as três passam.
+        # `fonteFigura` é alias de `MonitorMapas.credito` (27/09/2026, §258); vale qualquer das duas grafias.
         if not any(f"{nome}('{cid}'" in html for nome in ("fonteFigura", "MonitorMapas.credito")):
             erros.append(f"(a) figura sem crédito de fonte: #{cid}")
     # (b) peso zero
@@ -158,9 +154,11 @@ def checar(html: str, suf: dict, ssin: dict, sfed: dict, motor: str, indice: dic
                     if s2.get(k) is not None: erros.append(f"(p) srag_serie {loc}: SE incompleta {k} preenchida na série consolidada")
         # (q)–(t) saíram em 01/12/2026 com os coletores dos boletins estaduais (MS, DF, PE, PB): o dado deles
         # não aparecia em página nenhuma e a contagem por UF e município vem do SINAN nacional.
-        if (_sd / "gatilhos.json").exists():
-            for g in json.load(open(_sd / "gatilhos.json", encoding="utf-8")).get("gatilhos", []):
-                if g.get("status_monitor") not in ("computavel", "computavel_parcial", "sem_acesso_automatico", "sem_coleta", "nao_publico"): erros.append(f"(o) gatilho com status fora do vocabulário: {g.get('id')}")
+        if (_sd / "gatilhos.json").exists():   # 03/12/2026: gerado por gerar_gatilhos.py, por plano; ausência tem nome (D4)
+            for _pl in json.load(open(_sd / "gatilhos.json", encoding="utf-8")).get("planos", {}).values():
+                for _i, g in _pl.get("indicadores", {}).items():
+                    if g.get("situacao") not in ("observada", "nao_observada", "indeterminada", "nao_publicado", "sem_coleta", "recusa"): erros.append(f"(o) gatilho com situação fora do vocabulário: {_i}")
+                    if g.get("situacao") in ("indeterminada", "nao_publicado", "sem_coleta", "recusa") and not (g.get("motivo") or g.get("valor")): erros.append(f"(o) gatilho sem motivo nem valor: {_i}")
         for l in _np.get("leituras", []):
             if l.get("categoria") not in range(0, 6): erros.append(f"(n) saude_no_plano: categoria fora de 0–5 em {l.get('municipio') or l.get('uf')}")
             if not (l.get("hash") and l.get("paginas") and l.get("documento")): erros.append(f"(n) saude_no_plano: leitura sem hash/página/documento em {l.get('municipio') or l.get('uf')}")

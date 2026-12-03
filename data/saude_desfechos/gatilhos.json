@@ -1,153 +1,272 @@
 {
- "_governanca": "Gatilhos por estágio operacional do Plano de Contingência por Seca e Estiagem (Quadro 5, pp. 36–38), com o que o Monitor já consegue computar (09/09/2026). Estágio operacional NÃO é declarado pelo Monitor — só o MS/SES o declaram; aqui fica o dado que alimenta cada gatilho. Peso zero.",
- "fonte": {
-  "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigilancia-ambiental/plano-de-contingencia-seca-e-estiagem.pdf",
-  "quadro": "Quadro 5 (pp. 36–38)",
-  "lido_em": "09/09/2026"
- },
- "estagios": [
-  "Normalidade",
-  "Mobilização",
-  "Alerta",
-  "Situação de emergência",
-  "Crise"
- ],
- "gatilhos": [
-  {
-   "id": "mob_alertas",
-   "estagio": "Mobilização",
-   "texto": "Um ou mais alertas de seca/estiagem na mesma região com classificação 2/3 (Inmet, Cenad, SGB)",
-   "fonte_oficial": "INMET avisos; Cemaden",
-   "status_monitor": "computavel_parcial",
-   "nota": "avisos INMET por UF já coletados (Risco climático); classificação 2/3 sem coleta"
-  },
-  {
-   "id": "mob_prognostico",
-   "estagio": "Mobilização",
-   "texto": "Prognóstico do Inpe indicando estiagem por mais de 30 dias em estados da mesma região",
-   "fonte_oficial": "CPTEC/INPE prognóstico",
-   "status_monitor": "sem_acesso_automatico",
-   "nota": "prognóstico SON/2026 registrado (Boletim nº 3): abaixo da normal no N, NE e centro-norte"
-  },
-  {
-   "id": "mob_bacia",
-   "estagio": "Mobilização",
-   "texto": "Uma bacia com cota de estiagem abaixo da permanência anual de 90% (ANA)",
-   "fonte_oficial": "ANA",
-   "status_monitor": "sem_coleta",
-   "nota": "Monitor de Secas (ANA), leitura por bacia"
-  },
-  {
-   "id": "mob_incidencia",
-   "estagio": "Mobilização",
-   "texto": "Aumento da incidência de agravos associados à escassez de água",
-   "fonte_oficial": "Sivep-DDA / SISAB",
-   "status_monitor": "sem_coleta",
-   "nota": "depende do catálogo (dda)"
-  },
-  {
-   "id": "ale_focos",
-   "estagio": "Alerta",
-   "texto": "Concentração de focos de calor em 3+ estados da mesma região e/ou violação do padrão de qualidade do ar por 2 dias seguidos em 3+ estados",
-   "fonte_oficial": "INPE focos; VigiAR/CETESB ar",
-   "status_monitor": "computavel_parcial",
-   "nota": "focos por UF já coletados (Risco climático); qualidade do ar sem coleta"
-  },
-  {
-   "id": "ale_aps",
-   "estagio": "Alerta",
-   "texto": "Aumento de atendimentos da APS por desidratação, IRA, DTHA vs ano anterior/série histórica",
-   "fonte_oficial": "SISAB",
-   "status_monitor": "sem_coleta",
-   "nota": "e-SUS APS agregado"
-  },
-  {
-   "id": "ale_temp",
-   "estagio": "Alerta",
-   "texto": "Temperatura 5 °C acima da média do local por mais de 3 dias",
-   "fonte_oficial": "INMET estações",
-   "status_monitor": "sem_coleta",
-   "nota": "INMET, dados abertos horários"
-  },
-  {
-   "id": "ale_pedidos",
-   "estagio": "Alerta",
-   "texto": "Aumento de pedidos de apoio à saúde de municípios/estados ao nível federal",
-   "fonte_oficial": "MS (não público)",
-   "status_monitor": "nao_publico",
-   "nota": "só por LAI"
-  },
-  {
-   "id": "eme_bacias",
-   "estagio": "Situação de emergência",
-   "texto": "Ao menos 5 bacias com cota abaixo da permanência de 90%",
-   "fonte_oficial": "ANA",
-   "status_monitor": "sem_coleta",
-   "nota": ""
-  },
-  {
-   "id": "eme_surtos",
-   "estagio": "Situação de emergência",
-   "texto": "2+ surtos de doenças relacionadas ao evento em UFs/Dsei diferentes",
-   "fonte_oficial": "Cievs/Sinan",
-   "status_monitor": "sem_coleta",
-   "nota": "informes dos Cievs estaduais"
-  },
-  {
-   "id": "eme_decretos",
-   "estagio": "Situação de emergência",
-   "texto": "Decretos de emergência/calamidade por seca e estiagem em 25% das UFs e/ou 8% dos municípios",
-   "fonte_oficial": "S2iD/DOU",
-   "status_monitor": "computavel",
-   "nota": "o contador de resposta do Monitor (todas as causas); por causa 'seca/estiagem' sem coleta"
-  },
-  {
-   "id": "eme_alertas_cievs",
-   "estagio": "Situação de emergência",
-   "texto": "Emissão consecutiva de alertas de saúde pelo Cievs/Dsei",
-   "fonte_oficial": "Cievs",
-   "status_monitor": "sem_coleta",
-   "nota": ""
-  },
-  {
-   "id": "eme_isolamento",
-   "estagio": "Situação de emergência",
-   "texto": "Localidades isoladas ou com restrição importante de transporte",
-   "fonte_oficial": "Defesa civil/SES",
-   "status_monitor": "sem_acesso_automatico",
-   "nota": ""
-  },
-  {
-   "id": "cri_decretos",
-   "estagio": "Crise",
-   "texto": "50% dos estados ou 50% dos municípios de uma região com decreto reconhecido por seca/estiagem",
-   "fonte_oficial": "S2iD",
-   "status_monitor": "computavel",
-   "nota": "contador de resposta por região e causa"
-  },
-  {
-   "id": "cri_mortalidade",
-   "estagio": "Crise",
-   "texto": "Taxa de mortalidade geral ≥ 20% acima da série histórica",
-   "fonte_oficial": "SIM",
-   "status_monitor": "sem_coleta",
-   "nota": "SIM preliminar / Registro Civil"
-  },
-  {
-   "id": "cri_sistemas",
-   "estagio": "Crise",
-   "texto": "Não atualização de SISAB e Sinan por mais de 15 dias",
-   "fonte_oficial": "SISAB/Sinan",
-   "status_monitor": "sem_coleta",
-   "nota": "observável pela completude das séries (InfoDengue já expõe atraso)"
-  },
-  {
-   "id": "cri_desassistencia",
-   "estagio": "Crise",
-   "texto": "≥ 30% dos municípios com pedido formal de apoio por desassistência, ou unidades que suspenderam serviços",
-   "fonte_oficial": "MS/SES",
-   "status_monitor": "nao_publico",
-   "nota": "só por LAI"
+ "_governanca": "Indicadores dos estágios dos planos de contingência de saúde, como o plano os escreve (handover da central de 03/12/2026, robo-registro notas/HANDOVER_SAUDE_GATILHOS_ALERTAS_03-12-2026.md). `gerar_gatilhos.py` lê este arquivo e o dado que o Monitor já tem e grava data/saude_desfechos/gatilhos.json: para cada indicador, se a condição escrita aparece no dado público, desde quando, com que valor, arquivo e data. O Monitor não declara estágio (D2), não soma nem compara indicadores (D3), e nenhuma página lê o resultado (D1, portão `prioridade` em scripts/verificar_regras_de_dado.py). `regra` diz como o gerador lê o dado; `ausente` diz por que não há leitura (D4: nao_publicado, sem_coleta, recusa).",
+ "gerado_em": "2026-12-03",
+ "inicio_do_ciclo": "2026-06-29",
+ "planos": {
+  "ms_plano_seca_2026": {
+   "plano": "Ministério da Saúde, Plano de Contingência para Emergências em Saúde Pública por Seca e Estiagem, 1ª edição, 2026",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigilancia-ambiental/plano-de-contingencia-seca-e-estiagem.pdf",
+   "quadro": "Quadro 5 (pp. 36–38), conferido na imagem da página pela central em 03/12/2026",
+   "estagios": {
+    "Mobilização": {
+     "logica": "(m1 e m2 e m3 e m4) ou (m5 e m6)"
+    },
+    "Alerta": {
+     "logica": "(a1 e a2) ou (a3 e a4 e a5)",
+     "coe": "verificar a necessidade de ativação do COE por avaliação de risco"
+    },
+    "Situação de emergência": {
+     "logica": "(e1 e e2 e e3) ou (e4 e e5 e e6 e e7)",
+     "coe": "há necessidade de ativação de estrutura de resposta"
+    },
+    "Crise": {
+     "logica": "c1 e c2 e c3 e c4"
+    }
+   },
+   "indicadores": {
+    "m1": {
+     "estagio": "Mobilização",
+     "texto": "Um ou mais alertas de seca ou estiagem com classificação 2/3 na mesma região (Inmet, Cenad, SGB)",
+     "motivo": "o histórico guarda a cor do aviso do Inmet por UF, sem o tipo (seca ou estiagem) e sem Cenad e SGB; a correspondência de níveis está no Anexo A, Quadro 4",
+     "situacao": "indeterminada",
+     "desde": null,
+     "data_do_dado": "2026-12-02",
+     "valor": {
+      "dias_consultados": 75,
+      "dias_com_aviso_laranja_em_1_ou_mais_ufs": 55,
+      "primeiro_dia": "2026-09-15"
+     }
+    },
+    "m2": {
+     "estagio": "Mobilização",
+     "texto": "Prognóstico do Inpe indicando estiagem por mais de 30 dias em estados da mesma região",
+     "arquivo": "data/boletins.json",
+     "motivo": "o boletim do Painel El Niño traz o prognóstico do trimestre (abaixo da normal), não a duração da estiagem em dias que o indicador pede",
+     "situacao": "indeterminada",
+     "desde": null,
+     "valor": null
+    },
+    "m3": {
+     "estagio": "Mobilização",
+     "texto": "Uma bacia com cota de estiagem abaixo da permanência anual de 90% (ANA)",
+     "motivo": "a fonte pública da ANA para cota por bacia ainda não foi localizada pelo Monitor",
+     "situacao": "sem_coleta"
+    },
+    "m4": {
+     "estagio": "Mobilização",
+     "texto": "Um ou mais rumores verídicos de comunidades com deslocamento fluvial comprometido",
+     "motivo": "não localizamos série pública de rumores verificados até o corte",
+     "situacao": "nao_publicado"
+    },
+    "m5": {
+     "estagio": "Mobilização",
+     "texto": "População em áreas com risco de restrição no abastecimento de água",
+     "motivo": "não localizamos série pública até o corte",
+     "situacao": "nao_publicado"
+    },
+    "m6": {
+     "estagio": "Mobilização",
+     "texto": "Aumento da incidência de agravos associados à escassez de água",
+     "arquivo": "data/saude_desfechos/sisab_por_municipio.json",
+     "motivo": "atendimentos individuais na atenção primária por diarreias (SISAB: CIAP-2 D11, D70, D73 ou CID-10 A00–A09) nos municípios com seca reconhecida, meses inteiros e consolidados do ciclo contra os mesmos meses do ano anterior; a série semanal do Sivep-DDA (depósito de 18/06/2026) para antes do ciclo",
+     "situacao": "indeterminada",
+     "data_do_dado": "2026-12-03",
+     "valor": {
+      "municipios_com_seca_reconhecida": 701,
+      "com_serie_sisab": 13,
+      "no_painel_amostral_sinan_sivep": 46,
+      "atendimentos_no_ciclo_e_no_ano_anterior_por_mes": {
+       "2026-07": [
+        3997,
+        4358
+       ],
+       "2026-08": [
+        4418,
+        4377
+       ]
+      }
+     }
+    },
+    "a1": {
+     "estagio": "Alerta",
+     "texto": "Focos de calor concentrados em três ou mais estados da mesma região e/ou violação do padrão de qualidade do ar por dois dias consecutivos em três ou mais estados da mesma região",
+     "arquivo": "data/focos_referencia.json",
+     "motivo": "o plano não fixa o número de focos que conta como concentração; a parte de qualidade do ar depende dos informes do VIGIAR (leva 2)",
+     "situacao": "indeterminada",
+     "desde": null,
+     "valor": null
+    },
+    "a2": {
+     "estagio": "Alerta",
+     "texto": "Aumento de atendimentos da atenção primária por doenças relacionadas, contra o ano anterior ou a série histórica",
+     "arquivo": "data/saude_desfechos/sisab_por_municipio.json",
+     "motivo": "a mesma leitura de m6, que cobre as doenças diarreicas; desidratação e infecção respiratória não têm série municipal da atenção primária no Monitor",
+     "situacao": "indeterminada",
+     "data_do_dado": "2026-12-03",
+     "valor": {
+      "municipios_com_seca_reconhecida": 701,
+      "com_serie_sisab": 13,
+      "no_painel_amostral_sinan_sivep": 46,
+      "atendimentos_no_ciclo_e_no_ano_anterior_por_mes": {
+       "2026-07": [
+        3997,
+        4358
+       ],
+       "2026-08": [
+        4418,
+        4377
+       ]
+      }
+     }
+    },
+    "a3": {
+     "estagio": "Alerta",
+     "texto": "Mudança do nível de alerta de 2/3 para 3/3 na mesma região",
+     "motivo": "o histórico guarda a cor do aviso do Inmet por UF, sem o tipo (seca ou estiagem) e sem Cenad e SGB",
+     "situacao": "indeterminada",
+     "desde": null,
+     "data_do_dado": "2026-12-02",
+     "valor": {
+      "dias_consultados": 75,
+      "dias_com_aviso_vermelho_em_1_ou_mais_ufs": 10,
+      "primeiro_dia": "2026-09-21"
+     }
+    },
+    "a4": {
+     "estagio": "Alerta",
+     "texto": "Temperatura 5 °C acima da média do local por mais de três dias",
+     "motivo": "o Monitor guarda a previsão do dia por município e a normal mensal das capitais, não a série diária observada das estações; o painel de excesso de calor do Ministério usa outra definição",
+     "situacao": "sem_coleta"
+    },
+    "a5": {
+     "estagio": "Alerta",
+     "texto": "Aumento de pedidos de apoio à saúde de municípios e estados ao nível federal",
+     "motivo": "não localizamos série pública até o corte",
+     "situacao": "nao_publicado"
+    },
+    "e1": {
+     "estagio": "Situação de emergência",
+     "texto": "Ao menos cinco bacias com cota abaixo da permanência de 90%",
+     "motivo": "a fonte pública da ANA para cota por bacia ainda não foi localizada pelo Monitor",
+     "situacao": "sem_coleta"
+    },
+    "e2": {
+     "estagio": "Situação de emergência",
+     "texto": "Persistência de alertas 3/3 cobrindo 20% das UFs",
+     "motivo": "o histórico guarda a cor do aviso do Inmet por UF, sem o tipo (seca ou estiagem) e sem Cenad e SGB",
+     "situacao": "indeterminada",
+     "desde": null,
+     "data_do_dado": "2026-12-02",
+     "valor": {
+      "dias_consultados": 75,
+      "dias_com_aviso_vermelho_em_6_ou_mais_ufs": 2,
+      "primeiro_dia": "2026-09-26"
+     }
+    },
+    "e3": {
+     "estagio": "Situação de emergência",
+     "texto": "Dois ou mais surtos simultâneos em UFs ou Dsei diferentes",
+     "motivo": "alertas e informes de surto entram na leva 2; a rota oficial de surtos do Sinan (SDTA) está na leva 4",
+     "situacao": "sem_coleta"
+    },
+    "e4": {
+     "estagio": "Situação de emergência",
+     "texto": "Decretos de emergência ou calamidade por seca e estiagem em 25% das UFs e/ou 8% dos municípios",
+     "arquivo": "data/resposta/municipios_decretados.json",
+     "situacao": "observada",
+     "desde": "2026-09-26",
+     "valor": {
+      "municipios_com_seca_reconhecida": 701,
+      "municipios": 5571,
+      "percentual": 12.6,
+      "limiar_municipios": 446
+     },
+     "data_do_dado": "03/12/2026"
+    },
+    "e5": {
+     "estagio": "Situação de emergência",
+     "texto": "Emissão consecutiva de alertas de saúde pelo Cievs ou Dsei",
+     "motivo": "alertas do Cievs nacional e estaduais entram na leva 2",
+     "situacao": "sem_coleta"
+    },
+    "e6": {
+     "estagio": "Situação de emergência",
+     "texto": "Uma ou mais localidades isoladas ou com restrição importante de transporte",
+     "arquivo": "data/saude_sinais.json",
+     "fonte": "https://diario.imprensaoficial.am.gov.br/portal/edicoes/download/18256",
+     "situacao": "observada",
+     "desde": "2026-10-26",
+     "valor": "Decreto nº 55.965 do Amazonas, de 26/10/2026: levantamento preliminar de 562 comunidades isoladas"
+    },
+    "e7": {
+     "estagio": "Situação de emergência",
+     "texto": "Aumento da demanda de equipes de resposta emergencial deslocadas para áreas críticas",
+     "motivo": "não localizamos série pública até o corte; missão da Força Nacional do SUS divulgada em página do Ministério entra como registro",
+     "situacao": "nao_publicado"
+    },
+    "c1": {
+     "estagio": "Crise",
+     "texto": "50% dos estados ou 50% dos municípios de uma região com decreto reconhecido por seca ou estiagem",
+     "arquivo": "data/resposta/municipios_decretados.json",
+     "situacao": "nao_observada",
+     "valor": {
+      "percentual_de_municipios_por_regiao": {
+       "Centro-Oeste": 2.8,
+       "Sudeste": 8.2,
+       "Norte": 16.2,
+       "Nordeste": 26.5,
+       "Sul": 0.2
+      }
+     },
+     "data_do_dado": "03/12/2026",
+     "motivo": "conta municípios; decreto estadual por seca reconhecido não tem série no Monitor"
+    },
+    "c2": {
+     "estagio": "Crise",
+     "texto": "Mortalidade geral 20% ou mais acima da série histórica",
+     "arquivo": "data/saude_desfechos/mortalidade_comparada.json",
+     "motivo": "registro civil (Portal da Transparência do Registro Civil), sinal precoce; não é o SIM",
+     "situacao": "observada",
+     "desde": "2026-10",
+     "valor": {
+      "meses_territorio_registrados_esperado": [
+       [
+        "2026-10",
+        "RR",
+        332,
+        252.8
+       ],
+       [
+        "2026-11",
+        "AM",
+        2115,
+        1551.4
+       ]
+      ]
+     },
+     "data_do_dado": "2026-12-03"
+    },
+    "c3": {
+     "estagio": "Crise",
+     "texto": "SISAB e Sinan sem atualização por mais de 15 dias",
+     "arquivo": "data/saude_desfechos/completude.json",
+     "situacao": "nao_observada",
+     "data_do_dado": "03/12/2026",
+     "valor": {
+      "ultima_semana_sinan": "2026-47",
+      "fim_da_semana": "2026-11-28",
+      "dias_ate_a_consulta": 5,
+      "ultima_competencia_sisab": "2026-10"
+     },
+     "motivo": "os dois sistemas têm de estar parados; o Sinan basta para dizer que não estão"
+    },
+    "c4": {
+     "estagio": "Crise",
+     "texto": "30% ou mais dos municípios com pedido formal de apoio por desassistência e/ou unidades que suspenderam serviços por falta de insumos ou água",
+     "motivo": "não localizamos série pública até o corte",
+     "situacao": "nao_publicado"
+    }
+   }
   }
- ]
+ }
 }
