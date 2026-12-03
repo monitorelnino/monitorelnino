@@ -70,6 +70,7 @@ def e_rota(p) -> bool:
 
 
 RECUSAS_DA_PAGINA = ("MuroDeRobo", "HTTPError 401", "HTTPError 403", "HTTPError 429", "HTTPError 451")
+PAGINAS_AUSENTES = (404, 410)   # página que não existe mais: lacuna datada, não falha de rede (26/10 → 02/12: laço noturno)
 
 
 def classe_sem_via(falhas, lacuna="") -> str:
@@ -369,7 +370,11 @@ def seguir(fila, hoje, abrir=None, abrir_final=None, consultar_qd_=None, buscar_
                 corpo = abrir(url) if abrir else None
             except Exception as e:  # noqa: BLE001 — recusa e queda viram falha nomeada, nunca contorno
                 corpo = None
-                falhas.append(f"pagina: {type(e).__name__}" + (f" {e.code}" if getattr(e, "code", None) else ""))
+                if getattr(e, "code", None) in PAGINAS_AUSENTES:
+                    # 404/410: a página não existe mais — fato fechado com data, não queda de rede (sem laço)
+                    lacuna = b2.lacuna_datada(f"página ausente (HTTP {e.code})", hoje_iso)
+                else:
+                    falhas.append(f"pagina: {type(e).__name__}" + (f" {e.code}" if getattr(e, "code", None) else ""))
             if corpo is not None:
                 r = b2.candidatos_da_pagina(p, corpo, abrir=abrir, buscar_web=buscar_web_, hoje_iso=hoje_iso)
                 cands, via, lacuna = r["candidatos"], r["via"], r["lacuna"]
@@ -711,6 +716,29 @@ def autoteste():
                 and f["pistas"][0]["seguimento"]["falhas"] == ["pagina: HTTPError 503"]       # a falha diz o código
                 and f["pistas"][0]["seguimento"]["tentativas"] == 2)
 
+    def t_pagina_ausente_fecha_com_lacuna_sem_laco():
+        import urllib.error
+        d = datetime.date
+        def sumiu(codigo):
+            def abrir_(u): raise urllib.error.HTTPError(u, codigo, "x", None, None)
+            return abrir_
+        pista = lambda: {"id": "a", "municipio": "Taió", "uf": "SC", "ibge": "4217808", "alvo": "4217808",
+                         "registrado_em": "2026-10-01", "url": "https://taio.sc.gov.br/sumido",
+                         "status": "pista — recusada pelo juiz: citacao_incompleta"}
+        ok = True
+        for codigo in PAGINAS_AUSENTES:
+            f = {"pistas": [pista()]}
+            seguir(f, "25/11/2026", abrir=sumiu(codigo), reprocessar=True)
+            p = f["pistas"][0]
+            s = p["seguimento"]
+            ok = ok and (not s["falhas"] and s.get("lacuna", "").startswith(f"página ausente (HTTP {codigo})")
+                         and not falha_de_rede(p) and not a_retentar(p, d(2025, 11, 26))
+                         and not a_seguir(p, d(2025, 11, 26), reprocessar=True)   # vista: não volta ao reprocesso
+                         and not a_seguir(p, d(2025, 11, 27), reprocessar=True))
+        g = {"pistas": [pista()]}
+        seguir(g, "25/11/2026", abrir=sumiu(503), reprocessar=True)
+        return ok and falha_de_rede(g["pistas"][0]) and g["pistas"][0]["seguimento"]["falhas"] == ["pagina: HTTPError 503"]
+
     def t_classe_sem_via_separa_recusa_de_rede():
         return (classe_sem_via(["pagina: HTTPError 403"]) == "recusa_da_fonte"
                 and classe_sem_via(["pagina: MuroDeRobo"]) == "recusa_da_fonte"
@@ -803,6 +831,8 @@ def autoteste():
             "reprocessamento: queda de rede não conta como vista (recusa e busca que terminou contam)":
                 t_falha_de_rede_volta_ao_reprocesso_e_recusa_nao,
             "queda de rede não se repete no mesmo run (laço de 01/12)": t_rodada_nao_repete_pista_que_caiu_na_rede,
+            "página ausente (404/410) fecha com lacuna datada, não volta por queda de rede (sem laço)":
+                t_pagina_ausente_fecha_com_lacuna_sem_laco,
             "sem via, o resumo separa recusa da fonte, queda de rede e página sem candidato":
                 t_classe_sem_via_separa_recusa_de_rede,
             "arquivo: só link de agregador ainda não tentado, sem repetição": t_arquivo_so_agregador_ainda_nao_tentado,
