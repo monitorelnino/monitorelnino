@@ -152,12 +152,7 @@ BUSCA_CEGA_ATE = "2026-11-24"   # buscas no veículo gravadas até esta data usa
 
 
 def reabrir_buscas_cegas(fila: dict, hoje_iso: str, titulos_arquivados=None) -> int:
-    """Reabre a B2 fechada por uma busca no veículo que o bug de 24/11 fez vazia. Pura sobre a fila.
-
-    1.684 pistas (run 45305563320, 24/11) foram fechadas como "redirecionamento não resolvido" depois de
-    uma busca que nunca leu resultado. Voltam a pendente, com o título do arquivo, e a marca da busca sai
-    (vazia, para a fila gravar o apagamento). Idempotente: a busca nova grava outra data, que não entra.
-    `sincronizar` mescla campo a campo, por isso o apagamento é "" e não remoção."""
+    """Reabre a B2 fechada pela busca vazia do bug de 24/11 (idempotente). Pura sobre a fila."""
     n = 0
     for p in fila.get("pistas") or []:
         bv = str(p.get("busca_veiculo_em") or "")[:10]
@@ -253,12 +248,7 @@ def seguir(fila, hoje, abrir=None, abrir_final=None, consultar_qd_=None, buscar_
     ao_item = {"brutos": 0}
 
     def busca_capada(q):
-        """A busca no veículo (SearXNG) com teto por rodada: sem teto, a cota do motor zera na primeira hora.
-
-        24/11/2026 (Buscador 2, instrumentação): o metabuscador devolve o JSON inteiro do SearXNG
-        ({"results": [...]}); `busca_no_veiculo` itera uma LISTA. Iterar o dict dava chaves como
-        resultados, nenhuma URL, e nenhuma busca no veículo jamais resolvia (0 de 1.500 em 24/11). Aqui a
-        resposta vira lista; a falha do motor conta e não derruba a rodada."""
+        """Busca no veículo (SearXNG) com teto por rodada; a resposta vira lista (bug do dict, 24/11)."""
         if not buscar_web_ or buscas[0] >= TETO_BUSCAS_VEICULO:
             return []
         buscas[0] += 1
@@ -300,6 +290,7 @@ def seguir(fila, hoje, abrir=None, abrir_final=None, consultar_qd_=None, buscar_
         return 1
 
     rede = [0]
+    mudos = []   # motor sem resposta: a decisão é tomada no fim da rodada
 
     def precisa_de_rede(p, url):
         if b2.rotulo_no_lugar_do_municipio(p.get("municipio")):
@@ -338,16 +329,7 @@ def seguir(fila, hoje, abrir=None, abrir_final=None, consultar_qd_=None, buscar_
             est["buscas_veiculo"] = buscas[0]
             if not final:
                 if titulo and p.get("veiculo_dominio") and (not buscar_web_ or ao_item["brutos"] == 0):
-                    # o motor não respondeu com nada (fora do ar, vazio ou erro): a pista não se fecha
-                    # como definitiva; volta noutra noite (B10), até três tentativas, e depois fecha datada
-                    est["motor_sem_resposta"] += 1
-                    feitas = p.setdefault("tentativas_busca_veiculo", [])
-                    feitas.append(hoje_iso)
-                    prox = b2.proxima_tentativa(len(feitas), d_hoje)
-                    if prox is None:
-                        fechar(p, b2.lacuna_datada("motor de busca sem resposta em três noites (B10)", hoje_iso))
-                    else:
-                        p["retentar_busca_veiculo_em"] = prox.isoformat()
+                    est["motor_sem_resposta"] += 1; mudos.append(p)   # fim da rodada decide (B10)
                     continue
                 fechar(p, "redirecionamento não resolvido (B2)")
                 continue
@@ -390,6 +372,17 @@ def seguir(fila, hoje, abrir=None, abrir_final=None, consultar_qd_=None, buscar_
         p["seguimento"] = {"data": hoje, "via": via, "candidatos": len(cands), "pistas_novas": n_novas,
                            "falhas": falhas, **({"lacuna": lacuna} if lacuna else {}),
                            **({"tentativas": int((p.get("seguimento") or {}).get("tentativas") or 0) + 1} if falhas else {})}
+
+    # motor mudo na rodada inteira é silêncio, não "sem resultado" (03/12: 4.368 fechadas assim): não conta nem fecha
+    for p in mudos:
+        if not est["veiculo_brutos"]:
+            p["retentar_busca_veiculo_em"] = (d_hoje + datetime.timedelta(days=1)).isoformat(); continue
+        feitas = p.setdefault("tentativas_busca_veiculo", []); feitas.append(hoje_iso)
+        prox = b2.proxima_tentativa(len(feitas), d_hoje)
+        if prox is None:
+            fechar(p, b2.lacuna_datada("motor de busca sem resposta em três noites (B10)", hoje_iso))
+        else:
+            p["retentar_busca_veiculo_em"] = prox.isoformat()
 
     for p in pistas:
         if est["retentadas"] >= limite or not retentar(p, d_hoje):
@@ -750,7 +743,7 @@ def autoteste():
                                               buscar_web_=lambda c: {"results": []})
         p = f["pistas"][0]
         return (p["status"] == STATUS_PENDENTE and p["retentar_busca_veiculo_em"] == "2026-10-27"
-                and len(p["tentativas_busca_veiculo"]) == 1 and e["motor_sem_resposta"] == 1
+                and not p.get("tentativas_busca_veiculo") and e["motor_sem_resposta"] == 1
                 and e["veiculo_vazias"] == 1 and not e["fechadas_lista"])
 
     def t_motor_com_erro_nao_fecha_e_conta():
@@ -761,7 +754,9 @@ def autoteste():
 
     def t_motor_mudo_tres_noites_fecha_com_data():
         p = gn_b2(4, tentativas_busca_veiculo=["2026-10-24", "2026-10-25"], retentar_busca_veiculo_em="2026-10-26")
-        f = {"pistas": [p]}; seguir(f, "26/10/2026", abrir=abrir, reprocessar=True, buscar_web_=lambda c: {"results": []})
+        f = {"pistas": [p, gn_b2(9, titulo="Outra cidade aprova plano")]}   # o motor responde à outra: a rodada tem resposta
+        seguir(f, "26/10/2026", abrir=abrir, reprocessar=True,
+               buscar_web_=lambda c: {"results": [{"url": "https://outro.example.com/x"}]} if "Outra" in c else {"results": []})
         return (p["status"].startswith(PREFIXO_FECHADA + "motor de busca sem resposta em três noites")
                 and "2026-10-26" in p["status"] and len(p["tentativas_busca_veiculo"]) == 3)
 

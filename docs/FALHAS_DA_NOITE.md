@@ -2,7 +2,7 @@
 
 Gerado por `scripts/catalogo_de_falhas.py --gerar-doc` a partir de `config/falhas_da_noite.json`. Não editar à mão.
 
-Atualizado em 2026-12-01. 111 falhas; 103 com caso de teste que as reproduz; 8 sem, com o que falta dito.
+Atualizado em 2026-12-03. 112 falhas; 104 com caso de teste que as reproduz; 8 sem, com o que falta dito.
 
 Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 
@@ -1004,3 +1004,12 @@ Falha nova vira linha nova no JSON, com causa, prova e caso de teste.
 - **Prova:** log do job 142967385181 (run 46738054408): 1.000 linhas de resumo, 2.000 seguidas, 0 fechadas, vias {'falha_de_rede': 2} em todas; pistas_imprensa.json por agregação: 68 pistas com URLError, 288 com MuroDeRobo (recusa, não retentada), 74 HTTPError
 - **Correção:** `seguir()` recebe `ja_tentadas` e registra `tentadas_ids`; o laço de `--reprocessar` acumula as tentadas da rodada e para quando nenhuma pista é seguida (`seguidas == 0`), não quando não há rede. Teste `queda de rede não se repete no mesmo run (laço de 01/12)`.
 - **Caso de teste:** `seguir_pistas.py --autoteste: t_rodada_nao_repete_pista_que_caiu_na_rede`
+
+## F112 · Motor de busca mudo fechou 455 pistas como "sem resposta em três noites"
+
+- **Noite:** 2026-12-03 (válvula buscador2-reprocessa-fila, run 47105535049)
+- **Sintoma:** A válvula de 2.000 URLs (13:31 UTC) fechou 455 pistas com o motivo "motor de busca sem resposta em três noites (B10)" (388 delas já recusadas pelo juiz: o status mudou, e o motivo do juiz segue em status_anterior). O SearXNG devolveu 0 resultado nas buscas no veículo da rodada (log: "resultados 0"), e nenhum redirecionamento do Google News foi resolvido.
+- **Causa:** `seguir()` contava cada busca vazia como tentativa do B10: com o motor mudo, três rodadas bastavam para fechar. Não se distinguia "motor sem resposta" de "busca sem resultado".
+- **Prova:** l; o; g;  ; d; o;  ; r; u; n;  ; 4; 7; 1; 0; 5; 5; 3; 5; 0; 4; 9; :;  ; "; 3; 0; 0;  ; b; u; s; c; a; (; s; );  ; n; o;  ; v; e; í; c; u; l; o;  ; (; r; e; s; u; l; t; a; d; o; s;  ; 0;  ; .; .; .; ); ";  ; e;  ; "; 2; 0; 0;  ; f; e; c; h; a; d; a; (; s; );  ; {; '; m; o; t; o; r;  ; d; e;  ; b; u; s; c; a;  ; s; e; m;  ; r; e; s; p; o; s; t; a;  ; e; m;  ; t; r; ê; s;  ; n; o; i; t; e; s; '; :;  ; 2; 0; 0; }; "; ;;  ; a; g; r; e; g; a; ç; ã; o;  ; d; o;  ; r; a; m; o;  ; c; o; l; e; t; a; -; d; i; a; /; 2; 0; 2; 6; -; 1; 2; -; 0; 3; -; b; u; s; c; a; d; o; r; 2; -; r; e; p; r; o; c; e; s; s; a; -; f; i; l; a; :;  ; 4; 5; 5;  ; f; e; c; h; a; d; a; s; ,;  ; 4;  ; p; i; s; t; a; s;  ; n; o; v; a; s; ,;  ; 0;  ; u; r; l; _; f; i; n; a; l;  ; r; e; s; o; l; v; i; d; a; .
+- **Correção:** `seguir()` deixa a pista sem resposta do motor para o fim da rodada; só conta tentativa B10 se o motor devolveu algum resultado na rodada; motor mudo na rodada inteira volta amanhã, sem contar e sem fechar. Os dados desse run não entram na main.
+- **Caso de teste:** `seguir_pistas.py --autoteste: B2: motor mudo não fecha a pista: volta com data (B10)`
