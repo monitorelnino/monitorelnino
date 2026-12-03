@@ -33,6 +33,7 @@ from urllib.parse import urlparse
 from collections import defaultdict
 from coletores_base import ler, gravar, rodar_autoteste, hoje_editorial
 from scripts.pistas import id_da_pista
+from buscador2 import sem_acento as _sem_acento
 from classificador_natureza import classificar, citacao_completa
 from classificar_pista_civil import triagem_completa
 from monitorar_imprensa_regional import parece_fonte_oficial
@@ -83,10 +84,6 @@ ANO_MIN_AUTOMATICO = 2026   # ato anterior pode ser edição anterior (plano_ant
 ALERTAS_BLOQUEIAM = {"uf_divergente_na_url", "municipio_citado_de_passagem", "risco_errado_no_titulo", "ano_anterior_ao_ciclo"}
 
 
-def _sem_acento(t):
-    return unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
-
-
 def portao_automatico(p: dict, prep: dict, janela: str):
     """(ok, motivo). Só com ok=True a pista é entregue ao juiz, que ainda aplica com backup + portões + rollback."""
     url = p.get("url") or ""
@@ -135,7 +132,6 @@ def focar(texto: str, pista: dict, antes=150, depois=3500) -> str:
     município) — o mesmo recorte que, feito à mão no teste de 22/09, deu EX_ANTE + 21/08/2026. Sem âncora, texto todo."""
     if not texto:
         return texto
-    import re, unicodedata
     # normalização que PRESERVA o comprimento (1 char → 1 char): os índices achados em T valem em `texto`.
     # (encode("ascii","ignore") encurta — "Nº"→"N" — e a janela recortada derrapa alguns caracteres.)
     def norm(t):

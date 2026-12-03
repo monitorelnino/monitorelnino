@@ -1,6 +1,6 @@
 {
  "_governanca": "Planos municipais de contingência de arboviroses julgados pela régua da camada de saúde, aplicada ao município (julgar_saude_municipal.py). Peso zero: não entra no índice. `municipios` guarda, por código IBGE, o plano mais forte promovido; município sem linha não teve plano promovido até o corte, o que não afirma que não haja plano.",
- "atualizado_em": "2026-12-02",
+ "atualizado_em": "2026-12-03",
  "municipios": {
   "2100303": {
    "municipio": "Aldeias Altas",
@@ -697,6 +697,7 @@
   "2707107": "nao_localizado",
   "2707305": "nao_localizado",
   "2707503": "nao_localizado",
+  "2707701": "nao_localizado",
   "2708303": "nao_localizado",
   "2708907": "nao_localizado",
   "2709103": "nao_localizado",
@@ -738,6 +739,8 @@
   "3112000": "nao_localizado",
   "3114402": "nao_localizado",
   "3118601": "citado",
+  "3132404": "citado",
+  "3133808": "citado",
   "3205002": "citado",
   "3205200": "nao_localizado",
   "3300100": "citado",
@@ -828,6 +831,7 @@
   "4309209": "nao_localizado",
   "4315313": "nao_localizado",
   "5002100": "nao_localizado",
+  "5003207": "nao_localizado",
   "5003256": "nao_localizado",
   "5107602": "nao_localizado",
   "5300108": "citado"
@@ -6372,6 +6376,63 @@
    },
    "numero": "871",
    "julgado_em": "2026-11-29"
+  },
+  "https://data.queridodiario.ok.org.br/5201405/2026-11-19/06af0a56a49053e7afd1710f1251dac47bd68273.pdf": {
+   "promove": false,
+   "motivo": "autoridade_nao_confirmada",
+   "codebook": "1.8 (30/10/2026)",
+   "categoria": null,
+   "data": "18/11/2026",
+   "ibge": "5201405",
+   "municipio": "Aparecida de Goiânia",
+   "uf": "GO",
+   "url": "https://data.queridodiario.ok.org.br/5201405/2026-11-19/06af0a56a49053e7afd1710f1251dac47bd68273.pdf",
+   "criterios": {
+    "3_autoridade": {
+     "ok": false,
+     "trecho": "sem fórmula de promulgação nem texto articulado"
+    }
+   },
+   "numero": "355",
+   "julgado_em": "2026-12-03"
+  },
+  "https://data.queridodiario.ok.org.br/3551702/2026-11-27/305b42d01fff8494abff898792f1f637de171283.pdf": {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "categoria": null,
+   "data": null,
+   "ibge": "3551702",
+   "municipio": "Sertãozinho",
+   "uf": "SP",
+   "url": "https://data.queridodiario.ok.org.br/3551702/2026-11-27/305b42d01fff8494abff898792f1f637de171283.pdf",
+   "criterios": {
+    "2_citacao": {
+     "ok": false,
+     "trecho": ""
+    }
+   },
+   "numero": "14.063",
+   "julgado_em": "2026-12-03"
+  },
+  "https://data.queridodiario.ok.org.br/3551702/2026-11-26/64ce7936c329f0d1b8ac0571bec5f9fcb7c4e76e.pdf": {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "categoria": null,
+   "data": null,
+   "ibge": "3551702",
+   "municipio": "Sertãozinho",
+   "uf": "SP",
+   "url": "https://data.queridodiario.ok.org.br/3551702/2026-11-26/64ce7936c329f0d1b8ac0571bec5f9fcb7c4e76e.pdf",
+   "criterios": {
+    "2_citacao": {
+     "ok": false,
+     "trecho": ""
+    }
+   },
+   "numero": "367/2025",
+   "julgado_em": "2026-12-03"
   }
  }
 }

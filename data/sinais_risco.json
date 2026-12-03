@@ -129,7 +129,7 @@
    "papel": "Focos ativos nas últimas 24 h por UF (contagem publicada pelo INPE).",
    "status": "coletado",
    "consultado_em": "02/12/2026",
-   "documento": "Focos do dia — focos_diario_br_20261201.csv",
+   "documento": "Focos do dia — focos_diario_br_20261202.csv",
    "detalhe": "Focos ativos nas últimas 24 h por UF (contagem publicada pelo INPE)."
   },
   "cemaden_alertas": {
@@ -11670,7 +11670,7 @@
    },
    "fonte": "noaa_nino34_semanal",
    "documento": "Niño 3.4 semanal, semana de 2026-11-25",
-   "consultado_em": "02/12/2026 05:51"
+   "consultado_em": "02/12/2026 22:15"
   }
  },
  "uf": {
@@ -11715,21 +11715,17 @@
     "consultado_em": "02/12/2026"
    },
    "avisos_inmet": {
-    "total": 1,
-    "graus": {
-     "Perigo Potencial": 1
-    },
-    "exemplos": [
-     "Tempestade"
-    ],
+    "total": 0,
+    "graus": {},
+    "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 0,
+    "focos_24h": 3,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -11738,14 +11734,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Rio Branco",
     "data": "02/12/2026",
-    "tmax": 30.0,
+    "tmax": 32.0,
     "tmin": 23.0,
-    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -11762,16 +11758,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.4,
-     "tmin": 24.5,
-     "umin_pct": 87.0,
+     "tmax": 30.8,
+     "tmin": 24.1,
+     "umin_pct": 64.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -11820,12 +11816,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 85,
+    "focos_24h": 67,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -11834,14 +11830,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Maceió",
     "data": "02/12/2026",
     "tmax": 32.0,
     "tmin": 25.0,
-    "resumo": "Muitas nuvens",
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -11858,16 +11854,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.7,
+     "tmax": 32.3,
      "tmin": 25.5,
-     "umin_pct": 87.0,
+     "umin_pct": 60.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -11921,12 +11917,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 59,
+    "focos_24h": 103,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -11935,13 +11931,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Manaus",
     "data": "02/12/2026",
-    "tmax": 31.0,
-    "tmin": 24.0,
+    "tmax": 34.0,
+    "tmin": 25.0,
     "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -11959,16 +11955,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 29.3,
-     "tmin": 28.2,
-     "umin_pct": 76.0,
-     "pmax_mm": null,
+     "tmax": 34.0,
+     "tmin": 27.6,
+     "umin_pct": 50.0,
+     "pmax_mm": 1.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -12017,12 +12013,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 2093,
+    "focos_24h": 1986,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -12031,7 +12027,7 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Macapá",
@@ -12055,16 +12051,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 28.1,
-     "tmin": 26.4,
-     "umin_pct": 77.0,
-     "pmax_mm": null,
+     "tmax": 34.8,
+     "tmin": 26.2,
+     "umin_pct": 49.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -12114,12 +12110,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 933,
+    "focos_24h": 783,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -12128,7 +12124,7 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Salvador",
@@ -12152,16 +12148,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.9,
+     "tmax": 32.6,
      "tmin": 24.9,
-     "umin_pct": 80.0,
-     "pmax_mm": null,
+     "umin_pct": 52.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -12210,12 +12206,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 329,
+    "focos_24h": 481,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -12224,12 +12220,12 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Fortaleza",
     "data": "02/12/2026",
-    "tmax": 33.0,
+    "tmax": 32.0,
     "tmin": 27.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
@@ -12285,12 +12281,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
     "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -12299,13 +12295,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Brasília",
     "data": "02/12/2026",
-    "tmax": 32.0,
-    "tmin": 21.0,
+    "tmax": 31.0,
+    "tmin": 19.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -12323,16 +12319,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 21.9,
-     "tmin": 19.1,
-     "umin_pct": 87.0,
-     "pmax_mm": null,
-     "marcado_pela_fonte": true,
+     "tmax": 28.8,
+     "tmin": 19.6,
+     "umin_pct": 52.0,
+     "pmax_mm": 9.8,
+     "marcado_pela_fonte": false,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -12374,21 +12370,21 @@
     "consultado_em": "02/12/2026"
    },
    "avisos_inmet": {
-    "total": 1,
+    "total": 2,
     "graus": {
-     "Perigo Potencial": 1
+     "Perigo Potencial": 2
     },
     "exemplos": [
      "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 14,
+    "focos_24h": 10,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -12397,13 +12393,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Vitória",
     "data": "02/12/2026",
-    "tmax": 34.0,
-    "tmin": 23.0,
+    "tmax": 35.0,
+    "tmin": 25.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -12421,16 +12417,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.2,
+     "tmax": 34.9,
      "tmin": 25.4,
-     "umin_pct": 92.0,
-     "pmax_mm": null,
+     "umin_pct": 49.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -12477,40 +12473,34 @@
    "avisos_inmet": {
     "total": 2,
     "graus": {
-     "Perigo Potencial": 1,
-     "Perigo": 1
+     "Perigo Potencial": 2
     },
     "exemplos": [
      "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 64,
+    "focos_24h": 54,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
-    "total": 2,
-    "niveis": {
-     "Cessar": 2
-    },
-    "municipios": [
-     "APARECIDA DE GOIÂNIA",
-     "GOIÂNIA"
-    ],
+    "total": 0,
+    "niveis": {},
+    "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Goiânia",
     "data": "02/12/2026",
-    "tmax": 32.0,
-    "tmin": 22.0,
+    "tmax": 33.0,
+    "tmin": 21.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -12528,16 +12518,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 23.0,
+     "tmax": 30.6,
      "tmin": 21.4,
-     "umin_pct": 78.0,
-     "pmax_mm": null,
+     "umin_pct": 51.0,
+     "pmax_mm": 6.1,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -12587,12 +12577,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 4431,
+    "focos_24h": 3397,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -12601,7 +12591,7 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "São Luís",
@@ -12657,9 +12647,9 @@
     "consultado_em": "02/12/2026"
    },
    "avisos_inmet": {
-    "total": 2,
+    "total": 3,
     "graus": {
-     "Perigo Potencial": 1,
+     "Perigo Potencial": 2,
      "Perigo": 1
     },
     "exemplos": [
@@ -12667,12 +12657,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 197,
+    "focos_24h": 271,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -12692,7 +12682,7 @@
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Belo Horizonte",
@@ -12716,16 +12706,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 23.4,
-     "tmin": 20.3,
-     "umin_pct": 76.0,
+     "tmax": 33.2,
+     "tmin": 22.4,
+     "umin_pct": 42.0,
      "pmax_mm": null,
-     "marcado_pela_fonte": true,
+     "marcado_pela_fonte": false,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -12780,12 +12770,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 22,
+    "focos_24h": 17,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -12794,7 +12784,7 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Campo Grande",
@@ -12818,16 +12808,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.2,
-     "tmin": 23.4,
-     "umin_pct": 69.0,
-     "pmax_mm": null,
+     "tmax": 32.0,
+     "tmin": 23.2,
+     "umin_pct": 48.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -12880,12 +12870,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 357,
+    "focos_24h": 806,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -12894,13 +12884,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Cuiabá",
     "data": "02/12/2026",
-    "tmax": 35.0,
-    "tmin": 25.0,
+    "tmax": 36.0,
+    "tmin": 26.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -12918,16 +12908,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 29.2,
+     "tmax": 36.0,
      "tmin": 26.7,
-     "umin_pct": 60.0,
-     "pmax_mm": null,
+     "umin_pct": 39.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -12981,12 +12971,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 11805,
+    "focos_24h": 8525,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -12995,7 +12985,7 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Belém",
@@ -13019,16 +13009,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 26.3,
+     "tmax": 33.9,
      "tmin": 25.4,
-     "umin_pct": 91.0,
-     "pmax_mm": null,
+     "umin_pct": 58.0,
+     "pmax_mm": 24.8,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -13077,12 +13067,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 83,
+    "focos_24h": 89,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -13091,14 +13081,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "João Pessoa",
     "data": "02/12/2026",
-    "tmax": 32.0,
-    "tmin": 25.0,
-    "resumo": "Muitas nuvens",
+    "tmax": 33.0,
+    "tmin": 26.0,
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13115,16 +13105,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.6,
-     "tmin": 26.3,
-     "umin_pct": 76.0,
-     "pmax_mm": null,
-     "marcado_pela_fonte": true,
+     "tmax": 33.0,
+     "tmin": 22.3,
+     "umin_pct": 71.0,
+     "pmax_mm": 0.0,
+     "marcado_pela_fonte": false,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -13173,12 +13163,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 155,
+    "focos_24h": 151,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -13187,14 +13177,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Recife",
     "data": "02/12/2026",
     "tmax": 31.0,
-    "tmin": 25.0,
-    "resumo": "Muitas nuvens",
+    "tmin": 27.0,
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13211,16 +13201,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 28.0,
-     "tmin": 27.1,
-     "umin_pct": 74.0,
-     "pmax_mm": null,
+     "tmax": 32.8,
+     "tmin": 27.0,
+     "umin_pct": 53.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -13270,12 +13260,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 1106,
+    "focos_24h": 1055,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -13284,14 +13274,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Teresina",
     "data": "02/12/2026",
-    "tmax": 37.0,
-    "tmin": 26.0,
-    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
+    "tmax": 39.0,
+    "tmin": 24.0,
+    "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13308,16 +13298,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.5,
+     "tmax": 38.6,
      "tmin": 24.1,
-     "umin_pct": 81.0,
+     "umin_pct": 28.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -13371,26 +13361,30 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 8,
+    "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
-    "total": 0,
-    "niveis": {},
-    "municipios": [],
+    "total": 1,
+    "niveis": {
+     "Moderado": 1
+    },
+    "municipios": [
+     "UMUARAMA"
+    ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Curitiba",
     "data": "02/12/2026",
-    "tmax": 28.0,
+    "tmax": 25.0,
     "tmin": 18.0,
     "resumo": "Muitas nuvens com pancadas de chuva isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
@@ -13409,16 +13403,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 21.8,
-     "tmin": 19.0,
-     "umin_pct": 86.0,
-     "pmax_mm": null,
+     "tmax": 28.0,
+     "tmin": 18.2,
+     "umin_pct": 57.0,
+     "pmax_mm": 4.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -13460,21 +13454,22 @@
     "consultado_em": "02/12/2026"
    },
    "avisos_inmet": {
-    "total": 1,
+    "total": 2,
     "graus": {
-     "Perigo Potencial": 1
+     "Perigo Potencial": 1,
+     "Perigo": 1
     },
     "exemplos": [
      "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 0,
+    "focos_24h": 10,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -13490,7 +13485,7 @@
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Rio de Janeiro",
@@ -13514,16 +13509,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.5,
-     "tmin": 22.6,
-     "umin_pct": 89.0,
-     "pmax_mm": null,
+     "tmax": 37.1,
+     "tmin": 22.5,
+     "umin_pct": 44.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": {
     "id": 5110511,
@@ -13537,7 +13532,7 @@
     "natureza": "medição",
     "fonte": "openaq",
     "documento": "OpenAQ — 2 capital(is) com monitor de PM2,5",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    }
   },
   "RN": {
@@ -13585,12 +13580,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 27,
+    "focos_24h": 18,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -13599,13 +13594,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Natal",
     "data": "02/12/2026",
     "tmax": 31.0,
-    "tmin": 26.0,
+    "tmin": 27.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -13623,16 +13618,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.8,
+     "tmax": 31.9,
      "tmin": 27.4,
-     "umin_pct": 79.0,
-     "pmax_mm": null,
+     "umin_pct": 67.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -13686,12 +13681,12 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 15,
+    "focos_24h": 69,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -13700,14 +13695,14 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Porto Velho",
     "data": "02/12/2026",
     "tmax": 33.0,
     "tmin": 25.0,
-    "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
+    "resumo": "Muitas nuvens com possibilidade de chuva isolada",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
     "fonte": "inmet_previsao_capitais",
@@ -13724,16 +13719,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 25.5,
+     "tmax": 31.6,
      "tmin": 24.6,
-     "umin_pct": 97.0,
+     "umin_pct": 64.0,
      "pmax_mm": null,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -13782,12 +13777,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 135,
+    "focos_24h": 309,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -13796,13 +13791,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Boa Vista",
     "data": "02/12/2026",
     "tmax": 35.0,
-    "tmin": 27.0,
+    "tmin": 26.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -13852,23 +13847,22 @@
     "consultado_em": "02/12/2026"
    },
    "avisos_inmet": {
-    "total": 3,
+    "total": 2,
     "graus": {
-     "Perigo Potencial": 1,
-     "Perigo": 2
+     "Perigo Potencial": 2
     },
     "exemplos": [
-     "Tempestade",
-     "Ventos Costeiros"
+     "Ventos Costeiros",
+     "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 2,
+    "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -13877,13 +13871,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Porto Alegre",
     "data": "02/12/2026",
-    "tmax": 28.0,
-    "tmin": 20.0,
+    "tmax": 26.0,
+    "tmin": 17.0,
     "resumo": "Muitas nuvens com pancadas de chuva e trovoadas isoladas",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -13901,16 +13895,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 24.6,
-     "tmin": 23.3,
-     "umin_pct": 77.0,
-     "pmax_mm": null,
+     "tmax": 27.0,
+     "tmin": 22.3,
+     "umin_pct": 62.0,
+     "pmax_mm": 8.2,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -13956,21 +13950,21 @@
    "avisos_inmet": {
     "total": 3,
     "graus": {
-     "Perigo Potencial": 1,
-     "Perigo": 2
+     "Perigo Potencial": 2,
+     "Perigo": 1
     },
     "exemplos": [
-     "Tempestade",
-     "Ventos Costeiros"
+     "Ventos Costeiros",
+     "Tempestade"
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 9,
+    "focos_24h": 0,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -13983,7 +13977,7 @@
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Florianópolis",
@@ -14007,16 +14001,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 24.0,
+     "tmax": 33.9,
      "tmin": 23.4,
-     "umin_pct": 89.0,
-     "pmax_mm": null,
+     "umin_pct": 40.0,
+     "pmax_mm": 6.6,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -14065,12 +14059,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 30,
+    "focos_24h": 40,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -14079,7 +14073,7 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Aracaju",
@@ -14103,16 +14097,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 27.1,
+     "tmax": 30.9,
      "tmin": 26.7,
-     "umin_pct": 67.0,
-     "pmax_mm": null,
+     "umin_pct": 56.0,
+     "pmax_mm": 0.0,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   },
@@ -14166,27 +14160,30 @@
     ],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
-    "focos_24h": 1,
+    "focos_24h": 5,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
-    "total": 3,
+    "total": 5,
     "niveis": {
-     "Moderado": 3
+     "Moderado": 4,
+     "Cessar": 1
     },
     "municipios": [
+     "ATIBAIA",
      "CAFELÂNDIA",
      "CARAGUATATUBA",
-     "GUARULHOS"
+     "GUARULHOS",
+     "MARÍLIA"
     ],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "São Paulo",
@@ -14211,7 +14208,7 @@
     "natureza": "medição",
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": {
     "id": 5282,
@@ -14225,7 +14222,7 @@
     "natureza": "medição",
     "fonte": "openaq",
     "documento": "OpenAQ — 2 capital(is) com monitor de PM2,5",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    }
   },
   "TO": {
@@ -14274,12 +14271,12 @@
     "exemplos": [],
     "fonte": "inmet_avisos",
     "documento": "Avisos ativos no momento da consulta",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "fogo": {
     "focos_24h": 300,
     "fonte": "inpe_fogo",
-    "documento": "Focos do dia — focos_diario_br_20261201.csv",
+    "documento": "Focos do dia — focos_diario_br_20261202.csv",
     "consultado_em": "02/12/2026"
    },
    "alertas_cemaden": {
@@ -14288,13 +14285,13 @@
     "municipios": [],
     "fonte": "cemaden_alertas",
     "documento": "Alertas vigentes (camada alertas_vigentes_siaden, CEMADEN)",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "temperatura": {
     "capital": "Palmas",
     "data": "02/12/2026",
-    "tmax": 34.0,
-    "tmin": 24.0,
+    "tmax": 33.0,
+    "tmin": 23.0,
     "resumo": "Muitas nuvens",
     "criterio": "maior máxima e menor mínima entre manhã, tarde e noite",
     "natureza": "estimativa de modelo",
@@ -14312,16 +14309,16 @@
     },
     "natureza": "medição",
     "medida": {
-     "tmax": 24.3,
-     "tmin": 23.3,
-     "umin_pct": 94.0,
-     "pmax_mm": null,
+     "tmax": 35.9,
+     "tmin": 23.1,
+     "umin_pct": 44.0,
+     "pmax_mm": 4.6,
      "marcado_pela_fonte": true,
      "data": "2026-12-02"
     },
     "fonte": "inmet_estacoes",
     "documento": "INMET — 24 estação(ões) automática(s) de capital; 23 capital(is) com máxima/mínima medidas em 2026-12-02",
-    "consultado_em": "02/12/2026 05:51"
+    "consultado_em": "02/12/2026 22:15"
    },
    "ar_medido": null
   }

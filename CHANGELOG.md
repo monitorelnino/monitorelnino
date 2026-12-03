@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2316 · Buscador 2: página ausente fecha com lacuna datada
+
+Página 404 ou 410 no seguidor do Buscador 2 vira lacuna datada, e não queda de rede. Antes, a pista voltava ao reprocessamento a cada noite. Recusa da fonte e queda de rede continuam como estavam. Código: saldo de −1 linha de .py/.js, com imports duplicados e helpers copiados trocados pelo `buscador2`.
+
 ## 2026-12-02 · #2311 · Saldo de código menor ou igual a zero em todo PR
 
 Todo PR passa a terminar com saldo de linhas de código menor ou igual a zero: o que acrescenta, corta no mesmo PR. Um portão reprova o PR com saldo positivo. Este PR cumpre a regra unificando duas funções repetidas em vários scripts.
