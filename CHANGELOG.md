@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2317 · Portal da prefeitura: todas as rotas antes de desistir
+A leitura do site da prefeitura passa a exigir metabuscador e renderizador no executor (a falta deles gravava falha falsa em 193 municípios), renderiza toda home que responde sem se identificar, aceita pela busca domínio fora de `.gov.br` com o nome do município e não deixa a cópia arquivada antiga apagar a recusa nem as falhas do site vivo; o 403 diz se a ponte viu a recusa também do Brasil.
+
 ## 2026-12-03 · #2316 · Buscador 2: página ausente fecha com lacuna datada
 
 Página 404 ou 410 no seguidor do Buscador 2 vira lacuna datada, e não queda de rede. Antes, a pista voltava ao reprocessamento a cada noite. Recusa da fonte e queda de rede continuam como estavam. Código: saldo de −1 linha de .py/.js, com imports duplicados e helpers copiados trocados pelo `buscador2`.
