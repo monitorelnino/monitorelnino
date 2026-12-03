@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2343 · Log que só acrescenta passa no portão de tamanho
+
+O registro mensal de buscas que cresce por acréscimo deixa de ser reprovado como duplicação, mesmo com linhas iguais (cada uma é uma tentativa). Arquivo concatenado a si mesmo continua reprovado.
+
 ## 2026-12-03 · #2340 · Renderizador de páginas: cada falha diz a causa
 
 `_renderizar` (descobrir_planos.py) chamava de "saída não é JSON" todo erro: prazo de 180 s, node ausente, queda do Chromium. Agora a exceção traz o tipo, a falta de JSON traz o código e o fim do stderr, e o JSON é lido na última linha. Autoteste novo; saldo −1.
