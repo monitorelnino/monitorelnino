@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2323 · Prioridade: camada de dado e Censo 2022
+Novo coletor declarativo grava em `data/prioridade/` os dados municipais da pesquisa do índice de prioridade de investimento em adaptação, com consulta, data e motivo de cada nulo; o primeiro é o Censo 2022 (idade, água, esgoto, favelas). Peso zero e fora do site: um portão reprova qualquer página ou índice que leia o diretório.
+
 ## 2026-12-03 · #2322 · Fila não humana: sai o prazo do estoque vencido
 
 O prazo do estoque de pistas de 09/10 venceu em 15/11/2026; o ramo "passivo declarado" de `verificar_fila_nao_humana.py` nunca mais executa. Removido, com os casos de teste que só o exerciam. Pendente há mais de 21 dias ou sem data reprova, como já reprovava. Código: −14 linhas.
