@@ -9,6 +9,14 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+
+## 2026-12-03 · #2326 · Buscador 2: motor mudo não fecha pista
+
+O Buscador 2 não fecha mais pista porque o motor de busca ficou sem resposta. Antes, cada busca vazia contava como tentativa, e 455 pistas fecharam como "sem resposta em três noites" numa rodada em que o motor não devolveu nada. Agora a decisão vai para o fim da rodada: só conta tentativa se o motor respondeu algo nela; motor mudo na rodada inteira volta no dia seguinte. Registro F112 nas falhas da noite.
+
+## 2026-12-03 · #2332 · Portão de prioridade não lê a página de mudanças
+O portão que reprova página ou índice lendo `data/prioridade/` deixa de varrer `mudancas.html`, cópia do CHANGELOG: citar o diretório em prosa não é ler a camada. A `main` estava vermelha desde a publicação das 13:09 UTC.
+
 ## 2026-12-03 · #2324 · Prioridade: CAPAG e Atlas de Desastres
 A camada de dado do índice de prioridade passa a ler a Capacidade de Pagamento dos municípios (Tesouro, posição de 01/09/2026) e o Atlas Digital de Desastres 1991–2025 por município, ano e tipo, com o ano do primeiro registro no S2iD. A MUNIC e o ICM passam a usar o mesmo leitor de planilha.
 
