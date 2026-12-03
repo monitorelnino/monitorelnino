@@ -27,11 +27,10 @@ USO
   python3 coletar_diarios_dosp.py [--desde 2026-06-29] [--limite N]
 """
 import base64, json, re, sys, urllib.parse
-from datetime import date
 
-from coletores_base import (TERMO_EMERGENCIA, TERMO_CALAMIDADE, TERMO_PLANO, desde_de, carimbar_atos, buscar, preservar_evidencia, log_busca, registrar_lacuna,
-                            marcar_fonte_consultada, referencia_ibge, ler, gravar, rodar_autoteste,
-                            hoje_editorial, iso_para_br, RAIZ)
+from coletores_base import (TERMO_EMERGENCIA, TERMO_CALAMIDADE, TERMO_PLANO, desde_de, carimbar_atos, buscar,
+                            preservar_evidencia, log_busca, registrar_lacuna, marcar_fonte_consultada, referencia_ibge,
+                            ler, gravar, rodar_autoteste, hoje_editorial, RAIZ)
 from coletar_diarios_consorciados import nova_sessao, sessao_get, sessao_post
 from coletar_diarios_municipais import classificar_trechos
 from scripts.pistas import gravar_lote
@@ -109,77 +108,80 @@ def ler_edicao(url: str, buscar_fn=None) -> tuple:
 
 
 def coletar(desde: str = INICIO_CICLO, limite: int = None, municipios: list = None, buscar_edicoes_fn=None,
-            ler_edicao_fn=None, ler_fn=None, gravar_fn=None) -> dict:
-    ler_ = ler_fn or ler
-    gravar_ = gravar_fn or gravar
-    buscar_edicoes_fn = buscar_edicoes_fn or buscar_edicoes
-    ler_edicao_fn = ler_edicao_fn or ler_edicao
+            ler_edicao_fn=None, ler_fn=None, gravar_fn=None, fonte=FONTE, origem="coletar_diarios_dosp", termos=TERMOS,
+            config=CONFIG, raiz=lambda m: f"{BASE}/{m['slug']}", edicoes=None, rotulo="DiOE", onde="com os termos") -> dict:
+    """O laço comum dos diários municipais por provedor (DOSP, IO, DiOENET, Ágape): por município, as edições com os termos,
+    a leitura de cada uma, decreto ao ato e plano à porta. O provedor entra por `edicoes(m, ref, desde, ate)`, que devolve
+    [{url, edicao, data (dd/mm/aaaa), extra: trechos já lidos na busca}] e levanta quando a cidade não confere."""
+    ler_, gravar_ = ler_fn or ler, gravar_fn or gravar
+    buscar_edicoes_fn, ler_edicao_fn = buscar_edicoes_fn or buscar_edicoes, ler_edicao_fn or ler_edicao
+    edicoes = edicoes or (lambda m, ref, d, a: [e for t in termos for e in buscar_edicoes_fn(m["slug"], t, d, a)])
     if municipios is None:
-        municipios = json.loads(CONFIG.read_text(encoding="utf-8"))["municipios"]
+        municipios = json.loads(config.read_text(encoding="utf-8"))["municipios"]
     por_cod, _ = referencia_ibge()
     ate = hoje_editorial().isoformat()
     atos = ler_("atos_resposta.json", {"eventos": []})
     vistos = {(e.get("nome"), e.get("uf"), e.get("data"), e.get("causa")) for e in atos.get("eventos", [])}
-    pistas, balanco = [], {"cidades": 0, "edicoes": 0, "decretos": 0, "pistas": 0, "lacunas": 0}
-    lidas = set()
+    pistas, balanco, lidas = [], {"cidades": 0, "edicoes": 0, "decretos": 0, "pistas": 0, "lacunas": 0}, set()
     for m in (municipios[:limite] if limite else municipios):
-        ref = por_cod.get(str(m["ibge"]).zfill(7))
+        cod = str(m["ibge"]).zfill(7)
+        ref = por_cod.get(cod)
         if not ref:
             continue
-        cod, slug = str(m["ibge"]).zfill(7), m["slug"]
-        achadas = []
+        lacuna = lambda motivo, url: registrar_lacuna(f"{fonte}/{ref['nome']}-{ref['uf']}", motivo, canal="DOM", camada=1,  # noqa: E731
+                                                       uf=ref["uf"], municipio=ref["nome"], ibge=cod, strings=[url])
         try:
-            for termo in TERMOS:
-                achadas += buscar_edicoes_fn(slug, termo, desde, ate)
+            achadas = list({e["url"]: e for e in edicoes(m, ref, desde, ate)}.values())
         except Exception as e:  # noqa: BLE001 — cidade que não abre é lacuna dela, nunca a queda da rodada
-            registrar_lacuna(f"{FONTE}/{ref['nome']}-{ref['uf']}", f"{type(e).__name__}: {str(e)[:120]}", canal="DOM",
-                             camada=1, uf=ref["uf"], municipio=ref["nome"], ibge=cod, strings=[f"{BASE}/{slug}"])
-            balanco["lacunas"] += 1
+            lacuna(f"{type(e).__name__}: {str(e)[:120]}", raiz(m)); balanco["lacunas"] += 1
             continue
         balanco["cidades"] += 1
         decretos_c = pistas_c = 0
-        for ed in {e["url"]: e for e in achadas}.values():
+        for ed in sorted(achadas, key=lambda e: (iso_de(e["data"]), str(e.get("edicao")))):
             if ed["url"] in lidas:
                 continue
             lidas.add(ed["url"])
             try:
-                bruto, texto = ler_edicao_fn(ed["url"])
+                lido = ler_edicao_fn(ed["url"])
+                (ed["url"], bruto, texto) = lido if len(lido) == 3 else (ed["url"], *lido)   # o DiOENET devolve o PDF final
             except Exception as e:  # noqa: BLE001
-                registrar_lacuna(f"{FONTE}/{ref['nome']}-{ref['uf']}", f"edição {ed['edicao']} de {ed['data']} não lida: "
-                                 f"{type(e).__name__}", canal="DOM", camada=1, uf=ref["uf"], municipio=ref["nome"],
-                                 ibge=cod, strings=[ed["url"]])
+                lacuna(f"edição {ed.get('edicao') or ''} de {ed['data']} não lida: {type(e).__name__}", ed["url"])
                 balanco["lacunas"] += 1
                 continue
             balanco["edicoes"] += 1
-            h = preservar_evidencia(bruto, ed["url"], "pdf", "coletar_diarios_dosp")
+            h = preservar_evidencia(bruto, ed["url"], "pdf", origem)
             decretos, planos = classificar_trechos([{"data": iso_de(ed["data"]), "url": ed["url"],
-                                                     "trechos": trechos_do_texto(texto)}])
+                                                     "trechos": trechos_do_texto(texto) + ed.get("extra", [])}])
+            um = {}   # o mesmo decreto vem do PDF e da ementa: fica o que traz a data do próprio ato
             for d in decretos:
+                if d["decreto"] not in um or (d.get("data_ato") and not um[d["decreto"]].get("data_ato")):
+                    um[d["decreto"]] = d
+            for d in um.values():
                 data_ato = d.get("data_ato") or ed["data"]   # a data do próprio decreto, se a epígrafe a traz
                 chave = (ref["nome"], ref["uf"], data_ato, d["tipo"])
                 if chave in vistos:
                     continue
                 atos["eventos"].append({"nome": ref["nome"], "uf": ref["uf"], "ibge": cod, "data": data_ato,
-                                        "causa": d["tipo"], "decreto": d["decreto"], "fonte": FONTE, "url": ed["url"],
+                                        "causa": d["tipo"], "decreto": d["decreto"], "fonte": fonte, "url": ed["url"],
                                         "lat": ref["lat"], "lon": ref["lon"], "canal": "DOM", "hash_evidencia": h,
                                         "data_publicacao": ed["data"]})
                 vistos.add(chave); decretos_c += 1
-            for p in planos:
-                pistas.append({"url_final": ed["url"], "tipo": "plano", "alvo": cod, "nivel": "B",
-                               "data": iso_de(ed["data"]), "origem": "coletar_diarios_dosp",
-                               "titulo": f"Diário oficial de {ref['nome']}, edição {ed['edicao']}",
+            for p in planos[:3]:   # a mesma edição repete o plano; três trechos bastam ao juiz
+                pistas.append({"url_final": ed["url"], "tipo": "plano", "alvo": cod, "nivel": "B", "data": iso_de(ed["data"]),
+                               "origem": origem, "titulo": f"Diário oficial de {ref['nome']}, "
+                               + (f"edição {ed['edicao']}, " if ed.get("edicao") else "") + ed["data"],
                                "trecho": p["trecho"], "hash_evidencia": h})
                 pistas_c += 1
         balanco["decretos"] += decretos_c; balanco["pistas"] += pistas_c
-        resultado = f"{len(achadas)} edição(ões) com os termos; {decretos_c} decreto(s), {pistas_c} pista(s)"
-        marcar_fonte_consultada([cod], FONTE, "nao_verificado", resultado=resultado)
-        log_busca("DOM", 1, list(TERMOS), "registro" if decretos_c else ("com_excerto" if achadas else "coberto_sem_mencao"),
+        resultado = f"{len(achadas)} edição(ões) {onde}; {decretos_c} decreto(s), {pistas_c} pista(s)"
+        marcar_fonte_consultada([cod], fonte, "nao_verificado", resultado=resultado)
+        log_busca("DOM", 1, list(termos), "registro" if decretos_c else ("com_excerto" if achadas else "coberto_sem_mencao"),
                   uf=ref["uf"], municipio=ref["nome"], ibge=cod, n_resultados=len(achadas), resultados=resultado)
     gravar_("atos_resposta.json", carimbar_atos(atos))
     if pistas:
-        r = gravar_lote(pistas, origem="coletar_diarios_dosp", ler_fn=ler_, gravar_fn=gravar_)
+        r = gravar_lote(pistas, origem=origem, ler_fn=ler_, gravar_fn=gravar_)
         balanco["porta"] = {k: r.get(k) for k in ("gravadas", "recusadas", "motivos")}
-    print(f"DiOE: {balanco}")
+    print(f"{rotulo}: {balanco}")
     return balanco
 
 

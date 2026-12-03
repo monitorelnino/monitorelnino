@@ -45,21 +45,14 @@ function executavelDoChromium() {
     navegador = await chromium.launch({ executablePath: executavelDoChromium() });
     const contexto = await navegador.newContext({ userAgent: UA, locale: 'pt-BR' });
     const pagina = await contexto.newPage();
-    // §185: 'networkidle' nunca chega em sítio com conexão longa aberta (analytics, chat, polling) —
-    // defesacivil.sp.gov.br estourou 60 s assim. Cai para condições mais fracas em vez de desistir:
-    // o que interessa é o DOM montado, não a rede ficar silenciosa.
-    let resposta = null;
+    // Uma navegação só, com prazo total abaixo do teto de quem chama (180 s em descobrir_planos.py): o DOM primeiro
+    // e, depois dele, até 20 s de rede quieta. As três navegações em série de antes ('networkidle', 'load',
+    // 'domcontentloaded') somavam 115 s, mais 90 s de recarga, e o processo era morto sem imprimir nada.
+    // §185: 'networkidle' nunca chega em sítio com conexão longa aberta (analytics, chat, polling); não é erro.
     const erros = [];
-    for (const condicao of ['networkidle', 'load', 'domcontentloaded']) {
-      try {
-        resposta = await pagina.goto(url, { waitUntil: condicao, timeout: condicao === 'networkidle' ? 25000 : 45000 });
-        saida.espera_usada = condicao;
-        break;
-      } catch (e) {
-        erros.push(`${condicao}: ${e.name}`);
-      }
-    }
-    if (!resposta && !erros.every((x) => x.includes('Timeout'))) throw new Error(erros.join(' | '));
+    const resposta = await pagina.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await pagina.waitForLoadState('networkidle', { timeout: 20000 }).catch((e) => erros.push(`networkidle: ${e.name}`));
+    saida.espera_usada = erros.length ? 'domcontentloaded' : 'networkidle';
     saida.http = resposta ? resposta.status() : null;
     saida.tentativas_de_espera = erros;
     await pagina.waitForTimeout(espera);
@@ -78,7 +71,7 @@ function executavelDoChromium() {
         break;
       } catch (e) {
         if (tentativa === 3 || !/context was destroyed|navigation/i.test(String(e.message))) throw e;
-        await pagina.waitForLoadState('load', { timeout: 45000 }).catch(() => {});
+        await pagina.waitForLoadState('load', { timeout: 20000 }).catch(() => {});
       }
     }
     saida.url_final = pagina.url();
