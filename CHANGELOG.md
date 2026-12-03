@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2319 · Fontes abertas: rotas que não passam pelo site que recusa
+O arquivo da web (S16) e o Common Crawl (S25) passam a usar o endereço já confirmado pelo portal da prefeitura, sem pedir nada ao site que recusa o robô; os diários por associação (S19) incluem o DOM/SC e o da AMUNES; nova fonte S28 lê documentos publicados nas plataformas dos fornecedores de transparência.
+
 ## 2026-12-03 · #2317 · Portal da prefeitura: todas as rotas antes de desistir
 A leitura do site da prefeitura passa a exigir metabuscador e renderizador no executor (a falta deles gravava falha falsa em 193 municípios), renderiza toda home que responde sem se identificar, aceita pela busca domínio fora de `.gov.br` com o nome do município e não deixa a cópia arquivada antiga apagar a recusa nem as falhas do site vivo; o 403 diz se a ponte viu a recusa também do Brasil.
 
