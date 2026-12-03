@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>03/12/2026 · Buscador 2: página ausente fecha com lacuna datada</dt>
+      <dd>Página 404 ou 410 no seguidor do Buscador 2 vira lacuna datada, e não queda de rede. Antes, a pista voltava ao reprocessamento a cada noite. Recusa da fonte e queda de rede continuam como estavam. Código: saldo de −1 linha de .py/.js, com imports duplicados e helpers copiados trocados pelo `buscador2`.</dd>
       <dt>02/12/2026 · Saldo de código menor ou igual a zero em todo PR</dt>
       <dd>Todo PR passa a terminar com saldo de linhas de código menor ou igual a zero: o que acrescenta, corta no mesmo PR. Um portão reprova o PR com saldo positivo. Este PR cumpre a regra unificando duas funções repetidas em vários scripts.</dd>
       <dt>02/12/2026 · Redução: história do validar_workflows.py ao HISTORICO (−130)</dt>
@@ -162,8 +164,6 @@
       <dd>439 reconhecimentos federais sem tipo de declaração recebem &quot;situação de emergência&quot;, lido no texto preservado da portaria SEDEC/MIDR (106) ou da notícia do MIDR (333, sem estado de calamidade fora da frase padrão). Municípios com nível: 1.020 (II 1.013, III 7); 300 seguem sem nível, 173 deles sem evidência preservada.</dd>
       <dt>27/11/2026 · Portal recusado com 403 de fora se relê pela cópia da ponte</dt>
       <dd>O leitor do portal da prefeitura guardava como recusa o 403 visto de fora do país e não o refazia no mesmo dia, mesmo depois de a ponte trazer a página do Brasil. Agora a recusa com 403 cujo domínio tem cópia da ponte se refaz uma vez, pela cópia; recusa confirmada do Brasil e muro de robô continuam recusa.</dd>
-      <dt>27/11/2026 · Buscador 2 reabre as pistas que a busca de 24/11 fechou sem resultado</dt>
-      <dd>Um bug de 24/11 fez a busca no veículo do Buscador 2 devolver zero resultado, e 1.684 links do Google News foram fechados como &quot;redirecionamento não resolvido&quot; sem terem sido lidos. Agora essas pistas voltam à fila uma vez, com o título do arquivo. A busca tentada passa a ficar marcada, para não ser reaberta a cada rodada. Nada é apagado; o dado publicado não muda.</dd>
     </dl>
   </section>
 </main>
