@@ -12,6 +12,9 @@ não pontuados permanecem na versão corrente.
 ## 2026-12-03 · #2347 · Saúde: catálogo de desfechos pelo disco
 
 O status de cada desfecho de saúde passa a sair do arquivo em disco e da data do dado. Entram conjuntivite e infecções de pele (atenção primária), abandono do tratamento da tuberculose e surtos de doenças de transmissão hídrica e alimentar, e cada desfecho diz o plano e a página que o nomeiam.
+## 2026-12-03 · #2341 · Renderizador com prazo único
+
+A leitura de página pelo navegador passa a fazer uma navegação só, com prazo abaixo do teto de quem a chama. Em quarenta e três sites de prefeitura, o processo era interrompido antes de responder.
 ## 2026-12-03 · #2348 · Portão de tamanho aceita o log unido
 
 O registro de buscas unido pela base comum, com as linhas dos dois lados intercaladas, deixa de ser tomado por duplicação: vale que todo o registro antigo siga no novo.
