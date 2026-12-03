@@ -85,6 +85,19 @@ def municipios_acompanhados(pop: dict) -> dict:
             if not str(c).startswith("_") and isinstance(p, (int, float)) and p >= POPULACAO_MINIMA}
 
 
+def municipios_coletados(ler_fn) -> dict:
+    """Os acompanhados e os municípios com seca reconhecida no ciclo, que os indicadores dos planos de saúde contam
+    (handover de 03/12/2026). O coletor guarda os dois; a página segue só nos acompanhados."""
+    return {**{c[:6]: c for c in municipios_com_seca(ler_fn("resposta/municipios_decretados.json") or {})},
+            **municipios_acompanhados(ler_fn("populacao_censo2022.json") or {})}
+
+
+def municipios_com_seca(decretados: dict) -> dict:
+    """{ibge: data ISO do primeiro reconhecimento} dos municípios com evento declarado "seca" no ciclo. Pura."""
+    return {c: data_iso(m["primeiro_reconhecimento"]) for c, m in (decretados.get("municipios") or {}).items()
+            if "seca" in (m.get("evento_declarado") or []) and m.get("primeiro_reconhecimento")}
+
+
 def serie_municipal_mensal(arquivos: dict, acompanhados: dict, uf_do_codigo: dict, grupos, n_parciais: int = 1,
                            ano: int = 2026) -> dict:
     """{grupo: {cod7: {"meses_2026": {"AAAA-MM": {"casos": n|None}}, "canal": {"MM": {...}}}}} a partir dos
@@ -315,6 +328,13 @@ def data_iso(br) -> str:
     """'16/10/2026' → '2026-10-16'; o que não for data volta como veio. Função pura."""
     m = re.fullmatch(r"(\d{2})/(\d{2})/(\d{4})", str(br or ""))
     return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else str(br or "")
+
+
+def banco_de_teste(gravados: dict, ufs) -> tuple:
+    """(ler, gravar) falsos dos autotestes do SIH e do SIM: um município de 100 mil por UF; o resto, o que o teste gravou."""
+    fixo = {"municipios_ibge_referencia.json": [{"codigo_ibge": f"{i + 11}00000", "uf": u} for i, u in enumerate(ufs)],
+            "populacao_censo2022.json": {f"{i + 11}00000": 100000 for i in range(27)}}
+    return (lambda c: fixo[c] if c in fixo else gravados.get(c)), (lambda c, obj, **_kw: gravados.__setitem__(c, obj))
 
 
 # ------------------------------------------------------------------ autoteste
