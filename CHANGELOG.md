@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2320 · Fontes abertas: alvos inexistente é erro
+O buscador de fontes abertas para o run quando o arquivo de alvos não existe em `data/`, em vez de terminar verde com nenhum município lido.
+
 ## 2026-12-03 · #2319 · Fontes abertas: rotas que não passam pelo site que recusa
 O arquivo da web (S16) e o Common Crawl (S25) passam a usar o endereço já confirmado pelo portal da prefeitura, sem pedir nada ao site que recusa o robô; os diários por associação (S19) incluem o DOM/SC e o da AMUNES; nova fonte S28 lê documentos publicados nas plataformas dos fornecedores de transparência.
 
