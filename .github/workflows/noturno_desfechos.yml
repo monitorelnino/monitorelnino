@@ -45,6 +45,8 @@ jobs:
         # 26/11/2026: o juiz municipal de saúde rodava só à mão (16/11); pista nova do coletor ficava sem veredito.
         julgar_saude_municipal.py
         reconferir_instrumentos_federais.py --aplicar
+        # 03/12/2026: indicadores dos estágios do plano de seca, lidos no dado do Monitor.
+        gerar_gatilhos.py
     secrets:
       ROBO_DEPLOY_KEY: ${{ secrets.ROBO_DEPLOY_KEY }}
       ROBO_TOKEN: ${{ secrets.ROBO_TOKEN }}

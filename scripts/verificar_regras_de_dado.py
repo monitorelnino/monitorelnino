@@ -32,7 +32,7 @@ AS REGRAS
   ancoras     âncora interna citada por página ou script existe no destino (01/10 e 16/10/2026).
   paridade_qd `cobertura_qd.json` e `verificacao_resumo.json` contam o mesmo acervo; indefinido nunca
               é `false`; partição de três parcelas (§256, §280).
-  prioridade  `data/prioridade/` (índice de prioridade, 03/12/2026) só é lido pelo coletor: nenhuma página nem índice.
+  prioridade  camadas de pesquisa (`data/prioridade/`, `saude_desfechos/gatilhos.json`, 03/12/2026): só o escritor as lê.
   log         o log de buscas só cresce (marca d'água total e por mês), sem linha inválida, com
               data ISO e decisão do vocabulário (item 4, 28/09/2026; `--marcar-log` atualiza a marca).
 
@@ -137,7 +137,7 @@ CASOS_AUSENCIA = [
 DESCOBERTA = {"imprensa": "descoberta"}
 # Onde o rótulo é montado. Arquivo que deixar de existir reprova: o portão não pode virar verde
 # por olhar para o vazio.
-ARQUIVOS_DE_ROTULO = ["assets/js/index.js", "assets/js/proveniencia.js"]
+ARQUIVOS_DE_ROTULO = ["assets/js/index.js"]
 
 
 def problemas_rotulo(nome: str, texto: str) -> list:
@@ -1344,20 +1344,25 @@ CASOS_JSON = [
 ]
 
 
-LEITORES_DA_PRIORIDADE = ("coletar_prioridade.py", "scripts/verificar_regras_de_dado.py", "mudancas.html")  # mudancas.html: cópia do CHANGELOG
+# Camadas de pesquisa (handovers de 03/12/2026, D1 e D2): só o escritor e o portão as leem; página, feed e motor de índice
+# não. mudancas.html é cópia do CHANGELOG.
+CAMADAS_DE_PESQUISA = {"data/prioridade/": (r"\bprioridade/", ("coletar_prioridade.py",)),
+                       "data/saude_desfechos/gatilhos.json": (r"\bgatilhos\.json", ("gerar_gatilhos.py", "verificar_saude.py")),
+                       "data/saude_desfechos/alertas_saude.json": (r"\balertas_saude\.json", ("coletar_alertas_saude.py",))}
 
 
 def problemas_prioridade(textos: dict) -> list:
-    """D1 e D2 (03/12/2026): só o coletor lê `data/prioridade/`; página, gerador, feed e motor de índice não. Pura."""
-    return [f"{c} lê data/prioridade/ — a camada de prioridade não aparece no site nem pesa em índice"
-            for c, t in sorted(textos.items()) if c not in LEITORES_DA_PRIORIDADE and re.search(r"\bprioridade/", t)]
+    """Pura: quem lê uma camada de pesquisa sem ser o escritor dela nem um portão."""
+    return [f"{c} lê {nome} — camada de pesquisa, não aparece no site nem pesa em índice"
+            for nome, (padrao, leitores) in CAMADAS_DE_PESQUISA.items() for c, t in sorted(textos.items())
+            if c not in leitores + ("scripts/verificar_regras_de_dado.py", "mudancas.html") and re.search(padrao, t)]
 
 
 def real_prioridade():
     import subprocess
     textos = {n: (RAIZ / n).read_text(encoding="utf-8", errors="replace") for n in subprocess.run(["git", "ls-files", "*.py", "*.js", "*.html", "*.yml", "*.xml"],
               cwd=RAIZ, capture_output=True, text=True).stdout.split() if (RAIZ / n).exists() and not n.startswith("evidencias/")}
-    return problemas_prioridade(textos), f"{len(textos)} arquivo(s): nenhum lê data/prioridade/ além do coletor"
+    return problemas_prioridade(textos), f"{len(textos)} arquivo(s): nenhum lê as camadas de pesquisa além do escritor"
 
 
 CASOS_PRIORIDADE = [
@@ -1365,6 +1370,7 @@ CASOS_PRIORIDADE = [
     ("página ou motor de índice que lê o diretório reprova",
      len(problemas_prioridade({"assets/js/x.js": "fetch('data/prioridade/censo2022.json')", "recalcular_mare.py": "ler('prioridade/a.json')"})) == 2),
     ("palavra solta sem barra não é leitura", problemas_prioridade({"x.py": "índice de prioridade de investimento"}) == []),
+    ("página que lê os gatilhos de saúde reprova", len(problemas_prioridade({"assets/js/x.js": "fetch('data/saude_desfechos/gatilhos.json')"})) == 1),
 ]
 
 

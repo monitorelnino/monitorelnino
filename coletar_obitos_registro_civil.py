@@ -181,7 +181,6 @@ def main() -> int:
         print("óbitos: respostas sem UF utilizável — lacuna declarada")
         return 0
 
-    (DATA / "saude_desfechos").mkdir(parents=True, exist_ok=True)
     gravar_em(DATA / SAIDA, {
         "_governanca": ("Óbitos registrados em cartório — nacional e por UF (§36, catálogo). Peso "
                         "zero, sem nota, sem faixa. " + RESSALVA + " O mês corrente aparece e está "

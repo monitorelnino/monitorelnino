@@ -306,6 +306,14 @@
   "data/ponte_pedidos.json": {
    "escritor": "qualquer_elo",
    "por_que": "Fila de pedidos à ponte no Brasil, que só cresce: todo elo que pede rede pode acrescentar. União pela base comum, classe LOGS_QUE_SO_CRESCEM."
+  },
+  "data/saude_desfechos/gatilhos.json": {
+   "escritor": "noturno_desfechos.yml",
+   "por_que": "Indicadores dos estágios dos planos de saúde (handover da central de 03/12/2026): escrito só por `gerar_gatilhos.py`, no fim do elo dos desfechos, depois do dado que ele lê; definições em `config/gatilhos_planos.json`. Nenhuma página o lê (portão `prioridade`)."
+  },
+  "data/saude_desfechos/alertas_saude.json": {
+   "escritor": "noturno_saude.yml",
+   "por_que": "Alertas, informes e COEs do Ministério da Saúde pela listagem pública (leva 2 do handover de saúde, 03/12/2026): escrito só por `coletar_alertas_saude.py`; eventos só crescem, consulta do dia por fonte. Nenhuma página o lê (portão `prioridade`)."
   }
  },
  "_regra_do_portao": "Arquivo declarado com `escritor` igual a um workflow só pode aparecer no `git add` DAQUELE workflow. Arquivo com `escritor: ninguem` não aparece em nenhum. Arquivo com `escritor: qualquer_elo` exige que o resolvedor saiba resolvê-lo ou o recuse por escrito — e o portão confere que ele está numa das classes de `scripts/unir_conflito_de_rodada.py`, ou que o `pendente` explica por quê não."
