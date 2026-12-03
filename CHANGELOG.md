@@ -9,6 +9,8 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2320 · Fontes abertas: alvos inexistente é erro
+O buscador de fontes abertas para o run quando o arquivo de alvos não existe em `data/`, em vez de terminar verde com nenhum município lido.
 ## 2026-12-03 · #2318 · Portões de código só depois de publicação que rodou
 
 O job `portoes_de_codigo` do `Publicar dados` rodava também com `publicar` pulado, sobre a `main` ainda aguardando selo, e reprovava `mudancas.html` e derivados que só o publicador sela: 49 avisos abre-e-fecha no repositório privado. Agora roda só depois de publicação concluída.
