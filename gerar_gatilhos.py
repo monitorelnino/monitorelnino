@@ -54,12 +54,24 @@ def ler_decretos_seca_regiao(ind, d):
 
 
 def ler_cobertura_municipal(ind, d):
-    seca = {c[:6] for c in municipios_com_seca(d["decretados"])}
-    sisab = {c[:6] for a in d["sisab"]["arquivos"].values() for m in a["contagens"].values() for c in m}
-    painel = {c[:6] for c in d["completude"]["municipios"]}
-    return {"situacao": "indeterminada", "data_do_dado": d["sisab"].get("gerado_em"),
-            "valor": {"municipios_com_seca_reconhecida": len(seca), "com_serie_sisab": len(seca & sisab),
-                      "no_painel_amostral_sinan_sivep": len(seca & painel)}}
+    """Atendimentos por diarreias no SISAB, somados nos municípios com seca reconhecida: meses consolidados do ciclo
+    contra os mesmos meses do ano anterior, só nos pares em que os dois meses têm dado (lacuna não é zero)."""
+    seca, serie = {c[:6] for c in municipios_com_seca(d["decretados"])}, {}
+    for a in d["sisab"]["arquivos"].values():
+        for c, meses in (a["contagens"].get("diarreias") or {}).items():
+            serie.setdefault(c, {}).update(meses) if c in seca else None
+    parciais = set(d["diarreias"].get("parcial") or [])
+    pares = {m: [(s[m], s.get(f"{int(m[:4]) - 1}{m[4:]}")) for s in serie.values() if s.get(m) is not None]
+             for m in sorted({m for s in serie.values() for m in s}) if m > d["inicio"][:7] and m not in parciais}   # mês inteiro no ciclo
+    mes = {m: [sum(a for a, b in p if b is not None), sum(b for a, b in p if b is not None)] for m, p in pares.items()}
+    agora, antes = sum(v[0] for v in mes.values()), sum(v[1] for v in mes.values())
+    valor = {"municipios_com_seca_reconhecida": len(seca), "com_serie_sisab": len(serie),
+             "no_painel_amostral_sinan_sivep": len(seca & {c[:6] for c in d["completude"]["municipios"]}),
+             "atendimentos_no_ciclo_e_no_ano_anterior_por_mes": mes}
+    if len(serie) < len(seca) or not mes:
+        return {"situacao": "indeterminada", "data_do_dado": d["sisab"].get("gerado_em"), "valor": valor}
+    return {"situacao": "observada" if agora > antes else "nao_observada", "data_do_dado": d["sisab"].get("gerado_em"),
+            "desde": next((m for m, v in mes.items() if v[0] > v[1]), None) if agora > antes else None, "valor": valor}
 
 
 def ler_avisos(ind, d):
