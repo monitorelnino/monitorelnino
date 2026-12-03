@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2343 · Log que só acrescenta passa no portão de tamanho
+
+O registro mensal de buscas que cresce por acréscimo deixa de ser reprovado como duplicação, mesmo com linhas iguais (cada uma é uma tentativa). Arquivo concatenado a si mesmo continua reprovado.
+
 ## 2026-12-03 · #2338 · Prioridade: SICONFI por município
 
 A camada de dado do índice de prioridade ganha, por município e para 2025, a receita corrente líquida, a receita tributária própria e a despesa liquidada em defesa civil, saneamento e gestão ambiental, como o Tesouro as publica. Ausência tem nome: não entregou, ou entregou sem lançar.
