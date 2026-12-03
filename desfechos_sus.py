@@ -85,6 +85,12 @@ def municipios_acompanhados(pop: dict) -> dict:
             if not str(c).startswith("_") and isinstance(p, (int, float)) and p >= POPULACAO_MINIMA}
 
 
+def municipios_com_seca(decretados: dict) -> dict:
+    """{ibge: data ISO do primeiro reconhecimento} dos municípios com evento declarado "seca" no ciclo. Pura."""
+    return {c: data_iso(m["primeiro_reconhecimento"]) for c, m in (decretados.get("municipios") or {}).items()
+            if "seca" in (m.get("evento_declarado") or []) and m.get("primeiro_reconhecimento")}
+
+
 def serie_municipal_mensal(arquivos: dict, acompanhados: dict, uf_do_codigo: dict, grupos, n_parciais: int = 1,
                            ano: int = 2026) -> dict:
     """{grupo: {cod7: {"meses_2026": {"AAAA-MM": {"casos": n|None}}, "canal": {"MM": {...}}}}} a partir dos

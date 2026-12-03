@@ -12,24 +12,15 @@ import json
 import math
 import subprocess
 import sys
-from datetime import date, datetime, timedelta
+from datetime import date, timedelta
 from pathlib import Path
 
 from coletores_base import ler, gravar, hoje, rodar_autoteste
+from desfechos_sus import municipios_com_seca
 
 RAIZ = Path(__file__).resolve().parent
 SAIDA = "saude_desfechos/gatilhos.json"
 REGIAO = {"1": "Norte", "2": "Nordeste", "3": "Sudeste", "4": "Sul", "5": "Centro-Oeste"}
-
-
-def _iso(br: str) -> str:
-    return datetime.strptime(br, "%d/%m/%Y").date().isoformat()
-
-
-def municipios_com_seca(decretados: dict) -> dict:
-    """{ibge: data ISO do primeiro reconhecimento} dos municípios com evento declarado "seca"."""
-    return {c: _iso(m["primeiro_reconhecimento"]) for c, m in (decretados.get("municipios") or {}).items()
-            if "seca" in (m.get("evento_declarado") or []) and m.get("primeiro_reconhecimento")}
 
 
 def fim_da_semana(se: str) -> date:
