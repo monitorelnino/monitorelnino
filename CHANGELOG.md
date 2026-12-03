@@ -9,6 +9,22 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2324 · Prioridade: CAPAG e Atlas de Desastres
+A camada de dado do índice de prioridade passa a ler a Capacidade de Pagamento dos municípios (Tesouro, posição de 01/09/2026) e o Atlas Digital de Desastres 1991–2025 por município, ano e tipo, com o ano do primeiro registro no S2iD. A MUNIC e o ICM passam a usar o mesmo leitor de planilha.
+
+## 2026-12-03 · #2323 · Prioridade: camada de dado e Censo 2022
+Novo coletor declarativo grava em `data/prioridade/` os dados municipais da pesquisa do índice de prioridade de investimento em adaptação, com consulta, data e motivo de cada nulo; o primeiro é o Censo 2022 (idade, água, esgoto, favelas). Peso zero e fora do site: um portão reprova qualquer página ou índice que leia o diretório.
+
+## 2026-12-03 · #2322 · Fila não humana: sai o prazo do estoque vencido
+
+O prazo do estoque de pistas de 09/10 venceu em 15/11/2026; o ramo "passivo declarado" de `verificar_fila_nao_humana.py` nunca mais executa. Removido, com os casos de teste que só o exerciam. Pendente há mais de 21 dias ou sem data reprova, como já reprovava. Código: −14 linhas.
+
+## 2026-12-03 · #2320 · Fontes abertas: alvos inexistente é erro
+O buscador de fontes abertas para o run quando o arquivo de alvos não existe em `data/`, em vez de terminar verde com nenhum município lido.
+## 2026-12-03 · #2318 · Portões de código só depois de publicação que rodou
+
+O job `portoes_de_codigo` do `Publicar dados` rodava também com `publicar` pulado, sobre a `main` ainda aguardando selo, e reprovava `mudancas.html` e derivados que só o publicador sela: 49 avisos abre-e-fecha no repositório privado. Agora roda só depois de publicação concluída.
+
 ## 2026-12-03 · #2319 · Fontes abertas: rotas que não passam pelo site que recusa
 O arquivo da web (S16) e o Common Crawl (S25) passam a usar o endereço já confirmado pelo portal da prefeitura, sem pedir nada ao site que recusa o robô; os diários por associação (S19) incluem o DOM/SC e o da AMUNES; nova fonte S28 lê documentos publicados nas plataformas dos fornecedores de transparência.
 

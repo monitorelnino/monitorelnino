@@ -519,13 +519,13 @@ def selecionar_fila(doc: dict, por_cod: dict, uf, feitos: dict, fontes: list, ho
 
 
 def rodar(caminho: str, fontes: list, limite: int = None, uf: str = None) -> int:
-    doc = ler(caminho.removeprefix("data/"), {}) or {}
+    doc = ler(caminho.removeprefix("data/"), None)
+    if doc is None:   # 03/12/2026: alvos fora de `data/` virava fila vazia e "0 município(s)" verde, sem leitura nenhuma
+        raise SystemExit(f"✗ alvos não encontrado: data/{caminho.removeprefix('data/')} (o caminho é relativo à raiz e mora em data/)")
     por_cod, _ = referencia_ibge()
     hoje = hoje_editorial().isoformat()
     ufs = [uf] if uf else sorted({r["uf"] for r in por_cod.values()})
-    feitos = {"municipios": {}}
-    for u in ufs:
-        feitos["municipios"].update(ler(f"{PASTA}/{u}.json", {}).get("municipios", {}))
+    feitos = {"municipios": {c: m for u in ufs for c, m in ler(f"{PASTA}/{u}.json", {}).get("municipios", {}).items()}}
     fila = selecionar_fila(doc, por_cod, uf, feitos, fontes, hoje)
     pistas, lidos, tocadas, seguidos = [], 0, set(), {}
     try:

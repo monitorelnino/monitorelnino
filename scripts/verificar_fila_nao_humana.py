@@ -6,10 +6,8 @@ Decisão de 08/10/2026: não há humano tomando decisões. O código julga sozin
 reprova três coisas:
 
   1. status (ou `status_triagem`) que menciona humano/humana, em qualquer fila — BLOQUEIA sempre;
-  2. pista em `pendente_confirmacao…` há mais de 21 dias (o `dias_de_vida` do esquema). O estoque
-     de 09/10 (3.415 do Google News sem data de registro, drenado pelo lote 2.6 à razão de ~200
-     por noite) tem prazo declarado: até PRAZO_DO_ESTOQUE o portão nomeia o passivo e passa;
-     depois, reprova. Pista sem data legível conta no passivo, nunca como nova;
+  2. pista em `pendente_confirmacao…` há mais de 21 dias (o `dias_de_vida` do esquema); pista sem
+     data legível conta como velha. (O prazo do estoque de 09/10 venceu em 15/11/2026 e saiu.);
   3. (10/10/2026, meta "zero humano") a palavra humano/humana em CÓDIGO ATIVO de *.py, *.js e
      *.yml versionados fora de `arquivo/` — rota, status, fila, modo, mensagem ou texto gerado.
      Comentário e docstring não contam (o histórico datado pode ficar). Python é lido por
@@ -43,7 +41,6 @@ FILAS = (("data/pistas_imprensa.json", "pistas"),
          ("data/pistas_querido_diario.json", "pistas"),
          ("data/saude_no_plano_revisar.json", "fila"),
          ("data/decretos_conteudo_revisar.json", "fila"))
-PRAZO_DO_ESTOQUE = "2026-11-15"
 RE_HUMANO = re.compile(r"(?<![a-z])human[oa]s?(?![a-z])", re.I)
 
 # Arquivos de código em que a palavra é legítima, com o motivo. Lista curta e explícita.
@@ -143,9 +140,8 @@ def codigo_ativo_humano(arquivos=None) -> list:
 
 
 def avaliar(filas: dict, hoje: dt.date) -> tuple:
-    """(falhas, passivo). `filas` = {nome: [itens]}. Função pura."""
-    falhas, passivo = [], 0
-    vence = hoje.isoformat() > PRAZO_DO_ESTOQUE
+    """Falhas das filas. `filas` = {nome: [itens]}. Função pura."""
+    falhas = []
     for nome, itens in filas.items():
         for p in itens or []:
             if not isinstance(p, dict):
@@ -158,37 +154,28 @@ def avaliar(filas: dict, hoje: dt.date) -> tuple:
                 d = data_da_pista(p)
                 velha = d is None or (hoje - d).days > DIAS_DE_VIDA  # a triagem conta pela noite (F90)
                 if velha:
-                    if vence:
-                        falhas.append(f"{nome}: pendente há mais de {DIAS_DE_VIDA} dias "
-                                      f"({d or 'sem data'}) — {str(p.get('titulo') or p.get('url'))[:70]!r}")
-                    else:
-                        passivo += 1
-    return falhas, passivo
+                    falhas.append(f"{nome}: pendente há mais de {DIAS_DE_VIDA} dias "
+                                  f"({d or 'sem data'}) — {str(p.get('titulo') or p.get('url'))[:70]!r}")
+    return falhas
 
 
 def autoteste() -> int:
-    hoje = dt.date(2026, 10, 9)
-    depois = dt.date(2026, 11, 20)
+    hoje = dt.date(2026, 11, 20)
     casos = [
         ("status com 'lido por humano' reprova",
-         len(avaliar({"f": [{"status": "pista — exige documento primário lido por humano"}]}, hoje)[0]) == 1),
+         len(avaliar({"f": [{"status": "pista — exige documento primário lido por humano"}]}, hoje)) == 1),
         ("status_triagem 'pendente_julgamento_humano' reprova",
-         len(avaliar({"f": [{"status_triagem": "pendente_julgamento_humano"}]}, hoje)[0]) == 1),
+         len(avaliar({"f": [{"status_triagem": "pendente_julgamento_humano"}]}, hoje)) == 1),
         ("status sem pessoa passa",
-         avaliar({"f": [{"status": "pista — na fila, aguardando busca dirigida e juiz"}]}, hoje) == ([], 0)),
-        ("pendente de 30 dias antes do prazo do estoque: passivo, não falha",
-         avaliar({"f": [{"status": "pendente_confirmacao_documento", "registrado_em": "2026-09-01"}]}, hoje)
-         == ([], 1)),
-        ("pendente de 30 dias depois do prazo do estoque: reprova",
-         len(avaliar({"f": [{"status": "pendente_confirmacao_documento", "registrado_em": "2026-10-15"}]},
-                     depois)[0]) == 1),
+         avaliar({"f": [{"status": "pista — na fila, aguardando busca dirigida e juiz"}]}, hoje) == []),
+        ("pendente de 30 dias depois do prazo do estoque: reprova",  # nome citado em config/falhas_da_noite.json (F96)
+         len(avaliar({"f": [{"status": "pendente_confirmacao_documento", "registrado_em": "2026-10-15"}]}, hoje)) == 1),
         ("pendente de 5 dias passa",
-         avaliar({"f": [{"status": "pendente_confirmacao_documento", "registrado_em": "2026-11-15"}]}, depois)
-         == ([], 0)),
+         avaliar({"f": [{"status": "pendente_confirmacao_documento", "registrado_em": "2026-11-15"}]}, hoje) == []),
         ("data do feed (RFC 822) é lida",
          data_da_pista({"data_publicacao": "Tue, 25 Aug 2026 07:00:00 GMT"}) == dt.date(2026, 8, 25)),
-        ("sem data conta no passivo",
-         avaliar({"f": [{"status": "pendente_confirmacao_documento"}]}, hoje) == ([], 1)),
+        ("sem data conta como velha",
+         len(avaliar({"f": [{"status": "pendente_confirmacao_documento"}]}, hoje)) == 1),
         ("código Python: string ativa com 'humana' reprova",
          len(ocorrencias_no_codigo("a.py", 'x = {"modo": "verificacao_humana"}\n')) == 1),
         ("código Python: comentário e docstring histórico passam",
@@ -228,7 +215,7 @@ def main() -> int:
         filas[arq] = d.get(chave) if isinstance(d, dict) else d
     sys.path.insert(0, str(RAIZ))
     from coletores_base import hoje_editorial
-    falhas, passivo = avaliar(filas, hoje_editorial())
+    falhas = avaliar(filas, hoje_editorial())
     codigo = codigo_ativo_humano()
     if codigo:
         print(f"✗ CÓDIGO NÃO HUMANO: {len(codigo)} linha(s) de código ativo com humano/humana:")
@@ -242,8 +229,7 @@ def main() -> int:
         return 1
     print(f"✓ CÓDIGO NÃO HUMANO OK — {len(arquivos_de_codigo())} arquivo(s) *.py/*.js/*.yml lidos, "
           f"{len(EXCECOES_DE_CODIGO)} exceção(ões) declarada(s).")
-    print(f"✓ FILA NÃO HUMANA OK — nenhuma fila espera por pessoa; passivo declarado: {passivo} "
-          f"pendente(s) antigo(s), prazo do estoque {PRAZO_DO_ESTOQUE}.")
+    print("✓ FILA NÃO HUMANA OK — nenhuma fila espera por pessoa.")
     return 0
 
 
