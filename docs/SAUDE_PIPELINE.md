@@ -9,18 +9,17 @@ erra, o site publica um estado que não corresponde ao dado — reprova o portã
 fonte fora do ar é rotina, e uma falha isolada não é defeito do pipeline; erro em duas
 rodadas seguidas vira alerta, porque aí não é a fonte, é o coletor.
 
-Janela: 2026-11-25 a 2026-12-02 (1483 execução(ões) registrada(s), 7 dias de histórico).
+Janela: 2026-11-26 a 2026-12-03 (1334 execução(ões) registrada(s), 7 dias de histórico).
 
 ## Alertas
 
-- buscar_planos_fontes_abertas.py: erro em 2 rodadas seguidas — interrompido pelo prazo do elo
+- coletar_diarios_piaui.py: erro em 2 rodadas seguidas — interrompido pelo prazo do elo
 - coletar_saude_estadual.py: erro em 3 rodadas seguidas — interrompido pelo prazo do elo
-- consultar_querido_diario.py: erro em 5 rodadas seguidas — portas tentadas: api.queridodiario.org.br: TimeoutError The read operation timed out | queridodiario.ok.org.br: HTTPError HTTP Error 520: <none> | api.queridodiario.ok.org.br: URLError <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail
 - verificar_links.py: erro em 2 rodadas seguidas — erro: https://xanxere.sc.gov.br/uploads/sites/92/2025/05/PLANO-DE-CONTINGENCIA-XXE.pdf
 
 ## Cobertura em 15 dias
 
-cobertura 15d: 4959/5571 com verificação real até 2026-12-02 · por canal: web 176 · QD 527 · consorciado 1829 · DOE 4713
+cobertura 15d: 4959/5571 com verificação real até 2026-12-03 · por canal: web 172 · QD 527 · consorciado 1826 · DOE 4713
 
 ## Última execução de cada script
 
@@ -36,7 +35,7 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-02 · por canal: we
 | `gerar_resposta.py` | essencial | 2026-11-29 07:19 | 1 s | — | ok | — |
 | `gerar_saude_municipio.py` | essencial | 2026-12-02 01:34 | 1 s | — | ok | — |
 | `gerar_selos.py` | essencial | 2026-11-29 07:17 | 1 s | — | ok | — |
-| `recalcular_mare.py` | essencial | 2026-12-02 02:50 | 5 s | — | ok | — |
+| `recalcular_mare.py` | essencial | 2026-12-03 04:11 | 5 s | — | ok | — |
 | `analisar_decretos.py` | coletor | 2026-11-29 06:39 | 723 s | — | ok | — |
 | `aplicar_promocoes_do_juiz.py` | coletor | 2026-12-02 02:44 | 2 s | 0 | ok | — |
 | `atualizar.py` | coletor | 2026-11-29 04:42 | 9450 s | 150 | ok | — |
@@ -47,7 +46,6 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-02 · por canal: we
 | `atualizar_transferencias.py` | coletor | 2026-11-29 06:51 | 1539 s | — | ok | — |
 | `bash scripts/verificar_derivados.sh --idempotencia` | coletor | 2026-11-29 07:18 | 77 s | — | ok | — |
 | `buscar_financiamento_preventivo.py` | coletor | 2026-12-02 08:25 | 1 s | — | ok | — |
-| `buscar_planos_fontes_abertas.py` | coletor | 2026-11-25 11:46 | 7203 s | — | **erro** (2 seguidas) | interrompido pelo prazo do elo |
 | `buscar_protocolo_calor.py` | coletor | 2026-12-01 01:15 | 11 s | — | ok | — |
 | `classificar_planos_municipais.py` | coletor | 2026-11-28 01:19 | 1 s | — | ok | — |
 | `classificar_saude_no_plano.py` | coletor | 2026-12-02 01:34 | 1 s | — | ok | — |
@@ -62,16 +60,16 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-02 · por canal: we
 | `coletar_dda.py` | coletor | 2026-12-02 01:32 | 55 s | — | ok | — |
 | `coletar_declarado_nacional.py` | coletor | 2026-11-29 04:44 | 73 s | — | ok | — |
 | `coletar_desfechos_saude.py` | coletor | 2026-12-02 01:25 | 412 s | — | ok | — |
-| `coletar_diarios_agape.py` | coletor | 2026-12-02 03:43 | 66 s | — | ok | — |
-| `coletar_diarios_amunes.py` | coletor | 2026-12-02 03:41 | 16 s | — | ok | — |
-| `coletar_diarios_consorciados.py` | coletor | 2026-12-02 02:23 | 4349 s | 266 | ok | — |
-| `coletar_diarios_dioenet.py` | coletor | 2026-12-02 03:44 | 222 s | — | ok | — |
-| `coletar_diarios_dosp.py` | coletor | 2026-12-02 03:36 | 328 s | — | ok | — |
-| `coletar_diarios_famem.py` | coletor | 2026-12-02 03:44 | 13 s | — | ok | — |
-| `coletar_diarios_io.py` | coletor | 2026-12-02 03:41 | 67 s | — | ok | — |
-| `coletar_diarios_municipais.py` | coletor | 2026-12-01 01:21 | 3732 s | 250 | ok | — |
-| `coletar_diarios_piaui.py` | coletor | 2026-12-02 03:48 | 1201 s | — | **erro** | interrompido pelo prazo do elo |
-| `coletar_doe.py` | coletor | 2026-12-02 04:08 | 2228 s | — | ok | — |
+| `coletar_diarios_agape.py` | coletor | 2026-12-03 03:05 | 44 s | — | ok | — |
+| `coletar_diarios_amunes.py` | coletor | 2026-12-03 03:04 | 21 s | — | ok | — |
+| `coletar_diarios_consorciados.py` | coletor | 2026-12-02 01:30 | 5238 s | 288 | ok | — |
+| `coletar_diarios_dioenet.py` | coletor | 2026-12-03 03:06 | 253 s | — | ok | — |
+| `coletar_diarios_dosp.py` | coletor | 2026-12-03 02:57 | 369 s | — | ok | — |
+| `coletar_diarios_famem.py` | coletor | 2026-12-03 03:06 | 12 s | — | ok | — |
+| `coletar_diarios_io.py` | coletor | 2026-12-03 03:04 | 66 s | — | ok | — |
+| `coletar_diarios_municipais.py` | coletor | 2026-12-02 01:30 | 3 s | 0 | ok | — |
+| `coletar_diarios_piaui.py` | coletor | 2026-12-03 03:10 | 1201 s | — | **erro** (2 seguidas) | interrompido pelo prazo do elo |
+| `coletar_doe.py` | coletor | 2026-12-03 03:30 | 2057 s | — | ok | — |
 | `coletar_edicoes_doe.py` | coletor | 2026-12-02 01:17 | 77 s | — | ok | — |
 | `coletar_espin.py` | coletor | 2026-12-01 02:53 | 2 s | — | ok | — |
 | `coletar_execucao_mps.py` | coletor | 2026-11-29 06:28 | 20 s | — | ok | — |
@@ -84,8 +82,8 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-02 · por canal: we
 | `coletar_planos_arboviroses.py` | coletor | 2026-12-02 05:03 | 1502 s | — | ok | — |
 | `coletar_prioritarios_mma.py` | coletor | 2026-11-28 01:14 | 5 s | — | **erro** | urllib.error.HTTPError: HTTP Error 404: Not Found |
 | `coletar_projecao_cil.py` | coletor | 2026-12-02 04:24 | 3 s | — | ok | — |
-| `coletar_recursos_resposta.py` | coletor | 2026-12-02 04:45 | 9 s | — | ok | — |
-| `coletar_s2id.py` | coletor | 2026-12-02 04:45 | 25 s | — | ok | — |
+| `coletar_recursos_resposta.py` | coletor | 2026-12-03 04:05 | 8 s | — | ok | — |
+| `coletar_s2id.py` | coletor | 2026-12-03 04:04 | 9 s | — | ok | — |
 | `coletar_saude.py` | coletor | 2026-12-02 01:17 | 84 s | — | ok | — |
 | `coletar_saude_estadual.py` | coletor | 2026-12-02 03:09 | 360 s | — | **erro** (3 seguidas) | interrompido pelo prazo do elo |
 | `coletar_semiarido_sudene.py` | coletor | 2026-11-28 01:14 | 3 s | — | ok | — |
@@ -100,7 +98,7 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-02 · por canal: we
 | `coletar_transferegov.py` | coletor | 2026-11-29 06:28 | 2 s | — | ok | — |
 | `coletar_transferencias_municipais.py` | coletor | 2026-12-02 01:16 | 75 s | — | ok | — |
 | `conferir_emergencias_estaduais.py` | coletor | 2026-12-02 01:18 | 1 s | — | ok | — |
-| `consultar_querido_diario.py` | coletor | 2026-12-01 01:17 | 270 s | — | **erro** (5 seguidas) | portas tentadas: api.queridodiario.org.br: TimeoutError The read operation timed out \| queridodiario.ok.org.br: HTTPErr |
+| `consultar_querido_diario.py` | coletor | 2026-12-02 01:16 | 874 s | 32 | ok | — |
 | `descobrir_dominios.py` | coletor | 2026-11-29 02:16 | 4109 s | — | **erro** | interrompido pelo prazo do elo |
 | `descobrir_planos.py` | coletor | 2026-12-02 08:13 | 476 s | — | ok | — |
 | `desfechos_sus.py` | coletor | 2026-12-02 04:24 | 1 s | — | ok | — |
@@ -111,7 +109,7 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-02 · por canal: we
 | `julgar_saude_municipal.py` | coletor | 2026-12-02 05:28 | 140 s | — | ok | — |
 | `ler_planos_arboviroses.py` | coletor | 2026-12-02 05:28 | 4 s | — | ok | — |
 | `monitorar_atos_resposta.py` | coletor | 2026-12-02 08:10 | 146 s | 25980 | ok | — |
-| `monitorar_busca_web.py` | coletor | 2026-12-02 01:20 | 1 s | — | ok | — |
+| `monitorar_busca_web.py` | coletor | 2026-12-02 02:49 | 0 s | — | ok | — |
 | `monitorar_imprensa_regional.py` | coletor | 2026-12-02 08:01 | 478 s | 40 | ok | — |
 | `monitorar_imprensa_saude.py` | coletor | 2026-12-02 08:09 | 103 s | 27 | ok | — |
 | `monitorar_politica_por_inteiro.py` | coletor | 2026-12-02 08:13 | 4 s | 19883 | ok | — |
