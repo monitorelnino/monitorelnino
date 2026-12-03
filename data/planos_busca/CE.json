@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-25",
+ "gerado_em": "2026-12-03",
  "municipios": {
   "2304400": {
    "S16": {
@@ -1120,6 +1120,13 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2303501&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-03",
+    "situacao": "lido",
+    "consulta": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20230101&dataFinal=20231231&codigoModalidadeContratacao=8&codigoMunicipioIbge=2303501&pagina=1&tamanhoPagina=500",
+    "motivo": null,
+    "dominio": null
    }
   },
   "2303709": {
@@ -1149,6 +1156,13 @@
     "situacao": "lido",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2303709&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": null,
+    "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-03",
+    "situacao": "erro",
+    "consulta": null,
+    "motivo": "URLError: <urlopen error timed out>",
     "dominio": null
    }
   },
@@ -1180,6 +1194,13 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2304103&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": null,
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-03",
+    "situacao": "erro",
+    "consulta": null,
+    "motivo": "TimeoutError: The read operation timed out",
+    "dominio": null
    }
   },
   "2304202": {
@@ -1209,6 +1230,13 @@
     "situacao": "sem_resultado",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2304202&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
+    "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-03",
+    "situacao": "erro",
+    "consulta": null,
+    "motivo": "TimeoutError: The read operation timed out",
     "dominio": null
    }
   },
@@ -1240,6 +1268,13 @@
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2304251&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
     "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-03",
+    "situacao": "erro",
+    "consulta": null,
+    "motivo": "TimeoutError: The read operation timed out",
+    "dominio": null
    }
   },
   "2304285": {
@@ -1269,6 +1304,13 @@
     "situacao": "sem_resultado",
     "consulta": "https://api.queridodiario.org.br/gazettes?territory_ids=2304285&size=5&querystring=%22plano+de+conting%C3%AAncia%22+%7C+plancon+%7C+placon&excerpt_size=300&number_of_excerpts=1",
     "motivo": "município sem diário no acervo do Querido Diário (cobertura parcial: ausência de acervo, não de plano)",
+    "dominio": null
+   },
+   "S22": {
+    "consultado_em": "2026-12-03",
+    "situacao": "erro",
+    "consulta": null,
+    "motivo": "TimeoutError: The read operation timed out",
     "dominio": null
    }
   },
