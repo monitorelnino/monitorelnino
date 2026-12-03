@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>03/12/2026 · Renderizador com prazo único</dt>
+      <dd>A leitura de página pelo navegador passa a fazer uma navegação só, com prazo abaixo do teto de quem a chama. Em quarenta e três sites de prefeitura, o processo era interrompido antes de responder.</dd>
       <dt>03/12/2026 · Portão de tamanho aceita o log unido</dt>
       <dd>O registro de buscas unido pela base comum, com as linhas dos dois lados intercaladas, deixa de ser tomado por duplicação: vale que todo o registro antigo siga no novo.</dd>
       <dt>03/12/2026 · Saúde: alertas e informes do Ministério</dt>
@@ -162,8 +164,6 @@
       <dd>Novo `coletar_diarios_agape.py` lê o diário oficial das 22 prefeituras (21 em Sergipe, uma em Alagoas) que publicam no AgDiario, pelo link do site de cada prefeitura, com o endereço conferido pelo nome da entidade. Dia com emergência, calamidade ou contingência no resumo dos atos leva ao PDF da edição: decreto vai a `atos_resposta`, plano vira pista.</dd>
       <dt>30/11/2026 · Leitor do diário da plataforma IO</dt>
       <dd>Novo `coletar_diarios_io.py` lê o diário oficial das 23 prefeituras (22 na Bahia, uma em Alagoas) que publicam na plataforma do IO, pelo link do site de cada prefeitura. Procura emergência, calamidade e plano de contingência no sumário das edições desde 29/06/2026 e lê o PDF de cada edição achada: decreto vai a `atos_resposta`, plano vira pista.</dd>
-      <dt>30/11/2026 · Leitor do diário dos municípios do ES</dt>
-      <dd>Novo `coletar_diarios_amunes.py` lê o Diário Oficial dos Municípios do Espírito Santo (AMUNES) pela busca pública da Imprensa Oficial do ES, que traz o texto de cada página. Decreto de emergência vai a `atos_resposta` com o município do cabeçalho ou do próprio ato; sem município, não entra. Plano de contingência vira pista.</dd>
     </dl>
   </section>
 </main>
