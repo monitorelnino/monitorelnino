@@ -91,7 +91,7 @@ Atualizado em 03/12/2026.
 | `coletar_painel_am.py` | — | `pistas_painel_am.json` | — | — | não |
 | `coletar_planos_arboviroses.py` | — | `alvos_planos_arboviroses.json`, `pistas_arboviroses.json`, `planos_arboviroses.json` | — | 2 | não |
 | `coletar_pnsb.py` | — | `pnsb_2024.json` | — | — | não |
-| `coletar_prioridade.py` | — | `prioridade/fontes.json` | — | 1 | não |
+| `coletar_prioridade.py` | — | `prioridade/fontes.json` | — | 2 | não |
 | `coletar_prioritarios_mma.py` | — | `enquadramento_federal.json` | — | — | não |
 | `coletar_projecao_cil.py` | — | `saude_desfechos/projecao_cil.json` | — | — | não |
 | `coletar_recursos_resposta.py` | — | `resposta/recursos_liberados.json` | — | — | não |
