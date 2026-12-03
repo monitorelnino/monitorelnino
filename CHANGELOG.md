@@ -10,6 +10,10 @@ documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
 
+## 2026-12-03 · #2336 · Saúde: os 22 indicadores do plano de seca
+
+Os indicadores dos estágios do plano de seca do Ministério da Saúde passam a ser lidos toda noite no dado do Monitor, com situação, data e fonte, ou o motivo da ausência. É camada de pesquisa: nenhuma página a lê. Sai um script de página que não desenhava nada.
+
 ## 2026-12-03 · #2326 · Buscador 2: motor mudo não fecha pista
 
 O Buscador 2 não fecha mais pista porque o motor de busca ficou sem resposta. Antes, cada busca vazia contava como tentativa, e 455 pistas fecharam como "sem resposta em três noites" numa rodada em que o motor não devolveu nada. Agora a decisão vai para o fim da rodada: só conta tentativa se o motor respondeu algo nela; motor mudo na rodada inteira volta no dia seguinte. Registro F112 nas falhas da noite.
