@@ -37,6 +37,7 @@ jobs:
         # cartório, por UF e mês: vinham da rotina semanal de sinais, que não commitava (F38).
         coletar_arboviroses_sinan.py
         coletar_obitos_registro_civil.py
+        coletar_alertas_saude.py
         classificar_saude_no_plano.py
         # 16/10/2026 (HANDOVER_SAUDE_PAGINA §6b): a consulta do município, depois de tudo o que ela lê.
         gerar_saude_municipio.py
