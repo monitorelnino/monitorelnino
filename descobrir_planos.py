@@ -843,13 +843,10 @@ def _renderizar(url: str, origem: str, rodar=None) -> dict:
             registrar_acesso_contra_robots(host, url, origem)
         except Exception:  # noqa: BLE001
             pass
-    try:   # a falha diz o que foi: prazo do processo, queda sem saída (com o fim do stderr) ou saída ilegível
-        r = rodar(["node", str(RENDERIZADOR), url])
-        return _json.loads(r.stdout) if (r.stdout or "").strip() else {"ok": False, "erro": f"renderizador caiu sem saída: {(r.stderr or '')[-160:]}"}
-    except _sub.TimeoutExpired:
-        return {"ok": False, "erro": "renderizador passou de 180 s"}
-    except Exception as e:  # noqa: BLE001
-        return {"ok": False, "erro": f"saída do renderizador ilegível: {type(e).__name__}"}
+    try:
+        return _json.loads(rodar(["node", str(RENDERIZADOR), url]).stdout or "{}")
+    except Exception:  # noqa: BLE001
+        return {"ok": False, "erro": "saída do renderizador não é JSON"}
 
 
 def descobrir_renderizado(uf: str, setor: str, url: str, fila: dict, rodar=None) -> list:
