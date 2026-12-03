@@ -35,6 +35,7 @@ USO
   python3 scripts/verificar_tamanho_dos_dados.py
   python3 scripts/verificar_tamanho_dos_dados.py --contra HEAD~1
 """
+import json
 import pathlib
 from _versionados import git as _git
 import sys
@@ -88,7 +89,6 @@ def _listas(obj) -> dict:
 
 
 def _unicos(lista) -> int:
-    import json
     return len({json.dumps(x, sort_keys=True, ensure_ascii=False) for x in lista})
 
 
@@ -138,7 +138,6 @@ def tamanhos_em(revisao: str) -> dict:
 
 def _json_em(revisao: str, caminho: str):
     """O JSON do arquivo naquela revisão (o .jsonl, como lista das linhas), ou None se ilegível. Lê o git; não escreve."""
-    import json
     try:
         t = _git("show", f"{revisao}:{caminho}").stdout
         return [json.loads(x) for x in t.splitlines() if x.strip()] if caminho.endswith(".jsonl") else json.loads(t)
