@@ -73,10 +73,7 @@ CODEBOOK_VERSAO = "1.8 (30/10/2026)"
 # (39 documentos, rejulgados por lista: `julgar_filas.py --rejulgar --urls-de`); subir devolveria a fila inteira.
 # 17/11/2026: a declaração de minuta passa a ser lida só no cabeçalho, também sem subir a versão: alcança só as
 # 29 pistas recusadas como minuta, rejulgadas por lista (`julgar_filas.py --rejulgar --ids`).
-# 1.8 (30/10/2026, central): a segunda leva (J14, J16, J19, J20) entra no padrão; a data sobe para devolver à fila
-# o que o 1.8 de 29/10 julgou sem ela. Só J8 e J9 seguem em `propostas`.
-# 1.8 (29/10/2026, central): regras J1–J7, J10, J11 e J15 do rejulgamento de 26/10 passam a ser o juiz (medidas em 28/10:
-# MARÉ Legal nacional 40,2 → 40,7). J8 e J9 (crédito) e a segunda leva seguiam fora, só em `propostas`.
+# 1.8 (29 e 30/10/2026, central): J1–J7, J10, J11, J14–J16, J19, J20 são o juiz; J8 e J9 seguem em `propostas`.
 # 1.7 (24/10/2026, central): documento do repositório estadual declarado (ES, SE, RS) é o plano publicado pelo
 # canal do estado: lei ou portaria citada no corpo não é o ato dele (etapa 2) e a autoridade vem do repositório (etapa 3).
 # 1.6 (15/10/2026, central): plano sem ato vale só no domínio do PRÓPRIO município (etapa 3; caso
@@ -1416,7 +1413,7 @@ def julgar(texto: str, nome: str, uf: str, ibge: str = None, url: str = None,
 
     def recusa(motivo, *regra):
         veredito["motivo"] = motivo
-        regras.extend(regra)
+        regras.extend(r for r in regra if r not in regras)
         return veredito
 
     ok, motivo, prova = etapa0_documento_primario(url, texto, proveniencia)
@@ -1511,7 +1508,7 @@ def julgar(texto: str, nome: str, uf: str, ibge: str = None, url: str = None,
     if como_plano:
         # J1: o plano não institui o plano; teste do objeto e de gatilho são para decreto e ato avulso.
         natureza, motivo_nat, provas = "EX_ANTE", "o documento é plano pelo cabeçalho (J1)", {}
-        regras.append("J1")
+        regras.append("J9" if RE_SECRETARIA_SETORIAL.search(texto[:3000]) else "J1")   # setorial: quem age é J9
     else:
         natureza, motivo_nat, provas = etapa4_natureza_com_marca(texto, sem_ato_de_aprovacao=sem_ato)
     veredito["natureza"] = natureza
@@ -1976,6 +1973,9 @@ def casos_18() -> list:
         ("J9 (proposta) ato da Secretaria de Educação é plano setorial (Toledo/PR)",
          _v(toledo, "Toledo", "PR", "https://www.toledo.pr.gov.br/in-17-2026.pdf", propostas=("J9",))["motivo"]
          == "plano_setorial"),
+        ("J9 etiqueta: plano setorial de Assistência Social é rotulado J9, não J1; a decisão não muda (Gaspar/SC)",
+         (lambda v: "J9" in v["regras_18"] and "J1" not in v["regras_18"] and v["motivo"] == _v(PLANO_RS_18, "São Borja", "RS", URL_RS_18)["motivo"])(
+             _v("Secretaria Municipal de Assistência Social\n" + PLANO_RS_18, "São Borja", "RS", URL_RS_18))),
         ("J14 decreto estadual achado por Fortaleza vai à fila estadual; plano estadual de saúde, ao MARÉ Saúde",
          _v(DECRETO_ESTADUAL_18, "Fortaleza", "CE", URL_CE_18)["encaminhar"]
          == "instrumento_estadual"
