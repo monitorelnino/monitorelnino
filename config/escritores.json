@@ -314,6 +314,14 @@
   "data/saude_desfechos/pele_olhos.json": {
    "escritor": "noturno_desfechos.yml",
    "por_que": "Desfecho do SUS (leva 4 do handover de saúde, 03/12/2026): escrito só por `coletar_sisab.py --desfecho pele_olhos`, pela função comum `desfechos_sus.gravar_desfecho`; nenhuma página o lê (a seção de desfechos tem lista fixa)."
+  },
+  "data/saude_desfechos/tb_continuidade.json": {
+   "escritor": "noturno_desfechos.yml",
+   "por_que": "Desfecho do SUS, tuberculose, abandono de tratamento (SINAN-TB) (leva 4 do handover de saúde, 03/12/2026): escrito só por `coletar_datasus_dbc.py --desfecho tb_continuidade`, pela função comum `desfechos_sus.gravar_desfecho`; nenhuma página o lê."
+  },
+  "data/saude_desfechos/dtha.json": {
+   "escritor": "noturno_desfechos.yml",
+   "por_que": "Desfecho do SUS, surtos de DTHA (SINAN, ficha de surto) (leva 4 do handover de saúde, 03/12/2026): escrito só por `coletar_datasus_dbc.py --desfecho dtha`, pela função comum `desfechos_sus.gravar_desfecho`; nenhuma página o lê."
   }
  },
  "_regra_do_portao": "Arquivo declarado com `escritor` igual a um workflow só pode aparecer no `git add` DAQUELE workflow. Arquivo com `escritor: ninguem` não aparece em nenhum. Arquivo com `escritor: qualquer_elo` exige que o resolvedor saiba resolvê-lo ou o recuse por escrito — e o portão confere que ele está numa das classes de `scripts/unir_conflito_de_rodada.py`, ou que o `pendente` explica por quê não."

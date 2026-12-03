@@ -276,11 +276,25 @@ DESFECHOS = {
         "lacunas": ["Malária na Amazônia Legal (SIVEP-Malária): sem rota de máquina; a série cobre só a "
                     "ficha do SINAN fora da Amazônia e nas UFs amazônicas traz apenas o que essa ficha recebeu."],
     },
+    # Leva 4 do handover de saúde (03/12/2026), rotas medidas na válvula 47198481737. Tuberculose: a continuidade do
+    # tratamento pelo abandono (SITUA_ENCE 2, abandono; 10, abandono primário), no mês do encerramento.
+    "tb_continuidade": {
+        "sistema": "SINAN", "prefixo": "TUBE", "rotulo": "Tuberculose, tratamentos encerrados por abandono",
+        "criterio": "SITUA_ENCE = 2 ou 10 (abandono)", "campos": ("SITUA_ENCE", "SG_UF", "DT_ENCERRA", "DT_NOTIFIC"),
+        "confirmado": lambda r: r.get("SITUA_ENCE") in ("2", "10"), "data": "DT_ENCERRA", "unidade": "encerramentos",
+        "n_parciais": 3,
+    },
+    # Surtos de doenças de transmissão hídrica e alimentar: cada registro da ficha de surto (SDTA) é um surto notificado.
+    "dtha": {
+        "sistema": "SINAN", "prefixo": "SDTA", "rotulo": "Surtos de doenças de transmissão hídrica e alimentar notificados",
+        "criterio": "toda notificação da ficha de surto (SDTA)", "campos": ("SG_UF", "DT_SIN_PRI", "DT_NOTIFIC"),
+        "confirmado": lambda r: True, "unidade": "surtos", "n_parciais": 3,
+    },
 }
 ANO_INICIAL = 2019
 
 
-def agregar(linhas, confirmado, uf_de: dict, ano_inicial: int = ANO_INICIAL) -> tuple:
+def agregar(linhas, confirmado, uf_de: dict, ano_inicial: int = ANO_INICIAL, campo_data: str = "DT_SIN_PRI") -> tuple:
     """({UF: {AAAA-MM: n}}, sem_uf, mês mais recente notificado). Função pura."""
     serie = {}; sem_uf = 0; ultimo_notif = ""
     for r in linhas:
@@ -289,7 +303,7 @@ def agregar(linhas, confirmado, uf_de: dict, ano_inicial: int = ANO_INICIAL) -> 
             ultimo_notif = dn[:6]
         if not confirmado(r):
             continue
-        ds = r.get("DT_SIN_PRI") or ""
+        ds = r.get(campo_data) or ""
         if len(ds) != 8 or not ds.isdigit() or int(ds[:4]) < ano_inicial:
             continue
         uf = uf_de.get(r.get("SG_UF") or "")
@@ -343,7 +357,7 @@ def coletar(nome: str, listar=None, baixar=None, ler_fn=None, gravar_fn=None, ho
     for caminho, prelim in arquivos:
         bruto = baixar(caminho)
         _, linhas = ler_dbc(bruto, cfg["campos"])
-        s, su, ult = agregar(linhas, cfg["confirmado"], uf_de)
+        s, su, ult = agregar(linhas, cfg["confirmado"], uf_de, campo_data=cfg.get("data", "DT_SIN_PRI"))
         if ult is None:
             raise DbcInvalido(f"{caminho}: nenhum registro com data de notificação; arquivo recusado")
         for uf, meses in s.items():
@@ -358,9 +372,10 @@ def coletar(nome: str, listar=None, baixar=None, ler_fn=None, gravar_fn=None, ho
         print(f"{nome}: arquivos do FTP iguais aos da última leitura; nada a regravar"); return False
     fonte = {"sistema": f"{cfg['sistema']} (Ministério da Saúde), microdados no FTP do DATASUS",
              "url": f"ftp://{FTP_HOST}{SINAN}/", "criterio": cfg["criterio"],
-             "data_do_periodo": "início dos sintomas (DT_SIN_PRI)", "uf": "residência (SG_UF)",
+             "data_do_periodo": "encerramento (DT_ENCERRA)" if cfg.get("data") == "DT_ENCERRA" else "início dos sintomas (DT_SIN_PRI)",
+             "uf": "residência (SG_UF)",
              "sem_uf_de_residencia": sem_uf, "arquivos": lidos}
-    obj = ds.montar(desfecho=nome, rotulo=cfg["rotulo"], unidade="casos", periodo="mes",
+    obj = ds.montar(desfecho=nome, rotulo=cfg["rotulo"], unidade=cfg.get("unidade", "casos"), periodo="mes",
                     territorio="UF de residência",
                     serie=completar(serie, sorted(set(uf_de.values())), mes_anterior(ate),
                                     {2000 + int(c[-6:-4]) for c, _ in arquivos}),
