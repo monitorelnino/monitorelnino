@@ -44,6 +44,8 @@
   <section id="mudancas" aria-labelledby="mudancasTitulo">
     <h2 id="mudancasTitulo">Registro de mudanças</h2>
     <dl class="mudancas-lista">
+      <dt>03/12/2026 · Buscador 2: motor mudo não fecha pista</dt>
+      <dd>O Buscador 2 não fecha mais pista porque o motor de busca ficou sem resposta. Antes, cada busca vazia contava como tentativa, e 455 pistas fecharam como &quot;sem resposta em três noites&quot; numa rodada em que o motor não devolveu nada. Agora a decisão vai para o fim da rodada: só conta tentativa se o motor respondeu algo nela; motor mudo na rodada inteira volta no dia seguinte. Registro F112 nas falhas da noite.</dd>
       <dt>03/12/2026 · Portão de prioridade não lê a página de mudanças</dt>
       <dd>O portão que reprova página ou índice lendo `data/prioridade/` deixa de varrer `mudancas.html`, cópia do CHANGELOG: citar o diretório em prosa não é ler a camada. A `main` estava vermelha desde a publicação das 13:09 UTC.</dd>
       <dt>03/12/2026 · Prioridade: CAPAG e Atlas de Desastres</dt>
@@ -162,8 +164,6 @@
       <dd>Registro da falha da semanal de sinais e links de 29/11 (painel dos coletores de saúde sem resolução declarada na união), corrigida no #2205, com o caso de teste do autoteste da união.</dd>
       <dt>29/11/2026 · União: painel dos coletores de saúde é log que só cresce</dt>
       <dd>A semanal de sinais e links de 29/11 não comitou: a união recusou `data/saude_desfechos/coletores_painel.json`, arquivo de vários coletores sem resolução declarada. Entra em `LOGS_QUE_SO_CRESCEM` (chave `tentativas`), unido pela base comum, com autoteste.</dd>
-      <dt>28/11/2026 · Reconhecimentos federais lidos no S2iD (Diário Oficial fora do ar)</dt>
-      <dd>O DOU responde 404 desde 16/11. O relatório oficial do S2iD (Reconhecimentos Vigentes, 28/11) passa a ser fonte de reconhecimento, canal `S2iD`, com evidência preservada: 344 reconhecimentos com ocorrência desde 29/06 que faltavam (343 emergências, 1 calamidade: Tupanciretã/RS). Municípios sob decreto ou reconhecimento: 1.539; com nível: 1.362.</dd>
     </dl>
   </section>
 </main>
