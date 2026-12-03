@@ -1150,7 +1150,7 @@ def descobrir_no_portal(nome: str, uf: str, ibge: str, hoje: str, oficial: str =
                 no_ciclo = captura >= INICIO_DO_CICLO   # 03/12/2026: a cópia antiga não apaga a recusa nem a falha do site vivo
                 itens = [(h, t, None, None) for h, t in links_da_pagina(texto, f"https://{d}/")]
                 veredito = {} if no_ciclo or not recusados else next(iter(recusados.values()))
-                return {"dominio": d, "situacao": "lido" if no_ciclo else "portal_nao_verificado", **veredito,
+                return {"situacao": "lido" if no_ciclo else "portal_nao_verificado", **veredito, "dominio": d,
                         "pistas": pistas_do_portal(nome, uf, ibge, d, itens, hoje), "motivo": "; ".join(
                             [veredito.get("motivo") or ""] * bool(veredito) + [f"cópia arquivada de {captura}" + ("" if no_ciclo else ", anterior ao ciclo")] + falhas * (not no_ciclo))[:400]}
     if not dominio and recusados:
