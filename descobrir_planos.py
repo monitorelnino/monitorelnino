@@ -269,6 +269,13 @@ def autoteste() -> int:
 
 
 def _autoteste() -> int:
+    def t_renderizador_diz_a_causa():
+        from types import SimpleNamespace as N
+        ok = _renderizar("https://x.gov.br", "t", lambda c: N(stdout='aviso\n{"ok": true}\n', stderr="", returncode=0))
+        sem = _renderizar("https://x.gov.br", "t", lambda c: N(stdout="", stderr="queda", returncode=1))
+        def estoura(c): raise TimeoutError()
+        return ok["ok"] and "queda" in sem["erro"] and "TimeoutError" in _renderizar("https://x.gov.br", "t", estoura)["erro"]
+
     def t_dominio_conhecido():
         return dominio_para("BA", "saude") == "saude.ba.gov.br"
 
@@ -770,19 +777,15 @@ def _autoteste() -> int:
         "pausa por host em paralelo: nunca dois pedidos ao mesmo host sem a pausa": t_pausa_por_host_em_paralelo,
         "rodada de municípios: retoma no dia e grava o lido no prazo": t_rodada_de_municipios_retoma_e_grava_no_prazo,
         "prazo: o portal lento não segura a gravação além da espera curta": t_prazo_nao_espera_o_portal_lento,
+        "renderizador: aviso antes do JSON não o invalida e cada falha diz a causa": t_renderizador_diz_a_causa,
         "bateria: fora de municipal_completo primeiro, capital e depois população": t_ordem_da_bateria,
     })
 
 
 RENDERIZADOR = RAIZ / "scripts" / "renderizar_pagina.js"
 
-# Termos que fazem um link virar candidato na página renderizada (§185, apertado no §186).
-#
-# A primeira versão aceitava "emerg", "decreto", "portaria", "resolu" e "document", e a rodada real
-# de 23/09 mostrou o preço: entraram na fila humana "Acionar Corpo de Bombeiros", "Portaria de
-# Nomeação COMPDEC — Modelo", "Rede de Radioamadores" e até a âncora de compartilhamento "Mais…".
-# Fila de triagem com ruído é pior que fila curta: ela gasta o tempo humano que devia julgar
-# documento. Termo que falta reduz recall; termo largo demais destrói a utilidade da fila.
+# Termos que fazem um link virar candidato na página renderizada (§185, apertado no §186):
+# termo largo demais enche a fila de ruído; a rodada de 23/09 está em docs/HISTORICO_DE_REGIMES.md.
 TERMOS_NO_LINK = ("plano", "plancon", "conting", "nota tecnica", "nota técnica", "el nino",
                   "el niño", "enos", "seca", "estiagem", "incend", "queimad", "arbovir", "dengue")
 
@@ -844,20 +847,20 @@ def _renderizar(url: str, origem: str, rodar=None) -> dict:
         except Exception:  # noqa: BLE001
             pass
     try:
-        return _json.loads(rodar(["node", str(RENDERIZADOR), url]).stdout or "{}")
+        r = rodar(["node", str(RENDERIZADOR), url])
+    except Exception as e:  # noqa: BLE001 — prazo estourado ou node ausente: não é "saída que não é JSON"
+        return {"ok": False, "erro": f"renderizador não rodou: {type(e).__name__}"}
+    try:
+        return _json.loads((r.stdout or "").strip().splitlines()[-1])  # a última linha é o JSON; aviso antes dela não o invalida
     except Exception:  # noqa: BLE001
-        return {"ok": False, "erro": "saída do renderizador não é JSON"}
+        return {"ok": False, "erro": f"renderizador sem JSON (código {r.returncode}): {(r.stderr or '')[-120:].strip()}"}
 
 
 def descobrir_renderizado(uf: str, setor: str, url: str, fila: dict, rodar=None) -> list:
     """Canal 2 da descoberta (§185, 23/09/2026): a página como o navegador a vê.
 
-    POR QUE EXISTE. O canal 1 é a API do WordPress, e ela não responde em boa parte dos portais:
-    na releitura de 23/09, oito alvos devolveram 404, 410, JSON inválido ou 401. Pior, o portal da
-    Defesa Civil do MT é Liferay e diz, em texto, "este site precisa que o seu navegador tenha
-    JAVASCRIPT ativo": o conteúdo existe, os links existem, e o cliente HTTP recebe o esqueleto. Foi
-    assim que o Planejamento Estratégico 2026 do MT — que anuncia o "inédito Plano Estadual de
-    Defesa Civil" e o suporte a 20 PLANCONs municipais — ficou invisível para toda rodada anterior.
+    POR QUE EXISTE. A API do WordPress (canal 1) não responde em boa parte dos portais, e portal só-JavaScript
+    (Liferay do MT) entrega ao cliente HTTP apenas o esqueleto; o relato da releitura de 23/09 está no HISTORICO.
 
     O QUE FAZ: renderiza a página com navegador real (scripts/renderizar_pagina.js, cliente
     identificado), preserva o HTML renderizado como evidência, e registra na MESMA fila do canal 1
@@ -898,13 +901,9 @@ def descobrir_renderizado(uf: str, setor: str, url: str, fila: dict, rodar=None)
 
 
 # ---------------------------------------------------------------------------------------------
-# Busca dirigida por município (22/10/2026, HANDOVER_REPOSITORIOS_DE_PLANOS_MUNICIPAIS §1.8).
-# Canal "portal da prefeitura" da rodada dirigida pela relação do S2iD (`data/s2id_plancon.json`).
-# O endereço é o padrão `<município>.<uf>.gov.br` e só vale se a página SE IDENTIFICA como a prefeitura
-# do município (mesma disciplina de `descobrir_dominios.py`): endereço que não responde assim é busca
-# não feita, nunca "sem plano". Acha-se por wp-json (PDF anexado) ou pelos links da home em HTML
-# estático; site que só monta a página por JavaScript fica "não verificado" (o renderizador grava na
-# fila por UF e setor, que não tem município). A pista entra pela porta única e segue ao juiz.
+# Busca dirigida por município (22/10/2026, HANDOVER §1.8): `<município>.<uf>.gov.br` só vale se a página
+# se identifica como a prefeitura (como em `descobrir_dominios.py`); sem isso é busca não feita, nunca
+# "sem plano". Acha-se por wp-json ou pelos links da home; site só-JavaScript fica "não verificado".
 # ---------------------------------------------------------------------------------------------
 TERMOS_MUNICIPIO = ("plano de contingência", "defesa civil")
 LIMITE_PDF_POR_MUNICIPIO = 3
