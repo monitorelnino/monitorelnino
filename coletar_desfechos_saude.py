@@ -98,15 +98,6 @@ def vazar_incompletas(serie: dict, n: int = SE_INCOMPLETAS) -> tuple:
     return cons, now
 
 
-def gravar_serie(nome, obj):
-    """Série semanal por município, no formato compacto (§221).
-
-    A página de Saúde carrega QUATRO destes arquivos inteiros; a indentação, que serve para
-    deixar o diff do robô legível, custa 38% do peso deles. O mesmo critério já valia para o
-    clima municipal. Arquivo pequeno continua indentado."""
-    gravar(nome, obj, compacto=True)
-
-
 def coletar() -> int:
     cfg = _config(); pre = cfg["prefixo"]; rot = cfg["rotulo"]
     lista = ler("painel/lista.json", {}) or {}
@@ -152,8 +143,8 @@ def coletar() -> int:
     gov = (f"Monitor de desfechos em saúde (§8, 07/09/2026), {rot}: terceira coluna — observado. Peso zero, sem nota, sem faixa. " + RESSALVA_TXT() +
            " Canal endêmico: mediana/p75/p90 das mesmas SE de 2019–2025 (2024 à parte). Últimas 4 SE vazadas na série consolidada; nowcasting como faixa.")
     fonte = f"InfoDengue (Fiocruz/FGV), alertcity, disease={DOENCA}"
-    gravar_serie(f"saude_desfechos/{pre}serie_painel.json", {"_governanca": gov, "gerado_em": hoje, "doenca": DOENCA, "fonte": fonte, "municipios": serie_painel})
-    gravar_serie(f"saude_desfechos/{pre}canal_endemico.json", {"_governanca": gov, "gerado_em": hoje, "doenca": DOENCA, "anos_canal": ANOS_CANAL, "ano_a_parte": 2024, "municipios": canal})
+    gravar(f"saude_desfechos/{pre}serie_painel.json", {"_governanca": gov, "gerado_em": hoje, "doenca": DOENCA, "fonte": fonte, "municipios": serie_painel}, compacto=True)
+    gravar(f"saude_desfechos/{pre}canal_endemico.json", {"_governanca": gov, "gerado_em": hoje, "doenca": DOENCA, "anos_canal": ANOS_CANAL, "ano_a_parte": 2024, "municipios": canal}, compacto=True)
     gravar(f"saude_desfechos/{pre}completude.json", {"_governanca": gov, "gerado_em": hoje, "doenca": DOENCA, "se_incompletas": SE_INCOMPLETAS, "municipios": completude})
     gravar(f"saude_desfechos/{pre}serie_uf.json", {"_governanca": gov + " Soma dos municípios do painel amostral por UF — não é o total da UF.", "gerado_em": hoje, "doenca": DOENCA,
                                               "uf": {uf: {k: {"casos": round(v["casos"], 1), "est": round(v["est"], 1), "n_municipios": v["n"]} for k, v in sorted(d.items())} for uf, d in por_uf.items()}})

@@ -21,8 +21,8 @@ Uso:
   python atualizar_populacao.py           # busca, valida e grava
   python atualizar_populacao.py --check   # só valida o arquivo existente
 """
-import json, pathlib, sys, urllib.request
-from coletores_base import ua_de, gravar  # noqa: E402  (§228: um cliente só, com propósito)
+import json, pathlib, sys
+from coletores_base import buscar as buscar_url, gravar  # noqa: E402  (§228: um cliente só, com propósito)
 
 RAIZ = pathlib.Path(__file__).parent
 DESTINO = RAIZ / "data" / "populacao_censo2022.json"
@@ -56,17 +56,9 @@ APURACOES = {
 
 
 def buscar():
-    """Busca a população por município no Censo 2022 (API SIDRA do IBGE), com paginação e tratamento de timeout."""
-    req = urllib.request.Request(URL_SIDRA, headers={"User-Agent": ua_de("população IBGE")})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        dados = json.load(r)
-    # linha 0 é cabeçalho; D1C = código do município (7 díg.), V = valor
-    pop = {}
-    for linha in dados[1:]:
-        cod, v = linha.get("D1C"), linha.get("V")
-        if cod and v not in (None, "...", "-"):
-            pop[cod] = int(v)
-    return pop
+    """População por município no Censo 2022 (SIDRA), pelo leitor único do SIDRA (`coletar_prioridade.ler_sidra`)."""
+    from coletar_prioridade import ler_sidra
+    return {c: v for c, v in ler_sidra(buscar_url(URL_SIDRA, timeout=120, origem="população IBGE")).items() if isinstance(v, int)}
 
 
 def validar(pop):
