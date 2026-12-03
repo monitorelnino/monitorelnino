@@ -212,10 +212,9 @@ def nomeia_municipio(resultado: dict, nome_municipio: str) -> bool:
 
 def hosts_brutos(resultados: list, n: int = 3) -> list:
     """Os n primeiros hosts dos resultados crus, para auditar a rodada sem rede."""
-    from urllib.parse import urlsplit
     hosts = []
     for r in resultados or []:
-        h = urlsplit(str(r.get("url") or "")).hostname or ""
+        h = urllib.parse.urlsplit(str(r.get("url") or "")).hostname or ""
         if h and h not in hosts:
             hosts.append(h)
         if len(hosts) >= n:
@@ -633,7 +632,6 @@ def autoteste():
 
         É o que faz o desligamento existir: sem este parâmetro, o disjuntor decidiria e o SearXNG
         continuaria consultando todos. Inspeciona a URL montada, sem rede."""
-        import urllib.parse
         capturadas = []
 
         class RespostaFalsa:
