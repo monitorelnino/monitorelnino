@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2326 · Buscador 2: motor mudo não fecha pista
+
+O Buscador 2 não fecha mais pista porque o motor de busca ficou sem resposta. Antes, cada busca vazia contava como tentativa, e 455 pistas fecharam como "sem resposta em três noites" numa rodada em que o motor não devolveu nada. Agora a decisão vai para o fim da rodada: só conta tentativa se o motor respondeu algo nela; motor mudo na rodada inteira volta no dia seguinte. Registro F112 nas falhas da noite.
+
 ## 2026-12-03 · #2322 · Fila não humana: sai o prazo do estoque vencido
 
 O prazo do estoque de pistas de 09/10 venceu em 15/11/2026; o ramo "passivo declarado" de `verificar_fila_nao_humana.py` nunca mais executa. Removido, com os casos de teste que só o exerciam. Pendente há mais de 21 dias ou sem data reprova, como já reprovava. Código: −14 linhas.
