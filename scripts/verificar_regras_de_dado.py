@@ -1347,7 +1347,8 @@ CASOS_JSON = [
 # Camadas de pesquisa (handovers de 03/12/2026, D1 e D2): só o escritor e o portão as leem; página, feed e motor de índice
 # não. mudancas.html é cópia do CHANGELOG.
 CAMADAS_DE_PESQUISA = {"data/prioridade/": (r"\bprioridade/", ("coletar_prioridade.py",)),
-                       "data/saude_desfechos/gatilhos.json": (r"\bgatilhos\.json", ("gerar_gatilhos.py", "verificar_saude.py"))}
+                       "data/saude_desfechos/gatilhos.json": (r"\bgatilhos\.json", ("gerar_gatilhos.py", "verificar_saude.py")),
+                       "data/saude_desfechos/alertas_saude.json": (r"\balertas_saude\.json", ("coletar_alertas_saude.py",))}
 
 
 def problemas_prioridade(textos: dict) -> list:
