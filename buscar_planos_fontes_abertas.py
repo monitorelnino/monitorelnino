@@ -47,7 +47,7 @@ import xml.etree.ElementTree as ET
 
 from coletores_base import (buscar_uma_vez, ler, gravar, hoje_editorial, referencia_ibge, pela_ponte,
                             rodar_autoteste, registrar_lacuna, MuroDeRobo)
-from descobrir_planos import dominios_do_municipio, identifica_prefeitura, RECUSAS_DE_FONTE
+from descobrir_planos import dominios_do_municipio, identifica_prefeitura, RECUSAS_DE_FONTE, RESULTADO_DA_RODADA
 from consultar_querido_diario import STATUS_DA_PISTA, APIS as APIS_QD
 from scripts.pistas import gravar_lote
 
@@ -101,13 +101,8 @@ def sem_capturas(e: Exception) -> bool:
 
 
 def ler_common_crawl(corpo: bytes) -> list:
-    achados = []
-    for linha in corpo.decode("utf-8").splitlines():
-        if linha.strip():
-            url = json.loads(linha)["url"]
-            if PADRAO_PLANO.search(url):
-                achados.append((url, f"Rastreio aberto: {url}"))
-    return list(dict.fromkeys(achados))
+    urls = [json.loads(linha)["url"] for linha in corpo.decode("utf-8").splitlines() if linha.strip()]
+    return list(dict.fromkeys((u, f"Rastreio aberto: {u}") for u in urls if PADRAO_PLANO.search(u)))
 
 
 def consulta_lexml(nome: str) -> str:
@@ -144,12 +139,8 @@ def ler_ckan(corpo: bytes, nome: str) -> list:
     dados = json.loads(corpo.decode("utf-8"))
     if not dados.get("success"):
         raise ValueError("CKAN sem success")
-    achados = []
-    for p in dados["result"]["results"]:
-        texto = f'{p.get("title", "")} {p.get("notes", "")}'
-        if PADRAO_PLANO.search(texto) and cita(texto, nome):
-            achados.append((f'https://dados.gov.br/dados/conjuntos-dados/{p.get("name", "")}', p.get("title", "")[:200]))
-    return achados
+    return [(f'https://dados.gov.br/dados/conjuntos-dados/{p.get("name", "")}', p.get("title", "")[:200]) for p in dados["result"]["results"]
+            if PADRAO_PLANO.search(t := f'{p.get("title", "")} {p.get("notes", "")}') and cita(t, nome)]
 
 
 def cita(texto: str, nome: str) -> bool:
@@ -171,7 +162,8 @@ PADRAO_JUS = re.compile(r"a[cç][aã]o civil p[uú]blica|senten[cç]a|ac[oó]rd[
 PADRAO_SAUDE = re.compile(r"dengue|arbovirose|chikungunya|\bCIB\b|CIEVS", re.I)
 PADRAO_TRANSFERENCIA = re.compile(r"transferegov|plano de trabalho|proposta|conv[eê]nio|termo de fomento", re.I)
 ASSOCIACOES = ("famurs.com.br", "appm.org.br", "amupe.org.br", "femurn.org.br", "amm.org.br", "amm-mt.org.br", "fecam.org.br",
-               "famem.org.br", "diariomunicipal.com.br")
+               "famem.org.br", "diariomunicipal.com.br", "diariomunicipal.sc.gov.br", "diariomunicipal.es.gov.br")   # 03/12: DOM/SC e AMUNES
+PLATAFORMAS = ("atende.net", "betha.cloud", "elotech.com.br", "sigpub.com.br", "governotransparente.com.br")   # S28, 03/12/2026: o documento no fornecedor
 ACADEMICOS = (".edu.br", "ibict.br", "scielo.br", "usp.br", "unesp.br", "unicamp.br")
 PADRAO_COORDENADORIA = re.compile(r"crepdec|redec|coordenadoria (regional|estadual)|defesa civil estadual", re.I)
 PADRAO_ATO = re.compile(r"decreto|portaria|lei municipal|institui|aprova", re.I)
@@ -191,6 +183,7 @@ FONTES_WEB = {
     "S17": ((".gov.br",), PADRAO_COORDENADORIA, '(CREPDEC OR REDEC OR "coordenadoria regional" OR "defesa civil estadual") "plano de contingência" site:gov.br'),
     "S19": (ASSOCIACOES, PADRAO_ATO, f'(decreto OR portaria OR "lei municipal") "plano de contingência" {SITES(ASSOCIACOES)}'),
     "S26": (ACADEMICOS, PADRAO_ACADEMICO, f'(tese OR dissertação OR TCC OR monografia) "plano de contingência" "defesa civil" {SITES(ACADEMICOS)}'),
+    "S28": (PLATAFORMAS, None, f'"plano de contingência" "defesa civil" {SITES(PLATAFORMAS)}'),
     "S30": ((".gov.br",), PADRAO_PROGRAMA, '("Operação Verão" OR "Operação Chuvas" OR "plano preventivo" OR adesão) "plano de contingência" site:gov.br'),
 }
 
@@ -376,9 +369,13 @@ def pista_de(nome: str, uf: str, ibge: str, fonte: str, url: str, titulo: str, h
 
 
 # ---- um município, quatro fontes ----------------------------------------------------------------
+_PORTAL = {}   # código IBGE -> leitura do portal da prefeitura (`descobrir_planos.py --municipios`), lida uma vez
 def resolver_dominio(nome: str, uf: str, ibge: str, buscar, tentativas: list = None) -> str | None:
     """O endereço que SE IDENTIFICA como a prefeitura; None se nenhum se identifica (busca não feita).
     `tentativas` recebe (endereço, situação, motivo) de cada um que não serviu."""
+    v = (_PORTAL or _PORTAL.update((ler(RESULTADO_DA_RODADA, {}) or {}).get("municipios") or {}) or _PORTAL).get(ibge) or {}
+    if v.get("dominio") and (v.get("situacao") == "lido" or "cópia arquivada" in str(v.get("motivo"))):   # 03/12/2026: o portal já
+        return v["dominio"]   # confirmou o endereço (home ou cópia do arquivo); índice de terceiro não pede o site que recusa (194 de 199)
     for d in CANDIDATOS_EXTRA.get(ibge, []) + dominios_do_municipio(nome, uf):
         try:
             try:
@@ -647,6 +644,8 @@ def _autoteste(copias) -> int:
             um(["S13"], {**base, "lexml": urllib.error.HTTPError("u", 403, "x", {}, None)})["S13"]["situacao"] == "recusa_de_fonte"
             and um(["S13"], {**base, "lexml": TimeoutError("t")})["S13"]["situacao"] == "erro"),
         "resposta sem achado registra a consulta (sem_resultado)": lambda: (lambda r: r["situacao"] == "sem_resultado" and r["consulta"].startswith("https://dados.gov.br"))(um(["S29"], {**base, "dados.gov.br": json.dumps({"success": True, "result": {"results": []}}).encode()})["S29"]),
+        "domínio confirmado pelo portal (cópia do arquivo) não pede o site que recusa": lambda: (_PORTAL.update({"9999998": {"dominio": "beta.xx.gov.br",
+            "situacao": "recusa_de_fonte", "motivo": "HTTP 403; cópia arquivada de 2025-01-01"}}), resolver_dominio("Beta", "XX", "9999998", None), _PORTAL.pop("9999998"))[1] == "beta.xx.gov.br",
         "domínio que não se identifica como prefeitura: busca não feita": lambda: um(["S16"], {**base, "alfa.xx.gov.br": b"<html>outra coisa</html>"})["S16"]["situacao"] == "dominio_nao_verificado",
         "403 ao robô de fora com cópia do Brasil: o domínio se confirma e o arquivo da web é lido": lambda: (
             copias.update({"https://alfa.xx.gov.br/": home}),
