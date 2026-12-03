@@ -330,6 +330,13 @@ def data_iso(br) -> str:
     return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else str(br or "")
 
 
+def banco_de_teste(gravados: dict, ufs) -> tuple:
+    """(ler, gravar) falsos dos autotestes do SIH e do SIM: um município de 100 mil por UF; o resto, o que o teste gravou."""
+    fixo = {"municipios_ibge_referencia.json": [{"codigo_ibge": f"{i + 11}00000", "uf": u} for i, u in enumerate(ufs)],
+            "populacao_censo2022.json": {f"{i + 11}00000": 100000 for i in range(27)}}
+    return (lambda c: fixo[c] if c in fixo else gravados.get(c)), (lambda c, obj, **_kw: gravados.__setitem__(c, obj))
+
+
 # ------------------------------------------------------------------ autoteste
 def _serie_de_teste(ufs=("CE", "PE"), anos=range(2019, 2027), meses=12):
     return {uf: {f"{a}-{m:02d}": (i + m + (a - 2019)) for m in range(1, meses + 1) for a in anos}
