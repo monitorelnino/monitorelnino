@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2341 · Renderizador com prazo único
+
+A leitura de página pelo navegador passa a fazer uma navegação só, com prazo abaixo do teto de quem a chama; a falha diz se foi prazo, queda ou saída ilegível. Quarenta e três sites de prefeitura caíam aqui sem motivo legível.
+
 ## 2026-12-03 · #2333 · Redução: história de juiz, motor e diários ao HISTORICO
 Setenta e cinco blocos de comentário de história em `juiz.py`, `recalcular_mare.py` e nos coletores de diários municipais e consorciados viram uma linha de regra cada; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. AST idêntica à da `main`; nenhuma constante, peso ou régua tocada. Código +95/−402 (−307).
 
