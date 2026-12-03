@@ -12,8 +12,7 @@ O QUE ACONTECEU
 união que, sem base comum, concatenava em vez de unir — e o arquivo dobrava a cada reaplicação:
 28, 56, 112, 187.
 
-Nada disso precisava ter chegado ao push. Um arquivo que dobra é visível na primeira duplicação, e
-é isso que este portão vê.
+Um arquivo que dobra é visível na primeira duplicação, e é isso que este portão vê.
 
 AS DUAS RÉGUAS
 ---------------
@@ -22,10 +21,8 @@ AS DUAS RÉGUAS
 
   **Crescimento, 20% numa execução.** Dado que cresce por rotina cresce devagar — o log de buscas
   ganha alguns por cento por noite. Vinte por cento num passo é duplicação, não coleta.
-  Exceção medida (central, 30/10/2026): arquivo JSON de registros que passa de 20% mas cujos
-  registros únicos crescem ao menos tanto quanto os bytes, numa lista sem repetição, é leitura
-  nova (backfill do juiz), não duplicação. Arquivo concatenado a si mesmo não passa: os únicos não
-  crescem.
+  Exceções medidas: JSON cujos registros únicos crescem tanto quanto os bytes (30/10/2026) e log
+  .jsonl que só acrescenta (03/12/2026). Arquivo concatenado a si mesmo não passa em nenhuma.
 
 O que o portão NÃO cobra: o que está no `.gitignore`. `evidencias/` tem 4,1 GB e não é versionado;
 cobrar tamanho dele seria cobrar o que o git não carrega.
@@ -65,17 +62,12 @@ def _listas(obj) -> dict:
     if isinstance(obj, list):
         return {"": obj}
     if isinstance(obj, dict):
-        # 24/11/2026: retrato indexado por chave (`alertas/vigentes.json`: município → listas de alertas) não tem
-        # lista no topo; os registros são os itens das listas de cada chave. Em 18/11 os alertas foram de 4.024
-        # para 5.690 (+41%) e o arquivo de 1,0 para 1,3 MB (+34%): leitura nova, reprovada como duplicação.
+        # Retrato por chave (`alertas/vigentes.json`, 24/11/2026): os registros são os itens das listas de cada chave.
         aninhadas = {k: [[c, campo, i] for c, r in v.items() if isinstance(r, dict)
                          for campo, x in r.items() if isinstance(x, list) for i in x]
                      for k, v in obj.items() if isinstance(v, dict)}
-        # 01/12/2026: mapa por chave sem lista (`saude_desfechos/sih_por_municipio.json`: arquivo → grupo → município →
-        # mês → contagem). Cada valor final, pelo caminho de chaves, é um registro: num objeto o mesmo caminho não se
-        # repete, então só cresce com dado novo. O SIH ganhou os grupos J40–J47 e E40–E46 nos 2.508 arquivos
-        # (1,4 → 1,8 MB, +34%) e era reprovado como duplicação. Lista conta como um valor final só: lista repetida
-        # dentro de uma chave aumenta os bytes e não os caminhos.
+        # Mapa por chave sem lista (`sih_por_municipio.json`, 01/12/2026): cada caminho de chaves até um valor final é um
+        # registro, que num objeto não se repete; lista conta como um valor só (repeti-la aumenta bytes, não caminhos).
         def folhas(x, caminho):
             if isinstance(x, dict) and x:
                 for c, y in x.items():
@@ -136,11 +128,15 @@ def tamanhos_em(revisao: str) -> dict:
     return fora
 
 
+def acrescimo_de_log(antes: str, agora: str) -> bool:
+    """Log .jsonl: o novo começa pelo antigo e o acréscimo não é o antigo repetido (linha igual é outra tentativa). Pura."""
+    return bool(antes) and agora.startswith(antes) and agora[len(antes):] != antes
+
+
 def _json_em(revisao: str, caminho: str):
-    """O JSON do arquivo naquela revisão (o .jsonl, como lista das linhas), ou None se ilegível. Lê o git; não escreve."""
+    """O JSON do arquivo naquela revisão, ou None se não for JSON legível. Lê o git; não escreve."""
     try:
-        t = _git("show", f"{revisao}:{caminho}").stdout
-        return [json.loads(x) for x in t.splitlines() if x.strip()] if caminho.endswith(".jsonl") else json.loads(t)
+        return json.loads(_git("show", f"{revisao}:{caminho}").stdout)
     except ValueError:
         return None
 
@@ -161,6 +157,9 @@ def _autoteste() -> int:
     ok("a mensagem diz o tamanho",
        "187.0 MB" in acima_do_teto({"x.json": 187 * MB})[0])
     ok("árvore vazia não acusa nada", acima_do_teto({}) == [])
+    ok("log: acréscimo com linhas repetidas absolve; log concatenado a si mesmo e reescrita, não",
+       acrescimo_de_log("a\nb\n", "a\nb\nb\nc\n") and not acrescimo_de_log("a\nb\n", "a\nb\na\nb\n")
+       and not acrescimo_de_log("a\nb\n", "x\nb\nc\n"))
 
     # A primeira duplicação: 28 → 56. É aqui que o portão tinha de pegar, e pega.
     ok("dobrar é barrado",
@@ -235,8 +234,9 @@ def main(argv: list) -> int:
     antes = tamanhos_em(contra)
     if antes:
         def legitimo(caminho, taxa):
-            return caminho.endswith((".json", ".jsonl")) and novidade_real(
-                _json_em(contra, caminho), _json_em("HEAD", caminho), taxa)
+            if caminho.endswith(".jsonl"):
+                return acrescimo_de_log(*(_git("show", f"{r}:{caminho}").stdout for r in (contra, "HEAD")))
+            return caminho.endswith(".json") and novidade_real(_json_em(contra, caminho), _json_em("HEAD", caminho), taxa)
         problemas += cresceu_demais(antes, agora, legitimo=legitimo)
 
     if problemas:
