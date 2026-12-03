@@ -1,6 +1,6 @@
 {
  "_governanca": "RESPOSTA (v3.1 §3; Metodologia §32): contagens, frações e datas do que foi decretado depois, e — desde 15/09/2026 (§32.4) — o ÍNDICE de resposta 0–100, igual a 100 × fração da população (Censo 2022) em município sob decreto no ciclo. Sem faixa, sem peso; nunca combinado com o índice de antecipação (C17). Peso zero no MARÉ (portão verificar_resposta.py). Fatia 'evento observado' em_classificacao até o adaptador municipal existir (C16). Entre 04/07 e 25/10/2026 o decreto de emergência é a única porta de recurso federal e estadual que a lei deixa aberta (art. 73, VI, a).",
- "gerado_em": "02/12/2026",
+ "gerado_em": "03/12/2026",
  "frase_c18": "Entre 04/07 e 25/10/2026 o decreto de emergência é a única porta de recurso federal e estadual que a lei deixa aberta (art. 73, VI, a).",
  "municipios": {
   "5200050": {
@@ -1162,7 +1162,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 1
+   "dias_sem_reconhecimento": 2
   },
   "2200103": {
    "ibge": "2200103",
@@ -2100,7 +2100,7 @@
    "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 15
+   "dias_sem_reconhecimento": 16
   },
   "3200136": {
    "ibge": "3200136",
@@ -2639,7 +2639,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 5
+   "dias_sem_reconhecimento": 6
   },
   "4300406": {
    "ibge": "4300406",
@@ -5239,7 +5239,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 89
+   "dias_sem_reconhecimento": 90
   },
   "2700201": {
    "ibge": "2700201",
@@ -5855,7 +5855,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 54
+   "dias_sem_reconhecimento": 55
   },
   "4300661": {
    "ibge": "4300661",
@@ -6351,7 +6351,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 48
+   "dias_sem_reconhecimento": 49
   },
   "4300703": {
    "ibge": "4300703",
@@ -6437,7 +6437,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 84
+   "dias_sem_reconhecimento": 85
   },
   "2300804": {
    "ibge": "2300804",
@@ -9985,7 +9985,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 29
+   "dias_sem_reconhecimento": 30
   },
   "2301604": {
    "ibge": "2301604",
@@ -11579,7 +11579,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 15
+   "dias_sem_reconhecimento": 16
   },
   "3105103": {
    "ibge": "3105103",
@@ -12290,7 +12290,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 1
+   "dias_sem_reconhecimento": 2
   },
   "3505203": {
    "ibge": "3505203",
@@ -13155,7 +13155,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 2
+   "dias_sem_reconhecimento": 3
   },
   "2201200": {
    "ibge": "2201200",
@@ -13280,9 +13280,17 @@
      "data": "05/11/2026",
      "decreto": "Decreto nº 006",
      "hash": "c4e88bd6e445068a3e6a8907f5d4c20056f4d36be2dc74427d8082f193a14a85"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Amazonas (AAM))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=251&i=publicado_118999_2026-12-01_v1p1.pdf",
+     "data": "02/12/2026",
+     "decreto": "Decreto nº 567",
+     "hash": "532509f09d78a5233660cc08bd1c161ff0c39f47571439b779483408d7ba09be"
     }
    ],
-   "n_eventos": 3,
+   "n_eventos": 4,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -13926,7 +13934,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 8
+   "dias_sem_reconhecimento": 9
   },
   "5203302": {
    "ibge": "5203302",
@@ -15767,7 +15775,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 8
+   "dias_sem_reconhecimento": 9
   },
   "2302404": {
    "ibge": "2302404",
@@ -17625,21 +17633,34 @@
    "ibge": "2602308",
    "nome": "Bonito",
    "uf": "PE",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "02/12/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios de Pernambuco (AMUPE))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=365&i=publicado_115951_2026-12-01_v1p1.pdf",
+     "data": "02/12/2026",
+     "decreto": "Decreto nº 71/2026",
+     "hash": "df6fc4b4c0c52d4bab6441535749c4e86cb281e17a6e535d21b0649f78e68ed4"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 1
   },
   "2904050": {
    "ibge": "2904050",
@@ -17944,7 +17965,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 1
+   "dias_sem_reconhecimento": 2
   },
   "2904100": {
    "ibge": "2904100",
@@ -18533,7 +18554,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 126
+   "dias_sem_reconhecimento": 127
   },
   "3108701": {
    "ibge": "3108701",
@@ -18854,7 +18875,7 @@
    "n_eventos": 11,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 112
+   "dias_sem_reconhecimento": 113
   },
   "3108602": {
    "ibge": "3108602",
@@ -19554,7 +19575,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 111
+   "dias_sem_reconhecimento": 112
   },
   "3109006": {
    "ibge": "3109006",
@@ -20334,9 +20355,17 @@
      "data": "01/12/2026",
      "decreto": "Decreto nº 064/2026",
      "hash": "1b150af750bb5554a3ab290211eaa1a98ecbbd325df82d5b17f00e71aad72294"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Amazonas (AAM))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=251&i=publicado_118999_2026-12-01_v1p1.pdf",
+     "data": "02/12/2026",
+     "decreto": "Decreto nº 064/2026",
+     "hash": "532509f09d78a5233660cc08bd1c161ff0c39f47571439b779483408d7ba09be"
     }
    ],
-   "n_eventos": 3,
+   "n_eventos": 4,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -20811,7 +20840,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 23
+   "dias_sem_reconhecimento": 24
   },
   "5102504": {
    "ibge": "5102504",
@@ -21913,7 +21942,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 54
+   "dias_sem_reconhecimento": 55
   },
   "3110103": {
    "ibge": "3110103",
@@ -23336,7 +23365,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 40
+   "dias_sem_reconhecimento": 41
   },
   "3111002": {
    "ibge": "3111002",
@@ -24523,7 +24552,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 14
+   "dias_sem_reconhecimento": 15
   },
   "5204904": {
    "ibge": "5204904",
@@ -26157,7 +26186,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 2
+   "dias_sem_reconhecimento": 3
   },
   "4104501": {
    "ibge": "4104501",
@@ -26793,7 +26822,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 64
+   "dias_sem_reconhecimento": 65
   },
   "3112653": {
    "ibge": "3112653",
@@ -27180,7 +27209,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 22
+   "dias_sem_reconhecimento": 23
   },
   "2202505": {
    "ibge": "2202505",
@@ -27334,7 +27363,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 23
+   "dias_sem_reconhecimento": 24
   },
   "3113107": {
    "ibge": "3113107",
@@ -28222,7 +28251,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 23
+   "dias_sem_reconhecimento": 24
   },
   "3113800": {
    "ibge": "3113800",
@@ -29617,7 +29646,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 37
+   "dias_sem_reconhecimento": 38
   },
   "3115359": {
    "ibge": "3115359",
@@ -31965,7 +31994,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 126
+   "dias_sem_reconhecimento": 127
   },
   "3116308": {
    "ibge": "3116308",
@@ -32773,7 +32802,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 96
+   "dias_sem_reconhecimento": 97
   },
   "3512100": {
    "ibge": "3512100",
@@ -33052,7 +33081,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 2
+   "dias_sem_reconhecimento": 3
   },
   "3117009": {
    "ibge": "3117009",
@@ -33925,7 +33954,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 1
+   "dias_sem_reconhecimento": 2
   },
   "3118007": {
    "ibge": "3118007",
@@ -34180,7 +34209,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 149
+   "dias_sem_reconhecimento": 150
   },
   "4106209": {
    "ibge": "4106209",
@@ -35168,7 +35197,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 28
+   "dias_sem_reconhecimento": 29
   },
   "3119708": {
    "ibge": "3119708",
@@ -35361,7 +35390,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 19
+   "dias_sem_reconhecimento": 20
   },
   "2909307": {
    "ibge": "2909307",
@@ -36221,7 +36250,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 50
+   "dias_sem_reconhecimento": 51
   },
   "2203008": {
    "ibge": "2203008",
@@ -36428,7 +36457,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 22
+   "dias_sem_reconhecimento": 23
   },
   "2909703": {
    "ibge": "2909703",
@@ -36561,7 +36590,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "2304251": {
    "ibge": "2304251",
@@ -36904,7 +36933,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 15
+   "dias_sem_reconhecimento": 16
   },
   "4306205": {
    "ibge": "4306205",
@@ -38817,7 +38846,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 57
+   "dias_sem_reconhecimento": 58
   },
   "3121704": {
    "ibge": "3121704",
@@ -39118,7 +39147,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "5208301": {
    "ibge": "5208301",
@@ -40254,7 +40283,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 23
+   "dias_sem_reconhecimento": 24
   },
   "3514304": {
    "ibge": "3514304",
@@ -40540,7 +40569,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 1
+   "dias_sem_reconhecimento": 2
   },
   "2505808": {
    "ibge": "2505808",
@@ -41357,7 +41386,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 1
+   "dias_sem_reconhecimento": 2
   },
   "4107504": {
    "ibge": "4107504",
@@ -42645,7 +42674,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 19
+   "dias_sem_reconhecimento": 20
   },
   "3124500": {
    "ibge": "3124500",
@@ -43220,7 +43249,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 68
+   "dias_sem_reconhecimento": 69
   },
   "5207535": {
    "ibge": "5207535",
@@ -44561,7 +44590,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 2
+   "dias_sem_reconhecimento": 3
   },
   "4205357": {
    "ibge": "4205357",
@@ -46923,7 +46952,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "3516705": {
    "ibge": "3516705",
@@ -47407,7 +47436,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 149
+   "dias_sem_reconhecimento": 150
   },
   "2802502": {
    "ibge": "2802502",
@@ -48910,7 +48939,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 21
+   "dias_sem_reconhecimento": 22
   },
   "2606309": {
    "ibge": "2606309",
@@ -49255,7 +49284,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "2204501": {
    "ibge": "2204501",
@@ -49316,7 +49345,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 49
+   "dias_sem_reconhecimento": 50
   },
   "3517208": {
    "ibge": "3517208",
@@ -49631,7 +49660,7 @@
    "n_eventos": 2,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 14
+   "dias_sem_reconhecimento": 15
   },
   "2911709": {
    "ibge": "2911709",
@@ -50199,7 +50228,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 58
+   "dias_sem_reconhecimento": 59
   },
   "3518008": {
    "ibge": "3518008",
@@ -50335,7 +50364,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 16
+   "dias_sem_reconhecimento": 17
   },
   "3518107": {
    "ibge": "3518107",
@@ -53459,7 +53488,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 7
+   "dias_sem_reconhecimento": 8
   },
   "3520202": {
    "ibge": "3520202",
@@ -55989,7 +56018,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 71
+   "dias_sem_reconhecimento": 72
   },
   "2306009": {
    "ibge": "2306009",
@@ -56393,7 +56422,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 89
+   "dias_sem_reconhecimento": 90
   },
   "4207858": {
    "ibge": "4207858",
@@ -56594,7 +56623,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 8
+   "dias_sem_reconhecimento": 9
   },
   "2204907": {
    "ibge": "2204907",
@@ -57734,7 +57763,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 27
+   "dias_sem_reconhecimento": 28
   },
   "2404853": {
    "ibge": "2404853",
@@ -58146,7 +58175,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 7
+   "dias_sem_reconhecimento": 8
   },
   "2915809": {
    "ibge": "2915809",
@@ -58857,7 +58886,7 @@
    "n_eventos": 1,
    "declaracao": "estado_de_calamidade_publica",
    "nivel_intensidade": "III",
-   "dias_sem_reconhecimento": 26
+   "dias_sem_reconhecimento": 27
   },
   "3133600": {
    "ibge": "3133600",
@@ -59618,7 +59647,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 2
+   "dias_sem_reconhecimento": 3
   },
   "2916807": {
    "ibge": "2916807",
@@ -60019,7 +60048,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 135
+   "dias_sem_reconhecimento": 136
   },
   "1600253": {
    "ibge": "1600253",
@@ -60790,7 +60819,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 47
+   "dias_sem_reconhecimento": 48
   },
   "4111506": {
    "ibge": "4111506",
@@ -61139,7 +61168,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 126
+   "dias_sem_reconhecimento": 127
   },
   "3134608": {
    "ibge": "3134608",
@@ -61746,7 +61775,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 15
+   "dias_sem_reconhecimento": 16
   },
   "3135001": {
    "ibge": "3135001",
@@ -61904,7 +61933,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 19
+   "dias_sem_reconhecimento": 20
   },
   "2306702": {
    "ibge": "2306702",
@@ -62642,21 +62671,34 @@
    "ibge": "2405405",
    "nome": "Japi",
    "uf": "RN",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "02/12/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio Grande do Norte (FEMURN))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=296&i=publicado_117729_2026-12-01_v1p1.pdf",
+     "data": "02/12/2026",
+     "decreto": "Decreto nº 025/2026",
+     "hash": "2df5336a4d51f316fa2901d473d9fc21f0934cba7148b8b93bd2a778bf6bdf14"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 1
   },
   "4112306": {
    "ibge": "4112306",
@@ -64279,7 +64321,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 37
+   "dias_sem_reconhecimento": 38
   },
   "3203130": {
    "ibge": "3203130",
@@ -65315,7 +65357,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 23
+   "dias_sem_reconhecimento": 24
   },
   "2406155": {
    "ibge": "2406155",
@@ -65348,7 +65390,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 61
+   "dias_sem_reconhecimento": 62
   },
   "2703908": {
    "ibge": "2703908",
@@ -65481,7 +65523,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 8
+   "dias_sem_reconhecimento": 9
   },
   "4209177": {
    "ibge": "4209177",
@@ -65755,7 +65797,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 13
+   "dias_sem_reconhecimento": 14
   },
   "3136900": {
    "ibge": "3136900",
@@ -65832,9 +65874,17 @@
      "data": "09/11/2026",
      "decreto": "Portaria SEDEC/MIDR nº 3.882",
      "hash": "3d2af0493bea1d9e9cdc197623fb27f57685ce2760176e65368279d84347056d"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Pará (FAMEP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=329&i=publicado_117221_2026-12-01_v1p1.pdf",
+     "data": "02/12/2026",
+     "decreto": "Decreto nº 6.962",
+     "hash": "6cacbc53163d644263f6d742975c1946ce090d85d646339be9db5baada9ae308"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -66381,7 +66431,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 35
+   "dias_sem_reconhecimento": 36
   },
   "2508109": {
    "ibge": "2508109",
@@ -66734,7 +66784,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 33
+   "dias_sem_reconhecimento": 34
   },
   "2105922": {
    "ibge": "2105922",
@@ -67511,7 +67561,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 44
+   "dias_sem_reconhecimento": 45
   },
   "2919009": {
    "ibge": "2919009",
@@ -67907,7 +67957,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "3138005": {
    "ibge": "3138005",
@@ -67940,7 +67990,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 58
+   "dias_sem_reconhecimento": 59
   },
   "4113254": {
    "ibge": "4113254",
@@ -68292,7 +68342,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 77
+   "dias_sem_reconhecimento": 78
   },
   "3138203": {
    "ibge": "3138203",
@@ -69690,7 +69740,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 22
+   "dias_sem_reconhecimento": 23
   },
   "3527702": {
    "ibge": "3527702",
@@ -71178,7 +71228,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "2508802": {
    "ibge": "2508802",
@@ -71762,7 +71812,7 @@
    "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 48
+   "dias_sem_reconhecimento": 49
   },
   "3139409": {
    "ibge": "3139409",
@@ -71885,7 +71935,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 84
+   "dias_sem_reconhecimento": 85
   },
   "4114500": {
    "ibge": "4114500",
@@ -72762,7 +72812,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 26
+   "dias_sem_reconhecimento": 27
   },
   "4210506": {
    "ibge": "4210506",
@@ -73166,21 +73216,34 @@
    "ibge": "3139904",
    "nome": "Maria da Fé",
    "uf": "MG",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "02/12/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios Mineiros (AMM-MG))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=182&i=publicado_118491_2026-12-01_v1p1.pdf",
+     "data": "02/12/2026",
+     "decreto": "Decreto nº 4.923",
+     "hash": "45122a2a16153fd2347807cd73c7ad4759228df4b898486c3a49c3eecf2769c1"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 1
   },
   "4114708": {
    "ibge": "4114708",
@@ -74735,7 +74798,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "2509370": {
    "ibge": "2509370",
@@ -75292,9 +75355,17 @@
      "data": "19/11/2026",
      "decreto": "Decreto nº 1.445/2026",
      "hash": "bf7e5bfa01bba07fe704dae04228049a5edfc15f73b0d14bae77712da63f7e8f"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio Grande do Sul (FAMURS))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117983_2026-12-01_v1p1.pdf",
+     "data": "02/12/2026",
+     "decreto": "Decreto nº 1.447/2026",
+     "hash": "166257854587783f231ee0b0f1a185a9cf04224e028cc690771d79930f15b5b8"
     }
    ],
-   "n_eventos": 3,
+   "n_eventos": 4,
    "declaracao": "estado_de_calamidade_publica",
    "nivel_intensidade": "III",
    "dias_sem_reconhecimento": null
@@ -75588,21 +75659,34 @@
    "ibge": "3302809",
    "nome": "Mendes",
    "uf": "RJ",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "02/12/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio de Janeiro (AEMERJ))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=265&i=publicado_129092_2026-12-02_v1p1.pdf",
+     "data": "02/12/2026",
+     "decreto": "Decreto nº 305/2026",
+     "hash": "002c6443c2552f670b7e60e3ec69211c47124a275f18956dbdedc91a525cea4a"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 1
   },
   "3141504": {
    "ibge": "3141504",
@@ -76154,7 +76238,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 5
+   "dias_sem_reconhecimento": 6
   },
   "4312252": {
    "ibge": "4312252",
@@ -77328,7 +77412,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 5
+   "dias_sem_reconhecimento": 6
   },
   "3530904": {
    "ibge": "3530904",
@@ -78262,7 +78346,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 69
+   "dias_sem_reconhecimento": 70
   },
   "1101401": {
    "ibge": "1101401",
@@ -79383,7 +79467,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 68
+   "dias_sem_reconhecimento": 69
   },
   "3532058": {
    "ibge": "3532058",
@@ -79884,21 +79968,34 @@
    "ibge": "3203700",
    "nome": "Muniz Freire",
    "uf": "ES",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "03/12/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário Oficial dos Municípios do Espírito Santo (DOM/ES, AMUNES)",
+     "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11700",
+     "data": "03/12/2026",
+     "decreto": "Decreto municipal nº 11.677/2026",
+     "hash": "b5278e32f6fc1ce0e0e509a0aa33dd54f5e6cb95780cd48305e5f003f99d8b63"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 0
   },
   "2922250": {
    "ibge": "2922250",
@@ -80044,7 +80141,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 37
+   "dias_sem_reconhecimento": 38
   },
   "1713957": {
    "ibge": "1713957",
@@ -80908,7 +81005,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 22
+   "dias_sem_reconhecimento": 23
   },
   "2922607": {
    "ibge": "2922607",
@@ -82203,7 +82300,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 44
+   "dias_sem_reconhecimento": 45
   },
   "4313037": {
    "ibge": "4313037",
@@ -86083,7 +86180,7 @@
    "n_eventos": 1,
    "declaracao": "estado_de_calamidade_publica",
    "nivel_intensidade": "III",
-   "dias_sem_reconhecimento": 142
+   "dias_sem_reconhecimento": 143
   },
   "4117404": {
    "ibge": "4117404",
@@ -86552,7 +86649,7 @@
    "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 68
+   "dias_sem_reconhecimento": 69
   },
   "3534906": {
    "ibge": "3534906",
@@ -87196,7 +87293,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 34
+   "dias_sem_reconhecimento": 35
   },
   "3535002": {
    "ibge": "3535002",
@@ -87449,7 +87546,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 2
+   "dias_sem_reconhecimento": 3
   },
   "1721000": {
    "ibge": "1721000",
@@ -87977,7 +88074,7 @@
    "n_eventos": 4,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 106
+   "dias_sem_reconhecimento": 107
   },
   "4313805": {
    "ibge": "4313805",
@@ -88701,21 +88798,34 @@
    "ibge": "3147303",
    "nome": "Paraisópolis",
    "uf": "MG",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "02/12/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios Mineiros (AMM-MG))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=182&i=publicado_118491_2026-12-01_v1p1.pdf",
+     "data": "02/12/2026",
+     "decreto": "Decreto nº 4.842",
+     "hash": "45122a2a16153fd2347807cd73c7ad4759228df4b898486c3a49c3eecf2769c1"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 1
   },
   "2310308": {
    "ibge": "2310308",
@@ -89418,7 +89528,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 69
+   "dias_sem_reconhecimento": 70
   },
   "1101450": {
    "ibge": "1101450",
@@ -91006,7 +91116,7 @@
    "n_eventos": 1,
    "declaracao": "estado_de_calamidade_publica",
    "nivel_intensidade": "III",
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "2706604": {
    "ibge": "2706604",
@@ -91610,7 +91720,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 22
+   "dias_sem_reconhecimento": 23
   },
   "2409605": {
    "ibge": "2409605",
@@ -93462,7 +93572,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 71
+   "dias_sem_reconhecimento": 72
   },
   "3150158": {
    "ibge": "3150158",
@@ -94644,7 +94754,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 34
+   "dias_sem_reconhecimento": 35
   },
   "2310902": {
    "ibge": "2310902",
@@ -95123,7 +95233,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 13
+   "dias_sem_reconhecimento": 14
   },
   "2108801": {
    "ibge": "2108801",
@@ -96203,7 +96313,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 70
+   "dias_sem_reconhecimento": 71
   },
   "3539806": {
    "ibge": "3539806",
@@ -97485,7 +97595,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 26
+   "dias_sem_reconhecimento": 27
   },
   "2410207": {
    "ibge": "2410207",
@@ -97758,7 +97868,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 134
+   "dias_sem_reconhecimento": 135
   },
   "5106778": {
    "ibge": "5106778",
@@ -99014,7 +99124,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 42
+   "dias_sem_reconhecimento": 43
   },
   "4120333": {
    "ibge": "4120333",
@@ -99561,7 +99671,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 59
+   "dias_sem_reconhecimento": 60
   },
   "1303536": {
    "ibge": "1303536",
@@ -100980,10 +101090,11 @@
    "primeiro_decreto": "06/05/2026",
    "primeiro_reconhecimento": "06/07/2026",
    "tipos": [
-    "reconhecimento_federal"
+    "reconhecimento_federal",
+    "SE"
    ],
    "reconhecido": true,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": true,
    "evento_observado": "em_classificacao",
    "evento_declarado": [
@@ -101007,9 +101118,17 @@
      "data": "27/08/2026",
      "decreto": "Portaria SEDEC/MIDR nº 2.796",
      "hash": "dd44a759177a8ebdc880a43cf03cca3832f7116a93429bf0d1e2dab8551fc99f"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio Grande do Sul (FAMURS))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_117983_2026-12-01_v1p1.pdf",
+     "data": "02/12/2026",
+     "decreto": "Decreto nº 1.235",
+     "hash": "166257854587783f231ee0b0f1a185a9cf04224e028cc690771d79930f15b5b8"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -101168,7 +101287,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 8
+   "dias_sem_reconhecimento": 9
   },
   "2611507": {
    "ibge": "2611507",
@@ -103533,7 +103652,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 23
+   "dias_sem_reconhecimento": 24
   },
   "3543204": {
    "ibge": "3543204",
@@ -104785,7 +104904,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 58
+   "dias_sem_reconhecimento": 59
   },
   "3155306": {
    "ibge": "3155306",
@@ -105745,7 +105864,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 7
+   "dias_sem_reconhecimento": 8
   },
   "4316006": {
    "ibge": "4316006",
@@ -106002,7 +106121,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 37
+   "dias_sem_reconhecimento": 38
   },
   "1506187": {
    "ibge": "1506187",
@@ -107017,7 +107136,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 2
+   "dias_sem_reconhecimento": 3
   },
   "2612208": {
    "ibge": "2612208",
@@ -107454,7 +107573,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "4123006": {
    "ibge": "4123006",
@@ -107495,7 +107614,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 5
+   "dias_sem_reconhecimento": 6
   },
   "3545407": {
    "ibge": "3545407",
@@ -108331,7 +108450,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "3546108": {
    "ibge": "3546108",
@@ -108686,7 +108805,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 40
+   "dias_sem_reconhecimento": 41
   },
   "3157377": {
    "ibge": "3157377",
@@ -109701,7 +109820,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 42
+   "dias_sem_reconhecimento": 43
   },
   "3546900": {
    "ibge": "3546900",
@@ -110971,7 +111090,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 117
+   "dias_sem_reconhecimento": 118
   },
   "3159704": {
    "ibge": "3159704",
@@ -111730,7 +111849,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 70
+   "dias_sem_reconhecimento": 71
   },
   "3547205": {
    "ibge": "3547205",
@@ -112817,7 +112936,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 27
+   "dias_sem_reconhecimento": 28
   },
   "3547908": {
    "ibge": "3547908",
@@ -114634,7 +114753,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 1
+   "dias_sem_reconhecimento": 2
   },
   "2806800": {
    "ibge": "2806800",
@@ -115205,7 +115324,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 120
+   "dias_sem_reconhecimento": 121
   },
   "2513984": {
    "ibge": "2513984",
@@ -116213,7 +116332,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 27
+   "dias_sem_reconhecimento": 28
   },
   "4318408": {
    "ibge": "4318408",
@@ -116287,7 +116406,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 19
+   "dias_sem_reconhecimento": 20
   },
   "4124806": {
    "ibge": "4124806",
@@ -116320,7 +116439,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 2
+   "dias_sem_reconhecimento": 3
   },
   "2613206": {
    "ibge": "2613206",
@@ -117423,7 +117542,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 14
+   "dias_sem_reconhecimento": 15
   },
   "4216404": {
    "ibge": "4216404",
@@ -117496,7 +117615,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 26
+   "dias_sem_reconhecimento": 27
   },
   "2111102": {
    "ibge": "2111102",
@@ -119177,7 +119296,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 16
+   "dias_sem_reconhecimento": 17
   },
   "5107107": {
    "ibge": "5107107",
@@ -119859,7 +119978,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 29
+   "dias_sem_reconhecimento": 30
   },
   "4319109": {
    "ibge": "4319109",
@@ -120003,7 +120122,7 @@
    "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 35
+   "dias_sem_reconhecimento": 36
   },
   "2412500": {
    "ibge": "2412500",
@@ -120169,7 +120288,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 76
+   "dias_sem_reconhecimento": 77
   },
   "2807006": {
    "ibge": "2807006",
@@ -120370,7 +120489,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 50
+   "dias_sem_reconhecimento": 51
   },
   "4125704": {
    "ibge": "4125704",
@@ -120729,7 +120848,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 22
+   "dias_sem_reconhecimento": 23
   },
   "2412708": {
    "ibge": "2412708",
@@ -122187,7 +122306,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 26
+   "dias_sem_reconhecimento": 27
   },
   "1720499": {
    "ibge": "1720499",
@@ -122561,7 +122680,7 @@
    "n_eventos": 2,
    "declaracao": "estado_de_calamidade_publica",
    "nivel_intensidade": "III",
-   "dias_sem_reconhecimento": 23
+   "dias_sem_reconhecimento": 24
   },
   "3165404": {
    "ibge": "3165404",
@@ -126225,7 +126344,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 8
+   "dias_sem_reconhecimento": 9
   },
   "4320800": {
    "ibge": "4320800",
@@ -126816,7 +126935,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 6
+   "dias_sem_reconhecimento": 7
   },
   "2614501": {
    "ibge": "2614501",
@@ -127035,7 +127154,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 8
+   "dias_sem_reconhecimento": 9
   },
   "2614600": {
    "ibge": "2614600",
@@ -127528,7 +127647,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 22
+   "dias_sem_reconhecimento": 23
   },
   "3553203": {
    "ibge": "3553203",
@@ -127601,7 +127720,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 65
+   "dias_sem_reconhecimento": 66
   },
   "4126678": {
    "ibge": "4126678",
@@ -128152,7 +128271,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 26
+   "dias_sem_reconhecimento": 27
   },
   "2931202": {
    "ibge": "2931202",
@@ -129056,7 +129175,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 29
+   "dias_sem_reconhecimento": 30
   },
   "3168507": {
    "ibge": "3168507",
@@ -129762,7 +129881,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 22
+   "dias_sem_reconhecimento": 23
   },
   "4127403": {
    "ibge": "4127403",
@@ -130121,7 +130240,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 19
+   "dias_sem_reconhecimento": 20
   },
   "2615300": {
    "ibge": "2615300",
@@ -130785,7 +130904,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 20
+   "dias_sem_reconhecimento": 21
   },
   "3554656": {
    "ibge": "3554656",
@@ -132554,7 +132673,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 5
+   "dias_sem_reconhecimento": 6
   },
   "2615904": {
    "ibge": "2615904",
@@ -134402,7 +134521,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 1
+   "dias_sem_reconhecimento": 2
   },
   "2932705": {
    "ibge": "2932705",
@@ -135643,7 +135762,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 97
+   "dias_sem_reconhecimento": 98
   },
   "2933158": {
    "ibge": "2933158",
@@ -135815,21 +135934,34 @@
    "ibge": "3205069",
    "nome": "Venda Nova do Imigrante",
    "uf": "ES",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "03/12/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário Oficial dos Municípios do Espírito Santo (DOM/ES, AMUNES)",
+     "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11700",
+     "data": "03/12/2026",
+     "decreto": "Decreto municipal nº 5.561/2026",
+     "hash": "b5278e32f6fc1ce0e0e509a0aa33dd54f5e6cb95780cd48305e5f003f99d8b63"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 0
   },
   "2414753": {
    "ibge": "2414753",
@@ -136050,7 +136182,7 @@
    "n_eventos": 1,
    "declaracao": "estado_de_calamidade_publica",
    "nivel_intensidade": "III",
-   "dias_sem_reconhecimento": 82
+   "dias_sem_reconhecimento": 83
   },
   "4128559": {
    "ibge": "4128559",
@@ -136103,7 +136235,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 85
+   "dias_sem_reconhecimento": 86
   },
   "4322806": {
    "ibge": "4322806",
@@ -137291,7 +137423,7 @@
    "n_eventos": 1,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 117
+   "dias_sem_reconhecimento": 118
   },
   "3556800": {
    "ibge": "3556800",
@@ -137324,7 +137456,7 @@
    "n_eventos": 1,
    "declaracao": null,
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": 15
+   "dias_sem_reconhecimento": 16
   },
   "3171600": {
    "ibge": "3171600",

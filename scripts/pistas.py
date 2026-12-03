@@ -151,7 +151,7 @@ def dias_na_fila(p: dict, hoje_iso: str):
     return None if d is None else (dt.date.fromisoformat(hoje_iso) - d).days
 
 
-from buscador2 import sem_acento as _sem_acento   # minúsculas e sem acento; uma cópia só (02/12/2026)
+from buscador2 import sem_acento as _sem_acento, eh_redirecionador, classe_da_pista, url_normalizada, rotulo_no_lugar_do_municipio  # uma cópia só (02/12/2026)
 
 
 def classificar_tipo(pista: dict) -> str:
@@ -187,7 +187,6 @@ def resolver_url_final(pista: dict) -> str:
     HTTP em mão. Aqui só se aproveita o que já veio (`url_final`, ou `url` quando ela não é
     redirecionador) e se recusa o resto com motivo.
     """
-    from buscador2 import eh_redirecionador
     from verificar_pista_imprensa import url_dentro_do_segmento
     p = pista or {}
     for campo in ("url_final", "url_veiculo", "url"):
@@ -291,7 +290,6 @@ def normalizar(pista: dict, origem: str = "") -> dict:
     # e `validar_pista` só recusa o campo vazio. Corte desalinhado é pior que pista perdida.
     p["data"] = resolver_data(p)
     p["tipo"] = classificar_tipo(p)
-    from buscador2 import classe_da_pista
     classe, _ = classe_da_pista(p)
     p["entrada"] = classe or ("rota" if p["origem"] == "imprensa" else "")
     # 22/10/2026: o trecho de Diário Oficial traz CPF de terceiros (prefeito, servidor); a pista vai a
@@ -310,20 +308,19 @@ def motivo_de_recusa(pista: dict, existentes: list = None) -> str:
     aqui criaria duas verdades, que é o defeito que este módulo existe para fechar.
     """
     from coletores_base import validar_pista
-    import buscador2
-    if buscador2.rotulo_no_lugar_do_municipio(pista.get("municipio")):
+    if rotulo_no_lugar_do_municipio(pista.get("municipio")):
         return (f"rótulo de setor no campo município ({pista.get('municipio')!r}): consulta "
                 f"estadual vai por UF (B1)")
-    if not pista.get("url_final") and buscador2.eh_redirecionador(pista.get("url")):
+    if not pista.get("url_final") and eh_redirecionador(pista.get("url")):
         return "redirecionamento não resolvido (B2): sem url_final, só o agregador"
-    norm = buscador2.url_normalizada(pista.get("url_final"))
+    norm = url_normalizada(pista.get("url_final"))
     if norm and norm in _indice_de_urls(existentes or []):
         return "repetida: mesma URL normalizada já na fila (B11)"
     ok, motivo = validar_pista(pista, existentes or [])
     if not ok:
         return motivo
     if not pista.get("entrada"):
-        classe, por_que = buscador2.classe_da_pista(pista)
+        classe, por_que = classe_da_pista(pista)
         if not classe:
             return f"fora da entrada do Buscador 2 (B3/B8): {por_que}"
     # 09/10/2026 (A1-13). O esquema declara nove origens válidas e NADA conferia isso na gravação.
@@ -347,7 +344,6 @@ _INDICE = {}
 def _indice_de_urls(lista: list) -> set:
     """As URLs normalizadas da fila (B11), calculadas uma vez por lista e estendidas quando ela cresce:
     a fila tem 31 mil pistas, e normalizá-las a cada pista nova custaria minutos por rodada."""
-    from buscador2 import url_normalizada
     guardada, n, vistos = _INDICE.get("fila", (None, 0, None))
     if guardada is not lista or n > len(lista):
         n, vistos = 0, set()
@@ -370,7 +366,6 @@ def _entrar(normal: dict, hoje: str) -> None:
 
 def _somar_repeticao(lista: list, normal: dict) -> None:
     """B11: a repetição soma contagem na pista que já está na fila, nunca outra pista."""
-    from buscador2 import url_normalizada
     alvo = url_normalizada(normal.get("url_final"))
     for p in lista:
         if url_normalizada(p.get("url_final") or p.get("url")) == alvo:

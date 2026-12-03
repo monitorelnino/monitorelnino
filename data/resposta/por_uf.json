@@ -1,16 +1,16 @@
 {
  "_governanca": "RESPOSTA (v3.1 §3; Metodologia §32): contagens, frações e datas do que foi decretado depois, e — desde 15/09/2026 (§32.4) — o ÍNDICE de resposta 0–100, igual a 100 × fração da população (Censo 2022) em município sob decreto no ciclo. Sem faixa, sem peso; nunca combinado com o índice de antecipação (C17). Peso zero no MARÉ (portão verificar_resposta.py). Fatia 'evento observado' em_classificacao até o adaptador municipal existir (C16). Entre 04/07 e 25/10/2026 o decreto de emergência é a única porta de recurso federal e estadual que a lei deixa aberta (art. 73, VI, a).",
- "gerado_em": "02/12/2026",
+ "gerado_em": "03/12/2026",
  "frase_c18": "Entre 04/07 e 25/10/2026 o decreto de emergência é a única porta de recurso federal e estadual que a lei deixa aberta (art. 73, VI, a).",
  "inicio_ciclo": "29/06/2026",
  "nacional": {
-  "n_municipios": 1599,
+  "n_municipios": 1606,
   "total_municipios": 5571,
-  "fracao_municipios": 0.287,
-  "pop_sob_decreto": 51866158,
+  "fracao_municipios": 0.2883,
+  "pop_sob_decreto": 52002929,
   "pop_total": 203062512,
-  "fracao_populacao": 0.2554,
-  "indice": 25.5,
+  "fracao_populacao": 0.2561,
+  "indice": 25.6,
   "primeiro_decreto": "29/06/2026",
   "prazo_reconhecimento": {
    "n": 1446,
@@ -20,7 +20,7 @@
    "p90": 29.0
   },
   "reconhecidos": 1446,
-  "decretados_sem_reconhecimento": 153
+  "decretados_sem_reconhecimento": 160
  },
  "uf": {
   "AC": {
@@ -122,7 +122,7 @@
     "fogo": 17,
     "outro_declarado": 1,
     "seca": 37,
-    "sem_tipo_informado": 68,
+    "sem_tipo_informado": 70,
     "vendaval": 2
    },
    "evento_mais_declarado": [
@@ -271,13 +271,13 @@
    ]
   },
   "ES": {
-   "n_municipios": 7,
+   "n_municipios": 9,
    "total_municipios": 78,
-   "fracao_municipios": 0.0897,
-   "pop_sob_decreto": 135973,
+   "fracao_municipios": 0.1154,
+   "pop_sob_decreto": 177957,
    "pop_uf": 3833486,
-   "fracao_populacao": 0.0355,
-   "indice": 3.5,
+   "fracao_populacao": 0.0464,
+   "indice": 4.6,
    "primeiro_decreto": "21/10/2026",
    "primeiro_reconhecimento": null,
    "prazo_reconhecimento": {
@@ -290,14 +290,14 @@
    "fatias": {
     "apos_evento": 0,
     "antes_com_previsao": 0,
-    "em_classificacao": 7
+    "em_classificacao": 9
    },
    "tons": {
     "reconhecido": 0,
-    "decretado_sem_reconhecimento": 7
+    "decretado_sem_reconhecimento": 9
    },
    "eventos_declarados": {
-    "sem_tipo_informado": 9
+    "sem_tipo_informado": 11
    },
    "evento_mais_declarado": null
   },
@@ -375,13 +375,13 @@
    ]
   },
   "MG": {
-   "n_municipios": 181,
+   "n_municipios": 183,
    "total_municipios": 853,
-   "fracao_municipios": 0.2122,
-   "pop_sob_decreto": 4798770,
+   "fracao_municipios": 0.2145,
+   "pop_sob_decreto": 4833462,
    "pop_uf": 20538718,
-   "fracao_populacao": 0.2336,
-   "indice": 23.4,
+   "fracao_populacao": 0.2353,
+   "indice": 23.5,
    "primeiro_decreto": "01/07/2026",
    "primeiro_reconhecimento": "30/06/2026",
    "prazo_reconhecimento": {
@@ -394,18 +394,18 @@
    "fatias": {
     "apos_evento": 0,
     "antes_com_previsao": 0,
-    "em_classificacao": 181
+    "em_classificacao": 183
    },
    "tons": {
     "reconhecido": 171,
-    "decretado_sem_reconhecimento": 10
+    "decretado_sem_reconhecimento": 12
    },
    "eventos_declarados": {
     "chuva": 19,
     "fogo": 2,
     "outro_declarado": 3,
     "seca": 139,
-    "sem_tipo_informado": 23,
+    "sem_tipo_informado": 25,
     "vendaval": 19
    },
    "evento_mais_declarado": [
@@ -514,7 +514,7 @@
     "fogo": 103,
     "outro_declarado": 3,
     "seca": 33,
-    "sem_tipo_informado": 23,
+    "sem_tipo_informado": 24,
     "vendaval": 1
    },
    "evento_mais_declarado": [
@@ -557,13 +557,13 @@
    ]
   },
   "PE": {
-   "n_municipios": 115,
+   "n_municipios": 116,
    "total_municipios": 185,
-   "fracao_municipios": 0.6216,
-   "pop_sob_decreto": 3991325,
+   "fracao_municipios": 0.627,
+   "pop_sob_decreto": 4028801,
    "pop_uf": 9058155,
-   "fracao_populacao": 0.4406,
-   "indice": 44.1,
+   "fracao_populacao": 0.4448,
+   "indice": 44.5,
    "primeiro_decreto": "29/06/2026",
    "primeiro_reconhecimento": "30/06/2026",
    "prazo_reconhecimento": {
@@ -576,16 +576,16 @@
    "fatias": {
     "apos_evento": 0,
     "antes_com_previsao": 0,
-    "em_classificacao": 115
+    "em_classificacao": 116
    },
    "tons": {
     "reconhecido": 108,
-    "decretado_sem_reconhecimento": 7
+    "decretado_sem_reconhecimento": 8
    },
    "eventos_declarados": {
     "chuva": 6,
     "seca": 34,
-    "sem_tipo_informado": 84
+    "sem_tipo_informado": 85
    },
    "evento_mais_declarado": [
     "seca"
@@ -661,13 +661,13 @@
    ]
   },
   "RJ": {
-   "n_municipios": 7,
+   "n_municipios": 8,
    "total_municipios": 92,
-   "fracao_municipios": 0.0761,
-   "pop_sob_decreto": 175393,
+   "fracao_municipios": 0.087,
+   "pop_sob_decreto": 192895,
    "pop_uf": 16054524,
-   "fracao_populacao": 0.0109,
-   "indice": 1.1,
+   "fracao_populacao": 0.012,
+   "indice": 1.2,
    "primeiro_decreto": "07/10/2026",
    "primeiro_reconhecimento": "29/10/2026",
    "prazo_reconhecimento": {
@@ -680,15 +680,15 @@
    "fatias": {
     "apos_evento": 0,
     "antes_com_previsao": 0,
-    "em_classificacao": 7
+    "em_classificacao": 8
    },
    "tons": {
     "reconhecido": 4,
-    "decretado_sem_reconhecimento": 3
+    "decretado_sem_reconhecimento": 4
    },
    "eventos_declarados": {
     "chuva": 4,
-    "sem_tipo_informado": 3,
+    "sem_tipo_informado": 4,
     "vendaval": 1
    },
    "evento_mais_declarado": [
@@ -696,13 +696,13 @@
    ]
   },
   "RN": {
-   "n_municipios": 121,
+   "n_municipios": 122,
    "total_municipios": 167,
-   "fracao_municipios": 0.7246,
-   "pop_sob_decreto": 1420107,
+   "fracao_municipios": 0.7305,
+   "pop_sob_decreto": 1425224,
    "pop_uf": 3302406,
-   "fracao_populacao": 0.43,
-   "indice": 43.0,
+   "fracao_populacao": 0.4316,
+   "indice": 43.2,
    "primeiro_decreto": "30/06/2026",
    "primeiro_reconhecimento": "30/06/2026",
    "prazo_reconhecimento": {
@@ -715,16 +715,16 @@
    "fatias": {
     "apos_evento": 0,
     "antes_com_previsao": 0,
-    "em_classificacao": 121
+    "em_classificacao": 122
    },
    "tons": {
     "reconhecido": 117,
-    "decretado_sem_reconhecimento": 4
+    "decretado_sem_reconhecimento": 5
    },
    "eventos_declarados": {
     "chuva": 3,
     "seca": 117,
-    "sem_tipo_informado": 14,
+    "sem_tipo_informado": 15,
     "vendaval": 1
    },
    "evento_mais_declarado": [
@@ -830,7 +830,7 @@
    "eventos_declarados": {
     "chuva": 206,
     "seca": 2,
-    "sem_tipo_informado": 86,
+    "sem_tipo_informado": 88,
     "vendaval": 148
    },
    "evento_mais_declarado": [
