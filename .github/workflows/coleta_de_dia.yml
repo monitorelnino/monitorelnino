@@ -85,10 +85,11 @@ jobs:
       timeout_minutos: ${{ fromJSON(inputs.timeout_minutos) }}
       # 24/11/2026: as válvulas de planos de MG e RJ pediram S24/S27 sem a chave e gravaram `Connection refused`
       # em todo município. Quem roda o metabuscador já o pede, como o Node e o OCR abaixo.
-      precisa_searxng: ${{ inputs.precisa_searxng || contains(inputs.comandos, 'S24') || contains(inputs.comandos, 'S27') || contains(inputs.comandos, 'seguir_pistas') || contains(inputs.comandos, 'monitorar_busca_web') }}
+      precisa_searxng: ${{ inputs.precisa_searxng || contains(inputs.comandos, 'S24') || contains(inputs.comandos, 'S27') || contains(inputs.comandos, 'seguir_pistas') || contains(inputs.comandos, 'monitorar_busca_web') || contains(inputs.comandos, 'descobrir_planos.py --municipios') }}
       # 17/11/2026: o aplicador roda portão em Node e o juiz lê PDF escaneado; esquecer a chave no disparo
       # reverteu a aplicação de Mesquita/RJ (portão sem módulos). Quem roda o juiz ou o aplicador já os pede.
-      precisa_node: ${{ inputs.precisa_node || contains(inputs.comandos, 'aplicar_promocoes_do_juiz') }}
+      # 03/12/2026: o portal da prefeitura renderiza a home e busca o domínio; sem os dois, 193 municípios ficaram com falha falsa.
+      precisa_node: ${{ inputs.precisa_node || contains(inputs.comandos, 'aplicar_promocoes_do_juiz') || contains(inputs.comandos, 'descobrir_planos.py --municipios') }}
       precisa_tesseract: ${{ inputs.precisa_tesseract || contains(inputs.comandos, 'julgar_filas') || contains(inputs.comandos, 'aplicar_promocoes_do_juiz') }}
       comandos: ${{ inputs.comandos }}
     secrets:

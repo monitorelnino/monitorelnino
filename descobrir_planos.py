@@ -41,7 +41,7 @@ sítio que recusa ou não responde = acesso_recusado (nunca 'nada localizado'); 
 eleitoral detectado pelo cliente comum (coletores_base.buscar) = fonte suspensa (defeso).
 
 Uso: python3 descobrir_planos.py [--limite N] [--setor saude|defesa_civil]
-     python3 descobrir_planos.py --municipios <cadastro.json> [--busca-dominio] [--refazer-parados] [--fatia k/n]
+     python3 descobrir_planos.py --municipios <cadastro.json> [--refazer-parados] [--fatia k/n]
      python3 descobrir_planos.py --autoteste    (offline)
 """
 import contextlib
@@ -54,6 +54,7 @@ import urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed, wait as _esperar
 
 import funil
+from buscador2 import sem_acento, slug as _so_letras   # uma normalização só (código menor, 03/12/2026)
 from coletores_base import (RAIZ, buscar, buscar_uma_vez, pela_ponte,
                             preservar_evidencia, ler, gravar,
                              log_busca, registrar_lacuna, registrar_acesso_contra_robots, robots_permite,
@@ -437,6 +438,10 @@ def _autoteste() -> int:
             recusa = descobrir_no_portal("Bonito", "MS", "5002209", "2026-10-22")
         with mock.patch(f"{__name__}.buscar_uma_vez", side_effect=OSError("dns")):
             mudo = descobrir_no_portal("Bonito", "MS", "5002209", "2026-10-22")
+        RECUSAS_DO_BRASIL.add("bonito.ms.gov.br")   # 03/12/2026: a ponte viu o 403 também do Brasil
+        with mock.patch(f"{__name__}.buscar_uma_vez", side_effect=e403), mock.patch(f"{__name__}.registrar_lacuna"):
+            brasil = descobrir_no_portal("Bonito", "MS", "5002209", "2026-12-03")["motivo"]
+        RECUSAS_DO_BRASIL.discard("bonito.ms.gov.br")
         # 09/11/2026: o 403 do host do cadastro (www.ibge.gov.br) é dele; o padrão segue, e o host recusado e o seu
         # `www.` nunca são pedidos de novo
         pedidos = []
@@ -470,12 +475,12 @@ def _autoteste() -> int:
         (arq, vistos), (velha, _) = com_arquivo("20260901120000"), com_arquivo("20240101000000")
         if not (arq["situacao"] == "lido" and arq["motivo"] == "cópia arquivada de 2026-09-01" and len(arq["pistas"]) == 1
                 and sum(u.startswith("https://bonito.ms.gov.br") for u in vistos) == 1
-                and velha["situacao"] == "portal_nao_verificado" and "anterior ao ciclo" in velha["motivo"] and len(velha["pistas"]) == 1):
+                and velha["situacao"] == "recusa_de_fonte" and velha["motivo"].startswith("HTTP 403, de fora; aguarda a ponte; cópia arquivada de 2024-01-01") and len(velha["pistas"]) == 1):
             return False
-        return (recusa["situacao"] == "recusa_de_fonte" and recusa["pistas"] == []
+        return (recusa["situacao"] == "recusa_de_fonte" and recusa["pistas"] == [] and brasil.startswith("HTTP 403, também do Brasil (ponte)")
                 and mudo["situacao"] == "portal_nao_verificado" and mudo["pistas"] == []
                 and segue["situacao"] == "lido" and segue["dominio"] == "bonito.ms.gov.br" and n_ibge == 1
-                and so_recusa == {"dominio": "www.ibge.gov.br", "situacao": "recusa_de_fonte", "motivo": "HTTP 403", "pistas": []}
+                and so_recusa == {"dominio": "www.ibge.gov.br", "situacao": "recusa_de_fonte", "motivo": "HTTP 403, de fora; aguarda a ponte", "pistas": []}
                 and "https://www.bonito.ms.gov.br/" not in pedidos)
 
     def t_ordem_da_bateria():
@@ -641,6 +646,7 @@ def _autoteste() -> int:
                 and sem["situacao"] == "portal_nao_verificado" and cai["situacao"] == "portal_nao_verificado"
                 and cai["motivo"] == "a busca não respondeu" and hosts == ["portal.bonito.ms.gov.br"] and ok
                 and hosts_por_busca("Boa Vista", "RR", lambda _q: {"results": [{"url": "https://cidades.ibge.gov.br/brasil/rr/boa-vista"}]})[0] == []
+                and hosts_por_busca("Mato Queimado", "RS", lambda _q: {"results": [{"url": f"https://{h}/"} for h in ("www.matoqueimado-rs.com.br", "outro.com.br")]})[0] == ["www.matoqueimado-rs.com.br"]
                 and not host_admissivel("daminternet.rio.rj.gov.br", "RJ") and host_admissivel("prefeitura.rio.rj.gov.br", "RJ"))
 
     def t_portal_http_render_e_motivo():
@@ -680,7 +686,7 @@ def _autoteste() -> int:
                 and sp["dominio"] == "garuva.sc.gov.br" and sp["situacao"] == "lido" and r_.call_count == 1
                 and [p["url"] for p in sp["pistas"]] == ["https://garuva.sc.gov.br/plano-de-contingencia.pdf"]
                 and nada["situacao"] == "portal_nao_verificado" and "https://zeta.zz.gov.br: DNS" in nada["motivo"]
-                and nome_da_falha(TimeoutError("timed out")) == "timeout" and parece_montar_por_javascript("<p>" + "texto " * 200 + "</p>") is False)
+                and nome_da_falha(TimeoutError("timed out")) == "timeout")
 
     def t_href_de_molde_nao_derruba():
         """07/11/2026: `urljoin` levanta ValueError em href de molde (`//[facebook_entidade]/x`); o link é pulado."""
@@ -929,14 +935,9 @@ def _pedido_ao_host(host: str, dormir=None):
             par[1] = time.monotonic()
 
 
-def _so_letras(texto: str) -> str:
-    import unicodedata
-    base = unicodedata.normalize("NFKD", str(texto or "").lower())
-    return re.sub(r"[^a-z0-9]", "", "".join(c for c in base if not unicodedata.combining(c)))
-
-
+RECUSAS_DO_BRASIL = set()   # hosts que recusaram também à ponte no Brasil (lotes de `ponte_brasil.json`)
 INICIO_DO_CICLO = "2026-06-29"   # Boletim nº 1: cópia arquivada do site só vale como consulta se for do ciclo
-CANDIDATOS_V = 7   # 12/11/2026: + cópia arquivada quando o site recusa ou não responde (6 = sítio do GDF para Brasília, 10/11; 5 = `http` e home SPA pelo render, 07/11; 4 = Wikidata P856, render e busca 1b, 05/11)
+CANDIDATOS_V = 8   # 03/12/2026: render de toda home, busca fora de .gov.br, recusa do Brasil (7 = 12/11/2026: + cópia arquivada quando o site recusa ou não responde (6 = sítio do GDF para Brasília, 10/11; 5 = `http` e home SPA pelo render, 07/11; 4 = Wikidata P856, render e busca 1b, 05/11))
 
 _SPARQL = ("SELECT ?c ?u WHERE { ?m wdt:P1585 ?c ; wdt:P856 ?u . }")
 _REDES = ("facebook.", "instagram.", "twitter.", "x.com", "youtube.", "wikipedia.", "linktr.ee")
@@ -981,7 +982,7 @@ def hosts_por_busca(nome: str, uf: str, busca, ja_tentados=()) -> tuple:
     hosts = []
     for r in resultados:
         h = urllib.parse.urlparse(str(r.get("url") or "")).netloc.lower()
-        if (h.endswith(f".{uf.lower()}.gov.br") and h not in hosts and h not in ja_tentados   # 10/11/2026: só `.<uf>.gov.br` (o portal do IBGE citava "Boa Vista" e se identificava como prefeitura)
+        if ((h.endswith(f".{uf.lower()}.gov.br") or _so_letras(nome) in _so_letras(h)) and h not in hosts and h not in ja_tentados   # 03/12/2026: `.com.br` com o nome do município (62 sem DNS nos padrões)
                 and host_admissivel(h, uf) and not any(x in h for x in _REDES)):
             hosts.append(h)
     return hosts[:3], True
@@ -1021,22 +1022,13 @@ def nome_da_falha(e: Exception) -> str:
     return type(e).__name__
 
 
-def parece_montar_por_javascript(html: str) -> bool:
-    """HTML com script e quase nenhum texto visível: a home que só monta no navegador. Pura."""
-    h = str(html or "")
-    texto = " ".join(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", h, flags=re.S | re.I)).split())
-    return "<script" in h.lower() and len(texto) < 400
-
-
 def identifica_prefeitura(html: str, nome: str) -> bool:
     """A página diz ser a prefeitura do município (nome e a palavra "prefeitura" ou "município"). Pura.
 
     12/11/2026: entidade HTML (`S&atilde;o`) é texto, não marcação — 261 municípios caíam aqui."""
-    import html as _html, unicodedata
-    base = unicodedata.normalize("NFKD", _html.unescape(re.sub(r"<[^>]+>", " ", str(html or "")[:300000])).lower())
-    t = " ".join(re.sub(r"[^a-z0-9]+", " ", "".join(c for c in base if not unicodedata.combining(c))).split())
-    palavras = re.sub(r"[^a-z0-9]+", " ", "".join(c for c in unicodedata.normalize("NFKD", nome.lower())
-                                                  if not unicodedata.combining(c))).split()
+    import html as _html
+    t = " ".join(re.sub(r"[^a-z0-9]+", " ", sem_acento(_html.unescape(re.sub(r"<[^>]+>", " ", str(html or "")[:300000])))).split())
+    palavras = re.sub(r"[^a-z0-9]+", " ", sem_acento(nome)).split()
     nome_inteiro = bool(palavras) and re.search(r"\b" + r"\s".join(palavras) + r"\b", t)
     if _so_letras(nome) == "brasilia":   # 10/11/2026: o ente de Brasília é o GDF
         return "governo do distrito federal" in t
@@ -1110,8 +1102,8 @@ def descobrir_no_portal(nome: str, uf: str, ibge: str, hoje: str, oficial: str =
                     corpo = pela_ponte(f"{esquema}://{d}/", e, "descobrir_planos")   # 403 visto de fora: a sonda decide
                     if corpo is not None:
                         break
-                    if e.code in RECUSAS_DE_FONTE:
-                        recusa = f"HTTP {e.code}"
+                    if e.code in RECUSAS_DE_FONTE:   # 03/12/2026: o 403 de fora diz se o Brasil confirmou (199 calados)
+                        recusa = f"HTTP {e.code}" + {True: ", também do Brasil (ponte)", False: ", de fora; aguarda a ponte"}.get(d.removeprefix("www.") in RECUSAS_DO_BRASIL) * (e.code == 403)
                     else:
                         falhas.append(f"{d}: HTTP {e.code}")
                     break   # resposta do servidor: o outro esquema não muda o veredito
@@ -1133,7 +1125,7 @@ def descobrir_no_portal(nome: str, uf: str, ibge: str, hoje: str, oficial: str =
             texto = decodificar_pagina(corpo[:300000])[0]
             if identifica_prefeitura(texto, nome):
                 return d, texto
-            if render is None and parece_montar_por_javascript(texto):
+            if render is None:   # 03/12/2026: toda home que responde sem se identificar, não só a que parece SPA (55 paradas)
                 with _pedido_ao_host(d):
                     render = _renderizar(f"https://{d}/", "descobrir_planos/portal")
                 if render.get("ok") and identifica_prefeitura(render.get("texto"), nome):
@@ -1155,11 +1147,12 @@ def descobrir_no_portal(nome: str, uf: str, ibge: str, hoje: str, oficial: str =
                 corpo, captura = copia_arquivada(f"https://{d}/", buscar_uma_vez)
             texto = decodificar_pagina(corpo[:300000])[0] if corpo else ""
             if identifica_prefeitura(texto, nome):   # o site não é pedido de novo: os links saem da cópia
-                no_ciclo = captura >= INICIO_DO_CICLO
+                no_ciclo = captura >= INICIO_DO_CICLO   # 03/12/2026: a cópia antiga não apaga a recusa nem a falha do site vivo
                 itens = [(h, t, None, None) for h, t in links_da_pagina(texto, f"https://{d}/")]
-                return {"dominio": d, "situacao": "lido" if no_ciclo else "portal_nao_verificado",
-                        "pistas": pistas_do_portal(nome, uf, ibge, d, itens, hoje),
-                        "motivo": f"cópia arquivada de {captura}" + ("" if no_ciclo else ", anterior ao ciclo")}
+                veredito = {} if no_ciclo or not recusados else next(iter(recusados.values()))
+                return {"dominio": d, "situacao": "lido" if no_ciclo else "portal_nao_verificado", **veredito,
+                        "pistas": pistas_do_portal(nome, uf, ibge, d, itens, hoje), "motivo": "; ".join(
+                            [veredito.get("motivo") or ""] * bool(veredito) + [f"cópia arquivada de {captura}" + ("" if no_ciclo else ", anterior ao ciclo")] + falhas * (not no_ciclo))[:400]}
     if not dominio and recusados:
         return next(iter(recusados.values()))
     if not dominio:
@@ -1241,9 +1234,10 @@ def _lista_de_endereco_mudou(v: dict, refazer_parados: bool = False, hosts_da_po
 
 
 def hosts_com_copia_da_ponte() -> frozenset:
-    """Os hosts (sem `www.`) com cópia trazida pela ponte no Brasil (`data/ponte_brasil.json`)."""
-    copias = (ler(PONTE, {}) or {}).get("copias") or {}
-    return frozenset((urllib.parse.urlsplit(u).hostname or "").removeprefix("www.") for u in copias)
+    """Os hosts (sem `www.`) com cópia trazida pela ponte no Brasil (`data/ponte_brasil.json`); de quebra, os que ela viu recusar."""
+    doc = ler(PONTE, {}) or {}
+    RECUSAS_DO_BRASIL.update(h.removeprefix("www.") for lote in (doc.get("lotes") or {}).values() for h in lote.get("recusas") or [])
+    return frozenset((urllib.parse.urlsplit(u).hostname or "").removeprefix("www.") for u in doc.get("copias") or {})
 
 
 def fatia(fila: list, k: int, n: int) -> list:
@@ -1355,9 +1349,14 @@ def main() -> int:
         limite = int(sys.argv[sys.argv.index("--limite") + 1])
     if "--municipios" in sys.argv:   # busca dirigida pela relação do S2iD, canal do portal da prefeitura
         from buscar_planos_fontes_abertas import buscar_web   # o mesmo metabuscador e ritmo da busca web
+        import subprocess   # 03/12/2026: rota ausente no executor não vira falha do site (130 "render: sem resposta", 63 "a busca não respondeu")
+        sem = [n for n, ok in (("Node + Playwright (precisa_node)", subprocess.run(["node", "-e", "require('playwright')"], cwd=RAIZ, capture_output=True).returncode == 0),
+                               ("metabuscador (precisa_searxng)", hosts_por_busca("Brasília", "DF", buscar_web)[1])) if not ok]
+        if sem:
+            raise SystemExit("✗ rota ausente no executor, nada foi lido: " + ", ".join(sem))
         return rodar_municipios(sys.argv[sys.argv.index("--municipios") + 1],
                                 int(sys.argv[sys.argv.index("--limite") + 1]) if "--limite" in sys.argv else None,
-                                buscar_web if "--busca-dominio" in sys.argv else None,
+                                buscar_web,   # 03/12/2026: a busca é rota do portal, não opção (`--busca-dominio` não muda nada)
                                 "--refazer-parados" in sys.argv,
                                 tuple(int(x) for x in sys.argv[sys.argv.index("--fatia") + 1].split("/")) if "--fatia" in sys.argv else (1, 1))
     setores = ["saude", "defesa_civil"]
