@@ -9,6 +9,12 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2333 · Redução: história de juiz, motor e diários ao HISTORICO
+Setenta e cinco blocos de comentário de história em `juiz.py`, `recalcular_mare.py` e nos coletores de diários municipais e consorciados viram uma linha de regra cada; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. AST idêntica à da `main`; nenhuma constante, peso ou régua tocada. Código +95/−402 (−307).
+
+## 2026-12-03 · #2335 · Portão de tamanho lê o log .jsonl
+
+O log mensal de buscas que cresce com execuções novas deixa de ser reprovado como duplicação: o portão passa a ler o `.jsonl` linha a linha, e só linhas únicas novas absolvem.
 
 ## 2026-12-03 · #2336 · Saúde: os 22 indicadores do plano de seca
 
