@@ -449,9 +449,11 @@ jobs:
   # 08/10/2026 (A2-11, A7-04): os portões que AVISAM e não barram ficam num job próprio, depois da
   # publicação. Eles não decidem nada sobre o que vai ao ar — pela regra de 06/10, reprovação aqui
   # publica mesmo assim e abre Issue —, então não têm por que disputar o teto de tempo do push.
+  # 03/12/2026: só depois de publicação que rodou. Com `publicar` pulado a `main` segue aguardando selo,
+  # e o portão estrito reprovava o selo que é do publicador (49 Issues abre-e-fecha, robo-registro#516).
   portoes_de_codigo:
     needs: publicar
-    if: always()
+    if: always() && needs.publicar.result == 'success'
     runs-on: ubuntu-latest
     defaults:
       run:
