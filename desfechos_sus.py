@@ -85,6 +85,13 @@ def municipios_acompanhados(pop: dict) -> dict:
             if not str(c).startswith("_") and isinstance(p, (int, float)) and p >= POPULACAO_MINIMA}
 
 
+def municipios_coletados(ler_fn) -> dict:
+    """Os acompanhados e os municípios com seca reconhecida no ciclo, que os indicadores dos planos de saúde contam
+    (handover de 03/12/2026). O coletor guarda os dois; a página segue só nos acompanhados."""
+    return {**{c[:6]: c for c in municipios_com_seca(ler_fn("resposta/municipios_decretados.json") or {})},
+            **municipios_acompanhados(ler_fn("populacao_censo2022.json") or {})}
+
+
 def municipios_com_seca(decretados: dict) -> dict:
     """{ibge: data ISO do primeiro reconhecimento} dos municípios com evento declarado "seca" no ciclo. Pura."""
     return {c: data_iso(m["primeiro_reconhecimento"]) for c, m in (decretados.get("municipios") or {}).items()
