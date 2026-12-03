@@ -1,0 +1,45 @@
+{
+  "_governanca": "Listagens públicas de alertas, informes e centros de operações de emergência em saúde (handover da central de 03/12/2026, leva 2). `coletar_alertas_saude.py` lê cada listagem toda noite e grava data/saude_desfechos/alertas_saude.json: cada item como evento (emissor, número, data, título, endereço, hash) e cada consulta com o hash da página, inclusive o dia sem item novo. Só listagem: o documento de cada item não é aberto aqui (D6). Peso zero; nenhuma página lê o arquivo (D1); evento não pontua nem vira pista de plano (D5).",
+  "fontes": {
+    "cme_alertas": {
+      "emissor": "Ministério da Saúde, Comitê de Monitoramento de Eventos (coordenado pelo Cievs Nacional)",
+      "tipo": "alerta epidemiológico",
+      "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cme/alertas-epidemiologicos"
+    },
+    "vigiar_2026": {
+      "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+      "tipo": "informe de monitoramento de incêndios florestais",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026"
+    },
+    "vigiar_2025": {
+      "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+      "tipo": "informe de monitoramento de incêndios florestais",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025"
+    },
+    "vigiar_2024": {
+      "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+      "tipo": "informe de monitoramento de incêndios florestais",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024"
+    },
+    "sala_nacional": {
+      "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+      "tipo": "informe da sala nacional",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes"
+    },
+    "coes": {
+      "emissor": "Ministério da Saúde, SVSA, centros de operações de emergência",
+      "tipo": "centro de operações de emergência",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes"
+    },
+    "cme": {
+      "emissor": "Ministério da Saúde, Comitê de Monitoramento de Eventos",
+      "tipo": "página do comitê",
+      "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cme"
+    },
+    "cievs": {
+      "emissor": "Ministério da Saúde, Cievs Nacional",
+      "tipo": "página do Cievs",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cievs"
+    }
+  }
+}
