@@ -1,6 +1,6 @@
 {
  "_governanca": "Catálogo interno das falhas da corrente noturna de 04/10 a 10/10/2026, montado das notas do robo-registro e dos comentários datados do código; toda falha nova vira linha nova, com causa, prova e o caso de teste que a reproduz.",
- "atualizado_em": "2026-12-01",
+ "atualizado_em": "2026-12-03",
  "falhas": [
   {
    "id": "F01",
@@ -1503,6 +1503,16 @@
     ],
     "correcao": "`seguir()` recebe `ja_tentadas` e registra `tentadas_ids`; o laço de `--reprocessar` acumula as tentadas da rodada e para quando nenhuma pista é seguida (`seguidas == 0`), não quando não há rede. Teste `queda de rede não se repete no mesmo run (laço de 01/12)`.",
     "caso_de_teste": "seguir_pistas.py --autoteste: t_rodada_nao_repete_pista_que_caiu_na_rede"
+  },
+  {
+      "id": "F112",
+      "noite": "2026-12-03 (válvula buscador2-reprocessa-fila, run 47105535049)",
+      "titulo": "Motor de busca mudo fechou 455 pistas como \"sem resposta em três noites\"",
+      "sintoma": "A válvula de 2.000 URLs (13:31 UTC) fechou 455 pistas com o motivo \"motor de busca sem resposta em três noites (B10)\" (388 delas já recusadas pelo juiz: o status mudou, e o motivo do juiz segue em status_anterior). O SearXNG devolveu 0 resultado nas buscas no veículo da rodada (log: \"resultados 0\"), e nenhum redirecionamento do Google News foi resolvido.",
+      "causa": "`seguir()` contava cada busca vazia como tentativa do B10: com o motor mudo, três rodadas bastavam para fechar. Não se distinguia \"motor sem resposta\" de \"busca sem resultado\".",
+      "prova": "log do run 47105535049: \"300 busca(s) no veículo (resultados 0 ...)\" e \"200 fechada(s) {'motor de busca sem resposta em três noites': 200}\"; agregação do ramo coleta-dia/2026-12-03-buscador2-reprocessa-fila: 455 fechadas, 4 pistas novas, 0 url_final resolvida.",
+      "correcao": "`seguir()` deixa a pista sem resposta do motor para o fim da rodada; só conta tentativa B10 se o motor devolveu algum resultado na rodada; motor mudo na rodada inteira volta amanhã, sem contar e sem fechar. Os dados desse run não entram na main.",
+      "caso_de_teste": "seguir_pistas.py --autoteste: t_motor_mudo_nao_fecha_volta_com_data (sem tentativa) e t_motor_mudo_tres_noites_fecha_com_data (fecha só com motor que respondeu)"
   }
  ]
 }
