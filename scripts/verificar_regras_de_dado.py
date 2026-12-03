@@ -1344,7 +1344,7 @@ CASOS_JSON = [
 ]
 
 
-LEITORES_DA_PRIORIDADE = ("coletar_prioridade.py", "scripts/verificar_regras_de_dado.py")
+LEITORES_DA_PRIORIDADE = ("coletar_prioridade.py", "scripts/verificar_regras_de_dado.py", "mudancas.html")  # mudancas.html: cópia do CHANGELOG
 
 
 def problemas_prioridade(textos: dict) -> list:
@@ -1361,7 +1361,7 @@ def real_prioridade():
 
 
 CASOS_PRIORIDADE = [
-    ("o coletor e este portão podem citar o diretório", problemas_prioridade({"coletar_prioridade.py": "gravar('prioridade/x.json')"}) == []),
+    ("coletor, portão e mudancas.html citam o diretório", problemas_prioridade({"coletar_prioridade.py": "gravar('prioridade/x.json')", "mudancas.html": "`data/prioridade/`"}) == []),
     ("página ou motor de índice que lê o diretório reprova",
      len(problemas_prioridade({"assets/js/x.js": "fetch('data/prioridade/censo2022.json')", "recalcular_mare.py": "ler('prioridade/a.json')"})) == 2),
     ("palavra solta sem barra não é leitura", problemas_prioridade({"x.py": "índice de prioridade de investimento"}) == []),
