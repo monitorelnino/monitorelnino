@@ -49,6 +49,7 @@ import json
 import pathlib
 import re
 import sys
+from coletar_semiarido_sudene import fundir as _fundir   # a mesma regra de união, uma definição só (03/12/2026)
 
 RAIZ = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ))
@@ -198,30 +199,7 @@ def atualizacao_anual_pendente(hoje, publicada_em=PUBLICADA_EM) -> bool:
 
 
 def fundir(anterior: dict, registros: list) -> dict:
-    """Junta os registros do MMA ao arquivo, sem apagar o que os outros coletores gravaram.
-
-    Mesma regra do coletor do Semiárido: o arquivo é de três famílias e cada coletor escreve só a
-    sua chave. Quem saiu da lista fica com o flag falso — sair de uma lista federal é informação,
-    e um município que desaparecesse do arquivo apareceria no site como nunca listado. Função
-    pura."""
-    fora = dict(anterior or {})
-    municipios = dict(fora.get("municipios") or {})
-    novos = {r["codigo_ibge"] for r in registros}
-    for codigo, registro in list(municipios.items()):
-        if codigo in novos:
-            continue
-        if registro.get("mma_prioritario_desmatamento") or \
-                registro.get("mma_monitorado_sob_controle"):
-            registro = dict(registro)
-            registro["mma_prioritario_desmatamento"] = False
-            registro["mma_monitorado_sob_controle"] = False
-            municipios[codigo] = registro
-    for r in registros:
-        atual = dict(municipios.get(r["codigo_ibge"]) or {})
-        atual.update(r)
-        municipios[r["codigo_ibge"]] = atual
-    fora["municipios"] = dict(sorted(municipios.items()))
-    return fora
+    return _fundir(anterior, registros, ("mma_prioritario_desmatamento", "mma_monitorado_sob_controle"))
 
 
 ATO = (' <div class="texto-dou"> PORTARIA GM/MMA Nº 1.202 ... resolve: ANEXO I LISTA DE MUNICÍPIOS'
