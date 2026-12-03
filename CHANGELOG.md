@@ -28,7 +28,7 @@ A camada de dado do índice de prioridade ganha, por município e para 2025, a r
 `_renderizar` (descobrir_planos.py) chamava de "saída não é JSON" todo erro: prazo de 180 s, node ausente, queda do Chromium. Agora a exceção traz o tipo, a falta de JSON traz o código e o fim do stderr, e o JSON é lido na última linha. Autoteste novo; saldo −1.
 ## 2026-12-03 · #2337 · Buscador 2: metabuscador pede só os motores medidos
 
-A busca no veículo do Buscador 2 pedia ao SearXNG a lista padrão da imagem, que devolvia zero sem erro (run 47129763312: 200 buscas sem resultado e sem motor marcado como mudo). A sonda e cada consulta passam a pedir só `motores_busca.MOTORES`. Motor sem resposta segue sem fechar pista. A causa do zero ainda não está provada: se o motor estiver suspenso por cota, a correção sozinha não traz resultado.
+A busca no veículo do Buscador 2 pedia ao SearXNG a lista padrão da imagem, que zerava sem erro (run 47129763312). Agora pede só `motores_busca.MOTORES`. Motor sem resposta segue sem fechar pista. Causa do zero não provada: se o motor estiver suspenso por cota, a correção não traz resultado.
 
 ## 2026-12-03 · #2333 · Redução: história de juiz, motor e diários ao HISTORICO
 Setenta e cinco blocos de comentário de história em `juiz.py`, `recalcular_mare.py` e nos coletores de diários municipais e consorciados viram uma linha de regra cada; o relato vai para `docs/HISTORICO_DE_REGIMES.md`. AST idêntica à da `main`; nenhuma constante, peso ou régua tocada. Código +95/−402 (−307).
