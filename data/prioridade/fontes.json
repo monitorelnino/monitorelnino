@@ -1,0 +1,70 @@
+{
+ "_governanca": "Uma linha por variável da camada de prioridade (derivado de data/prioridade/*.json).",
+ "variaveis": [
+  {
+   "variavel": "siconfi_2025.receita_corrente_liquida",
+   "nome": "Receita corrente líquida, últimos 12 meses",
+   "unidade": "R$",
+   "eixo": "fiscal",
+   "fonte": "Tesouro Nacional, Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (SICONFI), API de dados abertos",
+   "referencia": "exercício de 2025 (DCA; RREO do 6º bimestre)",
+   "coletado_em": "2026-12-03",
+   "licenca": "dado público do Tesouro Nacional, reprodução com citação da fonte",
+   "cobertura": 3213,
+   "de": 5571,
+   "consulta": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2025&nr_periodo=6&co_tipo_demonstrativo=RREO&no_anexo=RREO-Anexo%2003&id_ente={ibge}"
+  },
+  {
+   "variavel": "siconfi_2025.receita_tributaria_propria",
+   "nome": "Impostos, taxas e contribuições de melhoria, receita bruta realizada",
+   "unidade": "R$",
+   "eixo": "fiscal",
+   "fonte": "Tesouro Nacional, Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (SICONFI), API de dados abertos",
+   "referencia": "exercício de 2025 (DCA; RREO do 6º bimestre)",
+   "coletado_em": "2026-12-03",
+   "licenca": "dado público do Tesouro Nacional, reprodução com citação da fonte",
+   "cobertura": 5513,
+   "de": 5571,
+   "consulta": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-C&id_ente={ibge}"
+  },
+  {
+   "variavel": "siconfi_2025.despesa_06_182",
+   "nome": "Despesa liquidada na subfunção 06.182 (defesa civil)",
+   "unidade": "R$",
+   "eixo": "fiscal",
+   "fonte": "Tesouro Nacional, Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (SICONFI), API de dados abertos",
+   "referencia": "exercício de 2025 (DCA; RREO do 6º bimestre)",
+   "coletado_em": "2026-12-03",
+   "licenca": "dado público do Tesouro Nacional, reprodução com citação da fonte",
+   "cobertura": 1493,
+   "de": 5571,
+   "consulta": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-E&id_ente={ibge}"
+  },
+  {
+   "variavel": "siconfi_2025.despesa_17",
+   "nome": "Despesa liquidada na função 17 (saneamento)",
+   "unidade": "R$",
+   "eixo": "fiscal",
+   "fonte": "Tesouro Nacional, Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (SICONFI), API de dados abertos",
+   "referencia": "exercício de 2025 (DCA; RREO do 6º bimestre)",
+   "coletado_em": "2026-12-03",
+   "licenca": "dado público do Tesouro Nacional, reprodução com citação da fonte",
+   "cobertura": 3230,
+   "de": 5571,
+   "consulta": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-E&id_ente={ibge}"
+  },
+  {
+   "variavel": "siconfi_2025.despesa_18",
+   "nome": "Despesa liquidada na função 18 (gestão ambiental)",
+   "unidade": "R$",
+   "eixo": "fiscal",
+   "fonte": "Tesouro Nacional, Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (SICONFI), API de dados abertos",
+   "referencia": "exercício de 2025 (DCA; RREO do 6º bimestre)",
+   "coletado_em": "2026-12-03",
+   "licenca": "dado público do Tesouro Nacional, reprodução com citação da fonte",
+   "cobertura": 4321,
+   "de": 5571,
+   "consulta": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-E&id_ente={ibge}"
+  }
+ ]
+}
