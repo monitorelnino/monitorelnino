@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Ortigueira</title>
+  <!-- CONFIG META DO SITE -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de ORTIGUEIRA, ORTIGUEIRA" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pmortigueira.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <!-- <link rel="icon"  href="https://www.ortigueira.pr.gov.br//assets/images/brasao.svg" type="image/x-icon" />  -->
+  <link rel="icon" href="https://www.ortigueira.pr.gov.br//assets/images/brasao.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="96x96" href="https://www.ortigueira.pr.gov.br//assets/images/brasao.svg" />
+  <link rel="icon" type="image/svg+xml" href="https://www.ortigueira.pr.gov.br//assets/images/brasao.svg" />
+  <link rel="shortcut icon" href="https://www.ortigueira.pr.gov.br//assets/images/brasao.svg" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/inga_css.css" />
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:ital,wght@0,100;0,200;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:ital,wght@1,100&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,300;0,400;1,100;1,300;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300&display=swap" rel="stylesheet">
+  <!-- FONTES DO SITE -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/inga_css.css" />
+  <!-- CSS PADRAO -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/css/conteudo-interno.css" />
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ortigueira.pr.gov.br//cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.ortigueira.pr.gov.br/assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.ortigueira.pr.gov.br/assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+</head>
+
+<body>
+  <header class="bg-topo">
+    <div class="cookie-container">
+    <p class="cookie-txt">
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=p0" style="line-height: 2; text-decoration:underline">politica de privacidade</a>?
+    </p>
+    <button class="cookie-btn">Sim</button>
+    <button onclick="parentNode.remove()" class="cookie-btn">N&atilde;o</button>
+</div>
+
+<script src="main.js"></script><div class="row topo text-center">
+  <div class="container no-padding">
+    <div class="localizacao-topo alinha-topo col-xs-12 col-sm-8 col-md-6 col-lg-6">
+      <img src="https://www.ortigueira.pr.gov.br/assets/images/localizacao.svg" alt=""> Rua S&atilde;o Paulo - Centro - CEP 84350-000 - Ortigueira - PR <span style="padding-right: 15px; padding-left: 10px;">|</span> <img src="https://www.ortigueira.pr.gov.br/assets/images/telefone.svg" alt=""><strong>42-32771388  021 42 98426- 5413</strong>
+    </div>
+    
+    <!-- <div class="telefone-topo alinha-topo col-xs-4 hidden-sm col-md-4 col-lg-4 acessibilidade">
+      <img src="https://www.ortigueira.pr.gov.br/assets/images/telefone.svg" alt=""><strong>42-32771388  021 42 98426- 5413</strong>
+    </div> -->
+    
+    <!-- <div class="email-topo alinha-topo hidden-xs hidden-sm hidden-md col-lg-3 acessibilidade">
+      <i class="fa fa-envelope" aria-hidden="true"></i>controleinterno@ortigueira.pr.gov.br    </div> -->
+
+    <div class="acessibilidade-topo acessibilidade-topo-adjust no-padding hidden-xs col-sm-4 col-md-6 col-lg-6 acessibilidade">
+      <div class="buttons-acessibilidade no-padding acessibilidade text-right">
+        <button onClick="fonte('a');">A+</button>
+        <button onClick="fonte('d');">A-</button>
+        <button id="contrast"><i class="fa fa-adjust fa-size" aria-hidden="true"></i></button>
+      </div>
+      <div style="padding-left: 35px; padding-right: 35px;">|</div>
+      <div class="acessibilidade-label no-padding acessibilidade text-right">
+        Acessibilidade &nbsp;<img class="wheelchair" src="https://www.ortigueira.pr.gov.br//assets/images/whell.svg">
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container-fluid logo-menu no-padding">
+  <div class="container no-padding">
+    <div class="row">
+
+      <div class="logo-topo col-xs-12 col-sm-12 col-md-12 col-lg-3 adjust-logo-md no-padding">
+        <a href="https://www.ortigueira.pr.gov.br/">
+          <div style="display:flex; align-content: center; justify-content: center;">
+            <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4 no-padding">
+              <img class="ajust-size" src="https://www.ortigueira.pr.gov.br/assets/images/brasao.svg" alt="" title="Logo">
+            </div>
+            <div class="titulo-cidade col-xs-8 col-sm-8 col-md-8 col-lg-8 no-padding">
+              <div class="pre-titulo acessibilidade">
+                Munic&iacute;pio de
+              </div>
+              <div class="pref-titulo">
+                Ortigueira              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="menu-topo col-xs-12 col-sm-12 col-md-12 col-lg-9 no-padding">
+        <nav class="navbar navbar-default">
+          <div id="conteudo-pesquisa" class="overlay">
+            <span class="closebtn" onclick="closeSearch()" title="Close Overlay">x</span>
+            <div class="overlay-content">
+              <form name="buscanews"
+                class=""
+                action="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368bxb0"
+                method="post"
+                onSubmit="return validaBusca();"
+                id="form-pesquisa">
+                <div class="col-lg-12 busca">
+                 <input type="text" class="acessibilidade  placeholder1" id="ipt-pesquisa" placeholder="Noticias" name="busca" value="" title="Campo de pesquisa">
+                  <button type="submit btn-default">BUSCAR</button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="container-fluid no-padding">
+
+            <div class="navbar-header">
+              <button type="button" onclick="openSearch()" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i class="fa fa-search" aria-hidden="true"></i></button>
+              <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+            </div>
+
+            <div class="collapse navbar-collapse no-padding navbarCollapse" id="bs-example-navbar-collapse-1">
+              <ul class="nav navbar-nav">
+                <li class="hidden-xs"><a href="https://www.ortigueira.pr.gov.br/"><img src="https://www.ortigueira.pr.gov.br/assets/images/homepage.svg" alt=""></a></li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Munic&iacute;pio <i class="fa fa-chevron-down"></i></a>
+                  <ul class="dropdown-menu">
+                    
+                        <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368ncb0&id=1958">
+                            Bras&atilde;o                          </a>
+                        </li>
+                                              <li role="separator" class="divider"></li>
+                        
+                        <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368ncb0&id=1636">
+                            Estat&iacute;sticas                          </a>
+                        </li>
+                                              <li role="separator" class="divider"></li>
+                        
+                        <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368ncb0&id=1637">
+                            Hino                           </a>
+                        </li>
+                                              <li role="separator" class="divider"></li>
+                        
+                        <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368ncb0&id=1638">
+                            Hist&oacute;ria                          </a>
+                        </li>
+                                              <li role="separator" class="divider"></li>
+                        
+                        <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368ncb0&id=1634">
+                            Hist&oacute;rico                          </a>
+                        </li>
+                                              <li role="separator" class="divider"></li>
+                        
+                        <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368ncb0&id=1635">
+                            Localiza&ccedil;&atilde;o                          </a>
+                        </li>
+                                      </ul>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Gest&atilde;o Atual <i class="fa fa-chevron-down"></i></a>
+                  <ul class="dropdown-menu">
+                    <li><a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li>
+                  </ul>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Secretarias <i class="fa fa-chevron-down"></i></a>
+                  <ul class="dropdown-menu">
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2909">A&ccedil;&atilde;o Social</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2917">Administra&ccedil;&atilde;o</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2918">Agricultura</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2916">Coordena&ccedil;&atilde;o</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=3887">Desenvolvimento Urbano</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2919">Educa&ccedil;&atilde;o</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=3886">Esporte e Cultura</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2915">Finan&ccedil;as</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2914">Governo</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=3885">Habita&ccedil;&atilde;o</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2912">Ind&uacute;stria  Com&eacute;rcio e Turismo</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2913">Meio Ambiente</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2911">Obras e Transportes</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=3888">Planejamento</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                                  <li>
+                          <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368svb0&id=2910">Sa&uacute;de</a>
+
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                      </ul>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Servi&ccedil;os <i class="fa fa-chevron-down"></i></a>
+                  <ul class="dropdown-menu">
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368csb0">Concursos</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368obb0">Galeria de Obras</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368hlb0">Hospitais e Postos</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368pdb0">Plano Diretor</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368b4b0">Formulários</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368xab0">Telefones Úteis</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368gub0">Guia Comercial</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368pdb0">Plano Diretor</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368i8b0">Atrativos Naturais</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12113&sessao=b6456ebbd1w8b6" target="_blank"> Organograma</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="http://www.ortigueira.pr.gov.br/index.php?sessao=b054603368sib0" target="_blank"> Carta de Servi&ccedil;os</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="http://www.ortigueira.pr.gov.br/index.php?sessao=b054603368ipb0" target="_blank"> Informativos</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://e-gov.betha.com.br/livroeletronico2/02021-016/login.faces" target="_blank"> Livro Eletr&ocirc;nico</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.instagram.com/turismo_ortigueira/" target="_blank"> TURISMO </a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="http://www.ortigueira.pr.gov.br/index.php?sessao=b054603368ixb0&id=4003" target="_blank"> VAGAS DE EMPREGO</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                      </ul>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Imprensa </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368obb0">Galeria de Obras</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a></li>
+                  </ul>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Contato </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368ctb0">Fale Conosco</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.ortigueira.pr.gov.br/index.php?sessao=b054603368a4b0">Emails da Prefeitura</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12113&sessao=29b6f4efd3uv29" target="_blank">Ouvidoria</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://api.whatsapp.com/send/?phone=554291225102&text&type=phone_number&app_absent=0" target="_blank">WhatsApp</a></li>
+                  </ul>
+                </li>
+                <li class="hidden-xs"><a onclick="openSearch()"><i class="fa fa-search" aria-hidden="true"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script>
+  function openSearch() {
+    document.getElementById("conteudo-pesquisa").style.display = "block";
+  }
+
+  function closeSearch() {
+    document.getElementById("conteudo-pesquisa").style.display = "none";
+  }
+</script>  </header>
+  <div class="conteudo-interno">
+    <!-- Popup -->
+<div class="container-fluid banner no-padding">
+  <div class="row">
+            <div id="banner-carousel" class="carousel slide" data-ride="carousel">
+          <ol class="carousel-indicators">
+                          <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                          <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                          <li data-target="#banner-carousel" data-slide-to="2" class=""></li>
+                        <!-- <li data-target="#banner-carousel" data-slide-to="1"></li> -->
+          </ol>
+          <div class="carousel-inner">
+                          <div class="item active" id="banner">
+                <a href="">
+                  <img class="img-responsive" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12113/070126092022_bannerpib_gif.gif" alt="4 maior PIB">
+                </a>
+              </div>
+                          <div class="item " id="banner">
+                <a href="">
+                  <img class="img-responsive" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12113/081024142829_ortigueira_gif.gif" alt="oritgueira">
+                </a>
+              </div>
+                          <div class="item " id="banner">
+                <a href="">
+                  <img class="img-responsive" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12113/081024142747_educacao_e_prioridade_gif.gif" alt="educa&ccedil;ao &eacute; prioridade">
+                </a>
+              </div>
+            
+            <div class="carousel-button-slider">
+              <a class="left-slider" href="#banner-carousel" data-slide="prev">
+                <img src="https://www.ortigueira.pr.gov.br//assets/images/seta1.svg" class="img-responsive">
+              </a>
+              <a class="right-slider" href="#banner-carousel" data-slide="next">
+                <img src="https://www.ortigueira.pr.gov.br//assets/images/seta2.svg" class="img-responsive">
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+</div><script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+
+<div class="div-icones-centro acessibilidade">
+  <div class="container">
+    <div class="acessibilidade titulo-noticias no-padding">
+      Acesso <span class="titulo-noticias2">R&aacute;pido</span>
+    </div>
+    <div class="div-icones ico-1">
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12113" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/ptransp.svg" alt="Portal da Transpar&ecirc;ncia">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Portal da</span><br>Transpar&ecirc;ncia</p>
+          </div>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12113&sessao=b054603368d1b0" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/diario_oficial.svg" alt="Di&aacute;rio Oficial">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Di&aacute;rio Oficial</span> <br>Online</p>
+          </div>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12113&sessao=b9858929603mb9" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/plicit.svg" alt="Processos Licitat&oacute;rios">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Processos</span> <br>Licitat&oacute;rios</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://leismunicipais.com.br/prefeitura/pr/ortigueira" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/legis.svg" alt="Concursos P&uacute;blicos">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Legisla&ccedil;&atilde;o</span><br>Municipal</p>
+          </div>
+        </div>
+      </a>
+      <!-- <a href="http://e-gov.betha.com.br/" target="_blank"> -->
+      <a href="https://e-gov.betha.com.br/livroeletronico2/02021-019/login.faces" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/livro.svg" alt="Holerite Online">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Livro</span><br>Eletr&ocirc;nico</p>
+          </div>
+        </div>
+      </a>
+      <a href="https://e-gov.betha.com.br/cdweb/03114-482/main.faces;jsessionid=809ED97E9829F1DA6282F312CE17F02E.p1node2" target="_blank">
+        <div class="div-icone">
+          <img style="width: 75px; height: 75px;margin-top:7px;" src="https://www.ortigueira.pr.gov.br/assets/images/tributos_1.png" alt="Tributos Online">
+          <div class="title-btn-acesso" style="margin-top:9px;">
+            <p class="acessibilidade"><span class="title-1">Tributos</span><br>Online</p>
+          </div>
+        </div>
+      </a>
+      <a href="http://www.ortigueira.pr.gov.br/assets/declaracao_certidao_negativa.pdf" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/certidao.svg" alt="ISS Online NFSe">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Certid&atilde;o</span><br>Negativa</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://e-gov.betha.com.br/e-nota/login.faces?lastUrl=/pesquisa_prestadores_direct.faces" target="_blank">
+        <!-- <a href="http://e-gov.betha.com.br/" target="_blank"> -->
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/nota.svg" alt="Ouvidoria Municipal">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Nota Fiscal</span><br>Eletr&ocirc;nica</p>
+          </div>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=b965891b0cc8b9&id_cliente=12113" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/pss.svg" alt="Concursos P&uacute;blicos">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade" style="padding-top: 10px;">PSS</p>
+          </div>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12113&sessao=b054603368csb0" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/concurso.svg" alt="Holerite Online">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Concurso</span><br>P&uacute;blico</p>
+          </div>
+        </div>
+      </a>
+      <a href="http://dengue.ortigueira.pr.gov.br/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/pdengue.svg" alt="ISS Online NFSe">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Portal da</span><br>Dengue</p>
+          </div>
+        </div>
+      </a>
+      <a href="http://coronavirus.ortigueira.pr.gov.br/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/info-covid.svg" alt="SYS Auto Atendimento ">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Portal</span><br>COVID-19</p>
+          </div>
+        </div>
+      </a>
+      <a data-toggle="modal" data-target="#myModal">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/ouvidoriam.svg" alt="Ouvidoria Municipal">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Ouvidoria</span><br>Municipal</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://geoortigueira.semv.com.br/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/map.svg" alt="WebGeo" style="width: 84px;">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Web</span><br>Geo</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12113&sessao=e080d42cda8je0" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ortigueira.pr.gov.br//assets/images/saude1.svg" alt="" style="width: 84px;">
+          <div class="title-btn-acesso">
+            <p class="acessibilidade"><span class="title-1">Farm&aacute;cia</span><br>Municipal</p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+  <div style="display:flex; justify-content:center" class="modal-dialog" role="document">
+    <div class="modal-content corpo_modal" style="width: 50%;">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        <h4 class="modal-title" id="myModalLabel">Ouvidoria</h4>
+      </div>
+      <div class="modal-body">
+        <div class="ouvidoria">
+          <a class="titulo" href="https://www.govfacilcidadao.com.br/login" target="_blank">Ouvidoria</a>
+        </div>
+        <div class="ouvidoria">
+          <a class="titulo" href="https://wa.me/554291225102" target="_blank">Whatsapp</a>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  .titulo {
+    font-size: 20px;
+  }
+</style>
+
+
+<!-- Modal -->
+<div class="modal fade" id="modalCovid" tabindex="-1" role="dialog" aria-labelledby="modelTitleId" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">TRANSPAR&Ecirc;NCIA COVID-19</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="container-fluid">
+          <div id="titulo_informativos">
+          </div>
+          <div id="informativos">
+            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12133&sessao=a161f5f721c1a1" target="_blank">
+              <i class="fa fa-plus-square"></i>
+              Despesas COVID-19
+            </a>
+            <br />
+            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12133&sessao=b8fec9e6c4vcb8" target="_blank">
+              <i class="fa fa-medkit"></i>
+              Plano Municipal de Vacina&ccedil;&atilde;o Covid 19
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div><div class="container noticias">
+  <div class="row">
+    <div class="acessibilidade titulo-noticias col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+      Di&aacute;rio de <span class="titulo-noticias2">Not&iacute;cias</span>
+    </div>
+    
+    <div class="noticias-lista col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+      
+      <div class="noticias-destaque col-xs-12 col-sm-12 col-md-8 col-lg-8">
+        <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                      <div class="item" >
+              <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483577">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12113/gd_041126144027_35_jpg.jpg" alt="Alunos da rede municipal de ensino s&atilde;o destaque no Concurso Vamos Ler - Gera&ccedil;&atilde;o Digital 2026">
+                  <figcaption class="acessibilidade">Alunos da rede municipal de ensino s&atilde;o destaque no Concurso Vamos Ler - Gera&ccedil;&atilde;o Digital 2026</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483132">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12113/gd_161026093601_img9349_jpg.JPG" alt="Matr&iacute;culas e Rematr&iacute;culas da Rede Municipal de Ensino come&ccedil;am em 19 de outubro">
+                  <figcaption class="acessibilidade">Matr&iacute;culas e Rematr&iacute;culas da Rede Municipal de Ensino come&ccedil;am em 19 de outubro</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482863">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12113/gd_011026101222_dji202604141016240152d_jpg.jpg" alt="Ortigueira obt&eacute;m decis&atilde;o favor&aacute;vel do TJPR sobre distribui&ccedil;&atilde;o do ICMS do Projeto Puma">
+                  <figcaption class="acessibilidade">Ortigueira obt&eacute;m decis&atilde;o favor&aacute;vel do TJPR sobre distribui&ccedil;&atilde;o do ICMS do Projeto Puma</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482034">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12113/gd_170826135747_dji202608151035450094d_jpg.jpg" alt="Avenida Herm&iacute;nio Rosa Carneiro &eacute; inaugurada em Ortigueira com programa&ccedil;&atilde;o especial para as fam&iacute;lias">
+                  <figcaption class="acessibilidade">Avenida Herm&iacute;nio Rosa Carneiro &eacute; inaugurada em Ortigueira com programa&ccedil;&atilde;o especial para as fam&iacute;lias</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481924">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12113/gd_110826090841_complexo__foto_tratada_png.png" alt="Ortigueira avan&ccedil;a na educa&ccedil;&atilde;o e alcan&ccedil;a resultado acima da m&eacute;dia no IDEB">
+                  <figcaption class="acessibilidade">Ortigueira avan&ccedil;a na educa&ccedil;&atilde;o e alcan&ccedil;a resultado acima da m&eacute;dia no IDEB</figcaption>
+                </figure>
+              </a>
+            </div>
+                    </div> 
+      </div>
+      
+      <div class="ultimas-noticias hidden-xs col-sm-12 col-md-4 col-lg-4">
+                <div class="item-ultimas col-xs-6 col-sm-6 col-md-12 col-lg-12 no-padding">
+          <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484082">
+            <figure>
+              <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12113/011226144632_whatsapp_image_20261201_at_14_02_25_1_jpeg.jpeg" alt="Ortigueira ter&aacute; dois novos Centros Municipais de Educa&ccedil;&atilde;o Infantil com investimento de R$ 5,5 milh&otilde;es">
+              <figcaption class="acessibilidade">Ortigueira ter&aacute; dois novos Centros Municipais de Educa&ccedil;&atilde;o Infantil com investimento de R$ 5,5 milh&otilde;es</figcaption>
+            </figure>
+          </a>
+        </div>
+                <div class="item-ultimas col-xs-6 col-sm-6 col-md-12 col-lg-12 no-padding">
+          <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484065">
+            <figure>
+              <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12113/301126170238_img1086_jpeg.jpeg" alt="Jovens da classe de 2008 participam da Solenidade de Juramento &agrave; Bandeira">
+              <figcaption class="acessibilidade">Jovens da classe de 2008 participam da Solenidade de Juramento &agrave; Bandeira</figcaption>
+            </figure>
+          </a>
+        </div>
+              </div>
+      <div class="botao-ver-todas col-xs-12 alinha-center">
+          <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOT&Iacute;CIAS</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="row icones icones-margin">
+    <div class="acessibilidade titulo-noticias secretaria col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+      Secretarias <span class="titulo-noticias2">Municipais</span>
+    </div>
+    <div class="col-xs-12 container icones">
+        <div class="icones-centro2 alinhamento">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2917">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/adm.svg" alt="Administra&ccedil;&atilde;o" title="Administra&ccedil;&atilde;o">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Administra&ccedil;&atilde;o</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        
+        <!--<div class="icones-centro2 alinhamento">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=3639">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/trabalhador.svg" alt="Ag&ecirc;ncia do Trabalhador" title="Ag&ecirc;ncia do Trabalhador">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Ag&ecirc;ncia do Trabalhador</span></figcaption>
+                </figure>
+            </a>
+        </div> -->
+
+        <div class="icones-centro2 alinhamento">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2918">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/agricultura.svg" alt="Agricultura" title="Agricultura">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Agricultura</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2916">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/coordenacao.svg" alt="Coordena&ccedil;&atilde;o" title="Coordena&ccedil;&atilde;o">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Coordena&ccedil;&atilde;o</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2915">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/financas.svg" alt="Finan&ccedil;as" title="Finan&ccedil;as">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Finan&ccedil;as</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2914">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/governo.svg" alt="Governo" title="Governo">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Governo</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2912">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/industria.svg" alt="Ind&uacute;stria e Com&eacute;rcio" title="Ind&uacute;stria e Com&eacute;rcio">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Ind&uacute;stria Com&eacute;rcio e Turismo</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2913">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/ambiente.svg" alt="Meio Ambiente" title="Meio Ambiente">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Meio Ambiente</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2909">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/acao-social.svg" alt="Portal da A&ccedil;&atilde;o Social" title="Portal da A&ccedil;&atilde;o Social">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Portal da A&ccedil;&atilde;o Social</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2919">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/educacao.svg" alt="Portal da Educa&ccedil;&atilde;o" title="Portal da Educa&ccedil;&atilde;o">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Portal da Educa&ccedil;&atilde;o</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2911">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/obras.svg" alt="Portal de Obras e Transporte" title="Portal de Obras e Transporte">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Portal de Obras e Transporte</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=2910">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/saude.svg" alt="Portal da Sa&uacute;de" title="Portal da Sa&uacute;de">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Portal da Sa&uacute;de</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=3885">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/HABITACAO.svg" alt="Portal da Sa&uacute;de" title="Portal da Sa&uacute;de">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Habita&ccedil;&atilde;o</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=3886">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/TURISMO_ESPORTE_LAZER.svg" alt="Portal da Sa&uacute;de" title="Portal da Sa&uacute;de">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Esporte e Cultura</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=3887">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/DESENVOLVIMENTO_URBANO.svg" alt="Portal da Sa&uacute;de" title="Portal da Sa&uacute;de">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Desenvolvimento Urbano</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon2">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368svb0&id=3888">
+                <figure class="figure-height">
+                    <img class="img-icones" src="assets/images/PLANEJAMENTO.svg" alt="Portal da Sa&uacute;de" title="Portal da Sa&uacute;de">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">Planejamento</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<div class="row icones2 icones-margin">
+    <div class="container icones2">
+        <div class="icones-centro3 alinhamento adjust-media-icone2">
+            <a href="http://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=32" target="_blank">
+                <div class="border-top-icon1"></div>
+                <figure class="figure-height2">
+                    <img src="assets/images/onibus.svg" alt="Administra&ccedil;&atilde;o" title="Administra&ccedil;&atilde;o">
+                    <figcaption class="acessibilidade text-center figcaption3"><span class="font-icon3">TRANSPORTE </span><span class="font-icon3-1"> ESCOLAR</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="icones-centro3 alinhamento">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368obb0">
+                <div class="border-top-icon2"></div>
+                <figure class="figure-height2">
+                    <img src="assets/images/casas.svg" alt="Administra&ccedil;&atilde;o" title="Administra&ccedil;&atilde;o">
+                    <figcaption class="acessibilidade text-center figcaption3"><span class="font-icon3">GALERIA </span><span class="font-icon3-1"> DE OBRAS</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="icones-centro3 alinhamento adjust-media-icone">
+            <a href="#">
+                <div class="border-top-icon3"></div>
+                <figure class="figure-height2">
+                    <img src="assets/images/apicultura.svg" alt="Administra&ccedil;&atilde;o" title="Administra&ccedil;&atilde;o">
+                    <figcaption class="acessibilidade text-center figcaption3"><span class="font-icon3">APICULTURA </span><span class="font-icon3-1"> NO MUNIC&Iacute;PIO</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="icones-centro3 alinhamento adjust-media-icone">
+            <a href="https://www.ortigueira.pr.gov.br//index.php?sessao=b054603368gub0">
+                <div class="border-top-icon4"></div>
+                <figure class="figure-height2">
+                    <img src="assets/images/comercial.svg" alt="Administra&ccedil;&atilde;o" title="Administra&ccedil;&atilde;o">
+                    <figcaption class="acessibilidade text-center figcaption3"><span class="font-icon3">GUIA </span><span class="font-icon3-1"> COMERCIAL</span></figcaption>
+                </figure>
+            </a>
+        </div>
+    </div>
+</div>  </div>
+  <footer>
+    <div class="container-fluid bg-topo bg-rodape no-padding">
+  <div class="container">
+    <div class="controleMapa">
+        <div class="mapa">
+          <a class="linkMapa" href="https://www.ortigueira.pr.gov.br//index.php?sessao=115499dbbbma11">
+            <img src="https://www.ortigueira.pr.gov.br//assets/images/mapa-site-branco.svg" alt="">
+            <p class="tMapa">MAPA DO SITE</p>
+          </a>
+        </div>
+        <div class="col-menu">           
+            <div class="icon-canais">
+              <a class="acessibilidade media-icon" href="https://www.facebook.com/PrefOrtigueira" target="_blank">
+                  <img src="https://www.ortigueira.pr.gov.br//assets/images/facebook.svg">
+                </a>
+              <a class="acessibilidade media-icon" data-toggle="modal" data-target="#modalInsta" href="" target="_blank">
+                  <img src="https://www.ortigueira.pr.gov.br//assets/images/insta.svg">
+                </a>
+              <a class="acessibilidade media-icon" href="https://www.youtube.com/user/pmoortigueira" target="_blank">
+                  <img src="https://www.ortigueira.pr.gov.br//assets/images/yt.svg">
+                </a>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function exibeAlert(){
+        alert("Primeiro acesso\nLogin: CPF\nSenha: data de nascimento - 00000000");
+    }
+</script>
+
+<!-- Modal -->
+<div class="modal fade" id="modalInsta" tabindex="-1" role="dialog" aria-labelledby="modelTitleId" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+        <div class="modal-header modalBackground">
+          <h4 class="modal-title">Instagram</h4>
+              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+              </button>
+          </div> 
+      <div class="modal-body">
+        <div class="container-fluid">   
+          <p>
+            <a href="https://www.instagram.com/prefeituraortigueira/" target="_blank">
+              <i class="fa fa-instagram " aria-hidden="true"></i>
+              &nbsp;Prefeitura
+            </a>
+          </p>  
+
+          <p>
+            <a href="https://www.instagram.com/turismo_ortigueira/" target="_blank">
+              <i class="fa fa-instagram " aria-hidden="true"></i>
+              &nbsp;Turismo
+            </a>
+          </p> 
+
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-success" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div><div class="container-fluid att-download no-padding">
+  <div class="container no-padding">
+    <div class="row">
+      <div class="acessibilidade ultima-atualizacao no-padding col-xs-6 col-sm-4 col-md-4 col-lg-4">
+        &Uacute;ltima Atualiza&ccedil;&atilde;o: 03/12/2026 16:23:37      </div>
+      <div class="inga-digital no-padding col-xs-6 col-sm-8 col-md-8 col-lg-8">
+        <a href="http://www.ingadigital.com.br" target="_blank">
+          <img src="https://www.ortigueira.pr.gov.br/assets/images/ingaDigital.svg" alt="Inga Digital">
+        </a>
+      </div>
+    </div>
+  </div>
+</div>  </footer>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.ortigueira.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.ortigueira.pr.gov.br//assets/js/main.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- GOOGLE ANALITICS -->
+  <script>
+    (function(i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r;
+      i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date();
+      a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0];
+      a.async = 1;
+      a.src = g;
+      m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', '', 'auto');
+    ga('send', 'pageview');
+  </script>
+  <!-- GOOGLE ANALITICS -->
+
+  <!-- SCRIPTS SECTION LIGHTBOX-->
+  <script type="text/javascript" src="https://www.ortigueira.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.ortigueira.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.ortigueira.pr.gov.br//assets/flash/js/main.js"></script>
+  <script src="https://www.ortigueira.pr.gov.br//cookie/main.js"></script>
+  <!-- /end SCRIPTS SECTION LIGHTBOX-->
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.ortigueira.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://www.ortigueira.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+</body>
+
+</html>

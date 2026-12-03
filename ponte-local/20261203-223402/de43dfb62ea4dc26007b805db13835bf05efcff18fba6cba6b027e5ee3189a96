@@ -1,0 +1,969 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prefeitura de Florianópolis</title>
+
+  <link rel="stylesheet" href="layout/pmf-estilo.css" type="text/css">
+  <link rel="stylesheet" href="layout/pmf-estilo-home-new-2.css" type="text/css">
+  <link rel="stylesheet" href="scripts/slidesjs/css/global.css">
+  <link rel="stylesheet" href="scripts/js/ui/jquery-ui.css">
+  <link href="layout/imagens/brasao.gif" rel="shortcut icon" type="image/x-icon" />
+
+	<!--	
+	Pop up
+	<script language="javascript">window.open('http://transparenciacovid.pmf.sc.gov.br/');</script>
+	<script language="javascript">window.open('http://www.pmf.sc.gov.br/coronavirus/');</script>
+  <script language="javascript">window.open('https://e-gov.betha.com.br/cdweb/03114-379/contribuinte/rel_guiaiptu.faces');</script>
+-->
+
+</head>
+
+<div id="abas_img">
+  <!-- 
+  <a class="view_pagina" href="https://www.pmf.sc.gov.br/arquivos/imagens/alerta_junta.jpg"></a>  
+  <a class="view_pagina" href="https://www.pmf.sc.gov.br/arquivos/imagens/alerta_seguranca.jpg"></a>  
+  -->  
+            
+           <a class="view_pagina" 
+              href="https://www.pmf.sc.gov.br/arquivos/imagens/novo_site_pmf.jpg"
+              data-redirecionar="https://www.floripa.sc.gov.br" > </a>                         
+      
+</div> 
+<!-- -->
+<body>
+
+<!--  vlibras  -->
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+<script> new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+
+
+  <div style="display:none">
+	    <a href="mobile/" title="Link para o portal de acessibilidade">para acessar o portal no modulo de acessibilidade, acesse este link</a>
+  </div>
+
+  
+
+<link href="https://fonts.googleapis.com/css?family=Montserrat:300‌​,400,500,600,700" rel="stylesheet">
+<link rel="stylesheet" href="https://pmf.sc.gov.br/layout/themePMF/css/style.css">
+
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"
+    integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ="
+    crossorigin="anonymous">
+  </script>
+
+  <script src="https://code.jquery.com/jquery-migrate-1.3.0.min.js"
+    integrity="sha256-+/QytbLYK1r6AApmPrwhgXw7uz4u9H1E65c85XWyHRo="
+    crossorigin="anonymous">
+  </script>
+
+
+
+<script src="https://pmf.sc.gov.br/scripts/js/ui/jquery-ui.min.js"></script>
+
+
+<script src='https://www.google.com/recaptcha/api.js'></script>
+<script src="https://pmf.sc.gov.br/scripts/js/jquery/jquery.easing.min.js"></script>
+
+<script src="https://pmf.sc.gov.br/scripts/js/ui/jquery-ui.min.js"></script>
+<script src="https://pmf.sc.gov.br/scripts/slidesjs/js/slides.min.jquery.js"></script>
+		<div class="mini-header" id="miniheader" >
+	    <ul class="mini-header__items">
+	      <li style="margin-right:10px"><a href="https://pmf.sc.gov.br/intranet/index.php" target="_self">Intranet</a></li>		
+		  <li style="margin-right:10px"><a href="#">|</a></li> 		  
+		  <li style="margin-right:10px"><a href="https://www.pmf.sc.gov.br/sites/TelefoneExterno/" target="_blank">Contatos</a></li>		
+	      <!-- <li style="margin-right:10px"><a href="https://contatos.pmf.sc.gov.br" target="_blank">Contatos</a></li> -->		
+		  <li style="margin-right:10px"><a href="#">|</a></li>  
+	      <li style="margin-right:10px"><a href="https://pmf.sc.gov.br/sites/portaldoservidor">Portal do servidor</a></li>
+		  <li style="margin-right:10px"><a href="#">|</a></li> 		 
+		 <!--
+		  <li><a  id="bannerAbertura" target="_blank" href="https://covidometrofloripa.com.br/" ><b>comunicado de <br>incidente de seguran&Ccedil;a</b></a></li>
+		  <li class="mini-header__social" ><a href="https://www.pmf.sc.gov.br/entidades/sadm/index.php?cms=contratacoes+e+aquisicoes+da+lei+no++13+979+2020&menu=0"><b>Dispensas de Licitação nas Ações de Enfrentamento ao CORONAVÝRUS</b></a></li>
+		  <li class="mini-header__social" >
+		    <a href="https://www.pmf.sc.gov.br/entidades/sadm/index.php?cms=pregoes+e++editais+de+chamamento+da+covid+19"><b>Pregões Eletrônicos simplificados - Lei nº 13.979/2020</b></a></li>
+		  <li><a href="http://portaldocidadao.pmf.sc.gov.br/PMFSite/">Portal do Cidad&atilde;o</a></li>
+		-->
+	      <li style="margin-right:10px"><a href="https://www.pmf.sc.gov.br/email.html" target="_blank">Webmail</a></li>
+		  <li style="margin-right:10px"><a href="#">|</a></li> 
+		  <li style="margin-right:10px"><a href="https://cigaobras.pmf.sc.gov.br/portalTransparencia/#/89" target="_blank">Mapa de Obras</a></li>
+		  <li style="margin-right:10px"><a href="#">|</a></li> 
+		  <li style="margin-right:10px"><a href="https://www.floripanoponto.com.br/" target="_blank">Floripa no Ponto</a></li>
+		  <li style="margin-right:10px"><a href="#">|</a></li> 
+	        <!--<li><a href="https://www.pmf.sc.gov.br/temporeal/" target="_blank">Floripa em Tempo Real</a></li>-->
+	      <li style="margin-right:10px"><a href="https://somarfloripa.com/" target="_blank">Somar Floripa</a></li>
+		  <li style="margin-right:10px"><a href="#">|</a></li> 
+		  <li style="margin-right:10px"><a href="https://transparencia.e-publica.net/epublica-portal/#/florianopolis/portal?entidade=2002" target="_blank">Dados Abertos</a></li>
+		  <li style="margin-right:10px"><a href="#">|</a></li> 
+		  <li style="margin-right:10px"><a href="https://www.pmf.sc.gov.br/ouvidoria/index.php" target="_blank">Acesso à Informação e Denúncias</a></li>
+		  <li style="margin-right:10px"><a href="#">|</a></li> 
+		  <li style="margin-right:10px"><a href="https://leismunicipais.com.br/estatuto-do-servidor-funcionario-publico-florianopolis-sc" target="_blank"> Estatuto do Servidor</a></li>		  		  		  
+		  <li style="margin-right:10px"><a href="#">|</a></li> 
+		  <li style="margin-right:10px"><a>Acessibilidade</a>
+			<a href="#" >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>
+			<a href="#" id="btnMais" >&nbsp;&nbsp;<strong>A+</strong>&nbsp;</a>		  
+			<a href="#" id="btnMenos" >&nbsp;<strong>A-</strong>&nbsp;&nbsp;</a>
+			<a href="#" onclick="funcContraste();" >&nbsp;&nbsp;<strong>Contraste</strong>&nbsp;&nbsp;</a>
+		  </li>		  		  		  		  
+	    </ul>
+	    <ul class="mini-header__social">
+	    	<li>Siga a prefeitura</li>
+			<li><a href="https://www.facebook.com/prefeituradeflorianopolis/" target="_blank" alt="Facebook"><i class="fa fa-facebook-square" aria-hidden="true"></i></a></li>
+			<li><a href="https://www.instagram.com/prefflorianopolis/" target="_blank" alt="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+			<li><a href="https://www.youtube.com/playlist?list=PLtMqi7ZE12w5VwBgpFv4-CTL4GGqeC6uU" target="_blank" alt="Youtube"><i class="fa fa-youtube-square" aria-hidden="true"></i></a></li>
+		 	<li><a href="https://twitter.com/scflorianopolis" target="_blank" alt="Twitter"><i class="fa fa-twitter-square" aria-hidden="true"></i></a></li> 
+	    </ul>
+	  </div>
+
+	
+
+<div class="header">
+	<div class="header__brand">
+		<a href="https://pmf.sc.gov.br">
+			<img src="https://pmf.sc.gov.br/layout/imagens/marca-pmf.svg">
+		</a>
+	</div>
+
+	<ul class="header__nav">
+
+		<a href="#" class="header__nav-close">
+			<span></span>
+			<span></span>
+			Fechar
+		</a>
+
+		<li class="has-submenu">
+			<a href="https://pmf.sc.gov.br/servicos/index.php">Carta de Serviços</a>
+			<div class="header__submenu">
+				<div class="header__submenu-tier-1">
+					<h4>Serviços</h4>
+					<a href="#" data-target="todos-os-servicos" class="has-second-tier active">Todos os serviços</a>
+					<a href="#" data-target="mais-acessados" class="has-second-tier">Mais acessados</a>
+					<a href="#" data-target="por-secretaria" class="has-second-tier">Por secretaria</a>
+					<a href="#" data-target="por-assunto" class="has-second-tier">Por assunto</a>
+					<a href="https://servicos.floripa.sc.gov.br/atendimento/atendimento" class="consulta-de-processos">Consulta online de processos</a>
+				</div>
+				<div data-parent="todos-os-servicos" class="header__submenu-tier-2">
+					<a href="#" class="header__submenu-back"><i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i> Voltar</a>
+					<h4>Todos os serviços</h4>
+					<ul>
+						<li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5613">Consulta Motivos Bom Pagador</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5181">CERTIDÃO DE ESPELHO DE LANÇAMENTO DO IPTU</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5238">Certidão de Cadastro Imobiliário – Histórico – Área Construída da Unidade</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5055">CONSULTA DE ENGLOBAMENTOS IPTU 2018</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=4843">LICENCIAMENTO AMBIENTAL - ATIVIDADES INDUSTRIAIS - Fabricação de máquinas, aparelhos, componentes e equipamentos eletrônicos - 13.60.00</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5076">LICENÇA PARA COMÉRCIO EM ÁREA PARTICULAR - INCLUSIVE TEMPORADA DE VERÃO</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5074">SEGUNDA VIA DE ALVARÁ DE FUNCIONAMENTO</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=4975">Habite-se Sanitário - Loteamento acima de 500 lotes - 21135</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=4876">LICENCIAMENTO AMBIENTAL – ATIVIDADES DIVERSAS - Subestação de transmissão de energia elétrica - 34.15.00</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5732">Solicitação art 89 do Plano Diretor</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=3824">Análise de Projeto Hidrossanitário de Estabelecimentos e locais de trabalho acima de 100 m² - 31118</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5733">Incentivo à Fruição Pública</a></li>					</ul>
+					<a class="orange" href="https://pmf.sc.gov.br/servicos/index.php?pagina=servonline">Ver todos os serviços</a>
+				</div>
+				<div data-parent="mais-acessados" class="header__submenu-tier-2">
+					<a href="#" class="header__submenu-back"><i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i> Voltar</a>
+					<h4>Mais acessados</h4>
+					<ul>
+						<li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5706">IPTU 2ª via</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5203">Alteração de Titularidade de Cadastro Imobiliário</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=3687">CND CONTRIBUINTE</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=4260">Certidão de Cadastro Imobiliário para Fins Gerais</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5717">Portal de Servi&ccedil;os</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5165">Extrato do Parcelamento PAP e PAP Transação</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=4377">EMISSÃO DE ALVARÁ</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5079">Solicitação de Credencial de Vaga Especial - Idoso</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=260">A COLETA DE RESÍDUOS DOMICILIARES (INFORMAÇÕES SOBRE SERVIÇO)</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5090">Certidão de Zoneamento Simplificada para Regularização de Luz e Água Potável</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5209">ALTERAÇÃO DE DADOS CADASTRAIS DA INSCRIÇÃO MUNICIPAL DE PESSOA FÍSICA/PESSOA JURÍDICA</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=5227">LANÇAMENTO DE GUIA DO ITBI</a></li>					</ul>
+				</div>
+				<div data-parent="por-secretaria" class="header__submenu-tier-2">
+					<a href="#" class="header__submenu-back"><i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i> Voltar</a>
+					<h4>Por secretaria</h4>
+					<ul>
+						<li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=3">Administração</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=7">Assistência Social </a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=1">Casa Civil</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=16">Comunicação Social</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=356">Conselho Superior de Gestão</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=2">Continente</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=129">Cultura, Esporte e Lazer</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=5">Educação</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=6">Fazenda</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=395">Gestão por Resultado</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=8">Infraestrutura e Manutenção da Cidade</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=358">Licitações, Contratos e Parcerias</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=349">Meio Ambiente  e Desenvolvimento Sustentável</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=396">Operações de Mobilidade</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=397">Parcerias Estratégicas E Investimentos Internacionais</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=14">Planejamento, Habitação e Desenvolvimento Urbano</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=398">Projetos Estratégicos Da Cidade</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=13">Saúde</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=10">Segurança e Ordem Pública</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servsecretaria&idSecretaria=380">Turismo, Desenvolvimento Econômico e Inovação</a></li>					</ul>
+				</div>
+				<div data-parent="por-assunto" class="header__submenu-tier-2">
+					<a href="#" class="header__submenu-back"><i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i> Voltar</a>
+					<h4>Por assunto</h4>
+					<ul>
+						<li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=15">Alvarás, autorizações e licenças</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=4">Comércio e Serviços</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=17">Cadastros e alterações</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=24">Impostos e taxas</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=9">Obras e Urbanismo</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=2">Habitação</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=16">Análise</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=20">Certidões e documentos</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=8">Meio Ambiente</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=12">Assistência social</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=22">Habite-se</a></li><li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&id=19">Informações</a></li>					</ul>
+				</div>
+			</div>
+		</li>
+
+		<li>
+			<a href="https://pmf.sc.gov.br/governo/index.php?pagina=goveditais">Editais</a>
+		</li>
+
+		<li>
+			<a target="_blank" href="https://transparencia.e-publica.net/epublica-portal/#/florianopolis/portal/compras/licitacaoTable?entidade=2002">Licita&ccedil;&otilde;es</a>
+		</li>
+
+		<li class="has-submenu">
+			<a href="#">Prefeitura</a>
+			<div class="header__submenu">
+				<div class="header__submenu-tier-2 open">
+					<ul>
+						<li><a href="https://pmf.sc.gov.br/governo/index.php?pagina=govestrutura">Estrutura Organizacional</a></li>
+						<!-- <li><a href="https://pmf.sc.gov.br/governo/index.php?pagina=govquem">Contatos</a></li> -->
+						<li><a href="https://contatos.pmf.sc.gov.br/">Contatos</a></li>
+						<li><a href="https://pmf.sc.gov.br/entidades/fazenda/index.php?cms=pro+cidadao&menu=4&submenuid=1968">Pró-Cidadão</a></li>
+						<li><a href="https://leismunicipais.com.br/prefeitura/sc/florianopolis/">Leis Municipais</a></li>
+						<li><a href="https://www.floripanoponto.com.br/" target="_blank">Floripa no Ponto</a></li>
+						<!--<li><a href="https://floripamaisempregos.santacatarinapelaeducacao.com.br/" target="_blank">Floripa mais Emprego</a></li>-->
+						 <li><a href="https://pmf.sc.gov.br/ouvidoria/index.php">Ouvidoria</a></li>
+					</ul>
+				</div>
+			</div>
+		</li>
+
+		<li class="has-submenu"> 
+			<a href="#">Estrutura</a>
+			<div class="header__submenu">
+				<div class="header__submenu-tier-1">
+					<!--<h4>Secretarias, Superintend&ecirc;ncia, Conselhos e Órgãos</h4>
+					<h4>Estrutura</h4>-->
+					<a href="#" data-target="a-prefeitura" class="has-second-tier active">A Prefeitura</a>
+					<a href="#" data-target="secretarias" class="has-second-tier">Secretarias</a>
+					<a href="#" data-target="e-secretarias" class="has-second-tier">Secretarias Executivas</a>
+					<a href="#" data-target="superintendencia" class="has-second-tier">Subsecretarias</a>
+					<a href="#" data-target="conselhos" class="has-second-tier">Conselhos</a>
+					<a href="#" data-target="orgaos" class="has-second-tier">Órgãos</a>
+				</div>
+				<div data-parent="a-prefeitura" class="header__submenu-tier-2">
+					<a href="#" class="header__submenu-back"><i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i> Voltar</a>
+					<ul>
+						<li><a href="https://pmf.sc.gov.br/entidades/smtac/index.php">Controladoria-Geral do Município</a></li><li><a href="https://pmf.sc.gov.br/entidades/gapre/index.php">Gabinete do Prefeito</a></li><li><a href="https://pmf.sc.gov.br/entidades/procuradoria/index.php">Procuradoria Geral do Município</a></li>					</ul>
+				</div>
+				<div data-parent="secretarias" class="header__submenu-tier-2">
+					<a href="#" class="header__submenu-back"><i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i> Voltar</a>
+					<ul>
+						<li><a href="https://pmf.sc.gov.br/entidades/sadm/index.php">Administração</a></li><li><a href="https://pmf.sc.gov.br/entidades/semas/index.php">Assistência Social </a></li><li><a href="https://pmf.sc.gov.br/entidades/casacivil/index.php">Casa Civil</a></li><li><a href="https://pmf.sc.gov.br/entidades/continente/index.php">Continente</a></li><li><a href="https://pmf.sc.gov.br/entidades/cultura/index.php">Cultura, Esporte e Lazer</a></li><li><a href="https://pmf.sc.gov.br/entidades/educacao/index.php">Educação</a></li><li><a href="https://pmf.sc.gov.br/entidades/fazenda/index.php">Fazenda</a></li><li><a href="https://pmf.sc.gov.br/entidades/infraestrutura/index.php">Infraestrutura e Manutenção da Cidade</a></li><li><a href="https://pmf.sc.gov.br/entidades/smlcp/index.php">Licitações, Contratos e Parcerias</a></li><li><a href="https://pmf.sc.gov.br/entidades/smma/index.php">Meio Ambiente  e Desenvolvimento Sustentável</a></li><li><a href="https://pmf.sc.gov.br/entidades/smdu/index.php">Planejamento, Habitação e Desenvolvimento Urbano</a></li><li><a href="https://pmf.sc.gov.br/entidades/saude/index.php">Saúde</a></li><li><a href="https://pmf.sc.gov.br/entidades/segpublica/index.php">Segurança e Ordem Pública</a></li><li><a href="https://pmf.sc.gov.br/entidades/smtdi/index.php">Turismo, Desenvolvimento Econômico e Inovação</a></li>					</ul>
+				</div>
+				<div data-parent="e-secretarias" class="header__submenu-tier-2">
+					<a href="#" class="header__submenu-back"><i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i> Voltar</a>
+					<ul>
+						<li><a href="https://pmf.sc.gov.br/entidades/comunicacao/index.php">Comunicação Social</a></li><li><a href="https://pmf.sc.gov.br/entidades/secsg/index.php">Conselho Superior de Gestão</a></li><li><a href="https://pmf.sc.gov.br/entidades/segr/index.php">Gestão por Resultado</a></li><li><a href="https://pmf.sc.gov.br/entidades/seom/index.php">Operações de Mobilidade</a></li><li><a href="https://pmf.sc.gov.br/entidades/sepeii/index.php">Parcerias Estratégicas E Investimentos Internacionais</a></li><li><a href="https://pmf.sc.gov.br/entidades/sepec/index.php">Projetos Estratégicos Da Cidade</a></li>					</ul>
+				</div>
+				<div data-parent="superintendencia" class="header__submenu-tier-2">
+					<a href="#" class="header__submenu-back"><i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i> Voltar</a>
+					<ul>
+						<li><a href="https://www.pmf.sc.gov.br/entidades/smlcp/index.php?cms=sobre+a+superintendencia+de+concessoes+e+parcerias&menu=0"> Concessões e Parcerias</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/defesacivil/index.php?cms=sobre+a+superintendencia+de+defesa+civil&menu=0"> Defesa Civil</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/ipuf/index.php?cms=sobre+a+super++de+inov++e+proj++urbanos&menu=0"> Inovação e Projetos Urbanos (Smartlab)</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/smlcp/index.php?cms=sobre+a+superintendencia+de+licitacoes+e+contratos&menu=0"> Licitações e Contratos</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/fazenda/index.php?cms=sobre+a+superintendencia+da+receita+municipal&menu=0"> Receita Municipal</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/smma/index.php?cms=sobre+a+superintendencia+de+saneamento+basico&menu=0"> Saneamento Básico</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/infraestrutura/index.php?cms=sobre+a+superintendencia+de+engenharia+de+obras&menu=0">Engenharia de Obras</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/fazenda/index.php?cms=sobre+a+superintendencia+de+financas+publicas&menu=0">Finanças Públicas</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/continente/index.php?cms=sobre+a+superintendencia+de+fiscalizacao+municipal&menu=0">Fiscalização Municipal</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/sadm/index.php?cms=sobre+a+superintendencia+de+gestao+de+pessoas&menu=0">Gestão de Pessoal</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/educa/index.php?cms=sobre+a+superin+de+gestao+e+operacoes+educa+&menu=0">Gestão e Operações Educacionais</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/educa/index.php?cms=sobre+a+superin+de+gestao+e+operacoes+educa+&menu=0">Gestão e Operações de Saúde</a></li><li><a href="https://pmf.sc.gov.br/entidades/dgov/index.php">Governo Eletrônico (E-GOV Floripa)</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/smdu/index.php?cms=sobre+a+superintendencia+de+habitacao&menu=0">Habitação</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/ipref/index.php?pagina=home&menu=0">IPREF</a></li><li><a href="https://pmf.sc.gov.br/entidades/limpezapublica/index.php">Limpeza Pública</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/ipuf/index.php?cms=sobre+a+superintendencia+de+planejamento&menu=0">Planejamento</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/ipuf/index.php?cms=sobre+a+superin++de+planej++e+gestao+territorial&menu=0">Planejamento e Gestão Territorial</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/smma/index.php?cms=sobre+a+superintendencia+de+residuos+solidos&menu=0">Resíduos Sólidos</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/transportes/index.php?cms=sobre+a+superin++de+transportes+e+mobilidade&menu=0">Transportes e Mobilidade</a></li>					</ul>
+				</div>				
+				<div data-parent="conselhos" class="header__submenu-tier-2">
+					<a href="#" class="header__submenu-back"><i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i> Voltar</a>
+					<ul>
+						<li><a href="https://pmf.sc.gov.br/entidades/cmdlgbt/index.php">Conselho Municipal de Direitos LGBT</a></li><li><a href="https://pmf.sc.gov.br/entidades/cmpcf/index.php">Conselho Municipal de Política Cultural de Florianópolis</a></li><li><a href="https://pmf.sc.gov.br/entidades/cmtcc/index.php">Conselho Municipal de Transparência e Combate a Corrupção</a></li><li><a href="https://pmf.sc.gov.br/entidades/turismo/index.php">Conselho Municipal de Turismo</a></li><li><a href="https://pmf.sc.gov.br/entidades/ccf/index.php">Conselho da Cidade de Florianópolis</a></li>					</ul>
+				</div>
+				<div data-parent="orgaos" class="header__submenu-tier-2">
+					<a href="#" class="header__submenu-back"><i class="fa fa-arrow-circle-o-left" aria-hidden="true"></i> Voltar</a>
+					<ul>
+						<li><a href="https://pmf.sc.gov.br/entidades/coppir/index.php">Assessoria de Políticas Públicas para Igualdade Racial e Combate a Intolerância Religiosa</a></li><li><a href="https://pmf.sc.gov.br/entidades/mulher/index.php">Assessoria de Políticas Públicas para Mulheres e Igualdade de Gênero</a></li><li><a href="https://pmf.sc.gov.br/entidades/cmpd/index.php">Assessoria de Políticas Públicas para Pessoa com Deficiência</a></li><li><a href="https://pmf.sc.gov.br/entidades/lgbtqia/index.php">Assessoria de Políticas Públicas para Pessoas LGBTQIA+</a></li><li><a href="https://pmf.sc.gov.br/entidades/juventude/index.php">Assessoria de Políticas Públicas para a Infância e Juventude</a></li><li><a href="https://pmf.sc.gov.br/entidades//index.php">Assessoria de Políticas Públicas para os Idosos</a></li><li><a href="https://pmf.sc.gov.br/entidades/bemestaranimal/index.php">Diretoria de Bem-estar Animal</a></li><li><a href="https://pmf.sc.gov.br/entidades/caisan/index.php">Câmara Intersetorial de Segurança Alimentar e Nutricional</a></li><li><a href="https://pmf.sc.gov.br/entidades/coordenadoria/index.php">Coordenadoria Geral de Políticas Públicas para a Família e os Direitos Humanos</a></li><li><a href="https://pmf.sc.gov.br/entidades/defesacivil/index.php">Defesa Civil</a></li><li><a href="https://pmf.sc.gov.br/entidades/daf/index.php">Diretoria Administrativa Financeira </a></li><li><a href="https://pmf.sc.gov.br/entidades/egov/index.php">EGOV - Infra</a></li><li><a href="https://pmf.sc.gov.br/entidades/educambien/index.php">Educação Ambiental</a></li><li><a href="https://pmf.sc.gov.br/entidades/floram/index.php">FLORAM - Fundação Municipal do Meio Ambiente</a></li><li><a href="https://pmf.sc.gov.br/entidades/funcine/index.php">FUNCINE - Fundo Municipal de Cinema</a></li><li><a href="https://pmf.sc.gov.br/entidades/seliganarede/index.php">Floripa Se Liga Na Rede</a></li><li><a href="https://www.pmf.sc.gov.br/entidades/floripaporelas">Floripa por Elas</a></li><li><a href="https://pmf.sc.gov.br/entidades/franklincascaes/index.php">Fundação Cultural de Florianópolis Franklin Cascaes</a></li><li><a href="https://pmf.sc.gov.br/entidades/esportes/index.php">Fundação Municipal de Esportes</a></li><li><a href="https://pmf.sc.gov.br/entidades/somarfloripa/index.php">Fundação Rede Solidária Somar Floripa</a></li><li><a href="https://pmf.sc.gov.br/entidades/residuos/index.php">Gestão de Resíduos (SMMA)</a></li><li><a href="https://pmf.sc.gov.br/entidades/guardamunicipal/index.php">Guarda Municipal de Florianópolis</a></li><li><a href="https://pmf.sc.gov.br/entidades/igeof/index.php">IGEOF - Instituto de Geração de Oportunidades de Florianópolis</a></li><li><a href="https://pmf.sc.gov.br/entidades/ipref/index.php">IPREF - Instituto de Previdência de Florianópolis</a></li><li><a href="https://pmf.sc.gov.br/entidades/nufpaei/index.php">Núcleo de Formação, Pesquisa e Assessoramento da Educação Infantil</a></li><li><a href="https://pmf.sc.gov.br/entidades/procon/index.php">PROCON</a></li><li><a href="https://pmf.sc.gov.br/entidades/SPMA/index.php">Subsecretaria Municipal de Pesca, Maricultura e Agricultura </a></li><li><a href="https://pmf.sc.gov.br/entidades/uab/index.php">Polo UAB Florianópolis</a></li><li><a href="https://pmf.sc.gov.br/entidades/saneamento/index.php">SANEAMENTO BÁSICO</a></li><li><a href="https://pmf.sc.gov.br/entidades/sesmt/index.php">Serviço Especializado em Segurança e Medicina do Trabalho</a></li><li><a href="https://pmf.sc.gov.br/entidades/secdesf/index.php">Secretaria Executiva do Conselho de Desenvolvimento Econômico e Social de Florianópolis</a></li><li><a href="https://pmf.sc.gov.br/entidades/sbfm/index.php">Subsecretaria de Fiscalização Municipal </a></li><li><a href="https://pmf.sc.gov.br/entidades/smpma/index.php">Subsecretaria de Pesca, Maricultura e Desenvolvimento Agroalimentar</a></li><li><a href="https://pmf.sc.gov.br/entidades//index.php">Superintendência Desenvolvimento, Industria e Comércio</a></li><li><a href="https://pmf.sc.gov.br/entidades/tat/index.php">Tribunal Administrativo Tributário</a></li><li><a href="https://pmf.sc.gov.br/entidades/susp/index.php">Subsecretaria de Urbanismo e Serviços Públicos</a></li><li><a href="https://pmf.sc.gov.br/entidades/vigsanitaria/index.php">Vigilância Sanitária</a></li>					</ul>
+				</div>
+			</div>
+		</li>
+		<li>
+		
+			 <a href="https://transparencia.e-publica.net/epublica-portal/#/florianopolis/portal?entidade=2002" target="_blank">Transpar&ecirc;ncia</a>
+			 <!-- <a href="https://pmf.sc.gov.br/transparencia/index.php" target="_blank">Transpar&ecirc;ncia</a> -->
+		</li>
+					<li class="mini-header__items-mobile">
+				<ul>
+				      <li><a href="https://pmf.sc.gov.br/intranet/index.php" target="_self">Intranet</a></li>
+				      <!-- <li><a href="https://pmf.sc.gov.br/governo/index.php?pagina=govquem" target="_self">Contatos</a></li> -->
+					  <li><a href="https://contatos.pmf.sc.gov.br/" target="_self">Contatos</a></li>
+				      <li><a href="https://pmf.sc.gov.br/sites/portaldoservidor">Portal do Servidor</a></li>
+					  <li class="mini-header__social" ><a href="https://www.pmf.sc.gov.br/entidades/sadm/index.php?cms=contratacoes+e+aquisicoes+da+lei+no++13+979+2020&menu=0"><b>Dispensas de Licitação nas Ações de Enfrentamento ao CORONAVÝRUS</b></a></li>
+					  <li class="mini-header__social" >
+		    <a href="https://www.pmf.sc.gov.br/entidades/sadm/index.php?cms=pregoes+e++editais+de+chamamento+da+covid+19" ><b>Pregões Eletrônicos simplificados - Lei nº 13.979/2020</b></a></li>
+
+				      <!--<li><a href="http://portaldocidadao.pmf.sc.gov.br/PMFSite/">Portal do Cidadão</a></li>-->
+				      <li><a href="https://www.pmf.sc.gov.br/email.html" target="_blank">Webmail</a></li>
+					  <li><a href="http://portalrastreabilidade.pmf.sc.gov.br/obras-gov-map/#/map" target="_blank">Mapa de obras</a></li>
+					  <li><a href="https://pmf.sc.gov.br/transparencia/index.php" target="_blank">Portal de transparência</a></li>
+					  <!--<li><a href="https://www.pmf.sc.gov.br/temporeal/" target="_blank">Floripa em Tempo Real</a></li>-->
+					  <li><a href="https://somarfloripa.com/" target="_blank">Somar Floripa</a></li>
+		        </ul>
+		  </li>
+	 	        
+		<li>
+			<a href="https://www.pmf.sc.gov.br/sistemas/consulta/parqueMarina/">Parque Urbano e Marina</a> 
+			<!--
+			 <a href="https://www.pmf.sc.gov.br/entidades/turismo/floripasimples/" target="_blank"><b>Floripa Simples</b></a>
+		    -->
+			<a href="https://florianopolis.prefeituras.net/login" target="_blank"><b>Aprova Digital</b></a>
+		</li>
+     
+		<li>
+		<!-- <a href="https://www.pmf.sc.gov.br/ouvidoria/">Ouvidoria</a> -->
+		<a href="https://florianopolis.aprova.com.br/login" target="_blank"><b>Cadastro Habitacional</b></a>
+		</li>
+		
+		<li>
+			<a target="_blank" href="https://www.pmf.sc.gov.br/sistemas/procon/" alt="Facebook"><b>PROCON ONLINE</b></a>
+		</li>
+		<!--
+		<li>
+			<a href="https://www.pmf.sc.gov.br/entidades/gapre/index.php?cms=organizacoes+sociais&menu=4&submenuid=2028">Creche e Sa&uacute;de J&aacute;</a>
+		</li>
+		-->
+		<li>			
+			 <!-- <a href="http://proxximo.pmf.sc.gov.br/?mod=infotv.agendamento" target="_blank" alt="Facebook"> -->
+			<a href="https://gaf.diga.com.br/video-scheduling?companyId=y85jP2Y7" target="_blank" alt="Facebook">
+			<img src="https://www.pmf.sc.gov.br/images/btnagendaonline.png" width="90px" height="40px" ></a>
+
+			<a href="https://gaf.diga.com.br/scheduling?companyId=y85jP2Y7" target="_blank" alt="Facebook">
+			<img src="https://www.pmf.sc.gov.br/images/btnagendapresencial.png" width="90px" height="40px" ></a>
+		</li>		
+       <!--
+		<a href="https://www.pmf.sc.gov.br/entidades/fazenda/index.php?pagina=notpagina&menu=&noti=22571" alt="Facebook"><img src="https://www.pmf.sc.gov.br/entidades/fazenda/arquivos/bannerAgenda.png" width="240px" height="80px" ></a>			      
+		<li>
+			<a href="https://www.pmf.sc.gov.br/radio/" target="_blank" alt="Facebook"><img src="https://www.pmf.sc.gov.br/radio/images/logo_radio_colorido.png" width="60px" height="50px" ></a>
+		</li>
+
+		
+		<li>
+			<a href="http://florianopolis.fepese.org.br/">Concurso P&uacute;blico 2019</a>
+		</li>
+		
+		<li>
+			<a href="https://sites.google.com/view/gerve">
+				 
+				<img src="http://portal.pmf.sc.gov.br/arquivos/imagens/28_04_2020_16_49_248bc85fd0176681998d5aa3f1eb7964.jpg" width="50%" heigth = "50%" > 
+			</a>
+		</li>
+		 -->
+
+	  <li class="mini-header__social-mobile">
+	    <ul>
+	    	<li>Siga a prefeitura</li>
+	      <li><a href="https://www.facebook.com/prefeituradeflorianopolis/" target="_blank" alt="Facebook"><i class="fa fa-facebook-square" aria-hidden="true"></i></a></li>
+	      <li><a href="https://www.instagram.com/prefeituradeflorianopolis/" target="_blank" alt="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+	      <li><a href="https://www.youtube.com/playlist?list=PLtMqi7ZE12w5VwBgpFv4-CTL4GGqeC6uU" target="_blank" alt="Youtube"><i class="fa fa-youtube-square" aria-hidden="true"></i></a></li>
+	    </ul>
+	  </li>
+	</ul>
+	<!--<ul class="header__secondary-nav">
+		<li>Serviços para:</li>
+		<li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&perfil=cidadao">Cidadão</a></li>
+		<li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servcategoria&perfil=empresa">Empresa</a></li>
+	</ul>-->
+	<a href="#" class="header__mobile-nav">
+		<span></span>
+		<span></span>
+		<span></span>
+	</a>
+</div>
+
+<script>
+    let cliques = 0;
+    let contraste = 0;
+
+    //busca os botoes com esses ids
+    (document.getElementById("btnMais") || {addEventListener: function(){}}).addEventListener("click", function() {
+        if(cliques < 3){ cliques++;}
+        funcZoom(cliques);
+        localStorage.setItem("Nzoom", cliques); // Salva zoom
+    });
+    (document.getElementById("btnMenos") || {addEventListener: function(){}}).addEventListener("click", function() {
+        if(cliques > 0){ cliques--;}
+        funcZoom(cliques);
+        localStorage.setItem("Nzoom", cliques);
+    });
+    (document.getElementById("btnZerar") || {addEventListener: function(){}}).addEventListener("click", function() {
+        cliques = 0;
+        funcZoom(cliques);
+        localStorage.setItem("Nzoom", cliques);
+    });
+
+    function funcZoom (cliques){ //adciona mudança de zoom ao body
+        switch (cliques) {
+            case 0:
+                document.body.style.zoom = "1";
+            break;
+            case 1:
+                document.body.style.zoom = "1.2";
+            break;
+            case 2:
+                document.body.style.zoom = "1.5";
+            break; 
+            case 3:
+                document.body.style.zoom = "1.7";
+            break; 
+        }
+    }
+
+  // novo metodo de ajuste de contraste, cada item da lista e um class que recebe o contraste
+	function funcContraste () {
+
+		// Lista de todas as classes que receberao o contraste
+		var extraClasses = [
+			'.mini-header',
+			'.mini-header__items',
+			'.header',
+			'.search-bar',
+			'.card',
+			'.category-wrapper',
+			'.btn-primary',
+			'.blocks__item',
+			'.proccess-check-wrapper',
+			'.social-facebook',
+			'.featured-events',
+			'.featured-news__details',
+			'.canal-pmf',
+			'.social-instagram',
+			'.rodape',
+			'.info-block',
+			'.blocks--home',
+			'.vw-plugin-top-wrapper',
+			'.category-list',
+			'.flex-container',
+			'.page-navigation',
+			'.header__submenu',
+			'.busca-home-field',
+			'.has-image',
+			'.has-submenu',
+			'.hero-wrapper',
+			'.category',
+			'.featured-news__item',
+			'.secondary-news__item',
+			'#rodape',
+			'#titulo_noticia',
+			'#caminho_migalhas',
+			'.arquivos-download'
+		];
+
+		if (contraste == 1) {
+			extraClasses.forEach(cls => {
+				document.querySelectorAll(cls).forEach(el => {
+					el.classList.remove("contraste");
+				});
+			});
+
+			contraste = 0;
+		} else {
+			extraClasses.forEach(cls => {
+				document.querySelectorAll(cls).forEach(el => {
+					el.classList.add("contraste");
+				});
+			});
+
+			contraste = 1;
+		}
+	}
+</script>
+    <div class="flex-container hero-wrapper" style="background-image: url('/layout/imagens/home-background/praia.jpg')">
+              <div id="busca-home" class="search-bar search-bar--home column6-lg column8-sm column8-xs">
+            <h1 class="hidden-sm hidden-xs">Encontre os serviços da Prefeitura de Florianópolis</h1>
+            <form method="post" action="/servicos/index.php?pagina=servbusca&menu=2"  class="search-bar__auto-complete">
+                <input name="txtbusca" id="autocomplete" type="text" class="busca-home-field" placeholder="Digite o serviço desejado" />
+                <button type="submit" name="button" class="btn-lg btn-primary"><span class="hidden-sm hidden-xs">Buscar</span><i class="fa fa-search hidden-lg" aria-hidden="true"></i></button>
+            </form>
+            <span class="search-bar__footer">Busque pelo nome do serviço, como <a href="https://tributos.floripa.sc.gov.br/">IPTU 2ª via</a> ou <a href="https://servicos.floripa.sc.gov.br/atendimento/servico-info/139">Alteração de Titularidade de Cadastro Imobiliário</a> </a></span>
+<!-- <div ><a href="https://tributos.floripa.sc.gov.br/" >IPTU 2� Via</a></div> -->
+  
+          </div>
+        
+
+<div class="quick-access-wrapper column4-lg column4-md column8-sm column8-xs">
+  <div class="quick-access-services card-container ">
+    <a class="card active " href="https://www.pmf.sc.gov.br/entidades/sadm/index.php?cms=contratacoes+e+aquisicoes+da+lei+no++13+979+2020&menu=0"> 
+                                  <i class="fa fa-arrow-circle-o-right"></i>CONTRATOS EMERGENCIAIS</a><a class="card" href="/servicos/index.php?pagina=servpagina&id=5706&menu=2"> <i class="fa fa-arrow-circle-o-right"></i>IPTU 2ª via</a><a class="card" href="/servicos/index.php?pagina=servpagina&id=5717&menu=2"> <i class="fa fa-arrow-circle-o-right"></i>Portal de Servi&ccedil;os</a><a class="card" href="/servicos/index.php?pagina=servpagina&id=3687&menu=2"> <i class="fa fa-arrow-circle-o-right"></i>CND CONTRIBUINTE</a><a class="card" href="/servicos/index.php?pagina=servpagina&id=4377&menu=2"> <i class="fa fa-arrow-circle-o-right"></i>EMISSÃO DE ALVARÁ</a><a class="card active " href="/servicos/index.php?pagina=servpagina&id=4260&menu=2"> <i class="fa fa-arrow-circle-o-right"></i>Certidão de Cadastro Imobiliário para Fins Gerais</a><a class="card" href="/servicos/index.php?pagina=servpagina&id=5657&menu=2"> <i class="fa fa-arrow-circle-o-right"></i>Emissão de ISS 2023 - Pessoa Fisíca - SEFINNET</a><a class="card" href="/servicos/index.php?pagina=servpagina&id=5203&menu=2"> <i class="fa fa-arrow-circle-o-right"></i>Alteração de Titularidade de Cadastro Imobiliário</a>  </div>
+  <div class="slider-button-right hidden-lg">
+    <a class="js-next-service" href="#"><i class="fa fa-chevron-right"></i></a>
+  </div>
+  <a href="/servicos/index.php?pagina=servonline" class="btn-block btn-primary btn-sm">Ver todos os serviços</a>
+</div>
+<div class="column4-lg column4-md column8-sm column8-xs featured-news">
+
+
+            <div class="featured-news__item ">
+              <a class="featured-news__anchor" 
+                              href="/noticias/index.php?pagina=notpagina&noti=27912"
+                    
+            ></a>
+          <div class="featured-news__image" style="background-image: url(../arquivos/imagens/22_10_2026_11_21_74ca18f6e255f3402ee9eae5402ceee1.jpg);  max-width: 100%;"></div>
+          <div class="featured-news__details">
+                        <p class="featured-news__date">
+              22<span>OUT</span><span>2026</span> 
+              <span class="featured-news__category">Saúde</span></p>
+        	  
+            <h3 class="featured-news__title">Prefeitura de Florianópolis prorroga prazo para apresentação do Certific...</h3>
+          </div>
+        </div>
+      
+</div>  </div>
+
+  <div class="flex-container services-and-news">
+      <div class="category-wrapper column4-lg column4-md column8-sm">
+  <h2>Serviços para</h2>
+  <ul class="tabs">
+    <li class="category-tab active">Cidadão</li>
+    <li class="category-tab">Empresa</li>
+  </ul>
+  <div class="category-list">
+  <div class="category-citizen active"><a class="category active " href="/servicos/index.php?pagina=servcategoria&idCidadao=15">Alvarás, autorizações e licenças</a><a class="category active " href="/servicos/index.php?pagina=servcategoria&idCidadao=17">Cadastros e alterações</a><a class="category active " href="/servicos/index.php?pagina=servcategoria&idCidadao=24">Impostos e taxas</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idCidadao=16">Análise</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idCidadao=20">Certidões e documentos</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idCidadao=12">Assistência social</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idCidadao=22">Habite-se</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idCidadao=19">Informações</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idCidadao=9">Obras e Urbanismo</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idCidadao=4">Comércio e Serviços</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idCidadao=8">Meio Ambiente</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idCidadao=21">Ferramenta online</a></div> <div class="category-company"><a class="category active " href="/servicos/index.php?pagina=servcategoria&idEmpresa=15">Alvarás, autorizações e licenças</a><a class="category active " href="/servicos/index.php?pagina=servcategoria&idEmpresa=4">Comércio e Serviços</a><a class="category active " href="/servicos/index.php?pagina=servcategoria&idEmpresa=9">Obras e Urbanismo</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idEmpresa=2">Habitação</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idEmpresa=8">Meio Ambiente</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idEmpresa=12">Assistência social</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idEmpresa=17">Cadastros e alterações</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idEmpresa=5">Transportes</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idEmpresa=24">Impostos e taxas</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idEmpresa=20">Certidões e documentos</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idEmpresa=14">Servidor municipal PMF</a><a class="category" href="/servicos/index.php?pagina=servcategoria&idEmpresa=13">Evento</a></div>    <div class="slider-button-right hidden-lg">
+      <a class="" href="#"><i class="fa fa-chevron-right"></i></a>
+    </div>
+  </div>
+</div><div class="column4-lg column4-md column8-sm column8-xs featured-news">
+
+
+            <div class="featured-news__item featured-news__item--inverted">
+              <a class="featured-news__anchor" 
+                              href="/noticias/index.php?pagina=notpagina&noti=27886"
+                    
+            ></a>
+          <div class="featured-news__image" style="background-image: url(../arquivos/imagens/14_10_2026_08_08_0b1be70ef6fa156746688e3e56f9a32f.jpg); "></div>
+          <div class="featured-news__details">
+                        <p class="featured-news__date">
+              14<span>OUT</span><span>2026</span> 
+              <span class="featured-news__category">Educação</span></p>
+        	  
+            <h3 class="featured-news__title">Dia do Professor na EJA, ensinar também é incentivar a recomeçar</h3>
+          </div>
+        </div>
+      
+            <div class="featured-news__item ">
+              <a class="featured-news__anchor" 
+                              href="/noticias/index.php?pagina=notpagina&noti=27892"
+                    
+            ></a>
+          <div class="featured-news__image" style="background-image: url(../arquivos/imagens/15_10_2026_10_19_712130d6f24264e213a90f66f15a84a4.jpg); "></div>
+          <div class="featured-news__details">
+                        <p class="featured-news__date">
+              15<span>OUT</span><span>2026</span> 
+              <span class="featured-news__category">Social</span></p>
+        	  
+            <h3 class="featured-news__title">Da EJA POP RUA à conquista do cargo público: acolhido na Passarela da Cid...</h3>
+          </div>
+        </div>
+      
+            <div class="featured-news__item featured-news__item--inverted">
+              <a class="featured-news__anchor" 
+                              href="/noticias/index.php?pagina=notpagina&noti=27848"
+                    
+            ></a>
+          <div class="featured-news__image" style="background-image: url(../arquivos/imagens/28_09_2026_10_16_ae6dd699b370cf163475e6d5ce86db61.jpg); "></div>
+          <div class="featured-news__details">
+                        <p class="featured-news__date">
+              28<span>SET</span><span>2026</span> 
+              <span class="featured-news__category">Esportes</span></p>
+        	  
+            <h3 class="featured-news__title">Cinco atletas que representam Florianópolis com apoio da FME são convocad...</h3>
+          </div>
+        </div>
+      
+            <div class="featured-news__item ">
+              <a class="featured-news__anchor" 
+                              href="/noticias/index.php?pagina=notpagina&noti=27846"
+                    
+            ></a>
+          <div class="featured-news__image" style="background-image: url(../arquivos/imagens/28_09_2026_10_07_b28a409b23c04c9f9fd64f58f8015e1a.jpg); "></div>
+          <div class="featured-news__details">
+                        <p class="featured-news__date">
+              28<span>SET</span><span>2026</span> 
+              <span class="featured-news__category">Cultura</span></p>
+        	  
+            <h3 class="featured-news__title">Centro Cultural Bento Silvério recebe exposição “Entre Piques e Bilros...</h3>
+          </div>
+        </div>
+      <a class="btn-block btn-primary btn-sm" href="/noticias/index.php">Ver todas as notícias</a>
+</div>  </div>
+
+  <div class="flex-container blocks--home">
+    <div class="blocks blocks--four-columns column8-lg"><a class="has-image blocks__item has-image " style="background-image: url('/arquivos/destaques/png/06_11_2026_12.51.56.eb2b753a40ffa33c5e3711f1045fd5fa.png');" href="https://www.pmf.sc.gov.br/entidades/educacao/index.php?cms=programa+educar+no+verao+2027">
+			<i class="fa fa-arrow-circle-o-right"></i>
+			<div class="blocks__text"><p class="blocks__title">PROGRAMA EDUCAR NO VERÃO 2027</p><p class="blocks__description hidden-sm hidden-xs"></p></div></a><a class="has-image blocks__item has-image " style="background-image: url('/arquivos/destaques/png/24_02_2021_16.08.15.2c9bef9cfd5029d4676b2e63b0eb4a20.png');" href="https://www.pmf.sc.gov.br/entidades/educacao/index.php?cms=inscricoes+e+matriculas+para+a+educacao+infantil&menu=6&submenuid=254">
+			<i class="fa fa-arrow-circle-o-right"></i>
+			<div class="blocks__text"><p class="blocks__title">Inscrições e Matrículas da Educação Infantil</p><p class="blocks__description hidden-sm hidden-xs"></p></div></a><a class="has-image blocks__item has-image " style="background-image: url('/arquivos/destaques/jpg/27_01_2020_17.52.22.093d72a9118595551e6510fb8ff6003e.jpg');" href="https://servicos.floripa.sc.gov.br/atendimento/servico-info/126">
+			<i class="fa fa-arrow-circle-o-right"></i>
+			<div class="blocks__text"><p class="blocks__title">DENÚNCIAS DE ESGOTO IRREGULAR</p><p class="blocks__description hidden-sm hidden-xs"></p></div></a><a class="has-image blocks__item has-image " style="background-image: url('/arquivos/destaques/jpg/20_03_2020_14.02.08.2c2462a556ffda8c0afa7550404f2283.jpg');" href="https://www.pmf.sc.gov.br/entidades/saude/index.php?cms=status+dos+servicos&menu=0">
+			<i class="fa fa-arrow-circle-o-right"></i>
+			<div class="blocks__text"><p class="blocks__title">Serviços de Saúde</p><p class="blocks__description hidden-sm hidden-xs"></p></div></a><a class="has-image blocks__item has-image " style="background-image: url('/arquivos/destaques//21_05_2026_12.16.14.d41d8cd98f00b204e9800998ecf8427e.');" href="https://www.pmf.sc.gov.br/entidades/segpublica/index.php?cms=servicos+funerarios">
+			<i class="fa fa-arrow-circle-o-right"></i>
+			<div class="blocks__text"><p class="blocks__title">Serviços Funerários</p><p class="blocks__description hidden-sm hidden-xs"></p></div></a><a class="has-image blocks__item has-image " style="background-image: url('/arquivos/destaques/png/23_09_2026_8.37.19.a5c78dd2f06becfcde21d01ced24b5a9.png');" href="https://www.pmf.sc.gov.br/entidades/educacao/index.php?cms=matriculas+eja">
+			<i class="fa fa-arrow-circle-o-right"></i>
+			<div class="blocks__text"><p class="blocks__title">Matrículas EJA</p><p class="blocks__description hidden-sm hidden-xs"></p></div></a><a class="has-image blocks__item has-image " style="background-image: url('/arquivos/destaques/png/08_11_2022_13.54.27.b5ae8581d7e2561543a339d1bc02cd81.png');" href="https://www.pmf.sc.gov.br/entidades/educacao/index.php?cms=matriculas+++ensino+fundamental&menu=7&submenuid=253">
+			<i class="fa fa-arrow-circle-o-right"></i>
+			<div class="blocks__text"><p class="blocks__title">Matrícula Online / Ensino Fundamental</p><p class="blocks__description hidden-sm hidden-xs"></p></div></a><a class="has-image blocks__item has-image " style="background-image: url('/arquivos/destaques//04_09_2025_17.14.49.d41d8cd98f00b204e9800998ecf8427e.');" href="https://app.aprova.com.br/florianopolissc">
+			<i class="fa fa-arrow-circle-o-right"></i>
+			<div class="blocks__text"><p class="blocks__title">Cadastro Habitacional</p><p class="blocks__description hidden-sm hidden-xs"></p></div></a></div>  </div>
+
+  <!-- <div class="flex-container">
+	    </div> -->
+
+  <div class="flex-container">
+    <div class="column4-lg column4-md column8-sm">
+      
+<div class="proccess-check-wrapper" style="margin: 25px; height: 90%;">
+	<h2>Consulta de Processos</h2>	
+	<form id="xtt-consulta-processo"  >		
+		<p class="hidden-sm hidden-xs">Consulte o andamento de seu processo, visualize se existem pendências e/ou imprima 2 via de boleto caso possua uma ou mais 
+										taxas que não foram pagas, basta acessar clicando no <b>botão abaixo</b></p>
+		<a class="btn-block btn-lg btn-primary xtt-btn-submit" id="consultaProcessoDefault" href="https://servicos.floripa.sc.gov.br/atendimento/atendimento" target="_blank" ><b>Consultar</b></a>		
+	</form>
+	<div id="xtt-consulta-processo-error">
+
+	</div>
+</div>    </div>
+    <div class="column4-lg column4-md column8-sm">
+      <div class="social-instagram hidden-sm hidden-xs">
+  <h2>Instagram</h2>
+  <div class="instagram-wrapper">
+    <div class="instagram-image-highlight"><div style="background-image: url('https://www.pmf.sc.gov.br/layout/imagens/instraganTela2.png') " class="instagram-image-wrapper"> <a target="_blank" href="https://www.instagram.com/p/B1KkstnAFuq/"></a></div></div><div class="instagram-image-grid"><div style="background-image: url('https://www.pmf.sc.gov.br/layout/imagens/instraganTela3.png') " class="instagram-image-wrapper"><a target="_blank" href="https://www.instagram.com/p/B1HbWmgAxrp/"></a></div><div style="background-image: url('https://www.pmf.sc.gov.br/layout/imagens/instraganTela4.png') " class="instagram-image-wrapper"><a target="_blank" href="https://www.instagram.com/p/B1zYArIAHAI/"></a></div><div style="background-image: url('https://www.pmf.sc.gov.br/layout/imagens/instraganTela1.png') " class="instagram-image-wrapper"><a target="_blank" href="https://www.instagram.com/p/B1gdDTFASM5/"></a></div><div style="background-image: url('https://www.pmf.sc.gov.br/layout/imagens/instraganTela5.png') " class="instagram-image-wrapper"><a target="_blank" href="https://www.instagram.com/p/B214lKuAmV8/"></a></div></div>  </div>
+</div>
+  <div class="featured-events hidden-xs">
+    <h2>Calendário</h2>
+    <ul class="featured-events__list">
+          </ul>
+    <a class="btn-block btn-primary btn-sm" href="/noticias/index.php?pagina=calendario">Ver calend&aacute;rio completo</span></a>
+   <!-- <a class="btn-block btn-primary btn-sm" href="../calendario.php">Ver calend&aacute;rio completo</span></a>
+-->
+</div>
+    </div>
+  </div>
+
+  <link rel="stylesheet" type="text/css" href="/scripts/js/livevalidation/livevalidation13.css" />
+  <link rel="stylesheet" href="/scripts/colorbox/colorbox.css" type="text/css" media="screen"/>
+  <br>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+
+<script>
+//ajustado dia 13/04
+$(document).ready(function() {  
+    $(".view_pagina").colorbox( {
+      photo: true,
+      width: "90%",
+      height: "90%",
+      maxWidth: "1080px",
+      maxHeight: "630px",
+      open: true,
+      onComplete: function () {
+        var destino = $(this).attr("data-redirecionar");
+
+        if (destino) {
+          $("#cboxLoadedContent .cboxPhoto")
+            .css("cursor", "pointer")
+            .on("click", function () {
+              redirecionarParaNovoPortal(destino);
+            });
+        }
+      }
+     });    
+});
+
+</script>  
+
+<style>
+/* Classe base para todos os botões */
+.bot-fixed {
+   width: 80px;
+   height: 95px;
+   font-size: 30px;  
+   position: fixed;
+   text-align: center;
+   z-index: 100;
+   background-size: cover;
+}
+
+/* Bot específico */
+.botNum {
+  width: 95px;
+  height: 95px;
+  font-size: 30px;
+  position: fixed;
+  text-align: center;
+  z-index: 100;
+  right: 45px;
+  bottom: 130px;
+  background-size: cover;
+  background-image: url(sistemas/tainha/Tia.png);
+  filter: drop-shadow( 2px 2px 1px #999);
+}
+
+.card-bot {
+    border-radius: 10px;
+    box-shadow: 2px 2px 3px #999;
+    bottom: 30px;
+}
+
+.iss2026 {
+    right: 250px;
+    background-image: url(sistemas/tainha/iss2026.png);
+}
+
+
+.iptu2026 {
+    right: 150px;
+    background-image: url(sistemas/tainha/iptu2026.png);
+}
+
+.iptu2027 {
+    right: 150px;
+    background-image: url(sistemas/tainha/iptu2027.png);
+}
+
+.tcrs2026 {
+    right: 50px;
+    background-image: url(sistemas/tainha/tcrs2026.png);
+}
+
+
+.tcrs2027 {
+    right: 50px;
+    background-image: url(sistemas/tainha/tcrs2027.png);
+}
+
+.estiloFloat{ 
+    font-size:15px;
+    line-height:70px;
+    color:#FFFFFF;
+}
+@media (max-width: 768px) and (orientation: portrait) {
+
+  .bot-fixed,
+  .botNum,
+  .card-bot {
+    width: 60px;
+    height: 60px;
+    bottom: 10px;
+  }
+
+  /* Ordem: 1 | 2 | 3 | 4 */
+
+  .iss2026, .iss2027 {
+    right: 250px;
+  }
+
+  .iptu2026, .iptu2027 {
+    right: 170px;
+  }
+
+  .tcrs2026, .tcrs2027 {
+    right: 90px;
+  }
+
+  .botNum {
+    right: 10px;
+  }
+}
+
+/* .my-float{  
+  margin-top:80px;
+  font-size:15px;
+  color:black;
+} */
+
+/* .float{ right:140px; 
+            position:fixed; 
+            width:80px; 
+            height:110px; 
+            bottom:30px;
+            border-radius:10px;
+            box-shadow: 2px 2px 3px #999;
+            background-image:url(sistemas/tainha/logoComFundoA.png); 
+            background-size:100%; 
+            text-align:center;
+            font-size:30px; 
+            z-index:100;}  */
+
+  /* .primeiroFloat{ 
+            right:50px; 
+            position:fixed; 
+            width:80px; 
+            height:110px; 
+            bottom:30px;
+            border-radius:10px;
+            box-shadow: 2px 2px 3px #999;
+            background-image:url(sistemas/tainha/conselhoFloripa.png); 
+            background-size:100%; 
+            text-align:center;
+            font-size:30px; 
+            z-index:100;
+          } 
+
+  .segundoFloat{ 
+            right:150px; 
+            position:fixed; 
+            width:80px; 
+            height:110px; 
+            bottom:30px;
+            border-radius:10px;
+            box-shadow: 2px 2px 3px #999;
+            background-image:url(sistemas/tainha/floripaMaisEmprego.png); 
+            background-size:100%; 
+            text-align:center;
+            font-size:30px; 
+            z-index:100;
+          }
+
+  .terceiroFloat{ 
+            right:250px; 
+            position:fixed; 
+            width:80px; 
+            height:110px; 
+            bottom:30px;
+            border-radius:10px;
+            box-shadow: 2px 2px 3px #999;
+            background-image:url(sistemas/tainha/gratuidadeEnem.png); 
+            background-size:100%; 
+            text-align:center;
+            font-size:30px; 
+            z-index:100;
+          } */
+
+</style> 
+
+   <!-- 
+   <a href="https://www.pmf.sc.gov.br/sistemas/tainha/" class="float"  target="_blank"><b class= "estiloTotal">144.727</b></a> 
+   <a href="http://geoportal.pmf.sc.gov.br/services/consulta-construcao/" class="floatCCA"  target="_blank"><b class= "estiloTotalCCA"></b></a>   
+   <a href="http://geoportal.pmf.sc.gov.br/services/consulta-construcao/" class="floatCCA"  target="_blank"><b class= "estiloTotalCCA"></b></a>
+   <a href="https://www.pmf.sc.gov.br/noticias/index.php?pagina=notpagina&noti=26143" class="floattainhometro" target="_blank"><b class="estiloTotalIPTU"></b></a>   
+   <a href="https://www.pmf.sc.gov.br/entidades/procuradoria/index.php?pagina=notpagina&noti=26403" class="floatIncentivoCultura" target="_blank" ><b class="estiloIncentivo"></b></a>
+   -->
+   <!-- <a href="https://wa.me/+5508008080155?text=Oi!." class="floatZapDenuncias" target="_blank" ><b class="estiloZapDenuncias"></b></a> -->
+   <!-- <a href="https://www.pmf.sc.gov.br/entidades/infraestrutura/index.php?pagina=notpagina&menu=0&noti=26534" class="floatZapDenuncias" target="_blank" ><b class="estiloZapDenuncias"></b></a>-->
+   <!-- <a href="https://www.pmf.sc.gov.br/sistemas/tainha/" class="floatZapDenuncias" target="_blank" ><b class="estiloZapDenuncias"></b></a> -->
+   <!-- <a href="https://e-gov.betha.com.br/cdweb/03114-379/contribuinte/rel_guiaiptu.faces" class="floatIPTU" target="_blank" ><b class="estiloTotalIPTU"></b></a>
+   <a href="https://www.pmf.sc.gov.br/entidades/ccf/index.php?cms=2024+processo+eleitoral&menu=5&submenuid=2744" class="primeiroFloat" target="_blank" ><b class="estiloFloat"></b></a>
+   <a href="https://floripamaisempregos.santacatarinapelaeducacao.com.br/" class="segundoFloat" target="_blank" ><b class="estiloFloat"></b></a>
+   -->
+   <!-- <a href="https://e-gov.betha.com.br/cdweb/03114-457/contribuinte/rel_guiaiptu.faces" class="iptu2025" target="_blank" ><b class="estiloFloat"></b></a>    -->
+    <!-- http://wa.me/8000000844 -->
+   <a href="http://wa.me/20500156" title="Tia" class="botNum" target="_blank"><b class="estiloFloat"></b></a>
+
+   <!--   <a href="https://www.pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=3688 " class="bot-fixed card-bot iss2026" target="_blank"><b class="estiloFloat"></b></a> -->
+
+
+  
+      <a href="https://tributos.floripa.sc.gov.br/" class="bot-fixed card-bot iptu2027" target="_blank" rel="noopener">
+            <b class="estiloFloat"></b>
+      </a>
+      <a href="https://tributos.floripa.sc.gov.br/" class="bot-fixed card-bot tcrs2027" target="_blank" rel="noopener">
+            <b class="estiloFloat"></b>
+      </a>      
+
+   <!-- <a href="https://www.pmf.sc.gov.br/arquivos/arquivos/pdf/01_11_2024_12.12.54.f78822f63206869313c5356395e90f44.pdf" class="terceiroFloat" target="_blank" ><b class="estiloFloat"></b></a>  -->
+
+  <script src="cookie.js"></script>
+  <!-- <script src="https://www.youtube.com/iframe_api"></script> -->
+  <script src="/scripts/js/maskinput/inputmask.dependencyLib.min.js"></script>
+  <script src="/scripts/js/maskinput/inputmask.min.js"></script>
+  <script type="text/javascript" src="/scripts/colorbox/jquery.colorbox.js"></script>
+
+  <script type="text/javascript">
+      function loadScript( url, callback ) {
+        var script = document.createElement( "script" )
+        script.type = "text/javascript";
+        if(script.readyState) {  //IE
+          script.onreadystatechange = function() {
+            if ( script.readyState === "loaded" || script.readyState === "complete" ) {
+              script.onreadystatechange = null;
+              callback();
+            }
+          };
+        } else {  //Others
+          script.onload = function() {
+            callback();
+          };
+        }
+        script.src = url;
+        document.getElementsByTagName( "head" )[0].appendChild( script );
+     }
+
+     function redirecionarParaNovoPortal(destino) {
+        window.location.assign(destino);
+     }     
+  </script>
+
+  </li>
+<script>
+
+  /*
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-54979843-1', 'auto');
+  ga('send', 'pageview');
+*/
+
+</script>
+<script src="/layout/themePMF/js/slick.min.js"></script>
+
+<script src="/layout/themePMF/js/main.min.js"></script>
+<div id="rodape">
+  <div class="info">
+    <div class="info-column">
+      <div class="info-block">
+        <h4>Notícias</h4>
+        <ul>
+        <li><a href="https://www.pmf.sc.gov.br/governo/index.php?pagina=govdiariooficial">Diário oficial</a></li>          
+          <li><a href="https://pmf.sc.gov.br/noticias/index.php">Todas as notícias</a></li>
+          <li><a href="https://pmf.sc.gov.br/midia/index.php">Mídia</a></li>
+		  <li><a href="https://www.pmf.sc.gov.br/radio/" target="_blank" alt="Facebook">Rádio</a>
+		</li>
+        </ul>
+      </div>
+      <div class="info-block">
+        <h4>Servidor</h4>
+        <ul>
+          <li><a href="https://pmf.sc.gov.br/sites/portaldoservidor">Portal do servidor</a></li>
+          <li><a href="https://pmf.sc.gov.br/intranet/index.php">Intranet</a></li>
+          <li><a href="https://www.pmf.sc.gov.br/email.html" target="_blank">Webmail</a></li>
+          <!-- <li><a href="https://webmail.pmf.sc.gov.br/" target="_blank">Webmail</a></li> -->
+          
+        </ul>
+      </div>
+    </div>
+
+    <div class="info-column">
+      <div class="info-block">
+        <h4>Sobre a PMF</h4>
+        <ul>
+          <li><a href="https://pmf.sc.gov.br/governo/index.php?pagina=govestrutura">Estrutura organizacional</a></li>
+          <li><a href="https://www.pmf.sc.gov.br/sites/TelefoneExterno/">Contatos</a></li>
+          <!-- <li><a href="https://contatos.pmf.sc.gov.br/">Contatos</a></li> -->
+          <li><a href="https://pmf.sc.gov.br/entidades/smg/index.php?cms=pro+cidadao&menu=0">Pró-cidadão</a></li>
+          <li><a href="https://www.leismunicipais.com.br/prefeitura/sc/florianopolis/">Leis municipais</a></li>
+          <li><a href="https://transparencia.e-publica.net/epublica-portal/#/florianopolis/portal?entidade=2002">Transparência</a></li>
+          <li><a href="https://pmf.sc.gov.br/ouvidoria/index.php">Ouvidoria PMF</a></li>
+          <li><a href="https://pmf.sc.gov.br/ouvidoria/index.php?pagina=ouv_encarregadoDados&menu=1">Encarregado de Dados</a></li>
+          <li><a href="https://pmf.sc.gov.br/governo/index.php?pagina=goveditais">Editais</a></li>
+        </ul>
+      </div>
+      <div class="info-block">
+        <ul>
+       <!--   <li><a href="https://pmf.sc.gov.br">Pol&Iacute;tica de privacidade  </a></li> -->
+          <li><a href="https://pmf.sc.gov.br/mapa.php">Mapa de Navega&ccedil;&atilde;o  </a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="info-column">
+      <div class="info-block">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servonline">Todos os serviços</a></li>
+          <!-- <li><a href="/servicos/index.php?pagina=servpagina&acao=open&id=3770">Processos eletrônicos</a></li> -->
+          <li><a href="http://geo.pmf.sc.gov.br/">Geoprocessamento</a></li>
+          <li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=servpagina&id=260">Coleta de lixo</a></li>
+          <li><a href="https://pmf.sc.gov.br/servicos/index.php?pagina=onibus">Horário de ônibus</a></li>
+          <li><a href="https://pmf.pergamum.com.br">Biblioteca SME</a></li>
+          <li><a href="https://www.pmf.sc.gov.br/entidades/turismo/index.php?cms=calendario+de+eventos+em+florianopolis+2021&menu=0">Calendário Oficial</a></li>
+          
+        </ul>
+      </div>
+      <hr class="visible-sm">
+      <div class="info-block">
+        <h4>Siga-nos</h4>
+        <a href="https://www.facebook.com/prefeituradeflorianopolis/" target="_blank"><i class="fa fa-facebook-official"></i></a>
+        <a href="https://www.instagram.com/prefflorianopolis/" target="_blank"><i class="fa fa-instagram"></i></a>
+        <a href="https://www.youtube.com/playlist?list=PLtMqi7ZE12w5VwBgpFv4-CTL4GGqeC6uU" target="_blank"><i class="fa fa-youtube-play"></i></a>
+        <a href="https://twitter.com/scflorianopolis" target="_blank" alt="Twitter"><i class="fa fa-twitter-square" aria-hidden="true"></i></a>
+      </div>
+    </div>
+</div>
+
+  </div>
+<!-- Umami Analytics - Portal PMF -->
+<script 
+<!-- //defer
+    //src="https://analytics.floripa.sc.gov.br/script.js"
+    //data-website-id="92552f55-a911-426b-90ef-63e7d6c38f23"> -->
+  </script>
+<!-- Fim Umami Analytics -->
+<script src="/layout/themePMF/js/home.min.js"></script></body>
+
+</html>

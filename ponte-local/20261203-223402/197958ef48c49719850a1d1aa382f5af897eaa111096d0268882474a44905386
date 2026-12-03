@@ -1,0 +1,1994 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://oiapoque.portal.ap.gov.br/image/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://oiapoque.portal.ap.gov.br/image/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://oiapoque.portal.ap.gov.br/image/favicon/favicon-16x16.png">
+  <link rel="manifest" href="https://oiapoque.portal.ap.gov.br/image/favicon/site.webmanifest">
+  <link rel="mask-icon" href="https://oiapoque.portal.ap.gov.br/image/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#2d89ef">
+  <meta name="theme-color" content="#ffffff">
+    <title>OIAPOQUE - Prefeitura Municipal de Oiapoque</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css" />
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/select2-bootstrap-5-theme@1.3.0/dist/select2-bootstrap-5-theme.min.css" />
+  <link rel="preload" as="style" href="https://oiapoque.portal.ap.gov.br/build/assets/app-DYxsC1Xc.css" /><link rel="preload" as="style" href="https://oiapoque.portal.ap.gov.br/build/assets/app--EUbBPYk.css" /><link rel="modulepreload" href="https://oiapoque.portal.ap.gov.br/build/assets/app-daAFPWej.js" /><link rel="stylesheet" href="https://oiapoque.portal.ap.gov.br/build/assets/app-DYxsC1Xc.css" data-navigate-track="reload" /><link rel="stylesheet" href="https://oiapoque.portal.ap.gov.br/build/assets/app--EUbBPYk.css" data-navigate-track="reload" /><script type="module" src="https://oiapoque.portal.ap.gov.br/build/assets/app-daAFPWej.js" data-navigate-track="reload"></script>  <link rel="stylesheet" href="https://oiapoque.portal.ap.gov.br/components/owlcarousel/owl.carousel.min.css">
+  <link rel="stylesheet" href="https://oiapoque.portal.ap.gov.br/components/owlcarousel/owl.theme.default.min.css">
+  <link rel="stylesheet" href="https://oiapoque.portal.ap.gov.br/components/lightbox2/dist/css/lightbox.css">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    #topo,
+    #conteudo,
+    #mapa {
+      scroll-margin-top: 1rem;
+    }
+
+    .modal-dialog {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 35px;
+    }
+
+    .modal-body {
+      position: relative;
+      padding: 0;
+    }
+
+    .btn-close {
+      position: absolute;
+      right: -30px;
+      top: 0;
+    }
+
+    /* Setas de navegação do carrossel de Procurados — na mesma linha das bolinhas */
+    #owl-wanted {
+      position: relative;
+    }
+
+    /* faixa inferior das bolinhas (centralizadas) */
+    #owl-wanted .owl-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2rem;
+      margin-top: 0.75rem;
+    }
+
+    /* barra das setas sobreposta exatamente à faixa das bolinhas */
+    #owl-wanted .owl-nav {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2rem;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      pointer-events: none;
+      /* deixa as bolinhas clicáveis */
+    }
+
+    #owl-wanted .owl-nav button.owl-prev,
+    #owl-wanted .owl-nav button.owl-next {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.75rem;
+      height: 1.75rem;
+      border-radius: 9999px;
+      background: rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      transition: background-color 0.2s ease;
+    }
+
+    #owl-wanted .owl-nav button.owl-prev:hover,
+    #owl-wanted .owl-nav button.owl-next:hover {
+      background: rgba(0, 0, 0, 0.7);
+    }
+  </style>
+
+  
+  <script>
+    (function() {
+      var f = localStorage.getItem('acessibilidade-fonte');
+      if (f) document.documentElement.style.fontSize = parseFloat(f) + 'px';
+    })();
+  </script>
+<!-- Livewire Styles --><style >[wire\:loading][wire\:loading], [wire\:loading\.delay][wire\:loading\.delay], [wire\:loading\.inline-block][wire\:loading\.inline-block], [wire\:loading\.inline][wire\:loading\.inline], [wire\:loading\.block][wire\:loading\.block], [wire\:loading\.flex][wire\:loading\.flex], [wire\:loading\.table][wire\:loading\.table], [wire\:loading\.grid][wire\:loading\.grid], [wire\:loading\.inline-flex][wire\:loading\.inline-flex] {display: none;}[wire\:loading\.delay\.none][wire\:loading\.delay\.none], [wire\:loading\.delay\.shortest][wire\:loading\.delay\.shortest], [wire\:loading\.delay\.shorter][wire\:loading\.delay\.shorter], [wire\:loading\.delay\.short][wire\:loading\.delay\.short], [wire\:loading\.delay\.default][wire\:loading\.delay\.default], [wire\:loading\.delay\.long][wire\:loading\.delay\.long], [wire\:loading\.delay\.longer][wire\:loading\.delay\.longer], [wire\:loading\.delay\.longest][wire\:loading\.delay\.longest] {display: none;}[wire\:offline][wire\:offline] {display: none;}[wire\:dirty]:not(textarea):not(input):not(select) {display: none;}:root {--livewire-progress-bar-color: #2299dd;}[x-cloak] {display: none !important;}[wire\:cloak] {display: none !important;}dialog#livewire-error::backdrop {background-color: rgba(0, 0, 0, .6);}</style>
+</head>
+
+<body class="antialiased acessibilidade" x-data="{ darkMode: false }" x-init="if (!('darkMode' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    localStorage.setItem('darkMode', JSON.stringify(true));
+}
+darkMode = JSON.parse(localStorage.getItem('darkMode') ?? 'false');
+$watch('darkMode', value => localStorage.setItem('darkMode', JSON.stringify(value)))"
+  x-bind:class="{ 'dark': darkMode, 'tw-dark': darkMode }" x-cloak>
+
+  <!-- Modal Vídeo -->
+  <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-body">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></span></button>
+          <!-- 16:9 aspect ratio -->
+          <div class="ratio ratio-16x9">
+            <iframe class="embed-responsive-item" src="" id="video" allow="autoplay"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <header id="topo">
+    <div :style="darkMode ? 'background-color: #111827' : 'background-color: #005675'"
+  class="tw-w-full tw-py-3 tw-text-white tw-text-sm">
+  <div class="tw-max-w-[1320px] tw-mx-auto tw-px-4 md:tw-px-6 lg:tw-px-8 tw-flex tw-items-center">
+    
+
+    
+    <div class="tw-hidden md:tw-flex tw-items-center tw-justify-center tw-gap-1">
+      <a href="https://oiapoque.cr2.site/" target="_blank"
+        class="btn tw-text-white tw-border tw-border-white btn-sm"><i class="fa-solid fa-sitemap tw-mr-1"></i>Portal
+        da Transparência</a>
+      <a href="#conteudo" class="btn btn-sm tw-text-white tw-border tw-border-white"
+        aria-label="Ir para o conteúdo principal">
+        <i class="fa-brands fa-creative-commons-nd tw-mr-1"></i>Ir Para o Conteúdo
+      </a>
+      <a href="#mapa" class="btn btn-sm tw-text-white tw-border tw-border-white"
+        aria-label="Ir para o rodapé do site">
+        <i class="fa-solid fa-sitemap tw-mr-1"></i>Mapa do Site
+      </a>
+
+      
+      <a href="/conteudo/acessibilidade"
+        class="tw-hidden lg:tw-inline-block btn tw-text-white tw-border tw-border-white btn-sm"><i
+          class="fa-solid fa-wheelchair tw-mr-1"></i>Acessibilidade</a>
+      <button class="tw-hidden lg:tw-inline-block btn tw-text-white tw-border tw-border-white btn-sm"
+        onClick="fonte('a');"> A+</button>
+      <button class="tw-hidden lg:tw-inline-block btn tw-text-white tw-border tw-border-white btn-sm"
+        onClick="fonte('r');"> A ( )</button>
+      <button class="tw-hidden lg:tw-inline-block btn tw-text-white tw-border tw-border-white btn-sm"
+        onClick="fonte('b');"> A-</button>
+    </div>
+
+    <div class="tw-flex tw-items-center tw-flex-1 tw-justify-end tw-shrink-0">
+      <button type="button" x-bind:class="darkMode ? 'tw-bg-gray-500' : 'tw-bg-gray-200'"
+        x-on:click="darkMode = !darkMode"
+        class="tw-relative tw-inline-flex tw-h-6 tw-w-11 tw-flex-shrink-0 tw-cursor-pointer tw-rounded-full tw-border-2 tw-border-transparent tw-transition-colors tw-duration-200 tw-ease-in-out focus:tw-outline-none focus:tw-ring-2 focus:tw-ring-indigo-500 focus:tw-ring-offset-2"
+        role="switch" aria-checked="false">
+        <span class="tw-sr-only">Dark mode toggle</span>
+        <span x-bind:class="darkMode ? 'tw-translate-x-5 tw-bg-gray-700' : 'tw-translate-x-0 tw-bg-white'"
+          class="tw-pointer-events-none tw-relative tw-inline-block tw-h-5 tw-w-5 tw-transform tw-rounded-full tw-shadow tw-ring-0 tw-transition tw-duration-200 tw-ease-in-out">
+          <span
+            x-bind:class="darkMode ? 'tw-opacity-0 tw-ease-out tw-duration-100' : 'tw-opacity-100 tw-ease-in tw-duration-200'"
+            class="tw-absolute tw-inset-0 tw-flex tw-h-full tw-w-full tw-items-center tw-justify-center tw-transition-opacity"
+            aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" class="tw-h-3 tw-w-3 tw-text-orange-500" viewBox="0 0 20 20"
+              fill="currentColor">
+              <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
+            </svg>
+          </span>
+          <span
+            x-bind:class="darkMode ? 'tw-opacity-100 tw-ease-in tw-duration-200' : 'tw-opacity-0 tw-ease-out tw-duration-100'"
+            class="tw-absolute tw-inset-0 tw-flex tw-h-full tw-w-full tw-items-center tw-justify-center tw-transition-opacity"
+            aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" class="tw-h-3 tw-w-3 tw-text-white" viewBox="0 0 20 20"
+              fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
+                clip-rule="evenodd" />
+            </svg>
+          </span>
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<div :style="darkMode ? 'background-color: #111827' : 'background-color: #005675'"
+  class="tw-w-full tw-py-2 tw-text-white tw-text-sm lg:tw-hidden">
+  <div
+    class="tw-max-w-[1320px] tw-mx-auto tw-px-4 md:tw-px-6 tw-flex tw-flex-wrap tw-items-center tw-justify-center tw-gap-2">
+    <a href="http://www.transparencia.ap.gov.br/" target="_blank"
+      class="md:tw-hidden btn tw-text-white tw-border tw-border-white btn-sm"><i
+        class="fa-solid fa-circle-info tw-mr-1"></i>Portal da Transparência</a>
+    <a href="#mapa" class="md:tw-hidden btn btn-sm tw-text-white tw-border tw-border-white"
+      aria-label="Ir para o rodapé do site">
+      <i class="fa-solid fa-circle-chevron-down tw-mr-1"></i>Ir Para o Rodapé
+    </a>
+    <a href="/conteudo/acessibilidade" class="btn tw-text-white tw-border tw-border-white btn-sm"><i
+        class="fa-solid fa-wheelchair tw-mr-1"></i>Acessibilidade</a>
+    <button class="btn tw-text-white tw-border tw-border-white btn-sm" onClick="fonte('a');"> A+</button>
+    <button class="btn tw-text-white tw-border tw-border-white btn-sm" onClick="fonte('r');"> A ( )</button>
+    <button class="btn tw-text-white tw-border tw-border-white btn-sm" onClick="fonte('b');"> A-</button>
+  </div>
+</div>
+
+
+<div :style="darkMode ? 'background-color: #4b5563' : 'background-color: #00A97A'"
+  class="tw-w-full tw-text-white tw-text-xs">
+  <div class="tw-max-w-[1320px] tw-mx-auto tw-px-4 md:tw-px-6 lg:tw-px-8 tw-py-5">
+    <div class="tw-flex tw-flex-wrap tw-gap-y-3">
+      <div class="tw-w-1/2 md:tw-w-1/3 tw-flex tw-space-x-2 tw-items-center">
+        <div class="tw-text-white tw-text-2xl"><i class="fa-solid fa-headset"></i></div>
+        <div>
+          <a href="https://oiapoque.portal.ap.gov.br/canais-de-atendimento" class="tw-no-underline tw-text-white">
+            <div class="tw-font-semibold">CONTATOS</div>
+            Canais de atendimento
+          </a>
+        </div>
+      </div>
+      <div class="tw-w-1/2 md:tw-w-1/3 tw-flex tw-space-x-2 tw-items-center">
+        <div class="tw-text-white tw-text-2xl"><i class="fa-solid fa-clock"></i></div>
+        <div>
+          <div class="tw-font-semibold">ATENDIMENTOS</div>
+                      <div>Segunda à Sexta, 08:00h às
+              14:00h</div>
+                  </div>
+      </div>
+      <div class="tw-w-full md:tw-w-1/3 tw-flex tw-items-center tw-mt-3 md:tw-mt-0">
+        <select class="form-select" aria-label="Órgãos do estado..." id="select-company"
+          onchange="location = this.value;">
+          <option selected>Órgãos do estado...</option>
+                      <option value="https://diagro.portal.ap.gov.br">Agência de Defesa e Inspeção Agropecuária do Estado do Amapá</option>
+                      <option value="https://agenciaamapa.portal.ap.gov.br/">Agência de Desenvolvimento Econômico</option>
+                      <option value="https://arsap.portal.ap.gov.br">Agência Reguladora de Serviços Públicos Delegados do Estado do Amapá</option>
+                      <option value="https://www.prodap.ap.gov.br/">Centro de Gestão de Tecnologia da Informação</option>
+                      <option value="http://www.creap.ap.gov.br/">Centro de Reabilitação do Amapá</option>
+                      <option value="https://ceas.portal.ap.gov.br">Conselho Estadual de Assistência Social</option>
+                      <option value="https://cee.portal.ap.gov.br">Conselho  Estadual de Educação</option>
+                      <option value="https://secult.portal.ap.gov.br/pagina/conselho-estadual-de-politica-cultural/publicacoes">Conselho Estadual de Política Cultural</option>
+                      <option value="http://www.ces.ap.gov.br/">Conselho Estadual de Saúde</option>
+                      <option value="https://celgbt.portal.ap.gov.br/">Conselho Estadual Dos Direitos Da População LGBT</option>
+                      <option value="https://cge.portal.ap.gov.br">Controladoria Geral do Estado do Amapá</option>
+                      <option value="https://bombeiros.portal.ap.gov.br/">Corpo de Bombeiros Militar do Amapá</option>
+                      <option value="https://esap.portal.ap.gov.br/">Escola de Saberes Públicos do Estado do Amapá</option>
+                      <option value="https://esp.portal.ap.gov.br/">Escola de Saúde Pública	</option>
+                      <option value="https://fapeap.portal.ap.gov.br/">Fundação de Amparo à Pesquisa do Amapá	</option>
+                      <option value="https://fundesa.portal.ap.gov.br">Fundação de Saúde Amapaense</option>
+                      <option value="https://fundacaomarabaixo.portal.ap.gov.br/">Fundação Estadual de Políticas de Promoção da Igualdade Racial do Amapá</option>
+                      <option value="https://fsa.portal.ap.gov.br/">Fundação Socioeducativa do Amapá</option>
+                      <option value="http://defesacivil.ap.gov.br/">Gabinete de Proteção e Defesa Civil</option>
+                      <option value="https://amapa.gov.br/">Governo do Estado do Amapá</option>
+                      <option value="https://iapen.portal.ap.gov.br/">Instituto de Administração Penitenciária do Amapá</option>
+                      <option value="https://procon.portal.ap.gov.br/">Instituto de Defesa do Consumidor do Amapá</option>
+                      <option value="https://iesp.portal.ap.gov.br/">Instituto De Ensino De Segurança Pública Do Estado Do Amapá</option>
+                      <option value="https://rurap.portal.ap.gov.br">Instituto de extensão, assistência e desenvolvimento rural do Amapá</option>
+                      <option value="http://www.hemoap.ap.gov.br/">Instituto de Hematologia e Hemoterapia do Amapá	</option>
+                      <option value="http://www.ipem.ap.gov.br/">Instituto de Pesos e Medidas do Amapá	</option>
+                      <option value="http://www.iepa.ap.gov.br/">Instituto de Pesquisas Científicas e Tecnológicas do Estado do Amapá	</option>
+                      <option value="https://amapaterras.portal.ap.gov.br/">Instituto de Terras do Estado do Amapá</option>
+                      <option value="https://jucap.portal.ap.gov.br">Junta Comercial do Amapá</option>
+                      <option value="http://museusacaca.ap.gov.br/">Museu Sacaca</option>
+                      <option value="http://policiacientifica.ap.gov.br/">Polícia Cientifica do Estado do Amapá	</option>
+                      <option value="https://policiacivil.portal.ap.gov.br">Polícia Civil do Estado do Amapá</option>
+                      <option value="https://pm.portal.ap.gov.br/">Polícia Militar do Estado do Amapá	</option>
+                      <option value="https://pge.portal.ap.gov.br/">Procuradoria Geral do Estado	</option>
+                      <option value="http://tesouroverde.ap.gov.br/">Programa voltado para o desenvolvimento econômico sustentável no Estado do Amapá	</option>
+                      <option value="https://saude.portal.ap.gov.br/">Secretaria da Saúde	</option>
+                      <option value="https://compras.portal.ap.gov.br/">Secretaria de Compras e Licitações Sustentáveis do Estado do Amapá</option>
+                      <option value="https://editor-prodap.portal.ap.gov.br/">SECRETARIA DE COMUNICAÇÃO DO ESTADO DO AMAPÁ</option>
+                      <option value="https://secult.portal.ap.gov.br">Secretaria de Cultura</option>
+                      <option value="https://sdr.portal.ap.gov.br">Secretaria de  Desenvolvimento Rural</option>
+                      <option value="https://direitoshumanos.portal.ap.gov.br/">Secretaria de Direitos Humanos</option>
+                      <option value="https://sead.portal.ap.gov.br">Secretaria de Estado da Administração</option>
+                      <option value="https://seas.portal.ap.gov.br">Secretaria de Estado da Assistência Social</option>
+                      <option value="https://setec.portal.ap.gov.br/">Secretaria de Estado da Ciência e Tecnologia</option>
+                      <option value="https://seed.portal.ap.gov.br/">Secretaria de Estado da Educação</option>
+                      <option value="https://sefaz.portal.ap.gov.br/">Secretaria de Estado da Fazenda</option>
+                      <option value="https://sehab.portal.ap.gov.br">Secretaria de Estado da Habitação   </option>
+                      <option value="http://www.seinf.ap.gov.br/">Secretaria de Estado da Infraestrutura</option>
+                      <option value="https://sejuv.portal.ap.gov.br">Secretaria de Estado da Juventude</option>
+                      <option value="https://semin.portal.ap.gov.br">Secretaria de Estado da Mineração</option>
+                      <option value="https://sepaq.portal.ap.gov.br">Secretaria de Estado da Pesca e Aquicultura</option>
+                      <option value="https://seat.portal.ap.gov.br">Secretaria de Estado de Assuntos da Transposição</option>
+                      <option value="https://setrap.portal.ap.gov.br">Secretaria de Estado de Transporte</option>
+                      <option value="https://sedel.portal.ap.gov.br">Secretaria de Estado do Desporto e do Lazer</option>
+                      <option value="https://seplan.portal.ap.gov.br">Secretaria de Estado do Planejamento</option>
+                      <option value="https://sete.portal.ap.gov.br/">Secretaria de Estado do Trabalho e Empreededorismo</option>
+                      <option value="https://sejusp.portal.ap.gov.br">Secretaria de Justiça e Segurança Pública</option>
+                      <option value="http://homologacao.secretariadamulher.ap.gov.br/">Secretaria de Políticas para Mulheres</option>
+                      <option value="https://amapainternacional.amapa.gov.br/">Secretaria de Relações Internacionais e Comércio Exterior do Estado do Amapá	</option>
+                      <option value="https://setur.portal.ap.gov.br/">Secretaria de Turismo</option>
+                      <option value="https://secbea.amapa.gov.br/">Secretaria do Bem Estar Animal	</option>
+                      <option value="https://cidades.portal.ap.gov.br/">Secretaria do Desenvolvimento das Cidades</option>
+                      <option value="https://meioambiente.portal.ap.gov.br">Secretaria do Meio Ambiente</option>
+                      <option value="http://www.seafro.ap.gov.br/">Secretaria Extraordinária de Políticas para Afrodescendentes	</option>
+                      <option value="https://seab.portal.ap.gov.br/">Secretaria Extraordinária de Representação do Governo do Amapá em Brasilia	</option>
+                      <option value="https://superfacil.portal.ap.gov.br/">Super Fácil</option>
+                      <option value="https://svs.portal.ap.gov.br">Superintendência de Vigilância em Saúde</option>
+                      <option value="https://amapa.gov.br/vice-governadoria">Vice-Governadoria</option>
+                      <option value="https://zee.portal.ap.gov.br/">Zoneamento Ecológico Econômico do Amapá	</option>
+                  </select>
+      </div>
+
+      <div class="tw-w-full tw-block lg:tw-hidden">
+        <nav class="navbar navbar-dark navbar-expand-lg tw-text-sm">
+          <a class="navbar-brand lg:tw-hidden" href="https://oiapoque.portal.ap.gov.br">
+            <i class="fa-solid fa-house tw-text-white"></i>
+          </a>
+          <span
+            class="tw-inline-flex tw-items-center tw-justify-center tw-rounded-lg tw-border tw-border-white/30 tw-px-2 tw-py-1">
+            <button class="navbar-toggler shadow-none border-0 tw-p-0" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+              <i class="fas fa-bars tw-text-white tw-text-lg" aria-hidden="true"></i>
+            </button>
+          </span>
+
+          <div class="collapse navbar-collapse tw-mt-3 tw-pt-3 tw-border-t tw-border-white/20" id="navbar">
+            <ul class="navbar-nav me-auto tw-gap-0.5">
+                                                <li class="nav-item dropdown">
+                    <a class="nav-link tw-text-white tw-font-medium tw-py-2 tw-px-3 tw-rounded-md hover:tw-bg-white/15 tw-transition-colors dropdown-toggle"
+                      href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Prefeitura
+                    </a>
+                    <ul
+                      class="dropdown-menu tw-shadow-lg tw-rounded-lg tw-overflow-hidden
+                               tw-bg-white dark:tw-bg-gray-800
+                               tw-border tw-border-gray-100 dark:tw-border-gray-700">
+                                              <li>
+                          <a class="dropdown-item tw-text-gray-700 dark:tw-text-gray-200 tw-font-medium tw-text-sm tw-py-2 tw-px-4
+                                     hover:tw-bg-gray-100 dark:hover:tw-bg-gray-700 tw-transition-colors"
+                                                          href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/secretarias" >
+                            Secretárias
+                          </a>
+                        </li>
+                                              <li>
+                          <a class="dropdown-item tw-text-gray-700 dark:tw-text-gray-200 tw-font-medium tw-text-sm tw-py-2 tw-px-4
+                                     hover:tw-bg-gray-100 dark:hover:tw-bg-gray-700 tw-transition-colors"
+                                                          href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/numeros-uteis" >
+                            Números Úteis
+                          </a>
+                        </li>
+                                              <li>
+                          <a class="dropdown-item tw-text-gray-700 dark:tw-text-gray-200 tw-font-medium tw-text-sm tw-py-2 tw-px-4
+                                     hover:tw-bg-gray-100 dark:hover:tw-bg-gray-700 tw-transition-colors"
+                                                          href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/ex-prefeitos" >
+                            Ex-Prefeitos
+                          </a>
+                        </li>
+                                              <li>
+                          <a class="dropdown-item tw-text-gray-700 dark:tw-text-gray-200 tw-font-medium tw-text-sm tw-py-2 tw-px-4
+                                     hover:tw-bg-gray-100 dark:hover:tw-bg-gray-700 tw-transition-colors"
+                                                          href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/departamento" >
+                            Departamento
+                          </a>
+                        </li>
+                                          </ul>
+                  </li>
+                                                                <li class="nav-item dropdown">
+                    <a class="nav-link tw-text-white tw-font-medium tw-py-2 tw-px-3 tw-rounded-md hover:tw-bg-white/15 tw-transition-colors dropdown-toggle"
+                      href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Município
+                    </a>
+                    <ul
+                      class="dropdown-menu tw-shadow-lg tw-rounded-lg tw-overflow-hidden
+                               tw-bg-white dark:tw-bg-gray-800
+                               tw-border tw-border-gray-100 dark:tw-border-gray-700">
+                                              <li>
+                          <a class="dropdown-item tw-text-gray-700 dark:tw-text-gray-200 tw-font-medium tw-text-sm tw-py-2 tw-px-4
+                                     hover:tw-bg-gray-100 dark:hover:tw-bg-gray-700 tw-transition-colors"
+                                                          href="https://oiapoque.portal.ap.gov.br/pagina/municipio/turismo" >
+                            Turismo
+                          </a>
+                        </li>
+                                              <li>
+                          <a class="dropdown-item tw-text-gray-700 dark:tw-text-gray-200 tw-font-medium tw-text-sm tw-py-2 tw-px-4
+                                     hover:tw-bg-gray-100 dark:hover:tw-bg-gray-700 tw-transition-colors"
+                                                          href="https://oiapoque.portal.ap.gov.br/pagina/municipio/simbolos" >
+                            Símbolos
+                          </a>
+                        </li>
+                                              <li>
+                          <a class="dropdown-item tw-text-gray-700 dark:tw-text-gray-200 tw-font-medium tw-text-sm tw-py-2 tw-px-4
+                                     hover:tw-bg-gray-100 dark:hover:tw-bg-gray-700 tw-transition-colors"
+                                                          href="https://oiapoque.portal.ap.gov.br/pagina/municipio/historia" >
+                            História
+                          </a>
+                        </li>
+                                          </ul>
+                  </li>
+                                                                <li class="nav-item">
+                                          <a class="nav-link tw-text-white tw-font-medium tw-py-2 tw-px-3 tw-rounded-md hover:tw-bg-white/15 tw-transition-colors"
+                        aria-current="page"
+                        href="https://oiapoque.portal.ap.gov.br/transparencia"
+                        >
+                        Contas Públicas
+                      </a>
+                                      </li>
+                                                                <li class="nav-item">
+                                          <a class="nav-link tw-text-white tw-font-medium tw-py-2 tw-px-3 tw-rounded-md hover:tw-bg-white/15 tw-transition-colors"
+                        aria-current="page"
+                        href="https://oiapoque.portal.ap.gov.br/diarios"
+                        >
+                        Diários
+                      </a>
+                                      </li>
+                                                                <li class="nav-item">
+                                          <a class="nav-link tw-text-white tw-font-medium tw-py-2 tw-px-3 tw-rounded-md hover:tw-bg-white/15 tw-transition-colors"
+                        aria-current="page"
+                        href="https://oiapoque.portal.ap.gov.br/publicacoes?selectedCategory=edital"
+                        >
+                        Edital
+                      </a>
+                                      </li>
+                                                                <li class="nav-item">
+                                          <a class="nav-link tw-text-white tw-font-medium tw-py-2 tw-px-3 tw-rounded-md hover:tw-bg-white/15 tw-transition-colors"
+                        aria-current="page"
+                        href="https://oiapoque.portal.ap.gov.br/publicacoes?selectedCategory=legislacao"
+                        >
+                        Legislação
+                      </a>
+                                      </li>
+                                                                <li class="nav-item">
+                                          <a class="nav-link tw-text-white tw-font-medium tw-py-2 tw-px-3 tw-rounded-md hover:tw-bg-white/15 tw-transition-colors"
+                        aria-current="page"
+                        href="https://oiapoque.portal.ap.gov.br/publicacoes"
+                        >
+                        Publicações
+                      </a>
+                                      </li>
+                                                                <li class="nav-item">
+                                          <a class="nav-link tw-text-white tw-font-medium tw-py-2 tw-px-3 tw-rounded-md hover:tw-bg-white/15 tw-transition-colors"
+                        aria-current="page"
+                        href="https://oiapoque.portal.ap.gov.br/publicacoes?selectedCategory=contratos"
+                        >
+                        Contratos
+                      </a>
+                                      </li>
+                                          </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+</div>
+    <div
+  class="tw-w-full dark:tw-bg-gray-900 tw-border-0 md:tw-border-b-2 tw-border-b-gov-green dark:tw-border-white/30 tw-pb-0 md:tw-pb-5">
+  <div class="tw-max-w-[1320px] tw-mx-auto tw-px-4 md:tw-px-6 lg:tw-px-4">
+    <div class="tw-flex tw-flex-wrap md:tw-items-start tw-pt-10">
+      <div class="tw-w-full tw-flex tw-flex-wrap md:tw-flex-nowrap md:tw-items-center tw-gap-5">
+        <div class="tw-w-full md:tw-w-3/4 tw-mb-3 md:tw-mb-0 tw-items-center tw-text-center md:tw-text-justify">
+                      <div class="tw-items-center md:tw-text-start">
+              <a href="https://oiapoque.portal.ap.gov.br" class="tw-no-underline tw-inline-flex tw-flex-col tw-w-fit">
+                <div class="tw-text-3xl tw-font-black tw-text-gov-blue dark:tw-text-white">
+                  OIAPOQUE
+                </div>
+                <h2 class="tw-font-normal tw-text-lg">Prefeitura Municipal de Oiapoque</h2>
+              </a>
+            </div>
+                            </div>
+        
+      </div>
+      <div class="tw-w-full tw-hidden lg:tw-flex lg:tw-items-center lg:tw-mt-5">
+        <nav class="tw-w-full" x-data="{ open: false }">
+          <button type="button"
+            @click="open = !open"
+            :aria-expanded="open.toString()"
+            aria-controls="navbar"
+            aria-label="Toggle navigation"
+            class="lg:tw-hidden tw-p-2 tw-rounded tw-text-gov-blue dark:tw-text-white">
+            <i class="fas fa-bars" aria-hidden="true"></i>
+          </button>
+
+          <div
+            x-show="open"
+            x-transition:enter="tw-transition-opacity tw-ease-out tw-duration-200"
+            x-transition:enter-start="tw-opacity-0"
+            x-transition:enter-end="tw-opacity-100"
+            x-transition:leave="tw-transition-opacity tw-ease-in tw-duration-150"
+            x-transition:leave-start="tw-opacity-100"
+            x-transition:leave-end="tw-opacity-0"
+            class="tw-flex tw-flex-wrap tw-items-center tw-justify-start tw-gap-x-1 tw-gap-y-1 lg:!tw-flex"
+            id="navbar">
+
+            <a href="https://oiapoque.portal.ap.gov.br"
+              class="tw-px-3 tw-py-2 tw-text-sm tw-whitespace-nowrap tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-transition-colors">
+              Início
+            </a>
+
+                                          <div class="tw-relative" x-data="{ dropOpen: false }" @click.outside="dropOpen = false">
+                  <button type="button"
+                    @click="dropOpen = !dropOpen"
+                    :aria-expanded="dropOpen.toString()"
+                    class="tw-flex tw-items-center tw-gap-1 tw-px-3 tw-py-2 tw-text-sm tw-whitespace-nowrap tw-bg-transparent tw-border-0 tw-cursor-pointer tw-text-gray-700 dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-transition-colors">
+                    Prefeitura
+                    <i class="fas fa-chevron-down tw-text-xs tw-transition-transform tw-duration-200"
+                      :class="{ 'tw-rotate-180': dropOpen }"></i>
+                  </button>
+                  <div
+                    x-show="dropOpen"
+                    x-transition:enter="tw-transition tw-ease-out tw-duration-100"
+                    x-transition:enter-start="tw-opacity-0 tw-scale-95"
+                    x-transition:enter-end="tw-opacity-100 tw-scale-100"
+                    x-transition:leave="tw-transition tw-ease-in tw-duration-75"
+                    x-transition:leave-start="tw-opacity-100 tw-scale-100"
+                    x-transition:leave-end="tw-opacity-0 tw-scale-95"
+                    class="tw-absolute tw-left-0 tw-top-full tw-z-50 tw-min-w-[160px] tw-rounded-md tw-border tw-border-gray-200 dark:tw-border-gray-600 tw-bg-white dark:tw-bg-gray-700 tw-shadow-lg tw-py-1">
+                                                                  <a href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/secretarias"
+                          class="tw-block tw-px-4 tw-py-2 tw-text-sm tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-bg-gray-100 dark:hover:tw-bg-gray-900 dark:hover:tw-text-yellow-400 tw-transition-colors">
+                          Secretárias
+                        </a>
+                                                                                        <a href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/numeros-uteis"
+                          class="tw-block tw-px-4 tw-py-2 tw-text-sm tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-bg-gray-100 dark:hover:tw-bg-gray-900 dark:hover:tw-text-yellow-400 tw-transition-colors">
+                          Números Úteis
+                        </a>
+                                                                                        <a href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/ex-prefeitos"
+                          class="tw-block tw-px-4 tw-py-2 tw-text-sm tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-bg-gray-100 dark:hover:tw-bg-gray-900 dark:hover:tw-text-yellow-400 tw-transition-colors">
+                          Ex-Prefeitos
+                        </a>
+                                                                                        <a href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/departamento"
+                          class="tw-block tw-px-4 tw-py-2 tw-text-sm tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-bg-gray-100 dark:hover:tw-bg-gray-900 dark:hover:tw-text-yellow-400 tw-transition-colors">
+                          Departamento
+                        </a>
+                                                            </div>
+                </div>
+                                                        <div class="tw-relative" x-data="{ dropOpen: false }" @click.outside="dropOpen = false">
+                  <button type="button"
+                    @click="dropOpen = !dropOpen"
+                    :aria-expanded="dropOpen.toString()"
+                    class="tw-flex tw-items-center tw-gap-1 tw-px-3 tw-py-2 tw-text-sm tw-whitespace-nowrap tw-bg-transparent tw-border-0 tw-cursor-pointer tw-text-gray-700 dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-transition-colors">
+                    Município
+                    <i class="fas fa-chevron-down tw-text-xs tw-transition-transform tw-duration-200"
+                      :class="{ 'tw-rotate-180': dropOpen }"></i>
+                  </button>
+                  <div
+                    x-show="dropOpen"
+                    x-transition:enter="tw-transition tw-ease-out tw-duration-100"
+                    x-transition:enter-start="tw-opacity-0 tw-scale-95"
+                    x-transition:enter-end="tw-opacity-100 tw-scale-100"
+                    x-transition:leave="tw-transition tw-ease-in tw-duration-75"
+                    x-transition:leave-start="tw-opacity-100 tw-scale-100"
+                    x-transition:leave-end="tw-opacity-0 tw-scale-95"
+                    class="tw-absolute tw-left-0 tw-top-full tw-z-50 tw-min-w-[160px] tw-rounded-md tw-border tw-border-gray-200 dark:tw-border-gray-600 tw-bg-white dark:tw-bg-gray-700 tw-shadow-lg tw-py-1">
+                                                                  <a href="https://oiapoque.portal.ap.gov.br/pagina/municipio/turismo"
+                          class="tw-block tw-px-4 tw-py-2 tw-text-sm tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-bg-gray-100 dark:hover:tw-bg-gray-900 dark:hover:tw-text-yellow-400 tw-transition-colors">
+                          Turismo
+                        </a>
+                                                                                        <a href="https://oiapoque.portal.ap.gov.br/pagina/municipio/simbolos"
+                          class="tw-block tw-px-4 tw-py-2 tw-text-sm tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-bg-gray-100 dark:hover:tw-bg-gray-900 dark:hover:tw-text-yellow-400 tw-transition-colors">
+                          Símbolos
+                        </a>
+                                                                                        <a href="https://oiapoque.portal.ap.gov.br/pagina/municipio/historia"
+                          class="tw-block tw-px-4 tw-py-2 tw-text-sm tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-bg-gray-100 dark:hover:tw-bg-gray-900 dark:hover:tw-text-yellow-400 tw-transition-colors">
+                          História
+                        </a>
+                                                            </div>
+                </div>
+                                                                          <a href="https://oiapoque.portal.ap.gov.br/transparencia" 
+                    class="tw-px-3 tw-py-2 tw-text-sm tw-whitespace-nowrap tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-transition-colors">
+                    Contas Públicas
+                  </a>
+                                                                                          <a href="https://oiapoque.portal.ap.gov.br/diarios" 
+                    class="tw-px-3 tw-py-2 tw-text-sm tw-whitespace-nowrap tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-transition-colors">
+                    Diários
+                  </a>
+                                                                                          <a href="https://oiapoque.portal.ap.gov.br/publicacoes?selectedCategory=edital" 
+                    class="tw-px-3 tw-py-2 tw-text-sm tw-whitespace-nowrap tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-transition-colors">
+                    Edital
+                  </a>
+                                                                                          <a href="https://oiapoque.portal.ap.gov.br/publicacoes?selectedCategory=legislacao" 
+                    class="tw-px-3 tw-py-2 tw-text-sm tw-whitespace-nowrap tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-transition-colors">
+                    Legislação
+                  </a>
+                                                                                          <a href="https://oiapoque.portal.ap.gov.br/publicacoes" 
+                    class="tw-px-3 tw-py-2 tw-text-sm tw-whitespace-nowrap tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-transition-colors">
+                    Publicações
+                  </a>
+                                                                                          <a href="https://oiapoque.portal.ap.gov.br/publicacoes?selectedCategory=contratos" 
+                    class="tw-px-3 tw-py-2 tw-text-sm tw-whitespace-nowrap tw-no-underline tw-text-gray-700 dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-transition-colors">
+                    Contratos
+                  </a>
+                                                    </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+</div>
+  </header>
+
+  <main id="conteudo">
+    <div wire:snapshot="{&quot;data&quot;:[],&quot;memo&quot;:{&quot;id&quot;:&quot;f4G7fDndZUg4eFx5gW3Y&quot;,&quot;name&quot;:&quot;home&quot;,&quot;path&quot;:&quot;\/&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:{&quot;lw-2780153284-0&quot;:[&quot;div&quot;,&quot;rWDLjE4HYlUIBZm07X1g&quot;],&quot;lw-2780153284-1&quot;:[&quot;div&quot;,&quot;UFLDbKQWlCu2PJkvpRde&quot;],&quot;lw-2780153284-2&quot;:[&quot;div&quot;,&quot;rEgkfmL7XswfitIfN2Er&quot;],&quot;lw-2780153284-3&quot;:[&quot;section&quot;,&quot;0jPI3wcx35rXQ6d4YDAt&quot;],&quot;lw-2780153284-4&quot;:[&quot;style&quot;,&quot;Zlt5BisRJvjy2uU3TK4o&quot;],&quot;lw-2780153284-5&quot;:[&quot;div&quot;,&quot;AEasGn6fQybey0QQWwdf&quot;],&quot;lw-2780153284-6&quot;:[&quot;div&quot;,&quot;QVmxQVk2YTsLMIgkoKIv&quot;]},&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;pt_BR&quot;},&quot;checksum&quot;:&quot;3318ef30adb8022cc5cf71c776a7a441abc43d78d89536198fabd0dc5cb36012&quot;}" wire:effects="[]" wire:id="f4G7fDndZUg4eFx5gW3Y" class="tw-bg-white dark:tw-bg-gray-900">
+  <div class="tw-mx-auto tw-w-full tw-max-w-[1320px] tw-px-3 md:tw-px-4">
+
+    
+    <div wire:snapshot="{&quot;data&quot;:[],&quot;memo&quot;:{&quot;id&quot;:&quot;rWDLjE4HYlUIBZm07X1g&quot;,&quot;name&quot;:&quot;components.advertising&quot;,&quot;path&quot;:&quot;\/&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;pt_BR&quot;},&quot;checksum&quot;:&quot;d59a447ebc034d4caacfc6a43e52d76fec3b1870544ca351e4a7372695e879bd&quot;}" wire:effects="[]" wire:id="rWDLjE4HYlUIBZm07X1g" class="tw-hidden md:tw-block tw-mt-1">
+  <div id="carouselPublication" class="carousel slide tw-overflow-hidden tw-rounded-lg" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->    </div>
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->  </div>
+</div>
+
+    
+
+    <section class="tw-my-3 tw-grid tw-items-start tw-gap-6 tw-grid-cols-12 lg:tw-gap-8">
+      <div class="tw-col-span-12 lg:tw-col-span-8">
+        <div wire:snapshot="{&quot;data&quot;:[],&quot;memo&quot;:{&quot;id&quot;:&quot;UFLDbKQWlCu2PJkvpRde&quot;,&quot;name&quot;:&quot;components.banner&quot;,&quot;path&quot;:&quot;\/&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;pt_BR&quot;},&quot;checksum&quot;:&quot;df263e83a4a5af17dde343f2d8a0658139029feb5e87f8272b5190823aa10de4&quot;}" wire:effects="[]" wire:id="UFLDbKQWlCu2PJkvpRde" class="tw-mb-5 tw-self-start">
+  <div id="slide" class="carousel slide tw-relative tw-overflow-hidden tw-rounded-lg" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <!--[if BLOCK]><![endif]-->        <div class="carousel-item active">
+          <div class="tw-relative tw-w-full tw-bg-gray-900 tw-aspect-[1920/1080] tw-overflow-hidden tw-rounded-lg">
+
+            <!--[if BLOCK]><![endif]-->              <a href="https://oiapoque.omegaeducacional.com" class="tw-block tw-w-full tw-h-full"
+                >
+                <img src="https://matrix.amapa.gov.br//storage/banners/37/01K9SH23M0HP45DPDC5ZZHZD70.jpg" class="tw-w-full tw-h-full"
+                  alt="OMEGA SISTEMA ESCOLA NET">
+              </a>
+            <!--[if ENDBLOCK]><![endif]-->
+            <!--[if BLOCK]><![endif]-->              <div
+                class="tw-absolute tw-bottom-0 tw-left-0 tw-right-0 tw-px-4 tw-py-3 tw-backdrop-blur-sm tw-bg-black/50">
+                <!--[if BLOCK]><![endif]-->                  <p
+                    class="tw-mb-0 tw-text-sm sm:tw-text-base tw-font-bold tw-text-yellow-400 tw-leading-snug tw-line-clamp-1">
+                    OMEGA SISTEMA ESCOLA NET
+                  </p>
+                <!--[if ENDBLOCK]><![endif]-->                <!--[if BLOCK]><![endif]-->                  <p class="tw-mb-0 tw-text-xs sm:tw-text-sm tw-text-white/90 tw-mt-0.5 tw-line-clamp-1">
+                    SECRETARIA MUNICIPAL DE EDUCAÇÃO DE OIAPOQUE
+                  </p>
+                <!--[if ENDBLOCK]><![endif]-->              </div>
+            <!--[if ENDBLOCK]><![endif]-->          </div>
+
+        </div>
+              <div class="carousel-item ">
+          <div class="tw-relative tw-w-full tw-bg-gray-900 tw-aspect-[1920/1080] tw-overflow-hidden tw-rounded-lg">
+
+            <!--[if BLOCK]><![endif]-->              <a href="https://oiapoque.1doc.com.br/b.php?pg=wp/wp&amp;itd=6" class="tw-block tw-w-full tw-h-full"
+                >
+                <img src="https://matrix.amapa.gov.br//storage/banners/37/01JZVFAW1NH8EMNWHQVDKYTPK7.jpg" class="tw-w-full tw-h-full"
+                  alt="Ouvidoria">
+              </a>
+            <!--[if ENDBLOCK]><![endif]-->
+            <!--[if BLOCK]><![endif]-->              <div
+                class="tw-absolute tw-bottom-0 tw-left-0 tw-right-0 tw-px-4 tw-py-3 tw-backdrop-blur-sm tw-bg-black/50">
+                <!--[if BLOCK]><![endif]-->                  <p
+                    class="tw-mb-0 tw-text-sm sm:tw-text-base tw-font-bold tw-text-yellow-400 tw-leading-snug tw-line-clamp-1">
+                    Ouvidoria
+                  </p>
+                <!--[if ENDBLOCK]><![endif]-->                <!--[if BLOCK]><![endif]-->                  <p class="tw-mb-0 tw-text-xs sm:tw-text-sm tw-text-white/90 tw-mt-0.5 tw-line-clamp-1">
+                    PREFEITURA MUNICIPAL DE OIAPOQUE
+                  </p>
+                <!--[if ENDBLOCK]><![endif]-->              </div>
+            <!--[if ENDBLOCK]><![endif]-->          </div>
+
+        </div>
+              <div class="carousel-item ">
+          <div class="tw-relative tw-w-full tw-bg-gray-900 tw-aspect-[1920/1080] tw-overflow-hidden tw-rounded-lg">
+
+            <!--[if BLOCK]><![endif]-->              <a href="http://imtrans.oiapoque.ap.gov.br/" class="tw-block tw-w-full tw-h-full"
+                >
+                <img src="https://matrix.amapa.gov.br//storage/banners/37/01JZVF9EBGCK95A39ZSM37MH90.jpg" class="tw-w-full tw-h-full"
+                  alt="IMTRANS">
+              </a>
+            <!--[if ENDBLOCK]><![endif]-->
+            <!--[if BLOCK]><![endif]-->              <div
+                class="tw-absolute tw-bottom-0 tw-left-0 tw-right-0 tw-px-4 tw-py-3 tw-backdrop-blur-sm tw-bg-black/50">
+                <!--[if BLOCK]><![endif]-->                  <p
+                    class="tw-mb-0 tw-text-sm sm:tw-text-base tw-font-bold tw-text-yellow-400 tw-leading-snug tw-line-clamp-1">
+                    IMTRANS
+                  </p>
+                <!--[if ENDBLOCK]><![endif]-->                <!--[if BLOCK]><![endif]-->                  <p class="tw-mb-0 tw-text-xs sm:tw-text-sm tw-text-white/90 tw-mt-0.5 tw-line-clamp-1">
+                    Instituto Municipal de Trânsito
+                  </p>
+                <!--[if ENDBLOCK]><![endif]-->              </div>
+            <!--[if ENDBLOCK]><![endif]-->          </div>
+
+        </div>
+              <div class="carousel-item ">
+          <div class="tw-relative tw-w-full tw-bg-gray-900 tw-aspect-[1920/1080] tw-overflow-hidden tw-rounded-lg">
+
+            <!--[if BLOCK]><![endif]-->              <a href="http://oiapoque.portal.ap.gov.br/diarios" class="tw-block tw-w-full tw-h-full"
+                >
+                <img src="https://matrix.amapa.gov.br//storage/banners/37/01KGFG5FQC1W3X9ZW8FCZM23ZX.jpg" class="tw-w-full tw-h-full"
+                  alt="DIÁRIO MUNICIPAL DE OIAPOQUE">
+              </a>
+            <!--[if ENDBLOCK]><![endif]-->
+            <!--[if BLOCK]><![endif]-->              <div
+                class="tw-absolute tw-bottom-0 tw-left-0 tw-right-0 tw-px-4 tw-py-3 tw-backdrop-blur-sm tw-bg-black/50">
+                <!--[if BLOCK]><![endif]-->                  <p
+                    class="tw-mb-0 tw-text-sm sm:tw-text-base tw-font-bold tw-text-yellow-400 tw-leading-snug tw-line-clamp-1">
+                    DIÁRIO MUNICIPAL DE OIAPOQUE
+                  </p>
+                <!--[if ENDBLOCK]><![endif]-->                <!--[if BLOCK]><![endif]-->                  <p class="tw-mb-0 tw-text-xs sm:tw-text-sm tw-text-white/90 tw-mt-0.5 tw-line-clamp-1">
+                    PREFEITURA MUNICIPAL DE OIAPOQUE
+                  </p>
+                <!--[if ENDBLOCK]><![endif]-->              </div>
+            <!--[if ENDBLOCK]><![endif]-->          </div>
+
+        </div>
+      <!--[if ENDBLOCK]><![endif]-->    </div>
+
+    <!--[if BLOCK]><![endif]-->      <button
+        class="carousel-control-prev tw-opacity-100 tw-w-auto tw-left-2 sm:tw-left-3 tw-top-0 tw-bottom-auto tw-h-[calc(100%-theme(spacing.16))]"
+        type="button" data-bs-target="#slide" data-bs-slide="prev">
+        <span
+          class="tw-flex tw-items-center tw-justify-center tw-w-8 tw-h-8 sm:tw-w-10 sm:tw-h-10 tw-rounded-full tw-bg-black/50 tw-backdrop-blur-sm tw-border tw-border-white/25 tw-transition-colors hover:tw-bg-black/70">
+          <span class="carousel-control-prev-icon tw-w-4 tw-h-4 sm:tw-w-5 sm:tw-h-5" aria-hidden="true"></span>
+        </span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next tw-opacity-100 tw-w-auto tw-right-2 sm:tw-right-3 tw-top-0 tw-bottom-auto tw-h-[calc(100%-theme(spacing.16))]"
+        type="button" data-bs-target="#slide" data-bs-slide="next">
+        <span
+          class="tw-flex tw-items-center tw-justify-center tw-w-8 tw-h-8 sm:tw-w-10 sm:tw-h-10 tw-rounded-full tw-bg-black/50 tw-backdrop-blur-sm tw-border tw-border-white/25 tw-transition-colors hover:tw-bg-black/70">
+          <span class="carousel-control-next-icon tw-w-4 tw-h-4 sm:tw-w-5 sm:tw-h-5" aria-hidden="true"></span>
+        </span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    <!--[if ENDBLOCK]><![endif]-->  </div>
+</div>
+        <div wire:snapshot="{&quot;data&quot;:[],&quot;memo&quot;:{&quot;id&quot;:&quot;rEgkfmL7XswfitIfN2Er&quot;,&quot;name&quot;:&quot;components.posts&quot;,&quot;path&quot;:&quot;\/&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;pt_BR&quot;},&quot;checksum&quot;:&quot;239fca3a51d241be2568aff65b91bf21f5dd7b0d219a89fead9376b231c2cde0&quot;}" wire:effects="[]" wire:id="rEgkfmL7XswfitIfN2Er" class="">
+  <div class="tw-font-extrabold tw-text-xl tw-text-gov-blue dark:tw-text-yellow-400">
+    NOTÍCIAS
+  </div>
+  <div class="tw-text-sm tw-text-gray-500 tw-font-medium dark:tw-text-white tw-capitalize tw-mb-3">
+    Fique por dentro de nossas atividades
+  </div>
+
+  <div class="tw-grid tw-grid-cols-1 md:tw-grid-cols-2 lg:tw-grid-cols-3 tw-gap-5">
+    <!--[if BLOCK]><![endif]-->      <div>
+        <span
+          class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1"
+          style="background-color: #0d00ff; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+          Educacional
+        </span>
+        <a href="https://oiapoque.portal.ap.gov.br/noticia/03-08-2026-nota-oficial"
+          class="tw-no-underline tw-text-gray-500 hover:tw-text-gov-green dark:tw-text-white dark:hover:tw-text-yellow-400 tw-block">
+
+          <div
+            class="tw-aspect-video tw-overflow-hidden tw-rounded tw-border tw-border-gray-200 tw-bg-gray-100 dark:tw-bg-gray-800">
+            <img src="https://matrix.amapa.gov.br//storage/posts/37/01KZ45EMPCPQGTFZEFFKAFJNDK.jpg" class="tw-w-full tw-h-full"
+              alt="NOTA OFICIAL">
+          </div>
+
+          <div class="tw-mt-2">
+            <div class="tw-text-xs tw-mt-1 tw-font-medium tw-text-gray-400 dark:tw-text-yellow-400 tw-capitalize">
+              <i class="fa-solid fa-calendar-days"></i>
+              3 agosto 2026
+            </div>
+
+            <div class="tw-font-bold tw-text-sm tw-mt-1 tw-leading-snug"
+              style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
+              NOTA OFICIAL
+            </div>
+          </div>
+
+        </a>
+      </div>
+          <div>
+        <span
+          class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1"
+          style="background-color: #c9a421; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+          Assistência social
+        </span>
+        <a href="https://oiapoque.portal.ap.gov.br/noticia/08-07-2026-acao-educacao"
+          class="tw-no-underline tw-text-gray-500 hover:tw-text-gov-green dark:tw-text-white dark:hover:tw-text-yellow-400 tw-block">
+
+          <div
+            class="tw-aspect-video tw-overflow-hidden tw-rounded tw-border tw-border-gray-200 tw-bg-gray-100 dark:tw-bg-gray-800">
+            <img src="https://matrix.amapa.gov.br//storage/posts/37/01KX0ZN097RZDW50P067TSDGFV.jpg" class="tw-w-full tw-h-full"
+              alt="AÇÃO EDUCAÇÃO">
+          </div>
+
+          <div class="tw-mt-2">
+            <div class="tw-text-xs tw-mt-1 tw-font-medium tw-text-gray-400 dark:tw-text-yellow-400 tw-capitalize">
+              <i class="fa-solid fa-calendar-days"></i>
+              8 julho 2026
+            </div>
+
+            <div class="tw-font-bold tw-text-sm tw-mt-1 tw-leading-snug"
+              style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
+              AÇÃO EDUCAÇÃO
+            </div>
+          </div>
+
+        </a>
+      </div>
+          <div>
+        <span
+          class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1"
+          style="background-color: #c9a421; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+          Assistência social
+        </span>
+        <a href="https://oiapoque.portal.ap.gov.br/noticia/08-07-2026-acao-assistencia-social"
+          class="tw-no-underline tw-text-gray-500 hover:tw-text-gov-green dark:tw-text-white dark:hover:tw-text-yellow-400 tw-block">
+
+          <div
+            class="tw-aspect-video tw-overflow-hidden tw-rounded tw-border tw-border-gray-200 tw-bg-gray-100 dark:tw-bg-gray-800">
+            <img src="https://matrix.amapa.gov.br//storage/posts/37/01KX0YT2HRBJDPPBA59GCYSD5Y.jpg" class="tw-w-full tw-h-full"
+              alt="AÇÃO ASSISTÊNCIA SOCIAL">
+          </div>
+
+          <div class="tw-mt-2">
+            <div class="tw-text-xs tw-mt-1 tw-font-medium tw-text-gray-400 dark:tw-text-yellow-400 tw-capitalize">
+              <i class="fa-solid fa-calendar-days"></i>
+              8 julho 2026
+            </div>
+
+            <div class="tw-font-bold tw-text-sm tw-mt-1 tw-leading-snug"
+              style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
+              AÇÃO ASSISTÊNCIA SOCIAL
+            </div>
+          </div>
+
+        </a>
+      </div>
+          <div>
+        <span
+          class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1"
+          style="background-color: #c9a421; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+          Assistência social
+        </span>
+        <a href="https://oiapoque.portal.ap.gov.br/noticia/08-07-2026-acao-de-saude"
+          class="tw-no-underline tw-text-gray-500 hover:tw-text-gov-green dark:tw-text-white dark:hover:tw-text-yellow-400 tw-block">
+
+          <div
+            class="tw-aspect-video tw-overflow-hidden tw-rounded tw-border tw-border-gray-200 tw-bg-gray-100 dark:tw-bg-gray-800">
+            <img src="https://matrix.amapa.gov.br//storage/posts/37/01KX0YMKESPD5VFBYNFRMD335D.jpg" class="tw-w-full tw-h-full"
+              alt="AÇÃO DE SAÚDE">
+          </div>
+
+          <div class="tw-mt-2">
+            <div class="tw-text-xs tw-mt-1 tw-font-medium tw-text-gray-400 dark:tw-text-yellow-400 tw-capitalize">
+              <i class="fa-solid fa-calendar-days"></i>
+              8 julho 2026
+            </div>
+
+            <div class="tw-font-bold tw-text-sm tw-mt-1 tw-leading-snug"
+              style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
+              AÇÃO DE SAÚDE
+            </div>
+          </div>
+
+        </a>
+      </div>
+          <div>
+        <span
+          class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1"
+          style="background-color: #89a12b; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+          Saúde 
+        </span>
+        <a href="https://oiapoque.portal.ap.gov.br/noticia/10-06-2026-acao-de-saude"
+          class="tw-no-underline tw-text-gray-500 hover:tw-text-gov-green dark:tw-text-white dark:hover:tw-text-yellow-400 tw-block">
+
+          <div
+            class="tw-aspect-video tw-overflow-hidden tw-rounded tw-border tw-border-gray-200 tw-bg-gray-100 dark:tw-bg-gray-800">
+            <img src="https://matrix.amapa.gov.br//storage/posts/37/01KTRY41VVMTVN3SMY7Y2RDZH8.jpg" class="tw-w-full tw-h-full"
+              alt="AÇÃO DE SAÚDE">
+          </div>
+
+          <div class="tw-mt-2">
+            <div class="tw-text-xs tw-mt-1 tw-font-medium tw-text-gray-400 dark:tw-text-yellow-400 tw-capitalize">
+              <i class="fa-solid fa-calendar-days"></i>
+              8 junho 2026
+            </div>
+
+            <div class="tw-font-bold tw-text-sm tw-mt-1 tw-leading-snug"
+              style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
+              AÇÃO DE SAÚDE
+            </div>
+          </div>
+
+        </a>
+      </div>
+          <div>
+        <span
+          class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1"
+          style="background-color: #89a12b; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+          Saúde 
+        </span>
+        <a href="https://oiapoque.portal.ap.gov.br/noticia/10-06-2026-programa-saude-na-escola"
+          class="tw-no-underline tw-text-gray-500 hover:tw-text-gov-green dark:tw-text-white dark:hover:tw-text-yellow-400 tw-block">
+
+          <div
+            class="tw-aspect-video tw-overflow-hidden tw-rounded tw-border tw-border-gray-200 tw-bg-gray-100 dark:tw-bg-gray-800">
+            <img src="https://matrix.amapa.gov.br//storage/posts/37/01KTRYBCVJNE1TWD99SFCXQVXF.jpg" class="tw-w-full tw-h-full"
+              alt="PROGRAMA SAÚDE NA ESCOLA">
+          </div>
+
+          <div class="tw-mt-2">
+            <div class="tw-text-xs tw-mt-1 tw-font-medium tw-text-gray-400 dark:tw-text-yellow-400 tw-capitalize">
+              <i class="fa-solid fa-calendar-days"></i>
+              1 junho 2026
+            </div>
+
+            <div class="tw-font-bold tw-text-sm tw-mt-1 tw-leading-snug"
+              style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
+              PROGRAMA SAÚDE NA ESCOLA
+            </div>
+          </div>
+
+        </a>
+      </div>
+    <!--[if ENDBLOCK]><![endif]-->  </div>
+
+  <a href="https://oiapoque.portal.ap.gov.br/noticias" class="tw-mt-3 tw-btn-gov-primary">Ver notícias</a>
+</div>
+      </div>
+
+      <div class="tw-space-y-6 tw-col-span-12 lg:tw-col-span-4">
+        <section wire:snapshot="{&quot;data&quot;:[],&quot;memo&quot;:{&quot;id&quot;:&quot;0jPI3wcx35rXQ6d4YDAt&quot;,&quot;name&quot;:&quot;components.content&quot;,&quot;path&quot;:&quot;\/&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;pt_BR&quot;},&quot;checksum&quot;:&quot;fdd0b71fdd69967803fce3ab7236dbe09de3a080f4d8000b7e4ba6fdb0ff5e9f&quot;}" wire:effects="[]" wire:id="0jPI3wcx35rXQ6d4YDAt">
+  <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+  <div class="tw-grid tw-grid-cols-2 tw-gap-3 sm:tw-grid-cols-2 md:tw-grid-cols-3 lg:tw-grid-cols-2">
+    <!--[if BLOCK]><![endif]-->      <a href="https://oiapoque.7focus.inf.br/oiapoque/#/portal-contra-cheques"
+         target="_blank" rel="noopener noreferrer"         class="tw-flex tw-h-20 tw-flex-col tw-items-center tw-justify-center tw-rounded-lg tw-bg-gov-blue tw-px-2 tw-py-2 tw-text-center tw-text-xs tw-font-medium tw-leading-tight tw-text-white tw-no-underline tw-transition-colors hover:tw-bg-gov-grey dark:tw-bg-gray-800 dark:hover:tw-bg-yellow-400 dark:hover:tw-text-black sm:tw-h-24 sm:tw-p-3 sm:tw-text-sm"
+        title="Contracheque">
+        <i class=" fa-solid fa-file-lines tw-mb-2 tw-text-3xl lg:tw-text-3xl"></i>
+        <span class="tw-capitalize tw-block tw-w-full tw-truncate tw-whitespace-nowrap">Contracheque</span>
+      </a>
+          <a href="https://oiapoque.1doc.com.br/b.php?pg=wp/wp&amp;itd=5"
+         target="_blank" rel="noopener noreferrer"         class="tw-flex tw-h-20 tw-flex-col tw-items-center tw-justify-center tw-rounded-lg tw-bg-gov-blue tw-px-2 tw-py-2 tw-text-center tw-text-xs tw-font-medium tw-leading-tight tw-text-white tw-no-underline tw-transition-colors hover:tw-bg-gov-grey dark:tw-bg-gray-800 dark:hover:tw-bg-yellow-400 dark:hover:tw-text-black sm:tw-h-24 sm:tw-p-3 sm:tw-text-sm"
+        title="Protocolo Eletrônico">
+        <i class=" fa-solid fa-file-lines tw-mb-2 tw-text-3xl lg:tw-text-3xl"></i>
+        <span class="tw-capitalize tw-block tw-w-full tw-truncate tw-whitespace-nowrap">Protocolo Eletrônico</span>
+      </a>
+          <a href="https://oiapoque.1doc.com.br/b.php?pg=o/login&amp;n=3"
+         target="_blank" rel="noopener noreferrer"         class="tw-flex tw-h-20 tw-flex-col tw-items-center tw-justify-center tw-rounded-lg tw-bg-gov-blue tw-px-2 tw-py-2 tw-text-center tw-text-xs tw-font-medium tw-leading-tight tw-text-white tw-no-underline tw-transition-colors hover:tw-bg-gov-grey dark:tw-bg-gray-800 dark:hover:tw-bg-yellow-400 dark:hover:tw-text-black sm:tw-h-24 sm:tw-p-3 sm:tw-text-sm"
+        title="1Doc">
+        <i class=" fa-solid fa-file-lines tw-mb-2 tw-text-3xl lg:tw-text-3xl"></i>
+        <span class="tw-capitalize tw-block tw-w-full tw-truncate tw-whitespace-nowrap">1Doc</span>
+      </a>
+          <a href="https://oiapoque.1doc.com.br/b.php?pg=wp/detalhes&amp;itd=7"
+         target="_blank" rel="noopener noreferrer"         class="tw-flex tw-h-20 tw-flex-col tw-items-center tw-justify-center tw-rounded-lg tw-bg-gov-blue tw-px-2 tw-py-2 tw-text-center tw-text-xs tw-font-medium tw-leading-tight tw-text-white tw-no-underline tw-transition-colors hover:tw-bg-gov-grey dark:tw-bg-gray-800 dark:hover:tw-bg-yellow-400 dark:hover:tw-text-black sm:tw-h-24 sm:tw-p-3 sm:tw-text-sm"
+        title="e-SIC">
+        <i class=" fa-solid fa-file-lines tw-mb-2 tw-text-3xl lg:tw-text-3xl"></i>
+        <span class="tw-capitalize tw-block tw-w-full tw-truncate tw-whitespace-nowrap">e-SIC</span>
+      </a>
+          <a href="https://oiapoque.7focus.inf.br/oiapoque/#/nfse"
+         target="_blank" rel="noopener noreferrer"         class="tw-flex tw-h-20 tw-flex-col tw-items-center tw-justify-center tw-rounded-lg tw-bg-gov-blue tw-px-2 tw-py-2 tw-text-center tw-text-xs tw-font-medium tw-leading-tight tw-text-white tw-no-underline tw-transition-colors hover:tw-bg-gov-grey dark:tw-bg-gray-800 dark:hover:tw-bg-yellow-400 dark:hover:tw-text-black sm:tw-h-24 sm:tw-p-3 sm:tw-text-sm"
+        title="Nota Fiscal Eletrônica">
+        <i class=" fa-solid fa-file-lines tw-mb-2 tw-text-3xl lg:tw-text-3xl"></i>
+        <span class="tw-capitalize tw-block tw-w-full tw-truncate tw-whitespace-nowrap">Nota Fiscal Eletrônica</span>
+      </a>
+          <a href="http://turismo.oiapoque.ap.gov.br/"
+         target="_blank" rel="noopener noreferrer"         class="tw-flex tw-h-20 tw-flex-col tw-items-center tw-justify-center tw-rounded-lg tw-bg-gov-blue tw-px-2 tw-py-2 tw-text-center tw-text-xs tw-font-medium tw-leading-tight tw-text-white tw-no-underline tw-transition-colors hover:tw-bg-gov-grey dark:tw-bg-gray-800 dark:hover:tw-bg-yellow-400 dark:hover:tw-text-black sm:tw-h-24 sm:tw-p-3 sm:tw-text-sm"
+        title="Portal Turístico">
+        <i class=" fa-solid fa-globe tw-mb-2 tw-text-3xl lg:tw-text-3xl"></i>
+        <span class="tw-capitalize tw-block tw-w-full tw-truncate tw-whitespace-nowrap">Portal Turístico</span>
+      </a>
+          <a href="https://oiapoque.7focus.inf.br/oiapoque/#/index"
+         target="_blank" rel="noopener noreferrer"         class="tw-flex tw-h-20 tw-flex-col tw-items-center tw-justify-center tw-rounded-lg tw-bg-gov-blue tw-px-2 tw-py-2 tw-text-center tw-text-xs tw-font-medium tw-leading-tight tw-text-white tw-no-underline tw-transition-colors hover:tw-bg-gov-grey dark:tw-bg-gray-800 dark:hover:tw-bg-yellow-400 dark:hover:tw-text-black sm:tw-h-24 sm:tw-p-3 sm:tw-text-sm"
+        title="Portal do Contribuinte">
+        <i class=" fa-solid fa-globe tw-mb-2 tw-text-3xl lg:tw-text-3xl"></i>
+        <span class="tw-capitalize tw-block tw-w-full tw-truncate tw-whitespace-nowrap">Portal do Contribuinte</span>
+      </a>
+    <!--[if ENDBLOCK]><![endif]-->  </div>
+</section>
+        <style wire:snapshot="{&quot;data&quot;:[],&quot;memo&quot;:{&quot;id&quot;:&quot;Zlt5BisRJvjy2uU3TK4o&quot;,&quot;name&quot;:&quot;components.links&quot;,&quot;path&quot;:&quot;\/&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;pt_BR&quot;},&quot;checksum&quot;:&quot;b5e163f98d343e154748e3c4a9871434950ccab66dd60837b05bc8ff8ae21810&quot;}" wire:effects="[]" wire:id="Zlt5BisRJvjy2uU3TK4o">
+  #accordionLinks .accordion-button::after,
+  #accordionLinks .accordion-button:not(.collapsed)::after {
+    filter: brightness(0) invert(1);
+  }
+
+  #accordionLinks .list-group:focus,
+  #accordionLinks .list-group:focus-visible {
+    outline: none;
+    box-shadow: none;
+  }
+</style>
+<div class="">
+  <!--[if BLOCK]><![endif]-->    <div class="tw-font-extrabold tw-text-xl tw-text-gov-blue dark:tw-text-yellow-400 tw-uppercase">
+      Links Úteis
+    </div>
+    <div class="tw-text-sm tw-text-gray-500 tw-font-medium dark:tw-text-white tw-mb-2 tw-capitalize">
+      Acesso direto ao que interessa
+    </div>
+
+    <div class="accordion accordion-flush" id="accordionLinks">
+      <!--[if BLOCK]><![endif]-->        <div class="accordion-item">
+          <h2 class="accordion-header" id="heading0">
+            <button
+              class="tw-rounded accordion-button tw-text-white tw-font-medium tw-bg-gov-blue dark:tw-bg-gray-800 dark:aria-expanded:tw-text-yellow-400 "
+              type="button" data-bs-toggle="collapse" data-bs-target="#collapse0"
+              aria-expanded="true" aria-controls="collapse0">
+              <i class="fa-solid fa-bars-staggered tw-mr-2"></i> DIÁRIO 2016-2018
+            </button>
+          </h2>
+          <div id="collapse0" class="accordion-collapse collapse show"
+            aria-labelledby="heading0" data-bs-parent="#accordionLinks">
+            <ul class="list-group list-group-flush tw-bg-transparent tw-rounded-xl tw-py-1">
+              <!--[if BLOCK]><![endif]-->                <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="http://ap.portaldatransparencia.com.br/prefeitura/oiapoque/?pagina=dop&amp;frompage=1&amp;StartRow=1" 
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">Prefeitura Municipal de Oiapoque</a>
+                </li>
+              <!--[if ENDBLOCK]><![endif]-->            </ul>
+          </div>
+        </div>
+              <div class="accordion-item">
+          <h2 class="accordion-header" id="heading1">
+            <button
+              class="tw-rounded accordion-button tw-text-white tw-font-medium tw-bg-gov-blue dark:tw-bg-gray-800 dark:aria-expanded:tw-text-yellow-400 collapsed"
+              type="button" data-bs-toggle="collapse" data-bs-target="#collapse1"
+              aria-expanded="false" aria-controls="collapse1">
+              <i class="fa-solid fa-bars-staggered tw-mr-2"></i> DIÁRIO OFICIAL 2017 A 12/08/2025
+            </button>
+          </h2>
+          <div id="collapse1" class="accordion-collapse collapse "
+            aria-labelledby="heading1" data-bs-parent="#accordionLinks">
+            <ul class="list-group list-group-flush tw-bg-transparent tw-rounded-xl tw-py-1">
+              <!--[if BLOCK]><![endif]-->                <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="http://antigo.oiapoque.ap.gov.br/pub_plus" target=&#039;_blank&#039;
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">Prefeitura Municipal de Oiapoque</a>
+                </li>
+              <!--[if ENDBLOCK]><![endif]-->            </ul>
+          </div>
+        </div>
+              <div class="accordion-item">
+          <h2 class="accordion-header" id="heading2">
+            <button
+              class="tw-rounded accordion-button tw-text-white tw-font-medium tw-bg-gov-blue dark:tw-bg-gray-800 dark:aria-expanded:tw-text-yellow-400 collapsed"
+              type="button" data-bs-toggle="collapse" data-bs-target="#collapse2"
+              aria-expanded="false" aria-controls="collapse2">
+              <i class="fa-solid fa-bars-staggered tw-mr-2"></i> Outros
+            </button>
+          </h2>
+          <div id="collapse2" class="accordion-collapse collapse "
+            aria-labelledby="heading2" data-bs-parent="#accordionLinks">
+            <ul class="list-group list-group-flush tw-bg-transparent tw-rounded-xl tw-py-1">
+              <!--[if BLOCK]><![endif]-->                <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="https://oiapoque.7focus.inf.br/oiapoque/#/nfse" target=&#039;_blank&#039;
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">Nota fiscal Eletrônica</a>
+                </li>
+                              <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="http://www.oiapoque.ap.gov.br/pub_plus" 
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">LEGISLAÇÃO -2017 A 12/05/2025</a>
+                </li>
+                              <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="http://www.oiapoque.ap.gov.br/covid19/noticias" 
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">COVID-19</a>
+                </li>
+                              <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="http://antigo.oiapoque.ap.gov.br/covid19/noticias" 
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">CORONAS VÍRUS</a>
+                </li>
+                              <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="http://antigo.oiapoque.ap.gov.br/pub_plus " target=&#039;_blank&#039;
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">Legislação</a>
+                </li>
+                              <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="https://oiapoque.7focus.inf.br/oiapoque/#/nfse" target=&#039;_blank&#039;
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">Nota Fiscal Eletrônica</a>
+                </li>
+              <!--[if ENDBLOCK]><![endif]-->            </ul>
+          </div>
+        </div>
+              <div class="accordion-item">
+          <h2 class="accordion-header" id="heading3">
+            <button
+              class="tw-rounded accordion-button tw-text-white tw-font-medium tw-bg-gov-blue dark:tw-bg-gray-800 dark:aria-expanded:tw-text-yellow-400 collapsed"
+              type="button" data-bs-toggle="collapse" data-bs-target="#collapse3"
+              aria-expanded="false" aria-controls="collapse3">
+              <i class="fa-solid fa-bars-staggered tw-mr-2"></i> Transparência da Legislação Anterior
+            </button>
+          </h2>
+          <div id="collapse3" class="accordion-collapse collapse "
+            aria-labelledby="heading3" data-bs-parent="#accordionLinks">
+            <ul class="list-group list-group-flush tw-bg-transparent tw-rounded-xl tw-py-1">
+              <!--[if BLOCK]><![endif]-->                <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="https://www.transparencia.net.br/portal/1377/info" target=&#039;_blank&#039;
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">Secretaria Municipal de Educação</a>
+                </li>
+                              <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="https://transparencia.net.br/portal/810/info" target=&#039;_blank&#039;
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">Prefeitura Municipal do Oiapoque</a>
+                </li>
+                              <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="https://www.transparencia.net.br/portal/724/info" target=&#039;_blank&#039;
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">Fundo Municipal de Saúde</a>
+                </li>
+                              <li
+                  class="list-group-item tw-bg-gray-50 tw-border tw-border-gray-300 dark:tw-border-gray-500 dark:tw-bg-gray-700 dark:tw-text-white">
+                  <a href="https://www.transparencia.net.br/portal/1376/info" target=&#039;_blank&#039;
+                    class="tw-text-gray-700 tw-font-medium dark:tw-text-white hover:tw-text-gov-blue dark:hover:tw-text-yellow-400 tw-no-underline">Fundo Municipal de Assistência Social</a>
+                </li>
+              <!--[if ENDBLOCK]><![endif]-->            </ul>
+          </div>
+        </div>
+      <!--[if ENDBLOCK]><![endif]-->    </div>
+  <!--[if ENDBLOCK]><![endif]--></div>
+	<div wire:snapshot="{&quot;data&quot;:[],&quot;memo&quot;:{&quot;id&quot;:&quot;AEasGn6fQybey0QQWwdf&quot;,&quot;name&quot;:&quot;components.schedule&quot;,&quot;path&quot;:&quot;\/&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;pt_BR&quot;},&quot;checksum&quot;:&quot;46c2ae5862d75ad31e122a8d6d8752b026254be06a80c1c20b548915bb8e4936&quot;}" wire:effects="[]" wire:id="AEasGn6fQybey0QQWwdf">
+  <!--[if BLOCK]><![endif]-->    <div class="tw-font-extrabold tw-text-xl tw-text-gov-blue dark:tw-text-yellow-400">
+      CALENDÁRIO
+    </div>
+    <div class="tw-text-sm tw-text-gray-500 tw-font-medium dark:tw-text-white tw-mb-4 tw-capitalize">
+      Nossa agenda de eventos
+    </div>
+
+    
+    <div class="tw-hidden sm:tw-flex tw-gap-4 tw-pb-2 tw-border-b tw-border-gov-blue dark:tw-border-yellow-400">
+      <div
+        class="tw-flex-shrink-0 tw-w-10 tw-text-center tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-gov-blue dark:tw-text-yellow-400">
+        Data
+      </div>
+      <div
+        class="tw-flex-1 tw-text-xs tw-font-bold tw-uppercase tw-tracking-wider tw-text-gov-blue dark:tw-text-yellow-400">
+        Descrição
+      </div>
+    </div>
+
+    <div class="tw-divide-y tw-divide-gray-200 dark:tw-divide-gray-700">
+      <!--[if BLOCK]><![endif]-->        <div class="tw-flex tw-items-start tw-gap-4 tw-py-3">
+
+          
+          <div class="tw-flex-shrink-0 tw-flex tw-flex-col tw-items-center tw-gap-1">
+            
+            <span
+              class="sm:tw-hidden tw-text-[10px] tw-font-bold tw-uppercase tw-tracking-wider tw-text-gov-blue dark:tw-text-yellow-400">
+              Data
+            </span>
+            <div
+              class="tw-flex tw-flex-col tw-items-center tw-justify-center tw-w-10 tw-h-10 tw-rounded tw-bg-gov-blue dark:tw-bg-gray-700 tw-text-white dark:tw-text-yellow-400 tw-shadow">
+              <span class="tw-text-base tw-font-bold tw-leading-none">16</span>
+              <span
+                class="tw-text-xs tw-uppercase tw-leading-none tw-mt-0.5">jul</span>
+            </div>
+          </div>
+
+          
+          <div class="tw-flex-1 tw-min-w-0 tw-flex tw-flex-col tw-gap-2">
+            
+            <span
+              class="sm:tw-hidden tw-text-[10px] tw-font-bold tw-uppercase tw-tracking-wider tw-text-gov-blue dark:tw-text-yellow-400">
+              Descrição
+            </span>
+
+            <div class="tw-text-sm tw-font-medium tw-text-gray-700 dark:tw-text-white tw-leading-snug">
+              EDITAL DA CONCORRÊNCIA ELETRÔNICA Nº 003/2025 - SEMSA/PMO
+            </div>
+
+            <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->          </div>
+
+        </div>
+      <!--[if ENDBLOCK]><![endif]-->    </div>
+
+    <div class="tw-mt-5">
+      <a href="https://oiapoque.portal.ap.gov.br/calendario-de-eventos" class="tw-capitalize tw-btn-gov-primary">Ver Nossos Eventos</a>
+    </div>
+  <!--[if ENDBLOCK]><![endif]--></div>
+      </div>
+
+      <div class="tw-col-span-12">
+      </div>
+    </section>
+
+    <section class="tw-grid tw-gap-6 tw-grid-cols-12 lg:tw-gap-8">
+      <div class="tw-col-span-12 lg:tw-col-span-12">
+        <div wire:snapshot="{&quot;data&quot;:[],&quot;memo&quot;:{&quot;id&quot;:&quot;QVmxQVk2YTsLMIgkoKIv&quot;,&quot;name&quot;:&quot;components.publications&quot;,&quot;path&quot;:&quot;\/&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;pt_BR&quot;},&quot;checksum&quot;:&quot;7096beffea5809a53383605100facd3fdd132b16ce00f2841df196fb9afeb9c9&quot;}" wire:effects="[]" wire:id="QVmxQVk2YTsLMIgkoKIv" class="my-2">
+  <!--[if BLOCK]><![endif]-->    <div class="tw-font-extrabold tw-text-xl tw-text-gov-blue dark:tw-text-yellow-400">
+      PUBLICAÇÕES
+    </div>
+    <div class="tw-text-sm tw-text-gray-500 tw-font-medium dark:tw-text-white tw-mb-4 tw-capitalize">
+      Arquivos para download
+    </div>
+
+    
+    <div class="md:tw-hidden tw-space-y-3">
+      <!--[if BLOCK]><![endif]-->        <div
+          class="tw-rounded-md tw-border tw-border-gray-200 dark:tw-border-gray-700 tw-bg-white dark:tw-bg-gray-800 tw-p-3">
+          <div class="tw-flex tw-items-center tw-justify-between tw-gap-3">
+            <div class="tw-flex-1 tw-min-w-0">
+              <span
+                class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1 "
+                style="background-color: #c9a819; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                Decreto
+              </span>
+              <div class="tw-text-xs tw-text-gray-500 dark:tw-text-gray-400 tw-mb-0.5">
+                26/11/2026
+              </div>
+              <div
+                class="tw-text-sm tw-font-medium tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                title="DECRETO Nº704/2026/GAB/PMO">
+                DECRETO Nº704/2026/GAB/PMO
+              </div>
+            </div>
+            <a class="tw-flex-shrink-0 tw-inline-flex tw-items-center tw-justify-center tw-gap-1 tw-rounded-md tw-px-2.5 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+              x-bind:class="darkMode ? 'tw-bg-yellow-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+              href="https://matrix.amapa.gov.br//storage/publications/37/011639-DECRETO Nº704-2026.pdf" download target="_blank">
+              <i class="fas fa-download"></i>
+              Baixar
+            </a>
+          </div>
+        </div>
+              <div
+          class="tw-rounded-md tw-border tw-border-gray-200 dark:tw-border-gray-700 tw-bg-white dark:tw-bg-gray-800 tw-p-3">
+          <div class="tw-flex tw-items-center tw-justify-between tw-gap-3">
+            <div class="tw-flex-1 tw-min-w-0">
+              <span
+                class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1 "
+                style="background-color: #f20ddb; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                Legislação
+              </span>
+              <div class="tw-text-xs tw-text-gray-500 dark:tw-text-gray-400 tw-mb-0.5">
+                19/11/2026
+              </div>
+              <div
+                class="tw-text-sm tw-font-medium tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                title="LEI COMPLEMANTAR Nº410/2012-GAB/PMO DE 25 DE ABRIL DE 2012">
+                LEI COMPLEMANTAR Nº410/2012-GAB/PMO DE 25 DE ABRIL DE 2012
+              </div>
+            </div>
+            <a class="tw-flex-shrink-0 tw-inline-flex tw-items-center tw-justify-center tw-gap-1 tw-rounded-md tw-px-2.5 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+              x-bind:class="darkMode ? 'tw-bg-yellow-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+              href="https://matrix.amapa.gov.br//storage/publications/37/111914-LEI 410-2012.pdf" download target="_blank">
+              <i class="fas fa-download"></i>
+              Baixar
+            </a>
+          </div>
+        </div>
+              <div
+          class="tw-rounded-md tw-border tw-border-gray-200 dark:tw-border-gray-700 tw-bg-white dark:tw-bg-gray-800 tw-p-3">
+          <div class="tw-flex tw-items-center tw-justify-between tw-gap-3">
+            <div class="tw-flex-1 tw-min-w-0">
+              <span
+                class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1 "
+                style="background-color: #c9a819; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                Decreto
+              </span>
+              <div class="tw-text-xs tw-text-gray-500 dark:tw-text-gray-400 tw-mb-0.5">
+                17/11/2026
+              </div>
+              <div
+                class="tw-text-sm tw-font-medium tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                title="DECRETO Nº 700/2026 – GAB/PMO">
+                DECRETO Nº 700/2026 – GAB/PMO
+              </div>
+            </div>
+            <a class="tw-flex-shrink-0 tw-inline-flex tw-items-center tw-justify-center tw-gap-1 tw-rounded-md tw-px-2.5 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+              x-bind:class="darkMode ? 'tw-bg-yellow-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+              href="https://matrix.amapa.gov.br//storage/publications/37/112148-Decreto_700_2026_Luto_Oficial (2).pdf" download target="_blank">
+              <i class="fas fa-download"></i>
+              Baixar
+            </a>
+          </div>
+        </div>
+              <div
+          class="tw-rounded-md tw-border tw-border-gray-200 dark:tw-border-gray-700 tw-bg-white dark:tw-bg-gray-800 tw-p-3">
+          <div class="tw-flex tw-items-center tw-justify-between tw-gap-3">
+            <div class="tw-flex-1 tw-min-w-0">
+              <span
+                class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1 "
+                style="background-color: #262626; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                CONTRATOS
+              </span>
+              <div class="tw-text-xs tw-text-gray-500 dark:tw-text-gray-400 tw-mb-0.5">
+                16/11/2026
+              </div>
+              <div
+                class="tw-text-sm tw-font-medium tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                title="PROCESSO ADMINISTRATIVO Nº 1.805/2026">
+                PROCESSO ADMINISTRATIVO Nº 1.805/2026
+              </div>
+            </div>
+            <a class="tw-flex-shrink-0 tw-inline-flex tw-items-center tw-justify-center tw-gap-1 tw-rounded-md tw-px-2.5 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+              x-bind:class="darkMode ? 'tw-bg-yellow-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+              href="https://matrix.amapa.gov.br//storage/publications/37/111822-contrato_27_2026_assistencia.pdf" download target="_blank">
+              <i class="fas fa-download"></i>
+              Baixar
+            </a>
+          </div>
+        </div>
+              <div
+          class="tw-rounded-md tw-border tw-border-gray-200 dark:tw-border-gray-700 tw-bg-white dark:tw-bg-gray-800 tw-p-3">
+          <div class="tw-flex tw-items-center tw-justify-between tw-gap-3">
+            <div class="tw-flex-1 tw-min-w-0">
+              <span
+                class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1 "
+                style="background-color: #262626; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                CONTRATOS
+              </span>
+              <div class="tw-text-xs tw-text-gray-500 dark:tw-text-gray-400 tw-mb-0.5">
+                16/11/2026
+              </div>
+              <div
+                class="tw-text-sm tw-font-medium tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                title="PROCESSO ADMINISTRATIVO Nº 1.805/2026 ">
+                PROCESSO ADMINISTRATIVO Nº 1.805/2026 
+              </div>
+            </div>
+            <a class="tw-flex-shrink-0 tw-inline-flex tw-items-center tw-justify-center tw-gap-1 tw-rounded-md tw-px-2.5 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+              x-bind:class="darkMode ? 'tw-bg-yellow-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+              href="https://matrix.amapa.gov.br//storage/publications/37/111643-CONTRATO_25_2026_SEMAD.pdf" download target="_blank">
+              <i class="fas fa-download"></i>
+              Baixar
+            </a>
+          </div>
+        </div>
+              <div
+          class="tw-rounded-md tw-border tw-border-gray-200 dark:tw-border-gray-700 tw-bg-white dark:tw-bg-gray-800 tw-p-3">
+          <div class="tw-flex tw-items-center tw-justify-between tw-gap-3">
+            <div class="tw-flex-1 tw-min-w-0">
+              <span
+                class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1 "
+                style="background-color: #262626; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                CONTRATOS
+              </span>
+              <div class="tw-text-xs tw-text-gray-500 dark:tw-text-gray-400 tw-mb-0.5">
+                16/11/2026
+              </div>
+              <div
+                class="tw-text-sm tw-font-medium tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                title="PROCESSO ADMINISTRATIVO Nº 1.805/2026">
+                PROCESSO ADMINISTRATIVO Nº 1.805/2026
+              </div>
+            </div>
+            <a class="tw-flex-shrink-0 tw-inline-flex tw-items-center tw-justify-center tw-gap-1 tw-rounded-md tw-px-2.5 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+              x-bind:class="darkMode ? 'tw-bg-yellow-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+              href="https://matrix.amapa.gov.br//storage/publications/37/111733-CONTRATO_26_2026_SAUDE.pdf" download target="_blank">
+              <i class="fas fa-download"></i>
+              Baixar
+            </a>
+          </div>
+        </div>
+              <div
+          class="tw-rounded-md tw-border tw-border-gray-200 dark:tw-border-gray-700 tw-bg-white dark:tw-bg-gray-800 tw-p-3">
+          <div class="tw-flex tw-items-center tw-justify-between tw-gap-3">
+            <div class="tw-flex-1 tw-min-w-0">
+              <span
+                class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white tw-mb-1 "
+                style="background-color: #f20ddb; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                Legislação
+              </span>
+              <div class="tw-text-xs tw-text-gray-500 dark:tw-text-gray-400 tw-mb-0.5">
+                13/11/2026
+              </div>
+              <div
+                class="tw-text-sm tw-font-medium tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                title="LEI MUNICIPAL Nº 830/2026 – GAB/PMO ">
+                LEI MUNICIPAL Nº 830/2026 – GAB/PMO 
+              </div>
+            </div>
+            <a class="tw-flex-shrink-0 tw-inline-flex tw-items-center tw-justify-center tw-gap-1 tw-rounded-md tw-px-2.5 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+              x-bind:class="darkMode ? 'tw-bg-yellow-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+              href="https://matrix.amapa.gov.br//storage/publications/37/092704-Lei nº 830 - 2026 - GAB-PMO ass.pdf" download target="_blank">
+              <i class="fas fa-download"></i>
+              Baixar
+            </a>
+          </div>
+        </div>
+      <!--[if ENDBLOCK]><![endif]-->    </div>
+
+    
+    <div class="tw-hidden md:tw-block tw-rounded-md tw-border tw-border-gray-200 dark:tw-border-gray-700">
+      <table class="tw-w-full tw-table-fixed tw-text-sm tw-text-left">
+        <thead>
+          <tr class="tw-border-b tw-border-gray-200 dark:tw-border-gray-700 tw-bg-gray-50 dark:tw-bg-gray-800">
+            <th
+              class="tw-w-28 tw-px-4 tw-py-3 tw-text-center tw-whitespace-nowrap tw-font-semibold tw-text-gray-600 dark:tw-text-yellow-400">
+              Data</th>
+            <th class="tw-px-4 tw-py-3 tw-font-semibold tw-text-gray-600 dark:tw-text-yellow-400">Descrição</th>
+            <th
+              class="tw-w-28 tw-px-4 tw-py-3 tw-text-center tw-whitespace-nowrap tw-font-semibold tw-text-gray-600 dark:tw-text-yellow-400">
+              Arquivo</th>
+          </tr>
+        </thead>
+        <tbody class="tw-divide-y tw-divide-gray-100 dark:tw-divide-gray-700">
+          <!--[if BLOCK]><![endif]-->            <tr class="tw-bg-white dark:tw-bg-gray-800 hover:tw-bg-gray-50 tw-transition-colors">
+              <td
+                class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap tw-text-gray-600 dark:tw-text-white">
+                26/11/2026
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-align-middle">
+                <div class="tw-mb-1">
+                  <span
+                    class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white"
+                    style="background-color: #c9a819; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                    Decreto
+                  </span>
+                </div>
+                <div
+                  class="tw-text-sm tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                  title="DECRETO Nº704/2026/GAB/PMO">
+                  DECRETO Nº704/2026/GAB/PMO
+                </div>
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap">
+                <a class="tw-inline-flex tw-items-center tw-gap-1.5 tw-rounded-md tw-px-3 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+                  x-bind:class="darkMode ? 'tw-bg-amber-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+                  href="https://matrix.amapa.gov.br//storage/publications/37/011639-DECRETO Nº704-2026.pdf" download target="_blank">
+                  <i class="fas fa-download tw-text-xs"></i>
+                  Baixar
+                </a>
+              </td>
+            </tr>
+                      <tr class="tw-bg-white dark:tw-bg-gray-800 hover:tw-bg-gray-50 tw-transition-colors">
+              <td
+                class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap tw-text-gray-600 dark:tw-text-white">
+                19/11/2026
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-align-middle">
+                <div class="tw-mb-1">
+                  <span
+                    class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white"
+                    style="background-color: #f20ddb; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                    Legislação
+                  </span>
+                </div>
+                <div
+                  class="tw-text-sm tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                  title="LEI COMPLEMANTAR Nº410/2012-GAB/PMO DE 25 DE ABRIL DE 2012">
+                  LEI COMPLEMANTAR Nº410/2012-GAB/PMO DE 25 DE ABRIL DE 2012
+                </div>
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap">
+                <a class="tw-inline-flex tw-items-center tw-gap-1.5 tw-rounded-md tw-px-3 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+                  x-bind:class="darkMode ? 'tw-bg-amber-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+                  href="https://matrix.amapa.gov.br//storage/publications/37/111914-LEI 410-2012.pdf" download target="_blank">
+                  <i class="fas fa-download tw-text-xs"></i>
+                  Baixar
+                </a>
+              </td>
+            </tr>
+                      <tr class="tw-bg-white dark:tw-bg-gray-800 hover:tw-bg-gray-50 tw-transition-colors">
+              <td
+                class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap tw-text-gray-600 dark:tw-text-white">
+                17/11/2026
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-align-middle">
+                <div class="tw-mb-1">
+                  <span
+                    class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white"
+                    style="background-color: #c9a819; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                    Decreto
+                  </span>
+                </div>
+                <div
+                  class="tw-text-sm tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                  title="DECRETO Nº 700/2026 – GAB/PMO">
+                  DECRETO Nº 700/2026 – GAB/PMO
+                </div>
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap">
+                <a class="tw-inline-flex tw-items-center tw-gap-1.5 tw-rounded-md tw-px-3 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+                  x-bind:class="darkMode ? 'tw-bg-amber-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+                  href="https://matrix.amapa.gov.br//storage/publications/37/112148-Decreto_700_2026_Luto_Oficial (2).pdf" download target="_blank">
+                  <i class="fas fa-download tw-text-xs"></i>
+                  Baixar
+                </a>
+              </td>
+            </tr>
+                      <tr class="tw-bg-white dark:tw-bg-gray-800 hover:tw-bg-gray-50 tw-transition-colors">
+              <td
+                class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap tw-text-gray-600 dark:tw-text-white">
+                16/11/2026
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-align-middle">
+                <div class="tw-mb-1">
+                  <span
+                    class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white"
+                    style="background-color: #262626; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                    CONTRATOS
+                  </span>
+                </div>
+                <div
+                  class="tw-text-sm tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                  title="PROCESSO ADMINISTRATIVO Nº 1.805/2026">
+                  PROCESSO ADMINISTRATIVO Nº 1.805/2026
+                </div>
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap">
+                <a class="tw-inline-flex tw-items-center tw-gap-1.5 tw-rounded-md tw-px-3 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+                  x-bind:class="darkMode ? 'tw-bg-amber-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+                  href="https://matrix.amapa.gov.br//storage/publications/37/111822-contrato_27_2026_assistencia.pdf" download target="_blank">
+                  <i class="fas fa-download tw-text-xs"></i>
+                  Baixar
+                </a>
+              </td>
+            </tr>
+                      <tr class="tw-bg-white dark:tw-bg-gray-800 hover:tw-bg-gray-50 tw-transition-colors">
+              <td
+                class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap tw-text-gray-600 dark:tw-text-white">
+                16/11/2026
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-align-middle">
+                <div class="tw-mb-1">
+                  <span
+                    class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white"
+                    style="background-color: #262626; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                    CONTRATOS
+                  </span>
+                </div>
+                <div
+                  class="tw-text-sm tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                  title="PROCESSO ADMINISTRATIVO Nº 1.805/2026 ">
+                  PROCESSO ADMINISTRATIVO Nº 1.805/2026 
+                </div>
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap">
+                <a class="tw-inline-flex tw-items-center tw-gap-1.5 tw-rounded-md tw-px-3 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+                  x-bind:class="darkMode ? 'tw-bg-amber-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+                  href="https://matrix.amapa.gov.br//storage/publications/37/111643-CONTRATO_25_2026_SEMAD.pdf" download target="_blank">
+                  <i class="fas fa-download tw-text-xs"></i>
+                  Baixar
+                </a>
+              </td>
+            </tr>
+                      <tr class="tw-bg-white dark:tw-bg-gray-800 hover:tw-bg-gray-50 tw-transition-colors">
+              <td
+                class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap tw-text-gray-600 dark:tw-text-white">
+                16/11/2026
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-align-middle">
+                <div class="tw-mb-1">
+                  <span
+                    class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white"
+                    style="background-color: #262626; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                    CONTRATOS
+                  </span>
+                </div>
+                <div
+                  class="tw-text-sm tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                  title="PROCESSO ADMINISTRATIVO Nº 1.805/2026">
+                  PROCESSO ADMINISTRATIVO Nº 1.805/2026
+                </div>
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap">
+                <a class="tw-inline-flex tw-items-center tw-gap-1.5 tw-rounded-md tw-px-3 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+                  x-bind:class="darkMode ? 'tw-bg-amber-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+                  href="https://matrix.amapa.gov.br//storage/publications/37/111733-CONTRATO_26_2026_SAUDE.pdf" download target="_blank">
+                  <i class="fas fa-download tw-text-xs"></i>
+                  Baixar
+                </a>
+              </td>
+            </tr>
+                      <tr class="tw-bg-white dark:tw-bg-gray-800 hover:tw-bg-gray-50 tw-transition-colors">
+              <td
+                class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap tw-text-gray-600 dark:tw-text-white">
+                13/11/2026
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-align-middle">
+                <div class="tw-mb-1">
+                  <span
+                    class="tw-inline-block tw-rounded tw-px-2 tw-py-0.5 tw-text-xs tw-font-semibold tw-capitalize tw-text-white"
+                    style="background-color: #f20ddb; text-shadow: 0 1px 2px rgba(0,0,0,0.55), 0 0 1px rgba(0,0,0,0.35);">
+                    Legislação
+                  </span>
+                </div>
+                <div
+                  class="tw-text-sm tw-capitalize tw-text-gray-800 dark:tw-text-white tw-leading-snug tw-line-clamp-2"
+                  title="LEI MUNICIPAL Nº 830/2026 – GAB/PMO ">
+                  LEI MUNICIPAL Nº 830/2026 – GAB/PMO 
+                </div>
+              </td>
+              <td class="tw-px-4 tw-py-3 tw-text-center tw-align-middle tw-whitespace-nowrap">
+                <a class="tw-inline-flex tw-items-center tw-gap-1.5 tw-rounded-md tw-px-3 tw-py-1.5 tw-text-xs tw-font-semibold tw-no-underline tw-transition-opacity hover:tw-opacity-85 active:tw-scale-95"
+                  x-bind:class="darkMode ? 'tw-bg-amber-400 tw-text-black' : 'tw-bg-gov-blue tw-text-white'"
+                  href="https://matrix.amapa.gov.br//storage/publications/37/092704-Lei nº 830 - 2026 - GAB-PMO ass.pdf" download target="_blank">
+                  <i class="fas fa-download tw-text-xs"></i>
+                  Baixar
+                </a>
+              </td>
+            </tr>
+          <!--[if ENDBLOCK]><![endif]-->        </tbody>
+      </table>
+    </div>
+
+    <div class="tw-mt-5">
+      <a href="https://oiapoque.portal.ap.gov.br/publicacoes" class="tw-btn-gov-primary">Ver publicações</a>
+    </div>
+  <!--[if ENDBLOCK]><![endif]--></div>
+      </div>
+
+      <div class="tw-space-y-6 tw-col-span-12 lg:tw-col-span-4">
+
+      </div>
+    </section>
+
+    
+    <section class="tw-pb-5">
+      
+    </section>
+  </div>
+
+  
+  
+</div>
+  </main>
+
+  <footer>
+    <div id="mapa">
+  <div :style="darkMode ? 'background-color: #1f2937' : 'background-color: #00A97A'"
+    class="tw-w-full tw-text-white tw-py-10 tw-text-sm">
+    <div class="tw-max-w-[1320px] tw-mx-auto tw-px-4 md:tw-px-6 lg:tw-px-8">
+      <div class="tw-flex tw-flex-wrap">
+
+        
+        <div class="tw-w-full md:tw-w-1/2 tw-mb-8 md:tw-mb-0">
+          <div class="tw-font-bold tw-text-sm tw-border-b-2 tw-border-white/30 tw-pb-3 tw-mb-5">
+            MAPA DO SITE
+          </div>
+          <div class="tw-grid tw-grid-cols-2 tw-gap-x-6 tw-gap-y-1">
+
+            <div>
+              <a href="https://oiapoque.portal.ap.gov.br"
+                class="tw-text-white tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5">
+                Página inicial
+              </a>
+            </div>
+
+                                          <div class="tw-col-span-2 tw-mt-2">
+                  <div class="tw-font-semibold tw-py-0.5">Prefeitura</div>
+                  <div class="tw-pl-3 tw-grid tw-grid-cols-2 tw-gap-x-6 tw-gap-y-0.5 tw-mt-0.5">
+                                          <div>
+                                                  <a class="tw-text-white/90 tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                            href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/secretarias">
+                            Secretárias
+                          </a>
+                                              </div>
+                                          <div>
+                                                  <a class="tw-text-white/90 tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                            href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/numeros-uteis">
+                            Números Úteis
+                          </a>
+                                              </div>
+                                          <div>
+                                                  <a class="tw-text-white/90 tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                            href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/ex-prefeitos">
+                            Ex-Prefeitos
+                          </a>
+                                              </div>
+                                          <div>
+                                                  <a class="tw-text-white/90 tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                            href="https://oiapoque.portal.ap.gov.br/pagina/prefeitura/departamento">
+                            Departamento
+                          </a>
+                                              </div>
+                                      </div>
+                </div>
+                                                        <div class="tw-col-span-2 tw-mt-2">
+                  <div class="tw-font-semibold tw-py-0.5">Município</div>
+                  <div class="tw-pl-3 tw-grid tw-grid-cols-2 tw-gap-x-6 tw-gap-y-0.5 tw-mt-0.5">
+                                          <div>
+                                                  <a class="tw-text-white/90 tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                            href="https://oiapoque.portal.ap.gov.br/pagina/municipio/turismo">
+                            Turismo
+                          </a>
+                                              </div>
+                                          <div>
+                                                  <a class="tw-text-white/90 tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                            href="https://oiapoque.portal.ap.gov.br/pagina/municipio/simbolos">
+                            Símbolos
+                          </a>
+                                              </div>
+                                          <div>
+                                                  <a class="tw-text-white/90 tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                            href="https://oiapoque.portal.ap.gov.br/pagina/municipio/historia">
+                            História
+                          </a>
+                                              </div>
+                                      </div>
+                </div>
+                                                        <div>
+                                      <a class="tw-text-white tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                      href="transparencia" >
+                      Contas Públicas
+                    </a>
+                                  </div>
+                                                        <div>
+                                      <a class="tw-text-white tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                      href="diarios" >
+                      Diários
+                    </a>
+                                  </div>
+                                                        <div>
+                                      <a class="tw-text-white tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                      href="publicacoes?selectedCategory=edital" >
+                      Edital
+                    </a>
+                                  </div>
+                                                        <div>
+                                      <a class="tw-text-white tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                      href="publicacoes?selectedCategory=legislacao" >
+                      Legislação
+                    </a>
+                                  </div>
+                                                        <div>
+                                      <a class="tw-text-white tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                      href="publicacoes" >
+                      Publicações
+                    </a>
+                                  </div>
+                                                        <div>
+                                      <a class="tw-text-white tw-no-underline hover:tw-text-gov-yellow tw-block tw-py-0.5"
+                      href="publicacoes?selectedCategory=contratos" >
+                      Contratos
+                    </a>
+                                  </div>
+                          
+          </div>
+        </div>
+
+        
+        <div class="tw-w-full md:tw-w-1/2 md:tw-pl-10">
+          <div class="tw-font-bold tw-text-sm tw-border-b-2 tw-border-white/30 tw-pb-3 tw-mb-5">
+            SOBRE O ÓRGÃO
+          </div>
+          <div class="tw-space-y-2">
+            <div class="tw-font-extrabold">
+              OIAPOQUE - Prefeitura Municipal de Oiapoque
+            </div>
+                                          <div class="tw-flex tw-gap-2">
+                  <i class="fas fa-location-dot tw-mt-0.5 tw-shrink-0"></i>
+                  <span>R. Joaquim Caetano da Silva, nº 460, bairro
+                    Centro - Cep: 68.980-000,
+                     Oiapoque - AP</span>
+                </div>
+                                                                    <div class="tw-flex tw-gap-2 tw-items-center">
+                  <i class="fas fa-phone tw-shrink-0"></i>
+                  <span>Principal - (96) 3521-2417</span>
+                </div>
+                                                                    <div class="tw-flex tw-gap-2 tw-items-center">
+                  <i class="fas fa-envelope tw-shrink-0"></i>
+                  <span>contato@oiapoque.ap.gov.br</span>
+                </div>
+                                                    <div class="tw-flex tw-gap-2 tw-items-center">
+                <i class="fas fa-clock tw-shrink-0"></i>
+                <span>Horário de Atendimento:</span>
+              </div>
+                              <div class="tw-pl-5 tw-text-white/80">
+                  Segunda à Sexta,
+                  08:00h às
+                  14:00h
+                </div>
+                                    </div>
+                      <div class="tw-flex tw-flex-wrap tw-gap-2 tw-mt-6">
+                              <a href="https://www.facebook.com/prefeituradeoiapoque/" target="_blank"
+                  class="tw-inline-flex tw-items-center tw-justify-center tw-w-8 tw-h-8 tw-rounded-lg tw-bg-white/20 hover:tw-bg-white/30 tw-transition-colors tw-text-white tw-no-underline">
+                  <i class="fab fa-facebook"></i>
+                </a>
+                              <a href="https://www.youtube.com/channel/UCSCsxvHplwT69eHh6fQ5L8A" target="_blank"
+                  class="tw-inline-flex tw-items-center tw-justify-center tw-w-8 tw-h-8 tw-rounded-lg tw-bg-white/20 hover:tw-bg-white/30 tw-transition-colors tw-text-white tw-no-underline">
+                  <i class="fab fa-youtube"></i>
+                </a>
+                          </div>
+                  </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tw-w-full tw-bg-gray-900 tw-text-white tw-text-sm tw-py-5">
+  <div class="tw-max-w-[1320px] tw-mx-auto tw-px-4 md:tw-px-6 lg:tw-px-8">
+    <div class="tw-flex tw-flex-wrap tw-items-center">
+      <div class="tw-w-full md:tw-w-2/3">
+        <div>Site desenvolvido e hospedado por:
+          <span class="tw-font-bold">PRODAP - Centro de Gestão da Tecnologia da Informação</span>
+        </div>
+        <div class="tw-text-white/60 tw-mt-0.5">2017 - 2026 Licença Creative Commons 3.0
+          International</div>
+      </div>
+      <div class="tw-w-full md:tw-w-1/3 tw-flex tw-justify-center md:tw-justify-end">
+        <img src="https://oiapoque.portal.ap.gov.br/image/brasao.png" class="tw-mt-5 md:tw-mt-0" alt="Brasão">
+      </div>
+    </div>
+  </div>
+</div>
+  </footer>
+
+  
+  <a href="#topo" x-data="{ show: false }" x-init="show = window.pageYOffset > 400;
+  window.addEventListener('scroll', () => show = window.pageYOffset > 400, { passive: true })"
+    x-bind:class="show ? 'tw-opacity-100 tw-pointer-events-auto' : 'tw-opacity-0 tw-pointer-events-none'"
+    aria-label="Voltar ao topo"
+    class="tw-fixed tw-bottom-5 tw-right-5 tw-z-50 tw-flex tw-h-12 tw-w-12 tw-items-center tw-justify-center tw-rounded-full tw-no-underline tw-shadow-lg tw-transition-opacity tw-duration-300 tw-bg-gov-blue dark:tw-bg-white/90 dark:hover:tw-bg-white">
+    <i class="fa-solid fa-arrow-up tw-text-white dark:tw-text-gray-900"></i>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/js/select2.full.min.js"></script>
+  <script src="https://oiapoque.portal.ap.gov.br/components/owlcarousel/owl.carousel.min.js"></script>
+  <script src="https://oiapoque.portal.ap.gov.br/components/lightbox2/dist/js/lightbox.js"></script>
+      <script>
+      // VIDEO
+      let $videoSrc;
+      $('.video-btn').click(function() {
+        $videoSrc = $(this).data("src");
+      });
+
+      $('#myModal').on('shown.bs.modal', function(e) {
+        $("#video").attr('src', $videoSrc + "?autoplay=1&amp;modestbranding=1&amp;showinfo=0");
+      }).on('hide.bs.modal', function(e) {
+        $("#video").attr('src', $videoSrc);
+        location.reload();
+      })
+    </script>
+    
+  <script>
+    // Acessibilidade: escala a fonte do site inteiro alterando o font-size do <html> (root).
+    // Como as utilidades de texto do Tailwind/Bootstrap usam rem (relativo ao root),
+    // mudar o root faz menu, títulos e demais componentes variarem juntos.
+    const FONTE_BASE = 16; // px
+    const FONTE_MIN = 14;
+    const FONTE_MAX = 26;
+    const FONTE_KEY = 'acessibilidade-fonte';
+
+    function aplicarFonte(px) {
+      document.documentElement.style.fontSize = px ? px + 'px' : '';
+    }
+
+    function fonte(e) {
+      let atual = parseFloat(localStorage.getItem(FONTE_KEY)) ||
+        parseFloat(getComputedStyle(document.documentElement).fontSize) || FONTE_BASE;
+
+      if (e === 'r') {
+        localStorage.removeItem(FONTE_KEY);
+        aplicarFonte('');
+        return;
+      }
+
+      let novo = e === 'a' ?
+        Math.min(atual + 1, FONTE_MAX) :
+        Math.max(atual - 1, FONTE_MIN);
+
+      localStorage.setItem(FONTE_KEY, novo);
+      aplicarFonte(novo);
+    }
+
+    // Reaplica a preferência salva em todas as páginas
+    (function() {
+      let salvo = localStorage.getItem(FONTE_KEY);
+      if (salvo) aplicarFonte(parseFloat(salvo));
+    })();
+    $(function() {
+      //LINK TR
+      $(".clickable-row").click(function() {
+        window.open($(this).data("href"), '_blank');
+      });
+      // GALLERY
+      lightbox.option({
+        'resizeDuration': 200,
+        'wrapAround': true,
+        'albumLabel': "Imagem %1 de %2",
+      })
+
+
+      // Select Company
+      $('#select-company').select2({
+        width: '100%',
+        theme: 'bootstrap-5',
+        selectionCssClass: "select2--small",
+        dropdownCssClass: "select2--small",
+        "language": {
+          "noResults": function() {
+            return "Órgão não encontrado!";
+          }
+        },
+        escapeMarkup: function(markup) {
+          return markup;
+        }
+      });
+      // Carousel
+
+      $('#owl-service').owlCarousel({
+        loop: false,
+        margin: 15,
+        dots: true,
+        responsive: {
+          0: {
+            items: 1
+          },
+          600: {
+            items: 2
+          },
+          1000: {
+            items: 3
+          }
+        }
+      })
+
+      $('#owl-wanted').owlCarousel({
+        loop: true,
+        margin: 15,
+        dots: true,
+        nav: true,
+        navText: [
+          '<i class="fas fa-chevron-left"></i>',
+          '<i class="fas fa-chevron-right"></i>'
+        ],
+        autoplay: true,
+        autoplayHoverPause: true,
+        responsive: {
+          // celular: 1 coluna (2 cards empilhados por slide)
+          0: {
+            items: 1
+          },
+          // tablet (largura cheia): 2 colunas lado a lado
+          768: {
+            items: 2
+          },
+          // desktop (lg): volta a 1 coluna, na sidebar estreita de 4 colunas
+          1024: {
+            items: 1
+          }
+        }
+      })
+
+      $('#owl-link-image').owlCarousel({
+        loop: true,
+        margin: 15,
+        dots: true,
+        autoplay: true,
+        autoplayTimeout: 5000,
+        autoplayHoverPause: true,
+        responsive: {
+          0: {
+            items: 1
+          },
+          600: {
+            items: 1
+          },
+          1000: {
+            items: 1
+          }
+        }
+      })
+
+      $('#owl-geral-link').owlCarousel({
+        loop: true,
+        margin: 15,
+        dots: true,
+        autoplay: true,
+        autoplayTimeout: 5000,
+        autoplayHoverPause: true,
+        autoHeight: false,
+        responsive: {
+          0: {
+            items: 1
+          },
+          600: {
+            items: 2
+          },
+          900: {
+            items: 3
+          },
+          1200: {
+            items: 4
+          }
+        }
+      })
+    });
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0LB7Q8CYVG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-0LB7Q8CYVG');
+  </script>
+
+<script src="/livewire/livewire.min.js?id=a60c5ee6"   data-csrf="3XhMIjt4xulaXBfZ9gZXlr9PKRb5r0LAtjpatC5i" data-update-uri="/livewire/update" data-navigate-once="true"></script>
+</body>
+
+</html>

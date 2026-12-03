@@ -1,0 +1,3461 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>ROLANTE - RS</title>
+        <meta name="description" content="ROLANTE - RS">
+        <meta name="author" content="ROLANTE - RS">
+        <meta name="keywords" content="ROLANTE - RS, Prefeitura, rs.gov.br, abase">
+    <meta name="robots" content="index, follow">
+	
+	
+    <link rel="canonical" href="https://www.rolante.rs.gov.br/site" />
+
+    <!-- Favicon -->
+
+	
+    <link rel="icon" href="../../../Arquivos/1820/brasao.png" type="image/png" />
+
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/icons.min.css?v=639319240214249448">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/bootstrap.min.css?v=639319240214249448">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/main.css?v=639319240214249448">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/red-color.css?v=639319240214249448">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/yellow-color.css?v=639319240214249448">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/blue-color.css?v=639319240214249448">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/responsive.css?v=639319240214249448">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/abase.css?v=639319240214249448">
+
+
+    <!-- Revolution Style -->
+	
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/revolution/settings.css?v=639319240214249448">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/revolution/navigation.css?v=639319240214249448">
+	
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/1820/custon.css?v=639319240214249448" rel="stylesheet">
+
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	
+	<!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+    <!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+	<!-- Map Open Street View-->
+	<link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-98880668-9", "auto");
+  ga("send", "pageview");
+
+</script>   
+
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+	
+	<script>
+		if (localStorage.getItem("altoContraste") === "ativo") {
+			document.documentElement.classList.add("modo-contraste");
+		}
+	</script>
+
+
+	
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+
+		<!-- MENU MOBILE -->
+		<div class="rspn-hdr">
+			<!-- Cabeçalho do menu mobile (logo + botão hamburguer) -->
+			<div class="gp ls-spc">
+				<div class="navbar-header">
+					
+						<div class="lgo1">
+							<a class="navbar-brand" href="http://www.rolante.rs.gov.br/site">
+								<img class="brasao" src="/site/Brasoes/1820/cabecalho.png" alt="ROLANTE - RS">
+							</a>
+						</div>
+					
+					<div class="titpreff">
+						<span class="left sub-text">Prefeitura Municipal de</span>
+						<h1 class="number left">ROLANTE - RS</h1>
+					</div>
+				</div>
+				<span class="rspn-mnu-btn"><i class="fa fa-list-ul"></i></span>
+			</div>
+		
+			<!-- Menu lateral mobile -->
+			<div class="rsnp-mnu">
+		
+				<div class="rspn-top-bar-mobile">
+					<ul class="social-mobile">
+						<li id="aumentar_mobile"><a href="javascript:void(0);">A+</a></li>
+						<li id="diminuir_mobile"><a href="javascript:void(0);">A-</a></li>
+						<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+						<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>
+						<li id="altocontraste_mobile"><a href="javascript:void(0);"><i class="fa fa-adjust"></i> Alto Contraste</a></li>
+						<li><a href="/painel" target="_blank">Acesso Restrito</a></li>
+					</ul>
+				</div>
+		
+				<div class="rspn-mdbr">
+					<ul class="rspn-scil">
+						<li><a href="https://twitter.com/" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+						<li><a href="https://www.facebook.com/share/18Mk1whfF6/?mibextid=wwXIfr" target="_blank"><i class="fa fa-facebook"></i></a></li>
+						<li><a href="https://www.instagram.com/prefeiturarolante/" target="_blank"><i class="fa fa-instagram"></i></a></li>
+						<li><a href="https://www.youtube.com/" target="_blank"><i class="fa fa-youtube"></i></a></li>
+					</ul>
+		
+					<form class="rspn-srch" method="get" action="/site/Pesquisa/Index">
+						<input type="text" name="q" placeholder="Digite sua busca">
+						<button type="submit"><i class="fa fa-search"></i></button>
+					</form>
+				</div>
+		
+				<ul class="menu-principal">
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								Prefeitura
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu has-submenu">
+											<a href="">Concursos Públicos</a>
+		
+												<ul class="mbl-submenu-list">
+														<li><a href="https://rolante.rs.gov.br/site/conteudos/6793-pconcursospuacuteblicos2016p">2016</a></li>
+														<li><a href="https://www.fundatec.org.br/portal/concursos/index_concursos.php?concurso=818">2023</a></li>
+												</ul>
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/editais">Editais</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://sp1-object.adentro.com.br/sites/1820/Conteudos/2107373/on2txth3g20rqel37ktb_EstruturaOrganizacionalAtualizada2026.pdf">Estrutura Organizacional</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/conteudos/6770-phistoacuteriadomuniciacutepiop">História do Município</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/concursos">Processos Seletivos</a>
+		
+										</li>
+								</ul>
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								Licita&#231;&#245;es
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/conteudos/7039-pcompra-di">Compra Direta Nova lei de Licitações</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/conteudos/6800-plicitacce">Licitações anterior 2020</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://www.portaldecompraspublicas.com.br/processos?filtroEspecial=0&amp;pagina=1&amp;uf=100143&amp;municipio=100143326&amp;orgao=rolante">Licitações Eletrônicas - Orientações</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://transparencia.abase.com.br/licitacoes/apvqyIT7vjY=">Licitações Gerais</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/conteudos/6981-ptermos-de-parceria-2024p">Termos de Parceria 2024</a>
+		
+										</li>
+								</ul>
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								Secretarias
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/conteudos?pagina=1&amp;busca=Conselho">Conselhos Municipais</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/subportais/133">Defesa Civil</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://cultura.rolante.rs.gov.br/site">Departamento de Cultura</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/subportais/122">Meio Ambiente</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/subportais/134">Obras</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/subportais/127">Planejamento</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/subportais/135">Sala do Empreendedor</a>
+		
+										</li>
+										<li class="mbl-submenu has-submenu">
+											<a href="">Saúde</a>
+		
+												<ul class="mbl-submenu-list">
+														<li><a href="https://saude.procempa.com.br/cidadao/#!/">Acesso às consultas, exames e serviços médicos</a></li>
+														<li><a href="https://rolante.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=23809&amp;busca=">Dengue</a></li>
+														<li><a href="/site/conteudos/6856-pescala-de-atendimento-de-meacutedicos-e-odontoacutelogosp">Escala de Atendimento de Médicos e Odontólogos</a></li>
+														<li><a href="https://famurs.com.br/remume#inicioRemume">Medicamentos das Farmácias Públicas</a></li>
+														<li><a href="https://saude.rs.gov.br/medicamentos-disponibilizados">Medicamentos Disponibilizados Estado</a></li>
+														<li><a href="https://rolante.cespro.com.br/visualizarDiploma.php?cdMunicipio=7830&amp;cdDiploma=201704185&amp;NroLei=4.185&amp;Word=0&amp;Word2=">Relação Municipal de Medicamentos Essenciais - REMUME</a></li>
+												</ul>
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/subportais/132">Trânsito</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/subportais/129">Tributos</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://turismo.rolante.rs.gov.br/site">Turismo</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/subportais/128">Vigilância Sanitária</a>
+		
+										</li>
+								</ul>
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								Transpar&#234;ncia
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu ">
+											<a href="https://transparencia.abase.com.br/home/apvqyIT7vjY=">Portal da Transparência</a>
+		
+										</li>
+								</ul>
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								Links &#218;teis
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/conteudos/6771-pduacutevidas-frequentesp">Dúvidas Frequentes</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/faleconosco">Fale Conosco</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.gespamweb.com.br/Home/Index">GESPAMWEB</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/subportais/145">LGPD - Lei Geral de Proteção de Dados</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1::NOVO_MUN:NO:1:P1_PROCURAR_H,F50500_CD_ORGAO:Rolante,&amp;cs=1igVgSc2YAuShK6p5DGv9JGuA7oQ"> LicitaCon</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://transparencia.abase.com.br/SIC/apvqyIT7vjY=?ano=2026&amp;mes=&amp;contribuinte=">SIC - Serviço de Informação ao Cidadão</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://rolante.rs.gov.br/site/conteudos/6773-ptelefones-uacuteteisp">Telefones Úteis</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://webmail.rolante.rs.gov.br/"> Webmail Prefeitura</a>
+		
+										</li>
+								</ul>
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="https://portaldoservidor.gespamweb.com.br/rolante">
+								Portal do Servidor 
+							</a>
+		
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="https://portalcidadaorolante.gespamweb.com.br/">
+								Portal do Cidad&#227;o
+							</a>
+		
+						</li>
+		
+					<li class="mbl-menu-item">
+						<a class="rd30 botao2 text-center" href="http://www.rolante.rs.gov.br/site">Início</a>
+					</li>
+		
+					<li class="mbl-menu-item text-center">
+						<button class="rspn-mnu-cls-x">
+							<i class="fa fa-times"></i>
+						</button>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+    <!-- Menu Principal -->
+    <header class="stck styl2 abs-ps" id="menu">
+		<div class="tpbr1">
+			<div class="container">
+				
+					<div class="col-md-9 topo-acessibilidade"> <!-- ADICIONADO AQUI -->
+						<ul class="social">
+								<li><a class="branco" href="https://www.facebook.com/share/18Mk1whfF6/?mibextid=wwXIfr"><i class="fa fa-facebook"></i></a></li>
+															<li><a class="branco" href="https://twitter.com/"><i class="fa-brands fa-x-twitter"></i></a></li>
+															<li><a class="branco" href="https://www.instagram.com/prefeiturarolante/"><i class="fa fa-instagram"></i></a></li>
+															<li><a class="branco" href="https://www.youtube.com/"><i class="fa fa-youtube"></i></a></li>
+							<li onclick="rolar('conteudo');"><a class="branco" href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+							<li onclick="rolar('menu');"><a class="branco" href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+							<li onclick="rolar('footer');"><a class="branco" href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+							<li><a class="branco" href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+							<li id="botaoAlternar"><a class="branco"><i class="fa fa-eye"></i> Leitor</a></li>
+							<li id="diminuir"><a class="branco" href="javascript:void(0);"> A-</a></li>
+							<li id="aumentar"><a class="branco" href="javascript:void(0);"> A+</a></li>
+							<li id="altocontraste"><a class="branco" href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+								<li><a class="branco" href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+						</ul>
+					</div>
+			</div>
+		</div>
+
+
+        <div class="container">
+            <div class="container" style="margin-top: 50px;">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+						<div class="lgo1">
+							<a class="navbar-brand" href="http://www.rolante.rs.gov.br/site">
+								<img class="brasao" src="/site/Brasoes/1820/cabecalho.png" alt="ROLANTE - RS"> <!-- Logo -->
+							</a>
+						</div> <!-- Brasão  -->
+                    
+                    <div class="titpreff">
+						<span class="left sub-text">Prefeitura Municipal de</span>
+						<h1 class="number left">ROLANTE - RS</h1>
+                    </div>
+                </div>
+				
+                <div class="hdr-srch1 padding18">
+					<a href="#" id="abrir-pesquisa" title="Pesquisar"><i class="fa fa-search"></i></a>
+				</div>
+				
+				<!-- 
+                <div class="scl1">
+					
+                        <a href="https://www.facebook.com/share/18Mk1whfF6/?mibextid=wwXIfr" target="_blank"><i id="salvaContraste" class="fa fa-facebook" style="height:40px !important; margin-left:5px !important;"></i></a>
+                                            <a href="https://twitter.com/" target="_blank"><i id="salvaContraste" class="fa-brands fa-x-twitter" style="height:40px !important; margin-left:5px !important;"></i></a>
+                                            <a href="https://www.google.com/" target="_blank"><i id="salvaContraste" class="fa fa-google-plus" style="height:40px !important; margin-left:5px !important;"></i></a>
+                                            <a href="https://www.instagram.com/prefeiturarolante/" target="_blank"><i id="salvaContraste" class="fa fa-instagram" style="height:40px !important; margin-left:5px !important;"></i></a>
+                                            <a href="https://www.youtube.com/" target="_blank"><i id="salvaContraste" class="fa fa-youtube" style="height:40px !important; margin-left:5px !important;"></i></a>
+                </div> -->
+				
+					<div class="cnt-inf-lst2">
+						<div class="cnt-inf1">
+							<i class="mtop fa fa-map-marker blu-clr"></i>
+							<p itemprop="description"><strong>Avenida Getulio Vargas, N&#186; 110, Centro</strong></p>
+						</div>
+						<div class="cnt-inf1">
+							<i class="mtop fa fa-clock-o blu-clr"></i>
+							<p itemprop="description"><strong>Segunda a quinta-feira: 8h &#224;s 12h Sexta-feira: 8h &#224;s 13h</strong></p>
+						</div>
+						<div class="cnt-inf1">
+							<i class="mtop fa mtop fa fa-whatsapp blu-clr"></i>
+							<p itemprop="description">Telefone: <strong>51 3547-1188</strong></p>
+						</div>
+					</div>
+				
+				
+				
+				
+				
+                <div class="mnu-br2">
+                    <div class="container">
+                        <nav class="styl8-menu">
+
+                            <ul>
+                                <li class="styl8-menu-item">
+                                    <a href="http://www.rolante.rs.gov.br/site"><h2 class="branco paddigt fontt20">Início</h2></a>
+                                </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												Prefeitura
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu has-submenu">
+                                                        <a href="" target="_blank" title="" itemprop="url">Concursos Públicos</a>
+
+                                                            <ul class="drpdwn rd2 styl8-submenu-list">
+                                                                     <li><a href="https://rolante.rs.gov.br/site/conteudos/6793-pconcursospuacuteblicos2016p" target="_blank" title="" itemprop="url">2016</a></li>
+                                                                     <li><a href="https://www.fundatec.org.br/portal/concursos/index_concursos.php?concurso=818" target="_blank" title="" itemprop="url">2023</a></li>
+                                                            </ul>
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/editais" target="_blank" title="" itemprop="url">Editais</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://sp1-object.adentro.com.br/sites/1820/Conteudos/2107373/on2txth3g20rqel37ktb_EstruturaOrganizacionalAtualizada2026.pdf" target="_blank" title="" itemprop="url">Estrutura Organizacional</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/conteudos/6770-phistoacuteriadomuniciacutepiop" target="_blank" title="" itemprop="url">História do Município</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/concursos" target="_blank" title="" itemprop="url">Processos Seletivos</a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												Licita&#231;&#245;es
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/conteudos/7039-pcompra-di" target="_blank" title="" itemprop="url">Compra Direta Nova lei de Licitações</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/conteudos/6800-plicitacce" target="_blank" title="" itemprop="url">Licitações anterior 2020</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://www.portaldecompraspublicas.com.br/processos?filtroEspecial=0&amp;pagina=1&amp;uf=100143&amp;municipio=100143326&amp;orgao=rolante" target="_blank" title="" itemprop="url">Licitações Eletrônicas - Orientações</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://transparencia.abase.com.br/licitacoes/apvqyIT7vjY=" target="_blank" title="" itemprop="url">Licitações Gerais</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/conteudos/6981-ptermos-de-parceria-2024p" target="_blank" title="" itemprop="url">Termos de Parceria 2024</a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												Secretarias
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/conteudos?pagina=1&amp;busca=Conselho" target="_blank" title="" itemprop="url">Conselhos Municipais</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/subportais/133" target="_blank" title="" itemprop="url">Defesa Civil</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://cultura.rolante.rs.gov.br/site" target="_blank" title="" itemprop="url">Departamento de Cultura</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/subportais/122" target="_blank" title="" itemprop="url">Meio Ambiente</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/subportais/134" target="_blank" title="" itemprop="url">Obras</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/subportais/127" target="_blank" title="" itemprop="url">Planejamento</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/subportais/135" target="_blank" title="" itemprop="url">Sala do Empreendedor</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu has-submenu">
+                                                        <a href="" target="_self" title="" itemprop="url">Saúde</a>
+
+                                                            <ul class="drpdwn rd2 styl8-submenu-list">
+                                                                     <li><a href="https://saude.procempa.com.br/cidadao/#!/" target="_self" title="" itemprop="url">Acesso às consultas, exames e serviços médicos</a></li>
+                                                                     <li><a href="https://rolante.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=23809&amp;busca=" target="_self" title="" itemprop="url">Dengue</a></li>
+                                                                     <li><a href="/site/conteudos/6856-pescala-de-atendimento-de-meacutedicos-e-odontoacutelogosp" target="_self" title="" itemprop="url">Escala de Atendimento de Médicos e Odontólogos</a></li>
+                                                                     <li><a href="https://famurs.com.br/remume#inicioRemume" target="_self" title="" itemprop="url">Medicamentos das Farmácias Públicas</a></li>
+                                                                     <li><a href="https://saude.rs.gov.br/medicamentos-disponibilizados" target="_self" title="" itemprop="url">Medicamentos Disponibilizados Estado</a></li>
+                                                                     <li><a href="https://rolante.cespro.com.br/visualizarDiploma.php?cdMunicipio=7830&amp;cdDiploma=201704185&amp;NroLei=4.185&amp;Word=0&amp;Word2=" target="_self" title="" itemprop="url">Relação Municipal de Medicamentos Essenciais - REMUME</a></li>
+                                                            </ul>
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/subportais/132" target="_blank" title="" itemprop="url">Trânsito</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/subportais/129" target="_blank" title="" itemprop="url">Tributos</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://turismo.rolante.rs.gov.br/site" target="_blank" title="" itemprop="url">Turismo</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/subportais/128" target="_blank" title="" itemprop="url">Vigilância Sanitária</a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												Transpar&#234;ncia
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://transparencia.abase.com.br/home/apvqyIT7vjY=" target="_blank" title="" itemprop="url">Portal da Transparência</a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												Links &#218;teis
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/conteudos/6771-pduacutevidas-frequentesp" target="_blank" title="" itemprop="url">Dúvidas Frequentes</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/faleconosco" target="_blank" title="" itemprop="url">Fale Conosco</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.gespamweb.com.br/Home/Index" target="_blank" title="" itemprop="url">GESPAMWEB</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/subportais/145" target="_blank" title="" itemprop="url">LGPD - Lei Geral de Proteção de Dados</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1::NOVO_MUN:NO:1:P1_PROCURAR_H,F50500_CD_ORGAO:Rolante,&amp;cs=1igVgSc2YAuShK6p5DGv9JGuA7oQ" target="_blank" title="" itemprop="url"> LicitaCon</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://transparencia.abase.com.br/SIC/apvqyIT7vjY=?ano=2026&amp;mes=&amp;contribuinte=" target="_blank" title="" itemprop="url">SIC - Serviço de Informação ao Cidadão</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://rolante.rs.gov.br/site/conteudos/6773-ptelefones-uacuteteisp" target="_blank" title="" itemprop="url">Telefones Úteis</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://webmail.rolante.rs.gov.br/" target="_blank" title="" itemprop="url"> Webmail Prefeitura</a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+                                    <li class="styl8-menu-item ">
+                                        <a class="branco styl8-link"
+											href="https://portaldoservidor.gespamweb.com.br/rolante"
+											title=""
+											itemprop="url">
+												Portal do Servidor 
+										</a>
+
+                                    </li>
+                                    <li class="styl8-menu-item ">
+                                        <a class="branco styl8-link"
+											href="https://portalcidadaorolante.gespamweb.com.br/"
+											title=""
+											itemprop="url">
+												Portal do Cidad&#227;o
+										</a>
+
+                                    </li>
+
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+    </header><!-- Header -->
+<div class="hdr-srch-wrp">
+    <span class="hdr-srch-cls"><i class="fa fa-times"></i></span>
+    <form method="get" action="/site/Pesquisa/Index">
+        <input type="text" name="q" placeholder="Faça sua pesquisa">
+        <button type="submit"><i class="fa fa-search"></i></button>
+    </form>
+</div>
+
+    <div class="creative-slider drk-grd-lyr">
+        <div id="rev_slider_4_1_wrapper" class="rev_slider_wrapper fullscreen-container" data-source="gallery" style="background-color:transparent;padding:0px;">
+            <!-- Start Revolution Slider 5.4.1 -->
+            <div id="rev_slider_4_1" class="rev_slider fullscreenbanner" style="display:none;" data-version="5.4.1">
+                <ul>
+                    <!-- Slides  -->
+                    <li data-index="rs-1" data-transition="random" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off" data-easein="Power4.easeInOut" data-easeout="Power4.easeInOut" data-masterspeed="2000" data-rotate="0" data-fstransition="fade" data-fsmasterspeed="1500" data-fsslotamount="7" data-saveperformance="off" data-title="Intro" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
+                        <!-- MAIN IMAGE -->
+                        <img src="/site/Layout/2025/images/resources/sld1.jpg" alt="" data-bgposition="center center" data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="10" class="rev-slidebg" data-no-retina>
+                    </li>
+                </ul>
+            </div><!-- End Revolution Slider -->
+        </div>
+    </div><!-- Creative Slider  -->
+    <!-- Banner --->
+
+
+
+                        <img src="https://sp1-object.adentro.com.br/sites/1820/Concursos/2099650/7m8n73u7qrdzfboc6o8f_Rolante3.png" class="img-responsive dark-banner" alt="ROLANTE - RS" />
+
+    <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+    <div class="col-md-12 col-sm-12">
+
+        <div class="venha-conhecer">
+
+            <!-- VÍDEO -->
+            <div class="venha-conhecer-wrapper">
+
+                <div class="venha-conhecer-card">
+
+                    <div class="venha-conhecer-player">
+
+
+
+                        <iframe src="https://www.youtube.com/embed/7Kzrde0gneE?si=qP4t7-VCJ2H7157v"
+                                title="Venha Conhecer Rolante!"
+                                loading="lazy"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                        </iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- MAIS VÍDEOS -->
+        <div class="text-center venha-conhecer-more">
+            <a class="loadmore-right waves-effect waves-button btn btn-warning px-4 py-2 fw-bold"
+               href="/site/Videos">
+                + Vídeos
+            </a>
+        </div>
+
+    </div>
+
+
+<style>
+    .venha-conhecer {
+		position: relative;
+		width: 100%;
+		height: auto;
+		margin: 0 auto;
+		isolation: isolate;
+		overflow: hidden;
+	}
+
+    .venha-conhecer-title {
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+    .venha-conhecer-title h2 {
+        margin: 0;
+        padding: 0;
+        font-size: 28px;
+        font-weight: 700;
+        color: #111;
+        line-height: 1.3;
+    }
+
+    .venha-conhecer-line {
+        width: 35px;
+        height: 5px;
+        margin: 12px auto 0;
+        background: #3498db;
+        border-radius: 0;
+    }
+
+    .venha-conhecer-wrapper {
+		position: relative;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		width: 100%;
+		padding: 20px;
+		box-sizing: border-box;
+	}
+
+    .venha-conhecer-card {
+		position: relative;
+		width: 100%;
+		max-width: 980px;
+		height: auto;
+		background: #ffffff;
+		border-radius: 18px;
+		padding: 14px;
+		box-shadow: 0 12px 35px rgba(0, 0, 0, 0.16);
+		border: 1px solid rgba(0, 0, 0, 0.06);
+		box-sizing: border-box;
+	}
+
+    .venha-conhecer-player {
+		position: relative;
+		width: 100%;
+		aspect-ratio: 16 / 9;
+		height: auto;
+		padding: 0;
+		overflow: hidden;
+		border-radius: 14px;
+		background: #000;
+	}
+	
+	.venha-conhecer-player iframe {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		min-height: 0;
+		border: 0;
+		display: block;
+	}
+
+    .venha-conhecer-more {
+		position: relative;
+		clear: both;
+		width: 100%;
+		z-index: 0;
+	}
+
+    @media (max-width: 767px) {
+
+        .venha-conhecer-title {
+            margin-bottom: 25px;
+        }
+
+        .venha-conhecer-title h2 {
+            font-size: 24px;
+        }
+
+        .venha-conhecer-card {
+            padding: 8px;
+            border-radius: 12px;
+        }
+
+        .venha-conhecer-player {
+            border-radius: 10px;
+        }
+
+    }
+
+</style>        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+    <div id="carouselNoticiasDestaque" class="carousel slide nt_destaque" data-ride="carousel" data-interval="7000">
+        <!-- Indicadores -->
+        <ol class="carousel-indicators indicadores-numeros">
+				<li data-target="#carouselNoticiasDestaque"
+					data-slide-to="0"
+					class="active">
+					1
+				</li>
+				<li data-target="#carouselNoticiasDestaque"
+					data-slide-to="1"
+					class="">
+					2
+				</li>
+				<li data-target="#carouselNoticiasDestaque"
+					data-slide-to="2"
+					class="">
+					3
+				</li>
+				<li data-target="#carouselNoticiasDestaque"
+					data-slide-to="3"
+					class="">
+					4
+				</li>
+		</ol>
+
+
+        <!-- Slides -->
+        <div class="carousel-inner" role="listbox">
+                <div class="item active">
+                    <div class="nt_destaque-box">
+                        <div class="nt_destaque-texto">
+                            <span class="nt_destaque-data">
+                                31 de julho de 2026 &#224;s 10:50
+                            </span>
+                            <span class="nt_destaque-categoria">Not&#237;cias</span>
+
+                            <h2 class="nt_destaque-titulo">
+                                <a href="/site/noticias/noticias/912353-decreto-de-situaccedilatildeo-de-emergecircncia">
+                                    DECRETO DE SITUA&Ccedil;&Atilde;O DE EMERG&Ecirc;NCIA!
+                                </a>
+                            </h2>
+
+                            <div class="nt_destaque-desc">
+								<p>Em raz&atilde;o do evento hidrol&oacute;gico ocorrido entre os dias 28 e 29 de julho, que provocou alagamentos e impactos em diferentes pontos do munic&iacute;pio, a Prefeitura Municipal de Rolante, por meio da Defesa Civil Municipal, est&aacute; realizando o levantamento dos danos e preju&iacute;zos decorrentes das chuvas.</p>
+							</div>
+                        </div>
+						
+						<div class="nt_destaque-img1">
+                            <a href="/site/noticias/noticias/912353-decreto-de-situaccedilatildeo-de-emergecircncia">
+                                <img src="https://sp1-object.adentro.com.br/sites/1820/Noticias/2155681/4d3qbcwc4e6qo7rbwmy3_WhatsAppImage2026-07-31at10.49.52.jpeg" alt="DECRETO DE SITUA&amp;Ccedil;&amp;Atilde;O DE EMERG&amp;Ecirc;NCIA!" />
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="item ">
+                    <div class="nt_destaque-box">
+                        <div class="nt_destaque-texto">
+                            <span class="nt_destaque-data">
+                                22 de junho de 2026 &#224;s 14:42
+                            </span>
+                            <span class="nt_destaque-categoria">Not&#237;cias</span>
+
+                            <h2 class="nt_destaque-titulo">
+                                <a href="/site/noticias/noticias/911275-obra-histoacuterica-para-o-morro-grande">
+                                    Obra Hist&oacute;rica para o Morro Grande!
+                                </a>
+                            </h2>
+
+                            <div class="nt_destaque-desc">
+								<p>O Morro Grande, que j&aacute; &eacute; um dos principais cart&otilde;es-postais do nosso munic&iacute;pio, est&aacute; recebendo investimentos que v&atilde;o fortalecer ainda mais o potencial tur&iacute;stico de Rolante.</p>
+							</div>
+                        </div>
+						
+						<div class="nt_destaque-img1">
+                            <a href="/site/noticias/noticias/911275-obra-histoacuterica-para-o-morro-grande">
+                                <img src="https://sp1-object.adentro.com.br/sites/1820/Noticias/2143157/xhvrh6ra3t7zbf38s23d_IMG_7254.JPG.jpeg" alt="Obra Hist&amp;oacute;rica para o Morro Grande!" />
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="item ">
+                    <div class="nt_destaque-box">
+                        <div class="nt_destaque-texto">
+                            <span class="nt_destaque-data">
+                                06 de abril de 2026 &#224;s 15:03
+                            </span>
+                            <span class="nt_destaque-categoria">Not&#237;cias</span>
+
+                            <h2 class="nt_destaque-titulo">
+                                <a href="/site/noticias/noticias/909092-hospital-de-rolante-recebe-habilitaccedilatildeo-em-pneumologia">
+                                    Hospital de Rolante recebe habilita&ccedil;&atilde;o em Pneumologia!
+                                </a>
+                            </h2>
+
+                            <div class="nt_destaque-desc">
+								<p>Hospital de Rolante recebe habilita&ccedil;&atilde;o em Pneumologia,&nbsp;o novo ambulat&oacute;rio refor&ccedil;a o compromisso da Administra&ccedil;&atilde;o Municipal com uma sa&uacute;de cada vez mais qualificada e acess&iacute;vel &agrave; popula&ccedil;&atilde;o.</p>
+							</div>
+                        </div>
+						
+						<div class="nt_destaque-img1">
+                            <a href="/site/noticias/noticias/909092-hospital-de-rolante-recebe-habilitaccedilatildeo-em-pneumologia">
+                                <img src="https://sp1-object.adentro.com.br/sites/1820/Noticias/2115722/z8fn6v6hc3om9qfsa92l_55191020821_396e2ea631_o.jpg" alt="Hospital de Rolante recebe habilita&amp;ccedil;&amp;atilde;o em Pneumologia!" />
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="item ">
+                    <div class="nt_destaque-box">
+                        <div class="nt_destaque-texto">
+                            <span class="nt_destaque-data">
+                                18 de mar&#231;o de 2026 &#224;s 10:36
+                            </span>
+                            <span class="nt_destaque-categoria">Not&#237;cias</span>
+
+                            <h2 class="nt_destaque-titulo">
+                                <a href="/site/noticias/noticias/908567-pspan-class&quot;a_gcmg-font-feature-liga-off-font-feature-clig-off-font-feature-calt-off-text-decoration-none-text-strikethrough-none&quot;hospital-de-rolante-recebe-habilitaccedilatildeo-em-pneumologiaspanp">
+                                    <p><span class="a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none">Hospital de Rolante recebe habilita&ccedil;&atilde;o em Pneumologia!</span></p>
+                                </a>
+                            </h2>
+
+                            <div class="nt_destaque-desc">
+								<p>Uma grande conquista para a sa&uacute;de do nosso munic&iacute;pio! No dia 18/03, a secret&aacute;ria estadual de Sa&uacute;de, <span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">Arita Bergmann</span></span>, anunciou a habilita&ccedil;&atilde;o do Hospital de Rolante em Pneumologia, fortalecendo o atendimento especializado &agrave; nossa comunidade.</p>
+							</div>
+                        </div>
+						
+						<div class="nt_destaque-img1">
+                            <a href="/site/noticias/noticias/908567-pspan-class&quot;a_gcmg-font-feature-liga-off-font-feature-clig-off-font-feature-calt-off-text-decoration-none-text-strikethrough-none&quot;hospital-de-rolante-recebe-habilitaccedilatildeo-em-pneumologiaspanp">
+                                <img src="https://sp1-object.adentro.com.br/sites/1820/Noticias/2108951/09r0ocj4qt5mmcf8ks70_55158006856_e8bebd9278_3k1.jpg" alt="&lt;p&gt;&lt;span class=&quot;a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none&quot;&gt;Hospital de Rolante recebe habilita&amp;ccedil;&amp;atilde;o em Pneumologia!&lt;/span&gt;&lt;/p&gt;" />
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+        </div>
+    </div>
+<script>
+    $(document).ready(function () {
+
+        var $carousel = $("#carouselNoticiasDestaque");
+
+        $carousel.carousel({
+            interval: 7000,
+            pause: "hover",
+            wrap: true
+        });
+
+        // Habilitar swipe no mobile
+        $carousel.on("touchstart", function (event) {
+            var xClick = event.originalEvent.touches[0].pageX;
+            $(this).one("touchmove", function (event) {
+                var xMove = event.originalEvent.touches[0].pageX;
+                if (Math.floor(xClick - xMove) > 5) {
+                    $(this).carousel('next');
+                }
+                else if (Math.floor(xClick - xMove) < -5) {
+                    $(this).carousel('prev');
+                }
+            });
+            $carousel.on("touchend", function () {
+                $(this).off("touchmove");
+            });
+        });
+
+        // Arrastar com mouse (desktop)
+        let startX = 0;
+        $carousel.on("mousedown", function (e) {
+            startX = e.pageX;
+        });
+
+        $carousel.on("mouseup", function (e) {
+            let endX = e.pageX;
+            if (startX - endX > 50) {
+                $carousel.carousel('next');
+            } else if (endX - startX > 50) {
+                $carousel.carousel('prev');
+            }
+        });
+
+    });
+</script>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+	<div class="col-md-12 col-sm-6">
+		<div class="">
+			<h2 class="titulo-noticias-grande"><i class="fa fa-newspaper-o margin10px"></i>Últimas Notícias</h2>
+			<div class="linha-noticias row">
+					<div class="col-md-3 col-sm-6 noticiasbottom">
+						<div class="noticia-box">
+							<div class="imagem-noticia">
+								<a href="/site/noticias/noticias/908291-p3ordm-festival-de-danccedilas-folcloacutericas-alematildes-na-27ordf-kuchenfestp">
+
+									<img src="https://sp1-object.adentro.com.br/sites/1820/Noticias/2105454/2d7j9zrafahsqol7get2_IMG_9747211.jpg" alt="&lt;p&gt;3&amp;ordm; Festival de Dan&amp;ccedil;as Folcl&amp;oacute;ricas Alem&amp;atilde;s na 27&amp;ordf; Kuchenfest!&lt;/p&gt;" />
+								</a>
+							</div>
+							<div class="info-noticia">
+								<div class="meta-noticia">
+									<span class="data-noticia">08/03/2026</span>
+									<span class="categoria-noticia"><i class="fa fa-square"></i> Not&#237;cias</span>
+								</div>
+								<h3 class="titulo-noticia">
+									<a href="/site/noticias/noticias/908291-p3ordm-festival-de-danccedilas-folcloacutericas-alematildes-na-27ordf-kuchenfestp">
+										<p>3&ordm; Festival de Dan&ccedil;as Folcl&oacute;ricas Alem&atilde;s na 27&ordf; Kuchenfest!</p>
+									</a>
+								</h3>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-3 col-sm-6 noticiasbottom">
+						<div class="noticia-box">
+							<div class="imagem-noticia">
+								<a href="/site/noticias/noticias/906838-prelaccedilatildeo-candidatos-selecionados-e-suplentes-programa-terra-fortep">
+
+									<img src="https://sp1-object.adentro.com.br/sites/1820/Noticias/2085107/yt8k9qbul7wvvuyjbig8_terraforte.png" alt="&lt;p&gt;RELA&amp;Ccedil;&amp;Atilde;O CANDIDATOS SELECIONADOS E SUPLENTES PROGRAMA TERRA FORTE&lt;/p&gt;" />
+								</a>
+							</div>
+							<div class="info-noticia">
+								<div class="meta-noticia">
+									<span class="data-noticia">07/11/2025</span>
+									<span class="categoria-noticia"><i class="fa fa-square"></i> Not&#237;cias</span>
+								</div>
+								<h3 class="titulo-noticia">
+									<a href="/site/noticias/noticias/906838-prelaccedilatildeo-candidatos-selecionados-e-suplentes-programa-terra-fortep">
+										<p>RELA&Ccedil;&Atilde;O CANDIDATOS SELECIONADOS E SUPLENTES PROGRAMA TERRA FORTE</p>
+									</a>
+								</h3>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-3 col-sm-6 noticiasbottom">
+						<div class="noticia-box">
+							<div class="imagem-noticia">
+								<a href="/site/noticias/noticias/906837-pobras-na-ponte-da-mascaradap">
+
+									<img src="https://sp1-object.adentro.com.br/sites/1820/Noticias/2085373/dmjmos61dur9jkp48323_49A8C7218580AFD2ECC2BF45ACBBC1A224B37F75.jpg" alt="&lt;p&gt;Obras na ponte da Mascarada&lt;/p&gt;" />
+								</a>
+							</div>
+							<div class="info-noticia">
+								<div class="meta-noticia">
+									<span class="data-noticia">08/08/2025</span>
+									<span class="categoria-noticia"><i class="fa fa-square"></i> Not&#237;cias</span>
+								</div>
+								<h3 class="titulo-noticia">
+									<a href="/site/noticias/noticias/906837-pobras-na-ponte-da-mascaradap">
+										<p>Obras na ponte da Mascarada</p>
+									</a>
+								</h3>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-3 col-sm-6 noticiasbottom">
+						<div class="noticia-box">
+							<div class="imagem-noticia">
+								<a href="/site/noticias/noticias/906836-pagentes-comunitaacuterios-de-sauacutede-e-visitadoras-do-pim-de-rolante-participam-de-capacitaccedilatildeo-sobre-autismop">
+
+									<img src="https://sp1-object.adentro.com.br/sites/1820/Noticias/2085102/rjfo5ycb364o2ucde17b_img_E053F430B37B92BED72DB4A9D89D7B1FBC7D0548_607x1120.jpeg" alt="&lt;p&gt;Agentes comunit&amp;aacute;rios de Sa&amp;uacute;de e visitadoras do PIM de Rolante participam de capacita&amp;ccedil;&amp;atilde;o sobre Autismo&lt;/p&gt;" />
+								</a>
+							</div>
+							<div class="info-noticia">
+								<div class="meta-noticia">
+									<span class="data-noticia">23/02/2024</span>
+									<span class="categoria-noticia"><i class="fa fa-square"></i> Not&#237;cias</span>
+								</div>
+								<h3 class="titulo-noticia">
+									<a href="/site/noticias/noticias/906836-pagentes-comunitaacuterios-de-sauacutede-e-visitadoras-do-pim-de-rolante-participam-de-capacitaccedilatildeo-sobre-autismop">
+										<p>Agentes comunit&aacute;rios de Sa&uacute;de e visitadoras do PIM de Rolante participam de capacita&ccedil;&atilde;o sobre Autismo</p>
+									</a>
+								</h3>
+							</div>
+						</div>
+					</div>
+			</div>
+	
+			<div class="botao-ver-todas">
+				<a class="btn btn-ver-todas" href="/site/Noticias">Ver todas as notícias</a>
+			</div>
+		</div>
+	</div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+    <div class="col-md-12 col-sm-12">
+        <div class="row">
+                    <div class="col-md-12 col-sm-12 destaque-visite">
+                        <div class="row">
+                            <div class="col-md-6">
+								<div class="visiteflex">
+									<h3>Venha Conhecer Rolante</h3>
+									<div class="descricao-destaque">
+										<p>Em <strong data-start="3" data-end="44"><span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">Rolante</span></span></strong>, voc&ecirc; pode explorar belas paisagens naturais, cachoeiras impressionantes como a Cascata das Andorinhas e diversas trilhas em meio &agrave; natureza. A cidade tamb&eacute;m encanta pelo clima acolhedor, pela cultura de influ&ecirc;ncia Alem&atilde; e Italiana e pela gastronomia t&iacute;pica da regi&atilde;o. &Eacute; o lugar perfeito para quem busca tranquilidade, aventura e momentos especiais em fam&iacute;lia ou com amigos.</p>
+									</div>
+									<a href="https://turismo.rolante.rs.gov.br/site" target="_blank" class="btn-saiba-mais">
+										SAIBA MAIS
+									</a>
+								</div>
+                            </div>
+                            <div class="col-md-6">
+                                    <img src="https://sp1-object.adentro.com.br/sites/1820/LinksDestaque/2102037/d5ath8cq46xroonkc5ic_foto-concurso-fotografico1.jpg" alt="Venha Conhecer Rolante" class="img-responsive" style="border:0px solid black;" />
+                            </div>
+                        </div>
+                    </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+
+    <div class="col-md-12">
+
+				<div class="col-md-12 padding0">
+					<div class="vw-al">
+						<a class="" href="https://rolante.rs.gov.br/site/conteudos/7498-prio-areia---rolantep" style="display:inline-table !important" target="_blank" itemprop="url">
+<img class="img-link-uteis cp-thumbr" src="https://sp1-object.adentro.com.br/sites/1820/LinksDestaque/2161997/no1cl92ok8qp4elezd44_ROLANTEBanner-02.jpg" alt="Destaque" itemprop="image"> 						</a>
+					</div>
+				</div>
+
+
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+    <div class="col-md-12 col-sm-12"> 
+        <div class="acx-wrapper tema-azul">
+            <div class="acx-container">
+				<div class="acx5-titulo-linha">
+					<h2 class="titulo-noticias-grande"><i class="fa-classic fa-solid fa-bars-staggered margin10px"></i>Serviços Municipais</h2>
+				
+					<!-- LINHA AUTOMÁTICA -->
+					<div class="acx5-linha-flexivel"></div>
+				
+				</div>
+                
+                <ul class="y-fltr-btns text-center1 marginBTN20">
+
+						<li style="display:inline-block; margin:0 5px;">
+							<a href="#"
+							class="y-filter-btn y-active cat-color1"
+							data-filter=".y-fltr-itm38">
+								Secretarias
+							</a>
+						</li>
+						<li style="display:inline-block; margin:0 5px;">
+							<a href="#"
+							class="y-filter-btn  cat-color2"
+							data-filter=".y-fltr-itm37">
+								Acesso R&#225;pido 
+							</a>
+						</li>
+				</ul>
+				
+                <ul class="acx-list">
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://pmirs.nextgis.com/resource/10643/display?panel=layers" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="GEO ROLANTE - Mapa Interativo" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-map-marked-alt"></i>
+                                    <h3 itemprop="headline">GEO ROLANTE - Mapa Interativo</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://sites.google.com/view/georolante/in%C3%ADcio" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="GEO ROLANTE - Geoinforma&#231;&#227;o" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-map-marked-alt"></i>
+                                    <h3 itemprop="headline">GEO ROLANTE - Geoinforma&#231;&#227;o</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://transparencia.abase.com.br/home/apvqyIT7vjY=" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Portal da Transpar&#234;ncia" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-globe"></i>
+                                    <h3 itemprop="headline">Portal da Transpar&#234;ncia</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/6906-phino-muni" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Hino Municipal" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-music"></i>
+                                    <h3 itemprop="headline">Hino Municipal</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/7018-pplano-de-" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="PCA 2026" 
+                                   itemprop="url">
+                                    <i class="fa far fa-file-alt"></i>
+                                    <h3 itemprop="headline">PCA 2026</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/7015-plista-de-" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Emater" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-tree-city"></i>
+                                    <h3 itemprop="headline">Emater</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.instagram.com/prefeiturarolante/" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Instagram" 
+                                   itemprop="url">
+                                    <i class="fa fab fa-instagram"></i>
+                                    <h3 itemprop="headline">Instagram</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.cespro.com.br/" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Legisla&#231;&#227;o Municipal" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-gavel"></i>
+                                    <h3 itemprop="headline">Legisla&#231;&#227;o Municipal</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1::NOVO_MUN:NO:1:P1_PROCURAR_H,F50500_CD_ORGAO:Rolante,&amp;cs=1igVgSc2YAuShK6p5DGv9JGuA7oQ" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Licitacon" 
+                                   itemprop="url">
+                                    <i class="fa far fa-file-alt"></i>
+                                    <h3 itemprop="headline">Licitacon</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/6985-pauxiacute" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Auxilio Reconstru&#231;&#227;o" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-cubes"></i>
+                                    <h3 itemprop="headline">Auxilio Reconstru&#231;&#227;o</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://radardatransparencia.atricon.org.br/" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Radar Nacional de Transpar&#234;ncia" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-podcast"></i>
+                                    <h3 itemprop="headline">Radar Nacional de Transpar&#234;ncia</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.instagram.com/esportesrolante2026" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Site Esporte Rolante" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-trophy"></i>
+                                    <h3 itemprop="headline">Site Esporte Rolante</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/6948-pdeclaracc" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Declara&#231;&#227;o APPCI" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-laptop"></i>
+                                    <h3 itemprop="headline">Declara&#231;&#227;o APPCI</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/6941-pviabilidadep" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Viabilidade" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-edit"></i>
+                                    <h3 itemprop="headline">Viabilidade</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/6934-pguia-itbip" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Guia ITBI" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-list"></i>
+                                    <h3 itemprop="headline">Guia ITBI</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/6775-psine---proconp" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Sine/PROCON" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-laptop"></i>
+                                    <h3 itemprop="headline">Sine/PROCON</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=23754&amp;busca=" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Lista de Espera Rede de Ensino" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-list"></i>
+                                    <h3 itemprop="headline">Lista de Espera Rede de Ensino</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos?tipo=&amp;busca=comdicar" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="COMDICAR" 
+                                   itemprop="url">
+                                    <i class="fa fa fa-info-circle"></i>
+                                    <h3 itemprop="headline">COMDICAR</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/6784-ptermos-de" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Termos de Parceria" 
+                                   itemprop="url">
+                                    <i class="fa far fa-thumbs-up"></i>
+                                    <h3 itemprop="headline">Termos de Parceria</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.leg.br/" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="C&#226;mara de Vereadores" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-landmark"></i>
+                                    <h3 itemprop="headline">C&#226;mara de Vereadores</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://nfg.sefaz.rs.gov.br/site/institucional.aspx" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Nota Fiscal Ga&#250;cha" 
+                                   itemprop="url">
+                                    <i class="fa far fa-file-alt"></i>
+                                    <h3 itemprop="headline">Nota Fiscal Ga&#250;cha</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://idp.plataformamaisbrasil.gov.br/idp/" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Plataforma Brasil" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-regular fa-flag"></i>
+                                    <h3 itemprop="headline">Plataforma Brasil</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/6774-pouvidoria-municipalp" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Ouvidoria" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-phone"></i>
+                                    <h3 itemprop="headline">Ouvidoria</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://transparencia.abase.com.br/leis/apvqyIT7vjY=?&amp;ano=2026&amp;tipo=&amp;numero=&amp;nome=" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Atos Administrativos Oficiais " 
+                                   itemprop="url">
+                                    <i class="fa fas fa-edit"></i>
+                                    <h3 itemprop="headline">Atos Administrativos Oficiais </h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.diariomunicipal.com.br/famurs/pesquisar?busca_avancada%5Bpage%5D=1&amp;busca_avancada%5BentidadeUsuaria%5D=2806007" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Publica&#231;&#245;es Oficiais" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-regular fa-newspaper"></i>
+                                    <h3 itemprop="headline">Publica&#231;&#245;es Oficiais</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/7127-pspan-styl" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Acesso a Informa&#231;&#227;o" 
+                                   itemprop="url">
+                                    <i class="fa fa fa-info-circle"></i>
+                                    <h3 itemprop="headline">Acesso a Informa&#231;&#227;o</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Carta de Servi&#231;os" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-envelope"></i>
+                                    <h3 itemprop="headline">Carta de Servi&#231;os</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://iss.abase.com.br/" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="ISS Online NFS-e" 
+                                   itemprop="url">
+                                    <i class="fa icon-img iconiss"></i>
+                                    <h3 itemprop="headline">ISS Online NFS-e</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://desif.abase.com.br/" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Desif Online" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-university"></i>
+                                    <h3 itemprop="headline">Desif Online</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://portalcidadaorolante.gespamweb.com.br/" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Portal do Cidad&#227;o" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-user"></i>
+                                    <h3 itemprop="headline">Portal do Cidad&#227;o</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/subportais/133" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Defesa Civil" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-user"></i>
+                                    <h3 itemprop="headline">Defesa Civil</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://portalcidadaorolante.gespamweb.com.br/Protocolo" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Protocolo" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-globe"></i>
+                                    <h3 itemprop="headline">Protocolo</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://portaldoservidor.gespamweb.com.br/rolante" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Portal do Servidor" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-users"></i>
+                                    <h3 itemprop="headline">Portal do Servidor</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/atas" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Atas" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-book"></i>
+                                    <h3 itemprop="headline">Atas</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/7127-pspan-styl" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="SIC - servi&#231;o de informa&#231;&#227;o ao cidad&#227;o" 
+                                   itemprop="url">
+                                    <i class="fa fa fa-info-circle"></i>
+                                    <h3 itemprop="headline">SIC - servi&#231;o de informa&#231;&#227;o ao cidad&#227;o</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://transparencia.abase.com.br/leis/apvqyIT7vjY=?&amp;ano=2026&amp;tipo=&amp;numero=&amp;nome=" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Leis e Portarias" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-scale-balanced"></i>
+                                    <h3 itemprop="headline">Leis e Portarias</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/publicacoesdiversas" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Publica&#231;&#245;es Diversas" 
+                                   itemprop="url">
+                                    <i class="fa far fa-file-alt"></i>
+                                    <h3 itemprop="headline">Publica&#231;&#245;es Diversas</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.facebook.com/prefeiturarolanters?mibextid=wwXIfr&amp;rdid=eQKHmSbV5UfFyZHp&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18Mk1whfF6%2F%3Fmibextid%3DwwXIfr#" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Facebook" 
+                                   itemprop="url">
+                                    <i class="fa fab fa-facebook"></i>
+                                    <h3 itemprop="headline">Facebook</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://app.powerbi.com/view?r=eyJrIjoiMTZhM2M3NGItMTQ5Ni00ZjExLWI3NWEtNWY5ZWY5YTY1OTllIiwidCI6ImI1NjYxMzUwLWMyZTQtNDNkYy1iY2U4LWYwMDNkZGY4YTNjNCJ9" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Emendas Parlamentares Individuais e de Bancada" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-credit-card"></i>
+                                    <h3 itemprop="headline">Emendas Parlamentares Individuais e de Bancada</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://paineis.tcers.tc.br/extensions/licitacon/mapa.html" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Licitacon Obras" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-hammer"></i>
+                                    <h3 itemprop="headline">Licitacon Obras</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.cespro.com.br/pesquisaLegislacao.php?cdMunicipio=7830&amp;LocalPesquisa=Ementa&amp;cdTipo=Todos&amp;dsStatus=Todos&amp;Submit=Pesquisar&amp;Word=incentivo" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Desonera&#231;&#245;es Tribut&#225;rias Concedidas" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-handshake"></i>
+                                    <h3 itemprop="headline">Desonera&#231;&#245;es Tribut&#225;rias Concedidas</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://fornecedor.gespamweb.com.br" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Portal do Fornecedor" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-users"></i>
+                                    <h3 itemprop="headline">Portal do Fornecedor</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/subportais/135" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Sala do Empreendedor" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-users"></i>
+                                    <h3 itemprop="headline">Sala do Empreendedor</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.rolante.rs.gov.br/painel/publico/licitacoes-empresas/empresas-licitacoes" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Cadastro Online de Empresas" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-store"></i>
+                                    <h3 itemprop="headline">Cadastro Online de Empresas</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGYl981c8mSXRczZVXHfAeIBh7PIu-15u4pU_F3hpeU2Qd8A/viewform" class="acx-link y-fltr-itm37" 
+                                   target="_blank" 
+                                   title="Defesa Civil - Cadastro de Volunt&#225;rios " 
+                                   itemprop="url">
+                                    <i class="fa fas fa-shield-alt"></i>
+                                    <h3 itemprop="headline">Defesa Civil - Cadastro de Volunt&#225;rios </h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://turismo.rolante.rs.gov.br/site" class="acx-link y-fltr-itm38" 
+                                   target="_blank" 
+                                   title="Turismo" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-bus"></i>
+                                    <h3 itemprop="headline">Turismo</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://cultura.rolante.rs.gov.br/site/" class="acx-link y-fltr-itm38" 
+                                   target="_blank" 
+                                   title="Cultura" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-masks-theater"></i>
+                                    <h3 itemprop="headline">Cultura</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/subportais/122" class="acx-link y-fltr-itm38" 
+                                   target="_blank" 
+                                   title="Meio Ambiente" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-leaf"></i>
+                                    <h3 itemprop="headline">Meio Ambiente</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/7000-pjunta-de-" class="acx-link y-fltr-itm38" 
+                                   target="_blank" 
+                                   title="Junta Militar" 
+                                   itemprop="url">
+                                    <i class="fa icon-img iconJM"></i>
+                                    <h3 itemprop="headline">Junta Militar</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/conteudos/7061-psim---ser" class="acx-link y-fltr-itm38" 
+                                   target="_blank" 
+                                   title="Sim" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-pen"></i>
+                                    <h3 itemprop="headline">Sim</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/subportais/134" class="acx-link y-fltr-itm38" 
+                                   target="_blank" 
+                                   title="Obras" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-person-digging"></i>
+                                    <h3 itemprop="headline">Obras</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/subportais/129" class="acx-link y-fltr-itm38" 
+                                   target="_blank" 
+                                   title="Tributos" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-scale-balanced"></i>
+                                    <h3 itemprop="headline">Tributos</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/subportais/127" class="acx-link y-fltr-itm38" 
+                                   target="_blank" 
+                                   title="Planejamento" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-cubes"></i>
+                                    <h3 itemprop="headline">Planejamento</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/subportais/128" class="acx-link y-fltr-itm38" 
+                                   target="_blank" 
+                                   title="Vigil&#226;ncia Sanit&#225;ria" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-shield-alt"></i>
+                                    <h3 itemprop="headline">Vigil&#226;ncia Sanit&#225;ria</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.rs.gov.br/site/subportais/132" class="acx-link y-fltr-itm38" 
+                                   target="_blank" 
+                                   title="Tr&#226;nsito" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-car"></i>
+                                    <h3 itemprop="headline">Tr&#226;nsito</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://rolante.gespamweb.com.br/" class="acx-link y-fltr-itm" 
+                                   target="_blank" 
+                                   title="GESPAMWEB ROLANTE - Acesso ao Sistema" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-display"></i>
+                                    <h3 itemprop="headline">GESPAMWEB ROLANTE - Acesso ao Sistema</h3>
+                                </a>
+                            </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(function () {
+        // deixa ativa a primeira categoria automaticamente
+        var primeiraCategoria = $(".y-filter-btn.y-active").data("filter");
+        $(".acx-list li").hide();
+        $(".acx-list li").filter(function () {
+            return $(this).find(".acx-link").hasClass(primeiraCategoria.replace('.', ''));
+        }).show();
+
+        $(".y-filter-btn").click(function (e) {
+            e.preventDefault();
+            var filter = $(this).data("filter");
+
+            $(".y-filter-btn").removeClass("y-active");
+            $(this).addClass("y-active");
+
+            $(".acx-list li").hide();
+            $(".acx-list li").filter(function () {
+                return $(this).find(".acx-link").hasClass(filter.replace('.', ''));
+            }).show();
+        });
+    });
+</script>
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="title1 titletempo">
+						<h2 class="titulo-noticias-grande marginbottom14"><i class="fa-regular fa-newspaper margin10px"></i>Últimas Atualizações</h2>
+                </div>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+
+                        <div class="small-post">
+                            <div class="cp-post-content-eventos nome-evento">
+                                <a href="../../../../../site/concursos/7714-processo-seletivo-062026" title="" itemprop="url">
+                                    <div class="hstry-pst wdgt sd-wdgtt wdgt_pst">
+                                        <div class="hstry-dtl">
+                                            <h4 itemprop="description">Processo Seletivo 06/2026</h4>
+                                            <h6 class="colordata" itemprop="headline">03/12/2026 18h25min</h6>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="small-post">
+                            <div class="cp-post-content-eventos nome-evento">
+                                <a href="../../../../../site/concursos/7713-processo-seletivo-052026" title="" itemprop="url">
+                                    <div class="hstry-pst wdgt sd-wdgtt wdgt_pst">
+                                        <div class="hstry-dtl">
+                                            <h4 itemprop="description">Processo Seletivo 05/2026</h4>
+                                            <h6 class="colordata" itemprop="headline">03/12/2026 18h21min</h6>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="small-post">
+                            <div class="cp-post-content-eventos nome-evento">
+                                <a href="../../../../../site/concursos/7170-processo-seletivo-052025" title="" itemprop="url">
+                                    <div class="hstry-pst wdgt sd-wdgtt wdgt_pst">
+                                        <div class="hstry-dtl">
+                                            <h4 itemprop="description">Processo Seletivo 05/2025</h4>
+                                            <h6 class="colordata" itemprop="headline">28/10/2026 11h01min</h6>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="small-post">
+                            <div class="cp-post-content-eventos nome-evento">
+                                <a href="../../../../../site/concursos/7167-processo-seletivo-062025" title="" itemprop="url">
+                                    <div class="hstry-pst wdgt sd-wdgtt wdgt_pst">
+                                        <div class="hstry-dtl">
+                                            <h4 itemprop="description">Processo Seletivo 06/2025</h4>
+                                            <h6 class="colordata" itemprop="headline">28/10/2026 11h00min</h6>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="small-post">
+                            <div class="cp-post-content-eventos nome-evento">
+                                <a href="../../../../../site/conteudosdiversos/5843-list" title="" itemprop="url">
+                                    <div class="hstry-pst wdgt sd-wdgtt wdgt_pst">
+                                        <div class="hstry-dtl">
+                                            <h4 itemprop="description">Lista de Espera 2026</h4>
+                                            <h6 class="colordata" itemprop="headline">23/09/2026 09h53min</h6>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="small-post">
+                            <div class="cp-post-content-eventos nome-evento">
+                                <a href="../../../../../site/conteudosdiversos/5286-docu" title="" itemprop="url">
+                                    <div class="hstry-pst wdgt sd-wdgtt wdgt_pst">
+                                        <div class="hstry-dtl">
+                                            <h4 itemprop="description">DOCUMENTOS PARA REGISTRO NO SIM</h4>
+                                            <h6 class="colordata" itemprop="headline">02/07/2026 13h22min</h6>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+            </div>
+        </div>
+
+        
+    </div>
+
+
+
+<!-- _Albuns -->
+
+    <div class="col-md-6 col-sm-12 album-section">
+        <div class="gp no-gp">
+            <div class="prtfl-wrp">
+                <div class="row mrg">
+                    <div class="titlee">
+						<h2 class="titulo-noticias-grande marginbottom14"><i class="fa-solid fa-images margin10px"></i>Álbuns</h2>
+                    </div>
+                        <div class="col-md-6 col-sm-12 video-container mb-4">
+                            <div class="prtflo-bx2 hvr3 text-center1">
+									<a class="branco" href="/site/Albuns/1497-XXXII Festivale - 2025" title="XXXII Festivale - 2025" itemprop="url">
+                                        <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087380/vw5y7rn1lp2lf0wbeufh_5AA5115385CA1D69B3E330AAC05023FEA0E77F7F.jpg" alt="XXXII Festivale - 2025" itemprop="image" />
+                                    </a>
+                                    <div class="prtflo-inf">
+                                        <h4 itemprop="headline">
+                                            <a class="branco" href="/site/Albuns/1497-XXXII Festivale - 2025" title="XXXII Festivale - 2025" itemprop="url">
+                                                XXXII Festivale - 2025
+                                            </a>
+                                        </h4>
+                                        <span class="cat">
+                                            <a href="/site/Albuns/1497-XXXII Festivale - 2025" title="Abrir Album" itemprop="url">
+                                                19/01/2026
+                                            </a>
+                                        </span>
+
+                                        <div class="prtflo-btns">
+                                            <a class="rd50 rd-bg" data-fancybox="gallery@album[" ALB_CODIGO"]" href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087380/vw5y7rn1lp2lf0wbeufh_5AA5115385CA1D69B3E330AAC05023FEA0E77F7F.jpg" title="" itemprop="url">
+                                                <i class="fa fa-search-plus"></i>
+                                            </a>
+                                            <a class="rd50 rd-bg" href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087380/vw5y7rn1lp2lf0wbeufh_5AA5115385CA1D69B3E330AAC05023FEA0E77F7F.jpg" title="Download" itemprop="url">
+                                                <i class="fa fa-download"></i>
+                                            </a>
+                                            <a class="rd50 rd-bg" href="/site/Albuns/1497-XXXII Festivale - 2025" onclick="$('#abrirAlbum-1497').click()" title="Abrir Album" itemprop="url">
+                                                <i class="fa fa-image"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087380/vw5y7rn1lp2lf0wbeufh_5AA5115385CA1D69B3E330AAC05023FEA0E77F7F.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087380/vw5y7rn1lp2lf0wbeufh_5AA5115385CA1D69B3E330AAC05023FEA0E77F7F.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087380/hgrexx1ysyup5q0d0k57_0A9FE304F4573F47898C9A6A241D1B0736F1E675.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087380/hgrexx1ysyup5q0d0k57_0A9FE304F4573F47898C9A6A241D1B0736F1E675.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087381/dixte03l3ne5m6dkh8av_DFCD8E5623205CA545C65097A6DB0E7FCFEED6B1.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087381/dixte03l3ne5m6dkh8av_DFCD8E5623205CA545C65097A6DB0E7FCFEED6B1.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087382/9zz5fbyevgv2aglkzkbn_9A31D36A39BBEA6B9DF67F8CD43FCF4D8B69ABA8.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087382/9zz5fbyevgv2aglkzkbn_9A31D36A39BBEA6B9DF67F8CD43FCF4D8B69ABA8.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087383/86ju810u0wgt0b5ykrmv_9FFC03AF04EED5D941769C17E0AF233C423E2408.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087383/86ju810u0wgt0b5ykrmv_9FFC03AF04EED5D941769C17E0AF233C423E2408.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087384/t4n638mrf3mpfxmlwtbc_B7ABD7D6685F6051D09AEBA4D0E8DFE99CBFD69D.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087384/t4n638mrf3mpfxmlwtbc_B7ABD7D6685F6051D09AEBA4D0E8DFE99CBFD69D.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087385/869zgp5kyik0br353dnv_C0AF15F6E6D6D4AB2E6B6CBEFAAEDDA99F85FEB1.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087385/869zgp5kyik0br353dnv_C0AF15F6E6D6D4AB2E6B6CBEFAAEDDA99F85FEB1.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087386/jnhrebsl0hdjkogar42z_854B534525293D3CB8BC5EC60B374F4B98045A60.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087386/jnhrebsl0hdjkogar42z_854B534525293D3CB8BC5EC60B374F4B98045A60.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087387/441m08o6n4hx7kx4qig0_07B0DED2072B1702A640E3D6961546742FE4A543.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087387/441m08o6n4hx7kx4qig0_07B0DED2072B1702A640E3D6961546742FE4A543.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087388/5ej0ugdlb3fhue0gzvod_296798B092A7F83BEC5E79188DA4BC1CEA85444D.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087388/5ej0ugdlb3fhue0gzvod_296798B092A7F83BEC5E79188DA4BC1CEA85444D.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087389/238ij8lo42j2bjro36df_E1A4E5F2467D2E9E917D5E2E7879436E3BA76B55.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087389/238ij8lo42j2bjro36df_E1A4E5F2467D2E9E917D5E2E7879436E3BA76B55.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087390/wakgqt79gz2m2wakcli3_DAFE143499F88CF9C03368FFCBC442BFCB01761C.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087390/wakgqt79gz2m2wakcli3_DAFE143499F88CF9C03368FFCBC442BFCB01761C.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087391/cmdnjn6lcqr8iap7mcmn_F33B85421F8AA99DEC184B998192D07B36C76193.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087391/cmdnjn6lcqr8iap7mcmn_F33B85421F8AA99DEC184B998192D07B36C76193.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087392/u14ox4dkyfstszup1tcq_12CE15E0E8162BC7E5F0EEF5B658561A0BD6E669.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087392/u14ox4dkyfstszup1tcq_12CE15E0E8162BC7E5F0EEF5B658561A0BD6E669.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087393/65zarewql7097vkxuxab_D890AF2CEC5ECC6FFEF3CBDCDE6E0499F5650DC7.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087393/65zarewql7097vkxuxab_D890AF2CEC5ECC6FFEF3CBDCDE6E0499F5650DC7.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087394/d791k60pzw2hiz866y9w_ED9E2E68C1029FEC08EA92E1B281C27F47AF88F1.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087394/d791k60pzw2hiz866y9w_ED9E2E68C1029FEC08EA92E1B281C27F47AF88F1.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087395/qxjjpm5nlpoiqk0xkig8_D8B2BD8456F72906F4DC203E89644AA5DA21F922.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087395/qxjjpm5nlpoiqk0xkig8_D8B2BD8456F72906F4DC203E89644AA5DA21F922.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087396/crqyz4tfrkef40rgvglp_E4C86756A6A0B756299CCD0A678DCFDC685413B1.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087396/crqyz4tfrkef40rgvglp_E4C86756A6A0B756299CCD0A678DCFDC685413B1.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087397/wcx4vt6dyo94z6r58p09_48E3876DEC58E04C3BC6FDABC2E61C8E6721BEBE.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087397/wcx4vt6dyo94z6r58p09_48E3876DEC58E04C3BC6FDABC2E61C8E6721BEBE.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087398/i31naclw8g72lbsz4tt0_56F7D2E2A175EABD46E3CB8D0B5257FBA08C2010.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087398/i31naclw8g72lbsz4tt0_56F7D2E2A175EABD46E3CB8D0B5257FBA08C2010.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1497">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087400/r7bq5siuvthu0al7vw0x_0B0873E537EEE88A004AD9C625DBCC984BEA477F.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087400/r7bq5siuvthu0al7vw0x_0B0873E537EEE88A004AD9C625DBCC984BEA477F.jpg" alt="XXXII Festivale - 2025" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 video-container mb-4">
+                            <div class="prtflo-bx2 hvr3 text-center1">
+									<a class="branco" href="/site/Albuns/1496-XXXI Festivale - 2024" title="XXXI Festivale - 2024" itemprop="url">
+                                        <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087218/uretf8neayqzfjy0tmdc_72550A15D95A3E026F6589D22B8E18CC18E94E22.jpg" alt="XXXI Festivale - 2024" itemprop="image" />
+                                    </a>
+                                    <div class="prtflo-inf">
+                                        <h4 itemprop="headline">
+                                            <a class="branco" href="/site/Albuns/1496-XXXI Festivale - 2024" title="XXXI Festivale - 2024" itemprop="url">
+                                                XXXI Festivale - 2024
+                                            </a>
+                                        </h4>
+                                        <span class="cat">
+                                            <a href="/site/Albuns/1496-XXXI Festivale - 2024" title="Abrir Album" itemprop="url">
+                                                18/01/2026
+                                            </a>
+                                        </span>
+
+                                        <div class="prtflo-btns">
+                                            <a class="rd50 rd-bg" data-fancybox="gallery@album[" ALB_CODIGO"]" href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087218/uretf8neayqzfjy0tmdc_72550A15D95A3E026F6589D22B8E18CC18E94E22.jpg" title="" itemprop="url">
+                                                <i class="fa fa-search-plus"></i>
+                                            </a>
+                                            <a class="rd50 rd-bg" href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087218/uretf8neayqzfjy0tmdc_72550A15D95A3E026F6589D22B8E18CC18E94E22.jpg" title="Download" itemprop="url">
+                                                <i class="fa fa-download"></i>
+                                            </a>
+                                            <a class="rd50 rd-bg" href="/site/Albuns/1496-XXXI Festivale - 2024" onclick="$('#abrirAlbum-1496').click()" title="Abrir Album" itemprop="url">
+                                                <i class="fa fa-image"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087218/uretf8neayqzfjy0tmdc_72550A15D95A3E026F6589D22B8E18CC18E94E22.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087218/uretf8neayqzfjy0tmdc_72550A15D95A3E026F6589D22B8E18CC18E94E22.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087218/ksj7sbfkzu8f85xk7hse_850C1288C421B025F58A472C6C5BA9091A54E15B.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087218/ksj7sbfkzu8f85xk7hse_850C1288C421B025F58A472C6C5BA9091A54E15B.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087219/xo2lo5u9vmknz6dfw61a_43B886B06CA77F52FA637708D5C01D3E54129EE6.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087219/xo2lo5u9vmknz6dfw61a_43B886B06CA77F52FA637708D5C01D3E54129EE6.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087220/l840oi5wmwnzsa2401le_EC3F186ED0F34C3EC67B8D146F8376898517987C.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087220/l840oi5wmwnzsa2401le_EC3F186ED0F34C3EC67B8D146F8376898517987C.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087221/3x8iiy5031mj8cdcq68d_45E9C8891C1924A11C1EDB92C6D90C57BF3FA477.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087221/3x8iiy5031mj8cdcq68d_45E9C8891C1924A11C1EDB92C6D90C57BF3FA477.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087222/jj3zdrl8prg0vbjeigy5_5AA4B2E6B81C138DE46DD61F4E8082409F1B12E7.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087222/jj3zdrl8prg0vbjeigy5_5AA4B2E6B81C138DE46DD61F4E8082409F1B12E7.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087223/m4s2kwk3p2hzjder69l0_ACFC0DA13D2A5360E46AFF60B4F660EA5AD4BB24.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087223/m4s2kwk3p2hzjder69l0_ACFC0DA13D2A5360E46AFF60B4F660EA5AD4BB24.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087225/l4j9h2ft55tgoz0p5klx_4F647EB572828B6542287DA208E3C7F6557EB39E.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087225/l4j9h2ft55tgoz0p5klx_4F647EB572828B6542287DA208E3C7F6557EB39E.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087227/irz8n1b2y5l9oq848ocq_0975B743A482937902298AFD91733959E3BB0CB1.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087227/irz8n1b2y5l9oq848ocq_0975B743A482937902298AFD91733959E3BB0CB1.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087231/ql2a4l4uzhvt9du4w4a8_E89BD335EA2904BB34038D5C2954AC272E664ECC.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087231/ql2a4l4uzhvt9du4w4a8_E89BD335EA2904BB34038D5C2954AC272E664ECC.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087232/b6172ej925iy6tk1w7y0_23B59D3D60547ACD88234FFBC112379C78048815.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087232/b6172ej925iy6tk1w7y0_23B59D3D60547ACD88234FFBC112379C78048815.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087234/lhff68h4gf7545rt2yj0_9A8A2F3178F418CF00061B4BA1CE7EF45580997F.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087234/lhff68h4gf7545rt2yj0_9A8A2F3178F418CF00061B4BA1CE7EF45580997F.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087235/ec5h8vskmqn11acmsmyx_41184200EE2778EE9B1AB689DECF6B520C23C1C0.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087235/ec5h8vskmqn11acmsmyx_41184200EE2778EE9B1AB689DECF6B520C23C1C0.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087236/q1vy1drd1hm96xzpkzaa_2D7553D4417002A50A4A1147B169CEBEA99E1B63.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087236/q1vy1drd1hm96xzpkzaa_2D7553D4417002A50A4A1147B169CEBEA99E1B63.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087237/ckjfidhb8e53h48fk9rq_B8B806908218878702BED6DB470075E5FB85FCAE.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087237/ckjfidhb8e53h48fk9rq_B8B806908218878702BED6DB470075E5FB85FCAE.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1496">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087238/c6mbabpsee4qxfexttf9_2717486DD697275094F185A3B9467E9F973476A4.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2087238/c6mbabpsee4qxfexttf9_2717486DD697275094F185A3B9467E9F973476A4.jpg" alt="XXXI Festivale - 2024" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 video-container mb-4">
+                            <div class="prtflo-bx2 hvr3 text-center1">
+									<a class="branco" href="/site/Albuns/1494-XXX Festivale - 2023" title="XXX Festivale - 2023" itemprop="url">
+                                        <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086817/y2pz5il1xi0uomeofwjd_08613F0F61AB773912816D93A49302A8E547A1C3.jpg" alt="XXX Festivale - 2023" itemprop="image" />
+                                    </a>
+                                    <div class="prtflo-inf">
+                                        <h4 itemprop="headline">
+                                            <a class="branco" href="/site/Albuns/1494-XXX Festivale - 2023" title="XXX Festivale - 2023" itemprop="url">
+                                                XXX Festivale - 2023
+                                            </a>
+                                        </h4>
+                                        <span class="cat">
+                                            <a href="/site/Albuns/1494-XXX Festivale - 2023" title="Abrir Album" itemprop="url">
+                                                16/01/2026
+                                            </a>
+                                        </span>
+
+                                        <div class="prtflo-btns">
+                                            <a class="rd50 rd-bg" data-fancybox="gallery@album[" ALB_CODIGO"]" href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086817/y2pz5il1xi0uomeofwjd_08613F0F61AB773912816D93A49302A8E547A1C3.jpg" title="" itemprop="url">
+                                                <i class="fa fa-search-plus"></i>
+                                            </a>
+                                            <a class="rd50 rd-bg" href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086817/y2pz5il1xi0uomeofwjd_08613F0F61AB773912816D93A49302A8E547A1C3.jpg" title="Download" itemprop="url">
+                                                <i class="fa fa-download"></i>
+                                            </a>
+                                            <a class="rd50 rd-bg" href="/site/Albuns/1494-XXX Festivale - 2023" onclick="$('#abrirAlbum-1494').click()" title="Abrir Album" itemprop="url">
+                                                <i class="fa fa-image"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086817/y2pz5il1xi0uomeofwjd_08613F0F61AB773912816D93A49302A8E547A1C3.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086817/y2pz5il1xi0uomeofwjd_08613F0F61AB773912816D93A49302A8E547A1C3.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086817/jlyiuhqtrkf3zg4ot1lo_EE7E15FE17587FD018F8798E049B761B5E27B0FC.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086817/jlyiuhqtrkf3zg4ot1lo_EE7E15FE17587FD018F8798E049B761B5E27B0FC.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086818/ycn3b9h6afk2j5vjht8b_FA6AD58323D256BAF579C5CDE03F603854EAE304.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086818/ycn3b9h6afk2j5vjht8b_FA6AD58323D256BAF579C5CDE03F603854EAE304.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086819/11hwhwu9zrwoxvg2yd41_51B358F5647DCF576CD96DE626E85C05BD5B8186.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086819/11hwhwu9zrwoxvg2yd41_51B358F5647DCF576CD96DE626E85C05BD5B8186.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086820/vge0iswf369f983jenjc_DE8A8D9BE61332A21C1544BAE6CFE8FACACB183D.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086820/vge0iswf369f983jenjc_DE8A8D9BE61332A21C1544BAE6CFE8FACACB183D.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086821/wauzzdkb481pz6ad39p8_A4ECB071D1E1E3364F8191EE5D5200DB9A0DD63B.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086821/wauzzdkb481pz6ad39p8_A4ECB071D1E1E3364F8191EE5D5200DB9A0DD63B.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086822/sfcm7g8zwhitt819r6z2_124266B51F007ACCECF5425E1ECC06AF9537CFF9.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086822/sfcm7g8zwhitt819r6z2_124266B51F007ACCECF5425E1ECC06AF9537CFF9.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086823/xcvpkpmd7stzqhvti6tq_EC7B55EED8B0CE5A6AFAC1242A49C7FF0A80672F.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086823/xcvpkpmd7stzqhvti6tq_EC7B55EED8B0CE5A6AFAC1242A49C7FF0A80672F.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086824/1izd2ppszwd1u058jwvh_B2C9A223860D7461F38EFD5B3D76A72AEF1CDDA5.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086824/1izd2ppszwd1u058jwvh_B2C9A223860D7461F38EFD5B3D76A72AEF1CDDA5.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086825/7rg2itr3807yyfy1soyt_71878FAF273B7E4D563244889F99FB3AFD1B92E2.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086825/7rg2itr3807yyfy1soyt_71878FAF273B7E4D563244889F99FB3AFD1B92E2.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086826/5b44jp1uy3042vl253pi_BEC8C67AB04A0A6922BD8A094DD44F19ACC83A8A.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086826/5b44jp1uy3042vl253pi_BEC8C67AB04A0A6922BD8A094DD44F19ACC83A8A.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086827/hq7uss0wlaguysnfjecw_579BA969576858B8CDF79E712068C8D2219D2C77.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086827/hq7uss0wlaguysnfjecw_579BA969576858B8CDF79E712068C8D2219D2C77.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086828/42dwoo8yxa6yki69gffh_237C5BB3096EA29FD5917DA68D5367590E816D4B.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086828/42dwoo8yxa6yki69gffh_237C5BB3096EA29FD5917DA68D5367590E816D4B.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086829/wx4w6z4y61k94w52dhyd_24E755C9C2345BB721F86048AF9976E080DEAA30.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086829/wx4w6z4y61k94w52dhyd_24E755C9C2345BB721F86048AF9976E080DEAA30.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086830/tqnjv5rps53fdy6udlr9_270145D84DB5199F574BF9B907EF416C4AADE3A3.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086830/tqnjv5rps53fdy6udlr9_270145D84DB5199F574BF9B907EF416C4AADE3A3.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1494">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086831/gre7u7tqem4tcf1shjlr_0E8898100EB5B83138E31FE89FABA7372C88B0C5.jpg" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086831/gre7u7tqem4tcf1shjlr_0E8898100EB5B83138E31FE89FABA7372C88B0C5.jpg" alt="XXX Festivale - 2023" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-sm-12 video-container mb-4">
+                            <div class="prtflo-bx2 hvr3 text-center1">
+									<a class="branco" href="/site/Albuns/1493-Festivale - 2022" title="Festivale - 2022" itemprop="url">
+                                        <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086604/35siurl6mb3buwg7znw8_atende10.png" alt="Festivale - 2022" itemprop="image" />
+                                    </a>
+                                    <div class="prtflo-inf">
+                                        <h4 itemprop="headline">
+                                            <a class="branco" href="/site/Albuns/1493-Festivale - 2022" title="Festivale - 2022" itemprop="url">
+                                                Festivale - 2022
+                                            </a>
+                                        </h4>
+                                        <span class="cat">
+                                            <a href="/site/Albuns/1493-Festivale - 2022" title="Abrir Album" itemprop="url">
+                                                15/01/2026
+                                            </a>
+                                        </span>
+
+                                        <div class="prtflo-btns">
+                                            <a class="rd50 rd-bg" data-fancybox="gallery@album[" ALB_CODIGO"]" href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086604/35siurl6mb3buwg7znw8_atende10.png" title="" itemprop="url">
+                                                <i class="fa fa-search-plus"></i>
+                                            </a>
+                                            <a class="rd50 rd-bg" href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086604/35siurl6mb3buwg7znw8_atende10.png" title="Download" itemprop="url">
+                                                <i class="fa fa-download"></i>
+                                            </a>
+                                            <a class="rd50 rd-bg" href="/site/Albuns/1493-Festivale - 2022" onclick="$('#abrirAlbum-1493').click()" title="Abrir Album" itemprop="url">
+                                                <i class="fa fa-image"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086604/35siurl6mb3buwg7znw8_atende10.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086604/35siurl6mb3buwg7znw8_atende10.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086604/l2p0mwrqstgqz2vjy8mb_atende11.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086604/l2p0mwrqstgqz2vjy8mb_atende11.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086605/jqx73x528ni4cfrm5pv1_atende9.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086605/jqx73x528ni4cfrm5pv1_atende9.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086607/c3vbhfl6u0rnnfbciic6_atende7.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086607/c3vbhfl6u0rnnfbciic6_atende7.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086606/i6rg5bfd5umxhkcir5b0_atende8.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086606/i6rg5bfd5umxhkcir5b0_atende8.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086608/vwzw6oixy4yrlqqhxzdw_atende6.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086608/vwzw6oixy4yrlqqhxzdw_atende6.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086609/uzjiuaj2ombp59r5vnhp_atende5.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086609/uzjiuaj2ombp59r5vnhp_atende5.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086610/gvp8xofu89z4m16gxfwg_atende4.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086610/gvp8xofu89z4m16gxfwg_atende4.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086611/6n8zj4wqd0yogcpd7fog_atende3.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086611/6n8zj4wqd0yogcpd7fog_atende3.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086613/n2etn0bk9h8wu0zsgx1v_atende1.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086613/n2etn0bk9h8wu0zsgx1v_atende1.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086612/7jj5fwa67zbdbxo23v93_atende2.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086612/7jj5fwa67zbdbxo23v93_atende2.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086614/2urrjsa28t5fzcey370h_atende.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086614/2urrjsa28t5fzcey370h_atende.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086615/84a992mt51cxuc9uy3qg_atende16.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086615/84a992mt51cxuc9uy3qg_atende16.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086616/7050ewz5nzasn3wsfygk_atende15.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086616/7050ewz5nzasn3wsfygk_atende15.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086617/p72h79lgrp3erxokd3sf_atende14.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086617/p72h79lgrp3erxokd3sf_atende14.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086618/nbnlirtyjjgzncaht2ho_atende13.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086618/nbnlirtyjjgzncaht2ho_atende13.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+                                        <noscript class="alb-1493">
+                                            <div style="display:none;">
+                                                <a href="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086619/qfxs6mpy9tkmm9nbl02k_atende12.png" data-fancybox="gallery@album[" ALB_CODIGO"]" title="" itemprop="url">
+                                                    <img src="https://sp1-object.adentro.com.br/sites/1820/Albuns/2086619/qfxs6mpy9tkmm9nbl02k_atende12.png" alt="Festivale - 2022" />
+                                                </a>
+                                            </div>
+                                        </noscript>
+
+                            </div>
+                        </div>
+                </div>
+            </div>
+
+            <div class="text-center1">
+                <a class="loadmore-right waves-effect waves-button btn btn-warning px-4 py-2 fw-bold" href="/site/albuns">+ Albuns</a>
+            </div>
+        </div>
+    </div>
+
+<script>
+    function carregarImagens(codigo) {
+        $('.alb-' + codigo).each(function () {
+            $(this).replaceWith(function () {
+                return this.textContent || this.innerText;
+            });
+        });
+        $('[data-fancybox="gallery' + codigo + '"]').fancybox();
+        $('[data-fancybox="gallery' + codigo + '"]')[0].click();
+    }
+</script>
+
+
+        </div>
+    </div>
+    <div class="rowabase r-8">
+        <div class="container">
+
+
+
+
+
+	<div class="col-md-12 col-sm-12">
+		<div class="acx5-titulo-linha">
+			<div class="acx5-titulo-esquerda">
+				<h2 class="titulo-noticias-grande marginbottom14">
+					<i class="fa-regular fa-file-lines margin10px"></i>
+					TRANSPARÊNCIA FISCAL
+				</h2>
+			</div>
+		</div>
+	
+		<div class="acx5-wrapper">
+			<div class="acx5-container">
+				<div class="row">
+	
+					<!-- BLOCO GRANDE -->
+					<div class="col-md-4 col-sm-12 acx5-item-large">
+						<a href="https://radardatransparencia.atricon.org.br/index.html" target="_blank">
+							<img src="/site/Layout/2025/images/Bannersparatransparencia/transparencia-publica.png"
+								alt="Transparência Pública" />
+						</a>
+					</div>
+	
+					<!-- BLOCOS MENORES -->
+					<div class="col-md-8 col-sm-12">
+						<div class="acx5-list-small">
+	
+							<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+								<a href="https://atendimento.receita.rs.gov.br/informativos-pit" target="_blank">
+									<img src="/site/Layout/2025/images/Bannersparatransparencia/PIT.png"
+										alt="Informativo PIT" />
+								</a>
+							</div>
+	
+							<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+								<a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank">
+									<img src="/site/Layout/2025/images/Bannersparatransparencia/ICMS.png"
+										alt="Devolve ICMS" />
+								</a>
+							</div>
+							
+							<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+								<a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa"
+								target="_blank">
+									<img src="/site/Layout/2025/images/Bannersparatransparencia/Fundobrancoinscritos.png"
+										alt="ICMS - Dívida Ativa" />
+								</a>
+							</div>
+								<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+									<a href="https://rolante.rs.gov.br/site/conteudos/7127-pspan-styl" target="_blank">
+										<img src="/site/Layout/2025/images/Bannersparatransparencia/sic.png"
+											alt="SIC" />
+									</a>
+								</div>
+							
+							
+							<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+								<a href="https://atendimento.receita.rs.gov.br/informativos-pit" target="_blank">
+									<img src="/site/Layout/2025/images/Bannersparatransparencia/receita-estadual.png"
+										alt="Receita Certa" />
+								</a>
+							</div>
+	
+							<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+								<a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx"
+								target="_blank">
+									<img src="/site/Layout/2025/images/Bannersparatransparencia/receita.png"
+										alt="ICMS - Dívida Ativa" />
+								</a>
+							</div>
+	
+						</div>
+					</div>
+	
+				</div>
+			</div>
+		</div>
+	</div>
+
+        </div>
+    </div>
+
+        </section>
+    </div>
+    <!-- Fim  Layout -->
+    <!-- Primary Footer -->
+
+
+<footer id="footer" class="footer">
+
+    <footer class="rodape-1780">
+	
+		<div class="rodape-1780-mapasite">
+			<a href="/site/mapasite" class="btn-mapasite">
+				<i class="fa-solid fa-sitemap"></i>
+				Mapa do Site
+			</a>
+		</div>
+	
+        <div class="container">
+            <div class="row align-items-center text-center1 text-md-start">
+
+                <!-- ESQUERDA -->
+                <div class="col-md-4 rodape-1780-left">
+                    <div class="rodape-1780-icon">
+                        <i class="fa-classic fa-solid fa-building-columns"></i>
+                    </div>
+
+                    <div class="rodape-1780-orgao">
+                        <span class="rodape-1780-tipo">Prefeitura Municipal de</span>
+                        <h4>ROLANTE - RS</h4>
+                    </div>
+
+                    <p class="rodape-1780-endereco">
+                        Avenida Getulio Vargas, N&#186; 110, Centro
+                    </p>
+                </div>
+
+                <!-- CENTRO -->
+                <div class="col-md-4 rodape-1780-center text-center">
+                    <img class="rodape-1780-brasao"
+                         src="/site/Brasoes/1820/rodape.png"
+                         alt="ROLANTE - RS" />
+
+                    <h4 class="mt-3">
+                        Prefeitura Municipal de<br />
+                        ROLANTE - RS
+                    </h4>
+
+                    <div class="rodape-1780-social mt-3">
+                        <a href='https://www.facebook.com/share/18Mk1whfF6/?mibextid=wwXIfr'><i class="fa fa-facebook"></i></a>
+                        <a href='https://www.instagram.com/prefeiturarolante/'><i class="fa fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- DIREITA -->
+                <div class="col-md-4 rodape-1780-right text-md-end">
+                    <div class="rodape-1780-icon">
+                        <i class="fa-classic fa-regular fa-comments"></i>
+                    </div>
+
+						<h3 class="rodape-1780-fale">
+															FALE COM A PREFEITURA
+						</h3>
+
+                    <div class="rodape-1780-contato">
+                        <div class="rodape-1780-fone">
+                            51 3547-1188
+                        </div>
+
+                        <div class="rodape-1780-email">
+                            administracao@rolante.rs.gov.br
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+		
+
+        <!-- FAIXA INFERIOR -->
+        <div class="footer-bottom text-center1">
+            <strong>Horário de Atendimento:</strong>
+            Segunda a quinta-feira: 8h &#224;s 12h Sexta-feira: 8h &#224;s 13h
+        </div>
+    </footer>
+
+
+
+
+
+
+    <!-- Modal de inscrição (comum aos dois) -->
+    <div id="modal-feed" class="modal fade" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <form action="/site/HOME/FEED" method="POST">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                        <h4 class="modal-title">INFORME SEU ENDEREÇO DE E-MAIL</h4>
+                    </div>
+                    <div class="modal-body">
+                        <input name="EMAIL" required="required" type="email" class="form-control" placeholder="E-MAIL">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-default" data-dismiss="modal">FECHAR</button>
+                        <button type="submit" class="btn btn-primary">CONFIRMAR</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+	<div class="footer-sec footer-sec-abase drk-bg3">
+        <div class="container d-flex align-items-center justify-content-between flex-wrap">
+            <div class="abase-logo">
+                <a href="http://www.abase.com.br" target="_blank">
+                    <img src="/site/Layout/images/logo-abaseb.png" alt="Logo da Abase" />
+                </a>
+            </div>
+            <div class="abase-info text-center1 mx-auto">
+                <p>Todos os direitos reservados 2026 © Abase Sistemas e Soluções LTDA</p>
+                <p>
+                    Desenvolvido por 
+                    <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Soluções Ltda</a>
+                </p>
+                <p>
+                    <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">
+                        Nossa Política de Privacidade
+                    </a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+
+</footer>
+
+
+
+
+
+
+    <!-------------- Fim Rodapé --------------->
+    <!-- Modal -->
+    
+
+    
+	
+	
+	
+	<script src="/site/Layout/2025/js/abase.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/jquery.min.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/bootstrap.min.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/highcharts.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/exporting.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/highcharts-more.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/plugins.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/chrt-int2.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/particle-int.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/main.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/calendario.js?v=639319240216593126" type="text/javascript"></script>
+	<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+	<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+	
+	
+	<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+	<script>
+		new window.VLibras.Widget('https://vlibras.gov.br/app');
+	</script>
+	<script>
+		// botão do VLibras fica em shadow DOM, CSS da página não alcança; injeta o estilo dentro dele
+		(function () {
+			var tentativas = 0;
+			var timer = setInterval(function () {
+				var host = document.getElementById('vlibras-access-wrapper');
+				if (host && host.shadowRoot) {
+					var style = document.createElement('style');
+					style.textContent = '#vlibras-access { top: calc(70vh - 20px) !important; }';
+					host.shadowRoot.appendChild(style);
+					clearInterval(timer);
+				} else if (++tentativas > 50) {
+					clearInterval(timer);
+				}
+			}, 200);
+		})();
+	</script>
+	
+
+	<!-- Script do Slick -->
+	<script>
+	$(document).ready(function(){
+		$('.banner-slick').slick({
+			dots: false,
+			arrows: true,
+			infinite: true,
+			autoplay: true,
+			autoplaySpeed: 4000,
+			slidesToShow: 1,
+			slidesToScroll: 1,
+			adaptiveHeight: true,
+			prevArrow: '<button type="button" class="slick-prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white" viewBox="0 0 24 24"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>',
+			nextArrow: '<button type="button" class="slick-next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white" viewBox="0 0 24 24"><path d="M8.59 16.59 13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>'
+		});
+	});
+	</script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const images = document.querySelectorAll(".hstry-feat-pstt img, .hstry-ffeat-pstt img , .prtf-bx4 img");
+            const lightbox = document.getElementById("lightbox");
+            const lightboxImg = document.getElementById("lightbox-img");
+            const prevBtn = document.getElementById("prevBtn");
+            const nextBtn = document.getElementById("nextBtn");
+
+            let scale = 1;
+            let currentIndex = 0;
+            let startX = 0;
+            let endX = 0;
+            let diffX = 0;
+            let isDragging = false;
+
+            let imageList = Array.from(images);
+
+            function showImage(index) {
+                if (!imageList[index]) return;
+                scale = 1;
+                currentIndex = index;
+                lightboxImg.src = imageList[currentIndex].src;
+                lightboxImg.style.transform = `scale(${scale})`;
+                lightbox.style.display = "flex";
+            }
+
+            images.forEach((img, index) => {
+                img.addEventListener("click", function () {
+                    showImage(index);
+                });
+            });
+
+            const lupaBotoes = document.querySelectorAll(".img-open");
+            lupaBotoes.forEach(btn => {
+                btn.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    const img = this.closest(".prtf-bx4").querySelector("img");
+                    const index = imageList.indexOf(img);
+                    if (index !== -1) {
+                        showImage(index);
+                    }
+                });
+            });
+
+            const closeBtn = document.getElementById("closeBtn");
+            closeBtn.addEventListener("click", function () {
+                lightbox.style.display = "none";
+            });
+
+            lightboxImg.addEventListener("click", function () {
+                scale += 0.5;
+                if (scale > 2) scale = 1;
+                this.style.transform = `scale(${scale})`;
+            });
+
+            lightbox.addEventListener("click", function (event) {
+                if (event.target === lightbox) {
+                    lightbox.style.display = "none";
+                }
+            });
+
+            prevBtn.addEventListener("click", function (e) {
+                e.stopPropagation();
+                currentIndex = (currentIndex - 1 + imageList.length) % imageList.length;
+                showImage(currentIndex);
+            });
+
+            nextBtn.addEventListener("click", function (e) {
+                e.stopPropagation();
+                currentIndex = (currentIndex + 1) % imageList.length;
+                showImage(currentIndex);
+            });
+
+            // Funcionalidade de arraste com transição suave
+            lightboxImg.addEventListener("touchstart", function (e) {
+                startX = e.changedTouches[0].pageX;
+                isDragging = true;
+            });
+
+            lightboxImg.addEventListener("touchmove", function (e) {
+                if (!isDragging) return;
+                endX = e.changedTouches[0].pageX;
+                diffX = endX - startX;
+                lightboxImg.style.transition = "none"; // Remove a transição ao arrastar
+                lightboxImg.style.transform = `translateX(${diffX}px)`; // Move a imagem com o arrasto
+            });
+
+            lightboxImg.addEventListener("touchend", function (e) {
+                isDragging = false;
+                if (Math.abs(diffX) > 100) { // Se o arrasto foi longo o suficiente
+                    if (diffX > 0) { // Arrastou para a direita
+                        currentIndex = (currentIndex - 1 + imageList.length) % imageList.length;
+                    } else { // Arrastou para a esquerda
+                        currentIndex = (currentIndex + 1) % imageList.length;
+                    }
+                    showImage(currentIndex);
+                } else {
+                    // Se o arrasto não for longo o suficiente, volta para o lugar original
+                    lightboxImg.style.transition = "transform 0.3s ease-in-out";
+                    lightboxImg.style.transform = `translateX(0)`;
+                }
+            });
+
+            // Para desktop, adicionar o comportamento de arraste com o mouse
+            lightboxImg.addEventListener("mousedown", function (e) {
+                startX = e.pageX;
+                isDragging = true;
+                lightboxImg.style.transition = "none"; // Remove a transição ao arrastar
+            });
+
+            lightboxImg.addEventListener("mousemove", function (e) {
+                if (!isDragging) return;
+                endX = e.pageX;
+                diffX = endX - startX;
+                lightboxImg.style.transform = `translateX(${diffX}px)`; // Move a imagem com o arrasto
+            });
+
+            lightboxImg.addEventListener("mouseup", function () {
+                isDragging = false;
+                if (Math.abs(diffX) > 100) { // Se o arrasto foi longo o suficiente
+                    if (diffX > 0) { // Arrastou para a direita
+                        currentIndex = (currentIndex - 1 + imageList.length) % imageList.length;
+                    } else { // Arrastou para a esquerda
+                        currentIndex = (currentIndex + 1) % imageList.length;
+                    }
+                    showImage(currentIndex);
+                } else {
+                    // Se o arrasto não for longo o suficiente, volta para o lugar original
+                    lightboxImg.style.transition = "transform 0.3s ease-in-out";
+                    lightboxImg.style.transform = `translateX(0)`;
+                }
+            });
+
+            lightboxImg.addEventListener("mouseleave", function () {
+                if (isDragging) {
+                    isDragging = false;
+                    lightboxImg.style.transition = "transform 0.3s ease-in-out";
+                    lightboxImg.style.transform = `translateX(0)`;
+                }
+            });
+        });
+    </script>
+
+
+	<script>
+		document.addEventListener("DOMContentLoaded", function() {
+			// Função para aumentar a fonte
+			function aumentarFonte() {
+				document.querySelectorAll("body *").forEach(function(el) {
+					// Pega o tamanho atual da fonte
+					let style = window.getComputedStyle(el, null).getPropertyValue('font-size');
+					let currentSize = parseFloat(style);
+		
+					// Aumenta 10%
+					el.style.fontSize = (currentSize * 1.1) + "px";
+				});
+			}
+		
+			// Função para diminuir a fonte
+			function diminuirFonte() {
+				document.querySelectorAll("body *").forEach(function(el) {
+					let style = window.getComputedStyle(el, null).getPropertyValue('font-size');
+					let currentSize = parseFloat(style);
+					el.style.fontSize = (currentSize / 1.1) + "px"; // reduz ~10%
+				});
+			}
+		
+			// Exemplo de uso: botões com id="aumentar" e id="diminuir"
+			const btnAumentar = document.getElementById("aumentar");
+			if (btnAumentar) btnAumentar.addEventListener("click", aumentarFonte);
+			
+			const btnDiminuir = document.getElementById("diminuir");
+			if (btnDiminuir) btnDiminuir.addEventListener("click", diminuirFonte);
+			
+			// menu mobile usa ids proprios porque id repetido so liga no primeiro elemento
+			const btnAumentarMobile = document.getElementById("aumentar_mobile");
+			if (btnAumentarMobile) btnAumentarMobile.addEventListener("click", aumentarFonte);
+			
+			const btnDiminuirMobile = document.getElementById("diminuir_mobile");
+			if (btnDiminuirMobile) btnDiminuirMobile.addEventListener("click", diminuirFonte);
+			
+		});
+	</script>
+
+
+
+<script>
+	document.addEventListener("DOMContentLoaded", function () {
+		// Restaurar alto contraste ao carregar
+		if (localStorage.getItem("altoContraste") === "ativo") {
+			document.documentElement.classList.add("modo-contraste");
+		}
+		
+		let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+		let lendoMensagemDeAtivacao = false;
+	
+		const botaoAlternar = document.getElementById('botaoAlternar');
+		const botaoAlternarDesktop = document.querySelector('.tpbr2 #botaoAlternar') 
+								|| document.querySelector('.tpbr2 li:has(.fa-eye)');
+		const icone = botaoAlternar ? botaoAlternar.querySelector('i') : null;
+		const altoContraste = document.getElementById('altocontraste');
+		const altoContrasteMobile = document.getElementById('altocontraste_mobile');
+		
+		// --- Ativar/desativar leitura ---
+		if (botaoAlternar) {
+			botaoAlternar.addEventListener('click', (evento) => {
+				evento.preventDefault();
+				leituraAtivada = !leituraAtivada;
+				localStorage.setItem('leituraAtivada', leituraAtivada);
+				if (icone) icone.className = leituraAtivada ? "fa fa-eye-slash" : "fa fa-eye";
+				lerMensagemDeAtivacao(`Leitor de texto ${leituraAtivada ? "ativado" : "desativado"}`);
+			});
+		}
+		
+		if (botaoAlternarDesktop) {
+			botaoAlternarDesktop.addEventListener('click', (evento) => {
+				evento.preventDefault();
+				leituraAtivada = !leituraAtivada;
+				localStorage.setItem('leituraAtivada', leituraAtivada);
+				const iconeDesktop = botaoAlternarDesktop.querySelector('i');
+				if (iconeDesktop) iconeDesktop.className = leituraAtivada ? "fa fa-eye-slash" : "fa fa-eye";
+				lerMensagemDeAtivacao(`Leitor de texto ${leituraAtivada ? "ativado" : "desativado"}`);
+			});
+		}
+	
+		// --- Alto contraste ---
+		function alternarAltoContraste() {
+			document.documentElement.classList.toggle("modo-contraste");
+		
+			if (document.documentElement.classList.contains("modo-contraste")) {
+				localStorage.setItem("altoContraste", "ativo");
+			} else {
+				localStorage.removeItem("altoContraste");
+			}
+		
+			const modo = document.documentElement.classList.contains("modo-contraste") ? "ativado" : "desativado";
+			if (leituraAtivada) lerMensagemDeAtivacao(`Modo alto contraste ${modo}`);
+		}
+		
+		if (altoContraste) {
+			altoContraste.addEventListener('click', alternarAltoContraste);
+		}
+		
+		// id proprio no mobile porque getElementById so enxerga o primeiro elemento
+		if (altoContrasteMobile) {
+			altoContrasteMobile.addEventListener('click', alternarAltoContraste);
+		}
+
+
+		
+	
+		function lerTexto(texto) {
+			const fala = new SpeechSynthesisUtterance(texto);
+			speechSynthesis.speak(fala);
+		}
+	
+		function lerMensagemDeAtivacao(mensagem) {
+			lendoMensagemDeAtivacao = true;
+			const fala = new SpeechSynthesisUtterance(mensagem);
+			fala.onend = () => lendoMensagemDeAtivacao = false;
+			speechSynthesis.cancel();
+			speechSynthesis.speak(fala);
+		}
+	
+		// --- Leitura por mouseover ---
+		document.addEventListener('mouseover', (evento) => {
+			if (leituraAtivada && !lendoMensagemDeAtivacao) {
+				const texto = evento.target.textContent || evento.target.alt || "";
+				if (texto.trim()) {
+					speechSynthesis.cancel();
+					lerTexto(texto);
+				}
+			}
+		});
+	
+		document.addEventListener('mouseout', () => {
+			if (leituraAtivada && !lendoMensagemDeAtivacao) {
+				speechSynthesis.cancel();
+			}
+		});
+	});
+</script>
+
+	
+<script>
+    $(document).ready(function () {
+        const $pesquisa = $("#pesquisa-wrapper");
+
+        // Abrir pesquisa
+        $("#abrir-pesquisa").on("click", function (e) {
+            e.preventDefault();
+            $pesquisa.fadeIn(200);
+        });
+
+        // Fechar no botão X
+        $("#fechar-pesquisa").on("click", function () {
+            $pesquisa.fadeOut(200);
+        });
+
+        // Fechar ao clicar fora da área
+        $(document).on("mouseup", function (e) {
+            if (!$pesquisa.is(e.target) && $pesquisa.has(e.target).length === 0 && $pesquisa.is(":visible")) {
+                $pesquisa.fadeOut(200);
+            }
+        });
+    });
+</script>
+
+<script>
+    $(document).ready(function () {
+		if ($.isFunction($.fn.enscroll)) {
+			$(".rsnp-mnu > ul").enscroll("destroy");
+		}
+        // Toggle do menu mobile
+        $(".rspn-mnu-btn").on("click", function (e) {
+            e.stopPropagation(); // Impede o clique de propagar pro document
+            var menu = $(".rsnp-mnu");
+            if (menu.is(":visible")) {
+                menu.fadeOut(200);
+                $("body").removeClass("menu-aberto");
+            } else {
+                menu.fadeIn(200);
+                $("body").addClass("menu-aberto");
+            }
+        });
+
+        // Fecha o menu ao clicar no botão de fechar
+        $(".rspn-mnu-cls").on("click", function () {
+            $(".rsnp-mnu").fadeOut(200);
+            $("body").removeClass("menu-aberto");
+        });
+
+        // Fecha o menu ao clicar fora dele
+        $(document).on("click", function (e) {
+            var target = $(e.target);
+            if (
+                !target.closest(".rsnp-mnu").length && // Não clicou dentro do menu
+                !target.closest(".rspn-mnu-btn").length // Nem no botão de abrir
+            ) {
+                $(".rsnp-mnu").fadeOut(200);
+                $("body").removeClass("menu-aberto");
+            }
+        });
+
+        // Evita que cliques dentro do menu fechem ele
+        $(".rsnp-mnu").on("click", function (e) {
+            e.stopPropagation();
+        });
+
+        // Ao clicar no menu principal (sem link), abrir submenu e filhos automaticamente
+        $(".mbl-item-com-submenu > .mbl-link").on("click", function (e) {
+            e.preventDefault();
+
+            var dropdown = $(this).next(".mbl-dropdown");
+
+            // Fecha todos os outros dropdowns e submenus
+            $(".mbl-dropdown").not(dropdown).slideUp();
+            $(".mbl-submenu-list").slideUp();
+
+            // Abre este submenu
+            dropdown.slideToggle();
+
+            // Também abre todos os sub-submenus dentro dele
+            dropdown.find(".mbl-submenu-list").slideDown();
+        });
+
+        // Submenus com filhos - o link navega normalmente, mas também abre/fecha os filhos
+        $(".mbl-submenu.has-submenu > a").on("click", function (e) {
+            var sub = $(this).next(".mbl-submenu-list");
+            $(".mbl-submenu-list").not(sub).slideUp();
+            sub.slideToggle();
+        });
+		
+		// Botão "X" dentro do menu mobile fecha o menu
+		$(".rspn-mnu-cls-x").on("click", function () {
+			$(".rsnp-mnu").fadeOut(200);
+			$("body").removeClass("menu-aberto");
+		});
+
+    });
+	
+</script>
+
+
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+		const submenus = document.querySelectorAll('.styl8-menu ul li ul');
+	
+		submenus.forEach(menu => {
+			const parent = menu.parentElement;
+	
+			parent.addEventListener('mouseenter', () => {
+				const rect = menu.getBoundingClientRect();
+				const windowWidth = window.innerWidth;
+	
+				// Se o submenu passar da borda direita → abre para a esquerda
+				if (rect.right > windowWidth) {
+					menu.classList.add('inverte-lado');
+				} else {
+					menu.classList.remove('inverte-lado');
+				}
+			});
+	
+			// Garante que a posição é recalculada quando o mouse sai e volta
+			parent.addEventListener('mouseleave', () => {
+				menu.classList.remove('inverte-lado');
+			});
+		});
+	});
+	
+	document.addEventListener("DOMContentLoaded", function() {
+    const imgs = document.querySelectorAll('img[data-src]');
+    const obs = new IntersectionObserver((entries, observer) => {
+			entries.forEach(e => {
+				if (e.isIntersecting) {
+					e.target.src = e.target.dataset.src;
+					observer.unobserve(e.target);
+				}
+			});
+		});
+		imgs.forEach(img => obs.observe(img));
+	});
+
+</script>
+
+<script>
+	// Evita repaints desnecessários durante o scroll
+	let ticking = false;
+	window.addEventListener('scroll', function() {
+	if (!ticking) {
+		window.requestAnimationFrame(function() {
+		ticking = false;
+		});
+		ticking = true;
+	}
+	});
+	
+	// Desativa animações enquanto a aba estiver em segundo plano
+	document.addEventListener('visibilitychange', function() {
+	if (document.hidden) {
+		document.body.classList.add('paused');
+	} else {
+		document.body.classList.remove('paused');
+	}
+	});
+	
+	// Habilita aceleração GPU em elementos animados visíveis
+	const animatedEls = document.querySelectorAll('.animated, .banner, .fade-in');
+	const observer = new IntersectionObserver(entries => {
+	entries.forEach(entry => {
+		if (entry.isIntersecting) {
+		entry.target.style.willChange = 'transform, opacity';
+		entry.target.style.transform = 'translateZ(0)';
+		} else {
+		entry.target.style.willChange = 'auto';
+		entry.target.style.transform = '';
+		}
+	});
+	});
+	animatedEls.forEach(el => observer.observe(el));
+	
+	// Ativa lazy-loading em imagens e vídeos antigos
+	document.addEventListener("DOMContentLoaded", function() {
+	document.querySelectorAll('img, iframe, video').forEach(el => {
+		if (!el.hasAttribute('loading')) {
+		el.setAttribute('loading', 'lazy');
+		}
+		el.decoding = 'async';
+	});
+	});
+	
+</script>
+
+<script>
+$(document).ready(function () {
+    $('#carouselNoticiasDestaque').carousel({
+        interval: 7000,
+        pause: 'hover'
+    });
+});
+</script>
+
+<script>
+	$(window).on('load', function () {
+		if ($('#myModal').length) {
+			$('#myModal').modal('show');
+			setTimeout(function () { $('#myModal').modal('hide'); }, 30000);
+		}
+	});
+</script>
+
+<script>
+    function rolar(id) {
+        var elemento = document.getElementById(id);
+        if (elemento) {
+            elemento.scrollIntoView({ behavior: 'smooth' });
+        }
+    }
+</script>
+
+<!-- Aviso de cookies (layouts 2025) - autocontido: markup, estilo e script no proprio bloco -->
+<div id="avisoCookies2025" class="aviso-cookies-2025" role="region" aria-label="Aviso de cookies" hidden>
+    <i class="fa-solid fa-cookie-bite aviso-cookies-2025__icone" aria-hidden="true"></i>
+    <div class="aviso-cookies-2025__texto">
+        <p>Usamos cookies para melhorar sua experiência de navegação neste site.</p>
+        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank" rel="noopener">Política de Privacidade</a>
+    </div>
+    <button type="button" class="aviso-cookies-2025__btn" aria-label="Aceitar e fechar">Aceitar</button>
+</div>
+
+<style>
+    .aviso-cookies-2025 {
+        position: fixed;
+        left: 24px;
+        bottom: 24px;
+        z-index: 9999;
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        max-width: 420px;
+        padding: 20px;
+        border-radius: 14px;
+        background: #1f2430;
+        color: #e8eaee;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, .28);
+        font-size: 14px;
+        line-height: 1.5;
+        opacity: 0;
+        transform: translateY(16px);
+        transition: opacity .25s ease, transform .25s ease;
+    }
+
+        /* o display:flex acima vence o [hidden] do bootstrap, entao a regra abaixo e necessaria */
+        .aviso-cookies-2025[hidden] {
+            display: none;
+        }
+
+        .aviso-cookies-2025.is-visivel {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    .aviso-cookies-2025__icone {
+        flex-shrink: 0;
+        margin-top: 2px;
+        font-size: 22px;
+        color: #f0b429;
+    }
+
+    .aviso-cookies-2025__texto p {
+        margin: 0 0 4px;
+        color: inherit;
+    }
+
+    .aviso-cookies-2025__texto a {
+        color: #9cc4ff;
+        text-decoration: underline;
+    }
+
+        .aviso-cookies-2025__texto a:hover,
+        .aviso-cookies-2025__texto a:focus {
+            color: #c7ddff;
+        }
+
+    .aviso-cookies-2025__btn {
+        flex-shrink: 0;
+        align-self: center;
+        padding: 10px 22px;
+        border: 0;
+        border-radius: 8px;
+        background: #fff;
+        color: #1f2430;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background .2s ease;
+    }
+
+        .aviso-cookies-2025__btn:hover,
+        .aviso-cookies-2025__btn:focus {
+            background: #d8dbe2;
+        }
+
+    @media (max-width: 575px) {
+        .aviso-cookies-2025 {
+            left: 12px;
+            right: 12px;
+            bottom: 12px;
+            max-width: none;
+            flex-wrap: wrap;
+        }
+
+        .aviso-cookies-2025__btn {
+            width: 100%;
+        }
+    }
+
+    /* respeita usuario que pediu menos animacao no sistema */
+    @media (prefers-reduced-motion: reduce) {
+        .aviso-cookies-2025 {
+            transition: none;
+        }
+    }
+</style>
+
+<script>
+    (function () {
+        var CHAVE = "avisoCookies2025";
+        var aviso = document.getElementById("avisoCookies2025");
+
+        if (!aviso) return;
+
+        var botao = aviso.querySelector(".aviso-cookies-2025__btn");
+        var aceito = false;
+
+        // modo anonimo/storage bloqueado lanca excecao na leitura
+        try {
+            aceito = localStorage.getItem(CHAVE) === "1";
+        } catch (e) { }
+
+        if (aceito) return;
+
+        aviso.hidden = false;
+        requestAnimationFrame(function () {
+            aviso.classList.add("is-visivel");
+        });
+
+        botao.addEventListener("click", function () {
+            aviso.classList.remove("is-visivel");
+            setTimeout(function () { aviso.hidden = true; }, 250);
+
+            try {
+                localStorage.setItem(CHAVE, "1");
+            } catch (e) { }
+        });
+    })();
+</script>
+
+
+</body>
+
+</html>
+
+

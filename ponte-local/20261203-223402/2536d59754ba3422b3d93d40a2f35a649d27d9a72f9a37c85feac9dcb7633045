@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	<link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>	<title>Prefeitura Municipal de Imbituva</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+	<meta http-equiv="Content-Language" content="PT-BR" />
+	<meta name="keywords" content="Imbituva, Imbituva pr, Prefeitura de Imbituva, Prefeitura do Municipio de Imbituva, Prefeitura Municipal de Imbituva" />
+	<meta name="author" content="Rafael Okamoto - Ingï¿½ Digital Ltda. - www.ingadigital.com.br" />
+	<meta name="URL" content="https://imbituva.pr.gov.br" />
+	<meta name="language" content="portuguese" />
+	<meta name="revisit-after" content="2 days" />
+	<meta name="document-state" content="Dynamic" />
+	<meta name="document-distribution" content="Global" />
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" type="text/css" href="https://www.controlemunicipal.com.br/site/prefeitura/css/azul_vermelho.css" />
+	<link rel="stylesheet" type="text/css" href="https://imbituva.pr.gov.br/styles.css" />
+	<link rel="stylesheet" type="text/css" href="https://imbituva.pr.gov.br/menu.css" />
+	<link id="page_favicon" href="https://imbituva.pr.gov.br/images/favicon.png" rel="icon" type="image/x-icon" />
+	<link rel="stylesheet" type="text/css" href="https://imbituva.pr.gov.br/cookie/style.css">
+	<link href="https://www.controlemunicipal.com.br/site/prefeitura/css/lightbox.css" rel="stylesheet" type="text/css" />
+
+</head>
+
+
+
+<body>
+
+	<header>
+		<div class="cookie-container">
+    <p class="cookie-txt">
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a <a href="https://imbituva.pr.gov.br/index.php?sessao=p0" style="line-height: 2; text-decoration:underline">politica de privacidade</a>?
+    </p>
+    <button class="cookie-btn">Sim</button>
+    <button onclick="parentNode.remove()" class="cookie-btn">N&atilde;o</button>
+</div>
+
+<script src="main.js"></script>
+
+<div class="div-botoes-laterais2" id="div-botoes-laterais2">
+    <div class="acessibilidade-topo acessibilidade">
+        <div class="space"></div>
+        <div class="acessibilidade-icon">
+            <p>Acessibilidade</p>
+        </div>
+        <div class="font-topo location-AB">
+            <button onClick="fonte('a');"><strong>A+</strong></button>
+            <button onClick="fonte('d');"><strong>A-</strong></button>
+            <button onClick="fonte('n');"><strong>A</strong></button>
+        </div>
+        <div class="contraste-topo">
+            <button class="button-acessibilidade" id="item_altocontraste" onClick="alto_contraste('https://imbituva.pr.gov.br/css/contraste.css')" title="Ativar/desativar a alto contraste no site"><i class="fa fa-adjust" aria-hidden="true"></i></a>
+        </div>
+        <div class="top-libras">
+            <span class="dropVlibras acessibilidade">
+                <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank">
+                    <i class="fa fa-sign-language acessibilidade" aria-hidden="true"></i>
+                </a>
+                <div class="dropVlibras-content">
+                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                        <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                    </a>
+                    <p class="infoVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                    </p>
+                </div>
+            </span>
+        </div>
+    </div>
+</div>
+
+
+<style>
+    .fa-sign-language {
+        color: #000000;
+        font-size: 20px;
+    }
+
+    .acessibilidade-topo {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 20px;
+    }
+
+    .acessibilidade-topo button{
+        background-color: transparent;
+    }
+
+
+    .div-botoes-laterais2 {
+        position: fixed;
+        right: 94%;
+        top: 140px;
+        z-index: 999;
+        background: #eeeeeeb3;
+        width: 115px;
+        height: auto;
+        border: solid;
+        border-left: none;
+    }
+
+    .font-topo,
+    .location-AB {
+        flex-direction: column;
+        display: flex;
+        width: 29px;
+        gap: 1rem;
+    }
+
+    .img-botao-lateral {
+        width: 45px;
+        margin: 9px 0 0 34px;
+    }
+
+
+
+    /* CONFIGURAÃ‡Ã•ES LIBRAS */
+    .dropVlibras-content {
+        display: none;
+        position: absolute;
+        background-color: #f1f1f1;
+        padding: 10px;
+        box-shadow: 0px 1px 1px 0px rgb(0 0 0 / 20%);
+        z-index: 99;
+    }
+
+    .dropVlibras-content a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .infoVlibras {
+        text-align: center;
+        margin: 3px 0 0 0;
+    }
+
+    .dropVlibras-content a {
+        color: black;
+        text-decoration: none;
+    }
+
+    a:focus,
+    a:hover {
+        color: #23527c;
+        text-decoration: underline;
+    }
+
+    a:active,
+    a:hover {
+        outline: 0;
+        text-decoration: auto;
+    }
+
+    .dropVlibras {
+        position: relative;
+        display: inline-block;
+    }
+
+    .dropVlibras:hover .dropVlibras-content {
+        display: block;
+    }
+
+    .dropVlibras-content {
+        display: none;
+        position: absolute;
+        background-color: #f1f1f1;
+        padding: 10px;
+        box-shadow: 0px 1px 1px 0px rgb(0 0 0 / 20%);
+        z-index: 99;
+    }
+
+    .dropVlibras-content a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .infoVlibras {
+        text-align: center;
+        margin: 3px 0 0 0;
+    }
+
+    /* FINAL CONFIGURAÃ‡Ã•ES LIBRAS*/
+</style>
+
+<script>
+    function botaoLateral2() {
+        document.getElementById("div-botoes-laterais2").style.display = "block";
+    }
+</script>	</header>
+
+	<div id="topo_geral" >
+
+		<div id="topo">
+
+
+
+			<a href="https://imbituva.pr.gov.br" id="logo"></a>
+
+
+
+
+
+
+			<div id="menu_superior">
+
+				<a class="acessibilidade" href="https://imbituva.pr.gov.br">
+					<img style="margin-top: -15px;" src="https://imbituva.pr.gov.br/images/topo_pagina_inicial.png" />P&aacute;gina Inicial
+				</a>
+
+				<a class="acessibilidade" href="http://webmail.imbituva.pr.gov.br" target="_blank">
+					<img style="margin-top: -13px;" src="https://imbituva.pr.gov.br/images/topo_webmail.png" />Webmail
+				</a>
+
+				<a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ctb0" target="_self">
+					<img style="margin-top: -15px;" src="https://imbituva.pr.gov.br/images/topo_ouvidoria.png" />Fale Conosco
+				</a>
+
+			</div>
+
+			<div style="float: right; position: absolute; top: 77px; right: 350px;">
+				<a href="https://www.facebook.com/PrefeituradeImbituva" target="_blank" title="Visite nossa p&aacute;gina no facebook">
+					<img title="Visite nossa p&aacute;gina no facebook!" alt="Facebook" src="https://imbituva.pr.gov.br/images/facebook.png" />
+				</a>
+			</div>
+
+			<div id="busca_inicio">
+				<script>
+
+function validaBusca(){
+
+	if(document.buscanews.busca.value.length < 3 || document.buscanews.busca.value == "PESQUISAR"){
+
+		alert("Desculpe, seja mais especifico em sua busca!");
+
+		document.buscanews.busca.focus()
+
+		return false;
+
+	}
+
+	else{
+
+		return true;
+
+	}
+
+}
+
+</script>
+
+
+
+<form name="buscanews" action="https://imbituva.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();">
+
+	<input type="text" name="busca" value="PESQUISAR" onblur="escrever(this);" onfocus="limpar(this);" />
+
+    <input type="submit" value="OK" />
+
+</form>			</div>
+
+							<a href="#" class="snext"></a>
+				<a href="#" class="sprev"></a>
+					</div>
+	</div>
+
+	<div id="nav_geral" >
+		<div id="nav" class="ddsmoothmenu">
+			<ul>
+				<li><a href="#"><img src="https://imbituva.pr.gov.br/images/menu_governo_atual.png" /></a>
+					<ul>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gab0"><span class="square">&#9642;</span>&nbsp;Conhe&ccedil;a o Prefeito</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gab0"><span class="square">&#9642;</span>&nbsp;Composi&ccedil;&atilde;o da C&acirc;mara</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gpb0"><span class="square">&#9642;</span>&nbsp;Galeria de Prefeitos</a></li>
+					</ul>
+				</li>
+
+				<li><a href="#"><img src="https://imbituva.pr.gov.br/images/menu_municipio.png" /></a>
+											<ul>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1543"><span class="square">&#9642;</span>&nbsp;Dados financeiros</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1545"><span class="square">&#9642;</span>&nbsp;Dados geográficos</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1547"><span class="square">&#9642;</span>&nbsp;Hino</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1546"><span class="square">&#9642;</span>&nbsp;Hist&oacute;ria</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1544"><span class="square">&#9642;</span>&nbsp;Popula&ccedil;&atilde;o</a></li>
+													</ul>
+										</li>
+
+				<li><a href="#"><img src="https://imbituva.pr.gov.br/images/menu_secretaria.png" /></a>
+											<ul>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2673"><span class="square">&#9642;</span>&nbsp;Administra&ccedil;&atilde;o</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2669"><span class="square">&#9642;</span>&nbsp;Agricultura e Pecu&aacute;ria</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2674"><span class="square">&#9642;</span>&nbsp;Assist&ecirc;ncia Social</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2672"><span class="square">&#9642;</span>&nbsp;Educa&ccedil;&atilde;o</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2677"><span class="square">&#9642;</span>&nbsp;Esportes, Recrea&ccedil;&atilde;o e Cultura</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2675"><span class="square">&#9642;</span>&nbsp;Finan&ccedil;as</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=3558"><span class="square">&#9642;</span>&nbsp;Ind&uacute;stria e Com&eacute;rcio</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2676"><span class="square">&#9642;</span>&nbsp;Infra-Estrutura</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2670"><span class="square">&#9642;</span>&nbsp;Meio Ambiente</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=4258"><span class="square">&#9642;</span>&nbsp;Planejamento</a></li>
+															<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2665"><span class="square">&#9642;</span>&nbsp;Sa&uacute;de</a></li>
+																						<li><a class="acessibilidade" href="https://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=57" target="_blank"><span class="square">&#9642;</span>&nbsp;Educa&ccedil;&atilde;o</a></li>
+															<li><a class="acessibilidade" href="https://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=27" target="_blank"><span class="square">&#9642;</span>&nbsp;Portal da Sa&uacute;de</a></li>
+													</ul>
+										</li>
+
+				<li><a href="#"><img src="https://imbituva.pr.gov.br/images/menu_servico.png" /></a>
+					<ul>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gsb0" target="_self"><span class="square">&#9642;</span>&nbsp;Transpar&ecirc;ncia</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b0546033683mb0" target="_self"><span class="square">&#9642;</span>&nbsp;Licita&ccedil;&otilde;es</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ljb0" target="_self"><span class="square">&#9642;</span>&nbsp;Legisla&ccedil;&atilde;o</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368csb0" target="_self"><span class="square">&#9642;</span>&nbsp;Concursos</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368obb0"><span class="square">&#9642;</span>&nbsp;Obras</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368hlb0"><span class="square">&#9642;</span>&nbsp;Hospitais e Postos</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368elb0"><span class="square">&#9642;</span>&nbsp;Escolas Municipais</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368agb0"><span class="square">&#9642;</span>&nbsp;Agenda Cultural</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368xab0"><span class="square">&#9642;</span>&nbsp;Telefones &Uacute;teis</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368a2b0" target="_self" <span class="square">&#9642;</span>&nbsp;Links &Uacute;teis</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gub0"><span class="square">&#9642;</span>&nbsp;Guia Comercial</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368z5b0"><span class="square">&#9642;</span>&nbsp;Galeria de Eventos</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368h5b0"><span class="square">&#9642;</span>&nbsp;Eventos Hist&oacute;ricos</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368dwb0" target="_self"><span class="square">&#9642;</span>&nbsp;Downloads</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ptb0"><span class="square">&#9642;</span>&nbsp;Pontos Tur&iacute;sticos</a></li>
+						<!-- 
+												<li><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368agb0"><span class="square">&#9642;</span>&nbsp;Agenda Cultural</a></li>
+												<li><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368xab0"><span class="square">&#9642;</span>&nbsp;Telefones Úteis</a></li>
+												<li><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368a2b0"><span class="square">&#9642;</span>&nbsp;Links Úteis</a></li>
+												<li><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368z5b0"><span class="square">&#9642;</span>&nbsp;Galeria de Eventos</a></li>
+												<li><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368dwb0"><span class="square">&#9642;</span>&nbsp;Downloads</a></li>
+												<li><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ptb0"><span class="square">&#9642;</span>&nbsp;Pontos Turísticos</a></li>
+												<li><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ppb0"><span class="square">&#9642;</span>&nbsp;Papéis de Parede</a></li>
+												 -->
+					</ul>
+				</li>
+
+				<li><a href="#"><img src="https://imbituva.pr.gov.br/images/menu_contato.png" /></a>
+					<ul>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ctb0" target="_self"><span class="square">&#9642;</span>&nbsp;Fale Conosco</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368fpb0"><span class="square">&#9642;</span>&nbsp;Fale com o Prefeito</a></li>
+						<li><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12056&sessao=abbaa180ffuvab" target="_blank"><span class="square">&#9642;</span>&nbsp;Ouvidoria</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gfb0"><span class="square">&#9642;</span>&nbsp;Controladoria</a></li>
+					</ul>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+		<div id="bannerMain">
+		<div id="slide_news">
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/260525103059_foto_1_png.png" title="BANNER IMBITUVA" alt="BANNER IMBITUVA" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/170425100953_festa_banner_png.png" title="ANIVERS&Aacute;RIO DE IMBITUVA" alt="ANIVERS&Aacute;RIO DE IMBITUVA" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/060521161810_3w9a9317_jpg.jpg" title="Imbituva 2 fotos Emerson" alt="Imbituva 2 fotos Emerson" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/060521161856_3w9a9178_jpg.jpg" title="Imbituva fotos Emerson" alt="Imbituva fotos Emerson" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/211015104941_dsc0528_jpg.JPG" title="av 2" alt="av 2" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/211015104859_dsc0497_jpg.JPG" title="Pra&ccedil;a 1" alt="Pra&ccedil;a 1" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/211015104743_1234586889_jpg.jpg" title="Prefeitura 3" alt="Prefeitura 3" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/211015104620_imbi_jpg.jpg" title="Imbituva 3" alt="Imbituva 3" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/211015104552_308038342999299142035939700993n_jpg.jpg" title="Imbituva 2" alt="Imbituva 2" />
+				</a>
+					</div>
+	</div>
+
+<div style="clear: both;"></div>
+
+<div id="geral">
+	<div id="esquerda">
+		<ul>
+
+			<!-- <div class="servicos-tributarios">
+			<p class="titulo-servicos">SERVI&Ccedil;OS TRIBUT&Aacute;RIOS</p>
+			<li class="ultimo-servicos"><a href="https://imbituvapr.equiplano.com.br:7052/stp/stppesquisaprocessoweb.edit.logic?e=52" target="_blank">Consulta Processo/Protocolo</a></li>
+			<li class="acessibilidade"><a href="http://www.empresafacil.pr.gov.br" target="_blank">Empresa F&aacute;cil</a></li>
+			<li class="acessibilidade"><a>Certid&atilde;o Negativa</a>
+				<ul>
+					<li class="acessibilidade"><a href="https://imbituvapr.equiplano.com.br:7052/contribuinte/#/stmCertidaoNegativa/certidaoNegativa" target="_blank">Certid&atilde;o Negativa de D&eacute;bitos</a></li>
+				</ul>
+			</li>
+			<li class="acessibilidade"><a href="https://www.esnfs.com.br/?e=52" target="_blank">NFS-e</a></li>
+			<li class="ultimo-servicos"><a href="https://imbituvapr.equiplano.com.br:7052/contribuinte/#/stmAtualizacaoGuia/atualizacaoGuia" target="_blank">Impress&atilde;o e Atualiza&ccedil;&atilde;o de Guias</a></li>
+			<li class="ultimo-servicos"><a href=" https://imbituvapr.equiplano.com.br:7052/contribuinte/#/stmCarneAE/reimpressao" target="_blank">Taxas de Alvar&aacute; e ISSQN Fixo 2026</a></li>
+			<li class="ultimo-servicos"><a href=" https://imbituvapr.equiplano.com.br:7052/contribuinte/#/stmIptu2Via/iptuSegundaVia" target="_blank">IPTU 2026</a></li>
+		</div> -->
+	
+	<script>
+		$(".li-link").children('ul').forEach(element => {
+			console.log(element);
+		});
+	</script>
+
+					<li naoclique class="acessibilidade"><a href="https://imbituva.pr.gov.br/index.php?sessao=b05460336813b0">Página Inicial</a>
+
+							<li naoclique class="acessibilidade"><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vpb0">Conheça o Prefeito</a>
+
+							<li naoclique class="acessibilidade"><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368xwb0">Secretarias</a>
+
+			
+				<ul class="acessibilidade">
+
+					
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2673">Administra&ccedil;&atilde;o</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2669">Agricultura e Pecu&aacute;ria</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2674">Assist&ecirc;ncia Social</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2672">Educa&ccedil;&atilde;o</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2677">Esportes, Recrea&ccedil;&atilde;o e Cultura</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2675">Finan&ccedil;as</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=3558">Ind&uacute;stria e Com&eacute;rcio</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2676">Infra-Estrutura</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2670">Meio Ambiente</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=4258">Planejamento</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2665">Sa&uacute;de</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="http://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=57" target="_blank">Educa&ccedil;&atilde;o</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="http://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=27" target="_blank">Portal da Sa&uacute;de</a></li>
+
+							
+				</ul>
+
+							<li naoclique class="acessibilidade"><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0">Nossa Cidade</a>
+
+			
+				<ul class="acessibilidade">
+
+					
+								<li class="acessibilidade">
+									<a class="acessibilidade b" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1543">
+										Dados financeiros									</a>
+								</li>
+
+							
+								<li class="acessibilidade">
+									<a class="acessibilidade b" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1545">
+										Dados geográficos									</a>
+								</li>
+
+							
+								<li class="acessibilidade">
+									<a class="acessibilidade b" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1547">
+										Hino									</a>
+								</li>
+
+							
+								<li class="acessibilidade">
+									<a class="acessibilidade b" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1546">
+										Hist&oacute;ria									</a>
+								</li>
+
+							
+								<li class="acessibilidade">
+									<a class="acessibilidade b" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1544">
+										Popula&ccedil;&atilde;o									</a>
+								</li>
+
+							
+				</ul>
+
+			
+				<li class="acessibilidade"><a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=12056&sessao=b054603368csb0" target="_blank">Concursos</a>
+
+				
+				<li class="acessibilidade"><a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=12056&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">Legislação</a>
+
+				
+				<li class="acessibilidade"><a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=12056&sessao=b0546033683mb0" target="_blank">Licitações</a>
+
+								<li naoclique class="acessibilidade"><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368a4b0">E-mails da Prefeitura</a>
+
+							<li naoclique class="acessibilidade"><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+
+			
+				<li class="acessibilidade"><a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=12056&sessao=b054603368pdb0" target="_blank">Plano Diretor</a>
+
+								<li naoclique class="acessibilidade"><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368a2b0">Link's Úteis</a>
+
+							<li naoclique class="acessibilidade"><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368b4b0">Formulários</a>
+
+			
+				<ul class="acessibilidade">
+
+					
+								<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368b1b0&id=324">Censo Cultural 2020</a></li>
+
+						
+				</ul>
+
+							<li naoclique class="acessibilidade"><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368owb0">Galeria de Aquisições</a>
+
+			
+				<li class="acessibilidade"><a class="acessibilidade" href="http://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=27" target="_blank">
+						<p class="acessibilidade">Portal da Sa&uacute;de </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=57" target="_blank">
+						<p class="acessibilidade">Educa&ccedil;&atilde;o </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://ingainformatica.com.br/imbituva/www/index.php?sessao=3c7101d853a03c" target="_self">
+						<p class="acessibilidade">Assist&ecirc;ncia Social </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="https://imbituvapr.equiplano.com.br:7052/esportal/srhlogincontrachequebs.carregar.logic" target="_blank">
+						<p class="acessibilidade">Contracheque </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1341748" target="_self">
+						<p class="acessibilidade">CIS/AMCESPAR </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://imbituva.pr.gov.br/index.php?sessao=b054603368ixb0&id=1270" target="_self">
+						<p class="acessibilidade">Feriados Municipais </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=239374a0b2lj23&nc=12056&ntipo=3,4,5,18,19,20,22,23,32&id_tipo=57&pagina=1" target="_blank">
+						<p class="acessibilidade">DECRETOS COVID-19 </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://imbituva.pr.gov.br/index.php?sessao=cb4d01c170vicb" target="_blank">
+						<p class="acessibilidade">Carta de Servi&ccedil;os </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="https://imbituvapr.equiplano.com.br:7052/stp/stppesquisaprocessoweb.edit.logic?e=52" target="_blank">
+						<p class="acessibilidade">Consulta Processo/Protocolo </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1469396&id_secretaria=2669" target="_self">
+						<p class="acessibilidade">SIM </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12112&sessao=c87f0ef26f02c8" target="_blank">
+						<p class="acessibilidade">E-SIC </p>
+					</a></li>
+
+		
+</ul>
+
+
+
+
+												<a title="Servi&ccedil;os Municipais" href="#">
+
+													<img style="margin: 10px 0 10px 10px; width: 200px;" src="https://www.controlemunicipal.com.br/site/prefeitura/images/link_servicos.png" />
+
+												</a>
+
+				
+
+			
+									<div style="clear:both"></div>
+
+									<a title="Servi&ccedil;os Municipais para Google Play" href="https://play.google.com/store/apps/details?id=br.com.ingainformatica.servicos&hl=pt_BR" target="_blank">
+
+										<img style="margin: 10px 0 10px 0; width: 100px; height: 30px;" src="https://www.controlemunicipal.com.br/site/prefeitura/images/link_servicos_play.png" />
+
+									</a>
+
+									<a title="Servi&ccedil;os Municipais para IOS" href="https://itunes.apple.com/br/app/servicos-municipais/id1083583098" target="_blank">
+
+										<img style="margin: 10px 0 10px 10px; width: 100px; height: 30px; float: left;" src="https://www.controlemunicipal.com.br/site/prefeitura/images/link_servicos_ios.png" />
+
+									</a>
+
+		
+		<div id="ultima_atualizacao" style="width: 100%; text-align: center; padding-bottom: 10px;">
+
+			<p><strong style="color: #000; text-align: center;">&Uacute;ltima Atualiza&ccedil;&atilde;o do site:&nbsp;&nbsp;</strong></p>
+
+			<p>03/12/2026 16:56:28</p>
+
+		</div>
+
+	
+	<!--
+
+<p>&nbsp;</p>
+
+<a href="https://play.google.com/store/apps/details?id=br.com.ingainformatica.servicos" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/link_servicos_play.png" /></a>
+
+-->		<!-- <a href="http://zmail.imbituva.pr.gov.br" target="_blank">
+				<img style="margin-left: 15px; margin-top: 10px;" alt="Zmail" src="https://imbituva.pr.gov.br/images/zimbra.png" />
+			</a> -->
+		<!-- <div id="previsao">
+			<iframe 
+				src='http://selos.climatempo.com.br/selos/MostraSelo.php?CODCIDADE=2842&SKIN=padrao' 
+				scrolling='no' 
+				frameborder='0' 
+				width='200'
+				height='170' 
+				marginheight='0' 
+				marginwidth='0'>
+			</iframe>
+		</div> -->
+		<!-- <div id="enquete">
+			<iframe 
+				src="https://www.controlemunicipal.com.br/site/prefeitura/enquete/enquete.php?id_cliente=12056&url=https://imbituva.pr.gov.br" 
+				width="200" 
+				scrolling="yes" 
+				marginheight="0" 
+				marginwidth="0" 
+				frameborder="0" 
+				vspace="0" 
+				hspace="0">
+			</iframe>
+		</div> -->
+
+		<div>
+			<a href="http://sistema.cadastrorural.com.br/" target="_blank">
+				<img style="margin-left: 2px; margin-top: 10px;" alt="Cadastro Rural" src="/images/logo_cadastro.png" />
+			</a>
+		</div>
+	</div>
+
+	<div id="corpo">
+		
+<div style="width: 1020px; margin-bottom: 20px;">
+
+	<!-- <a href="http://www.empresafacil.pr.gov.br" target="_blank" title="Empresa F&aacute;cil">
+		<img  style="max-width:350px;" src="https://imbituva.pr.gov.br/images/bt_empresa_facil.png"/>
+	</a>
+	
+	<a href="javascript:abrir()" title="Certid&atilde;o Negativa">
+		<img style="margin-left: 15px; max-width:350px;" src="https://imbituva.pr.gov.br/images/bt_certidao_negativa.png"/>
+	</a>
+		
+	<a href="https://www.esnfs.com.br/?e=52" target="_blank" title="NFS-e">
+		<img style="margin-left: 15px; max-width:350px;" src="https://imbituva.pr.gov.br/images/bt_nfse.png"/>
+	</a> -->
+
+	<!-- Adicionado em 02/04/2118 - Recomendado restaurar o arquivo back-up quando quiser remover este botÃ£o IPTU. -->
+	<!-- <a href="http://192.168.20.252:7474/esportal/stmcarne2via.load.logic" target="_blank" title="2&ordf; via IPTU">
+		<img style="margin-left: 15px; max-width:240px;" src="https://imbituva.pr.gov.br/images/bt_iptu.png"/>
+	</a> -->
+
+</div>
+
+<div id="ultimas_noticias">
+
+	<div id="noticiaMain">
+
+		<div id="slide_noticia">
+							<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482534" class="corpo_noticia_destaque_geral">
+					<div style="float: left;">
+						<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/gd_041126150124_guia_do_portal_do_contribuinte_png.png" alt="Novo servi&ccedil;o dispon&iacute;vel no site da Prefeitura de Imbituva" />
+					</div>
+					<div class="corpo_noticia_destaque">
+						<div style="float: left; margin: 10px; height: 81px;">
+							<p class="destaque_titulo acessibilidade"> Novo servi&ccedil;o dispon&iacute;vel no site da Prefeitura de Imbituva</p>
+							<p class="destaque_artigo acessibilidade"> COMO SOLICITAR ACESSO AOS SERVI&Ccedil;OS DA TRIBUTA&Ccedil;&Atilde;O PELO PORTAL DO CONTRIBUINTE
+
+Siga o...</p>
+						</div>
+					</div>
+				</a>
+							<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1477634" class="corpo_noticia_destaque_geral">
+					<div style="float: left;">
+						<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/gd_030326151234_taxas_png.png" alt="Aten&ccedil;&atilde;o, Contribuinte de Imbituva: Taxas de 2026 J&aacute; Est&atilde;o Dispon&iacute;veis!" />
+					</div>
+					<div class="corpo_noticia_destaque">
+						<div style="float: left; margin: 10px; height: 81px;">
+							<p class="destaque_titulo acessibilidade"> Aten&ccedil;&atilde;o, Contribuinte de Imbituva: Taxas de 2026 J&aacute; Est&atilde;o Dispon&iacute;veis!</p>
+							<p class="destaque_artigo acessibilidade"> A Prefeitura de Imbituva informa que j&aacute; foram lan&ccedil;adas as taxas para o exerc&iacute;cio de...</p>
+						</div>
+					</div>
+				</a>
+							<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1470052" class="corpo_noticia_destaque_geral">
+					<div style="float: left;">
+						<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/gd_030425200530_whatsapp_image_20250401_at_13_09_51_jpeg.jpeg" alt="IMBITUVA INVESTE NO CULTIVO DE MARACUJ&Aacute; COM VISITAS T&Eacute;CNICAS A PRODUTORES" />
+					</div>
+					<div class="corpo_noticia_destaque">
+						<div style="float: left; margin: 10px; height: 81px;">
+							<p class="destaque_titulo acessibilidade"> IMBITUVA INVESTE NO CULTIVO DE MARACUJ&Aacute; COM VISITAS T&Eacute;CNICAS A PRODUTORES</p>
+							<p class="destaque_artigo acessibilidade"> No dia 1&ordm; de abril de 2025, a Secretaria de Agricultura e Pecu&aacute;ria, em parceria com o IDR...</p>
+						</div>
+					</div>
+				</a>
+							<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1469219" class="corpo_noticia_destaque_geral">
+					<div style="float: left;">
+						<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/gd_050325103209_2_png.png" alt="Imbituva aprova Plano Municipal de Seguran&ccedil;a Alimentar e Nutricional" />
+					</div>
+					<div class="corpo_noticia_destaque">
+						<div style="float: left; margin: 10px; height: 81px;">
+							<p class="destaque_titulo acessibilidade"> Imbituva aprova Plano Municipal de Seguran&ccedil;a Alimentar e Nutricional</p>
+							<p class="destaque_artigo acessibilidade"> Na &uacute;ltima segunda-feira (19), membros do COMSEA (Conselho Municipal de Seguran&ccedil;a Alimentar) e...</p>
+						</div>
+					</div>
+				</a>
+							<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1467968" class="corpo_noticia_destaque_geral">
+					<div style="float: left;">
+						<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/gd_220125131741_numeros_assistencia_social_jpeg.jpeg" alt="TELEFONE/WHATSAPP DOS N&Uacute;MEROS ASSIST&Ecirc;NCIA SOCIAL" />
+					</div>
+					<div class="corpo_noticia_destaque">
+						<div style="float: left; margin: 10px; height: 81px;">
+							<p class="destaque_titulo acessibilidade"> TELEFONE/WHATSAPP DOS N&Uacute;MEROS ASSIST&Ecirc;NCIA SOCIAL</p>
+							<p class="destaque_artigo acessibilidade"> CONFIRA OS&nbsp;N&Uacute;MEROS DA ASSIST&Ecirc;NCIA SOCIAL DO MUNIC&Iacute;PIO DE IMBITUVA!
+</p>
+						</div>
+					</div>
+				</a>
+							<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1466343" class="corpo_noticia_destaque_geral">
+					<div style="float: left;">
+						<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12056/gd_230924164850_secretaria_municipal_de_saude_png.png" alt="TELEFONE/WHATSAPP DOS POSTOS DE SA&Uacute;DE MUNICIPAL" />
+					</div>
+					<div class="corpo_noticia_destaque">
+						<div style="float: left; margin: 10px; height: 81px;">
+							<p class="destaque_titulo acessibilidade"> TELEFONE/WHATSAPP DOS POSTOS DE SA&Uacute;DE MUNICIPAL</p>
+							<p class="destaque_artigo acessibilidade"> Pronto Atendimento: Telefone/WhatsApp (42) 92001-0032
+
+&nbsp;
+
+Secretaria de Sa&uacute;de (Sede):...</p>
+						</div>
+					</div>
+				</a>
+			
+		</div>
+
+		<a href="#" class="nnext"></a>
+		<a href="#" class="nprev"></a>
+
+	</div>
+
+</div>
+
+<div id="botoes_direita">
+
+	<!-- <a href="http://equiplano.imbituva.pr.gov.br:7474/esportal/stmcarne2via.load.logic" target="_blank">
+		<img style="margin-bottom: 2px; margin-left: 8px;" src="https://imbituva.pr.gov.br/images/bt_iptu.png"/>
+	</a> -->
+
+	<a href="https://imbituvapr.equiplano.com.br:7052/contribuinte/#/" target="_blank">
+		<img style="margin-bottom: 2px; margin-left: 8px; width:327px" src="https://imbituva.pr.gov.br/images/contribuinte.png"/>
+	</a>
+
+	<a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12056" target="_blank">
+		<img style="margin-bottom: 2px; margin-left: 8px;" src="https://imbituva.pr.gov.br/images/bt_transparencia.png" />
+	</a>
+	<a href="https://www.esnfs.com.br/?e=52" target="_blank">
+		<img style="width: 325px;height: 87px;margin-bottom: 2px;margin-left: 8px;" src="https://imbituva.pr.gov.br/images/nfse_novo.png" />
+	</a>
+	<!-- <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12056" target="_blank">
+		<img style="width: 325px;height: 87px;margin-bottom: 2px;margin-left: 8px;" src="https://imbituva.pr.gov.br/images/bt_covid.svg" />
+	</a> -->
+	<a title="Di&aacute;rio Oficial" href="https://publicacoesmunicipais.com.br/eatos/imbituva" target="_blank">
+		<img style="margin-bottom: 2px; margin-left: 8px;" src="https://imbituva.pr.gov.br/images/bt_diario.png" alt="Diario Oficial" />
+	</a>
+	<a href="#abrirModal"><img style="margin-bottom: 2px; margin-left: 8px;" src="https://imbituva.pr.gov.br/images/concurso.png" /></a>
+
+	<div id="abrirModal" class="modal" style="width: 400px;height: 110px;margin: 10% auto;padding: 15px 20px;background: #ffffff;border-width: 20px;border-style: solid;border-color: #44AC97;display: flex;align-items: center;justify-content: center;">
+		<a href="#fechar" title="Fechar" class="fechar">x</a>
+		<div>
+			<p><a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368csb0" target="_self" target="_blank">Concursos</p><br>
+			<p class="acessibilidade"><a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=2443c08a43c824&id_cliente=12056" target="_blank">Processo Seletivo</p>
+		</div>
+	</div>
+
+	<a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12056&sessao=46788090234346&origem=contracheque&redir=link" target="_blank">
+		<img style="margin-left: 8px;" alt="Contra Cheque" src="https://imbituva.pr.gov.br/images/contra_cheque.png" />
+	</a>
+	<a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12056&sessao=ac03c0adaa3mac" target="_blank">
+		<img style="margin-left: 8px" alt="Processos Licitatorios" src="https://imbituva.pr.gov.br/images/processos_licitatorios.png" />
+	</a>
+	<!-- <a href="http://leismunicipais.com.br/prefeitura/pr/imbituva" target="_blank">
+        <img style="width: 326px; height: 113px; margin-left: 686px; object-fit: cover;" alt="Leis Municipais" src="https://imbituva.pr.gov.br/images/bt_leis.png"/>		  
+	</a> -->
+
+	<a href="http://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=27" target="_blank">
+		<img style="" alt="Portal da Sa&uacute;de" src="https://imbituva.pr.gov.br/images/bt_saude.png" />
+	</a>
+	<!-- <a href="http://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=173" target="_blank">
+		<img style="margin-left: 13px;width: 326px;height: 87px;object-fit: contain;" alt="Imbituva 150 Anos" src="https://imbituva.pr.gov.br/images/imbituva150.svg" />
+	</a> -->
+	<a href="http://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=57" target="_blank">
+		<img style="margin-left: 9px;" alt="Portal da Educa&ccedil;&atilde;o" src="https://imbituva.pr.gov.br/images/bt_educacao.png" />
+	</a>
+
+	<a href="http://leismunicipais.com.br/prefeitura/pr/imbituva" target="_blank">
+		<img style="width: 325px; margin-left: 8px; height: 88px; object-fit: unset;" alt="Leis Municipais" src="https://imbituva.pr.gov.br/images/bt_leis.png" />
+	</a>
+
+	<a href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/panel.html" target="_blank">
+		<img style="width: 325px; height: 88px; object-fit: unset;" alt="Leis Municipais" src="https://imbituva.pr.gov.br/images/radar_imbituva.png" />
+	</a>
+
+	<a href="https://imbituva-saudetransparente.ids.inf.br/saudetransparente/" target="_blank">
+		<img style="width: 325px; margin-left: 12px; height: 88px; object-fit: cover;" alt="" src="https://imbituva.pr.gov.br/images/saude-transparente.png" />
+	</a>
+	<a href="https://forms.gle/LZTtxrHVhw8JdUMB9" target="_blank">
+		<img style="width: 325px; margin-left: 12px; height: 88px; object-fit: cover;" alt="" src="https://imbituva.pr.gov.br/images/satisfacao.png" />
+	</a>
+</div>
+<div id="noticias">
+
+	<div id="noticias_recentes">
+					<div class="noticia_destaque">
+				<div style="float: left; width: 487px;">
+					<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483684" class="conteudo_noticia_destaque">
+						<p class="acessibilidade"><strong style="font-size: 12pt;">Prefeitura de Imbituva estabelece Plano de...</strong></p>
+						<p class="acessibilidade">Prefeitura de Imbituva estabelece Plano de A&ccedil;&atilde;o para aperfei&ccedil;oar o controle e a gest&atilde;o de horas extras
+
+Medidas buscam fortalecer os procedimentos administrativos, ampliar a transpar&ecirc;ncia e garantir maior seguran&ccedil;a nos registros e pagamentos de horas extraordin&aacute;rias dos servidores municipais.
+
+&nbsp;
+
+A Prefeitura Municipal de Imbituva est&aacute; estabelecendo um conjunto de medidas para...</p>
+					</a>
+				</div>
+				<div style="float: left; margin-top: 10px; width: 487px;">
+					<img src="https://imbituva.pr.gov.br/images/sombra_noticia.png" />
+				</div>
+			</div>
+					<div class="noticia_destaque">
+				<div style="float: left; width: 487px;">
+					<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482247" class="conteudo_noticia_destaque">
+						<p class="acessibilidade"><strong style="font-size: 12pt;">AGOSTO LIL&Aacute;S | Informa&ccedil;&atilde;o...</strong></p>
+						<p class="acessibilidade">O m&ecirc;s de agosto &eacute; marcado pela campanha Agosto Lil&aacute;s, dedicada &agrave; conscientiza&ccedil;&atilde;o, preven&ccedil;&atilde;o e enfrentamento &agrave; viol&ecirc;ncia contra a mulher. Mais do que uma campanha, este &eacute; um momento para ampliar o acesso &agrave; informa&ccedil;&atilde;o, fortalecer a rede de prote&ccedil;&atilde;o e lembrar que nenhuma mulher precisa enfrentar uma situa&ccedil;&atilde;o de viol&ecirc;ncia...</p>
+					</a>
+				</div>
+				<div style="float: left; margin-top: 10px; width: 487px;">
+					<img src="https://imbituva.pr.gov.br/images/sombra_noticia.png" />
+				</div>
+			</div>
+					<div class="noticia_destaque">
+				<div style="float: left; width: 487px;">
+					<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1480933" class="conteudo_noticia_destaque">
+						<p class="acessibilidade"><strong style="font-size: 12pt;">Prefeitura de Imbituva divulga Boletim da Vigil&acirc;ncia...</strong></p>
+						<p class="acessibilidade">Prefeitura de Imbituva divulga Boletim da Vigil&acirc;ncia Socioassistencial com dados sobre defici&ecirc;ncia infantojuvenil e vulnerabilidade social das fam&iacute;lias
+
+&nbsp;
+
+A Prefeitura Municipal de Imbituva, por meio da Secretaria Municipal de Assist&ecirc;ncia Social e da Vigil&acirc;ncia Socioassistencial, divulgou um novo Boletim Informativo com dados sobre crian&ccedil;as e adolescentes com defici&ecirc;ncia e o panorama da...</p>
+					</a>
+				</div>
+				<div style="float: left; margin-top: 10px; width: 487px;">
+					<img src="https://imbituva.pr.gov.br/images/sombra_noticia.png" />
+				</div>
+			</div>
+					<div class="noticia_destaque">
+				<div style="float: left; width: 487px;">
+					<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1480444" class="conteudo_noticia_destaque">
+						<p class="acessibilidade"><strong style="font-size: 12pt;">Rede de Prote&ccedil;&atilde;o de Imbituva fortalece...</strong></p>
+						<p class="acessibilidade">Rede de Prote&ccedil;&atilde;o de Imbituva fortalece atendimento &agrave; popula&ccedil;&atilde;o com novos fluxos de atendimento
+
+&nbsp;
+
+Com o objetivo de fortalecer a Rede de Prote&ccedil;&atilde;o e tornar os atendimentos cada vez mais organizados, acess&iacute;veis e acolhedores, foram constru&iacute;dos dois importantes instrumentos de trabalho para o munic&iacute;pio:
+
+
+	Fluxo de Entrada e Acolhida ao Usu&aacute;rio na Rede...</p>
+					</a>
+				</div>
+				<div style="float: left; margin-top: 10px; width: 487px;">
+					<img src="https://imbituva.pr.gov.br/images/sombra_noticia.png" />
+				</div>
+			</div>
+					<div class="noticia_destaque">
+				<div style="float: left; width: 487px;">
+					<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1480322" class="conteudo_noticia_destaque">
+						<p class="acessibilidade"><strong style="font-size: 12pt;">Prefeitura de Imbituva divulga o 1&ordm; Boletim...</strong></p>
+						<p class="acessibilidade">A Prefeitura Municipal de Imbituva, por meio da Secretaria Municipal de Assist&ecirc;ncia Social e da Vigil&acirc;ncia Socioassistencial, lan&ccedil;ou o 1&ordm; Boletim Informativo da Vigil&acirc;ncia Socioassistencial, com foco no mapeamento de crian&ccedil;as e adolescentes de 0 a 18 anos residentes no munic&iacute;pio.
+
+&nbsp;
+
+O levantamento foi elaborado com base nos dados do Cadastro &Uacute;nico de mar&ccedil;o de 2026 e tem como objetivo...</p>
+					</a>
+				</div>
+				<div style="float: left; margin-top: 10px; width: 487px;">
+					<img src="https://imbituva.pr.gov.br/images/sombra_noticia.png" />
+				</div>
+			</div>
+					<div class="noticia_destaque">
+				<div style="float: left; width: 487px;">
+					<a href="https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1475222" class="conteudo_noticia_destaque">
+						<p class="acessibilidade"><strong style="font-size: 12pt;">Conhe&ccedil;a o CRAS: o lugar onde a Assist&ecirc;ncia...</strong></p>
+						<p class="acessibilidade">Conhe&ccedil;a o CRAS: o lugar onde a Assist&ecirc;ncia Social acontece perto de voc&ecirc;!
+
+Voc&ecirc; sabia que o CRAS &ndash; Centro de Refer&ecirc;ncia de Assist&ecirc;ncia Social &eacute; o principal ponto de apoio &agrave;s fam&iacute;lias imbituvenses?
+&Eacute; l&aacute; que a Assist&ecirc;ncia Social acontece de verdade, com escuta, acolhimento e apoio para quem precisa fortalecer v&iacute;nculos, acessar benef&iacute;cios e melhorar a...</p>
+					</a>
+				</div>
+				<div style="float: left; margin-top: 10px; width: 487px;">
+					<img src="https://imbituva.pr.gov.br/images/sombra_noticia.png" />
+				</div>
+			</div>
+			</div>
+</div>	</div>
+</div>
+
+<div style="clear: both;"></div>
+
+<div style="clear: both; height: 15px;"></div>
+
+<div style="background: #55C1AC; height: 20px; padding: 8px 0 0 0; margin-top: 10px;">
+	<p class="acessibilidade" style="text-align: center; font-size: 12pt; color: #FFF; font-weight: bold;">HOR&Aacute;RIO DE ATENDIMENTO: De Segunda &agrave; Sexta das 8:00 &agrave;s 12:00 e das 13:00 &agrave;s 17:00</p>
+</div>
+
+<div id="faixa_links_rodape">
+	<div id="links_rodape">
+		<table>
+			<tr>
+				<p class="acessibilidade">Este Ã© um exemplo de texto.</p>
+				<td style="width: 16%;"><strong class="acessibilidade">GOVERNO ATUAL</strong></td>
+				<td style="width: 16%;"><strong class="acessibilidade">SECRETARIAS</strong></td>
+				<td style="width: 16%;"><strong class="acessibilidade">O MUNIC&Iacute;PIO</strong></td>
+				<td colspan="2"><strong style="width: 95%;" class="acessibilidade">SERVI&Ccedil;OS</strong></td>
+				<td style="width: 16%;"><strong class="acessibilidade">CONTATO</strong></td>
+			</tr>
+			<tr>
+				<td>
+					<ul>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gab0">Composi&ccedil;&atilde;o da C&acirc;mara</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+					</ul>
+				</td>
+
+				<td>
+					<ul>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2665">Sa&uacute;de</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2669">Agricultura e Pecu&aacute;ria</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2670">Meio Ambiente</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2672">Educa&ccedil;&atilde;o</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2673">Administra&ccedil;&atilde;o</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2674">Assist&ecirc;ncia Social</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2675">Finan&ccedil;as</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2676">Infra-Estrutura</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=2677">Esportes, Recrea&ccedil;&atilde;o e Cultura</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=3558">Ind&uacute;stria e Com&eacute;rcio</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368svb0&id=4258">Planejamento</a></li>
+											</ul>
+				</td>
+				<td>
+					<ul>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1543">Dados financeiros</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1545">Dados geográficos</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1547">Hino</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1546">Hist&oacute;ria</a></li>
+													<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ncb0&id=1544">Popula&ccedil;&atilde;o</a></li>
+											</ul>
+				</td>
+				<td>
+					<ul>
+						<li><a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=12056" target="_blank">Transpar&ecirc;ncia</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b0546033683mb0" target="_self">Licita&ccedil;&otilde;es</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ljb0" target="_self">Legisla&ccedil;&atilde;o</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368csb0" target="_self">Concursos</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368obb0">Obras</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368hlb0">Hospitais e Postos</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368elb0">Escolas Municipais</a></li>
+					</ul>
+				</td>
+				<td>
+					<ul>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368agb0">&nbsp;Agenda Cultural</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368xab0">&nbsp;Telefones &Uacute;teis</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368a2b0" target="_self">&nbsp;Links &Uacute;teis</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gub0">&nbsp;Guia Comercial</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368z5b0">&nbsp;Galeria de Eventos</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368h5b0">&nbsp;Eventos Hist&oacute;ricos</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368dwb0" target="_self">&nbsp;Downloads</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ptb0">&nbsp;Pontos Tur&iacute;sticos</a></li>
+					</ul>
+				</td>
+				<td>
+					<ul>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368ctb0" target="_self">Fale Conosco</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li>
+						<li><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12056&sessao=abbaa180ffuvab" target="_blank">Ouvidoria</a></li>
+						<li><a class="acessibilidade" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368b0">Controladoria</a></li>
+					</ul>
+				</td>
+			</tr>
+		</table>
+	</div>
+</div>
+
+<div id="rodape_geral">
+	<div id="rodape">
+		<a href="https://imbituva.pr.gov.br" title="Prefeitura Municipal de Imbituva" id="logo_rodape">
+			<img src="https://imbituva.pr.gov.br/images/logo_rodape.png" />
+		</a>
+
+		<div id="endereco">
+			<p class="acessibilidade"> Rua Pref. Jos&eacute; Buhrer Junior, 462 - Centro </p>
+			<p class="acessibilidade">Cep: 84430-490 - IMBITUVA - Paran&aacute; </p>
+		</div>
+
+		<div id="telefone">
+			<p class="acessibilidade">(42) 3436-1639 - WhatsApp (42) 9 2001-0035</p>
+			<p class="acessibilidade">prefeitura@imbituva.pr.gov.br</p>
+		</div>
+
+		<a href="http://ingadigital.com.br" target="_blank" title="Ing&aacute; Digital" id="logo_inga">
+			<img src="https://imbituva.pr.gov.br/images/logo_inga.png" />
+		</a>
+
+	</div>
+</div>
+
+<div id="popup">
+
+	<a href="javascript:fechar()" id="fechar_popup" title="Fechar"><strong>X</strong></a>
+	<h2 style="color: #444444;">Certid&atilde;o Negativa</h2>
+	<p>&nbsp;</p>
+
+	<a style="color: #007FFF;" title="Certid&atilde;o Negativa de D&eacute;bitos" href="http://equiplano.imbituva.pr.gov.br:7474/esportal/stmcertidao.load.logic" target="_blank">
+		<p class="acessibilidade">&raquo;&nbsp;Certid&atilde;o Negativa de D&eacute;bitos</p>
+	</a>
+
+	<a style="color: #007FFF;" title="Certid&atilde;o Negativa de Cadastro" href="http://equiplano.imbituva.pr.gov.br:7474/esportal/stmcertidaosemcadastro.load.logic" target="_blank">
+		<p class="acessibilidade">&raquo;&nbsp;Certid&atilde;o Negativa de Cadastro</p>
+	</a>
+
+	<a style="color: #007FFF;" title="Valida&ccedil;&atilde;o de Certid&atilde;o Negativa" href="http://equiplano.imbituva.pr.gov.br:7474/esportal/stmvalidacaocertidao.load.logic" target="_blank">
+		<p class="acessibilidade">&raquo;&nbsp;Valida&ccedil;&atilde;o de Certid&atilde;o Negativa</p>
+	</a>
+</div>
+
+<div id="popup_transparencia">
+	<a href="javascript:fechar_transparencia()" id="fechar_popup_transparencia" title="Fechar"><strong>X</strong></a>
+	<h2 class="acessibilidade" style="color: #444444;">Portal da Transpar&ecirc;ncia</h2>
+	<p>&nbsp;</p>
+
+	<!-- 
+	<a style="color: #007FFF;" title="Portal da Transpar&ecirc;ncia Municipal" href="http://177.70.201.13:7474/esportal/esportalprincipal.index.logic" target="_blank">
+		<p>&raquo;&nbsp;Portal da Transpar&ecirc;ncia Municipal</p>
+	</a>
+	-->
+	<a style="color: #007FFF;" title="Portal da Transpar&ecirc;ncia Municipal" href="https://imbituva.pr.gov.br/index.php?sessao=b054603368gsb0" target="_self">
+		<p class="acessibilidade">&raquo;&nbsp;Portal da Transpar&ecirc;ncia Municipal</p>
+	</a>
+
+	<a style="color: #007FFF;" title="Portal da Transpar&ecirc;ncia Federal" href="http://www.portaltransparencia.gov.br/convenios/ConveniosLista.asp?UF=pr&amp;Estado=parana&amp;CodMunicipio=7597&amp;Municipio=IMBITUVA&amp;CodOrgao=&amp;Orgao=&amp;TipoConsulta=0&amp;Periodo=" target="_blank">
+		<p class="acessibilidade">&raquo;&nbsp;Portal da Transpar&ecirc;ncia Federal</p>
+	</a>
+</div>
+<!-- <script type="text/javascript" src="http://code.jquery.com/jquery-1.7.min.js"></script> -->
+<!-- <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script> -->
+<script type="text/javascript" src="https://imbituva.pr.gov.br/js/jquery.min.js"></script>
+<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/ddsmoothmenu.js"></script>
+<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.maskedinput-1.1.2.js"></script>
+<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.cycle.js"></script>
+<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.tinycarousel.js"></script>
+<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/prototype.js"></script>
+<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/scriptaculous.js?load=effects"></script>
+<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/lightbox.js"></script>
+<script src="https://imbituva.pr.gov.br/cookie/main.js"></script>
+
+<script type="text/javascript">
+	(function(i, s, o, g, r, a, m) {
+		i['GoogleAnalyticsObject'] = r;
+		i[r] = i[r] || function() {
+			(i[r].q = i[r].q || []).push(arguments)
+		}, i[r].l = 1 * new Date();
+		a = s.createElement(o),
+			m = s.getElementsByTagName(o)[0];
+		a.async = 1;
+		a.src = g;
+		m.parentNode.insertBefore(a, m)
+	})(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+	ga('create', 'UA-66531202-38', 'auto');
+	ga('send', 'pageview');
+</script>
+<script type="text/javascript">
+	jQuery.noConflict();
+
+	function setMask() {
+		jQuery('.telefone').focusout(function() {
+			var phone, element;
+			element = jQuery(this);
+			element.unmask();
+			phone = element.val().replace(/\D/g, '');
+			if (phone.length > 10) {
+				element.mask("(99) 99999-999?9");
+			} else {
+				element.mask("(99) 9999-9999?9");
+			}
+		}).trigger('focusout');
+		jQuery(".cpf").mask("[CPF REDIGIDO]");
+		jQuery(".cnpj").mask("99.999.999/9999-99");
+		jQuery(".cep").mask("99999-999");
+		jQuery(".data").mask("99/99/9999");
+		jQuery(".ano").mask("9999");
+		jQuery(".hora").mask("99:99");
+	}
+	jQuery(setMask);
+	jQuery(window).on("resize", function() {
+		if (largura_tela < 1500 && largura_tela > 1300) {
+			popup_left = 320;
+			jQuery('#popup_sis').css("left", popup_left);
+		} else if (largura_tela < 1300) {
+			popup_left = 250;
+			jQuery('#popup_sis').css("left", popup_left);
+		}
+	});
+	jQuery(function() {
+		jQuery('#slide_news').cycle({
+			fx: 'fade',
+			timeout: 6000,
+			speed: 500,
+			next: '.snext',
+			prev: '.sprev'
+		});
+		jQuery('#slide_noticia').cycle({
+			fx: 'fade',
+			timeout: 6000,
+			speed: 500,
+			next: '.nnext',
+			prev: '.nprev'
+		});
+	});
+	ddsmoothmenu.init({
+		mainmenuid: "nav", //menu DIV id
+		orientation: 'h', //Horizontal or vertical menu: Set to "h" or "v"
+		classname: 'ddsmoothmenu', //class added to menu's outer DIV
+		contentsource: "markup" //"markup" or ["container_id", "path_to_menu_file"]
+	});
+
+	function fechar() {
+		document.getElementById('popup').style.display = 'none';
+	}
+
+	function abrir() {
+		document.getElementById('popup').style.display = 'block';
+		/* setTimeout ("fechar()", 3000); */
+	}
+
+	function fechar_transparencia() {
+		document.getElementById('popup_transparencia').style.display = 'none';
+	}
+
+	function abrir_transparencia() {
+		document.getElementById('popup_transparencia').style.display = 'block';
+		/* setTimeout ("fechar()", 3000); */
+	}
+	var RecaptchaOptions = {
+		theme: 'clean'
+	};
+</script>
+
+<!-- ACESSIBILIDADE -->
+<script type="text/javascript" src="https://imbituva.pr.gov.br/js/rafaelmln_acessibilidade.js">
+	/*IniciaÃ§Ã£o e configuraÃ§Ã£o da biblioteca de acessibilidade*/
+	jQuery(document).ready(function() {
+		jQuery('header').rafaelmln_acessibilidade({
+			'color': '#fff', //cor dos textos
+			'background': 'transparent', //cor de fundo da barra de acessibilidade
+			'item_menuprincipal': true, //adicionar ou nÃ£o item de acesso rÃ¡pido ao menu [true|false]
+			'elemento_menuprincipal': '#menu ul>li>a', //caso o item de acesso rÃ¡pido ao menu seja requerido, indicar ...
+			'item_busca': false, //adicionar ou nÃ£o item de acesso rÃ¡pido a busca do site [true|false]
+			'item_conteudocentral': true, //adicionar ou nÃ£o item de acesso rÃ¡pido ao conteÃºdo principal do site [true|false]
+			'item_altocontraste': true, //adicionar ou nÃ£o item de alto contraste [true|false]
+			'elemento_busca': '#ipt-pesquisa',
+			'elemento_conteudocentral': '.icones-centro',
+			'estilo_altocontraste': 'https://imbituva.pr.gov.br/css/contraste.css',
+		});
+	});
+</script>
+<!-- ACESSIBILIDADE -->
+
+<div vw class="enabled">
+	<div vw-access-button class="active"></div>
+	<div vw-plugin-wrapper>
+		<div class="vw-plugin-top-wrapper"></div>
+	</div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+	new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,2528 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+    <link href="/site/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Prefeitura Municipal de S&#227;o Luiz Gonzaga - RS</title>
+		<meta name="description" content="Prefeitura Municipal de S&#227;o Luiz Gonzaga - RS" />
+		<meta name="keywords" content="Prefeitura Municipal de S&#227;o Luiz Gonzaga - RS, Prefeitura, rs.gov.br, abase, camara">
+    <meta name="robots" content="index,follow">
+
+    <link rel="shortcut icon" href="../../../Arquivos/470/brasao.png" type="image/png" />
+
+    <!-- Custom CSS -->
+    <link href="/site/Layout/css/custom.css" rel="stylesheet">
+    <!-- Color CSS -->
+    <link href="../../../Arquivos/470/custom.css" rel="stylesheet">
+    <!-- Mega Menu -->
+    <link href="/site/Layout/css/mega-menu.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap-theme.min.css" rel="stylesheet">
+    <!-- Materialize CSS -->
+    <link href="/site/Layout/css/materialize.css" rel="stylesheet">
+    
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Owl Slider -->
+    <link href="/site/Layout/css/owl.slider.css" rel="stylesheet">
+    <!-- Abase -->
+    <link href="/site/Layout/css/abase.css" rel="stylesheet">
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/mapsOpen/leaflet.css" rel="stylesheet">
+
+    <script src="/site/Layout/js/jquery-1.11.2.min.js"></script>
+    <script src="/site/Layout/js/jquery.prettyPhoto.js"></script>
+    <script src="/site/Layout/mapsOpen/leaflet.js"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-98880668-35", "auto");
+  ga("send", "pageview");
+
+</script>    <style>
+        #salvaContraste {
+            color: black;
+            height: 40px !important;
+            margin-left: 20px !important;
+        }
+
+        .searchBox {
+            padding: 0.05cm;
+        }
+    </style>
+</head>
+<body>
+
+    <!--  .searchBox { width: 50%; } -->
+    <!-- Main Wrapper Start -->
+    <div id="wrapper" class="wrapper">
+
+        <!-- Header Start -->
+        <div id="cp-header" class="cp-header">
+            <!-- BARRA DE ACESSIBILIDADE -->
+            <div class="cp-topbar" id="topo">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12 col-md-6 col-lg-5" style="padding-right:0px !important; padding-left: 0px !important">
+                            <ul class="toplinks">
+                                <li st class="waves-button" onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="fa fa-folder-o"></i> Ir para conteúdo</a></li>
+                                <li class="waves-button" onclick="rolar('menu');"><a href="javascript:void(0);"><i class="fa fa-bars "></i> Ir para menu</a></li>
+                                <li class="waves-button" onclick="rolar('footer');"><a href="javascript:void(0);"><i class="fa fa-angle-double-down"></i> Ir para rodapé</a></li>
+                                <li class="waves-button"><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-hand-paper-o"></i> Libras</a></li>
+								<li class="waves-button" id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-xs-3 col-sm-2 col-md-1" style="padding-right:0px !important; padding-left: 20px !important">
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="aumenta_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-plus"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="reduz_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-minus"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!--    <div class="col-xs-6 col-sm-6 col-md-5" style="padding-right:0px !important; padding-left: 0px !important">-->
+                        <div class="col-xs-9 col-sm-7 col-md-4" style="padding-right:0px !important; padding-left: 20px !important">
+                            <ul class="toplinks">
+                                <li class="waves-button" id="altocontraste"><a href="javascript:void(0);">ALTO CONTRASTE</a></li>
+                                    <li class="waves-button"><a href="/painel" target="_blank">ACESSO RESTRITO</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-2 col-md-1 col-lg-2 right" style="padding-right:0px !important; padding-left: 0px !important">
+                            <div class="searchBox">
+                                <form action="/site/Busca/Index" id="cse-search-box2">
+                                    <input type="hidden" name="cx" value="002068025997486153223:zctjpho_uru">
+                                    <input type="hidden" name="ie" value="UTF-8">
+
+                                    <!-- Pesquisa Google -->
+                                    <table>
+                                        <tr>
+                                            <td style="color: #000;">
+                                                <input class="input_pesquisa_google" type="text" placeholder="Buscar com Google" name="q" size="15" style="border-style: double;font-family: sans-serif;border-radius: 2px;border-width: 1px;border-color: #E8E8E8;padding: 0px;">
+                                            </td>
+                                            <td>
+                                                <input type="submit" name="sa" value="Ir" style="border: 1px double; padding-top: 2px; padding-bottom: 2px; padding-left: 15px; padding-right: 15px; margin-left: 5px; border-radius: 2px;">
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                </form>
+                            </div>
+                        </div>
+                        <!--   </div>-->
+
+
+                    </div>
+                </div>
+            </div>
+            <!-- FIM BARRA DE ACESSIBILIDADE -->
+            <!-- CABEÇALHO PREFITURA -->
+            <div class="cp-logo-row" style="padding:15px 0;">
+                <div class="container">
+                    <div class="row">
+                                <div class="col-md-2">
+                        <div class="logo">
+                            <a href="http://saoluizgonzaga.rs.gov.br/site">
+                                <img class="brasao" src="/site/Brasoes/470/cabecalho.png" alt="Prefeitura Municipal de S&#227;o Luiz Gonzaga - RS">
+                            </a>
+                        </div>
+                    </div>					
+                            <div class="col-md-10">
+                    <div class="col-md-12 no-padding">
+                        <h1 class="pull-right">Prefeitura Municipal de S&#227;o Luiz Gonzaga - RS</h1>
+                    </div>
+
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+                                 Endereço:  Rua Ven&#226;ncio Aires, n&#186; 2438
+                        </h4>
+
+                    </div>
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+
+
+
+
+                                 Horário de Atendimento: De segunda a sexta-feira, das 8h &#224;s 11h30min e das 13h30min &#224;s 16h
+
+                                 Telefone: Lista de Ramais na guia &quot;Contato&quot;.
+                        </h4>
+							
+
+                    </div>
+
+				
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <ul class="pull-right margin-off no-padding">
+							
+							<!-- covid mauricio 
+-->
+							                                                                                                                                                                                                                                                                                            <!-- <li class="">
+                                    <a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank"><img id="DevolveIcms" src="~/Layout/images/DEVOVEICMS.png" style="height:40px !important; margin-left:20px !important" /></a>
+                                </li> -->
+                                    <li class="">
+                                        <a href="/site/sic" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/acesso a informação.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+                                    <li class="">
+                                        <a href="/site/faleconosco" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/faleConosco.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+
+                                                            <li class="">
+                                    <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Licitacon.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                </li>
+														                                                                    <li class="">
+                                            <a href="https://falabr.cgu.gov.br/publico/RS/SaoLuizGonzaga/Manifestacao/RegistrarManifestacao" target="_blank"><img src="/site/Layout/images/gallery/EOuv.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                        </li>
+                                    <li class="">
+                                        <a href="/site/ouvidoria" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Ouvidoria75.png" style="height:40px !important; margin-left:5px !important;" /></a>
+                                    </li>
+
+                                <li class=""><a href=" https://www.facebook.com/PrefeituraSLG" target="_blank"><i id="salvaContraste" class="fa fa-facebook" style="height:40px !important; margin-left:5px !important;"></i></a></li>
+                                                                                                                    <li class=""><a href="https://www.instagram.com/prefeituradesaoluizgonzaga/" target="_blank"><i id="salvaContraste" class="fa fa-instagram" style="height:40px !important; margin-left:5px !important;"></i></a></li>
+                                                    </ul>
+
+                    </div>
+                </div>
+                <!-- FIM col-md-10 -->
+            </div>
+        </div>
+    </div>
+    <!-- FIM CABEÇALHO PREFITURA -->
+    <!-- Mega Menu Start -->
+    <div class="cp-megamenu" id="menu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="cp-mega-menu">
+                        <label for="mobile-button"><i class="fa fa-bars"></i></label>
+                        <!-- mobile click button to show menu -->
+                        <input id="mobile-button" type="checkbox">
+                        <ul class="collapse main-menu">
+                            <!-- Brasão menor quando rola a pag
+                            <li class="slogo">
+                                <a href="javascript:void(0);" onclick="rolar('topo');">
+                                    <img src="~/Brasoes/470/menu.png" alt="">
+                                </a>
+                            </li>
+                                -->
+
+                            <li>
+                                <a href="http://saoluizgonzaga.rs.gov.br/site">
+                                    Início
+                                </a>
+                            </li>
+
+							
+                                <li>
+                                    <a href="javascript:void(0);">Munic&#237;pio</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="/site/conteudos/706-a-cidade">
+                                                            A Cidade
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/1306-decreto-de-declaracao-de-bens">
+                                                            Decreto de Declaração de Bens
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/3149-documento-orientador-de-educacao">
+                                                            Documento Orientador de Educação
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/718-hino-de-sao-luiz-gonzaga">
+                                                            Hino de São Luiz Gonzaga
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/707-historia">
+                                                            História
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/946-legislacao-para-concurso-publico-2014">
+                                                            Legislação para Concurso Público 2014
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/leis" target="_blank">
+                                                            Leis e Decretos
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/1465-planejamento-estrategico-2016">
+                                                            PLANEJAMENTO ESTRATÉGICO 2016 
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/997-plano-de-mobilidade-urbana">
+                                                            Plano de Mobilidade Urbana
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/943-plano-diretor">
+                                                            Plano Diretor
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Estrutura Administrativa</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/709-pgabinete-do-prefeitop" target="_blank">
+                                                            Gabinete do Prefeito
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6260-pgabinete-" target="_blank">
+                                                            Gabinete do Vice-Prefeito
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/2910-psecretariadaadministraccedilatildeosemadp" target="_self">
+                                                            Secretaria da Administra&ccedil;&atilde;o - SEMAD
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/717-psecretaria-da-fazendap" target="_blank">
+                                                            Secretaria da Fazenda - SEMFA
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6531-psecretaria-da-juventude-esporte-e-lazer---semjelp" target="_self">
+                                                            Secretaria da Juventude, Esporte e Lazer - SEMJEL
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/712-psecretaria-de-agricultura-e-desenvolvimento-rural---semagp" target="_self">
+                                                            Secretaria de Agricultura e Desenvolvimento Rural - SEMAG
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/713-psecretaria-de-desenvolvimento-social-e-habitaccedilatildeo---semdshp" target="_self">
+                                                            Secretaria de Desenvolvimento Social e Habitação - SEMDSH
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/2886-psecretaria-de-educaccedilatildeo---semedp" target="_self">
+                                                            Secretaria de Educação - SEMED
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/714-secretaria-de-infraestrutura---seminfra">
+                                                            Secretaria de Infraestrutura - SEMINFRA
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6532-psecretaria-de-meio-ambiente-e-sustentabilidade---semasp" target="_self">
+                                                            Secretaria de Meio Ambiente e Sustentabilidade - SEMAS
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/715-psecretaria-de-planejamento-inovaccedilatildeo-e-desenvolvimento---sempidp" target="_self">
+                                                            Secretaria de Planejamento, Inovação e Desenvolvimento - SEMPID
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/2911-psecretari" target="_blank">
+                                                            Secretaria de Saúde - SEMSA
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2885-secretaria-de-turismo-e-cultura---semtc">
+                                                            Secretaria de Turismo e Cultura - SEMTC
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">D&#250;vidas</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="/site/conteudos/719-lei-de-acesso-a-informacao">
+                                                            Lei de Acesso a Informação 
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Transpar&#234;ncia</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                   <a href="" target="_blank">
+														Convênios HSLG 2023
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6132-ptermo-de-convenio-4972023p" target="_self">
+                                                                    Termo de Convenio 497/2023
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6133-ptermo-de-convenio-4982023p" target="_self">
+                                                                    Termo de Convenio 498/2023
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6134-ptermo-de-convenio-4992023p" target="_self">
+                                                                    Termo de Convenio 499/2023
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6135-ptermo-de-convenio-5002023p" target="_self">
+                                                                    Termo de Convenio 500/2023
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6136-ptermo-de-convenio-5012023p" target="_self">
+                                                                    Termo de Convenio 501/2023
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6137-ptermo-de-convenio-5022023p" target="_self">
+                                                                    Termo de Convenio 502/2023
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6138-ptermo-de-convenio-5032023p" target="_self">
+                                                                    Termo de Convenio 503/2023
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6139-ptermo-de-convenio-5042023p" target="_self">
+                                                                    Termo de Convenio 504/2023
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6140-ptermo-de-convenio-5052023p" target="_self">
+                                                                    Termo de Convenio 505/2023
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6141-ptermo-de-convenio-5062023p" target="_self">
+                                                                    Termo de Convenio 506/2023
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														Convênios HSLG 2024
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6142-ptermo-de-convenio-09512024p" target="_self">
+                                                                    Termo de Convenio 0951/2024
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6143-ptermo-de-convenio-09522024p" target="_self">
+                                                                    Termo de Convenio 0952/2024
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6144-ptermo-de-convenio-09762024p" target="_self">
+                                                                    Termo de Convenio 0976/2024
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6145-ptermo-de-convenio-09802024p" target="_self">
+                                                                    Termo de Convenio 0980/2024
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6146-ptermo-de-convenio-09872024p" target="_self">
+                                                                    Termo de Convenio 0987/2024
+                                                                </a>
+                                                                <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6147-ptermo-de-convenio-09882024p" target="_self">
+                                                                    Termo de Convenio 0988/2024
+                                                                </a>
+                                                                <a href="/site/conteudos/6148-termo-de-convenio-10592024">
+                                                                    Termo de Convenio 1059/2024
+                                                                </a>
+                                                                <a href="/site/conteudos/6149-termo-de-convenio-10602024">
+                                                                    Termo de Convenio 1060/2024
+                                                                </a>
+                                                                <a href="/site/conteudos/6150-termo-de-convenio-10612024">
+                                                                    Termo de Convenio 1061/2024
+                                                                </a>
+                                                                <a href="/site/conteudos/6151-termo-de-convenio-10622024">
+                                                                    Termo de Convenio 1062/2024
+                                                                </a>
+                                                                <a href="/site/conteudos/6152-termo-de-convenio-10632024">
+                                                                    Termo de Convenio 1063/2024
+                                                                </a>
+                                                                <a href="/site/conteudos/6153-termo-de-convenio-10682024">
+                                                                    Termo de Convenio 1068/2024
+                                                                </a>
+                                                                <a href="/site/conteudos/6154-termo-de-convenio-10852024">
+                                                                    Termo de Convenio 1085/2024
+                                                                </a>
+                                                                <a href="/site/conteudos/6155-termo-de-convenio-11402024">
+                                                                    Termo de Convenio 1140/2024
+                                                                </a>
+                                                                <a href="/site/conteudos/6156-termo-de-convenio-11412024">
+                                                                    Termo de Convenio 1141/2024
+                                                                </a>
+                                                                <a href="/site/conteudos/6157-termo-de-convenio-11422024">
+                                                                    Termo de Convenio 1142/2024
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                        <a href="https://transparencia.abase.com.br/home/lXygVgbFrZ8=" target="_blank">
+                                                            Portal da Transparência
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Turismo</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="/site/conteudos/794-capital-estadual-da-musica-missioneira">
+                                                            Capital Estadual da Música Missioneira
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/784-estatuaria-missioneira">
+                                                            Estatuária Missioneira
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/791-gruta-nossa-senhora-de-lourdes">
+                                                            Gruta Nossa Senhora de Lourdes
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/793-phospedagemp" target="_self">
+                                                            Hospedagem
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/783-igreja-matriz">
+                                                            Igreja Matriz
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/800-instituto-historico-e-geografico-de-sao-luiz-gonzaga">
+                                                            Instituto Histórico e Geográfico de São Luiz Gonzaga
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/7081-memorial-missioneiro-chrisanto-neranda">
+                                                            Memorial Missioneiro Chrisanto Neranda
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/797-monumento-a-sepe-tiaraju">
+                                                            Monumento a Sepé Tiaraju
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/790-pmuseu-arqueoloacutegicop" target="_self">
+                                                            Museu Arqueológico
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/792-museu-municipal-senador-pinheiro-machado">
+                                                            Museu Municipal Senador Pinheiro Machado
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/795-parque-centenario">
+                                                            Parque Centenário 
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/785-praca-da-matriz">
+                                                            Praça da Matriz
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/798-praca-jayme-caetano-braun">
+                                                            Praça Jayme Caetano Braun
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/799-rio-piratini">
+                                                            Rio Piratini
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/782-sitio-arqueologico-de-sao-lourenco">
+                                                            Sitio Arqueológico de São Lourenço
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Contato</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="" target="_blank">
+                                                            Horários e Contatos
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/470/Conteudos/4241/1u2nu82lazdo20rsii1n_LISTADERAMAIS28-02-2023.pdf" target="_blank">
+                                                            Lista de Ramais
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Calend&#225;rio de Eventos</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6524-pcalendaac" target="_self">
+                                                            Calendário Oficial de Eventos
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                            <li class="search-bar">
+                                <i class="fa fa-search"></i>
+                                <ul class="" style="margin-top: 20px;">
+                                    <li>
+                                        <form method="get" action="/site/Pesquisa/Index">
+                                            <table>
+                                                <tr>
+                                                    <td>
+                                                        <input type="text" name="q" placeholder="Faça sua pesquisa aqui" required="required">
+                                                    </td>
+                                                    <td>
+                                                        <input type="submit" value="Pesquisar">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </form>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Mega Menu End -->
+</div>
+<!-- Header End -->
+<!-- Main Featured Slider -->
+    <div class="cp-banner-container">
+        <div class="owl-carousel owl-theme full-news-slider">
+
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/470/Indefinido/2199230/jvukhus56tco2xat5d9a_BANNER_FIM_DE_ANO.png" alt="Prefeitura Municipal de S&#227;o Luiz Gonzaga - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/794-capital-estadual-da-musica-missioneira#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/470/Concursos/2092748/ctxdm1lfy9p8a4q9k1y8_Missoes.jpg.jpeg" alt="Prefeitura Municipal de S&#227;o Luiz Gonzaga - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/4674-informacoes-hospital-sao-luiz-gonzaga#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/470/Cabecalhos/470/kdmu7bnc71s9zcymvzds_BANNERRR.jpg" alt="Prefeitura Municipal de S&#227;o Luiz Gonzaga - RS"></a>
+                        </div>
+
+        </div>
+    </div>
+
+<!-- Main Featured End -->
+<!-- Main Content Start -->
+<div class="main-content" id="conteudo">
+
+    
+    <section>
+        
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+    <div class="col-md-12">
+
+            <div class="col-md-12">
+                <div class="img-box">
+                    <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/7128-pvagaseducaccedilatildeoinfantilp" target="_blank" style="display:inline-table !important">
+                        
+						<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/470/LinksDestaque/2102240/nljxwmgm1dwrzm3v1u9d_onosso3.png" alt="Destaque"> 
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="img-box">
+                    <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/470/Conteudos/4370/oglatqgfut7toh74rf56_INFORMA%C3%87%C3%95ESFUNDAMENTAISPARAREQUERIMENTODEEVENTOS.pdf" target="_blank" style="display:inline-table !important">
+                        
+						<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/470/LinksDestaque/0/6x46rzhm7f0cja1bnwvx_TequerimentoDeEventos.png" alt="Destaque"> 
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="img-box">
+                    <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/470/Conteudos/4467/wotve1ihxzcvis290n9d_h6t2zcvg3nlsz5i8prwa_notifica&#231;&#227;ofornecedoresIRRF.pdf" target="_blank" style="display:inline-table !important">
+                        
+						<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/470/LinksDestaque/2158062/xwjbx38z6iuc4xubdtc3_notificacao.png" alt="Destaque"> 
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="img-box">
+                    <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/5946-pauxiacute" target="_blank" style="display:inline-table !important">
+                        
+						<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/470/LinksDestaque/2158063/d950ynfsto44kywwor8i_consulta.png" alt="Destaque"> 
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="img-box">
+                    <a href="https://www.saoluizgonzaga.rs.gov.br/site/concursos/5876-edital-n%C2%B0-01-de-26-de-fevereiro-de-2024" target="_blank" style="display:inline-table !important">
+                        
+						<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/470/LinksDestaque/4385/qyffjf3jsn7xc6yktylk_slg.png" alt="Destaque"> 
+                    </a>
+                </div>
+            </div>
+
+
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+<!-- _NoticiasOK -->
+
+        <div class="col-sm-12 col-md-8 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                    <h2>Notícias</h2>
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Noticias">+ Notícias </a> </div>
+            </div>
+            <ul class="grid">
+
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-educacao/915847-pspan-style&quot;font-size-10pt&quot;emef-francisca-lencina-eacute-premiada-no-programa-alfabetiza-tchecircspanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2199340/0c5a4ujeyth0ziu6ld46_PREFEITURA_SLG_5.png" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;EMEF Francisca Lencina &amp;eacute; premiada no programa Alfabetiza Tch&amp;ecirc;&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/secretaria-de-educacao">Secretaria de Educa&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-de-educacao/915847-pspan-style&quot;font-size-10pt&quot;emef-francisca-lencina-eacute-premiada-no-programa-alfabetiza-tchecircspanp">
+                                                      <p><span style="font-size: 10pt;">EMEF Francisca Lencina &eacute; premiada no programa Alfabetiza Tch&ecirc;</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 02/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-educacao/915842-pspan-style&quot;font-size-10pt&quot;rede-municipal-de-ensino-conquista-complementaccedilatildeo-do-vaarspanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2199295/azpp2f6hnzw3dtdia4kg_PREFEITURA_SLG_5.png" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Rede Municipal de Ensino conquista complementa&amp;ccedil;&amp;atilde;o do VAAR&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/secretaria-de-educacao">Secretaria de Educa&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-de-educacao/915842-pspan-style&quot;font-size-10pt&quot;rede-municipal-de-ensino-conquista-complementaccedilatildeo-do-vaarspanp">
+                                                      <p><span style="font-size: 10pt;">Rede Municipal de Ensino conquista complementa&ccedil;&atilde;o do VAAR</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 02/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-saude/915837-pspan-style&quot;font-size-10pt&quot;projeto-ldquocaminhe-com-o-agenterdquo-entrega-camisetas-e-boneacutes-aos-participantesspanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2199263/1o0jmbtfttflq00vqo14_PREFEITURA_SLG_4.png" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Projeto &amp;ldquo;Caminhe com o Agente&amp;rdquo; entrega camisetas e bon&amp;eacute;s aos participantes&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-orange waves-effect waves-button" href="/site/noticias/secretaria-de-saude">Secretaria de Sa&#250;de</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-de-saude/915837-pspan-style&quot;font-size-10pt&quot;projeto-ldquocaminhe-com-o-agenterdquo-entrega-camisetas-e-boneacutes-aos-participantesspanp">
+                                                      <p><span style="font-size: 10pt;">Projeto &ldquo;Caminhe com o Agente&rdquo; entrega camisetas e bon&eacute;s aos participantes</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 02/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-meio-ambiente-e-sustentabilidade/915823-pspan-style&quot;font-size-10pt&quot;inscriccedilotildees-para-castraccedilatildeo-de-catildees-e-gatos-prorrogadas-ateacute-sexta-feira-4spanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2199138/fc0zjai5imt121uenn8e_PREFEITURA_SLG_3.png" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Inscri&amp;ccedil;&amp;otilde;es para castra&amp;ccedil;&amp;atilde;o de c&amp;atilde;es e gatos prorrogadas at&amp;eacute; sexta-feira, 4&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-gold waves-effect waves-button" href="/site/noticias/secretaria-de-meio-ambiente-e-sustentabilidade">Secretaria de Meio Ambiente e Sustentabilidade</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-de-meio-ambiente-e-sustentabilidade/915823-pspan-style&quot;font-size-10pt&quot;inscriccedilotildees-para-castraccedilatildeo-de-catildees-e-gatos-prorrogadas-ateacute-sexta-feira-4spanp">
+                                                      <p><span style="font-size: 10pt;">Inscri&ccedil;&otilde;es para castra&ccedil;&atilde;o de c&atilde;es e gatos prorrogadas at&eacute; sexta-feira, 4</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 02/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-meio-ambiente-e-sustentabilidade/915813-pspan-style&quot;font-size-10pt&quot;castramoacutevel-inicia-atividades-neste-saacutebado-5-em-satildeo-luiz-gonzagaspanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2199026/12f0tg3rx1i8vuvxdsnr_PREFEITURA_SLG.png" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Castram&amp;oacute;vel inicia atividades neste s&amp;aacute;bado, 5, em S&amp;atilde;o Luiz Gonzaga&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-gold waves-effect waves-button" href="/site/noticias/secretaria-de-meio-ambiente-e-sustentabilidade">Secretaria de Meio Ambiente e Sustentabilidade</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-de-meio-ambiente-e-sustentabilidade/915813-pspan-style&quot;font-size-10pt&quot;castramoacutevel-inicia-atividades-neste-saacutebado-5-em-satildeo-luiz-gonzagaspanp">
+                                                      <p><span style="font-size: 10pt;">Castram&oacute;vel inicia atividades neste s&aacute;bado, 5, em S&atilde;o Luiz Gonzaga</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 01/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/procon/915845-pspan-style&quot;font-size-10pt&quot;procon-orienta-consumidores-sobre-como-evitar-golpesspanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2199305/9i4ggewxq7zv8z4etnto_PREFEITURA_SLG_5.png" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Procon orienta consumidores sobre como evitar golpes&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-purple waves-effect waves-button" href="/site/noticias/procon">Procon</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/procon/915845-pspan-style&quot;font-size-10pt&quot;procon-orienta-consumidores-sobre-como-evitar-golpesspanp">
+                                                      <p><span style="font-size: 10pt;">Procon orienta consumidores sobre como evitar golpes</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 01/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-fazenda/915808-pspan-style&quot;font-size-10pt&quot;prefeitura-realiza-audiecircncia-puacuteblica-para-apresentaccedilatildeo-da-proposta-da-loa-2027spanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2198978/dfverkq0eu2biuomt7cn_20261130_184233.jpg" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Prefeitura realiza audi&amp;ecirc;ncia p&amp;uacute;blica para apresenta&amp;ccedil;&amp;atilde;o da proposta da LOA 2027&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/secretaria-da-fazenda">Secretaria da Fazenda</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-fazenda/915808-pspan-style&quot;font-size-10pt&quot;prefeitura-realiza-audiecircncia-puacuteblica-para-apresentaccedilatildeo-da-proposta-da-loa-2027spanp">
+                                                      <p><span style="font-size: 10pt;">Prefeitura realiza audi&ecirc;ncia p&uacute;blica para apresenta&ccedil;&atilde;o da proposta da LOA 2027</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 01/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-turismo-e-cultura/915797-pspan-style&quot;font-size-10pt&quot;show-da-banda-induacutestria-musical-no-natal-luz-das-missotildees-eacute-transferido-para-10-de-dezembrospanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2198906/u4s39cwao8gz2zyhz3nk_industria_musical_divulgacao.jpg" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Show da Banda Ind&amp;uacute;stria Musical no Natal Luz das Miss&amp;otilde;es &amp;eacute; transferido para 10 de dezembro&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-purple waves-effect waves-button" href="/site/noticias/secretaria-de-turismo-e-cultura">Secretaria de Turismo e Cultura </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-de-turismo-e-cultura/915797-pspan-style&quot;font-size-10pt&quot;show-da-banda-induacutestria-musical-no-natal-luz-das-missotildees-eacute-transferido-para-10-de-dezembrospanp">
+                                                      <p><span style="font-size: 10pt;">Show da Banda Ind&uacute;stria Musical no Natal Luz das Miss&otilde;es &eacute; transferido para 10 de dezembro</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 01/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-turismo-e-cultura/915779-pspan-style&quot;font-size-10pt&quot;circuito-400-anos-das-missotildees-reuacutene-grande-puacuteblico-no-natal-luz-das-missotildeesspanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2198733/f0wsfw1smplaiha2xj1i_PREFEITURA_SLG_19.png" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Circuito 400 Anos das Miss&amp;otilde;es re&amp;uacute;ne grande p&amp;uacute;blico no Natal Luz das Miss&amp;otilde;es&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-purple waves-effect waves-button" href="/site/noticias/secretaria-de-turismo-e-cultura">Secretaria de Turismo e Cultura </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-de-turismo-e-cultura/915779-pspan-style&quot;font-size-10pt&quot;circuito-400-anos-das-missotildees-reuacutene-grande-puacuteblico-no-natal-luz-das-missotildeesspanp">
+                                                      <p><span style="font-size: 10pt;">Circuito 400 Anos das Miss&otilde;es re&uacute;ne grande p&uacute;blico no Natal Luz das Miss&otilde;es</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 01/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-turismo-e-cultura/915744-pspan-style&quot;font-size-10pt&quot;natal-luz-das-missotildees-2026-tem-programaccedilatildeo-atualizadaspanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2198300/g8ib4j6tp9khrizqs79s_natal_slg_2026.png" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Natal Luz das Miss&amp;otilde;es 2026 tem programa&amp;ccedil;&amp;atilde;o atualizada&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-purple waves-effect waves-button" href="/site/noticias/secretaria-de-turismo-e-cultura">Secretaria de Turismo e Cultura </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-de-turismo-e-cultura/915744-pspan-style&quot;font-size-10pt&quot;natal-luz-das-missotildees-2026-tem-programaccedilatildeo-atualizadaspanp">
+                                                      <p><span style="font-size: 10pt;">Natal Luz das Miss&otilde;es 2026 tem programa&ccedil;&atilde;o atualizada</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 28/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-fazenda/915732-paudiecircncia-puacuteblica-para-apresentaccedilatildeo-do-orccedilamento-2027p');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2198131/sju3dbg83pc2emt50hmf_20260511_105419.jpg" alt="&lt;p&gt;Audi&amp;ecirc;ncia p&amp;uacute;blica para apresenta&amp;ccedil;&amp;atilde;o do Or&amp;ccedil;amento 2027&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/secretaria-da-fazenda">Secretaria da Fazenda</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-fazenda/915732-paudiecircncia-puacuteblica-para-apresentaccedilatildeo-do-orccedilamento-2027p">
+                                                      <p>Audi&ecirc;ncia p&uacute;blica para apresenta&ccedil;&atilde;o do Or&ccedil;amento 2027</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 27/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-juventude-esporte-e-lazer/915730-pspan-style&quot;font-size-10pt&quot;ato-de-acendimento-das-luzes-natalinas-na-praccedila-ciacutecerospanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2198118/bfj4vu0nrjjw95760m39_PREFEITURA_SLG_31.png" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Ato de acendimento das luzes natalinas na Pra&amp;ccedil;a C&amp;iacute;cero&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-blue3 waves-effect waves-button" href="/site/noticias/secretaria-da-juventude-esporte-e-lazer">Secretaria da Juventude, Esporte e Lazer</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-da-juventude-esporte-e-lazer/915730-pspan-style&quot;font-size-10pt&quot;ato-de-acendimento-das-luzes-natalinas-na-praccedila-ciacutecerospanp">
+                                                      <p><span style="font-size: 10pt;">Ato de acendimento das luzes natalinas na Pra&ccedil;a C&iacute;cero</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 27/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-turismo-e-cultura/915723-pem-razatildeo-da-chuva-apresentaccedilatildeo-da-fanfarra-natildeo-seraacute-realizadap');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2197999/p5i1dwr4wx8ipv0xm0fn_PREFEITURA_SLG_2.png" alt="&lt;p&gt;Em raz&amp;atilde;o da chuva, apresenta&amp;ccedil;&amp;atilde;o da Fanfarra n&amp;atilde;o ser&amp;aacute; realizada&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-purple waves-effect waves-button" href="/site/noticias/secretaria-de-turismo-e-cultura">Secretaria de Turismo e Cultura </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-de-turismo-e-cultura/915723-pem-razatildeo-da-chuva-apresentaccedilatildeo-da-fanfarra-natildeo-seraacute-realizadap">
+                                                      <p>Em raz&atilde;o da chuva, apresenta&ccedil;&atilde;o da Fanfarra n&atilde;o ser&aacute; realizada</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 27/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-6">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-turismo-e-cultura/915658-pspan-style&quot;font-size-10pt&quot;realizada-a-abertura-do-natal-luz-das-missotildees-2026nbspspanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/470/Noticias/2197302/ogobamh7dcfdf988f6dy_PREFEITURA_SLG_7.png" alt="&lt;p&gt;&lt;span style=&quot;font-size: 10pt;&quot;&gt;Realizada a abertura do Natal Luz das Miss&amp;otilde;es 2026&amp;nbsp;&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-purple waves-effect waves-button" href="/site/noticias/secretaria-de-turismo-e-cultura">Secretaria de Turismo e Cultura </a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/secretaria-de-turismo-e-cultura/915658-pspan-style&quot;font-size-10pt&quot;realizada-a-abertura-do-natal-luz-das-missotildees-2026nbspspanp">
+                                                      <p><span style="font-size: 10pt;">Realizada a abertura do Natal Luz das Miss&otilde;es 2026&nbsp;</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 26/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+
+            </ul>
+        </div>
+
+
+
+                                            <div style="margin: 10px 0;" class="col-xs-12 inner-title no-padding">
+                                                <div class="col-xs-12 no-padding">
+                                        </div>
+                                    </div>
+    </div>
+
+
+<div id="acesso-rapido-custom-btn">
+
+    <center>
+
+            <style>
+            .margin-acesso-rapido {
+                margin-left: 0px !important;
+                margin-right: 0px !important;
+            }
+            </style>
+                <div class="col-sm-12 col-md-4 m30">
+                    <div class="cp-news-grid-style-1">
+                        <div class="col-xs-12 no-padding">
+                                            <div class="col-xs-12 no-padding">
+                                                <div class="section-title-center blue-border">
+                                                    <h2>Acesso Rápido</h2>
+                                                </div>
+                                            </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://portalcidadaosaoluizgonzaga.gespamweb.com.br/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portal do Cidad&#227;o
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://engenharia.saoluizgonzaga.rs.gov.br/site" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Aprova&#231;&#227;o de Projetos Digital
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://meioambiente.saoluizgonzaga.rs.gov.br/site" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-leaf"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Meio Ambiente
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://portalcidadaosaoluizgonzaga.gespamweb.com.br/emissao-iptu-v2" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-home"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                IPTU
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://portalcidadaosaoluizgonzaga.gespamweb.com.br/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-home"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                ITBI Online
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://saoluizgonzaga.gespamweb.com.br/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-globe"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                GespamWeb
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://iss.abase.com.br/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-line-chart"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                NFS-e
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://portaldoservidor.gespamweb.com.br/slg" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portal do Servidor
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/arquivos/470/HelpCidadaoMobile/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-commenting-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Cidad&#227;o Mobile
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://sitearquivos.s3-us-west-2.amazonaws.com/470/Leis/90283/k145een45cr6bttfrlih_Lei%20Org%C3%A2nica%20Atualizada%202022.pdf" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Lei Org&#226;nica 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6368-psiacutembolos-oficiaisp" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-globe"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                S&#237;mbolos Oficiais
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://transparencia.abase.com.br/licitacoes/lXygVgbFrZ8=?modalidade=0&amp;status=0&amp;finalidade=&amp;numero-licitacao=&amp;fundamentos=&amp;dispensa-licitacao=&amp;tipoLicitacao=0&amp;solicitante=0&amp;entidade=0" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-gavel"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Licita&#231;&#245;es
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/site/sic" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-info-circle"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Acesso &#224; Informa&#231;&#227;o
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/Arquivos/470/Conte%C3%BAdos/997/PlanMobS%C3%A3o%20Luiz%20Gonzaga%20vers%C3%A3o%20Final%20-%20Revisado%202_2658.pdf" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-bus"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Plano de Mobilidade Urbana
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/site/conteudos/780-sinefgtas" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-list"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                SINE
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.facebook.com/pages/Turismo-S%C3%A3o-Luiz-Gonzaga/195421307299942?fref=ts" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-globe"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Turismo
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/site/conteudos/943-plano-diretor" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Plano Diretor
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/3689-revisao-do" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Revis&#227;o do Plano Diretor
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/obras" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-arrow-circle-left"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Obras, Programas e A&#231;&#245;es
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/site/conteudos/1306-decreto-de-declaracao-de-bens" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Declara&#231;&#227;o de Bens
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/2911-secretaria-de-saude" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Sa&#250;de
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/Arquivos/470/Conte%C3%BAdos/1465/PLano%20Estrat%C3%A9gico%20S%C3%A3o%20Luiz%20Gonzaga_%20Vers%C3%A3o%20Final%2018%20de%20junho%202016_285V.pdf" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Plano Estrat&#233;gico Municipal
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://transparencia.abase.com.br/contratos/lXygVgbFrZ8=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Contratos
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://transparencia.abase.com.br/convenios/lXygVgbFrZ8=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-list"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Conv&#234;nios
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/site/editais" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Editais
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://leismunicipais.com.br/prefeitura/rs/saoluizgonzaga" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Leis Municipais
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://transparencia.abase.com.br/licitacoes/lXygVgbFrZ8=?modalidade=&amp;status=0&amp;mes=&amp;ano=2026&amp;finalidade=&amp;numero-licitacao=&amp;fundamentos=&amp;dispensa-licitacao=&amp;tipoLicitacao=0&amp;solicitante=0&amp;entidade=0" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-gavel"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Licita&#231;&#245;es
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/site/leis" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Legisla&#231;&#227;o Municipal
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/site/concursos" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-legal"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Concursos P&#250;blicos 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.saoluizgonzaga.rs.gov.br/SicRelatorio2.aspx" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-info-circle"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                N&#250;meros da LAI
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/contaspublicas" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-money"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Contas P&#250;blicas
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/2826-comercio-ambulante" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-money"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Com&#233;rcio Ambulante
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/ask" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Contribui&#231;&#245;es BNCC 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/3149-documentos" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-alt"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Documento Orientador Edu...
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/3333-pareceres-do-coe-municipal" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                PARECERES DO COE MUNICIPAL
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/3667-siafic" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                SIAFIC
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/3710-plano-municipal-de-saude-2022-2025" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Plano Municipal de Sa&#250;de
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/4048-regimentos-escolares" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Regimentos Escolares
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/4186-documentos-necessarios---alvara-sanitario-2022" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                ALVAR&#193; SANIT&#193;RIO
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://sitearquivos.s3-us-west-2.amazonaws.com/470/ConteudosDiversos/1912/5gw4r60w7wdszk7jh2kn_TERMO%20DE%20ACORDO%20DE%20COOPERA&#199;&#195;O%20ENTRE%20OS%20PODERES.pdf" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-briefcase"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Termo de acordo entre poderes
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=183&amp;busca=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-legal"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                LEI N⁰ 14.017/2020 - Lei Aldir Blanc
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/ConteudosDiversos/2260-relatorios-procon-municipal" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Relat&#243;rios PROCON
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/4641-conselho-tutelar" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Elei&#231;&#245;es Conselho Tutelar
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/4674-informacoes-hospital-sao-luiz-gonzaga" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Informa&#231;&#245;es Hospital SLG
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://desif.abase.com.br/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-money"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                DESIF
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href=" https://fornecedor.gespamweb.com.br" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portal do Fornecedor 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/5157-relatorio-pac" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Relat&#243;rio PAC
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/leis?pagina=1&amp;tipo=4&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portarias
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="/site/conteudos/6240-pchamada-p" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-bullhorn"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Chamada p&#250;blica g&#234;nero aliment&#237;cio agricultura familiar
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6263-pvagas-sinefgtasp" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Vagas de Emprego
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/editais/14972-regulamento-do-4-canto-dos-sete-povos" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                4&#186; Canto dos Sete Povos
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6533-ppostos-de" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-ambulance"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Postos de Sa&#250;de ESF
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6534-pescolas-municipaisp" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-graduation-cap"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Escolas Municipais
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://rpps.saoluizgonzaga.rs.gov.br/site" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                RPPS
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://denunciaslimpezaslg.my.canva.site/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Fiscaliza&#231;&#227;o de Im&#243;veis Urbanos
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://transparencia.abase.com.br/emendas-por-parlamentar/lXygVgbFrZ8=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-handshake"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Emenda Parlamentar
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/7250-pregulamentossemjelp" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-trophy"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Regulamentos SEMJEL
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=23819&amp;busca=" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-chart-bar"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Regulariza&#231;&#227;o Fundi&#225;ria
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/7551-pplanomunicipaldegestatildeointegradaderesiacuteduossoacutelidosp" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-tree"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Gest&#227;o de Res&#237;duos
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                            </div>
+                                    </div>
+                                </div>
+
+    </center>
+</div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+        <div style="margin: 10px 0;" class="col-xs-12 inner-title">
+            <div class="col-xs-12 no-padding lnkDesq1">
+            <a href="https://saoluizgonzaga.rs.gov.br/site/conteudos/7167-plgpdp" target="_blank" class="col-sm-6 col-md-6 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/470/LinksDestaque/2111084/susk88w98wx6oi10lua8_LGPD.png" alt="Destaque">         </a>
+            <a href="https://saoluizgonzaga.gespamweb.com.br" target="_blank" class="col-sm-6 col-md-6 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/470/LinksDestaque/2158064/6jvgoe5z37y7jdewbpcb_salutar.png" alt="Destaque">         </a>
+    </div>
+    </div>
+<br />
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Últimas Atualizações</h2>
+                </div>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="no-padding">
+
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146755-port" style="font-size: 15px">Portaria n&#176; 1174, de 3 de dezembro de 2026. Designa Servidores para atuarem como Gestor e Fiscais de Contrato Administrativo.</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 12h39min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146754-port" style="font-size: 15px">Portaria n&#176; 1173, de 3 de dezembro de 2026. Designa Servidores para atuarem como Gestor e Fiscais de Contrato Administrativo.</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 12h39min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146753-port" style="font-size: 15px">Portaria n&#176; 1172, de 3 de dezembro de 2026. Designa Servidores para atuarem como Gestor e Fiscais de Contrato Administrativo.</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 12h38min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146752-port" style="font-size: 15px">Portaria n&#176; 1171, de 3 de dezembro de 2026. Designa Servidores para atuarem como Gestor e Fiscais de Contrato Administrativo.</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 12h38min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146751-port" style="font-size: 15px">Portaria n&#176; 1170, de 3 de dezembro de 2026. Designa Servidores para atuarem como Gestor e Fiscais de Contrato Administrativo.</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 12h37min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                </ul>
+
+            </div>
+        </div>
+
+        
+    </div>
+
+
+
+    <div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v23.0";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));
+$(window).resize(function() {
+   if(this.resizeTO) clearTimeout(this.resizeTO);
+   this.resizeTO = setTimeout(function() {
+      $(this).trigger('resizeEnd');
+   }, 500);
+});
+$(window).bind('resizeEnd', function() {
+   var url = $('#$WrapperID').data('refresh');
+   $('#$WrapperID').fadeOut("slow", function() {
+      $('#$WrapperID').load(url, { width: $('#$HTMLID').width() },
+      function() {
+         FB.XFBML.parse(document.getElementById('$WrapperID'),
+         function() {
+            $('#$WrapperID').fadeIn("slow");
+         });
+      })
+   });
+});
+</script>
+<div class="col-sm-12 col-md-6 m30">
+	<div class="sidebar side-bar right-sidebar"> 
+		<div class="widget most-commented">
+  		 <div class="col-xs-12 no-padding">
+        <div class="section-title-center blue-border">
+          <h2>Facebook</h2>
+        </div>
+      </div>
+          <div>
+              <div class="fb-page" data-href=" https://www.facebook.com/PrefeituraSLG" data-show-posts="true" data-height="650" data-width="650"
+                   data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+                  <div class="fb-xfbml-parse-ignore">
+                      <blockquote cite=" https://www.facebook.com/PrefeituraSLG">
+                          <a href=" https://www.facebook.com/PrefeituraSLG">Prefeitura Municipal de S&#227;o Luiz Gonzaga - RS</a>
+                      </blockquote>
+                  </div>
+              </div>
+		  </div>
+		</div>
+	</div>	
+</div>	
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+<div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3 ; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+
+                  html += "<div class=\"col-md-4 col-sm-12 AlturaIgual\">" +
+                    "<div class=\"social-box PrevColor\">" +
+                    "<h5 class=\"heading\">" + diaDaSemana + " - " + dia + "</h5>" +
+                    "<div style=\"font-size: 70px;\">" +
+                    "<div class=\"clearfix bshadow0 pbs\">" +
+                    "<span class=\"icon-ch\">" +
+                  ""+ imagem + "" +
+                    "</span>" +
+                    "</div>" +
+                    "</div>" +
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h5 class=\"heading\">" + tempo + "</h5>" +
+                    "</div>" +
+                    "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-sm-12 col-md-6 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-28.4081','-54.9582'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+    </section>
+
+</div>
+<!-- Main Content End -->
+	<div class="container">
+		<div class="col-xs-12 cp-topsocial no-padding">
+			<ul class="margin-off" style="text-align:center;">
+					<li class="" style="height:fit-content">
+						<a href="http://www.educacaofiscal.rs.gov.br/media/yfvjptly/informativo-35.pdf" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/InformativoPitSA.png" style="height:89px; width:250px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/imgReceitaFed.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://www.devolveicms.rs.gov.br/inicial" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/DEVOVEICMS.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://radardatransparencia.atricon.org.br/index.html" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/TP.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://receita.fazenda.rs.gov.br/conteudo/16753/informativo-pit-n%C2%BA-9---fevereiro-2022" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/receita-estadual.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+									<li class="" style="height:fit-content">
+						<a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa" style="height:fit-content" target="_blank"><img id="salvaContraste" src="/site/Layout/images/DividaIcone.png" style="height:89px !important; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+																							</ul>
+		</div>
+	</div>
+<!-- Footer Start -->
+<footer id="footer" class="footer">
+        <div class="footer-three">
+            <div class="container">
+                <div class="row">
+                    <form>
+                        <button formaction="../site/mapasite" allign="left">Mapa Do Site</button>
+                    </form>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Transpar&#234;ncia</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Convênios HSLG 2023
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Convênios HSLG 2024
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://transparencia.abase.com.br/home/lXygVgbFrZ8=" target="_blank">
+                                                Portal da Transparência
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Turismo</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="/site/conteudos/794-capital-estadual-da-musica-missioneira">
+                                                Capital Estadual da Música Missioneira
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/784-estatuaria-missioneira">
+                                                Estatuária Missioneira
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/791-gruta-nossa-senhora-de-lourdes">
+                                                Gruta Nossa Senhora de Lourdes
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/793-phospedagemp" target="_blank">
+                                                Hospedagem
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/783-igreja-matriz">
+                                                Igreja Matriz
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/800-instituto-historico-e-geografico-de-sao-luiz-gonzaga">
+                                                Instituto Histórico e Geográfico de São Luiz Gonzaga
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/7081-memorial-missioneiro-chrisanto-neranda">
+                                                Memorial Missioneiro Chrisanto Neranda
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/797-monumento-a-sepe-tiaraju">
+                                                Monumento a Sepé Tiaraju
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/790-pmuseu-arqueoloacutegicop" target="_blank">
+                                                Museu Arqueológico
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/792-museu-municipal-senador-pinheiro-machado">
+                                                Museu Municipal Senador Pinheiro Machado
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/795-parque-centenario">
+                                                Parque Centenário 
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/785-praca-da-matriz">
+                                                Praça da Matriz
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/798-praca-jayme-caetano-braun">
+                                                Praça Jayme Caetano Braun
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/799-rio-piratini">
+                                                Rio Piratini
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/782-sitio-arqueologico-de-sao-lourenco">
+                                                Sitio Arqueológico de São Lourenço
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Estrutura Administrativa</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/709-pgabinete-do-prefeitop" target="_blank">
+                                                Gabinete do Prefeito
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6260-pgabinete-" target="_blank">
+                                                Gabinete do Vice-Prefeito
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/2910-psecretariadaadministraccedilatildeosemadp" target="_blank">
+                                                Secretaria da Administra&ccedil;&atilde;o - SEMAD
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/717-psecretaria-da-fazendap" target="_blank">
+                                                Secretaria da Fazenda - SEMFA
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6531-psecretaria-da-juventude-esporte-e-lazer---semjelp" target="_blank">
+                                                Secretaria da Juventude, Esporte e Lazer - SEMJEL
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/712-psecretaria-de-agricultura-e-desenvolvimento-rural---semagp" target="_blank">
+                                                Secretaria de Agricultura e Desenvolvimento Rural - SEMAG
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/713-psecretaria-de-desenvolvimento-social-e-habitaccedilatildeo---semdshp" target="_blank">
+                                                Secretaria de Desenvolvimento Social e Habitação - SEMDSH
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/2886-psecretaria-de-educaccedilatildeo---semedp" target="_blank">
+                                                Secretaria de Educação - SEMED
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/714-secretaria-de-infraestrutura---seminfra">
+                                                Secretaria de Infraestrutura - SEMINFRA
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/6532-psecretaria-de-meio-ambiente-e-sustentabilidade---semasp" target="_blank">
+                                                Secretaria de Meio Ambiente e Sustentabilidade - SEMAS
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/715-psecretaria-de-planejamento-inovaccedilatildeo-e-desenvolvimento---sempidp" target="_blank">
+                                                Secretaria de Planejamento, Inovação e Desenvolvimento - SEMPID
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.saoluizgonzaga.rs.gov.br/site/conteudos/2911-psecretari" target="_blank">
+                                                Secretaria de Saúde - SEMSA
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2885-secretaria-de-turismo-e-cultura---semtc">
+                                                Secretaria de Turismo e Cultura - SEMTC
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+
+                    <div class="col-xs-12 col-sm-6 col-md-2">
+                        <div class="col-xs-12 no-padding">
+                            <div class="titulo-rodape">
+                                <span>Link Úteis</span>
+                            </div>
+                        </div>
+                        <ul class="cp-post-content">
+
+                                <li>
+                                    <a href="http://www.famurs.com.br/" target="_blank">
+                                            <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/470/LinksDestaque/298/zmvqpylxjhaoxpgyubhu_famurs_2855..png" alt="">
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="http://www2.tce.rs.gov.br/portal/page/portal/tcers/" target="_blank">
+                                            <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/470/LinksDestaque/299/r8vq3psbvv4wncomgyzi_tce_256B..png" alt="">
+                                    </a>
+                                </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+<div class="footer-one footer-widgets">
+    <div class="box-cookies hide">
+        <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.</p>
+        <button class="btn-cookies">Aceitar!</button>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-2">
+                <a href="javascript:void(0);" onclick="rolar('topo');">
+                    <img src="/site/Brasoes/470/rodape.png" class="brasao-rp" alt="LOGO PREFEITURA">
+                </a>
+            </div>
+            <div class="col-md-8 marTB-Rodape texto-info-rodape">
+                <span>
+                    Prefeitura Municipal de S&#227;o Luiz Gonzaga - RS
+                    <br />
+ Rua Ven&#226;ncio Aires, n&#186; 2438                    <br />
+Lista de Ramais na guia &quot;Contato&quot;.                                             /  gabinete@saoluizgonzaga.rs.gov.br
+                    <br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>				
+                    <div id="modal-feed" class="modal fade" role="dialog">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <form action="/site/Home/Feed" method="post">
+                                    <div class="modal-header">
+                                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                        <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                    </div>
+                                    <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                        <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                        <button type="submit" class="btn btn-primary">Confirmar</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+                                                                                    </div>
+    </div>
+</div>
+    <div class="footer-four">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2">
+                    <a href="http://www.abase.com.br" target="_blank">
+						<img src="/site/Layout/images/logo-abase512.png" alt="Abase Sistemas" style="height: 80px;">
+                    </a>
+                </div>
+                <div class="col-md-8">
+                    <p>
+                        Todos direitos reservados 2026 © Abase Sistemas e Soluções LTDA
+                        <br />
+                        Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Soluções Ltda</a>                        
+						<br />
+                        Nossa <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Política de Privacidade</a>
+                    </p>
+                </div>
+                <div class="col-md-2">
+                        <a href="/painel" style="float:right;">
+                            <img src="/site/Layout/images/cadeado.png" style="height: 32px; " alt="Acesso Administrativo" />
+                        </a>
+                                                        </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer End -->
+
+</div>
+<!-- Main Wrapper End -->
+<!-- Js Files-->
+<script src="/site/Layout/js/jquery-migrate-1.2.1.min.js"></script>
+<script src="/site/Layout/js/bootstrap.min.js"></script>
+<script src="/site/Layout/js/materialize.min.js"></script>
+<script src="/site/Layout/js/owl.carousel.min.js"></script>
+<script src="/site/Layout/js/custom.js"></script>
+<script src="/site/Layout/js/acessibilidade.js"></script>
+<script src="/site/Scripts/jquery.jqprint-0.3.js"></script>
+
+
+<script>
+    (() => {
+        if (!localStorage.pureJavaScriptCookies) {
+            document.querySelector(".box-cookies").classList.remove('hide');
+        }
+
+        const acceptCookies = () => {
+            document.querySelector(".box-cookies").classList.add('hide');
+            localStorage.setItem("pureJavaScriptCookies", "accept");
+        };
+
+        const btnCookies = document.querySelector(".btn-cookies");
+
+        btnCookies.addEventListener('click', acceptCookies);
+    })();
+
+    /* AJUSTE DE IMAGENS */
+    resize();
+    window.onresize = resize;
+    window.setTimeout('resize()', 2000);
+    function resize() {
+
+        $('.cp-thumb img').replaceWith(function (i, v) {
+            if (this.src.indexOf('plus.png') == -1) {
+                return $('<div />', {
+                    style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                })
+            }
+        })
+    }
+</script>
+
+
+<script>
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+        function imprimir(idElemento) {
+            $("#" + idElemento).jqprint();
+            return (false);
+        }
+
+            
+        if ($(".full-news-slider").length) {
+            $(".full-news-slider").owlCarousel({
+                autoPlay: 10000,
+                autoplayHoverPause: true,
+                navigation: true,
+                slideSpeed: 2000,
+                paginationSpeed: 2000,
+                pagination: false,
+                singleItem: true
+            });
+        }
+        
+</script>
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+	  $('.search-bar > i').on('click', function (e) {
+		e.stopPropagation();
+	
+		let menu = $(this).siblings('ul');
+	
+		$('.search-bar ul').not(menu).hide();
+	
+		menu.stop(true, true).slideToggle(150);
+	});
+	
+	$(document).on('click', function () {
+		$('.search-bar ul').hide();
+	});
+	
+	$('.search-bar ul').on('click', function (e) {
+		e.stopPropagation();
+	});
+  </script>
+  
+</body>
+
+</html>

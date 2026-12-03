@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Wenceslau Braz</title>
+
+    <!-- CONFIG META DO SITE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Content-Language" content="PT-BR" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords"
+        content="Prefeitura, Prefeitura municipal de WENCESLAU BRAZ, WENCESLAU BRAZ" />
+    <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+    <meta name="URL" content="https://www.wenceslaubraz.pr.gov.br/" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+    <meta name="document-distribution" content="Global" />
+
+    <!-- ICONE DA ABA DO NAVEGADOR -->
+    <link rel="icon" href="https://wenceslaubraz.pr.gov.br//assets/images/icone-brasao.png" type="image/x-icon" />
+
+    <!-- CSS DE CONFIG CDNS -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://wenceslaubraz.pr.gov.br//assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+    <!-- CSS PADRAO -->
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/css/lightbox.css">
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/css/uikit.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/css/owl.theme.default.min.css">
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/css/inga_css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- FONTES DO SITE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?%20family=%20Open+Sans:wght@300%20&%20family=%20Poppins%20&%20family=%20Quicksand:wght@300%20&%20display=swap"
+        rel="stylesheet">
+
+    <!-- UIkit JS -->
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+
+    <!-- FONTES DO SITE -->
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/css/conteudo-interno.css" />
+
+    <!-- css lightbox -->
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/flash/css/style-light.css">
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/flash/css/effect.css">
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//assets/flash/css/flashy.min.css">
+    <link rel="stylesheet" type="text/css" href="https://wenceslaubraz.pr.gov.br//cookie/style.css">
+
+    <!-- ACESSIBILIDADE -->
+    <link rel="alternate stylesheet" href="https://wenceslaubraz.pr.gov.br//assets/css/escuro.css" title="2">
+    <link rel="alternate stylesheet" href="https://wenceslaubraz.pr.gov.br//assets/css/claro.css" title="1">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M1B9V9PMYE"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-M1B9V9PMYE');
+    </script>
+
+</head>
+
+<body>
+    <header>
+    <div class="fundo-topo">
+    <div class="lateral-topo" id="lateral-esquerda"></div>
+    <div class="container no-padding">
+        <div class="controle-topo">
+            <div class="vazia"></div>
+            <div class="icones-acessibilidade">
+                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=115499dbbbma11" class="mapa-dite" style="text-decoration:none;">
+                    <img src="./assets/images/topo/mapa-site.svg" alt="Mapa do site" class="img-mapa">
+                    <span class="txt-mapa">Mapa do site</span>
+                </a>
+
+                <div class="divisoria-topo"></div>
+
+                <span class="dropVlibras">
+                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffffffab;">
+                        <img class="img-libras" src="./assets/images/topo/libras.svg" alt="Icone Libras">
+                    </a>
+                    <div class="dropVlibras-content">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                            <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                            <p class="infoVlibras">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o VLibras</p>
+                        </a>
+                    </div>
+                </span>
+
+                <div class="divisoria-topo"></div>
+
+                <div class="item-fonte">
+                    <button class="txt-btn btn-a acessibilidade" onClick="fonte('a');">A +</button>
+                    <button class="txt-btn btn-a acessibilidade" onClick="fonte('d');">A -</button>
+                </div>
+
+                <div class="divisoria-topo"></div>
+
+                <button class="btn-contrste" id="contrast">
+                    <img src="./assets/images/topo/contraste.svg" alt="Icone Contraste" class="item-contraste">
+                </button>
+
+                <div class="divisoria-topo"></div>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=2143842509ax21" class="icone-acessibilidade" target="_blank">
+                    <span class="txt-acessibilidade">Acessibilidade</span>
+                    <img src="./assets/images/topo/acessibilidade.svg" alt="Icone Acessibilidade" class="icone-acess">
+                </a>
+
+                <div class="divisoria-topo"></div>
+                
+                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=122&sessao=b054603368uvb0" class="acesso-info" target="_blank">
+                    <img src="./assets/images/topo/info.svg" alt="Icone Informacao" class="icone-info">
+                </a>
+
+            </div>
+            <div class="icones-redessociais">
+                <a href="https://www.facebook.com/PrefWB" class="icone-face" target="_blank">
+                    <img src="./assets/images/topo/facebook.svg" alt="Facebook" class="img-facebook">
+                </a>
+
+                <a href="https://www.instagram.com/prefwb" class="iconte-instagram" target="_blank">
+                    <img src="./assets/images/topo/instagram.svg" alt="Instagram" class="img-instagram">
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="lateral-topo" id="lateral-direita"></div>
+</div><div class="fundo-brasao-lupa">
+    <div class="container no-padding container-bl">
+        <div class="controle-brasao-lupa">
+            <a href="https://wenceslaubraz.pr.gov.br/" class="brasao-topo">
+                <img src="./assets/images/brasao-lupa/logoTopo2x.png" alt="Bras&atilde;o PM Wenceslau Braz" class="img-brasao">
+            </a>
+
+            <form class="form-pesquisa" name="buscanews" action="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                <input type="text" class="acessibilidade texto-interno-busca form-control placeholder1" id="ipt-pesquisa" placeholder="Busca" name="busca" value="" title="Campo pesquisar">
+                <button class="btn-lupa"><img class="img-lupa" src="./assets/images/brasao-lupa/lupa.png" alt="Lupa"></button>
+            </form>
+        </div>
+    </div>
+</div><div class="fundo-menu">
+    <div class="container container-menu">
+        <nav class="navbar navbar-default controle-menu">
+            <div class="responsivo navbar-header hidden-lg hidden-sm hidden-md menuResponsivo">
+                <button type="button" class="navbar-toggle collapsed bnt-responsivo-menu" data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-menu" aria-expanded="false">
+                    <i class="fa fa-bars img-btn-responsivo" aria-hidden="true"></i>
+                </button>
+
+                <button type="button" class="navbar-toggle collapsed bnt-responsivo-lupa" data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-lupa" aria-expanded="false">
+                    <img src="./assets/images/brasao-lupa/lupa.png" alt="&Iacute;cone da Lupa responsivo" class="img-lupa-responsivo">
+                </button>
+            </div>
+
+            <div class="dropdown collapse navbar-collapse no-padding acessibilidade" id="bs-example-navbar-collapse-menu">
+                <ul class="nav navbar-nav menu-topo-nav-2 controle-menu-2">
+                    <li class="dropdown home hidden-xs">
+                        <a href="https://wenceslaubraz.pr.gov.br/" style="padding-left:0px;">
+                            <img src="./assets/images/menu/home.png" alt="Home" class="icone-home">
+                        </a>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" data-toggle="dropdown"
+                            role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                            data-animations="zoomIn">
+                            <span class="txt-titulo-menu">Munic&iacute;pio</span>
+                            <img src="./assets/images/menu/seta.png" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368ncb0&id=1931">
+                                    BANDEIRA                                </a>
+                            <li role="separator" class="divider"></li>
+                    </li>
+                                                <li>
+                                <a class="acessibilidade"
+                                    href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368ncb0&id=1932">
+                                    BRAS&Atilde;O                                </a>
+                            <li role="separator" class="divider"></li>
+                    </li>
+                                                <li>
+                                <a class="acessibilidade"
+                                    href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368ncb0&id=1933">
+                                    HINO                                </a>
+                            <li role="separator" class="divider"></li>
+                    </li>
+                                                <li>
+                                <a class="acessibilidade"
+                                    href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368ncb0&id=1953">
+                                    HIST&Oacute;RIA                                </a>
+                            <li role="separator" class="divider"></li>
+                    </li>
+                                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" data-toggle="dropdown" role="button"
+                        aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">Gest&atilde;o Atual</span>
+                        <img src="./assets/images/menu/seta.png" alt="Seta menu" class="seta-menu">
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="acessibilidade" href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368gpb0">Galeria de
+                                Prefeitos</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a class="acessibilidade" href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vpb0">Conhe&ccedil;a
+                                o Prefeito</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li><a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vvb0">Composi&ccedil;&atilde;o da
+                                C&acirc;mara</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" data-toggle="dropdown" role="button"
+                        aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">Secretarias</span>
+                        <img src="./assets/images/menu/seta.png" alt="Seta menu" class="seta-menu">
+                    </a>
+
+                    <ul class="dropdown-menu">
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3782">
+                                ADMINISTRA&Ccedil;&Atilde;O                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3783">
+                                AGRICULTURA E PECU&Aacute;RIA                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3784">
+                                ASSIST&Ecirc;NCIA SOCIAL                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3821">
+                                CHEFIA DE GABINETE                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3822">
+                                CONTROLE INTERNO MUNICIPAL                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3785">
+                                CULTURA                             </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=4069">
+                                DEFESA CIVIL                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3786">
+                                EDUCA&Ccedil;&Atilde;O                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3787">
+                                ESPORTES                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3788">
+                                FAZENDA                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3789">
+                                HABITA&Ccedil;&Atilde;O                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3790">
+                                IND&Uacute;STRIA E COM&Eacute;RCIO                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=4217">
+                                MEIO AMBIENTE                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3807">
+                                OBRAS                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3831">
+                                OUVIDORIA MUNICIPAL                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3791">
+                                PLANEJAMENTO                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=3792">
+                                SA&Uacute;DE                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                                <li>
+                            <a class="acessibilidade"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368svb0&id=4243">
+                                TURISMO                            </a>
+                        </li>
+
+                        <li role="separator" class="divider"></li>
+                                            </ul>
+                </li>
+
+                <li class="acessbilidade dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button" data-toggle="dropdown"
+                        data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">Servi&ccedil;os</span>
+                        <img src="./assets/images/menu/seta.png" alt="Seta menu" class="seta-menu">
+                    </a>
+                    <ul class="dropdown-menu">
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368ncb0">
+                                Nossa Cidade</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368csb0">
+                                Concursos</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368obb0">
+                                Galeria de Obras</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368elb0">
+                                Instituições de Ensino</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368hlb0">
+                                Hospitais e Postos</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368a1b0">
+                                Empreendedor</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368csb0">
+                                Concursos/PSS</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368pdb0">
+                                Plano Diretor</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368b4b0">
+                                Formulários</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368owb0">
+                                Galeria de Aquisições</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368l0b0">
+                                Galeria de Vídeos</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368mpb0">
+                                Mapas</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368xab0">
+                                Telefones Úteis</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368h7b0">
+                                Avisos Públicos</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368cmb0">
+                                Conselhos Municipais</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu" href="http://coronavirus.wenceslaubraz.pr.gov.br/"
+                                target="_blank">Covid-19 - Transpar&ecirc;ncia</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu" href="https://wenceslaubraz.pr.gov.br/index.php?sessao=p0"
+                                target="_blank">LGPD </a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu" href="https://www.wenceslaubraz.pr.gov.br/index.php?sessao=b054603368sib0"
+                                target="_blank">Carta de Servi&ccedil;os</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu" href="https://wenceslaubraz.pr.gov.br/index.php?sessao=b054603368ixb0&id=3354"
+                                target="_blank">SERVI&Ccedil;O DE INSPE&Ccedil;&Atilde;O MUNICIPAL</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=b9b450df64d1b9"
+                                target="_blank">Di&aacute;rio Oficial</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=1781e36d91sc17"
+                                target="_blank">SIC</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu" href="https://wenceslaubraz.pr.gov.br/index?sessao=b054603368ipb0&id=4107"
+                                target="_blank">Informativos</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                                            </ul>
+                </li>
+
+                <li class="acessbilidade dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button" data-toggle="dropdown"
+                        data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">Imprensa</span>
+                        <img src="./assets/images/menu/seta.png" alt="Seta menu" class="seta-menu">
+                    </a>
+                    <ul class="dropdown-menu acessibilidade">
+                        <li class="menu-padding"><a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368n5b0">Not&iacute;cias</a></li>
+                        <li role="separator" class="divider"></li>
+                        <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b454603368z5b0">Eventos</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                        <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=bt54603368l0b0">Galeria de V&iacute;deos</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="acessbilidade dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button" data-toggle="dropdown"
+                        data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">Contato</span>
+                        <img src="./assets/images/menu/seta.png" alt="Seta menu" class="seta-menu">
+                    </a>
+                    <ul class="dropdown-menu acessibilidade">
+                        <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=8e38b4427bei8e"
+                                target="_blank">E-SIC</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                        <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="https://wenceslaubraz.pr.gov.br//index.php?sessao=33784c7fd4ct33">Fale Conosco</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                        <li class="menu-padding">
+                            <a class="acessibilidade text-menu"
+                                href="http://www.ingadigital.com.br/transparencia/?id_cliente=122&sessao=b054603368uvb0"
+                                target="_blank">Ouvidoria</a>
+                        </li>
+                    </ul>
+                </li>
+                </ul>
+            </div>
+
+            <div class="dropdown collapse navbar-collapse no-padding acessibilidade" id="bs-example-navbar-collapse-lupa">
+                <div class="controle-lupa-responsivo">
+                    <form class="form-pesquisa-responsivo" name="buscanews" action="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                        <input type="text" class="acessibilidade texto-interno-busca form-control placeholder1" id="ipt-pesquisa" placeholder="Busca" name="busca" value="" title="Campo pesquisar">
+                        <button class="btn-lupa"><img class="img-lupa" src="./assets/images/brasao-lupa/lupa.png" alt="Lupa"></button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </div>
+</div>    </header>
+
+    <div class="conteudo-interno">
+        
+<!-- AR == Acesso Rapido -->
+<div class="fundo-ar">
+    <div class="container no-padding">
+        <div class="controle-ar">
+            <div class="titulo-sessao">
+                <span class="txt-titulo">ACESSO <strong>R&Aacute;PIDO</strong></span>
+            </div>
+
+            <div class="controle-btn-ar">
+                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=122" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/portal-transparencia.svg"
+                        alt="&Iacute;cone Portal da Transpar&ecirc;ncia" class="img-btn-ar">
+                    <span class="txt-ar">Portal da Transpar&ecirc;ncia</span>
+                </a>
+
+                <a href="https://leismunicipais.com.br/prefeitura/pr/wenceslaubraz" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/legislacao.svg"
+                        alt="&Iacute;cone Legisla&ccedil;&atilde;o Municipal" class="img-btn-ar">
+                    <span class="txt-ar">Legisla&ccedil;&atilde;o Municipal</span>
+                </a>
+
+                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368ixb0&id=3560" class="btn-ar">
+                    <img src="./assets/images/acesso-rapido/legislacao.svg"
+                        alt="&Iacute;cone Licita&ccedil;&otilde;es" class="img-btn-ar">
+                    <span class="txt-ar">Nova Lei de Licita&ccedil;&otilde;es</span>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=e4300f9734cse4" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/concurso.svg"
+                        alt="&Iacute;cone Concurso P&utilde;blico" class="img-btn-ar">
+                    <span class="txt-ar">Concurso P&uacute;blico</span>
+                </a>
+
+                <a href="https://transparencia.betha.cloud/#/5sDQc1mf_KsX-M0p8BTwKw==/consulta/146300" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/processo-licitatorios.svg"
+                        alt="&Iacute;cone Processos Licitat&otilde;ios" class="img-btn-ar">
+                    <span class="txt-ar">Processos Licitat&oacute;rios</span>
+                </a>
+
+                <a href="https://radardatransparencia.atricon.org.br/" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/radar-transparencia.svg"
+                        alt="&Iacute;cone Radar da Transpar&ecirc;ncia" class="img-btn-ar">
+                    <span class="txt-ar">Radar da Transpar&ecirc;ncia</span>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=91e90898c3ci91" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/controladoria.svg"
+                        alt="&Iacute;cone Controladoria Interna" class="img-btn-ar">
+                    <span class="txt-ar">Controladoria Interna</span>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=0e53cf52ear20e" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/transicao-gov.svg"
+                        alt="&Iacute;cone Transi&ccedil;&atilde;o de Governo" class="img-btn-ar">
+                    <span class="txt-ar">Transi&ccedil;&atilde;o de Governo</span>
+                </a>
+
+                <a href="https://login.betha.cloud/servicelogin/login.faces?app=1c8315b6-1fb9-4a4c-b545-9f585d9fbd10&continue=dUt3pl7deSJcIfYbNgSBvyszrVx7CtLXMQ8SyjaTDIyAxIspOkXzLADGEjv59FmVkDvvSbpRV9h8ufTnTBpXO7RI651ay-4WmGKXeVTIjMkChFiJp09kXAw470h7bbL8oUHjYCAXMXlECtofVqS6JH_AsUaEICqRqBtvHR3H6EaV7xj-zMFKvctuq3OpBd0D2bm7ZGKL5FW87THOHVMFfCYNgtZ2oeINkVji2JMgRgpgEmplkHxPU7CCKQz54GOFyVHN6Py_dJPIiQgEJb2aMxxO4-4gBYMZSodmxwlxuDUijw_JmfDyFSV2hZjXVSq4yVpUjHY90IlU5PDTWqLLkZiCA7nt3vBiG9idkyjrDFS084mMoC_XNC7ftxRNM-FtRC8LFMRsNmQLkFWYvvdRq2--lccIxbZMoOHfS6KHsafZ1-yTX6wyrpAWa8rBF493HKae-xkaNo_PT_ecUeG1zJlNG-hIazU6krIrtQraJlvEVFUWaWUVmVSk-oWbJN-p2mgSt9oBYxfkse7NEuz-wF3kxSAQf9XobkVbxVCGcBn2yTH1JMyZu8cdGh3RFSOr3CDSJXdjfzpB7pDb7pGyg_kEh1m59-5YuJ_3ta5dzyY=&mobile=false"
+                    class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/holerite.svg" alt="&Iacute;cone Holerite Online"
+                        class="img-btn-ar">
+                    <span class="txt-ar">Holerite Online</span>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=122&sessao=b054603368uvb0"
+                    class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/ouvidoria.svg"
+                        alt="&Iacute;cone Ouvidoria Municipal" class="img-btn-ar">
+                    <span class="txt-ar">Ouvidoria Municipal</span>
+                </a>
+
+                <a href="https://transparencia.betha.cloud/#/pPdWNsa8gx7Q2UefDbBFYA==" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/fundo-prev.svg"
+                        alt="&Iacute;cone Fundo Previd&ecirc;ncia" class="img-btn-ar">
+                    <span class="txt-ar">Transpar&ecirc;ncia<br>Fundo Previd&ecirc;ncia</span>
+                </a>
+
+                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368ixb0&id=3920" class="btn-ar">
+                    <img src="./assets/images/acesso-rapido/arborizacao.svg"
+                        alt="&Iacute;cone Plano Municipal de Arboriza&ccedil;&atilde;o" class="img-btn-ar">
+                    <span class="txt-ar">Plano Municipal de Arboriza&ccedil;&atilde;o</span>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=b8c5006427c8b8"
+                    class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/concurso.svg" alt="&Iacute;cone Concurso PSS"
+                        class="img-btn-ar">
+                    <span class="txt-ar">Concurso PSS</span>
+                </a>
+
+                <a href="https://www.sistemas.cohapar.pr.gov.br/pretendentesOnline/#B" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/cohapar.svg" alt="&Iacute;cone Cohapar"
+                        class="img-btn-ar">
+                    <span class="txt-ar">Cohapar</span>
+                </a>
+
+                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368ixb0&id=4107" class="btn-ar" style="gap :0;">
+                    <img src="./assets/images/acesso-rapido/defesa-civil.svg"
+                        alt="&Iacute;cone Defesa Civ&iacute;l" class="img-btn-ar">
+                    <span class="txt-ar">Defesa Civ&iacute;l</span>
+                </a>
+
+                <a href="#" data-toggle="modal" data-target="#Tributos" class="btn-ar">
+                    <img src="./assets/images/acesso-rapido/tributos.svg" alt="&Iacute;cone Tributos"
+                        class="img-btn-ar">
+                    <span class="txt-ar">Tributos</span>
+                </a>
+                
+                <a href="https://wenceslaubraz.pr.gov.br//index?sessao=b054603368ixb0&id=4374" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/rel.svg" alt="&Iacute;cone WebMail"
+                        class="img-btn-ar" style="width: 30px;">
+                    <span class="txt-ar">Relatorio de Gest&atilde;o<br>da Ouvidoria</span>
+                </a>
+                
+                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368ixb0&id=4168" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/relatorio-anual.svg" alt="&Iacute;cone WebMail"
+                        class="img-btn-ar" style="width: 30px;">
+                    <span class="txt-ar">Relatorio Anual<br>Controle Interno</span>
+                </a>
+
+                <a href="https://webmail.wenceslaubraz.pr.gov.br/" class="btn-ar" target="_blank">
+                    <img src="./assets/images/acesso-rapido/webmail.svg" alt="&Iacute;cone WebMail"
+                        class="img-btn-ar">
+                    <span class="txt-ar">WebMail</span>
+                </a>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Tributos-->
+<div class="modal fade" id="Tributos" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content conteudo-modal">
+      <div class="modal-header topo-modal">
+        <h5 class="modal-title" id="exampleModalLabel">TRIBUTOS</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body" >
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNttZBqB8QzKhng==" target="_blank">Cidad&atilde;o Web</a><br>
+        <a href="https://e-gov.betha.com.br/centraldousuario/processrequest?action=newUser&url=hXywvEMnnWrmRzziRWzHjfcxekN1vk8bJYTKIx_urmhHHsVFkZpOj7YFEGh4YhaS" target="_blank">Cadastro de usu&aacute;rio</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtvuUhifRZib3Q==" target="_blank">Situa&ccedil;&atilde;o do contribuinte</a> <br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtucjiRrCjZ6dQ==" target="_blank">Situa&ccedil;&atilde;o do Referente</a><br>
+        <a href="https://e-gov.betha.com.br/e-nota/solicitacaoacesso/pesquisa_entidade.faces" target="_blank">Solicitar acesso</a><br>
+        <a href="https://e-gov.betha.com.br/cidadaoweb3/03015-042/main.faces" target="_blank">Acesso ao livro</a> <br>
+        <a href="https://e-gov.betha.com.br/e-nota/login.faces" target="_blank">Nota eletr&ocirc;nica</a> <br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtvxdyc4JZbO0Q==" target="_blank">Emitir a certid&atilde;o negativa de econ&ocirc;mico</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtuv6YZe6xuBXA==" target="_blank">Guia unificada</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtt8JpUlSKavKQ==" target="_blank">Guia de Alvar&aacute;</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtvVBxLpRMYXfA==" target="_blank">Valida&ccedil;&atilde;o de documentos</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtuHNj5iwoO5uw==" target="_blank">Certid&atilde;o negativa de im&oacute;vel</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtt7e-GGdESlGQ==" target="_blank">Certid&atilde;o negativa de contribuinte</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtvF2xqDCw6O-Q==" target="_blank">Alvar&aacute; de Licen&ccedil;a Funcionamento</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNttfTcUYQlK91w==" target="_blank">Emiss&atilde;o de Carn&ecirc; via Web</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNttyl8KDbwt06g==" target="_blank">Guias de IPTU</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtsngOOQj4Cc5A==" target="_blank">Guias de ISS</a><br>
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtvDfWjW69RDTw==" target="_blank">Guias Diversas</a><br>
+      </div>
+      <div class="modal-footer rodape-modal">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div><div class="fundo-banner">
+    <div class="container no-padding">
+        <div class="controle-banner">
+            <div class="owl-carousel owl-banner">
+                                                        <div class="item-banner">
+                        <a class="link-banner" href="">
+                            <img loading="lazy"
+                                src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/040425105028_atendimento_1366_x_768_px_1080_x_520_px_234_x_60_px_920_x_250_px_png.png"
+                                title="agendamento"
+                                alt="agendamento" class="img-banner">
+                        </a>
+                    </div>
+                                        <div class="item-banner">
+                        <a class="link-banner" href="">
+                            <img loading="lazy"
+                                src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/030425111323_atendimento_1366_x_768_px_1080_x_520_px_234_x_60_px_920_x_250_px_png.png"
+                                title="whatsapp"
+                                alt="whatsapp" class="img-banner">
+                        </a>
+                    </div>
+                                        <div class="item-banner">
+                        <a class="link-banner" href="">
+                            <img loading="lazy"
+                                src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/200225110212_contatos_pronto_jpeg.jpeg"
+                                title="CONTATO PRONTO SOCORRO"
+                                alt="CONTATO PRONTO SOCORRO" class="img-banner">
+                        </a>
+                    </div>
+                                                </div>
+        </div>
+    </div>
+</div><div class="fundo-links">
+    <div class="container no-padding">
+        <div class="controle-links">
+            <div class="titulo-sessao">
+                <span class="txt-titulo">LINKS <strong>&Uacute;TEIS</strong></span>
+            </div>
+
+            <div class="controle-btn-links">
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=b9b450df64d1b9" class="btn-links" target="_blank">
+                    <img src="./assets/images/link-uteis/diario-oficial.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Di&aacute;rio Oficial</span>
+                </a>
+                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368cmb0" class="btn-links">
+                    <img src="./assets/images/link-uteis/conselhos-municipais.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Conselhos Municipais</span>
+                </a>
+                <a href="#" data-toggle="modal" data-target="#IPTU" class="btn-links">
+                    <img src="./assets/images/link-uteis/iptu.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">IPTU Online</span>
+                </a>
+                <!-- <a href="https://e-gov.betha.com.br/e-nota/login.faces" class="btn-links" target="_blank"> -->
+                <a href="#" data-toggle="modal" data-target="#nota-fiscal-eletronica" class="btn-links">
+                    <img src="./assets/images/link-uteis/nf-eletronica.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Nota Fiscal Eletr&ocirc;nica</span>
+                </a>
+                <a href="https://e-gov.betha.com.br/cdweb/03114-543/main.faces;jsessionid=9150BB2CE2B58764067BFBAFC3D8F441.p1node1" class="btn-links" target="_blank">
+                    <img src="./assets/images/link-uteis/cidadao-web.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Cidad&atilde;o Web</span>
+                </a>
+                <a href="#" data-toggle="modal" data-target="#Chefe-gabinete" class="btn-links">
+                    <img src="./assets/images/link-uteis/chefe-gabinete.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Chefe de Gabinete<br>Controlador Interno</span>
+                </a>
+                <a href="https://webgeo.wenceslaubraz.pr.gov.br/" class="btn-links" target="_blank">
+                    <img src="./assets/images/link-uteis/geo.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Geo Localiza&ccedil;&atilde;o</span>
+                </a>
+                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368a1b0" class="btn-links">
+                    <img src="./assets/images/link-uteis/sala-empreendedor.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Sala do Empreendedor</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=d4ac2aaf34pdd4" class="btn-links" target="_blank">
+                    <img src="./assets/images/link-uteis/plano-diretor.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Plano Diretor</span>
+                </a>
+                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368ixb0&id=3354" class="btn-links">
+                    <img src="./assets/images/link-uteis/servico-inspecao.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Servi&ccedil;o de Inspe&ccedil;&atilde;o<br>Municipal</span>
+                </a>
+                <a href="#" data-toggle="modal" data-target="#NF-Micro" class="btn-links">
+                    <img src="./assets/images/link-uteis/nf-micro-empreendedor.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Nota Fiscal Eletr&ocirc;nica<br>Microempreendedor Individual</span>
+                </a>
+                <a href="https://pncp.gov.br/app/pca/76920800000192/2026/1" class="btn-links" target="_blank">
+                    <img src="./assets/images/link-uteis/plano-anual.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Plano Anual de Compras</span>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=122&sessao=e77383951703e7" class="btn-links" target="_blank">
+                    <img src="./assets/images/link-uteis/Perguntas-frequentes.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Perguntas Frequentes</span>
+                </a>
+                <!-- <a href="" class="btn-links" target="_blank">
+                    <img src="./assets/images/link-uteis/relatorio.svg" alt="" class="img-btn-links">
+                    <span class="txt-btn-links">Relat&oacute;rio de Gest&atilde;o<br> da Ouvidoria</span>
+                </a> -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--modal IPTU ONLINE -->
+<div class="modal fade" id="IPTU" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content conteudo-modal">
+            <div class="modal-header topo-modal">
+                <h5 class="modal-title" id="exampleModalLabel">IPTU ONLINE</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtt8JpUlSKavKQ==" target="_blank">Guias de Alvar&aacute;</a><br>
+                <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtsngOOQj4Cc5A==" target="_blank">Guias de ISS</a><br>
+                <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNttyl8KDbwt06g==" target="_blank">Guias de IPTU</a><br>
+                <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtvDfWjW69RDTw==" target="_blank">Guias diversas</a><br>
+                <a href="https://e-gov.betha.com.br/cdweb/03114-270/contribuinte/con_situacaorefer.faces" target="_blank">Situa&ccedil;&atilde;o de Empresas</a><br>
+                <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtvuUhifRZib3Q==" target="_blank">Situa&ccedil;&atilde;o do Contribuinte</a><br>
+                <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=wjjZ6kEbNtucjiRrCjZ6dQ==" target="_blank">Situa&ccedil;&atilde;o do Empresarial</a><br>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal NFE -->
+<div class="modal fade" id="nota-fiscal-eletronica" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content conteudo-modal">
+            <div class="modal-header topo-modal">
+                <h5 class="modal-title" id="exampleModalLabel">Nota Fiscal Eletr&ocirc;nica</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <a href="https://e-gov.betha.com.br/e-nota/login.faces" target="_blank">Notas Fiscais Emitidas at&eacute; 2025</a><br>
+                <a href="https://www.nfse.gov.br/EmissorNacional/Login?ReturnUrl=%2fEmissorNacional" target="_blank">Notas Fiscais Emitidas a partir de 2026</a><br>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Chefe Gabinete -->
+<div class="modal fade" id="Chefe-gabinete" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content conteudo-modal">
+            <div class="modal-header topo-modal">
+                <h5 class="modal-title" id="exampleModalLabel">Chefe de Gabinete / Controlador Interno</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <a href="https://wenceslaubraz.pr.gov.br/index.php?sessao=b054603368svb0&id=3821" target="_blank">Chefe de Gabinete</a><br>
+                <a href="https://wenceslaubraz.pr.gov.br/index.php?sessao=b054603368svb0&id=3822" target="_blank">Controlador Interno</a><br>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL NF-Microempreendedor -->
+<div class="modal fade" id="NF-Micro" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content conteudo-modal">
+            <div class="modal-header topo-modal">
+                <h5 class="modal-title" id="exampleModalLabel">NFS-e</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="link-nfe">
+                    <a href="https://www.nfse.gov.br/emissornacional/login" target="_blank">NOTA FISCAL NFSe clique !</a><br>
+                </div>
+
+                <div>
+                    <ul class="list-group">
+                        <li class="list-group-item active" aria-current="true">ORIENTA&Ccedil;&Otilde;ES</li>
+                        <a href="https://www.gov.br/nfse/ebook-mei-cadastramento-e-emissao-nfs-e.pdf" target="_blank">
+                            <li class="list-group-item">Passo a Passo para cadastro e emiss&atilde;o pelos MEIs</li>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=jCf0QQ4n7xc" target="_blank">
+                            <li class="list-group-item">Cadastro no Portal Nacional de Emiss&atilde;o de NFS-e</li>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=Oxf-l9-Mh1o" target="_blank">
+                            <li class="list-group-item">EmissÃ£o de NFS-e atrav&eacute;s do Emissor Web</li>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=Z152-eXvOMA" target="_blank">
+                            <li class="list-group-item">Emiss&atilde;o de NFS-e via APP NFS-e Mobile</li>
+                        </a>
+
+                    </ul>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .link-nfe {
+        display: flex;
+        justify-content: center;
+        padding-bottom: 3%;
+        font-size: 25px;
+    }
+
+    .list-group-item.active {
+        display: flex;
+        justify-content: center;
+        font-size: 20px;
+    }
+    .list-group-item{
+        display: flex;
+        justify-content: center;
+    }
+</style><div class="fundo-ntc">
+    <div class="container no-padding">
+        <div class="controle-ntc">
+            <div class="titulo-sessao">
+                <span class="txt-titulo">DI&Aacute;RIO DE <strong>NOT&Iacute;CIAS</strong></span>
+            </div>
+
+            <div class="controle-itens-ntc">
+                                    <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484128" class="item-ultima-ntc">
+                        <img class="img-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_021226161503_design_sem_nome_jpg.jpg" alt="Dezembro Vermelho refor&ccedil;a preven&ccedil;&atilde;o e cuidado com a sa&uacute;de">
+                        <p class="acessibilidade tituloUltimas ">Dezembro Vermelho refor&ccedil;a preven&ccedil;&atilde;o e cuidado com a sa&uacute;de</p>
+                        <p class="acessibilidade artigoUltimas ">
+
+&nbsp;
+
+Informa&ccedil;&atilde;o e preven&ccedil;&atilde;o s&atilde;o fundamentais para o cuidado com a sa&uacute;de. Durante o Dezembro Vermelho, a Vigil&acirc;ncia Epidemiol&oacute;gica de Wenceslau Braz, junto &agrave;s equipes das Unidades de Sa&uacute;de, &agrave; Aten&ccedil;&atilde;o...</p>
+                    </a>
+                                    <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484086" class="item-ultima-ntc">
+                        <img class="img-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_011226153149_design_sem_nome_jpg.jpg" alt="Itaipu confirma patroc&iacute;nio para a 2&ordf; Expofest Torresmo">
+                        <p class="acessibilidade tituloUltimas ">Itaipu confirma patroc&iacute;nio para a 2&ordf; Expofest Torresmo</p>
+                        <p class="acessibilidade artigoUltimas ">
+
+&nbsp;
+
+Gastronomia, neg&oacute;cios e cultura voltam ao centro de Wenceslau Braz em dezembro. A segunda edi&ccedil;&atilde;o da Expofest Torresmo e do Feir&atilde;o de Neg&oacute;cios Cresol ser&aacute; realizada com o apoio da Itaipu Binacional, por meio de conv&ecirc;nio firmado pela...</p>
+                    </a>
+                                    <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484077" class="item-ultima-ntc">
+                        <img class="img-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_011226115057_dji0842_jpg.JPG" alt="Wenceslau Braz celebra anivers&aacute;rio com quatro dias de shows e rodeio na primeira Expo AgroBraz">
+                        <p class="acessibilidade tituloUltimas ">Wenceslau Braz celebra anivers&aacute;rio com quatro dias de shows e rodeio na primeira Expo AgroBraz</p>
+                        <p class="acessibilidade artigoUltimas ">
+
+&nbsp;
+
+Quatro dias de m&uacute;sica sertaneja, rodeio e encontros marcaram a estreia da Expo AgroBraz, realizada durante as comemora&ccedil;&otilde;es dos 91 anos de Wenceslau Braz. Com entrada franca, a programa&ccedil;&atilde;o reuniu moradores e visitantes no antigo CTG e levou &agrave;...</p>
+                    </a>
+                                    <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483961" class="item-ultima-ntc">
+                        <img class="img-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_251126120025_design_sem_nome_21_jpg.jpg" alt="Expo Agrobraz come&ccedil;a nesta quinta-feira e celebra os 91 anos de Wenceslau Braz">
+                        <p class="acessibilidade tituloUltimas ">Expo Agrobraz come&ccedil;a nesta quinta-feira e celebra os 91 anos de Wenceslau Braz</p>
+                        <p class="acessibilidade artigoUltimas ">
+
+&nbsp;
+
+A programa&ccedil;&atilde;o da 1&ordf; Expo Agrobraz 2026 come&ccedil;a nesta quinta-feira, 26 de novembro, em Wenceslau Braz, como parte das comemora&ccedil;&otilde;es pelos 91 anos de emancipa&ccedil;&atilde;o pol&iacute;tica do munic&iacute;pio. Apresentada pela Prefeitura e pela...</p>
+                    </a>
+                                    <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483951" class="item-ultima-ntc">
+                        <img class="img-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_251126100449_whatsapp_image_20261125_at_09_47_52_jpeg.jpeg" alt="Comunicado oficial: Prefeitura de Wenceslau Braz cancela desfile c&iacute;vico dos 91 anos">
+                        <p class="acessibilidade tituloUltimas ">Comunicado oficial: Prefeitura de Wenceslau Braz cancela desfile c&iacute;vico dos 91 anos</p>
+                        <p class="acessibilidade artigoUltimas ">
+
+&nbsp;
+
+A Prefeitura de Wenceslau Braz e a Secretaria Municipal de Cultura informam que o desfile c&iacute;vico em comemora&ccedil;&atilde;o aos 91 anos de emancipa&ccedil;&atilde;o pol&iacute;tica do munic&iacute;pio foi suspenso mas a festa Expo Agrobraz 2026 continua.
+
+&nbsp;
+
+A...</p>
+                    </a>
+                                    <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483940" class="item-ultima-ntc">
+                        <img class="img-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_241126150828_capa_1_jpg.JPG" alt="Projeto Vida realiza atividades com alunos da rede municipal de Wenceslau Braz">
+                        <p class="acessibilidade tituloUltimas ">Projeto Vida realiza atividades com alunos da rede municipal de Wenceslau Braz</p>
+                        <p class="acessibilidade artigoUltimas ">
+
+&nbsp;
+
+As escolas municipais de Wenceslau Braz receberam a equipe do Projeto Vida, organiza&ccedil;&atilde;o n&atilde;o governamental de Curitiba, para uma programa&ccedil;&atilde;o com apresenta&ccedil;&otilde;es e atividades voltadas aos alunos. A iniciativa proporcionou momentos de...</p>
+                    </a>
+                            </div>
+
+            <div class="owl-noticia owl-carousel controle-itens-ntc-responsivo">
+                                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484128" class="img-container-responsivo">
+                                        <img class="item-ultimas-responsivo" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_021226161503_design_sem_nome_jpg.jpg" alt="Dezembro Vermelho refor&ccedil;a preven&ccedil;&atilde;o e cuidado com a sa&uacute;de">
+                    <p class="acessibilidade tituloultimasResponsivo">Dezembro Vermelho refor&ccedil;a preven&ccedil;&atilde;o e cuidado com a sa&uacute;de</p>
+                </a>
+                                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484086" class="img-container-responsivo">
+                                        <img class="item-ultimas-responsivo" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_011226153149_design_sem_nome_jpg.jpg" alt="Itaipu confirma patroc&iacute;nio para a 2&ordf; Expofest Torresmo">
+                    <p class="acessibilidade tituloultimasResponsivo">Itaipu confirma patroc&iacute;nio para a 2&ordf; Expofest Torresmo</p>
+                </a>
+                                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484077" class="img-container-responsivo">
+                                        <img class="item-ultimas-responsivo" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_011226115057_dji0842_jpg.JPG" alt="Wenceslau Braz celebra anivers&aacute;rio com quatro dias de shows e rodeio na primeira Expo AgroBraz">
+                    <p class="acessibilidade tituloultimasResponsivo">Wenceslau Braz celebra anivers&aacute;rio com quatro dias de shows e rodeio na primeira Expo AgroBraz</p>
+                </a>
+                                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483961" class="img-container-responsivo">
+                                        <img class="item-ultimas-responsivo" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_251126120025_design_sem_nome_21_jpg.jpg" alt="Expo Agrobraz come&ccedil;a nesta quinta-feira e celebra os 91 anos de Wenceslau Braz">
+                    <p class="acessibilidade tituloultimasResponsivo">Expo Agrobraz come&ccedil;a nesta quinta-feira e celebra os 91 anos de Wenceslau Braz</p>
+                </a>
+                                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483951" class="img-container-responsivo">
+                                        <img class="item-ultimas-responsivo" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_251126100449_whatsapp_image_20261125_at_09_47_52_jpeg.jpeg" alt="Comunicado oficial: Prefeitura de Wenceslau Braz cancela desfile c&iacute;vico dos 91 anos">
+                    <p class="acessibilidade tituloultimasResponsivo">Comunicado oficial: Prefeitura de Wenceslau Braz cancela desfile c&iacute;vico dos 91 anos</p>
+                </a>
+                                <a href="https://wenceslaubraz.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483940" class="img-container-responsivo">
+                                        <img class="item-ultimas-responsivo" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/122/gd_241126150828_capa_1_jpg.JPG" alt="Projeto Vida realiza atividades com alunos da rede municipal de Wenceslau Braz">
+                    <p class="acessibilidade tituloultimasResponsivo">Projeto Vida realiza atividades com alunos da rede municipal de Wenceslau Braz</p>
+                </a>
+                            </div>
+
+            <div class="btn-noticias">
+                <a href="https://wenceslaubraz.pr.gov.br//index?sessao=b054603368n5b0" class="btn-ntc">
+                    <span class="txt-btn-ntc">VER TODAS AS NOT&Iacute;CIAS</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+                </div>
+
+    <footer>
+        <div class="fundo-info-rodape">
+    <div class="container no-padding">
+        <div class="controle-info-rodape">
+            <div class="controle-brasao">
+                <a href="https://wenceslaubraz.pr.gov.br/" class="icone-brasao-rodape">
+                    <img src="./assets/images/rodape/logoTopo2x.png" alt="Bras&atilde;o" class="img-brasao-rodape">
+                </a>
+            </div>
+
+            <div class="controle-itens">
+                <div class="item-rodape">
+                    <img src="./assets/images/rodape/horario-att.svg" alt="" class="img-item-rodape">
+                    <span class="txt-item-rodape">Hor&aacute;rio de atendimento: de segunda a sexta, das 8h &agrave;s 12h e das 13h 17h.</span>
+                </div>
+
+                <a href="https://maps.app.goo.gl/iXnnZErCdPgx35vD8" class="item-rodape" target="_blank">
+                    <img src="./assets/images/rodape/endereco.svg" alt="" class="img-item-rodape">
+                    <span class="txt-item-rodape">Rua Expedicion&aacute;rios, 200, 84950-000, Centro, WENCESLAU BRAZ</span>
+                </a>
+
+                <a href="tel:0800-400-3033 / 3141-9500" class="item-rodape">
+                    <img src="./assets/images/rodape/telefone.svg" alt="" class="img-item-rodape">
+                    <span class="txt-item-rodape">Contatos: 0800-400-3033 / 3141-9500</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fundo-ultima-att">
+    <div class="container no-padding">
+        <div class="controle-ultmia-att">
+            <div class="ultima-att">
+                <span class="txt-ultima-att">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 19:42:22</span>
+            </div>
+
+            <div class="controle-itens-responsivo">
+                <div class="visitas-reg" id="bg">
+                    <span class="txt-visitas-reg">Visitas registradas</span> 
+                    <a>
+                        <img src='https://megacontador.com.br/img-MgOhmdTBQw7KEd62-26.gif' class="contador-rodape" alt='Contador de visitas'>
+                    </a>
+                </div>
+                
+                <a href="https://ingadigital.com.br/" class="logo-inga" target="_blank">
+                    <img src="./assets/images/rodape/logo-inga-rodape.png" alt="Logo Ing&aacute;" class="img-logo-inga">
+                </a>
+            </div>
+
+            <div class="ultima-att-responsivo">
+                <span class="txt-ultima-att">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 19:42:22</span>
+            </div>
+        </div>
+    </div>
+</div>    </footer>
+
+    <!-- JAVASCRIPT DO SITE -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://wenceslaubraz.pr.gov.br/assets/js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"
+        integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous">
+    </script>
+    <script type="text/javascript" src="https://wenceslaubraz.pr.gov.br//assets/js/main.js"></script>
+
+    <!-- JS DE CONFIG CDNS -->
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js">
+    </script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js">
+    </script>
+    <script type="text/javascript" src="https://wenceslaubraz.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+    <script type="text/javascript" src="https://wenceslaubraz.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+    <script type="text/javascript" src="https://wenceslaubraz.pr.gov.br//assets/flash/js/main.js"></script>
+    <script src="https://wenceslaubraz.pr.gov.br//cookie/caixa.js"></script>
+    <script src="https://wenceslaubraz.pr.gov.br//assets/js/animacao.js"></script>
+    <script src="https://wenceslaubraz.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+
+    <!-- SCRIPT DO MODAL -->
+    <script type="text/javascript">
+    $(document).ready(function() {
+        $('#popup-modal_3').modal('show');
+        $('#popup-modal_2').modal('show');
+        $('#popup-modal_1').modal('show');
+    });
+    </script>
+
+    <!-- SCRIPT DE BARRA DE PESQUISA -->
+    <script>
+    function openNav() {
+        document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+        document.getElementById("pesquisa").style.height = "0%";
+    }
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BNYBGSD5ZN"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-BNYBGSD5ZN');
+    </script>
+
+    <script>
+    $(function() {
+        $('.smoothScroll').click(function() {
+            if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location
+                .hostname == this.hostname) {
+                var target = $(this.hash);
+                target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+                if (target.length) {
+                    $('html,body').animate({
+                        scrollTop: target.offset().top
+                    }, 1000); // The number here represents the speed of the scroll in milliseconds
+                    return false;
+                }
+            }
+        });
+    });
+    </script>
+
+    <!-- ACESSIBILIDADE -->
+    <script type="text/javascript" src="https://wenceslaubraz.pr.gov.br//assets/js/alterar-contraste.js"></script>
+    <script src="https://wenceslaubraz.pr.gov.br//assets/js/fonte.js"></script>
+</body>
+
+</html>

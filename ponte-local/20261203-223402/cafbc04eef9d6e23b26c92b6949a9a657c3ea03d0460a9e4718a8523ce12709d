@@ -1,0 +1,620 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE html>
+<html lang="pt-br" xmlns="http://www.w3.org/1999/xhtml">
+
+    <!-- O cabe&ccedil;alho/menu/rodap&eacute; novos agora s&atilde;o usados em todo o site.
+         S&oacute; o CORPO da p&aacute;gina muda: a home (paginaExternalBean.currentPage.index)
+         usa o layout novo; todas as outras p&aacute;ginas do site (roteadas por
+         &quot;?pag=N&quot; atrav&eacute;s deste mesmo arquivo) continuam com a l&oacute;gica de
+         renderiza&ccedil;&atilde;o original (breadcrumb, acorde&otilde;es, pain&eacute;is etc.). --><html lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml"><head id="j_idt3"><link type="text/css" rel="stylesheet" href="/javax.faces.resource/theme.css.xhtml?ln=primefaces-aristo" /><link type="text/css" rel="stylesheet" href="/javax.faces.resource/fa/font-awesome.css.xhtml?ln=primefaces&amp;v=6.2" /><link type="text/css" rel="stylesheet" href="/javax.faces.resource/components.css.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=primefaces&amp;v=6.2" /><link type="text/css" rel="stylesheet" href="/javax.faces.resource/css/default/core.css.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf" /><link type="text/css" rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" /><link type="text/css" rel="stylesheet" href="/javax.faces.resource/css/dropdown-submenu.css.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf" /><link type="text/css" rel="stylesheet" href="/javax.faces.resource/css/bsf.css.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf" /><!--[if lt IE 9]><script src="/javax.faces.resource/js/html5shiv.js.xhtml?ln=bsf"></script><script src="/javax.faces.resource/js/respond.js.xhtml?ln=bsf"></script><![endif]--><script type="text/javascript" src="/javax.faces.resource/jquery/jquery.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=primefaces&amp;v=6.2"></script><script type="text/javascript" src="/javax.faces.resource/jquery/jquery-plugins.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=primefaces&amp;v=6.2"></script><script type="text/javascript" src="/javax.faces.resource/jq/ui/core.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf"></script><script type="text/javascript" src="/javax.faces.resource/core.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=primefaces&amp;v=6.2"></script><script type="text/javascript" src="/javax.faces.resource/components.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=primefaces&amp;v=6.2"></script><script type="text/javascript" src="/javax.faces.resource/js/carousel.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf"></script><script type="text/javascript" src="/javax.faces.resource/js/transition.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf"></script><script type="text/javascript" src="/javax.faces.resource/jsf.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=javax.faces&amp;stage=Development"></script><script type="text/javascript" src="/javax.faces.resource/js/tooltip.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf"></script><script type="text/javascript" src="/javax.faces.resource/js/bsf.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf"></script><script type="text/javascript">if(window.PrimeFaces){PrimeFaces.settings.locale='pt_BR';PrimeFaces.settings.projectStage='Development';}</script><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async="true" src="https://www.googletagmanager.com/gtag/js?id=UA-79594980-1"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag('js', new Date());
+
+            gtag('config', 'UA-79594980-1');
+
+        </script>
+
+        <title>PMVA</title>
+        <link rel="shortcut icon" type="image/x-icon" href="/img/brasao.ico" />
+
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" />
+
+        <link rel="stylesheet" type="text/css" href="css/ico.css" />
+        <!-- Mantido para que as p&aacute;ginas internas do CMS (breadcrumbs,
+             acorde&otilde;es, pain&eacute;is, galerias etc., renderizadas pelo pr&oacute;prio
+             index.xhtml quando a p&aacute;gina n&atilde;o &eacute; a home) continuem com seus
+             estilos originais. style_novo.css carrega depois para ter
+             prioridade nos elementos do novo cabe&ccedil;alho/menu/rodap&eacute;. -->
+        <!-- &quot;?v=&quot; for&ccedil;a o navegador a buscar a vers&atilde;o nova do arquivo em vez
+             de usar a c&oacute;pia em cache; sem isso, quem j&aacute; visitou o site
+             continua vendo o CSS antigo at&eacute; limpar o cache manualmente.
+             Sempre que style.css ou style_novo.css forem alterados, aumente
+             o n&uacute;mero da vers&atilde;o correspondente. -->
+        <link rel="stylesheet" type="text/css" href="css/style.css?v=2" />
+        <link rel="stylesheet" type="text/css" href="css/style_novo.css?v=10" />
+
+        <script src="https://www.gstatic.com/charts/loader.js"></script>
+
+        <script type="text/javascript">
+            
+            function extenderGraficos() {
+                $.jqplot.sprintf.thousandsSeparator = '.';
+                $.jqplot.sprintf.decimalMark = ',';
+
+                this.cfg.seriesDefaults.rendererOptions.dataLabelFormatString = '%#.2f %';
+                this.cfg.seriesDefaults.rendererOptions.dataLabelThreshold = 0;
+                this.cfg.seriesDefaults.rendererOptions.varyBarColor = true;
+            }            
+            
+            window.onload = function () {
+                const links = document.querySelectorAll('a');
+                const currentDomain = window.location.hostname;
+
+                function isExternalLink(href) {
+
+                    try {
+                        const targetDomain = new URL(href).hostname;
+                        if (targetDomain !== currentDomain) {
+                            const isInternalDomain = targetDomain.includes('venancioaires.rs.gov.br') || targetDomain.includes('128.1.')
+                                    || targetDomain.includes('venancioaires.aprova') || targetDomain.includes('forms.gle')
+
+                            return !isInternalDomain;
+                        }
+                    } catch (error) {
+                        alert('ERRO ' + error + ': ' + href);
+                    }
+
+                    return false;
+                }
+
+                links.forEach(link => {
+                    const href = link.getAttribute('href');
+                    if (href.startsWith("http")) {
+                        if (isExternalLink(href)) {
+                            link.addEventListener('click', (event) => {
+                                if (confirm('Você será redirecionado para outro site que não é de responsabilidade da PMVA. Deseja continuar para ' + href + '?')) {
+                                } else {
+                                    event.preventDefault();
+                                }
+                            });
+                        }
+                    }
+                });
+            };
+        </script>
+
+        <!-- Aviso quando a sess&atilde;o/view expira e uma a&ccedil;&atilde;o AJAX para de responder -->
+        <script type="text/javascript">
+            function tratarErroAjaxGlobal() {
+                if (window.confirm('Sua sessão expirou ou ocorreu um erro de comunicação.\nClique em OK para atualizar a página.')) {
+                    window.location.reload(true);
+                }
+            }
+
+            if (typeof jsf !== 'undefined') {
+                if (jsf.ajax) {
+                    jsf.ajax.addOnError(function () {
+                        tratarErroAjaxGlobal();
+                    });
+                }
+            }
+        </script></head>
+</html><body><html lang="pt-br" xmlns="http://www.w3.org/1999/xhtml"><body class="novo-page"><div id="j_idt12"></div><script id="j_idt12_s" type="text/javascript">$(function(){PrimeFaces.cw("AjaxStatus","widget_j_idt12",{id:"j_idt12",start:function(){PF('statusDialog').show();},success:function(){PF('statusDialog').hide();}});});</script><div id="j_idt13" class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-shadow ui-hidden-container"><div class="ui-dialog-content ui-widget-content"><img id="j_idt14" src="admin/img/img_loading.gif;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pfdrid_c=true" alt="loader" /></div></div><script id="j_idt13_s" type="text/javascript">$(function(){PrimeFaces.cw("Dialog","statusDialog",{id:"j_idt13",draggable:false,resizable:false,modal:true});});</script>
+
+        <!-- Barra utilit&aacute;ria -->
+            <div class="novo-topbar">
+                <div class="novo-container">
+                    <span class="novo-topbar-welcome">Bem-vindo ao site oficial da Prefeitura de Venâncio Aires</span>
+<form id="j_idt16" name="j_idt16" method="post" action="/index.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD" enctype="application/x-www-form-urlencoded" style="margin:0;">
+<input type="hidden" name="j_idt16" value="j_idt16" />
+<script id="j_idt16:j_idt17_s" type="text/javascript">$(function(){PrimeFaces.cw("Poll","widget_j_idt16_j_idt17",{id:"j_idt16:j_idt17",frequency:300,autoStart:true,fn:function(){PrimeFaces.ab({s:"j_idt16:j_idt17",f:"j_idt16"});}});});</script><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:0" value="-2125156701512799205:-3277833734946604903" autocomplete="off" />
+</form>
+                    <div class="novo-topbar-links">
+                        <a href="?pag=515"><i class="fa fa-sitemap" aria-hidden="true"></i>Mapa do Site</a>
+                        <a href="?pag=7"><i class="fa fa-info-circle" aria-hidden="true"></i>Informação ao Cidadão</a>
+                        <a href="?pag=187"><i class="fa fa-headphones" aria-hidden="true"></i>Ouvidoria</a>
+                        <a href="#" onclick="$('.modalPseudoClass').modal(); return false;"><i class="fa fa-wheelchair" aria-hidden="true"></i>Acessibilidade</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fora da .novo-topbar de prop&oacute;sito: essa div define color:#fff
+                 (herdado por texto sem cor pr&oacute;pria) e, apesar do modal ser
+                 fixed/overlay na tela, a cor &eacute; herdada pela posi&ccedil;&atilde;o no DOM,
+                 n&atilde;o pela posi&ccedil;&atilde;o visual &#8212; deixava o t&iacute;tulo &quot;Acessibilidade&quot;
+                 branco sobre o fundo branco do modal, invis&iacute;vel. --><div id="amodal" class="modalPseudoClass modal" role="dialog" tabindex="-1" aria-labelledby="amodal_Label" aria-hidden="true"><div class="modal-dialog"><div class="modal-content"><div id="amodal_header" class="modal-header"><button type="button" class="close" data-dismiss="modal">&times;</button><h4 id="amodal_Label">Acessibilidade</h4></div><div id="amodal_body" class="modal-body">
+                <span style="font-size: 14px; font-weight: bold; text-decoration: underline;">Zoom da página:</span>
+                <p></p><button id="j_idt20" name="j_idt20" type="button" style="margin: 2px;" class="btn btn-default" onclick="window.diminuirZoom(); return false;" style="margin: 2px;" onclick="window.diminuirZoom(); return false;"><span><i class="fa fa-search-minus"></i></span> Diminuir</button><button id="j_idt21" name="j_idt21" type="button" style="margin: 2px;" class="btn btn-default" onclick="window.aumentarZoom(); return false;" style="margin: 2px;" onclick="window.aumentarZoom(); return false;"><span><i class="fa fa-search-plus"></i></span> Aumentar</button><button id="j_idt22" name="j_idt22" type="button" style="margin: 2px;" class="btn btn-default" onclick="window.resetZoom(); return false;" style="margin: 2px;" onclick="window.resetZoom(); return false;"><span><i class="fa fa-refresh"></i></span> Redefinir</button>
+                <p style="font-size: 12px; margin-top: 6px;">Também é possível usar <span style="font-weight: bold;">CTRL e a Tecla +</span> / <span style="font-weight: bold;">CTRL e a Tecla -</span> do navegador.</p>
+                <br />
+
+                <span style="font-size: 14px; font-weight: bold; text-decoration: underline;">Tamanho da Fonte:</span>
+                <p></p><button id="j_idt24" name="j_idt24" type="button" style="margin: 2px;" class="btn btn-default" onclick="window.font('d'); return false;" style="margin: 2px;" onclick="window.font('d'); return false;"><span><i class="fa fa-minus"></i></span> Diminuir</button><button id="j_idt25" name="j_idt25" type="button" style="margin: 2px;" class="btn btn-default" onclick="window.font('a'); return false;" style="margin: 2px;" onclick="window.font('a'); return false;"><span><i class="fa fa-plus"></i></span> Aumentar</button><button id="j_idt26" name="j_idt26" type="button" style="margin: 2px;" class="btn btn-default" onclick="window.font('r'); return false;" style="margin: 2px;" onclick="window.font('r'); return false;"><span><i class="fa fa-refresh"></i></span> Redefinir</button>
+                <p style="font-size: 12px; margin-top: 6px;">Também é possível usar <span style="font-weight: bold;">ALT e a Tecla +</span> / <span style="font-weight: bold;">ALT e a Tecla -</span>.</p>
+                <br />
+
+                <span style="font-size: 14px; font-weight: bold; text-decoration: underline;">Contraste:</span>
+                <p></p><button id="j_idt28" name="j_idt28" type="button" style="margin: 2px;" class="btn btn-success" onclick="window.removeContrast(); return false;" style="margin: 2px;" onclick="window.removeContrast(); return false;"><span><i class="fa fa-refresh"></i></span> Cor Original</button><button id="j_idt29" name="j_idt29" type="button" style="margin: 2px;" class="btn btn-primary" onclick="window.addContrast(); return false;" style="margin: 2px;" onclick="window.addContrast(); return false;"><span><i class="fa fa-adjust"></i></span> Com Contraste</button></div><div id="amodal_footer" class="modal-footer"><button id="j_idt30" name="j_idt30" type="button" class="btn btn-danger" data-dismiss="modal">Fechar</button></div></div></div></div><script id="amodal_js" type="text/javascript">$(function(){$('#amodal').modal({ show: false });});</script>
+
+            <!-- Logo + busca -->
+            <div class="novo-headerrow">
+                <div class="novo-container">
+                    <a href="index.xhtml" class="novo-logo">
+                        <img src="img/header_brasao_branco.png" alt="Município de Venâncio Aires" />
+                    </a>
+<form id="formBuscaTopo" name="formBuscaTopo" method="post" action="/index.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD" class="novo-search-top" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="formBuscaTopo" value="formBuscaTopo" />
+
+                        <div class="novo-search-field"><input id="formBuscaTopo:filtroTopo" type="text" name="formBuscaTopo:filtroTopo" onkeypress="if((event.which||event.keyCode)===13){$(this).closest('.novo-search-field').find('a.novo-search-btn').trigger('click');return false;}" placeholder="O que você procura?" /><a href="#" onclick="mojarra.jsfcljs(document.getElementById('formBuscaTopo'),{'formBuscaTopo:j_idt33':'formBuscaTopo:j_idt33'},'');return false" class="novo-search-btn">
+                                <i class="fa fa-search" aria-hidden="true"></i></a>
+                        </div><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:0" value="-2125156701512799205:-3277833734946604903" autocomplete="off" />
+</form>
+                </div>
+            </div>
+
+            <!-- Menu principal: mesmo mecanismo do index.xhtml original
+                 (b:navBar/b:dropMenu/b:navLink), s&oacute; restilizado via CSS.
+                 Isso garante o JS de dropdown/colapso responsivo j&aacute;
+                 testado em produ&ccedil;&atilde;o, em vez de um componente pr&oacute;prio. -->
+            <nav class="novo-nav">
+                <div class="novo-container"><div id="dropMenuNovo" class="navbar navbar-default" style="background-color: transparent;" role="navigation"><div class="container"><div class="navbar-header"><button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#dropMenuNovo_inner"><span class="sr-only">Toggle navigation</span><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button><a class="navbar-brand" href="index.xhtml"><span>INÍCIO</span></a></div><div id="dropMenuNovo_inner" class="collapse navbar-collapse navbar-ex1-collapse"><ul id="j_idt37" class="nav navbar-nav "><li id="j_idt38" class="dropdown"><a id="dtLj_idt38" class="dropdown-toggle" href="#" role="button" data-toggle="dropdown">MUNICÍPIO<b class="caret"></b></a><ul class="dropdown-menu" role="menu" aria-labelledby="dtLj_idt38"><li id="j_idt39" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=226" role="menuitem" tabindex="-1">HISTÓRIA</a></li><li id="j_idt40" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=230" role="menuitem" tabindex="-1">ASPECTOS ECONÔMICOS</a></li><li id="j_idt41" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=228" role="menuitem" tabindex="-1">INFRAESTRUTURA</a></li><li id="j_idt42" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=227" role="menuitem" tabindex="-1">LOCALIZAÇÃO / MAPAS</a></li><li id="j_idt43" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=231" role="menuitem" tabindex="-1">SÍMBOLOS DO MUNICÍPIO</a></li><li id="j_idt44" style="cursor:pointer;"><a href="https://turismovenancio.com.br/" role="menuitem" tabindex="-1">TURISMO</a></li></ul></li><li id="j_idt45" class="dropdown"><a id="dtLj_idt45" class="dropdown-toggle" href="#" role="button" data-toggle="dropdown">GOVERNO<b class="caret"></b></a><ul class="dropdown-menu" role="menu" aria-labelledby="dtLj_idt45"><li class="divider" role="presentation"></li><li id="j_idt47" class="dropdown-header" role="presentation">GABINETES</li><li id="j_idt48" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=1" role="menuitem" tabindex="-1">GABINETE DO PREFEITO</a></li><li id="j_idt49" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=17" role="menuitem" tabindex="-1">GABINETE DA PRIMEIRA DAMA</a></li><li id="j_idt50" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=16" role="menuitem" tabindex="-1">GABINETE DA VICE-PREFEITA</a></li><li class="divider" role="presentation"></li><li id="j_idt52" class="dropdown-header" role="presentation">ÓRGÃOS DE ASSESSORAMENTO, CONTROLE E COMUNICAÇÃO</li><li id="j_idt53" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=15" role="menuitem" tabindex="-1">COORDENADORIA DE COMUNICAÇÃO</a></li><li id="j_idt54" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=18" role="menuitem" tabindex="-1">COORDENADORIA DE CONTROLE INTERNO</a></li><li id="j_idt55" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=2" role="menuitem" tabindex="-1">PROCURADORIA JURÍDICA</a></li><li class="divider" role="presentation"></li><li id="j_idt57" class="dropdown-header" role="presentation">SECRETARIAS</li><li id="j_idt58" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=3" role="menuitem" tabindex="-1">SECRETARIA DE GOVERNANÇA E GESTÃO</a></li><li id="j_idt59" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=4" role="menuitem" tabindex="-1">SECRETARIA DE CULTURA E ESPORTES</a></li><li id="j_idt60" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=5" role="menuitem" tabindex="-1">SECRETARIA DESENVOLVIMENTO ECONÔMICO, TRABALHO E TURISMO</a></li><li id="j_idt61" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=6" role="menuitem" tabindex="-1">SECRETARIA DE DESENVOLVIMENTO RURAL</a></li><li id="j_idt62" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=7" role="menuitem" tabindex="-1">SECRETARIA DE EDUCAÇÃO</a></li><li id="j_idt63" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=8" role="menuitem" tabindex="-1">SECRETARIA DE FAZENDA</a></li><li id="j_idt64" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=9" role="menuitem" tabindex="-1">SECRETARIA DE HABITAÇÃO E DESENVOLVIMENTO SOCIAL</a></li><li id="j_idt65" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=10" role="menuitem" tabindex="-1">SECRETARIA DE INFRAESTRUTURA E SERVIÇOS PÚBLICOS</a></li><li id="j_idt66" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=11" role="menuitem" tabindex="-1">SECRETARIA DE MEIO AMBIENTE, SUSTENTABILIDADE E BEM-ESTAR ANIMAL</a></li><li id="j_idt67" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=12" role="menuitem" tabindex="-1">SECRETARIA DE PLANEJAMENTO E URBANISMO</a></li><li id="j_idt68" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=19" role="menuitem" tabindex="-1">SECRETARIA DE SAÚDE</a></li><li id="j_idt69" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=13" role="menuitem" tabindex="-1">SECRETARIA DE SEGURANÇA PÚBLICA E DEFESA CIVIL</a></li><li class="divider" role="presentation"></li><li id="j_idt71" class="dropdown-header" role="presentation">FPSM</li><li id="j_idt72" style="cursor:pointer;"><a href="view_secretaria.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?departamento=14" role="menuitem" tabindex="-1">FUNDO DE PREVIDÊNCIA DOS SERVIDORES</a></li></ul></li><li id="j_idt73" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=453" role="menuitem" tabindex="-1">CONSELHOS</a></li><li id="j_idt74" class="dropdown"><a id="dtLj_idt74" class="dropdown-toggle" href="#" role="button" data-toggle="dropdown">PUBLICAÇÕES<b class="caret"></b></a><ul class="dropdown-menu" role="menu" aria-labelledby="dtLj_idt74"><li id="j_idt75" style="cursor:pointer;"><a href="http://www.diariomunicipal.com.br/famurs" role="menuitem" tabindex="-1">DIÁRIO OFICIAL</a></li><li id="j_idt76" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=442" role="menuitem" tabindex="-1">CONCURSOS E PROCESSOS SELETIVOS</a></li><li class="divider" role="presentation"></li><li id="j_idt78" class="dropdown-header" role="presentation">LEGISLAÇÃO</li><li id="j_idt79" style="cursor:pointer;"><a href="http://camaravenancioaires.cespro.com.br/" role="menuitem" tabindex="-1">LEIS E DECRETOS</a></li><li id="j_idt80" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=445" role="menuitem" tabindex="-1">DEMAIS DOCUMENTOS</a></li></ul></li><li id="j_idt81" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=446" role="menuitem" tabindex="-1">NOTÍCIAS</a></li><li id="j_idt82" class="dropdown"><a id="dtLj_idt82" class="dropdown-toggle" href="#" role="button" data-toggle="dropdown">SERVIÇOS<b class="caret"></b></a><ul class="dropdown-menu" role="menu" aria-labelledby="dtLj_idt82"><li id="j_idt83" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=148" role="menuitem" tabindex="-1">CARTA DE SERVIÇOS</a></li><li id="j_idt84" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=1" role="menuitem" tabindex="-1">PORTAL DO CIDADÃO</a></li><li id="j_idt85" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=3" role="menuitem" tabindex="-1">PORTAL DO EMPREENDEDOR</a></li><li id="j_idt86" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=1207" role="menuitem" tabindex="-1">PORTAL DO FORNECEDOR</a></li><li id="j_idt87" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=5" role="menuitem" tabindex="-1">PORTAL DO SERVIDOR</a></li><li id="j_idt88" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=17" role="menuitem" tabindex="-1">SERVIÇOS E ATIVIDADES DE INTERESSE COLETIVO</a></li><li id="j_idt89" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=937" role="menuitem" tabindex="-1">SERVIÇOS DISPONÍVEIS NO SISTEMA APROVA DIGITAL</a></li><li id="j_idt90" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=150" role="menuitem" tabindex="-1">TELEFONES</a></li></ul></li><li id="j_idt91" style="cursor:pointer;"><a href="/;jsessionid=C84E85261F1CEB2934233851E67EF7CD?pag=6" role="menuitem" tabindex="-1">TRANSPARÊNCIA</a></li></ul></div></div></div>
+                    <span class="novo-nav-welcome">Bem-vindo ao site oficial da Prefeitura de Venâncio Aires</span>
+                </div>
+            </nav>
+
+            <!-- Aviso de hor&aacute;rio de atendimento, exibido em todas as p&aacute;ginas.
+                 Remover este bloco quando o turno especial terminar. -->
+            <div class="novo-aviso">
+                <div class="novo-container">
+                    <i class="fa fa-clock-o" aria-hidden="true"></i>
+                    <span>Informamos que estamos com atendimento em <strong>turno especial</strong>, das <strong>7h30min às 13h30min</strong>, conforme o <a href="https://camaravenancioaires.cespro.com.br/visualizarDiploma.php?cdMunicipio=8050&amp;cdDiploma=202612416&amp;NroLei=12.416&amp;Word=12416&amp;Word2=" target="_blank" rel="noopener">Decreto Municipal nº 12.416, de 27/10/2026</a>.</span>
+                </div>
+            </div><script type="text/javascript" src="/javax.faces.resource/js/modal.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf"></script><script type="text/javascript" src="/javax.faces.resource/js/collapse.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf"></script><script type="text/javascript" src="/javax.faces.resource/js/dropdown.js.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD?ln=bsf"></script></body>
+</html>
+
+                <!-- Carrossel de banners -->
+                <div class="novo-hero">
+                    <div class="novo-container">
+                        <div class="novo-hero-frame"><div class="  "><div id="tiovivoNovo" data-interval="4000" data-pause="hover" data-wrap="true" data-ride="carousel" style="width:100%;" class="carousel slide "><ol class="carousel-indicators"><li data-target="#tiovivoNovo" data-slide-to="0" class="active"></li><li data-target="#tiovivoNovo" data-slide-to="1"></li><li data-target="#tiovivoNovo" data-slide-to="2"></li><li data-target="#tiovivoNovo" data-slide-to="3"></li></ol><div class="carousel-inner" role="listbox"><div class="item active" id="j_idt127">
+                                        <a href="https://centralvagas.venancioaires.rs.gov.br/nova-solicitacao-escolha-central" target="P">
+                                            <img src="LoadImage?id=153&amp;type=6" alt="Matrículas 2026" style="width: 100%;" />
+                                        </a></div><div class="item" id="j_idt129">
+                                        <a href="?pag=1330" target="N">
+                                            <img src="LoadImage?id=143&amp;type=6" alt="Encontre seu Pet" style="width: 100%;" />
+                                        </a></div><div class="item" id="j_idt131">
+                                        <a href="http://grp.venancioaires.rs.gov.br/grp/acessoexterno/programaAcessoExterno.faces?codigo=670374" target="N">
+                                            <img src="LoadImage?id=103&amp;type=6" alt="IPTU 2026" style="width: 100%;" />
+                                        </a></div><div class="item" id="j_idt133">
+                                        <a href="https://www.venancioaires.rs.gov.br/?pag=790&amp;pub_sit=C" target="N">
+                                            <img src="LoadImage?id=105&amp;type=6" alt="Dispensa e Inexigibilidade" style="width: 100%;" />
+                                        </a></div></div><a class="left carousel-control" href="#tiovivoNovo" role="button" data-slide="prev"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span><span class="sr-only">Previous</span></a><a class="right carousel-control" href="#tiovivoNovo" role="button" data-slide="next"><span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span><span class="sr-only">Next</span></a></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Acesso r&aacute;pido -->
+                <div class="novo-section">
+                    <div class="novo-container">
+                        <h5 class="novo-section-title">
+                            <i class="fa fa-rocket" aria-hidden="true"></i>
+                            Acesso rápido
+                        </h5>
+
+                        <div class="novo-quickaccess">
+                                <a class="novo-quick-card" href="?pag=3" target="_self">
+                                    <i class="fa fa-building" aria-hidden="true"></i>
+                                    <span>SALA DO EMPREENDEDOR</span>
+                                </a>
+                                <a class="novo-quick-card" href="?pag=1" target="_self">
+                                    <i class="fa fa-users" aria-hidden="true"></i>
+                                    <span>PORTAL DO CIDADÃO</span>
+                                </a>
+                                <a class="novo-quick-card" href="?pag=5" target="_self">
+                                    <i class="fa fa-cogs" aria-hidden="true"></i>
+                                    <span>PORTAL SERVIDOR PÚBLICO</span>
+                                </a>
+                                <a class="novo-quick-card" href="?pag=1207" target="_self">
+                                    <i class="fa fa-group" aria-hidden="true"></i>
+                                    <span>PORTAL DO FORNECEDOR</span>
+                                </a>
+                                <a class="novo-quick-card" href="https://turismovenancio.com.br/" target="_blank">
+                                    <i class="fa fa-camera" aria-hidden="true"></i>
+                                    <span>PORTAL DO TURISTA</span>
+                                </a>
+                                <a class="novo-quick-card" href="?pag=6" target="_self">
+                                    <i class="fa fa-search" aria-hidden="true"></i>
+                                    <span>PORTAL DE TRANSPARÊNCIA</span>
+                                </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Not&iacute;cias + Servi&ccedil;os em destaque -->
+
+                <div class="novo-section" style="padding-top: 0;">
+                    <div class="novo-container">
+                        <div class="novo-section-title-row">
+                            <h5 class="novo-section-title">
+                                <i class="fa fa-camera" aria-hidden="true"></i>
+                                Notícias
+                            </h5>
+                        </div>
+
+                        <div class="novo-news-grid">
+                            <div class="novo-news-list">
+                                    <div class="novo-news-card">
+                                        <div class="novo-news-thumb">
+                                                <img src="arquivo?id=79388" alt="BRILHA VENÂNCIO: PROGRAMAÇÃO DE NATAL COMEÇA NESTA SEXTA-FEIRA" />
+                                                <span class="novo-news-badge">Destaque</span>
+                                        </div>
+                                        <div class="novo-news-body">
+                                            <h3><a href="noticias.xhtml?noticia=6731">BRILHA VENÂNCIO: PROGRAMAÇÃO DE NATAL COMEÇA NESTA SEXTA-FEIRA</a></h3>
+                                            <div class="novo-news-meta">
+                                                <i class="fa fa-calendar" aria-hidden="true"></i>
+                                                PUBLICADO EM 03/12/2026 08:49
+                                            </div>
+                                            <p class="novo-news-excerpt">Cumprindo sua extensa agenda de dezembro, o Papai Noel tem chegada marcada à Capital do Chimarrão nesta sexta-feira, a partir das 20h30....
+                                            </p>
+                                            <a class="novo-news-more" href="noticias.xhtml?noticia=6731">LER MAIS →</a>
+                                        </div>
+                                    </div>
+                                    <div class="novo-news-card">
+                                        <div class="novo-news-thumb">
+                                                <img src="arquivo?id=79374" alt="10ª CONFERÊNCIA MUNICIPAL DE SAÚDE SERÁ REALIZADA NESTA SEXTA-FEIRA" />
+                                        </div>
+                                        <div class="novo-news-body">
+                                            <h3><a href="noticias.xhtml?noticia=6730">10ª CONFERÊNCIA MUNICIPAL DE SAÚDE SERÁ REALIZADA NESTA SEXTA-FEIRA</a></h3>
+                                            <div class="novo-news-meta">
+                                                <i class="fa fa-calendar" aria-hidden="true"></i>
+                                                PUBLICADO EM 02/12/2026 11:24
+                                            </div>
+                                            <p class="novo-news-excerpt">Venâncio Aires realiza nesta sexta-feira, 4, a 10ª Conferência Municipal de Saúde. O encontro ocorre no auditório do Colégio Gaspar e reúne profissionais da área, gestores, representantes de entidades e comunidade para debater os desafios e os caminhos para o fortalecimento da saúde pública.....
+                                            </p>
+                                            <a class="novo-news-more" href="noticias.xhtml?noticia=6730">LER MAIS →</a>
+                                        </div>
+                                    </div>
+                                    <div class="novo-news-card">
+                                        <div class="novo-news-thumb">
+                                                <img src="arquivo?id=79373" alt="ENERGIA FOTOVOLTAICA LIDERA PEDIDOS DE DESCONTO DO IPTU VERDE" />
+                                        </div>
+                                        <div class="novo-news-body">
+                                            <h3><a href="noticias.xhtml?noticia=6729">ENERGIA FOTOVOLTAICA LIDERA PEDIDOS DE DESCONTO DO IPTU VERDE</a></h3>
+                                            <div class="novo-news-meta">
+                                                <i class="fa fa-calendar" aria-hidden="true"></i>
+                                                PUBLICADO EM 02/12/2026 11:18
+                                            </div>
+                                            <p class="novo-news-excerpt">Sistema de energia solar aparece em 580 solicitações entre as práticas sustentáveis registradas no programa em 2026...
+                                            </p>
+                                            <a class="novo-news-more" href="noticias.xhtml?noticia=6729">LER MAIS →</a>
+                                        </div>
+                                    </div>
+                                    <div class="novo-news-card">
+                                        <div class="novo-news-thumb">
+                                                <img src="arquivo?id=79371" alt="DEZEMBRO VERMELHO TERÁ AÇÃO DE PREVENÇÃO E CONSCIENTIZAÇÃO NESTE SÁBADO" />
+                                        </div>
+                                        <div class="novo-news-body">
+                                            <h3><a href="noticias.xhtml?noticia=6728">DEZEMBRO VERMELHO TERÁ AÇÃO DE PREVENÇÃO E CONSCIENTIZAÇÃO NESTE SÁBADO</a></h3>
+                                            <div class="novo-news-meta">
+                                                <i class="fa fa-calendar" aria-hidden="true"></i>
+                                                PUBLICADO EM 02/12/2026 10:40
+                                            </div>
+                                            <p class="novo-news-excerpt">A Secretaria de Saúde promove neste sábado, 5, uma ação alusiva à campanha Dezembro Vermelho, dedicada à prevenção, conscientização e mobilização no combate ao HIV/Aids e a outras Infecções Sexualmente Transmissíveis (ISTs)....
+                                            </p>
+                                            <a class="novo-news-more" href="noticias.xhtml?noticia=6728">LER MAIS →</a>
+                                        </div>
+                                    </div>
+                                    <div class="novo-news-card">
+                                        <div class="novo-news-thumb">
+                                                <img src="arquivo?id=79365" alt="INSCRIÇÕES PARA INCENTIVAR A DIVERSIFICAÇÃO DE CULTURAS SEGUE ATÉ ESTA QUARTA-FEIRA" />
+                                        </div>
+                                        <div class="novo-news-body">
+                                            <h3><a href="noticias.xhtml?noticia=6727">INSCRIÇÕES PARA INCENTIVAR A DIVERSIFICAÇÃO DE CULTURAS SEGUE ATÉ ESTA QUARTA-FEIRA</a></h3>
+                                            <div class="novo-news-meta">
+                                                <i class="fa fa-calendar" aria-hidden="true"></i>
+                                                PUBLICADO EM 01/12/2026 12:55
+                                            </div>
+                                            <p class="novo-news-excerpt">Produtores rurais de Venâncio Aires interessados em diversificar a produção e ampliar suas atividades agrícolas e pastoris podem se inscrever no programa de incentivo até esta quarta-feira, 02.....
+                                            </p>
+                                            <a class="novo-news-more" href="noticias.xhtml?noticia=6727">LER MAIS →</a>
+                                        </div>
+                                    </div>
+
+                                <div style="text-align: center; margin-top: 20px;">
+                                    <a class="novo-pill-btn" href="?pag=446">VER TODAS NOTÍCIAS</a>
+                                </div>
+                            </div>
+
+                            <div class="novo-services-panel">
+                                <h4>Serviços em destaque</h4>
+                                    <a class="novo-service-item" href="?pag=3" target="_self">
+                                        <i class="fa fa-building" aria-hidden="true"></i>
+                                        <span>Sala do Empreendedor</span>
+                                        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+                                    </a>
+                                    <a class="novo-service-item" href="?pag=1" target="_self">
+                                        <i class="fa fa-users" aria-hidden="true"></i>
+                                        <span>Portal do Cidadão</span>
+                                        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+                                    </a>
+                                    <a class="novo-service-item" href="?pag=5" target="_self">
+                                        <i class="fa fa-cogs" aria-hidden="true"></i>
+                                        <span>Portal Servidor Público</span>
+                                        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+                                    </a>
+                                    <a class="novo-service-item" href="?pag=1207" target="_self">
+                                        <i class="fa fa-group" aria-hidden="true"></i>
+                                        <span>Portal do Fornecedor</span>
+                                        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+                                    </a>
+                                    <a class="novo-service-item" href="https://turismovenancio.com.br/" target="_blank">
+                                        <i class="fa fa-camera" aria-hidden="true"></i>
+                                        <span>Portal do Turista</span>
+                                        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+                                    </a>
+                                <a class="novo-services-cta" href="#">VER TODOS OS SERVIÇOS</a>
+                            </div>
+                        </div>
+                    </div>
+                </div><html lang="pt-br" xmlns="http://www.w3.org/1999/xhtml">
+
+    <!-- Resolve dinamicamente os links de rodap&eacute; a partir do menu principal,
+         evitando apontar para p&aacute;ginas que podem n&atilde;o existir -->
+
+    <script language="Javascript">
+        (function () {
+            var zoomLevel = 1;
+
+            var Contrast = {
+                storage: 'contrastState',
+                cssClass: 'contrast',
+                currentState: null,
+                diferencaFont: null,
+                font: font,
+                aumentarZoom: aumentarZoom,
+                diminuirZoom: diminuirZoom,
+                check: checkContrast,
+                getState: getContrastState,
+                setState: setContrastState,
+                remove: removeContrast,
+                add: addContrast,
+                toogle: toogleContrast,
+                updateView: updateViewContrast
+            };
+
+            window.toggleContrast = function () {
+                Contrast.toogle();
+            };
+
+            window.addContrast = function () {
+                Contrast.add();
+            };
+
+            window.removeContrast = function () {
+                Contrast.remove();
+            };
+
+            window.font = function (e) {
+                Contrast.font(e);
+            };
+
+            window.aumentarZoom = function () {
+                Contrast.aumentarZoom();
+            };
+
+            window.diminuirZoom = function () {
+                Contrast.diminuirZoom();
+            };
+
+            window.resetZoom = function () {
+                zoomLevel = 1;
+                document.body.style.zoom = zoomLevel;
+            };
+
+            Contrast.check();
+
+            function checkContrast() {
+                this.updateView();
+            }
+
+            function getContrastState() {
+                return localStorage.getItem(this.storage) === 'true';
+            }
+
+            function setContrastState(state) {
+                localStorage.setItem(this.storage, '' + state);
+                this.currentState = state;
+                this.updateView();
+            }
+
+            function updateViewContrast() {
+                var body = document.body;
+
+                if (this.currentState === null)
+                {
+                    this.currentState = this.getState();
+                }
+
+                if (this.currentState)
+                {
+                    body.classList.add(this.cssClass);
+                } else
+                {
+                    body.classList.remove(this.cssClass);
+                }
+            }
+
+            function toogleContrast() {
+                this.setState(!this.currentState);
+            }
+
+            function addContrast() {
+                this.setState(true);
+            }
+
+            function removeContrast() {
+                this.setState(false);
+            }
+
+            function font(e) {
+                ajustarFont($("label"), e);
+                ajustarFont($("body"), e);
+                ajustarFont($("div"), e);
+                ajustarFont($("a"), e);
+                ajustarFont($("p"), e);
+                ajustarFont($("button"), e);
+                ajustarFont($("span"), e);
+                ajustarFont($("h3"), e);
+                ajustarFont($("h4"), e);
+                ajustarFont($("h5"), e);
+            }
+
+            function ajustarFont(elemento, action) {
+                if (action === 'r')
+                {
+                    elemento.css("fontSize", "");
+                    localStorage.setItem("difFont", 0);
+                    return;
+                }
+
+                var fonte = elemento.css('font-size');
+                var difFont = localStorage.getItem("difFont");
+                var dif = 0;
+
+                if (difFont !== null)
+                {
+                    dif = parseInt(difFont);
+                }
+
+                if (action === 'a')
+                {
+                    elemento.css("fontSize", parseInt(fonte) + 1);
+                    dif += 1;
+                    localStorage.setItem("difFont", dif);
+                } else if (action === 'd')
+                {
+                    elemento.css("fontSize", parseInt(fonte) - 1);
+                    dif -= 1;
+                    localStorage.setItem("difFont", dif);
+                }
+            }
+
+            function aumentarZoom() {
+                zoomLevel = Math.min(zoomLevel + 0.1, 2);
+                document.body.style.zoom = zoomLevel;
+            }
+
+            function diminuirZoom() {
+                zoomLevel = Math.max(zoomLevel - 0.1, 0.5);
+                document.body.style.zoom = zoomLevel;
+            }
+        })();
+
+        $(document).keydown(function (e)
+        {
+            if (e.altKey)
+            {
+                if (e.keyCode === 187)
+                {
+                    font('a');
+                } else if (e.keyCode === 189)
+                {
+                    font('d');
+                }
+            }
+        });
+    </script>
+
+    <footer class="novo-footer">
+        <div class="novo-container">
+            <div class="novo-footer-brand">
+                <img src="img/logo_fundo_claro.png" alt="Município de Venâncio Aires" />
+                <p>Trabalhando por uma cidade melhor, com qualidade de vida, oportunidades e desenvolvimento para todos.</p>
+                <div class="novo-footer-social">
+                    <a href="https://www.facebook.com/prefavenancio" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+                    <a href="https://www.instagram.com/prefeituravenancio/" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://www.youtube.com/channel/UCo8Z2m9g9Mq1VhOsQgLYMnw" target="_blank"><i class="fa fa-youtube" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <div class="novo-footer-col">
+                <h5>Institucional</h5>
+                <ul>
+                        <li><a href="/?pag=226">História</a></li>
+                        <li><a href="/?pag=230">Aspectos Econômicos</a></li>
+                        <li><a href="/?pag=228">Infraestrutura</a></li>
+                        <li><a href="/?pag=227">Localização / Mapas</a></li>
+                        <li><a href="/?pag=231">Símbolos do Município</a></li>
+                </ul>
+            </div>
+
+            <div class="novo-footer-col">
+                <h5>Informações</h5>
+                <ul>
+                    <li><a href="?pag=7">Lei de Acesso à Informação</a></li>
+                    <li><a href="?pag=187">Ouvidoria</a></li>
+                    <li><a href="#">Perguntas Frequentes</a></li>
+                    <li><a href="?pag=515">Mapa do Site</a></li>
+                    <li><a href="#" onclick="$('.modalPseudoClass').modal(); return false;">Acessibilidade</a></li>
+                </ul>
+            </div>
+
+            <div class="novo-footer-col">
+                <h5>Contato</h5>
+                <ul class="novo-footer-contact">
+                    <li><i class="fa fa-map-marker" aria-hidden="true"></i>Rua Osvaldo Aranha, 634<br />Venâncio Aires - RS<br />CEP 95800-000</li>
+                    <li><i class="fa fa-phone" aria-hidden="true"></i>(51) 3983-1000</li>
+                    <li><i class="fa fa-phone" aria-hidden="true"></i>(51) 2183-0205</li>
+                    <li><i class="fa fa-phone" aria-hidden="true"></i>0800 8080 141 (Ligação Gratuita)</li>
+                    <!--&lt;li&gt;&lt;i class=&quot;fa fa-envelope&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;prefeitura@venancioaires.rs.gov.br&lt;/li&gt;-->
+                </ul>
+            </div>
+        </div>
+
+        <div class="novo-footer-bottom">
+            <div class="novo-container">
+                <div class="novo-footer-bottom-text">
+                    <span>© Prefeitura Municipal de Venâncio Aires - Todos os direitos reservados.</span>
+<form id="j_idt207" name="j_idt207" method="post" action="/index.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD" enctype="application/x-www-form-urlencoded" style="display: inline; margin: 0;">
+<input type="hidden" name="j_idt207" value="j_idt207" />
+<a href="#" onclick="mojarra.jsfcljs(document.getElementById('j_idt207'),{'j_idt207:j_idt208':'j_idt207:j_idt208'},'');return false">Política de Privacidade e Termo de Uso</a><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:0" value="-2125156701512799205:-3277833734946604903" autocomplete="off" />
+</form>
+                </div>
+                <a href="#" class="novo-footer-totop" title="Voltar ao topo" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+                    <i class="fa fa-chevron-up" aria-hidden="true"></i>
+                </a>
+            </div>
+            <div class="novo-container novo-footer-credito-row">
+                <span class="novo-footer-credito">Desenvolvido pelo Setor de Tecnologia da Informação</span>
+            </div>
+        </div>
+<form id="j_idt212" name="j_idt212" method="post" action="/index.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="j_idt212" value="j_idt212" />
+
+                <div class="cookie-message">Este site armazena dados para habilitar funcionalidades e disponibiliza links para outros sistemas que fazem o mesmo. Clique em 'Aceitar Cookies' para não ver essa mensagem novamente ou clique em 'Saiba Mais' para ler a política de privacidade e a regulamentação referente a LGPD.<img id="j_idt212:j_idt215" width="10" alt="" src="/javax.faces.resource/spacer/dot_clear.gif.xhtml?ln=primefaces&amp;v=6.2" /><button type="submit" id="j_idt212:j_idt216" name="j_idt212:j_idt216" class="btn btn-primary" onclick="BsF.ajax.callAjax(this, event,'j_idt212:j_idt216','j_idt212',null,null,null,null);;;return false;">Saiba Mais</button><img id="j_idt212:j_idt217" width="10" alt="" src="/javax.faces.resource/spacer/dot_clear.gif.xhtml?ln=primefaces&amp;v=6.2" /><button type="submit" id="j_idt212:j_idt218" name="j_idt212:j_idt218" class="btn btn-success" onclick="BsF.ajax.callAjax(this, event,'j_idt212:j_idt218','j_idt212',null,null,null,null);;;return false;">Aceitar Cookies</button>
+                </div><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:0" value="-2125156701512799205:-3277833734946604903" autocomplete="off" />
+</form>
+    </footer>
+
+</html>
+
+        <!--cria as janelas para os videos--><div id="modalVideo" data-backdrop="static" class="modalVideo modal" role="dialog" tabindex="-1" aria-labelledby="modalVideo_Label" aria-hidden="true"><div class="modal-dialog modal-lg"><div class="modal-content"><div id="modalVideo_header" class="modal-header"><h4 id="modalVideo_Label"></h4></div><div id="modalVideo_body" class="modal-body">
+            <div align="center"><div><video src="" controls="controls" id="video" style="width: 100%;" class=""></video>
+            </div></div><div id="modalVideo_footer" class="modal-footer">
+                    <div style="text-align: center;">
+<form id="j_idt232" name="j_idt232" method="post" action="/index.xhtml;jsessionid=C84E85261F1CEB2934233851E67EF7CD" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="j_idt232" value="j_idt232" />
+<button type="submit" id="j_idt232:j_idt233" name="j_idt232:j_idt233" class="btn btn-danger" onclick="BsF.ajax.callAjax(this, event,'video','j_idt232',null,null,null,null);;;return false;">Fechar o Vídeo</button><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:0" value="-2125156701512799205:-3277833734946604903" autocomplete="off" />
+</form>
+                    </div></div></div></div></div><script id="modalVideo_js" type="text/javascript">$(function(){$('#modalVideo').modal({ show: false });});</script></body>
+</html>

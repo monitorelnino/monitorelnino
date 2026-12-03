@@ -1,0 +1,2158 @@
+
+
+
+<!DOCTYPE html>
+<html translate="no">
+
+<head>
+
+    <meta charset="ISO-8859-1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+		<title>Giru&#225;</title>
+		<meta name="description" content="Giru&#225;">
+		<meta name="author" content="Giru&#225;">
+		<meta name="keywords" content="Giru&#225;, Prefeitura, rs.gov.br, abase">
+	<meta name="robots" content="index, follow">
+	
+	
+	
+	<link rel="canonical" href="https://www.girua.rs.gov.br/site"/>
+	 <!-- <meta name="google-site-verification" content="rYZ_VUKgKg_Na5V3EgGbPh6DxAWL29pgWD-QtzicGmo" /> -->
+
+
+    <!-- Favicon -->
+    <link rel="icon" href="../../../Arquivos/110/brasao.png" type="image/png" />
+
+    <!--Bootstrap Framework Version 3.3.7-->
+    <link href="/site/Layout/2019/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="/site/Layout/2019/css/owl.slider.css" rel="stylesheet">
+
+    <!-- Medical Icons -->
+    <link href="/site/Layout/2019/css/medical-icons.css" type="text/css" rel="stylesheet">
+
+
+    <!-- Stylesheets -->
+    <link href="/site/Layout/2019/css/style.css" type="text/css" rel="stylesheet" id="style">
+    <link href="/site/Layout/2019/css/components.css" type="text/css" rel="stylesheet" id="components">
+
+    <!--- Custom CSS Padrao -->
+    <link href="/site/Layout/2019/css/abase.css" type="text/css" rel="stylesheet" id="components">
+
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/2019/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/2019/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/110/custon.css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <!-- JQuery Version 3.1.0 -->
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+    <!--Google Fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Volkhov:400,400i" rel="stylesheet">
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","//www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-111365361-3", "auto");
+  ga("send", "pageview");
+
+</script>
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+	
+    <header class="header-1">
+			<!-- Header Style 1 -->
+			<div class="topbar">
+			<!-- Topbar -->
+			<div class="container">
+				<div class="row">
+				
+						<div class="col-md-9">
+							<ul class="social">
+									<li><a href="https://www.facebook.com/PrefeituraGirua/"><i class="fa fa-facebook"></i></a></li>
+																									<li><a href="https://www.instagram.com/prefsgirua/"><i class="fa fa-instagram"></i></a></li>
+																	<li><a href="https://www.youtube.com/channel/UCvFWyN9apD-9BlDK8hqjdkA/"><i class="fa fa-youtube"></i></a></li>
+								<li onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+								<li onclick="rolar('menu');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+								<li onclick="rolar('footer');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+								<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+								<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>	
+								<li id="aumenta_fonte"><a href="javascript:void(0);"> A+</a></li>
+								<li id="reduz_fonte"><a href="javascript:void(0);"> A-</a></li>
+								<li id="altocontraste"><a href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+									<li><a href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+							</ul>
+						</div>
+				</div>		
+			</div>
+		</div> 
+		<nav class="navbar navbar-default">	
+            <!-- Navigation Bar -->	
+            <div class="container">
+                <div class="navbar-header">	
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+								
+					
+						<a class="navbar-brand" href="http://www.girua.rs.gov.br/site">
+							<img class="brasao" src="/site/Brasoes/110/cabecalho.png" alt="Giru&#225;"> <!-- Logo -->
+						</a>
+					
+																		
+                    <div class="titpref">
+					
+                        <span class="left sub-text">Prefeitura de</span>
+						
+							<h1 class="number left">Giru&#225;</h1>
+                    </div>
+                </div>			
+                <div class="collapse navbar-collapse" id="main-navigation">
+					
+                    <!-- Main Menu -->
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="mega-sub-menu">
+                            <a href="http://www.girua.rs.gov.br/site"><h2>Início</h2></a>
+                        </li>
+                        
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Governo Municipal</h2></a>
+							<ul id="menu-base1" class="mega-dropdown">
+
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/2-gabinete-do-prefeito" target="_blank">
+												<h3>
+													Gabinete do Prefeito
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/261-pgabinete-do-vice-prefeitop" target="_blank">
+												<h3>
+													Gabinete do Vice-Prefeito
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/156-padministraccedilatildeop" target="_blank">
+												<h3>
+													Administração
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="site/conteudos/158-AgriculturaeMeioAmbiente" target="_blank">
+														<h3>
+															Agricultura e Meio Ambiente
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+															<a href="https://www.girua.rs.gov.br/site/conteudos/6521-pserviccedilo-de-inspeccedilatildeo-municipalp" target="_self">
+																<h3>
+																	Serviço de Inspeção Municipal
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/159-secretaria" target="_blank">
+												<h3>
+													Educação e Cultura
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/200-secretaria-municipal-de-gestao-financeira-e-de-suprimentos">
+												<h3>
+													Secretaria Municipal de Gestão Financeira e de Suprimentos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/157-pinfraestrutura-ruralp" target="_blank">
+												<h3>
+													Infraestrutura Rural
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/160-psecretaria-municipal-de-obras-infraestrutura-e-serviccedilos-urbanosp" target="_blank">
+												<h3>
+													Secretaria Municipal de Obras, Infraestrutura e Serviços Urbanos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/203-pdesenvolv" target="_self">
+												<h3>
+													Desenvolvimento Econômico 
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/204-psecretaria-municipal-de-promoccedilatildeo-humanap" target="_blank">
+												<h3>
+													Secretaria Municipal de Promoção Humana
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/161-psecretaria-municipal-de-sauacutedep" target="_blank">
+												<h3>
+													Secretaria Municipal de Saúde
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/202-psecretaria-municipal-de-trabalho-e-cidadaniap" target="_blank">
+												<h3>
+													Secretaria Municipal de Trabalho e Cidadania
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/469-conselhos-municipais" target="_blank">
+												<h3>
+													Conselhos Municipais
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="https://www.girua.rs.gov.br/site/conteudos/255-comud---co" target="_blank">
+														<h3>
+															Coordenadoria Municipal de Desporto
+														</h3>
+													</a>
+												</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Munic&#237;pio</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/154-capital-da-produtividade">
+												<h3>
+													Capital da Produtividade
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/155-dados-e-curiosidades">
+												<h3>
+													Dados e Curiosidades
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1203-galeria-dos-prefeitos-e-vice-prefeitos">
+												<h3>
+													Galeria dos Prefeitos e Vice-Prefeitos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/153-historia">
+												<h3>
+													História
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/176-hotelaria-e-gastronomia">
+												<h3>
+													Hotelaria e Gastronomia
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/175-poder-legislativo">
+												<h3>
+													Poder Legislativo
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/1208-turismo">
+												<h3>
+													Turismo
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Transpar&#234;ncia</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="http://transparencia.abase.com.br/folha-de-pagamento/CQopUV62M&#199;Q=" target="_blank">
+												<h3>
+													Cargos e Salários
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www.girua.rs.gov.br/site/concursos" target="_blank">
+												<h3>
+													Concursos e Seleções
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://transparencia.abase.com.br/contratos/CQopUV62M&#199;Q=" target="_blank">
+												<h3>
+													Contas Públicas
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://transparencia.abase.com.br/contratos/CQopUV62M&#199;Q=" target="_blank">
+												<h3>
+													Contratos e Convênios
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/covid/girua" target="_blank">
+												<h3>
+													Covid-19
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://transparencia.abase.com.br/contratos/CQopUV62M&#199;Q=" target="_blank">
+												<h3>
+													Empenhos e Mov. Financeira
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www.girua.rs.gov.br/site/sic" target="_blank">
+												<h3>
+													e-SIC
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/178-governo-transparente">
+												<h3>
+													Governo Transparente
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://leismunicipais.com.br/prefeitura/rs/girua" target="_blank">
+												<h3>
+													Legislação Municipal
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www.girua.rs.gov.br/site/licitacoes" target="_blank">
+												<h3>
+													Licitações
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/7387-pspan-styl" target="_blank">
+												<h3>
+													Ouvidoria
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://transparencia.abase.com.br/patrimonio/CQopUV62M%C3%87Q=?ano=2023&amp;mes=&amp;tipo=0&amp;orgao=&amp;conta=&amp;especie=&amp;descricaoBens=" target="_blank">
+												<h3>
+													Patrimônio Público
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://portaldocidadao.girua.rs.gov.br/" target="_blank">
+												<h3>
+													Portal do Cidadão
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www.girua.rs.gov.br/site/conteudos/188-quadro-funcional" target="_blank">
+												<h3>
+													Quadro Funcional
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www.girua.rs.gov.br/site/contaspublicas" target="_blank">
+												<h3>
+													Relatórios de Gestão
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Servi&#231;os</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/6759-calendaacuterio-de-recolhimento-de-entulhos-2026">
+												<h3>
+													Calend&aacute;rio de Recolhimento de Entulhos 2026
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/7070-calendaacuterio-recolhimento-lixo-2026">
+												<h3>
+													Calend&aacute;rio Recolhimento Lixo 2026
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="" target="_blank">
+												<h3>
+													Calendário Recolhimento de Lixo
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/259-downloads" target="_blank">
+												<h3>
+													Downloads
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://www.girua.rs.gov.br/site/sic" target="_blank">
+												<h3>
+													e-SIC
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/faleconosco" target="_blank">
+												<h3>
+													Fale Conosco
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://iss.abase.com.br" target="_blank">
+												<h3>
+													ISS-e
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/7387-pspanstylefontsize14ptstrongouvidoriastrongspanp" target="_blank">
+												<h3>
+													Ouvidoria Municipal
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://meioambiente.girua.rs.gov.br/site" target="_self">
+												<h3>
+													Portal Ambiental
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="http://portaldocidadao.girua.rs.gov.br" target="_blank">
+												<h3>
+													Portal do Cidadão
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://portaldoservidor.gespamweb.com.br/girua" target="_blank">
+												<h3>
+													Portal do Servidor
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/6521-pserviccedilo-de-inspeccedilatildeo-municipalp" target="_blank">
+												<h3>
+													Serviço de Inspeção Municipal
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/467-vigilancia-sanitaria">
+												<h3>
+													Vigilância Sanitária
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Perguntas e Respostas</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/214-gerais">
+												<h3>
+													Gerais
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/246-lei-de-acesso-a-informacao">
+												<h3>
+													Lei de Acesso a Informação
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/264-portal-transparencia">
+												<h3>
+													Portal Transparência
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/265-saude">
+												<h3>
+													Saúde
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Contatos</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.girua.rs.gov.br/site/conteudos/187-pcontatos---endereccedilos-telefones-e-emailsp" target="_self">
+												<h3>
+													Contatos - Endereços, telefones e emails
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+                                                <li>
+                            <a href="#"><i class="glyphicon glyphicon-search"></i></a>
+                            <ul class="sub-menu sub-menu2">
+                                <!-- Sub Menu -->
+                                <li class="mega-sub-menu">
+                                    <div class="widget">
+                                        <form class="search" method="get" action="/site/Pesquisa/Index">
+                                            <!-- Search Form -->
+                                            <div class="input-group">
+                                                <input type="text" name="q" class="form-control2" placeholder="Pesquisar">
+                                                <span class="input-group-btn">
+                                                    <button class="btnpesquisa" value="Pesquisar" type="submit"><i class="fa fa-paper-plane"></i></button>
+                                                </span>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <!--
+                        <li>
+                            <div class="mt-10">
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-time"></i>&nbsp8h  s 12h e 13:30h  s 16:30h</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-map-marker"></i>&nbspRua Helmuth Smidt,854</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-phone-alt"></i>&nbspFone:55 3535 4900</span>
+                            </div>
+                        </li>
+                        -->
+                    </ul>
+                </div>
+            </div>		
+        </nav>
+	</header>
+	
+    <!-- Banner --->
+	
+	 <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+    <div class="col-sm-6 no-padding">
+        <div class="feature-box right">
+            <div class="text">
+                <h4 class="heading">O QUE VOCÊ </h4>
+                <h3 class="heading">PROCURA?</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-6">
+                <img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/2158311/uzybi124n1h54inqiv2f_2s1n3jabcg941dsup0cc_ImgGirua_313O_294S.png" class="img-responsive" alt="">
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+
+    <div class="col-md-12 col-sm-16 no-padding acesso3 department-single pb-10 mt-30">
+        <!-- Variavel 1 te vira magrão -->
+        <aside class="sidebar acesso3">
+            <div class="widget widget-departments">
+                <ul class="largura col-md-12">
+                            <li class="col-md-12">
+                                <a href="https://girua.educarweb.net.br/servicoexterno/matricula-2027" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fas fa-school"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Vagas Escolares</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.girua.rs.gov.br/site/conteudos/4246-sala-do-empreendedor" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Sala do Empreendedor</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://www.girua.rs.gov.br/site/licitacoes" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-legal"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Licita&#231;&#245;es</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://iss.abase.com.br/Login?path=%2F" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Iss Online </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://desif.abase.com.br" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-university"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>DESIF</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://www.girua.rs.gov.br/site/concursos" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-pencil-square-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Concursos e Sele&#231;&#245;es</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://geo.girua.rs.gov.br/mapa" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-globe"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Geo Processamento </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://www.girua.rs.gov.br/site/editais" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Editais</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://www.diariomunicipal.com.br/famurs/" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-pencil-square-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Di&#225;rio Oficial </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://leismunicipais.com.br/prefeitura/rs/girua" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-balance-scale"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Legisla&#231;&#227;o Municipal</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.girua.rs.gov.br/site/audiencias" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>AUDI&#202;NCIAS P&#218;BLICAS</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.girua.rs.gov.br/site/contaspublicas" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-book"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Contas P&#250;blicas</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.girua.rs.gov.br/site/conteudos/2664-programasacoesprojetosobras" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Programas e A&#231;&#245;es</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://gespamweb.girua.rs.gov.br/" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-globe"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Gespam Web</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.girua.rs.gov.br/site/conteudos/259-utilidades" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fas fa-download"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Download Utilidades</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/110/Conteudos/3831/6mco59tuu6vwbjnht8bk_M&#233;dicos.pdf" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fas fa-hospital"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Hor&#225;rios M&#233;dicos</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href=" https://fornecedor.gespamweb.com.br" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fas fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Fornecedor</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+    <div class="container mb-20">
+        <div class="row">
+            <div class="col-md-12 col-sm-12 no-padding">
+                <div class="col-sm-12">
+                        <!-- Variavel 1 -->
+                        <div class="anything-slider">
+                            <!-- Slide -->
+                            <div class="slider-items">
+                                        <!-- Slide -->
+                                        <div class="row txt">
+                                            <a href="https://www.girua.rs.gov.br/site/noticias/noticia/915769-pprogramaccedilatildeo-natal-2026p" target="_blank">
+                                                <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/2199217/ekodmyzp956a9qudbzba_Banner_da_programacao_de_Natal.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                                 </div>
+                                            </a>
+                                        </div>
+                                        <!-- Slide -->
+                                        <div class="row txt">
+                                            <a href="https://www.girua.rs.gov.br/site/noticias/meio-ambiente/914704-governo-municipal-orienta-populacao-a-consultar-o-departamento-de-meio-ambiente-antes-de-comprar-um-terreno" target="_blank">
+                                                <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/2186275/00mgda2t9oajmjfmidvv_Lancamento_Imobiliario_Condominio_Fechado_Incorporadora_Moderno_Verde_Bege_E_Branco_Outdoor.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                                 </div>
+                                            </a>
+                                        </div>
+                                        <!-- Slide -->
+                                        <div class="row txt">
+                                            <a href="https://www.girua.rs.gov.br/site/noticias/financas/911797-anistia---governo-municipal-incentiva-regularizaccedilatildeo-fiscal-com-descontos-em-juros-e-multas" target="_blank">
+                                                <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/2158313/dlyx2v9ly9q0jzcn628q_55g6vd27joucg34vnqz3_AnistiadeMultas1920526px1.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                                 </div>
+                                            </a>
+                                        </div>
+                                        <!-- Slide -->
+                                        <div class="row txt">
+                                            <a href="" target="_blank">
+                                                <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/2089587/cymlq3dg66xg18qihe4q_IMG_06011.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                                 </div>
+                                            </a>
+                                        </div>
+                                        <!-- Slide -->
+                                        <div class="row txt">
+                                            <a href="https://sp1-object.adentro.com.br/sites/110/Conteudos/2085099/x4qdemjwh8faar0irj63_CalendarioRecolhimentoEntulho2026.png" target="_blank">
+                                                <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/2089586/jf6mihvxls2m4a7ycchf_IMG_06072.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                                 </div>
+                                            </a>
+                                        </div>
+                                        <!-- Slide -->
+                                        <div class="row txt">
+                                            <a href="https://engenharia.girua.rs.gov.br/site" target="_blank">
+                                                <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/2084881/daolj7ug8prjtp3rp33b_IMG_0209.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                                 </div>
+                                            </a>
+                                        </div>
+                                        <!-- Slide -->
+                                        <div class="row txt">
+                                            <a href="https://www.girua.rs.gov.br/site/conteudos/4246-sala-do-empreendedor" target="_blank">
+                                                <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/3514/ujz4hm60u7x3lg0o92pi_banner_empreendedor.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                                 </div>
+                                            </a>
+                                        </div>
+                                        <!-- Slide -->
+                                        <div class="row txt">
+                                            <a href=" " target="_blank">
+                                                <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/2007218/3ob9ahzbbb1itlk8qqcy_BannerRedesSociaisDesativadas11.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                                 </div>
+                                            </a>
+                                        </div>
+                                        <!-- Slide -->
+                                        <div class="row txt">
+                                            <a href="" target="_blank">
+                                                <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/2007456/fow3mcjvxbvh51poj17a_BannerRedesSociaisDesativadas41.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                                 </div>
+                                            </a>
+                                        </div>
+                                        <!-- Slide -->
+                                        <div class="row txt">
+                                            <a href="  " target="_blank">
+                                                <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/110/LinksDestaque/2007223/7ynch7v31vwc7ly86urb_BannerRedesSociaisDesativadas31.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                                 </div>
+                                            </a>
+                                        </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+	
+        <div class="col-md-12 col-sm-12 no-padding acesso3 department-single pb-10 mt-10">
+            <aside class="sidebar acesso3">
+                <div class="widget widget-departments">
+                    <ul class="largura col-md-12">
+                                <li class="col-md-12">
+                                    <a href="https://engenharia.girua.rs.gov.br/site">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-classic fa-solid fa-cubes"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Engenharia Digital</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="http://portaldocidadao.girua.rs.gov.br">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fas fa-user"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Portal do Cidad&#227;o</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://meioambiente.girua.rs.gov.br/site">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-classic fa-solid fa-leaf"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Portal Ambiental</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="http://transparencia.abase.com.br/home/CQopUV62M&#199;Q=">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fas fa-globe"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Portal da Transpar&#234;ncia </span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://portaldoservidor.gespamweb.com.br/girua">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fas fa-users"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Portal do Servidor</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://webmail.girua.rs.gov.br/">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-envelope-square"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>E-mail</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://famurs.com.br/remume#inicioRemume">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-classic fa-solid fa-book-medical"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Lista B&#225;sica Medicamentos</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://sp1-object.adentro.com.br/sites/110/Conteudos/2122080/xoqbifzp1uw8no77xc52_TABELAVTNatualizada1.pdf">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa far fa-money-bill-alt"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>ITR - VTN</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://www.girua.rs.gov.br/site/conteudos/187-contatos---enderecos-telefones-e-emails">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-comments"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Contatos</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://www.girua.rs.gov.br/site/conteudos/6521-pserviccedilo-de-inspeccedilatildeo-municipalp">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-info-circle"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>SIM</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://portaldocidadao.girua.rs.gov.br/consulta-itbi-v2">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-classic fa-solid fa-handshake"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>ITBI online</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://transparencia.abase.com.br/emendas-por-parlamentar/CQopUV62M%C3%87Q=">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-classic fa-solid fa-handshake"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Emenda Parlamentar</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://www.girua.rs.gov.br/site/conteudos/7387-pspanstylefontsize14ptstrongouvidoriastrongspanp">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fas fa-user"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>OUVIDORIA </span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+                                            <div style="margin: 10px 0;" class="col-xs-12 inner-title no-padding">
+                                                <div class="col-xs-12 no-padding">
+                                        </div>
+                                    </div>
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+<!-- _Noticias2019_1Girua -->
+
+    <div class="col-sm-12 col-md-12 no-padding mt-40 pb-10">
+
+        <div class="col-sm-12">
+            <div class="heading-block">
+                <h2 class="heading">NOSSAS NOTÍCIAS </h2>
+            </div>
+        </div>
+
+            <div class="col-sm-12 col-md-4 no-padding pb-10">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+                            <a href="/site/noticias/administracao/915903-pvale-alimentaccedilatildeo-seraacute-pago-junto-agrave-folha-de-pagamento-de-dezembrop">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/110/Noticias/2199921/riygf36ia8mfegt5k9po_927550539_1191777560039402_3238678663492423400_n_min.jpg" alt="&lt;p&gt;Vale-alimenta&amp;ccedil;&amp;atilde;o ser&amp;aacute; pago junto &amp;agrave; folha de pagamento de dezembro&lt;/p&gt;">
+
+
+                                <br />
+                                <div style="overflow: hidden; height:120px">
+                                    <h5 class="heading"><p>Vale-alimenta&ccedil;&atilde;o ser&aacute; pago junto &agrave; folha de pagamento de dezembro</p></h5>
+                                </div>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on">
+                                            <i class="glyphicon glyphicon-calendar"></i> 03/12/2026
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/administracao">
+                                    <span class="btn btn-primary btn-sm">Administra&#231;&#227;o</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+                            <a href="/site/noticias/educacao/915891-psecretaria-de-educaccedilatildeo-abre-inscriccedilotildees-para-40-vagas-no-plantatildeo-de-feacuterias-2027p">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/110/Noticias/2199801/bwrjoolylprdtoufqqip_Plantao_de_ferias_min.jpeg" alt="&lt;p&gt;Secretaria de Educa&amp;ccedil;&amp;atilde;o abre inscri&amp;ccedil;&amp;otilde;es para 40 vagas no Plant&amp;atilde;o de F&amp;eacute;rias 2027&lt;/p&gt;">
+
+
+                                <br />
+                                <div style="overflow: hidden; height:120px">
+                                    <h5 class="heading"><p>Secretaria de Educa&ccedil;&atilde;o abre inscri&ccedil;&otilde;es para 40 vagas no Plant&atilde;o de F&eacute;rias 2027</p></h5>
+                                </div>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on">
+                                            <i class="glyphicon glyphicon-calendar"></i> 03/12/2026
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/educacao">
+                                    <span class="btn btn-primary btn-sm">Educa&#231;&#227;o</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+                            <a href="/site/noticias/nota-fiscal-gaucha/915890-psorteio-nfg-170-ndash-novembro-de-2026p">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/110/Noticias/2199800/k4qrkkcq3r5zas2dx3fv_Sorteio_Municipal_Nota_Fiscal_Gaucha_2_min.png" alt="&lt;p&gt;Sorteio NFG 170 &amp;ndash; novembro de 2026&lt;/p&gt;">
+
+
+                                <br />
+                                <div style="overflow: hidden; height:120px">
+                                    <h5 class="heading"><p>Sorteio NFG 170 &ndash; novembro de 2026</p></h5>
+                                </div>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on">
+                                            <i class="glyphicon glyphicon-calendar"></i> 03/12/2026
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/nota-fiscal-gaucha">
+                                    <span class="btn btn-primary btn-sm">Nota Fiscal Ga&#250;cha</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+                            <a href="/site/noticias/cultura/915857-pnota-de-esclarecimentop">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/110/Noticias/2199411/sw9nl0vf4mf1345bayi7_933121255_1029067369504203_4699271995919900346_n_min.jpg" alt="&lt;p&gt;NOTA DE ESCLARECIMENTO&lt;/p&gt;">
+
+
+                                <br />
+                                <div style="overflow: hidden; height:120px">
+                                    <h5 class="heading"><p>NOTA DE ESCLARECIMENTO</p></h5>
+                                </div>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on">
+                                            <i class="glyphicon glyphicon-calendar"></i> 02/12/2026
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/cultura">
+                                    <span class="btn btn-primary btn-sm">Cultura</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+                            <a href="/site/noticias/saude/915846-pgoverno-municipal-entrega-novo-veiacuteculo-para-ampliar-o-transporte-de-pacientes-da-secretaria-de-sauacutedep">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/110/Noticias/2199308/iexqbaayjohk5eo65xln_IMG_20261202_105333889_HDR_min.jpg" alt="&lt;p&gt;Governo Municipal entrega novo ve&amp;iacute;culo para ampliar o transporte de pacientes da Secretaria de Sa&amp;uacute;de&lt;/p&gt;">
+
+
+                                <br />
+                                <div style="overflow: hidden; height:120px">
+                                    <h5 class="heading"><p>Governo Municipal entrega novo ve&iacute;culo para ampliar o transporte de pacientes da Secretaria de Sa&uacute;de</p></h5>
+                                </div>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on">
+                                            <i class="glyphicon glyphicon-calendar"></i> 02/12/2026
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/saude">
+                                    <span class="btn btn-primary btn-sm">Sa&#250;de</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+                            <a href="/site/noticias/financas/915833-peducaccedilatildeo-fiscal-giruaacute-compartilha-experiecircncias-em-seminaacuterio-regionalp">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/110/Noticias/2199206/7vu28wnjx6x5ph9q9l2s_Captura_de_tela_2026-12-02_094227_min.png" alt="&lt;p&gt;Educa&amp;ccedil;&amp;atilde;o Fiscal: Giru&amp;aacute; compartilha experi&amp;ecirc;ncias em semin&amp;aacute;rio regional&lt;/p&gt;">
+
+
+                                <br />
+                                <div style="overflow: hidden; height:120px">
+                                    <h5 class="heading"><p>Educa&ccedil;&atilde;o Fiscal: Giru&aacute; compartilha experi&ecirc;ncias em semin&aacute;rio regional</p></h5>
+                                </div>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on">
+                                            <i class="glyphicon glyphicon-calendar"></i> 02/12/2026
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/financas">
+                                    <span class="btn btn-primary btn-sm">Finan&#231;as</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="widget widget-tags btnNot1Rodape">
+            <ul class="widget-list">
+                <li><a href="/site/Noticias">Mais Notícias</a></li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+
+<div class="pb-20 mt-20 no-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 no-padding">
+                <!-- variavel 1 Naruto -->
+                <ul class="abase-flex-row largura2">
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:4:::NO::F50500_CD_ORGAO:48900&amp;cs=1ENegBz2YQcNzYxJgv-X_0poTuxQ">
+                                <img style="height:50px;" src="/site/Layout/2019/images/4.png" class="img-responsive" alt="Licitacon">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://atendimento.receita.rs.gov.br/informativos-pit">
+                                <img style="height:50px;" src="/site/Layout/2019/images/InformativoPitSA.png" class="img-responsive" alt="INFORMATIVO PIT">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="http://www.girua.rs.gov.br/site/sic">
+                                <img style="height:50px;" src="/site/Layout/2019/images/3.png" class="img-responsive" alt="Sic">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://radardatransparencia.atricon.org.br/index.html">
+                                <img style="height:50px;" src="/site/Layout/2019/images/TP.png" class="img-responsive" alt="TP">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://www.devolveicms.rs.gov.br/inicial">
+                                <img style="height:50px;" src="/site/Layout/2019/images/DEVOVEICMS.png" class="img-responsive" alt="DEVOLVE ICMS">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx">
+                                <img style="height:50px;" src="/site/Layout/2019/images/imgReceitaFed.png" class="img-responsive" alt="Receita Certa">
+                            </a>
+                        </div>
+                    </li>
+
+                                            <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://play.google.com/store/apps/details?id=br.com.abase.transparencia">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/APPTransparencia.png" class="img-responsive" alt="Ouvidoria">
+                                </a>
+                            </div>
+                        </li>
+                                            <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://nfg.sefaz.rs.gov.br/site/index.aspx">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/Girua.png" class="img-responsive" alt="Ouvidoria">
+                                </a>
+                            </div>
+                        </li>
+                        <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/ConsultaDevedores.png" class="img-responsive" alt="Ouvidoria">
+                                </a>
+                            </div>
+                        </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="http://www.girua.rs.gov.br/site/faleconosco">
+                                <img style="height:50px;" src="/site/Layout/2019/images/2.png" class="img-responsive" alt="Fale Conosco">
+                            </a>
+                        </div>
+                    </li>
+					
+										                        <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                            <a href="https://www.girua.rs.gov.br/site/conteudos/7387-pspanstylefontsize14ptstrongouvidoriastrongspanp" target="_blank">
+                                <img style="height:50px;" src="/site/Layout/2019/images/6.png" class="img-responsive" alt="E-Ouv">
+                                </a>
+							</div>
+						</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+
+    <div class="col-sm-6 pb-10">
+        <aside class="sidebar">
+                <div class="widget widget-video">
+                    <h4 class="heading">Comunidade Quilombolas Giru&#225; </h4>
+                    <iframe style="width: 100%; height: 315px;" src="https://www.youtube.com/embed/-iWewSaD6K0"
+                            frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                </div>
+        </aside>
+
+        <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Videos">+ Vídeos </a> </div>
+
+    </div>
+
+
+<div class="col-sm-12 col-md-6">
+    <div class="department-box-1">
+        <h4 class="heading"> <span class="color1">Informações</span></h4>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="fa fa-phone"></i>Telefone:<strong> (55) 3361-2000</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="fa fa-clock-o"></i>Horário de Atendimento:<strong>8h30min &#224;s 12 h (manh&#227;) - 13h30min &#224;s 17 h (tarde)</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="glyphicon glyphicon-map-marker"></i>Endereço: <strong>Rua Independ&#234;ncia, 90 </strong>
+            </li>
+        </ul>
+			<ul class="contact-list">
+				<li class="color1">
+					<i class="glyphicon glyphicon-map-marker"></i>Email: <strong>girua@girua.rs.gov.br</strong>
+				</li>
+			</ul>
+    </div>
+</div>           </div>
+    </div>
+    <div class="rowabase r-8">
+        <div class="container">
+
+
+
+    <div class="faq mt-30 pb-10">
+        <div class="col-sm-6">
+                    <a href="../../../../../site/editais/18822-edital-n-2842026--promove-selecao-publica-simplifi">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    EDITAL N&#186; 284/2026  PROMOVE SELE&#199;&#195;O P&#218;BLICA SIMPLIFICADA DE T&#205;TULOS PARA CONTRATA&#199;&#195;O TEMPOR&#193;RIA DE EXCEPCIONAL INTERESSE P&#218;BLICO - Auxiliar de Sa&#250;de Bucal
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 14h25min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54341-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Preg&#227;o Eletr&#244;nico N&#186; 038/2026_Registro de Pre&#231;os 
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 11h38min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54340-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Preg&#227;o Eletr&#244;nico N&#186; 079/2026_Registro de Pre&#231;os 
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 11h29min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54337-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Preg&#227;o Eletr&#244;nico N&#186; 081/2026_Registro de Pre&#231;os 
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 10h49min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54083-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Preg&#227;o Eletr&#244;nico N&#186; 072/2026 Registro de Pre&#231;os
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>02/12/2026 14h36min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54293-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Preg&#227;o Eletr&#244;nico N&#186; 080/2026_Registro de Pre&#231;os 
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>02/12/2026 10h02min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54319-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Preg&#227;o Eletr&#244;nico N&#186; 073/2026_Registro de Pre&#231;os 
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>02/12/2026 10h00min</div>
+                            </div>
+                        </div>
+                    </a>
+        </div>
+
+    </div>
+
+
+
+    <div id="fb-root"></div>
+    <script>
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = "//connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v23.0";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+        $(window).resize(function () {
+            if (this.resizeTO) clearTimeout(this.resizeTO);
+            this.resizeTO = setTimeout(function () {
+                $(this).trigger('resizeEnd');
+            }, 500);
+        });
+        $(window).bind('resizeEnd', function () {
+            var url = $('#$WrapperID').data('refresh');
+            $('#$WrapperID').fadeOut("slow", function () {
+                $('#$WrapperID').load(url, { width: $('#$HTMLID').width() },
+                    function () {
+                        FB.XFBML.parse(document.getElementById('$WrapperID'),
+                            function () {
+                                $('#$WrapperID').fadeIn("slow");
+                            });
+                    })
+            });
+        });
+    </script>
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="sidebar side-bar right-sidebar">
+            <div class="widget most-commented">
+                <div class="col-xs-12 no-padding">
+                    <div class="section-title-center blue-border">
+                        <h2>Facebook</h2>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="fb-page" data-href="https://www.facebook.com/PrefeituraGirua/" data-show-posts="true" data-height="550" data-width="650"
+                         data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+                        <div class="fb-xfbml-parse-ignore">
+                            <blockquote cite="https://www.facebook.com/PrefeituraGirua/">
+                                <a href="https://www.facebook.com/PrefeituraGirua/">Giru&#225;</a>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-9">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-28.0298','-54.3512'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+    <div class="rowabase r-10">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+
+        </section>		
+    </div>
+    <!-- Fim  Layout -->
+	
+	<!-- Primary Footer -->	
+
+	<div class="container">
+        <div class="row">
+			<form>
+				<button formaction="../site/mapasite" allign="center">Mapa Do Site</button>
+			</form>	
+		</div>	
+	</div>	
+		<!--------------------- Rodap  ----------------------->
+		
+    <footer id="footer" class="footer-1">
+        <!-- Footer Style 1 -->
+            <div class="footer-pri pt-20 pb-40">
+                <!-- Primary Footer -->
+                <div class="container">
+                    <div class="row">
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Governo Municipal</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/2-gabinete-do-prefeito">Gabinete do Prefeito</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/261-pgabinete-do-vice-prefeitop">Gabinete do Vice-Prefeito</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/156-padministraccedilatildeop">Administração</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/158-agricultura-e-meio-ambiente">
+                                                            Agricultura e Meio Ambiente
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/159-secretaria">Educação e Cultura</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/200-secretaria-municipal-de-gestao-financeira-e-de-suprimentos">
+                                                            Secretaria Municipal de Gestão Financeira e de Suprimentos
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/157-pinfraestrutura-ruralp">Infraestrutura Rural</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/160-psecretaria-municipal-de-obras-infraestrutura-e-serviccedilos-urbanosp">Secretaria Municipal de Obras, Infraestrutura e Serviços Urbanos</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/203-pdesenvolv">Desenvolvimento Econômico </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/204-psecretaria-municipal-de-promoccedilatildeo-humanap">Secretaria Municipal de Promoção Humana</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/161-psecretaria-municipal-de-sauacutedep">Secretaria Municipal de Saúde</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/202-psecretaria-municipal-de-trabalho-e-cidadaniap">Secretaria Municipal de Trabalho e Cidadania</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/469-conselhos-municipais">Conselhos Municipais</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/255-comud---co">Coordenadoria Municipal de Desporto</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Transpar&#234;ncia</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="http://transparencia.abase.com.br/folha-de-pagamento/CQopUV62M&#199;Q=">Cargos e Salários</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://www.girua.rs.gov.br/site/concursos">Concursos e Seleções</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://transparencia.abase.com.br/contratos/CQopUV62M&#199;Q=">Contas Públicas</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://transparencia.abase.com.br/contratos/CQopUV62M&#199;Q=">Contratos e Convênios</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/covid/girua">Covid-19</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://transparencia.abase.com.br/contratos/CQopUV62M&#199;Q=">Empenhos e Mov. Financeira</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://www.girua.rs.gov.br/site/sic">e-SIC</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/178-governo-transparente">
+                                                            Governo Transparente
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://leismunicipais.com.br/prefeitura/rs/girua">Legislação Municipal</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://www.girua.rs.gov.br/site/licitacoes">Licitações</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/7387-pspan-styl">Ouvidoria</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://transparencia.abase.com.br/patrimonio/CQopUV62M%C3%87Q=?ano=2023&amp;mes=&amp;tipo=0&amp;orgao=&amp;conta=&amp;especie=&amp;descricaoBens=">Patrimônio Público</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://portaldocidadao.girua.rs.gov.br/">Portal do Cidadão</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://www.girua.rs.gov.br/site/conteudos/188-quadro-funcional">Quadro Funcional</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://www.girua.rs.gov.br/site/contaspublicas">Relatórios de Gestão</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Servi&#231;os</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="/site/conteudos/6759-calendaacuterio-de-recolhimento-de-entulhos-2026">
+                                                            Calend&aacute;rio de Recolhimento de Entulhos 2026
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/7070-calendaacuterio-recolhimento-lixo-2026">
+                                                            Calend&aacute;rio Recolhimento Lixo 2026
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="">Calendário Recolhimento de Lixo</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/259-downloads">Downloads</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://www.girua.rs.gov.br/site/sic">e-SIC</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/faleconosco">Fale Conosco</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://iss.abase.com.br">ISS-e</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/7387-pspanstylefontsize14ptstrongouvidoriastrongspanp">Ouvidoria Municipal</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://meioambiente.girua.rs.gov.br/site">Portal Ambiental</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="http://portaldocidadao.girua.rs.gov.br">Portal do Cidadão</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://portaldoservidor.gespamweb.com.br/girua">Portal do Servidor</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.girua.rs.gov.br/site/conteudos/6521-pserviccedilo-de-inspeccedilatildeo-municipalp">Serviço de Inspeção Municipal</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/467-vigilancia-sanitaria">
+                                                            Vigilância Sanitária
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+
+                        <div class="col-sm-3">
+                            <div class="widget widget-flickr">
+                                <h4 class="heading">Links &Uacute;teis</h4>
+                                <ul>
+                                        <li>
+                                            <a href="http://www.cnm.org.br/" target="_blank">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/110/LinksDestaque/584/av1dfszh0c93oq9p9nrb_cnm_295U_258L..pngcnm_295U_258L.png" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:4:::NO::F50500_CD_ORGAO:48900&amp;cs=1ENegBz2YQcNzYxJgv-X_0poTuxQ" target="_self">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/110/LinksDestaque/1199/olwvcrazouxq7h1xaoos_Licitaconnnnn_274M..jpgLicitaconnnnn_274M.jpg" alt="">
+                                            </a>
+                                        </li>
+                                </ul>
+                            </div>
+                            <div class="widget widget-about">
+                                <ul class="social social-2x">
+                                        <li><a href="https://www.facebook.com/PrefeituraGirua/"><i class="fa fa-facebook"></i></a></li>
+                                                                                                                <li><a href="https://www.instagram.com/prefsgirua/"><i class="fa fa-instagram"></i></a></li>
+                                                                            <li><a href="https://www.youtube.com/channel/UCvFWyN9apD-9BlDK8hqjdkA/"><i class="fa fa-youtube"></i></a></li>
+                                                                        <li><a href="https://webmail.girua.rs.gov.br/"><i class="fa fa-envelope"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+		
+		        <div class="footer-sec">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+				
+                    <div class="col-sm-12">
+
+                            <a style="float: left;" class="left" href="http://www.girua.rs.gov.br/site">
+                                <img src="/site/Brasoes/110/rodape.png" class="left tamanhoB" alt="Giru&#225;">  <!-- Logo Municipio  -->
+                            </a>
+						
+
+                        <span>Giru&#225;</span><br> <!-- Titulo Site  -->									
+                        <span>Rua Independ&#234;ncia, 90 </span><br> <!-- Endere o  -->
+                        <span>(55) 3361-2000 / girua@girua.rs.gov.br </span><br> <!-- Contato  -->
+						
+						<br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>
+                        <div id="modal-feed" class="modal fade" role="dialog">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <form action="/site/Home/Feed" method="post">
+                                        <div class="modal-header">
+                                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                            <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                        </div>
+                                        <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                            <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                            <button type="submit" class="btn btn-primary">Confirmar</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		        <div class="box-cookies hide">
+            <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.<a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank"> Nossa Política de Privacidade</a></p>
+            <button class="btn-cookies">Aceitar!</button>
+        </div>
+        <div class="footer-sec footer-sec-abase">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <a style="float: left;" class="left" href="http://www.abase.com.br" target="_blank">
+                            <img src="/site/Layout/images/logo-abase512.png" alt="Logo da Abase" style="height: 80px;">         <!-- Logo Abase -->
+                        </a>
+                        <span>Todos direitos reservados 2026 - Abase Sistemas e Solu&ccedil;&otilde;es LTDA</span><br>
+							<span>Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Solu&ccedil;&otilde;es Ltda</a></span>                        
+						<br />
+                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Nossa Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-------------- Fim Rodapé --------------->
+    <div id="back" ><i class="fa fa-angle-up"></i></div>
+
+    <!-- Modal -->
+    
+
+    
+
+
+    <!-- Bootstrap Version 3.3.7 -->
+    <script src="/site/Layout/2019/js/bootstrap.min.js" type="text/javascript"></script>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>
+
+    <!-- Bootstrap Select (Dropdown Styling) -->
+    <script src="/site/Layout/2019/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+    <!-- Appear JS -->
+    <script src="/site/Layout/2019/js/jquery.appear.js" type="text/javascript"></script>
+
+    <!-- Count To JS -->
+    <script src="/site/Layout/2019/js/jquery.countTo.js" type="text/javascript"></script>
+
+    <!-- jQuery UI (Date Picker) -->
+    <script src="/site/Layout/2019/js/jquery-ui.min.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/jquery.prettyPhoto.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/site/Layout/2019/js/script.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/acessibilidade.js"></script>
+
+    <!-- Padrao JS -->
+    <script src="/site/Layout/2019/js/padrao.js"></script>
+
+		<script src="https://gespamweb.girua.rs.gov.br/widget/atendimento-widget.js" data-titulo="Atendimento" data-bottom="24" data-right="24"></script>
+
+    <script>
+        (() => {
+            if (!localStorage.pureJavaScriptCookies) {
+                document.querySelector(".box-cookies").classList.remove('hide');
+            }
+
+            const acceptCookies = () => {
+                document.querySelector(".box-cookies").classList.add('hide');
+                localStorage.setItem("pureJavaScriptCookies", "accept");
+            };
+
+            const btnCookies = document.querySelector(".btn-cookies");
+
+            btnCookies.addEventListener('click', acceptCookies);
+        })();
+
+        /* AJUSTE DE IMAGENS */
+        resize();
+        window.onresize = resize;
+        window.setTimeout('resize()', 2000);
+        function resize() {
+
+            $('.cp-thumb img').replaceWith(function (i, v) {
+                if (this.src.indexOf('plus.png') == -1) {
+                    return $('<div />', {
+                        style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                    })
+                }
+            })
+        }
+
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+
+        function imprimir(idElemento) {
+            document.getElementById(idElemento).addEventListener("click", function () {
+                var printContents = document.getElementById('impressao').innerHTML;
+                var originalContents = document.body.innerHTML;
+                document.body.innerHTML = printContents;
+                window.print();
+                document.body.innerHTML = originalContents;
+            });
+        }
+		
+		var owl = $('.owl-carousel');
+		owl.owlCarousel({
+				items: 1,
+				loop:true,
+				margin:100,
+				autoplay:true,
+				autoplayTimeout:10000,
+				autoplayHoverPause:true
+		});        
+    </script>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+  </script>
+</body>
+</html>

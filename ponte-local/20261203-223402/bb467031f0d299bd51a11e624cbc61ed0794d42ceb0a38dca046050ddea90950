@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Jandaia do Sul</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de JANDAIA DO SUL, JANDAIA DO SUL" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.jandaiadosul.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.jandaiadosul.pr.gov.br//assets/images/icon.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <!-- <link rel="stylesheet" href="https://www.jandaiadosul.pr.gov.br//assets/css/animate.min.css"> -->
+  <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/css/lightbox.css">
+  <!-- <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/css/animate.min.css"> -->
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/css/uikit.min.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/css/inga_css.css">
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" /> -->
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+
+
+
+
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/css/conteudo-interno.css" />
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.jandaiadosul.pr.gov.br//cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.jandaiadosul.pr.gov.br//assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.jandaiadosul.pr.gov.br//assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCQPRJEY4H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-DCQPRJEY4H');
+  </script>
+</head>
+
+<body>
+  <header>
+    <div class="fundo-topo">
+    <div class="container container_topo">
+        <div class="info_topo_acessibilidade">
+            <div class="info" id="informa">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/endereco.svg" alt="Endereço" class="img_topo"></img>
+                <p class="link_topo acessibilidade">Pra&ccedil;a do Caf&eacute;, 22 - Centro - CEP 86900-000 - Jandaia do Sul</p>
+            </div>
+            <span class="espaco_topo topo1"></span>
+            <div class="info" id="informa">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/telefone.svg" alt="Telefone" class="img_topo"></img>
+                <p class="link_topo acessibilidade"><strong>(43) 3123-0303 / (43) 3432-7398</strong></p>
+            </div>
+            <span class="espaco_topo topo1"></span>
+            <!-- <div class="info" id="informa">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/whatsapp.svg" alt="Whatsapp" class="img_topo"></img>
+                <p class="link_topo acessibilidade"><strong>(43) 92001-1669</strong></p>
+            </div> -->
+            <span class="espaco_topo topo1"></span>
+            <div class="info" id="informa">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/email.svg" alt="E-mail" class="img_topo"></img>
+                <p class="link_topo acessibilidade"><strong>prefeitura@jandaiadosul.pr.gov.br</strong></p>
+            </div>
+
+            <span class="espaco_topo topo2"></span>
+            <div class="controle_acessibilidade">
+                <span class="dropVlibras">
+                    <a class="info" href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank">
+                        <img class="img-libras" src="https://www.jandaiadosul.pr.gov.br//assets/images/libras.svg" alt="Libras">
+                    </a>
+                    <div class="dropVlibras-content">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                            <img src="https://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                        </a>
+                        <p class="infoVlibras">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site
+                                pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                        </p>
+                    </div>
+                </span>
+                <span class="espaco_topo"></span>
+                <div class="font-topo location-AB" style="cursor: pointer;">
+                    <a class="acessibilidade-font link_topo  acessibilidade" onClick="fonte('a');">A+</a>
+                    <a class="acessibilidade-font link_topo  acessibilidade" onClick="fonte('d');">A-</a>
+                </div>
+                <span class="espaco_topo"></span>
+                <a class="info" id="contrast"><img src="https://www.jandaiadosul.pr.gov.br//assets/images/contraste.svg" alt="Contraste"></a>
+                <span class="espaco_topo"></span>
+                <p uk-toggle href="#offcanvas-flip" class="link_topo acessibilidade">
+                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/acessibilidade.svg" alt="" class="img_topo"></img>
+                </p>
+                <span class="espaco_topo"></span>
+                <a class="info" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=7004db54b40270" target="_blank" class="link_topo acessibilidade">
+                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/acesso.svg" alt="" class="img_topo"></img>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="offcanvas-flip" uk-offcanvas="flip: true; overlay: true">
+    <div class="uk-offcanvas-bar">
+        <button class="uk-offcanvas-close" type="button" uk-close></button>
+        <hr style="margin-top: 10px;">
+        <h3>Acessibilidade</h3>
+        <div class="font-topo location-AB">
+            <button class="btnFonte" onClick="fonte('a');" title="Aumentar fonte dos textos" alt="Aumentar fonte dos textos"><strong>A+</strong></button>
+            <button class="btnFonte" onClick="fonte('d');" title="Diminuir fonte dos textos" alt="Diminuir fonte dos textos"><strong>A-</strong></button>
+            <span class="dropVlibras">
+                <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                    <img class="img-libras" src="https://www.jandaiadosul.pr.gov.br//assets/images/libras.svg" alt="Libras">
+                </a>
+                <div class="dropVlibras-content">
+                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                        <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                    </a>
+                    <p class="infoVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                    </p>
+                </div>
+            </span>
+        </div>
+        <br>
+        <hr>
+        <div class="informa">
+            <ul class="uk-list">
+                <h3>Visualiza&ccedil;&atilde;o</h3>
+                <li>
+                    <p>Os seguintes recursos melhoram a visualiza&ccedil;&atilde;o das informa&ccedil;&otilde;es:</p>
+                </li>
+                <li>
+                    <p>Tamanho do texto</p>
+                </li>
+                <li>
+                    <p>Para recursos relacionados ao tamanho do texto, utilize os bot&otilde;es localizados na parte superior esquerda.</p>
+                </li>
+            </ul>
+            <ul class="uk-list">
+
+                <li>
+                    <p><strong>A+</strong> : Aumentar o tamanho do texto </p>
+                </li>
+                <li>
+                    <p><strong>A-</strong> : Diminuir o tamanho do texto </p>
+                </li>
+                <hr>
+                <li>
+                    <h3>Alto-Contraste</h3>
+                    <p>Para o recurso de alto-contraste, utilize o bot&atilde;o localizado na parte superior direita.</p>
+                    <p><img class="img-contraste acessibilidade" src="https://www.jandaiadosul.pr.gov.br//assets/images/contraste.svg" alt=""> : Altera para tema escuro </p>
+
+                </li>
+                <hr>
+                <li>
+                    <h3>Libras</h3>
+                    <p>O conte&uacute;do do Portal da Transpar&ecirc;ncia est&aacute; acess&iacute;vel em Libras atrav&eacute;s do VLibras , o tradutor autom&aacute;tico da L&iacute;ngua Portuguesa para a L&iacute;ngua Brasileira de Sinais. Utilize o bot&atilde;o localizado na parte superior direita.</p>
+                    <p><img class="img-libras" src="https://www.jandaiadosul.pr.gov.br//assets/images/libras.svg" alt="Libras"> : Traduzir o texto para Libras </p>
+
+                </li>
+                <hr>
+                <li>
+                    <h3>Navega&ccedil;&atilde;o</h3>
+                    <p>Para conhecer a estrutura de do site, utilize o mapa do site.</p>
+                    <a href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=115499dbbbma11">
+                        <img class="img-libras" src="https://www.jandaiadosul.pr.gov.br//assets/images/mapa_branco.svg" alt="Libras">
+                        <span>Mapa Site</span>
+                    </a>
+
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<style>
+    .btnFonte {
+        background: transparent;
+        border: none;
+    }
+</style><div class="fundo_logo_busca" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+    <div class="container container_busca">
+        <div class="controle_logo">
+            <a href="https://www.jandaiadosul.pr.gov.br/" class="link_logo">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/logo-topo.svg" alt="Logo" class="img_logo">
+            </a>
+            <div class="pesquisa_topo">
+                <div class="busca-noticia">
+                    <div id="conteudo-pesquisa">
+                        <form class="form-pesquisa" name="buscanews" action="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                            <div class="barra_pesquisa">
+                                <input type="text" class="acessibilidade  placeholder1" id="ipt-pesquisa" placeholder="O que voc&ecirc; procura ?" name="busca" value="" title="Campo de pesquisa">
+                                <button class="btn-lupa">
+                                    <img class="img_lupa" src="https://www.jandaiadosul.pr.gov.br//assets/images/lupa.svg" alt="Lupa">
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo_menu" uk-scrollspy="cls: uk-animation-slide-top; delay: 900; repeat: false">
+    <div class="container container_menu">
+        <nav class="navbar navbar-default controle_menu_topo">
+            <div class="container_fluid_menu">
+                <div class="controle_menu ">
+                    <a href="https://www.jandaiadosul.pr.gov.br/" class="img_home hidden-xs"><img src="https://www.jandaiadosul.pr.gov.br//assets/images/home.svg" alt=""></a>
+                    <ul class="nav navbar-nav controle_drop">
+                        <li class="dropdown drop_menu">
+                            <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">MUNIC&Iacute;PIO <img class="img_menu" src="https://www.jandaiadosul.pr.gov.br//assets/images/setaMenu.svg" alt=""></a>
+                            <ul class="dropdown-menu menu_drop acessibilidade">
+                                                                        <li class="menu-padding">
+                                            <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=2033">
+                                                Geografia
+                                            </a>
+                                        </li>
+                                                                        <li class="menu-padding">
+                                            <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=2032">
+                                                Hist&oacute;ria
+                                            </a>
+                                        </li>
+                                                                        <li class="menu-padding">
+                                            <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=2034">
+                                                Plano Diretor
+                                            </a>
+                                        </li>
+                                                                        <li class="menu-padding">
+                                            <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=2035">
+                                                Telefones &Uacute;teis
+                                            </a>
+                                        </li>
+                                                                        <li class="menu-padding">
+                                            <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=2088">
+                                                Transporte Coletivo Gratuito
+                                            </a>
+                                        </li>
+                                                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="nav navbar-nav controle_drop">
+                        <li class="dropdown drop_menu">
+                            <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">GEST&Atilde;O ATUAL <img class="img_menu" src="https://www.jandaiadosul.pr.gov.br//assets/images/setaMenu.svg" alt=""></a>
+                            <ul class="dropdown-menu menu_drop acessibilidade">
+                                <li class="li-submenu">
+                                    <a class="a-submenu" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+                                </li>
+
+                                <li class="li-submenu">
+                                    <a class="a-submenu" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                </li>
+
+                                <li class="li-submenu">
+                                    <a class="a-submenu" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="nav navbar-nav controle_drop">
+                        <li class="dropdown drop_menu">
+                            <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">SECRETARIAS <img class="img_menu" src="https://www.jandaiadosul.pr.gov.br//assets/images/setaMenu.svg" alt=""></a>
+                            <ul class="dropdown-menu menu_drop acessibilidade">
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4093">
+                                            Administrativo                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4085">
+                                            Agropecu&aacute;ria e Meio Ambiente                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4083">
+                                            Assist&ecirc;ncia Social                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4095">
+                                            Controle Interno                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4094">
+                                            Cultura                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4084">
+                                            Educa&ccedil;&atilde;o e Esportes                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4096">
+                                            Finan&ccedil;as                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4098">
+                                            Gabinete                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4097">
+                                            Governo                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4086">
+                                            Ind&uacute;stria Com&eacute;rcio e Turismo                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4091">
+                                            Jur&iacute;dico                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4087">
+                                            Obras e Servi&ccedil;os Municipais                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4092">
+                                            Pessoal                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4088">
+                                            Planejamento                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4089">
+                                            Sa&uacute;de                                        </a>
+
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4090">
+                                            Tributa&ccedil;&atilde;o e D&iacute;vida Ativa                                        </a>
+
+                                    </li>
+                                                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="nav navbar-nav controle_drop">
+                        <li class="dropdown drop_menu">
+                            <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">SERVI&Ccedil;OS <img class="img_menu" src="https://www.jandaiadosul.pr.gov.br//assets/images/setaMenu.svg" alt=""></a>
+                            <ul class="dropdown-menu menu_drop acessibilidade">
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/publicacoes/1045" target="_blank"> Atendimento PAM e UBS</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ixb0&id=4206" target="_blank"> Calend&aacute;rio de Coleta - Limpeza de Quintais</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ixb0&id=4258" target="_blank"> Calend&aacute;rio de Coleta Seletiva</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/publicacoes/1065" target="_blank"> Carta de Servi&ccedil;os</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://portaldatransparencia.gov.br/localidades/4112108-jandaia-do-sul" target="_blank"> Conv&ecirc;nios Federais</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=78c49e1b55c178" target="_blank"> Covid 19</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://leismunicipais.com.br/lei-organica-jandaia-do-sul-pr" target="_blank"> Lei Org&acirc;nica</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=c84b0f35bc3mc8" target="_blank"> Licita&ccedil;&otilde;es Antigas</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://jandaiadosul.oxy.elotech.com.br/iss/" target="_blank"> Nota Fiscal Eletr&ocirc;nica</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/12288/230125105321_organograma_municipio_de_jandaia_do_sul_pdf.pdf" target="_blank"> Organograma</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.jandaiadosul.pr.gov.br/index.php?sessao=p0" target="_blank"> Pol&iacute;tica de Privacidade</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=6e38c64821pf6e" target="_blank"> Recomenda&ccedil;&otilde;es Minist&eacute;rio P&uacute;blico</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ncb0&id=2035" target="_blank"> Telefones &Uacute;teis</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://previdencia.jandaiadosul.pr.gov.br/" target="_blank"> Transpar&ecirc;ncia RPPS</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ixb0&id=3888" target="_blank"> Vagas de Emprego</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368b4b0">Formul�rios</a>
+                                    </li>
+                                
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="nav navbar-nav controle_drop">
+                        <li class="dropdown drop_menu">
+                            <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">IMPRENSA <img class="img_menu" src="https://www.jandaiadosul.pr.gov.br//assets/images/setaMenu.svg" alt=""></a>
+                            <ul class="dropdown-menu menu_drop acessibilidade">
+                                <li class="menu-padding">
+                                    <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+
+                                <li class="menu-padding">
+                                    <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368h5b0">Galeria de Eventos Hist&oacute;ricos</a>
+                                </li>
+
+                                <li class="menu-padding">
+                                    <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368obb0">Galeria de Obras</a>
+                                </li>
+
+                                <li class="menu-padding">
+                                    <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ppb0">Galeria de Fotos</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="nav navbar-nav controle_drop navbar-right">
+                        <li class="dropdown drop_menu">
+                            <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">CONTATO <img class="img_menu" src="https://www.jandaiadosul.pr.gov.br//assets/images/setaMenu.svg" alt=""></a>
+                            <ul class="dropdown-menu menu_drop acessibilidade">
+                                <li class="menu-padding">
+                                    <a class="acessibilidade " href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ctb0">Fale Conosco</a>
+                                </li>
+                                <li class="menu-padding">
+                                    <a class="acessibilidade " href="https://www.ingadigital.com.br/transparencia/?id_cliente=12288&sessao=29b6f4efd3uv29" target="_blank">Ouvidoria</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+</div>
+
+<!-- Menu responsivo -->
+<div class="fundo_menu_responsivo ">
+    <div class="container container_menu">
+        <div class="controle_responsivo">
+            <div class="panel-group painel_menu" id="accordion" role="tablist" aria-multiselectable="true">
+                <div class="home_btn">
+                    <a href="https://www.jandaiadosul.pr.gov.br/" class="img_home"><img src="https://www.jandaiadosul.pr.gov.br//assets/images/home.svg" alt=""></a>
+                </div>
+
+                <div class="panel panel-default panel_responsivo " uk-scrollspy="cls: uk-animation-slide-left; delay: 700; repeat: false">
+                    <div class="panel-heading" role="tab" id="headingOne">
+                        <h4 class="panel-title">
+                            <a class="titulo_responsivo" role="button" data-toggle="collapse" data-parent="#accordion" href="#municipio" aria-expanded="true" aria-controls="collapseOne">
+                                Munic&iacute;pio
+                            </a>
+                        </h4>
+                    </div>
+                    <div id="municipio" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingOne">
+                        <div class="panel-body">
+                            <ul class="menu_drop acessibilidade">
+                                
+                                        <li class="menu-padding" style="list-style-type: none ">
+                                            <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=2033">
+                                                Geografia
+                                            </a>
+
+                                        </li>
+                                        <hr>
+                                                                        
+                                        <li class="menu-padding" style="list-style-type: none ">
+                                            <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=2032">
+                                                Hist&oacute;ria
+                                            </a>
+
+                                        </li>
+                                        <hr>
+                                                                        
+                                        <li class="menu-padding" style="list-style-type: none ">
+                                            <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=2034">
+                                                Plano Diretor
+                                            </a>
+
+                                        </li>
+                                        <hr>
+                                                                        
+                                        <li class="menu-padding" style="list-style-type: none ">
+                                            <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=2035">
+                                                Telefones &Uacute;teis
+                                            </a>
+
+                                        </li>
+                                        <hr>
+                                                                        
+                                        <li class="menu-padding" style="list-style-type: none ">
+                                            <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=2088">
+                                                Transporte Coletivo Gratuito
+                                            </a>
+
+                                        </li>
+                                        <hr>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel panel-default panel_responsivo" uk-scrollspy="cls: uk-animation-slide-right; delay: 800; repeat: false">
+                    <div class="panel-heading" role="tab" id="headingTwo">
+                        <h4 class="panel-title">
+                            <a class="titulo_responsivo" class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#gestao" aria-expanded="false" aria-controls="collapseTwo">
+                                Gest&atilde;o Atual
+                            </a>
+                        </h4>
+                    </div>
+                    <div id="gestao" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
+                        <div class="panel-body">
+                            <ul class="menu_drop acessibilidade">
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+                                </li>
+                                <hr>
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                </li>
+                                <hr>
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel panel-default panel_responsivo" uk-scrollspy="cls: uk-animation-slide-left; delay: 900; repeat: false">
+                    <div class="panel-heading" role="tab" id="secreta">
+                        <h4 class="panel-title">
+                            <a class="titulo_responsivo" class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#secretaria" aria-expanded="false" aria-controls="collapseTwo">
+                                Secretarias
+                            </a>
+                        </h4>
+                    </div>
+                    <div id="secretaria" class="panel-collapse collapse" role="tabpanel" aria-labelledby="secreta">
+                        <div class="panel-body">
+                            <ul class="menu_drop acessibilidade">
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4093">
+                                            Administrativo                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4085">
+                                            Agropecu&aacute;ria e Meio Ambiente                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4083">
+                                            Assist&ecirc;ncia Social                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4095">
+                                            Controle Interno                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4094">
+                                            Cultura                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4084">
+                                            Educa&ccedil;&atilde;o e Esportes                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4096">
+                                            Finan&ccedil;as                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4098">
+                                            Gabinete                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4097">
+                                            Governo                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4086">
+                                            Ind&uacute;stria Com&eacute;rcio e Turismo                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4091">
+                                            Jur&iacute;dico                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4087">
+                                            Obras e Servi&ccedil;os Municipais                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4092">
+                                            Pessoal                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4088">
+                                            Planejamento                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4089">
+                                            Sa&uacute;de                                        </a>
+                                        <hr>
+                                    </li>
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4090">
+                                            Tributa&ccedil;&atilde;o e D&iacute;vida Ativa                                        </a>
+                                        <hr>
+                                    </li>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel panel-default panel_responsivo" uk-scrollspy="cls: uk-animation-slide-right; delay: 1000; repeat: false">
+                    <div class="panel-heading" role="tab" id="servico">
+                        <h4 class="panel-title">
+                            <a class="titulo_responsivo" class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#servicos" aria-expanded="false" aria-controls="collapseTwo">
+                                Servi&ccedil;os
+                            </a>
+                        </h4>
+                    </div>
+                    <div id="servicos" class="panel-collapse collapse" role="tabpanel" aria-labelledby="servico">
+                        <div class="panel-body">
+                            <ul class="menu_drop acessibilidade">
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/publicacoes/1045" target="_blank"> Atendimento PAM e UBS</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ixb0&id=4206" target="_blank"> Calend&aacute;rio de Coleta - Limpeza de Quintais</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ixb0&id=4258" target="_blank"> Calend&aacute;rio de Coleta Seletiva</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/publicacoes/1065" target="_blank"> Carta de Servi&ccedil;os</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://portaldatransparencia.gov.br/localidades/4112108-jandaia-do-sul" target="_blank"> Conv&ecirc;nios Federais</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=78c49e1b55c178" target="_blank"> Covid 19</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://leismunicipais.com.br/lei-organica-jandaia-do-sul-pr" target="_blank"> Lei Org&acirc;nica</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=c84b0f35bc3mc8" target="_blank"> Licita&ccedil;&otilde;es Antigas</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://jandaiadosul.oxy.elotech.com.br/iss/" target="_blank"> Nota Fiscal Eletr&ocirc;nica</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/12288/230125105321_organograma_municipio_de_jandaia_do_sul_pdf.pdf" target="_blank"> Organograma</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="http://www.jandaiadosul.pr.gov.br/index.php?sessao=p0" target="_blank"> Pol&iacute;tica de Privacidade</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=6e38c64821pf6e" target="_blank"> Recomenda&ccedil;&otilde;es Minist&eacute;rio P&uacute;blico</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ncb0&id=2035" target="_blank"> Telefones &Uacute;teis</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://previdencia.jandaiadosul.pr.gov.br/" target="_blank"> Transpar&ecirc;ncia RPPS</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="http://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ixb0&id=3888" target="_blank"> Vagas de Emprego</a>
+                                    </li>
+                                    <hr>
+
+                                                                    <li class="menu-padding" style="list-style-type: none ">
+                                        <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368b4b0">Formul�rios</a>
+                                    </li>
+                                    <hr>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel panel-default panel_responsivo" uk-scrollspy="cls: uk-animation-slide-left; delay: 1100; repeat: false">
+                    <div class="panel-heading" role="tab" id="imprensas">
+                        <h4 class="panel-title">
+                            <a class="titulo_responsivo" class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#imprensa" aria-expanded="false" aria-controls="collapseTwo">
+                                Imprensa
+                            </a>
+                        </h4>
+                    </div>
+                    <div id="imprensa" class="panel-collapse collapse" role="tabpanel" aria-labelledby="imprensas">
+                        <div class="panel-body">
+                            <ul class="menu_drop acessibilidade">
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+                                <hr>
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368h5b0">Galeria de Eventos Hist&oacute;ricos</a>
+                                </li>
+                                <hr>
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368obb0">Galeria de Obras</a>
+                                </li>
+                                <hr>
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ppb0">Galeria de Fotos</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel panel-default panel_responsivo" uk-scrollspy="cls: uk-animation-slide-right; delay: 1200; repeat: false">
+                    <div class="panel-heading" role="tab" id="contatos">
+                        <h4 class="panel-title">
+                            <a class="titulo_responsivo" class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#contato" aria-expanded="false" aria-controls="collapseTwo">
+                                Contato
+                            </a>
+                        </h4>
+                    </div>
+                    <div id="contato" class="panel-collapse collapse" role="tabpanel" aria-labelledby="contatos">
+                        <div class="panel-body">
+                            <ul class="menu_drop acessibilidade">
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ctb0">Fale Conosco</a>
+                                </li>
+                                <hr>
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="acessibilidade line-height" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368a4b0">Emails da Prefeitura</a>
+                                </li>
+                                <hr>
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="acessibilidade line-height" href="http://www.ingadigital.com.br/transparencia/?id_cliente=11986&sessao=29b6f4efd3uv29" target="_blank">Ouvidoria</a>
+                                </li>
+                                <hr>
+                                <li class="menu-padding" style="list-style-type: none ">
+                                    <a class="acessibilidade line-height" href="http://www.ingadigital.com.br/transparencia/?id_cliente=11986&sessao=29b6f4efd3uv29&ouvidoria_saude" target="_blank">Ouvidoria Sa&uacute;de</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .fundo_menu_responsivo {
+        background: #C42822;
+        height: auto;
+        padding: 1rem;
+    }
+
+    .controle_responsivo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .painel_menu {
+        width: 400px;
+    }
+
+    .panel-default>.panel-heading {
+        background-color: #101B7E;
+        display: flex;
+        justify-content: center;
+    }
+
+    .line-height {
+        text-align: center;
+        font: normal normal 800 15px/18px Raleway;
+        letter-spacing: 0.75px;
+        color: #000000;
+        opacity: 1;
+    }
+
+    .panel_responsivo {
+        border: none;
+    }
+
+    .titulo_responsivo {
+        text-align: center;
+        font: normal normal 800 15px/18px Raleway;
+        letter-spacing: 0.75px;
+        color: #FFFFFF !important;
+        opacity: 1;
+    }
+
+    .home_btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0.5rem;
+    }
+</style>  </header>
+  <div class="conteudo-interno">
+    <!-- Popup -->
+<div class="fundo_acesso">
+    <div class="container container_acesso">
+        <div class="tiutulo_acesso">
+            <h1 class="acessoTitulo">
+                ACESSO <strong>R&Aacute;PIDO</strong>
+            </h1>
+            <div class="barra"></div>
+        </div>
+        
+        <div class="container">
+    <div class="controle_acesso2">
+        <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+            <div class="panel panel-default">
+                <div class="panel-heading" role="tab" id="headingOne">
+                    <h4 class="panel-title acesso_responsivo">
+                        <a role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            SERVIÇOS DIGITAIS <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                    </h4>
+                </div>
+                <div id="collapseOne" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="headingOne">
+                    <div class="panel-body">
+                        <div class="controle_icones">
+                            <a href="https://jandaiadosul.eloweb.net/portaltransparencia/1/" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/transparencia.svg" alt="Portal da Transparência" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">PORTAL DA<br>TRANSPARÊNCIA</p>
+                            </a>
+                            <a href="https://jandaiadosul.eloweb.net/portaltransparencia/1/licitacoes" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/licitacao.svg" alt="Processos Licitatórios" class="img_icones"> </img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">PROCESSOS<br>LICITATÓRIOS</p>
+                            </a>
+                            <a href="https://openid.oxy.elotech.com.br/auth/realms/OxyElotech/protocol/openid-connect/auth?client_id=itbi-cidadao&redirect_uri=https%3A%2F%2Fjandaiadosul.oxy.elotech.com.br%2Fcidadao%2F&state=50bfe6b8-3000-4dd3-a2a9-44b0c45b9661&response_mode=fragment&response_type=code&scope=openid" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/itbi.svg" alt="ITBI" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">ITBI<br>ONLINE</p>
+                            </a>
+                            <a href="https://jandaiadosul.eloweb.net/WebEloAlvaraOnline/app/main?execution=e1s1" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/alvara.svg" alt="Alvará" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">ALVARÁ<br>ONLINE</p>
+                            </a>
+                            <a href="https://www.empresafacil.pr.gov.br/" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/empresa.svg" alt="Empresa Fácil" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">EMPRESA<br>FÁCIL</p>
+                            </a>
+                            <a href="https://jandaiadosul.eloweb.net/portal-contribuinte/inicio" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/debitos.svg" alt="Consultar Débitos" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">CONSULATAR<br>DÉBITOS</p>
+                            </a>
+                            <a href="https://jandaiadosul.eloweb.net/portal-contribuinte/autenticar-documento" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/autenticidade.svg" alt="Verificar Autenticidade" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">VERIFICAR<br>AUTENTICIDADE</p>
+                            </a>
+                            <a href="https://jandaiadosul.oxy.elotech.com.br/iss/home" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/nfe.svg" alt="NOta Fiscal Eletrônica" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">NOTA FISCAL<br>ELETRÔNICA</p>
+                            </a>
+                            <a href="https://jandaiadosul.eloweb.net/portal-contribuinte/inicio" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/tributos.svg" alt="Tributos Web" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">TRIBUTOS<br>WEB</p>
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=com.oxycidadao&hl=pt_BR" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/oxy-android.svg" alt="Aplicativo OXY Android" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">APLICATIVO OXY<br>ANDROID</p>
+                            </a>
+                            <a href="https://apps.apple.com/br/app/oxy-cidad%C3%A3o/id1423609978" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/oxy-ios.svg" alt="Aplicativo OXY IOS" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">APLICATIVO OXY<br>IOS</p>
+                            </a>
+                            <a href="https://jandaiadosul.eloweb.net/portaltransparencia/1/esic" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/esic.svg" alt="E-SIC" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">PROTOCOLO<br>ELETRÔNICO E-SIC</p>
+                            </a>
+                            <a href="" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/ctc.svg" alt="CTC - Tratamento COVID" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">CTC- CENTRO<br>DE TRATAMENTEO<br>COVID-19</p>
+                            </a>
+                            <a href="" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/ouvidoria.svg" alt="Ouvidoria Fale Conosco" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">OUVIDORIA<br>FALE CONOSCO</p>
+                            </a>
+                            <a href="" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/concursos.svg" alt="Concursos e Testes" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">CONCURSOS<br>E TESTES</p>
+                            </a>
+                            <a href="https://salas-apps.pr.sebrae.com.br/" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/empreendedor.svg" alt="Sala do Empreendedor" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">SALA DO<br>EMPREENDEDOR</p>
+                            </a>
+                            <a href="https://www.jandaiadosul.pr.leg.br/" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/camara.svg" alt="Câmara Municipal" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">CÂMARA<br>MUNICIPAL</p>
+                            </a>
+                            <a href="" target="_blank" class="icones_link">
+                                <div class="icones">
+                                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/leis.svg" alt="Legislação" class="img_icones"></img>
+                                </div>
+                                <p class="titulo_icones acessibilidade">LEIS<br>MUNICIPAIS</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="panel panel-default">
+                <div class="panel-heading" role="tab" id="headingTwo">
+                    <h4 class="panel-title acesso_responsivo">
+                        <a class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            SERVIDOR <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                    </h4>
+                </div>
+                <div id="collapseTwo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
+                    <div class="panel-body">
+                        <div class="controle_icones">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .acesso_responsivo {
+        text-align: center;
+        font: normal normal 800 15px / 18px Roboto;
+        letter-spacing: 0.75px;
+        color: #FFFFFF !important;
+    }
+
+    .acesso_responsivo:hover a {
+        text-align: center;
+        font: normal normal 800 15px / 18px Roboto;
+        letter-spacing: 0.75px;
+        color: #FFFFFF !important;
+    }
+</style>        <div class="controle_acesso" uk-scrollspy="cls: uk-animation-slide-right; delay: 800; repeat: false">
+
+            <ul class="nav nav-tabs menu_acesso" role="tablist">
+                <li role="presentation" class="active tab_menu"><a href="#home" class="acessibilidade tab_titulo" aria-controls="home" role="tab" data-toggle="tab">SERVI&Ccedil;OS DIGITAIS</a></li>
+                <li role="presentation" class="tab_menu"><a href="#profile" class="acessibilidade tab_titulo" aria-controls="profile" role="tab" data-toggle="tab">SERVIDOR</a></li>
+            </ul>
+
+            <div class="tab-content">
+                <div role="tabpanel" class="tab-pane fade in active" id="home">
+                    <div class="controle_icones">
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/transparencia.svg" alt="Portal da Transpar&Ecirc;ncia" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">PORTAL DA<br>TRANSPAR&Ecirc;NCIA</p>
+                        </a>
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/licitacoes" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/licitacao.svg" alt="Processos Licitatórios" class="img_icones"> </img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">PROCESSOS<br>LICITAT&Oacute;RIOS</p>
+                        </a>
+                        <a href="https://openid.oxy.elotech.com.br/auth/realms/OxyElotech/protocol/openid-connect/auth?client_id=itbi-cidadao&redirect_uri=https%3A%2F%2Fjandaiadosul.oxy.elotech.com.br%2Fcidadao%2F&state=50bfe6b8-3000-4dd3-a2a9-44b0c45b9661&response_mode=fragment&response_type=code&scope=openid" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/itbi.svg" alt="ITBI" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">ITBI<br>ONLINE</p>
+                        </a>
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/alvaraonline" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/alvara.svg" alt="Alvará" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">ALVAR&Aacute;<br>ONLINE</p>
+                        </a>
+
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/iss/home" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/nfe.svg" alt="NOta Fiscal Eletrônica" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">NOTA FISCAL<br>ELETR&Ocirc;NICA</p>
+                        </a>
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/portal-contribuinte/inicio" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/tributos.svg" alt="Tributos Web" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">IPTU e Taxas</p>
+                        </a>
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/esic" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/esic.svg" alt="E-SIC" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">INFORMA&Ccedil;&Atilde;O<br>E-SIC</p>
+                        </a>
+                        <!-- <a href="https://jandaiadosul.oxy.elotech.com.br/governo-digital/" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/protocolo-verde.svg" alt="E-SIC" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">PROTOCOLO ELETR&Ocirc;NICO</p>
+                        </a> -->
+                        <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=5783c81375uv57" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/ouvidoria.svg" alt="Ouvidoria Fale Conosco" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">OUVIDORIA</p>
+                        </a>
+                        <!-- <a href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ctb0" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/fale.svg" alt=" Fale Conosco" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">FALE<br>CONOSCO</p>
+                        </a> -->
+                        <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=08283786b0cs08" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/concursos.svg" alt="Concursos e Testes" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">CONCURSOS</p>
+                        </a>
+                        <a href="https://salas-apps.pr.sebrae.com.br/" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/empreendedor.svg" alt="Sala do Empreendedor" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">SALA DO<br>EMPREENDEDOR</p>
+                        </a>
+                        <a href="https://www.jandaiadosul.pr.leg.br/" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/camara.svg" alt="Câmara Municipal" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">C&Acirc;MARA<br>MUNICIPAL</p>
+                        </a>
+                        <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=fa75a552feljfa" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/leis.svg" alt="Legislação" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">LEIS MUNICIPAIS<br>ATOS OFICIAIS</p>
+                        </a>
+
+                        <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12288&sessao=7420215d1ad174" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/diario.svg" alt="Alvará" class="img_icones" style="width: 50%;"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">DI&Aacute;RIO<br>OFICIAL</p>
+                        </a>
+
+                        <a href="https://radardatransparencia.atricon.org.br/" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/radar.svg" alt="Alvará" class="img_icones" style="width: 50%;"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">RADAR DA<br>TRANSPAR&Ecirc;NCIA</p>
+                        </a>
+
+                        <a href="" data-toggle="modal" data-target="#myModal" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/lupa1.svg" alt="Pesquisa " class="img_icones" style="width: 50%;"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">PESQUISA DE<br>SATISFA&Ccedil;&Atilde;O</p>
+                        </a>
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/publicacoes/1065" class="icones_link" target="_blank">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/carta_servico1.svg" alt="Pesquisa " class="img_icones" style="width: 50%;"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">CARTA DE<br>SERVI&Ccedil;OS</p>
+                        </a>
+
+                        <!-- <a href="https://pet.jandaiadosul.pr.gov.br/" class="icones_link" target="_blank">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/pet.svg" alt="Pesquisa " class="img_icones" style="width: 50%;"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">BEM ESTAR <br> ANIMAL</p>
+                        </a> -->
+
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/governo-digital/" class="icones_link" target="_blank">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/governo.svg" alt="Pesquisa " class="img_icones" style="width: 50%;"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">GOVERNO <br> DIGITAL</p>
+                        </a>
+
+                    </div>
+                </div>
+                <div role="tabpanel" class="tab-pane fade" id="profile">
+                    <div class="controle_icones">
+                        <a href="https://www1.consignet.com.br/portal/#!/jandaia" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/consignet.svg" alt="Consignet" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">CONSIGNET</p>
+                        </a>
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/governo-digital/servidor" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/holerite.svg" alt="Holerite" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">HOLERITE<br>ONLINE</p>
+                        </a>
+                        <a href="https://webmail.jandaiadosul.pr.gov.br/" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/webmail.svg" alt="Webmail" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">WEBMAIL</p>
+                        </a>
+                        <a href="https://previdencia.jandaiadosul.pr.gov.br/" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/portal-previdencia.svg" alt="Portal da Previdencia" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">PORTAL DA<br>PREVID&Ecirc;NCIA</p>
+                        </a>
+
+                        <a href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368b1b0&id=782" target="_blank" class="icones_link">
+                            <div class="icones">
+                                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/report.svg" alt="Portal da Previdencia" class="img_icones"></img>
+                            </div>
+                            <p class="titulo_icones acessibilidade">Den&uacute;ncia de Ass&eacute;dio</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <h3 class="modal-title" id="myModalLabel">PESQUISA DE SATISFA&Ccedil;&Atilde;O</h3>
+            </div>
+            <div class="modal-body">
+
+                <p style="margin-bottom: 15px; font-size: 16px; color: #333;">
+                    Clique nos links abaixo:
+                </p>
+
+
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdd0nf41GBQwMD3Uufv7k_6RFynmZdZ0ExROPpUherZKVaAQA/viewform" target="_blank">
+                    <h4>Formul&aacute;rio</h4>
+                </a>
+                <br>
+                <a href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ixb0&id=3979" target="_blank">
+                    <h4>Resultados</h4>
+                </a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>    <div class="fundo-banner">
+        <div class="container">
+            <div class="owl-banner owl-carousel owl-theme">
+                                    <div class="item">
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/licitacoes/detalhes?entidade=1&exercicio=2026&tipoLicitacao=5&licitacao=2">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/251126170033_jandaia__site_banner_png.png" title="Leil&atilde;o Industrias" class="imgBanner" alt="Leil&atilde;o Industrias">
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://jandaiadosul.oxy.elotech.com.br/governo-digital/">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/230726144733_jandaia__site_banner_0001_png.png" title="Governo Digital" class="imgBanner" alt="Governo Digital">
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ixb0&id=4258">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/190626150850_coleta_seletiva__banner_png.png" title="Coleta Seletiva" class="imgBanner" alt="Coleta Seletiva">
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ncb0&id=2088">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/100626190530_jandaia__rotas_e_horarios_png.png" title="Transporte Coletivo" class="imgBanner" alt="Transporte Coletivo">
+                        </a>
+                    </div>
+                            </div>
+        </div>
+    </div>
+    <div class="fundoNoticias">
+        <div class="container acessibilidade ">
+            <div class="tiutulo_acesso">
+                <h1 class="acessoTitulo">
+                    DI&Aacute;RIO DE <strong>NOT&Iacute;CIAS</strong>
+                </h1>
+                <div class="barra"></div>
+            </div>
+            <div class="controleNoticias">
+                                    <div class="noticias_destaque">
+                        <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                                            <div class="item img-container">
+                                    <a href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483974">
+                                        <div class="controleDestaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/gd_251126164530_amuvi__forum_educacional_1_jpg.jpg" alt="AMUVI realizou 1&ordm; F&oacute;rum Educacional Regional em Jandaia do Sul com foco na Intelig&ecirc;ncia Artificial">
+                                            <p class="acessibilidade tituloDestaque">AMUVI realizou 1&ordm; F&oacute;rum Educacional Regional em Jandaia do Sul com foco na Intelig&ecirc;ncia Artificial</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                            <div class="item img-container">
+                                    <a href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483754">
+                                        <div class="controleDestaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/gd_131126114209_jandaia__formatura_proerd_12_11_2_jpg.jpg" alt="PROERD forma 214 alunos em Jandaia do Sul e refor&ccedil;a compromisso com a preven&ccedil;&atilde;o &agrave;s drogas e &agrave; viol&ecirc;ncia">
+                                            <p class="acessibilidade tituloDestaque">PROERD forma 214 alunos em Jandaia do Sul e refor&ccedil;a compromisso com a preven&ccedil;&atilde;o &agrave;s drogas e &agrave; viol&ecirc;ncia</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                            <div class="item img-container">
+                                    <a href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483665">
+                                        <div class="controleDestaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/gd_091126193311_jandaia__onibus_novo_1_jpeg.jpeg" alt="Jandaia do Sul recebe novo &ocirc;nibus escolar com investimento de R$ 421,9 mil">
+                                            <p class="acessibilidade tituloDestaque">Jandaia do Sul recebe novo &ocirc;nibus escolar com investimento de R$ 421,9 mil</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                            <div class="item img-container">
+                                    <a href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483649">
+                                        <div class="controleDestaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/gd_091126105302_audiencia_loa_e_ldo_1_jpeg.jpeg" alt="Prefeitura de Jandaia do Sul realiza audi&ecirc;ncia p&uacute;blica sobre LDO e LOA 2027">
+                                            <p class="acessibilidade tituloDestaque">Prefeitura de Jandaia do Sul realiza audi&ecirc;ncia p&uacute;blica sobre LDO e LOA 2027</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                            <div class="item img-container">
+                                    <a href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483584">
+                                        <div class="controleDestaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/gd_041126225004_estradas_rurais_jandaia_1_jpg.jpg" alt="Prefeitura de Jandaia do Sul inicia pavimenta&ccedil;&atilde;o de tr&ecirc;s estradas rurais">
+                                            <p class="acessibilidade tituloDestaque">Prefeitura de Jandaia do Sul inicia pavimenta&ccedil;&atilde;o de tr&ecirc;s estradas rurais</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                    </div>
+                    </div>
+                
+                                    <div class="noticiaEspecial">
+                        <div class="itemEspecial">
+                                                            <div class="gridEspeciais img-container">
+                                    <a class="grid-img-0" href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483975">
+                                        <div class="controleEspecias">
+                                                                                        <img class="imgEspecial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/251126164822_jandaia__prefeitura_png.png" alt="Prefeitura de Jandaia do Sul prorroga leil&atilde;o de terrenos no Parque Industrial Arauc&aacute;ria para 17 de dezembro">
+                                            <p class="acessibilidade tituloEspecias t-0 ">Prefeitura de Jandaia do Sul prorroga leil&atilde;o de terrenos no Parque Industrial Arauc&aacute;ria para 17 de dezembro</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                            <div class="gridEspeciais img-container">
+                                    <a class="grid-img-1" href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483887">
+                                        <div class="controleEspecias">
+                                                                                        <img class="imgEspecial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12288/191126173931_jandaia_recebe_selo_plus_esporte_1_jpeg.jpeg" alt="Jandaia do Sul conquista Selo Plus e amplia possibilidades de recursos para o esporte">
+                                            <p class="acessibilidade tituloEspecias t-1 ">Jandaia do Sul conquista Selo Plus e amplia possibilidades de recursos para o esporte</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                    </div>
+                    </div>
+                            </div>
+            <div class="btn_vertodas">
+                <a id="btnVertodas" href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade btnVEr">VER TODAS AS NOT&Iacute;CIAS</a>
+            </div>
+        </div>
+    </div>
+<div class="fundo-servicos">
+    <div class="container">
+        <div class="controle-servicos">
+            <div class="icone-servico">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfBYR-kwvMz-uJ49Bfz1yiX0G5eRLrt5Ep9TUC2TPkh_qJJfA/viewform?usp=dialog" target="_blank">
+                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/troca-lampada.png" alt="Troca de lâmpadas">
+                </a>
+            </div>
+            <div class="icone-servico">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSc3xUqCvbyuPuzPq8tuxSDjqA0ZZyU7xL1FbTkrsDF_2xQcWQ/viewform?usp=dialog" target="_blank">
+                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/cadastro-rural.png" alt="Cadastro rural">
+                </a>
+            </div>
+            <div class="icone-servico">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdR36LBScKrNf9GZ945jow4IAst17LkFI_dhPVmVHRG5wj1Dg/viewform?usp=dialog" target="_blank">
+                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/cadastro-empresas.png" alt="Cadastro de empresas">
+                </a>
+            </div>
+            <div class="icone-servico">
+                <a href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=b054603368ixb0&id=3888" target="_blank">
+                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/vaga-emprego.png" alt="Vagas de Emprego">
+                </a>
+            </div>
+            <div class="icone-servico">
+                <a href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/publicacoes/1036/203" target="_blank">
+                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/cardapio.png" alt="Cadastro de empresas">
+                </a>
+            </div>
+            <div class="icone-servico">
+                <a href="https://jandaiadosul.oxy.elotech.com.br/portaltransparencia/1/publicacoes/3406" target="_blank">
+                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/lista-cmei.png" alt="Lista de vagas em creches">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>  </div>
+  <footer>
+    <div class="fundo_info_rodape">
+    <div class="container container">
+        <div class="controle_info_rodape">
+            <p class="horario_rodape acessibilidade">Hor&aacute;rio de Atendimento: Segunda a Sexta: das 08h00 &agrave;s 11:30h e das 13h00 &agrave;s 17h30</p>
+        </div>
+    </div>
+</div>
+<div class="fundo_logo_rodape">
+    <div class="container container_logo_rodape">
+        <div class="controle_logo_rodape">
+            <a href="https://www.jandaiadosul.pr.gov.br/" target="_blank">
+                <img class="imgLogo" src="https://www.jandaiadosul.pr.gov.br//assets/images/logo-rodape.svg" alt="Logo da Prefeitura">
+            </a>
+            <a role="button" data-toggle="collapse" href="#collapseExample" aria-expanded="false" aria-controls="collapseExample" class="link_localiza_rodape">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/endereco.svg" alt="Endereço">
+                <p class="titulo_rodape acessibilidade">Pra&ccedil;a do Caf&eacute;, 22 - Centro - CEP 86900-000 - Jandaia do Sul</p>
+                </img>
+            </a>
+            <a class="link_localiza_rodape">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/telefone.svg" alt="Telefone">
+                <p class="titulo_rodape acessibilidade"><strong>(43) 3123-0303 / (43) 3432-7398</strong></p>
+                </img>
+            </a>
+            <!-- <a class="link_localiza_rodape">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/whatsapp.svg" alt="Whatsapp">
+                <p class="titulo_rodape acessibilidade"><strong>(43) 3432-7398</strong></p>
+                </img>
+            </a> -->
+            <a class="link_localiza_rodape">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/email.svg" alt="E-mail">
+                <p class="titulo_rodape acessibilidade">prefeitura@jandaiadosul.pr.gov.br</p>
+                </img>
+            </a>
+            <a class="link_localiza_rodape icone-facebook" href="https://www.facebook.com/pmjandaiadosul" target="_blank">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/facebook.svg" alt="Facebook">
+                <!-- <i class="fa fa-facebook" aria-hidden="true"></i> -->
+            </a>
+            <a class="link_localiza_rodape" href="https://www.instagram.com/pmjandaiadosul/" target="_blank">
+                <img src="https://www.jandaiadosul.pr.gov.br//assets/images/instagram.svg" alt="Instagram">
+            </a>
+        </div>
+    </div>
+    <div class="collapse" id="collapseExample">
+        <div class="well">
+            <iframe class="mapa_rodpe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.096569535866!2d-51.647472823765824!3d-23.600869363046634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ec9464803d92db%3A0x29fb123f99fa7981!2sPrefeitura%20Municipal%20de%20Jandaia%20do%20Sul!5e0!3m2!1spt-BR!2sbr!4v1736967537182!5m2!1spt-BR!2sbr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+
+    <div class="atualiza_rodape">
+        <div class="container container_rodape">
+            <div class="controle_rodape">
+                <p class="titulo_rodape acessibilidade">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 14:51:55</p>
+                <a class="linkMapa" href="https://www.jandaiadosul.pr.gov.br/index.php?sessao=115499dbbbma11" target="_blank">
+                    <span class="mapaSite">Mapa Site</span>
+                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/mapa_branco.svg" alt="Mapa do Site">
+                </a>
+                <a href="https://ingadigital.com.br/" target="_blank" class="link_img_rodape">
+                    <img src="https://www.jandaiadosul.pr.gov.br//assets/images/inga-digital.svg" alt="Logo da Ingá Digital">
+                </a>
+
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .linkMapa {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        transition: all 0.3s;
+    }
+
+    .linkMapa:hover {
+        filter: drop-shadow(0px 0px 6px #fff);
+    }
+
+    .mapaSite {
+        font: normal normal 300 11px / 21px Roboto;
+        letter-spacing: 0px;
+        color: #C3C3C3;
+    }
+</style><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="https://www.jandaiadosul.pr.gov.br//index.php?sessao=p0"><strong>Ver nossa pol&iacute;tica de privacidade?</strong></a>
+    </div>
+  </div>
+</div>
+
+
+  </footer>
+  <!-- JAVASCRIPT DO SITE -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.jandaiadosul.pr.gov.br//assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.jandaiadosul.pr.gov.br//assets/js/main.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://www.jandaiadosul.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.jandaiadosul.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.jandaiadosul.pr.gov.br//assets/flash/js/main.js"></script>
+  <script src="https://www.jandaiadosul.pr.gov.br//cookie/caixa.js"></script>
+  <!-- <script src="https://www.jandaiadosul.pr.gov.br//assets/js/animacao.js"></script> -->
+  <script src="https://www.jandaiadosul.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_1').modal('show');
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_3').modal('show');
+      $('#popup-modal_4').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <script>
+    $(function() {
+      // This will select everything with the class smoothScroll
+      // This should prevent problems with carousel, scrollspy, etc...
+      $('.smoothScroll').click(function() {
+        if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+          var target = $(this.hash);
+          target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+          if (target.length) {
+            $('html,body').animate({
+              scrollTop: target.offset().top
+            }, 800); // The number here represents the speed of the scroll in milliseconds
+            return false;
+          }
+        }
+      });
+    });
+  </script>
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.jandaiadosul.pr.gov.br//assets/js/alterar-contraste.js"></script>
+  <script src="https://www.jandaiadosul.pr.gov.br//assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+</body>
+
+</html>

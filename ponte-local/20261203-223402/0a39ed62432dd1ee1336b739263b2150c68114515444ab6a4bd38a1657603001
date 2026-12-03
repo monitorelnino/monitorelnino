@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Carlopolis</title>
+    <!-- CONFIG META DO SITE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Content-Language" content="PT-BR" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="Prefeitura, Prefeitura municipal de CARLOPOLIS, CARLOPOLIS" />
+    <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+    <meta name="URL" content="http://www.pmcarlopolis.pr.gov.br/" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+    <meta name="document-distribution" content="Global" />
+    <!-- CONFIG META DO SITE -->
+
+    <!-- ICONE DA ABA DO NAVEGADOR -->
+    <link rel="icon" href="https://carlopolis.pr.gov.br//assets/images/brasao-titulo.png" type="image/x-icon" />
+    <!-- ICONE DA ABA DO NAVEGADOR -->
+
+    <!-- CSS DE CONFIG CDNS -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://carlopolis.pr.gov.br//assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <!-- CSS DE CONFIG CDNS -->
+
+    <!-- CSS PADRAO -->
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/css/lightbox.css">
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/css/uikit.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/css/owl.theme.default.min.css">
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/css/inga_css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- CSS PADRAO -->
+
+    <!-- FONTES DO SITE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap" rel="stylesheet">
+
+
+    <!-- UIkit JS -->
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+    <!-- /end css lightbox -->
+
+    <!-- FONTES DO SITE -->
+
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/css/conteudo-interno.css" />
+
+    <!-- css lightbox -->
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/flash/css/style-light.css">
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/flash/css/effect.css">
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//assets/flash/css/flashy.min.css">
+    <link rel="stylesheet" type="text/css" href="https://carlopolis.pr.gov.br//cookie/style.css">
+    <!-- /end css lightbox -->
+
+    <!-- ACESSIBILIDADE -->
+    <link rel="alternate stylesheet" href="https://carlopolis.pr.gov.br//assets/css/escuro.css" title="2">
+    <link rel="alternate stylesheet" href="https://carlopolis.pr.gov.br//assets/css/claro.css" title="1">
+    <!-- ACESSIBILIDADE -->
+
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M1B9V9PMYE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-M1B9V9PMYE');
+    </script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="fundo-acess">
+    <div class="container no-padding">
+        <div class="controle-acess">
+            <a href="https://carlopolis.pr.gov.br/" class="logo-respons">
+                <img src="https://carlopolis.pr.gov.br/assets/images/acess/logo-responsivo.png" alt="" class="img-respons">
+            </a>
+
+            <div class="controle-itens">
+                <span class="dropVlibras">
+                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffffffab;">
+                        <img class="img-libras" src="https://carlopolis.pr.gov.br/assets/images/acess/libras.svg" alt="Libras">
+                    </a>
+                    <div class="dropVlibras-content">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                            <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                        </a>
+                        <p class="infoVlibras">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                O conte&uacute;do desse site
+                                pode ser acess&iacute;vel em Libras usando o <b>VLibras</b>
+                            </a>
+                        </p>
+                    </div>
+                </span>
+
+                <span class="divisoria">|</span>
+
+                <div class="item-fonte">
+                    <button class="txt-btn btn-a acessibilidade" onClick="fonte('a');">A+</button>
+                    <button class="txt-btn btn-a acessibilidade" onClick="fonte('d');">A-</button>
+                </div>
+
+                <span class="divisoria">|</span>
+
+                <button class="btn-a" id="contrast"><img class="item-contraste acessibilidade" src="https://carlopolis.pr.gov.br/assets/images/acess/contraste.svg" alt=""></button>
+
+                <span class="divisoria">|</span>
+
+                <div class="item-acess">
+                    <p class="txt-acess acessibilidade">Acessibilidade</p>
+                    <img src="https://carlopolis.pr.gov.br/assets/images/acess/acess.svg" alt="" class="img-acess"></img>
+                </div> 
+
+                <span class="divisoria">|</span>
+
+                <a href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ipb0" class="item-info">
+                    <img src="https://carlopolis.pr.gov.br/assets/images/acess/informativo.svg" alt="" class="icone-info">
+                </a>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-menu">
+    <div class="container no-padding">
+        <div class="controle-menu">
+
+            <div class="logo">
+                <a href="https://carlopolis.pr.gov.br/" class="btn-logo">
+                    <img src="https://carlopolis.pr.gov.br/assets/images/menu/logo.png" alt="" class="img-logo">
+                </a>
+            </div>
+
+            <nav class="navbar navbar-default">
+                <div class="responsivo navbar-header hidden-lg hidden-sm hidden-md menuResponsivo">
+                    <button type="button" class="navbar-toggle collapsed bnt_responsivo" data-toggle="collapse"
+                        data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <i class="fa fa-bars" aria-hidden="true"></i> 
+                        <!-- <span class="t_menu">MENU SITE</span>  -->
+                    </button>
+                </div>
+
+                <div class="dropdown collapse navbar-collapse no-padding acessibilidade" id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav menu-topo-nav">
+                        <!-- Home -->
+                        <li class="dropdown home hidden-xs">
+                            <a href="https://carlopolis.pr.gov.br/">
+                                <img src="https://carlopolis.pr.gov.br/assets/images/menu/home.png" alt="Home">
+                            </a>
+                        </li>
+                        <!-- Município -->
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button"
+                                aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                data-animations="zoomIn">
+                                Município<i class="fa fa-chevron-down pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ncb0&id=1676">
+                                                A Bandeira                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ncb0&id=1667">
+                                                Angra Doce                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ncb0&id=1670">
+                                                Di&aacute;rio Oficial                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ncb0&id=1668">
+                                                Goiabas                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ncb0&id=1678">
+                                                Hino de Carl&oacute;polis                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ncb0&id=1628">
+                                                Hist&oacute;ria                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ncb0&id=1677">
+                                                O Bras&atilde;o de Armas                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                                <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ncb0&id=1665">
+                                                Turismo                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                    </ul>
+                        </li>
+                        <!-- Gestão Atual -->
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button"
+                                aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                data-animations="zoomIn">
+                                Gestão Atual <i class="fa fa-chevron-down pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito
+                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos
+                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                            </ul>
+                        </li>
+                        <!-- Secretarias -->
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">
+                                Secretarias<i class="fa fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3091">
+                                                Administra&ccedil;&atilde;o                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3086">
+                                                Agricultura                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3087">
+                                                Assist&ecirc;ncia Social                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=4033">
+                                                Departamento de Cultura                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3094">
+                                                Dire&ccedil;&atilde;o de Sa&uacute;de                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3084">
+                                                Educa&ccedil;&atilde;o                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3441">
+                                                Esportes                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3089">
+                                                Fazenda                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=4236">
+                                                Inova&ccedil;&atilde;o, Moderniza&ccedil;&atilde;o e Transforma&ccedil;&atilde;o Digital                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3093">
+                                                Irm&atilde;o Ca&ccedil;ula                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3090">
+                                                Licita&ccedil;&otilde;es                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3366">
+                                                Planejamento                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3321">
+                                                Procuradoria                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3095">
+                                                Pronto Atendimento                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3092">
+                                                Recursos Humanos                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3096">
+                                                Rodovi&aacute;rio e Oficina                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=4237">
+                                                Secretaria da Mulher, Igualdade Social e do Idoso                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3088">
+                                                Secretaria Municipal de Sa&uacute;de                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3097">
+                                                Tecnologia da Informa&ccedil;&atilde;o                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=3369">
+                                                Turismo                                            </a>
+                                            <li role="separator" class="divider"></li>
+                                        </li>
+                                                            </ul>
+                        </li>
+                        <!-- Serviços -->
+                        <li class="acessbilidade dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" type="button" data-toggle="dropdown"
+                                data-hover="dropdown" data-animations="zoomIn">
+                                Serviços <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                    <li>
+                                        <a class="acessibilidade"
+                                            href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368a0b0">Conselho de Assistência Social</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade"
+                                            href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade"
+                                            href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade"
+                                            href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368owb0">Galeria de Aquisições</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade"
+                                            href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368hlb0">Hospitais e Postos</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade"
+                                            href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade"
+                                            href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368a2b0">Link's Úteis</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade"
+                                            href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ptb0">Turismo</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="" target="_blank">
+                                            Fotos Hist&oacute;ricas</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    
+                                <!-- link antigo: http://164.163.96.58/portaltransparencia/ -->
+                                <li><a class="acessibilidade" href="http://164.163.96.58:8090/portaltransparencia/1/" target="_blank">Transpar&ecirc;ncia</a></li> <li role="separator" class="divider"></li>
+
+                                <li><a class="acessibilidade" href="http://164.163.96.58/portaltransparencia/licitacoes" target="_blank">Licita&ccedil;&otilde;es</a></li> <li role="separator" class="divider"></li>
+
+                                <li><a class="acessibilidade" href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ljb0">Legisla&ccedil;&atilde;o</a></li> <li role="separator" class="divider"></li>
+
+                                <li><a class="acessibilidade" href="https://carlopolis.pr.gov.br//index.php?sessao=0b377ee65ccs0b">Concursos</a></li> <li role="separator" class="divider"></li>
+
+                                <li><a class="acessibilidade" href="http://www.carlopolis.pr.gov.br/index.php?sessao=b054603368sib0">Carta de Servi&ccedil;os</a></li> <li role="separator" class="divider"></li>
+                            </ul>
+                        </li>
+                        <!-- Imprensa -->
+                        <li class="acessbilidade dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" type="button" data-toggle="dropdown"
+                                data-hover="dropdown" data-animations="zoomIn">
+                                Imprensa <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                            </a>
+                            <ul class="dropdown-menu acessibilidade">
+                                <li>
+                                    <a class="acessibilidade" href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                  <a class="acessibilidade" href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368h5b0">Eventos Hist&oacute;ricos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a class="acessibilidade" href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a class="acessibilidade" href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de  V&iacute;deos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a class="acessibilidade" href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a class="acessibilidade" href="https://carlopolis.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                            </ul>
+                        </li>
+                        <!-- Contato -->
+                        <li class="acessbilidade dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" type="button" data-toggle="dropdown"
+                                data-hover="dropdown" data-animations="zoomIn">
+                                Contato <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                            </a>
+                            <ul class="dropdown-menu acessibilidade">
+                                <li>
+                                    <a
+                                        href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ctb0">Fale
+                                        Conosco</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+        </div>
+    </div>
+</div><div class="fundo-busca">
+    <div class="container container-busca no-padding">
+        <div class="busca-controle">
+            <div class="data">
+                <div id="saudacao"></div>
+                <div id="data"></div>
+            </div>
+
+            <form class="form-pesquisa" name="buscanews" action="https://carlopolis.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                <div class="input-group">
+                    <input type="text" class="acessibilidade texto-interno-busca form-control placeholder1" id="ipt-pesquisa" placeholder="Busca" name="busca" value="" title="Campo pesquisar">
+                    <span class="input-group-addon">
+                        <button type="submit" class="btn-lupa">
+                            <img class="img-lupa" src="https://carlopolis.pr.gov.br//assets/images/busca/lupa.svg" alt="Lupa">
+                        </button>
+                    </span>
+                </div>
+            </form>
+
+            <a href="https://www.instagram.com/prefeitura.carlopolis/#" class="rede-social" target="_blank">
+                <img src="https://carlopolis.pr.gov.br//assets/images/busca/icone-insta.svg" alt="" class="icone-rede">
+                <p class="txt-rede">@prefeitura.carlopolis</p>
+            </a>
+        </div>
+    </div>
+</div>
+
+<script>
+    const saudacaoElement = document.getElementById('saudacao');
+    const dataElement = document.getElementById('data');
+
+    const horaAtual = new Date().getHours();
+
+    if (horaAtual < 12.00) {
+        saudacaoElement.textContent = 'Bom dia!';
+    } else if (horaAtual < 18.30) {
+        saudacaoElement.textContent = 'Boa tarde!';
+    } else {
+        saudacaoElement.textContent = 'Boa noite!';
+    }
+
+    const options = {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+
+    };
+    const dataAtual = new Date().toLocaleDateString('pt-BR', options);
+    dataElement.textContent = `Hoje \u00e9 dia ${dataAtual}`;
+</script>    </header>
+
+    <div class="conteudo-interno">
+        	
+    <div class="fundo-popup modal fade" id="popup-modal_1" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="container-modal modal-dialog">
+            <div class="conteudo-modal modal-content">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <a href="#" target="_blank">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/220926112033_parcelamento_incentivado_jpeg.jpeg" class="img-responsive">
+                </a>
+            </div>
+        </div>
+    </div>
+
+  	<video id="vid" width="100%" autoplay loop muted>
+    <source src="https://carlopolis.pr.gov.br//assets/images/video/carlopolis.mp4" type="video/mp4" loading="lazy">
+</video><div class="fundo-acesso">
+    <div class="container no-padding">
+        <div class="controle-acesso">
+            <div class="titulo">
+                <p class="txt-acesso">Acesso <strong class="txt-rapido">Rápido</strong></p>
+                <div class="divisor"></div>
+            </div>
+
+            <div class="botoes">
+                <a href="https://www.diariomunicipal.com.br/amp/pesquisar" class="btn-acesso" target="_blank">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/diario-of.svg" alt="" class="img-btn">
+                    <p class="txt-btn">DIÁRIO<br>OFICIAL</p>
+                </a>
+
+                <a href="http://164.163.96.58:8090/portaltransparencia/1/" class="btn-acesso" target="_blank">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/portal-trans.svg" alt="" class="img-btn">
+                    <p class="txt-btn">PORTAL DA<br>TRANSPARÊNCIA</p>
+                </a>
+
+                <a href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ljb0" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/legislacao.svg" alt="" class="img-btn">
+                    <p class="txt-btn">LEGISLAÇÃO<br>MUNICIPAL</p>
+                </a>
+
+                <a href="http://164.163.96.58:8090/portaltransparencia/1/licitacoes" class="btn-acesso" target="_blank">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/proc-licitatorios.svg" alt="" class="img-btn">
+                    <p class="txt-btn">PROCESSOS<br>LICITATÓRIOS</p>
+                </a>
+
+                <a href="https://carlopolis.pr.gov.br//index.php?sessao=0b377ee65ccs0b" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/concurso-publico.svg" alt="" class="img-btn">
+                    <p class="txt-btn">CONCURSO<br>PÚBLICO</p>
+                </a>
+
+                <a href="https://geocarlopolis.semv.com.br/webgeo/geo_mapa/controle/geo.php" class="btn-acesso" target="_blank">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/geo-web.svg" alt="" class="img-btn">
+                    <p class="txt-btn">GEO<br>WEB</p>
+                </a>
+
+                <a href="" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/portal-contrib.svg" alt="" class="img-btn">
+                    <p class="txt-btn">PORTAL DO<br>CONTRIBUINTE</p>
+                </a>
+
+                <a href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368sib0" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/cartas-servicos.svg" alt="" class="img-btn">
+                    <p class="txt-btn">CARTA DE<br>SERVIÇOS</p>
+                </a>
+
+                <a href="https://salas-apps.pr.sebrae.com.br/painelcontrole/administrador.php" class="btn-acesso" target="_blank">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/sala-empreendedor.svg" alt="" class="img-btn">
+                    <p class="txt-btn">SALA DO<br>EMPREENDEDOR</p>
+                </a>
+
+                <a href="https://carlopolis.oxy.elotech.com.br/iss/home" class="btn-acesso" target="_blank">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/nf-servico.svg" alt="" class="img-btn">
+                    <p class="txt-btn">NOTA FISCAL<br>DE SERVIÇO</p>
+                </a>
+
+                <a href="http://164.163.96.58:8090/portal-contribuinte/consulta-carne" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/iptu.svg" alt="" class="img-btn">
+                    <p class="txt-btn">2° VIA CARNÊ<br>DO IPTU</p>
+                </a>
+
+                <a href="http://164.163.96.58:8090/portal-contribuinte/emissao-certidoes" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/certidao-negativa.svg" alt="" class="img-btn">
+                    <p class="txt-btn">CERTIDÃO<br>NEGATIVA</p>
+                </a>
+
+                <a href="http://164.163.96.58:8090/portal-contribuinte/autenticar-documento" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/validacao-certidao.svg" alt="" class="img-btn">
+                    <p class="txt-btn">VALIDAÇÃO DE<br>CERTIDÃO</p>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12063&sessao=401eb6a1f0pd40" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/plano-diretor.svg" alt="" class="img-btn">
+                    <p class="txt-btn">PLANO<br>DIRETOR</p>
+                </a>
+
+                <a href="https://www.ingabyte.com.br/sistema/arquivos/12063/300823151154_300823142701organograma2023comcargosenomespdf_pdf.pdf" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/organograma-adm.svg" alt="" class="img-btn">
+                    <p class="txt-btn">ORGANOGRAMA<br>ADMINISTRATIVO</p>
+                </a>
+
+                <a href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ixb0&id=1838" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/plano-compras.svg" alt="" class="img-btn">
+                    <p class="txt-btn">PLANO DE<br>COMPRAS</p>
+                </a>
+
+                <a href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368ptb0" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/portal-turismo.svg" alt="" class="img-btn">
+                    <p class="txt-btn">PORTAL<br>TURISMO</p>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=c536c4060cuvc5&id_cliente=12063" class="btn-acesso">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/acesso/ouvidoria-municipal.svg" alt="" class="img-btn">
+                    <p class="txt-btn">OUVIDORIA<br>MUNICIPAL</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="fundo-banner">
+    <div class="container no-padding">
+                <div id="banner-carousel" class="carousel slide" data-ride="carousel">
+            
+            <div class="carousel-inner">
+                                    <div class="item active" id="banner">
+                        <a href="https://drive.google.com/file/d/1vXhLrGTqAIWNRHN5bIx1eAKgkGsxK0dw/view">
+                            <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/180626155458_design_sem_nome_2_png.png" title="SELE&Ccedil;&Atilde;O DE PROJETOS PARA FIRMAR TERMO DE EXECU&Ccedil;&Atilde;O CULTURAL" alt="SELE&Ccedil;&Atilde;O DE PROJETOS PARA FIRMAR TERMO DE EXECU&Ccedil;&Atilde;O CULTURAL">
+                        </a>
+                    </div>
+                                    <div class="item " id="banner">
+                        <a href="https://carlopolis.pr.gov.br/index?sessao=b054603368vfb0&id=1480809">
+                            <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/180626142116_conferencia_png.png" title="Conferencia" alt="Conferencia">
+                        </a>
+                    </div>
+                                    <div class="item " id="banner">
+                        <a href="https://api.whatsapp.com/send?phone=5543999020427&text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20a%20manuten%C3%A7%C3%A3o%20de%20ilumina%C3%A7%C3%A3o%20p%C3%BAblica.">
+                            <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/180626140229_luzzz_png.png" title="Luz" alt="Luz">
+                        </a>
+                    </div>
+                
+                <div class="carousel-button-slider acessibilidade">
+                    <a class="left-slider acessibilidade" href="#banner-carousel" data-slide="prev">
+                        <img src="https://carlopolis.pr.gov.br//assets/images/banner/seta-esquerda.svg" class="img-btn-carrossel">
+                    </a>
+                    <a class="right-slider acessibilidade" href="#banner-carousel" data-slide="next">
+                        <img src="https://carlopolis.pr.gov.br//assets/images/banner/seta-direita.svg" class="img-btn-carrossel">
+                    </a>
+                </div>
+
+                <ol class="carousel-indicators">
+                                            <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                                            <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                                            <li data-target="#banner-carousel" data-slide-to="2" class=""></li>
+                                    </ol>
+            </div>
+        </div>
+            </div>
+</div>
+
+<div class="fundo-noticia">
+    <div class="container no-padding">
+        <div class="controle-noticias">
+            <div class="titulo-noticias">
+                <p class="txt-inicio">Diário de <strong class="txt-fim">Notícias</strong></p>
+                <div class="divisor"></div>
+            </div>
+            
+            <div class="noticias-img">
+                <div class="ntc-destaque">
+                                            <div class="controle-destaque">
+                            <a href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484109">
+                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/gd_021226105031_geminigeneratedimagekarcmqkarcmqkarc_jpeg.jpeg"alt="LISTA DE ESPERA - EDUCA&Ccedil;&Atilde;O INFANTIL 12/2026">
+                                <p class="acessibilidade tituloDestaque">LISTA DE ESPERA - EDUCA&Ccedil;&Atilde;O INFANTIL 12/2026</p>
+                            </a>
+                        </div>
+                                    </div>
+                
+                <div class="ntc-especial">
+                                            <div class="controle-especias">
+                            <a class="grid-img-0" href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368vfb0&id=1471457">
+                                <img class="imgEspecial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/gd_300525154138_whatsappimage20240605at13_59_59_jpeg.jpeg"alt="LISTA DE ESPERA CRECHE 2025">
+                                <p class="acessibilidade tituloEspecias t-0 ">LISTA DE ESPERA CRECHE 2025</p>
+                            </a>
+                        </div>
+                                            <div class="controle-especias">
+                            <a class="grid-img-1" href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368vfb0&id=1471456">
+                                <img class="imgEspecial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/gd_300525152254_tb250325110848gd271124112545cardapiojpgjpg_jpg.jpg"alt="CARD&Aacute;PIO ESCOLAR 2025">
+                                <p class="acessibilidade tituloEspecias t-1 ">CARD&Aacute;PIO ESCOLAR 2025</p>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+
+            <div class="btn-todas">
+                <a href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368n5b0" class="btn-noticia liquid">
+                    <p class="txt-noticia acessibilidade">ACESSAR TODAS AS NOTÍCIAS</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="fundo-eventos">
+    <div class="container no-padding">
+        <div class="controle-evn">
+            <div class="titulo-evn">
+                <p class="txt-inicio">Agenda de <strong class="txt-fim">Eventos</strong></p>
+                <div class="divisor"></div>
+            </div>
+
+            <div class="controle-itens-eventos">
+                                            <div class="item-evn">
+                                <div class="img-evn">
+                                    <div class="foto-evn">
+                                        <img class="imgEvento" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/tb_160126154117_7_jpg.jpg" alt="PESCAR 2026" />
+                                    </div>
+                                    <div class="data-evn">
+                                        <p class="txt-mes">MAR                                        <p class="txt-dia">01                                    </div>
+                                </div>
+                                <div class="txt-evn">
+                                    <p class="acessibilidade txt-titulo-evento">PESCAR 2026</p>
+                                    <a href="https://carlopolis.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122453" class="btn-evn">
+                                        <p class="txt-btn-evento">ACESSAR</p>
+                                    </a>
+                                </div>
+                            </div>  
+                                                    <div class="item-evn">
+                                <div class="img-evn">
+                                    <div class="foto-evn">
+                                        <img class="imgEvento" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/tb_160126154134_6_jpg.jpg" alt="CARNAILHA " />
+                                    </div>
+                                    <div class="data-evn">
+                                        <p class="txt-mes">FEV                                        <p class="txt-dia">13                                    </div>
+                                </div>
+                                <div class="txt-evn">
+                                    <p class="acessibilidade txt-titulo-evento">CARNAILHA </p>
+                                    <a href="https://carlopolis.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122452" class="btn-evn">
+                                        <p class="txt-btn-evento">ACESSAR</p>
+                                    </a>
+                                </div>
+                            </div>  
+                                                    <div class="item-evn">
+                                <div class="img-evn">
+                                    <div class="foto-evn">
+                                        <img class="imgEvento" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/tb_160126153706_5_jpg.jpg" alt="1&ordm; Champions VELOCROSS" />
+                                    </div>
+                                    <div class="data-evn">
+                                        <p class="txt-mes">JAN                                        <p class="txt-dia">24                                    </div>
+                                </div>
+                                <div class="txt-evn">
+                                    <p class="acessibilidade txt-titulo-evento">1&ordm; Champions VELOCROSS</p>
+                                    <a href="https://carlopolis.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122451" class="btn-evn">
+                                        <p class="txt-btn-evento">ACESSAR</p>
+                                    </a>
+                                </div>
+                            </div>  
+                                                    <div class="item-evn">
+                                <div class="img-evn">
+                                    <div class="foto-evn">
+                                        <img class="imgEvento" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12063/tb_131025171723_56092647913370044048834931674871147884488610n_jpg.jpg" alt="FRUTFEST 2026" />
+                                    </div>
+                                    <div class="data-evn">
+                                        <p class="txt-mes">SET                                        <p class="txt-dia">03                                    </div>
+                                </div>
+                                <div class="txt-evn">
+                                    <p class="acessibilidade txt-titulo-evento">FRUTFEST 2026</p>
+                                    <a href="https://carlopolis.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122368" class="btn-evn">
+                                        <p class="txt-btn-evento">ACESSAR</p>
+                                    </a>
+                                </div>
+                            </div>  
+                                    </div>    
+
+            <div class="btn-todas">
+                <a href="https://carlopolis.pr.gov.br//index.php?sessao=b054603368z5b0" class="btn-eventos liquid-direita">
+                    <p class="txt-todos-eventos acessibilidade">ACESSAR TODOS OS EVENTOS</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </div>
+
+    <footer>
+        
+<div class="fundo-rodape">
+    <div class="container no-padding">
+        <div class="controle-rodape">
+            <div class="img-rodape">
+                <img src="https://carlopolis.pr.gov.br//assets/images/rodape/logo.png" alt="" class="logo-rodape">
+            </div>
+
+            <div class="info-rodape">
+                <div class="horario-rodape item-rodape">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/rodape/horario.svg" alt="" class="icone-rodape">
+                    <p class="txt-horario txt-icone-rodape">Horário de Atendimento: SEGUNDA A SEXTA DAS 08h &Agrave;S 11h30 E DAS 13h &Agrave;S 17h.</p>
+                </div> 
+
+                <div class="endereco-rodape">
+                    <a href="https://www.google.com/maps/place/R.+Benedito+Salles,+1060+-+Centro,+Carl%C3%B3polis+-+PR,+86420-000/@-23.4252683,-49.7203654,17z/data=!3m1!4b1!4m6!3m5!1s0x94c1c87196f7e23f:0x1f7c982aac0b01a0!8m2!3d-23.4252732!4d-49.7177905!16s%2Fg%2F11h9wfgjms?entry=ttu&g_ep=EgoyMDI1MDgxOS4wIKXMDSoASAFQAw%3D%3D" 
+                    class="rua-rodape item-rodape"
+                    target="_blank">
+                        <img src="https://carlopolis.pr.gov.br//assets/images/rodape/rua.svg" alt="" class="icone-rodape">
+                        <p class="txt-icone-endereco"> Rua Benedito Salles, 1060  </p>
+                    </a>
+
+                    <a style="text-decoration:none" href="tel:(43) 3566-1291" class="telefone-rodape item-rodape">
+                        <img src="https://carlopolis.pr.gov.br//assets/images/rodape/fone.svg" alt="" class="icone-rodape">
+                        <p class="txt-icone-tefelone">(43) 3566-1291</p>
+                    </a>
+
+                    <div class="email-rodape item-rodape" target="_blank">
+                        <img src="https://carlopolis.pr.gov.br//assets/images/rodape/email.svg" alt="" class="icone-rodape">
+                        <p class="txt-icone-email">administracao@carlopolis.pr.gov.br</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fundo-rodape-inf">
+    <div class="container no-padding">
+        <div class="controle-rodape-inf">
+            <a href="https://carlopolis.pr.gov.br//index.php?sessao=115499dbbbma11" class="item-mapa">
+                <img src="https://carlopolis.pr.gov.br//assets/images/rodape/mapa-site.svg" alt="" class="img-mapa">
+                <p class="txt-mapa">MAPA DO SITE</p>
+            </a>
+
+            <p class="txt-ultima">Última atualização do site: 02/12/2026 10:51:58</p>
+
+            <a href="https://ingadigital.com.br/" class="logo-inga">
+                <img src="https://carlopolis.pr.gov.br//assets/images/rodape/inga.svg" alt="" class="img-inga">
+            </a>
+        </div>
+
+        <div class="controle-rodape-inf-responsivo">
+            <div class="inf-responsivo">
+                <a href="https://carlopolis.pr.gov.br//index.php?sessao=115499dbbbma11" class="item-mapa">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/rodape/mapa-site.svg" alt="" class="img-mapa-responsivo">
+                    <p class="txt-mapa-responsivo">MAPA DO SITE</p>
+                </a>
+
+                <a href="https://ingadigital.com.br/" class="logo-inga">
+                    <img src="https://carlopolis.pr.gov.br//assets/images/rodape/inga.svg" alt="" class="img-inga-responsivo">
+                </a>
+            </div>
+            
+            <p class="txt-ultima-responsivo">Última atualização do site: 02/12/2026 10:51:58</p>
+
+        </div>
+    </div>
+</div>    </footer>
+    <!-- JAVASCRIPT DO SITE -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://carlopolis.pr.gov.br/assets/js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous">
+    </script>
+    <script type="text/javascript" src="https://carlopolis.pr.gov.br//assets/js/main.js"></script>
+    <!-- JAVASCRIPT DO SITE -->
+
+    <!-- JS DE CONFIG CDNS -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js">
+    </script>
+    <script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js">
+    </script>
+    <!-- JS DE CONFIG CDNS -->
+    <!-- <script type="text/javascript" src="https://carlopolis.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+    <script type="text/javascript" src="https://carlopolis.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+    <script type="text/javascript" src="https://carlopolis.pr.gov.br//assets/flash/js/main.js"></script> -->
+    <script src="https://carlopolis.pr.gov.br//cookie/caixa.js"></script>
+    <script src="https://carlopolis.pr.gov.br//assets/js/animacao.js"></script>
+    <script src="https://carlopolis.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+
+    <!-- SCRIPT DO MODAL -->
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $('#popup-modal_2').modal('show');
+            $('#popup-modal_1').modal('show');
+        });
+    </script>
+    <!-- SCRIPT DO MODAL -->
+
+    <!-- SCRIPT DE BARRA DE PESQUISA -->
+    <script>
+        function openNav() {
+            document.getElementById("pesquisa").style.height = "100%";
+        }
+
+        function closeNav() {
+            document.getElementById("pesquisa").style.height = "0%";
+        }
+    </script>
+    <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+
+    <script>
+        $(function() {
+            // This will select everything with the class smoothScroll
+            // This should prevent problems with carousel, scrollspy, etc...
+            $('.smoothScroll').click(function() {
+                if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location
+                    .hostname == this.hostname) {
+                    var target = $(this.hash);
+                    target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+                    if (target.length) {
+                        $('html,body').animate({
+                            scrollTop: target.offset().top
+                        }, 1000); // The number here represents the speed of the scroll in milliseconds
+                        return false;
+                    }
+                }
+            });
+        });
+
+        // Change the speed to whatever you want
+        // Personally i think 1000 is too much
+        // Try 800 or below, it seems not too much but it will make a difference
+    </script>
+
+    <!-- ACESSIBILIDADE -->
+    <script type="text/javascript" src="https://carlopolis.pr.gov.br//assets/js/alterar-contraste.js"></script>
+    <script src="https://carlopolis.pr.gov.br//assets/js/fonte.js"></script>
+    <!-- ACESSIBILIDADE -->
+</body>
+<!-- <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script> -->
+
+</html>

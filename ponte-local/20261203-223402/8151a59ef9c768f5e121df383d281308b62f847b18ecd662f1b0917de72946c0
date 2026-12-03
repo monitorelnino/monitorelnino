@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Matinhos</title>
+
+    <!-- CONFIG META DO SITE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Content-Language" content="PT-BR" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords"
+        content="Prefeitura, Prefeitura municipal de MATINHOS, MATINHOS" />
+    <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+    <meta name="URL" content="https://matinhos.pr.gov.br" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+    <meta name="document-distribution" content="Global" />
+
+    <!-- ICONE DA ABA DO NAVEGADOR -->
+    <!-- <link rel="icon" href="https://matinhos.pr.gov.br/assets/images/brasao.png" type="image/x-icon" />
+    <link rel="icon" type="image/png" sizes="96x96" href="https://matinhos.pr.gov.br/assets/images/brasao.png" />
+    <link rel="icon" type="image/svg+xml" href="https://matinhos.pr.gov.br/assets/images/brasao.png" /> -->
+    <!-- <link rel="shortcut icon" href="https://matinhos.pr.gov.br/assets/images/brasao.png" type="image/x-icon" /> -->
+     <link rel="icon" href="https://matinhos.pr.gov.br/assets/images/brasao-ico.png" type="image/x-icon" />
+
+
+    <!-- CSS DE CONFIG CDNS -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://matinhos.pr.gov.br/assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+    <!-- CSS PADRAO -->
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/css/lightbox.css">
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/css/uikit.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/css/owl.theme.default.min.css">
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/css/inga_css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- FONTES DO SITE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?%20family=%20Open+Sans:wght@300%20&%20family=%20Poppins%20&%20family=%20Quicksand:wght@300%20&%20display=swap"
+        rel="stylesheet">
+
+    <!-- UIkit JS -->
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+
+    <!-- FONTES DO SITE -->
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/css/conteudo-interno.css" />
+
+    <!-- css lightbox -->
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/flash/css/style-light.css">
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/flash/css/effect.css">
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/assets/flash/css/flashy.min.css">
+    <link rel="stylesheet" type="text/css" href="https://matinhos.pr.gov.br/cookie/style.css">
+
+    <!-- ACESSIBILIDADE -->
+    <link rel="alternate stylesheet" href="https://matinhos.pr.gov.br/assets/css/escuro.css" title="2">
+    <link rel="alternate stylesheet" href="https://matinhos.pr.gov.br/assets/css/claro.css" title="1">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M1B9V9PMYE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-M1B9V9PMYE');
+    </script>
+
+</head>
+
+<body>
+    <header>
+        <div class="fundo-topo">
+    <div class="container no-padding">
+        <div class="controle-topo">
+            <div class="controle-informativos-topo">
+                <a href="https://maps.app.goo.gl/SAViLJhzHNrjMt6t7" class="endereco-topo redireciona-topo" target="_blank">
+                    <img src="./assets/images/topo/endereco.svg" alt="" class="img-endereco-topo">
+                    <span class="txt-endereco-topo acessibilidade">
+                        Rua Pastor Elias Abra&atilde;o, 22 - CEP: 83260-000 - Centro - Matinhos - Paran&aacute;                    </span>
+                </a>
+
+                <div class="divisoria-topo"></div>
+
+                <a href="tel:(41) 3971-6000" class="telefone-topo redireciona-topo">
+                    <img src="./assets/images/topo/telefone.svg" alt="" class="img-telefone-topo">
+                    <span class="txt-telefone-topo acessibilidade">(41) 3971-6000</span>
+                </a>
+
+                <div class="divisoria-topo"></div>
+
+                <a href="mailto:gabinete@matinhos.pr.gov.br" class="email-topo redireciona-topo">
+                    <img src="./assets/images/topo/email.svg" alt="" class="img-email-topo">
+                    <span class="txt-email-topo acessibilidade">gabinete@matinhos.pr.gov.br</span>
+                </a>
+            </div>
+
+            <div class="controle-btns-topo">
+                <a href="https://matinhos.pr.gov.br/index.php?sessao=115499dbbbma11" class="btn-mapa">
+                    <img src="./assets/images/topo/mapa.svg" alt="" class="img-mapa">
+                </a>
+
+                <div class="divisoria-topo"></div>
+
+                <div class="item-fonte">
+                    <button class="txt-btn-topo btn-a acessibilidade" onClick="fonte('a');">A +</button>
+                    <button class="txt-btn-topo btn-a acessibilidade" onClick="fonte('d');">A -</button>
+                </div>
+
+                <button class="btn-contrste btn-a" id="contrast">
+                    <img src="./assets/images/topo/contraste.svg" alt="Icone Contraste" class="item-contraste">
+                </button>
+
+                <div class="divisoria-topo"></div>
+
+                <a href="" class="btn-acessibilidade redireciona-topo">
+                    <span class="txt-acess acessibilidade">Acessibilidade</span>
+                    <img src="./assets/images/topo/acessibilidade.svg" alt="" class="img-acess">
+                </a>
+                <a href="https://matinhos.atende.net/cidadao/acesso/tipo/2" target="_blank"><button>Atende.net</button></a>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-brasao-lupa">
+    <div class="item-lateral">
+        <img src="./assets/images/brasao_lupa/lateral.svg" alt="" class="img-lateral">
+    </div>
+    <div class="container">
+        <div class="controle-brasao-lupa">
+            <a href="https://matinhos.pr.gov.br" class="brasao-topo">
+                <img src="./assets/images/brasao_lupa/brasa-topo1.png" alt="" class="img-brasao-topo">
+            </a>
+
+            <form class="form-pesquisa" name="buscanews" action="https://matinhos.pr.gov.br/index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                <input type="text" class="acessibilidade texto-interno-busca form-control placeholder1" id="ipt-pesquisa" placeholder="Busca" name="busca" value="" title="Campo pesquisar">
+                <button class="btn-lupa"><img class="img-lupa" src="./assets/images/brasao_lupa/lupa.svg" alt="Lupa"></button>
+            </form>
+        </div>
+    </div>
+</div><div class="fundo-menu">
+    <div class="container no-padding">
+        <nav class="navbar navbar-default controle-menu">
+            <div class="responsivo navbar-header hidden-lg hidden-sm hidden-md menuResponsivo">
+                <button type="button" class="navbar-toggle collapsed bnt-responsivo-menu" data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-menu" aria-expanded="false">
+                    <i class="fa fa-bars img-btn-responsivo" aria-hidden="true"></i>
+                </button>
+
+                <button type="button" class="navbar-toggle collapsed bnt-responsivo-lupa" data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-lupa" aria-expanded="false">
+                    <img src="./assets/images/brasao_lupa/lupa.svg" alt="" class="img-lupa-responsivo">
+                </button>
+            </div>
+
+            <div class="dropdown collapse navbar-collapse no-padding acessibilidade" id="bs-example-navbar-collapse-lupa">
+                <div class="controle-menu-responsivo">
+                    <form class="form-pesquisa-responsivo" name="buscanews" action="https://matinhos.pr.gov.br/index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                        <input type="text" class="acessibilidade texto-interno-busca form-control placeholder1" id="ipt-pesquisa" placeholder="Busca" name="busca" value="" title="Campo pesquisar">
+                        <button class="btn-lupa"><img class="img-lupa" src="./assets/images/brasao_lupa/lupa.svg" alt="Lupa"></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="dropdown collapse navbar-collapse no-padding acessibilidade" id="bs-example-navbar-collapse-menu">
+                <ul class="nav navbar-nav menu-topo-nav-2 controle-menu-2">
+                    <li class="dropdown home hidden-xs">
+                        <a href="https://matinhos.pr.gov.br" style="padding-left:0px;">
+                            <img src="./assets/images/menu/home.svg" alt="Home" class="icone-home">
+                        </a>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" data-toggle="dropdown"
+                            role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                            data-animations="zoomIn">
+                            <span class="txt-titulo-menu">MUNIC&Iacute;PIO</span>
+                            <img src="./assets/images/menu/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://matinhos.pr.gov.br/index.php?sessao=b054603368ncb0&id=2073">
+                                            Estrutura Organizacional                                        </a>
+                                    <li role="separator" class="divider"></li>
+
+
+
+                    </li>
+                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://matinhos.pr.gov.br/index.php?sessao=b054603368ncb0&id=2077">
+                                            Hist&oacute;ria de Matinhos                                        </a>
+                                    <li role="separator" class="divider"></li>
+
+
+
+                    </li>
+                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://matinhos.pr.gov.br/index.php?sessao=b054603368ncb0&id=2075">
+                                            Lei Org&acirc;nica Municipal                                        </a>
+                                    <li role="separator" class="divider"></li>
+
+
+
+                    </li>
+                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://matinhos.pr.gov.br/index.php?sessao=b054603368ncb0&id=2074">
+                                            Patrim&ocirc;nio                                        </a>
+                                    <li role="separator" class="divider"></li>
+
+
+
+                    </li>
+                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://matinhos.pr.gov.br/index.php?sessao=b054603368ncb0&id=2081">
+                                            Plano Diretor                                        </a>
+                                    <li role="separator" class="divider"></li>
+
+
+
+                    </li>
+                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://matinhos.pr.gov.br/index.php?sessao=b054603368ncb0&id=2076">
+                                            Simbolos Oficiais                                        </a>
+                                    <li role="separator" class="divider"></li>
+
+
+
+                    </li>
+                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://matinhos.pr.gov.br/index.php?sessao=b054603368ncb0&id=2084">
+                                            Subportais                                        </a>
+                                    <li role="separator" class="divider"></li>
+
+
+
+                    </li>
+                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://matinhos.pr.gov.br/index.php?sessao=b054603368ncb0&id=2083">
+                                            Tutorial Portal Cidad&atilde;o                                        </a>
+                                    <li role="separator" class="divider"></li>
+
+
+
+                    </li>
+                        <li><a class="acessibilidade" href="https://matinhos.atende.net/cidadao/pagina/obituario-municipal">Obitu&aacute;rio Municipal</a></li>
+                </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" data-toggle="dropdown" role="button"
+                        aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">GEST&Atilde;O ATUAL</span>
+                        <img src="./assets/images/menu/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="acessibilidade" href="https://matinhos.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" data-toggle="dropdown" role="button"
+                        aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">SECRETARIAS</span>
+                        <img src="./assets/images/menu/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                    </a>
+
+                    <ul class="dropdown-menu">
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4274">
+                                    Administra&ccedil;&atilde;o                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4254">
+                                    Assist&ecirc;ncia Social                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4255">
+                                    Educa&ccedil;&atilde;o                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4270">
+                                    Esporte e Lazer                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4251">
+                                    Finan&ccedil;as                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4252">
+                                    Meio Ambiente                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4248">
+                                    Obras                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4272">
+                                    Planejamento                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4260">
+                                    Portal de Comunica&ccedil;&atilde;o                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4261">
+                                    Procuradoria-Geral do Munic&iacute;pio de Matinhos                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4263">
+                                    Recursos Humanos                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4253">
+                                    Sa&uacute;de                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4249">
+                                    Seguran&ccedil;a e Tr&acirc;nsito                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4262">
+                                    Tecnologia da Informa&ccedil;&atilde;o                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4247">
+                                    Turismo, Desenvolvimento Econ&ocirc;mico e Cultura                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368svb0&id=4246">
+                                    Urbanismo                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                                            </ul>
+                </li>
+
+                <li class="acessbilidade dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button" data-toggle="dropdown"
+                        data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">SERVI&Ccedil;OS</span>
+                        <img src="./assets/images/menu/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                    </a>
+                    <ul class="dropdown-menu">
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368xwb0">
+                                    Secretarias</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368cmb0">
+                                    Conselhos Municipais</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368xwb0">
+                                    Departamentos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368xwb0">
+                                    Secretarias e Departamentos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368xab0">
+                                    Telefones Úteis</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="https://matinhos.pr.gov.br/index.php?sessao=b054603368cmb0">
+                                    Conselhos Municipais</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12304&sessao=6e977c32f5tl6e"
+                                    target="_blank">Decretos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://matinhos.atende.net/autoatendimento/servicos/embed/data/eyJpZCI6ImVsLWk2Yjk0M2RkNjBjIiwiY29kaWdvIjoiMTkiLCJ0aXBvIjoiMSIsInBhcmFtZXRybyI6e30sImNoYXZlIjp7fSwicHJveHkiOnRydWV9/servicos/consulta-de-processo-digital/detalhar/1"
+                                    target="_blank"> Consulta de Processo Digital</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://nfse-matinhos.atende.net/autoatendimento/servicos/nfse?redirected=1"
+                                    target="_blank">Nota Fiscal Eletr&ocirc;nica</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://matinhos.atende.net/autoatendimento/servicos/embed/data/eyJpZCI6ImVsLWkzNWExNWI1ZjI1IiwiY29kaWdvIjoiMzYiLCJ0aXBvIjoiMSIsInBhcmFtZXRybyI6e30sImNoYXZlIjp7fSwicHJveHkiOnRydWV9/servicos/certidao-negativa-de-debitos/detalhar/1"
+                                    target="_blank"> Certid&atilde;o Negativa de D&eacute;bitos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://matinhos.atende.net/autoatendimento/servicos/embed/data/eyJpZCI6ImVsLWlmZTJkNmY4N2RjIiwiY29kaWdvIjoiMzciLCJ0aXBvIjoiMSIsInBhcmFtZXRybyI6e30sImNoYXZlIjp7fSwicHJveHkiOnRydWV9/servicos/impressao-do-alvara/detalhar/1"
+                                    target="_blank">Emiss&atilde;o de Alvar&aacute;</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://www.prefeitura156.pr.gov.br/prefeitura156/homePublico.do?action=iniciarProcessoComPrefeitura&"
+                                    target="_blank">Atende Cidad&atilde;o</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://salas-apps.pr.sebrae.com.br/painelcontrole/administrador.php"
+                                    target="_blank">Sala do Empreendedor</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://matinhos.atende.net/autoatendimento/"
+                                    target="_blank">Autoatendimento</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://matinhos.atende.net/autoatendimento/servicos/acesso-a-informacao"
+                                    target="_blank">Acesso a Informa&ccedil;&atilde;o </a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                    <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://matinhos.atende.net/autoatendimento/servicos/ouvidoria-municipal"
+                                    target="_blank">Ouvidoria</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                                                <li class="menu-padding">
+                            <a class="acessibilidade text-menu" data-toggle="modal" data-target="#Prefim">Prefim</a>
+                        </li>
+                        <li role="separator" class="divider"></li>
+                        <li class="menu-padding">
+                            <a class="acessibilidade text-menu" data-toggle="modal" data-target="#tecno">Tecnologia</a>
+                        </li>
+                    </ul>
+                </li>
+
+
+                <li class="acessbilidade dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button" data-toggle="dropdown"
+                        data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">TRANSPAR&Ecirc;NCIA</span>
+                        <img src="./assets/images/menu/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                    </a>
+                    <ul class="dropdown-menu acessibilidade">
+                        <li class="menu-padding"><a class="acessibilidade text-menu" href="https://previdenciamatinhos.atende.net/#!/tipo/servico/destaque/1/bloqueiascroll/1">Portal da Previd&ecirc;ncia</a></li>
+                        <li class="menu-padding"><a class="acessibilidade text-menu" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4226">FASSEM Previd&ecirc;ncia</a></li>
+                        <li class="menu-padding"><a class="acessibilidade text-menu" href="https://matinhos.atende.net/?pg=transparencia">Portal da Transpar&ecirc;ncia</a></li>
+                        <li class="menu-padding"><a class="acessibilidade text-menu" href="https://radardatransparencia.atricon.org.br/">Radar da Transpar&ecirc;ncia P&uacute;blica</a></li>
+                        <li class="menu-padding"><a class="acessibilidade text-menu" href="https://leismunicipais.com.br/prefeitura/pr/matinhos">Leis Municipais</a></li>
+                        <li class="menu-padding"><a class="acessibilidade text-menu" href="https://www.diariomunicipal.com.br/amp/pesquisar">Di&aacute;rio Oficial do Munic&iacute;pio</a></li>
+                    </ul>
+                </li>
+                <li class="acessbilidade dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button" data-toggle="dropdown"
+                        data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">NOT&Iacute;CIAS</span>
+                        <img src="./assets/images/menu/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                    </a>
+                    <ul class="dropdown-menu acessibilidade">
+                        <!-- <li class="menu-padding"><a class="acessibilidade text-menu" href="https://matinhos.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a></li> -->
+                    </ul>
+                </li>
+
+                <li class="acessbilidade dropdown">
+                    <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button" data-toggle="dropdown"
+                        data-hover="dropdown" data-animations="zoomIn">
+                        <span class="txt-titulo-menu">CONTATO</span>
+                        <img src="./assets/images/menu/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                    </a>
+                    <ul class="dropdown-menu acessibilidade">
+                        <li class="menu-padding"> <a class="acessibilidade text-menu" href="https://matinhos.pr.gov.br/index.php?sessao=b054603368ctb0" target="_blank">Fale Conosco</a> </li>
+                        <li class="menu-padding"> <a class="acessibilidade text-menu" href="https://matinhos.pr.gov.br/index.php?sessao=b054603368fpb0" target="_blank">Fale com Prefeito</a> </li>
+                    </ul>
+                </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+</div>
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="Prefim" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                        aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel" style='color:#000'>PREFIM</h4>
+            </div>
+            <div class="modal-body">
+                <a style='color:#000' href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4238">Inclus&atilde;o de Nome Cadastro Imobili&aacute;rio</a>
+                <hr>
+                <a style='color:#000' href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4239">PREFIM &agrave; vista (LEI N&ordm; 2.477/2023)</a>
+                <hr>
+                <a style='color:#000' href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4240">PREFIM parcelado (LEI N&ordm; 2.477/2023)</a>
+                <hr>
+            </div>
+
+        </div>
+
+    </div>
+</div>    </header>
+
+    <div class="conteudo-interno">
+        <div class="controle-icon-lateral" id="menu-lateral">
+            <a href="https://www.instagram.com/prefsmatinhos" target="_blank">
+                <img src="./assets/images/icones-lateral/instagram.svg" class="img-icone-lateral">
+            </a>
+            <a href="https://www.facebook.com/prefsmatinhos" target="_blank">
+                <img src="./assets/images/icones-lateral/facebook.svg" class="img-icone-lateral">
+            </a>
+            <a href="https://matinhos.pr.gov.br/index?sessao=p0">
+                <img src="./assets/images/icones-lateral/cookie.svg" class="img-icone-lateral">
+            </a>
+        </div>
+
+        
+<div class="fundo-banner">
+    <div class="controle-banner">
+        <div class="owl-carousel owl-banner">
+                                    <div class="item-banner">
+                <a class="link-banner" href="">
+                    <img loading="lazy"
+                        src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/011026140238_capa_site_1140_x_280_px_png.png"
+                        title="futuro"
+                        alt="futuro" class="img-banner">
+                </a>
+            </div>
+                        <div class="item-banner">
+                <a class="link-banner" href="">
+                    <img loading="lazy"
+                        src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/011026140212_1200x250_px_png.png"
+                        title="obras"
+                        alt="obras" class="img-banner">
+                </a>
+            </div>
+                        <div class="item-banner">
+                <a class="link-banner" href="">
+                    <img loading="lazy"
+                        src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/011026140117_capa_site_1140_x_280_px_png.png"
+                        title="mapa do turismo"
+                        alt="mapa do turismo" class="img-banner">
+                </a>
+            </div>
+                                </div>
+    </div>
+</div><a class="weatherwidget-io" href="https://forecast7.com/pt/n25d81n48d54/matinhos/" data-label_1="MATINHOS" data-label_2="PR" data-theme="retro-sky">MATINHOS-PR</a>
+<script>
+    ! function(d, s, id) {
+        var js, fjs = d.getElementsByTagName(s)[0];
+        if (!d.getElementById(id)) {
+            js = d.createElement(s);
+            js.id = id;
+            js.src = 'https://weatherwidget.io/js/widget.min.js';
+            fjs.parentNode.insertBefore(js, fjs);
+        }
+    }(document, 'script', 'weatherwidget-io-js');
+</script><div class="fundo-servicos">
+    <div class="container no-padding">
+        <div class="controle-servicos">
+            <div class="titulo-sessao">
+                <span class="txt-titulo-sessao">Servi&ccedil;os</span>
+                <div class="divisoria-sessao"></div>
+            </div>
+
+            <div class="controle-btns-servicos" id="divservicos">
+                <a href="https://matinhos.atende.net/transparencia/" target="_blank" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/porta-transp.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">PORTAL DA<br>TRANSPAR&Ecirc;NCIA</span>
+                </a>
+
+                <a href="https://www.diariomunicipal.com.br/amp/pesquisar" target="_blank" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/diario-oficial.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">DI&Aacute;RIO<br>OFICIAL</span>
+                </a>
+
+                <a data-toggle="modal" data-target="#licitacao" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/licitacao.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">LICITA&Ccedil;&Atilde;O</span>
+                </a>
+
+                <a href="https://leismunicipais.com.br/prefeitura/pr/matinhos" target="_blank" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/leis-municipais.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">LEIS<br>MUNICIPAIS</span>
+                </a>
+
+                <a href="https://nfse-matinhos.atende.net/autoatendimento/servicos/nfse?redirected=1" target="_blank" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/nfe.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">NOTA FISCAL<br>ELETR&Ocirc;NICA</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/ouvidoria-municipal/detalhar/1" target="_blank" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/ouvidoria.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">OUVIDORIA</span>
+                </a>
+
+                <a href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4228" target="_blank" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/chamamento-pub.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">CHAMAMENTOS<br>P&Uacute;BLICOS</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/e-renovacao-de-alvara-sec-fin-alvara-e-issqn/detalhar/1" target="_blank" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/renov-alvara.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">RENOVA&Ccedil;&Atilde;O DE<br>ALVAR&Aacute;</span>
+                </a>
+
+                <a href="https://matinhos.pr.gov.br/index?sessao=b054603368svb0&id=4262" target="_blank" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/tec-info.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">TECNOLOGIA DA<br>INFORMA&Ccedil;&Atilde;O</span>
+                </a>
+
+                <a data-toggle="modal" data-target="#acessoinforma" href=""  class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/acesso-info.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">ACESSO A<br>INFORMA&Ccedil;&Atilde;O</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/guias-de-iptu/detalhar/1" target="_blank" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/iptu.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">IPTU</span>
+                </a>
+
+                <a href="https://matinhos.pr.gov.brindex?sessao=b054603368ixb0&id=4229" target="_blank" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/spu.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">GEST&Atilde;O DE<br>PRAIAS - SUP</span>
+                </a>
+
+                <a href="" data-toggle="modal" data-target="#tecno" class="btn-servicos">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/tecnologia.svg" alt="" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">TECNOLOGIA</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/" class="btn-servicos" target="_blank">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/autoatendimento.svg" alt="Autoatendimento" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">AUTOATENDIMENTO</span>
+                </a>
+
+                <a href="https://radardatransparencia.atricon.org.br/" class="btn-servicos" target="_blank">
+                    <div class="img-btn">
+                        <img src="./assets/images/servicos/radar-roxo.svg" alt="Radar da Transparencia" class="img-icone-btn">
+                    </div>
+                    <span class="txt-btn">RADAR NACIONAL DA TRANSPAR&Ecirc;NCIA P&Uacute;BLICA</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Licitacao -->
+<div class="modal fade" id="licitacao" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                        aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel" style='color:#000'>LICITA&Ccedil;&Atilde;O</h4>
+            </div>
+            <div class="modal-body">
+                <a class="btn btn-primary" role="button" href="https://matinhos.atende.net/subportal/licitacao-e-compras">Licita&ccedil;&otilde;es</a>
+                <a class="btn btn-primary" role="button" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4252">Licita&ccedil;&atilde;o Especial</a>
+                <a class="btn btn-primary" role="button" href="https://w8nuvmv.s.gy/8uu8Fr">Consulta de Licita&ccedil;&otilde;es</a>
+                <a class="btn btn-primary" role="button" href="https://w8nuvmv.s.gy/contratos">Consulta de Contratos</a>
+                <a class="btn btn-primary" role="button" href="https://matinhos.atende.net/autoatendimento/servicos/enviar-proposta-de-licitacoes/detalhar/1">Enviar Proposta de Licita&ccedil;&atilde;o</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Modal Acesso Informacao -->
+<div class="modal fade" id="acessoinforma" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                        aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel" style='color:#000'>ACESSO &Agrave; INFORMA&Ccedil;&Atilde;O</h4>
+            </div>
+            <div class="modal-body">
+                <a class="btn btn-primary" role="button" href="https://matinhos.atende.net/transparencia/grupo/acesso-a-informacao#conteudo">Acesso Portal Transpar&ecirc;ncia</a>
+                <a class="btn btn-primary" role="button" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4254">Nova Solicita&ccedil;&atilde;o / Acompanhar </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- Modal Tecnologia -->
+<div class="modal fade" id="tecno" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                        aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel" style='color:#000'>TECNOLOGIA</h4>
+            </div>
+            <div class="modal-body">
+                <a class="btn btn-primary" role="button" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4241">01 - Servi&ccedil;os computador - Manuten&ccedil;&atilde;o - Instala&ccedil;&atilde;o</a>
+                
+                <a class="btn btn-primary" role="button" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4242">02 - Servi&ccedil;o/Internet - Rede, Internet, scanner, Conta Google, Conta Microsoft 365...</a>
+                
+                <a class="btn btn-primary" role="button" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4243">03 - Suprimentos de Impress&atilde;o</a>
+                
+                <a class="btn btn-primary" role="button" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4244">04 - Manuten&ccedil;&atilde;o de Impressoras</a>
+                
+                <a class="btn btn-primary" role="button" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4245">05 Servi&ccedil;o Gmail - criar - bloquear - atualizar</a>
+                
+                <a class="btn btn-primary" role="button" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4246">06 - Servi&ccedil;o E-mail</a>
+                
+                <a class="btn btn-primary" role="button" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4247">08 Manuten&ccedil;&atilde;o do rel&oacute;gio ponto</a>
+                
+                <a class="btn btn-primary" role="button" data-toggle="collapse" href="#microsoft"
+                    aria-expanded="false" aria-controls="collapseExample">
+                    MICROSOFT 365
+                </a>
+                <div class="collapse" id="microsoft">
+                    <div class="well">
+                        <a style='color:#000' href="https://support.microsoft.com/pt-BR/training?WT.mc_id=365AdminCSH_inproduct" target="_blank">Treinamento Apps Microsoft 365</a>
+                        <hr>
+                        <a style='color:#000' href="https://support.microsoft.com/pt-br/office/treinamento-do-outlook-8a5b816d-9052-4190-a5eb-494512343cca" target="_blank">Usando Microsoft 365 - Outlook</a>
+                        <hr>
+                        <a style='color:#000' href="https://outlook.office.com/mail/" target="_blank">Microsoft 365 - Outlook Web</a>
+                        <hr>
+                        <a style='color:#000' href="https://login.microsoftonline.com/" target="_blank">Microsoft 365 - OneDrive</a>
+                        <hr>
+                        <a style='color:#000' href="myapps.microsoft.com" target="_blank">Apps Microsoft 365</a>
+                    </div>
+                </div>
+                <a class="btn btn-primary" role="button" data-toggle="collapse" href="#googlework"
+                    aria-expanded="false" aria-controls="collapseExample">
+                    GOOGLE WORKSPACE PARA EDUCA&Ccedil;&Atilde;O
+                </a>
+                <div class="collapse" id="googlework">
+                    <div class="well">
+                        <a style='color:#000' href="https://support.google.com/a/users/answer/9310246?hl=pt-BR" target="_blank">Drive - O que voc&ecirc; pode fazer no Drive?</a>
+                        <hr>
+                        <a style='color:#000' href="https://support.google.com/docs/?hl=pt-BR&p=about_forms#topic=1382883" target="_blank">Ajuda Editores do Google</a>
+                    </div>
+                </div>
+               
+                <a class="btn btn-primary" role="button" href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4248">IPM Ajuda</a>
+                <a class="btn btn-primary" role="button" data-toggle="collapse" href="#acessoEmail"
+                    aria-expanded="false" aria-controls="collapseExample">
+                    ACESSO E-MAIL
+                </a>
+                <div class="collapse" id="acessoEmail">
+                    <div class="well">
+                        <a style='color:#000' href="https://mail.google.com/mail/u/0/#inbox" target="_blank">G-Mail - Secretaria de Educa&ccedil;&atilde;o</a>
+                        <hr>
+                        <a style='color:#000' href="https://outlook.office.com/mail/" target="_blank">Outlook Web</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-ntc">
+    <div class="container no-padding">
+        <div class="controle-ntc">
+            <div class="titulo-sessao">
+                <span class="txt-titulo-sessao">Di&aacute;rio de Not&iacute;cias</span>
+                <div class="divisoria-sessao"></div>
+            </div>
+
+            <div class="controle-itens-ntc">
+                <div class="owl-noticia owl-carousel controle-especial">
+                                            <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483937" class="img-container">
+                            <img class="item-especial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/gd_241126141014_whatsapp_image_20261124_at_10_39_01_jpeg.jpeg" alt="MATINHOS INAUGURA O AME LITORAL E AMPLIA O ACESSO &Agrave; SA&Uacute;DE ESPECIALIZADA!">
+                            <p class="acessibilidade tituloEspecial">MATINHOS INAUGURA O AME LITORAL E AMPLIA O ACESSO &Agrave; SA&Uacute;DE ESPECIALIZADA!</p>
+                        </a>
+                                            <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483773" class="img-container">
+                            <img class="item-especial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/gd_131126210439_whatsapp_image_20261113_at_17_44_13_jpeg.jpeg" alt="Prefeitura de Matinhos reinaugura UBS Tabuleiro totalmente reformada e modernizada nesta sexta-feira (13)">
+                            <p class="acessibilidade tituloEspecial">Prefeitura de Matinhos reinaugura UBS Tabuleiro totalmente reformada e modernizada nesta...</p>
+                        </a>
+                                    </div>
+
+                <div class="controle-destaque">
+                                            <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483909" class="img-container">
+                                                            <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/gd_231126134702_whatsapp_image_20261123_at_13_34_15_jpeg.jpeg" alt="Prefeitura de Matinhos e Governo do Estado inauguram o Ambulat&oacute;rio M&eacute;dico de Especialidades - AME Litoral nesta ter&ccedil;a-feira (24)">
+                                <p class="acessibilidade tituloDestaque">Prefeitura de Matinhos e Governo do Estado inauguram o Ambulat&oacute;rio M&eacute;dico de...</p>
+                        </a>
+                                            <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483156" class="img-container">
+                                                            <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/gd_161026154931_whatsapp_image_20261016_at_10_24_52_jpeg.jpeg" alt="Secretaria de Turismo de Matinhos representa o munic&iacute;pio pela segunda vez na FITPAR, no Paraguai">
+                                <p class="acessibilidade tituloDestaque">Secretaria de Turismo de Matinhos representa o munic&iacute;pio pela segunda vez na FITPAR, no...</p>
+                        </a>
+                                    </div>
+
+                <div class="controle-ultimas">
+                                            <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484149" class="img-container itens-ultimas">
+                            <img class="item-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/gd_031226134636_whatsapp_image_20261203_at_08_28_03_jpeg.jpeg" alt="Secretaria Municipal de Obras realiza reuni&atilde;o semanal para alinhar demandas e organizar frentes de trabalho">
+                            <div class="txt-ultimas">
+                                <p class="acessibilidade tituloUltimas">Secretaria Municipal de Obras realiza reuni&atilde;o semanal para alinhar demandas e organizar...</p>
+                                <p class="acessibilidade artigoUltimas">
+
+A Secretaria Municipal de Obras realizou, nesta quinta-feira (3), sua reuni&atilde;o semanal de alinhamento, conduzida pelo secret&aacute;rio Cl&aacute;udio Amarante. O...</p>
+                            </div>
+                        </a>
+                                            <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484148" class="img-container itens-ultimas">
+                            <img class="item-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/gd_031226133650_foto_site3_png.png" alt="Prefeito de Matinhos se re&uacute;ne com governador eleito S&eacute;rgio Moro para tratar da Opera&ccedil;&atilde;o Ver&atilde;o">
+                            <div class="txt-ultimas">
+                                <p class="acessibilidade tituloUltimas">Prefeito de Matinhos se re&uacute;ne com governador eleito S&eacute;rgio Moro para tratar da...</p>
+                                <p class="acessibilidade artigoUltimas">
+
+O prefeito de Matinhos, Eduardo Dalmora, esteve em Curitiba nesta quinta-feira (03), onde participou de uma reuni&atilde;o com o governador eleito do Paran&aacute;,...</p>
+                            </div>
+                        </a>
+                                            <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484147" class="img-container itens-ultimas">
+                            <img class="item-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/gd_031226132855_whatsapp_image_20261203_at_09_03_162_jpeg.jpeg" alt="TAPA-BURACO NO BAIRRO MANGUE SECO">
+                            <div class="txt-ultimas">
+                                <p class="acessibilidade tituloUltimas">TAPA-BURACO NO BAIRRO MANGUE SECO</p>
+                                <p class="acessibilidade artigoUltimas">&nbsp;
+
+
+
+
+
+
+A equipe percorreu as principais ruas do bairro, recuperando os pontos mais prejudicados pelas chuvas, com limpeza do local, prepara&ccedil;&atilde;o da...</p>
+                            </div>
+                        </a>
+                                    </div>
+
+                <div class="owl-noticia owl-carousel controle-ultimas-responsivo">
+                                            <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484149" class="img-container">
+                            <img class="item-ultimas-responsivo" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/gd_031226134636_whatsapp_image_20261203_at_08_28_03_jpeg.jpeg" alt="Secretaria Municipal de Obras realiza reuni&atilde;o semanal para alinhar demandas e organizar frentes de trabalho">
+                            <p class="acessibilidade tituloUltimasResponsivo">Secretaria Municipal de Obras realiza reuni&atilde;o semanal para alinhar demandas e organizar...</p>
+                        </a>
+                                            <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484148" class="img-container">
+                            <img class="item-ultimas-responsivo" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/gd_031226133650_foto_site3_png.png" alt="Prefeito de Matinhos se re&uacute;ne com governador eleito S&eacute;rgio Moro para tratar da Opera&ccedil;&atilde;o Ver&atilde;o">
+                            <p class="acessibilidade tituloUltimasResponsivo">Prefeito de Matinhos se re&uacute;ne com governador eleito S&eacute;rgio Moro para tratar da...</p>
+                        </a>
+                                            <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484147" class="img-container">
+                            <img class="item-ultimas-responsivo" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12304/gd_031226132855_whatsapp_image_20261203_at_09_03_162_jpeg.jpeg" alt="TAPA-BURACO NO BAIRRO MANGUE SECO">
+                            <p class="acessibilidade tituloUltimasResponsivo">TAPA-BURACO NO BAIRRO MANGUE SECO</p>
+                        </a>
+                                    </div>
+            </div>
+
+            <div class="btn-ntc">
+                <a href="https://matinhos.pr.gov.br/index.php?sessao=b054603368n5b0" class="mais-ntc">
+                    <span class="txt-mais-ntc">MAIS NOT&Iacute;CIAS</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-autoatt">
+    <div class="container no-padding">
+        <div class="controle-autoatt">
+            <div class="titulo-sessao">
+                <span class="txt-titulo-sessao">Autoatendimento</span>
+                <div class="divisoria-sessao"></div>
+            </div>
+
+            <div class="controle-itens-autoatt">
+                <div class="info-autoatt">
+                    <p class="txt-autoatt">
+                        O Autoatendimento é um portal focado em oferecer acesso aos serviços de forma simples, 
+                        rápida e personalizada, pois oferece recursos que atendem as necessidades dos usuários 
+                        de acordo com seu perfil.                    </p>
+
+                    <a href="https://matinhos.atende.net/cidadao/acesso/tipo/1/redirect/1"
+                        class="btn-acessar">Acessar</a>
+
+                    <a href="https://matinhos.atende.net/autoatendimento/servicos/solicitacao-de-acesso/detalhar/1"
+                        class="btn-cad">Cadastrar-se</a>
+
+                    <a href="https://matinhos.atende.net/autoatendimento/" class="btn-acessar-slogin">Acessar sem
+                        login</a>
+
+                    <a href="#" data-toggle="modal" data-target="#Servicos-autoatt" class="btn-responsivo-autoatt">
+                        <span class="txt-ar">Servi&ccedil;os</span>
+                    </a>
+                </div>
+
+                <div class="btns-autoatt">
+                    <a href="https://matinhos.atende.net/autoatendimento/servicos/emissao-do-recibo-de-pagamento/detalhar/1" class="btn-autoatt">
+                        <img src="./assets/images/autoatt/icone-autoatt.svg" alt="" class="img-btn-autoatt">
+                        <span class="txt-btn-autoatt">Emiss&atilde;o do recibo de pagamento - Holerite</span>
+                    </a>
+
+                    <a href="https://matinhos.atende.net/autoatendimento/servicos/inscricao-concurso-publico-e-processo-seletivo/detalhar/1" class="btn-autoatt">
+                        <img src="./assets/images/autoatt/icone-autoatt.svg" alt="" class="img-btn-autoatt">
+                        <span class="txt-btn-autoatt">Inscri&ccedil;&otilde;es PSS. Processo Seletivos e Concurso
+                            P&uacute;blico</span>
+                    </a>
+
+                    <a href="https://matinhos.atende.net/autoatendimento/servicos/enviar-proposta-de-licitacoes/detalhar/1" class="btn-autoatt">
+                        <img src="./assets/images/autoatt/icone-autoatt.svg" alt="" class="img-btn-autoatt">
+                        <span class="txt-btn-autoatt">Enviar proposta de licita&ccedil;&otilde;es</span>
+                    </a>
+
+                    <a href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4255" class="btn-autoatt">
+                        <img src="./assets/images/autoatt/icone-autoatt.svg" alt="" class="img-btn-autoatt">
+                        <span class="txt-btn-autoatt">Solicita&ccedil;&atilde;o da Carteira de
+                            Identifica&ccedil;&atilde;o de Doen&ccedil;as Ocultas</span>
+                    </a>
+
+                    <a href="https://matinhos.atende.net/autoatendimento/servicos/entrega-de-atestado-medico/detalhar/1" class="btn-autoatt">
+                        <img src="./assets/images/autoatt/icone-autoatt.svg" alt="" class="img-btn-autoatt">
+                        <span class="txt-btn-autoatt">Entrega de Atestado M&eacute;dico</span>
+                    </a>
+
+                    <a href="https://matinhos.atende.net/autoatendimento/servicos/guias-de-iptu/detalhar/1" class="btn-autoatt">
+                        <img src="./assets/images/autoatt/icone-autoatt.svg" alt="" class="img-btn-autoatt">
+                        <span class="txt-btn-autoatt">Guias do IPTU do Exerc&iacute;cio - N&atilde;o colocar
+                            d&iacute;gito 0 no final do cadastro</span>
+                    </a>
+
+                    <a href="https://matinhos.atende.net/autoatendimento/servicos/embed/data/eyJpZCI6ImVsLWk2Yjk0M2RkNjBjIiwiY29kaWdvIjoiMTkiLCJ0aXBvIjoiMSIsInBhcmFtZXRybyI6e30sImNoYXZlIjp7fSwicHJveHkiOnRydWV9/servicos/consulta-de-processo-digital/detalhar/1" class="btn-autoatt">
+                        <img src="./assets/images/autoatt/icone-autoatt.svg" alt="" class="img-btn-autoatt">
+                        <span class="txt-btn-autoatt">Consulta de Processo Digital.</span>
+                    </a>
+
+                    <a href="https://matinhos.atende.net/autoatendimento/servicos/embed/data/eyJpZCI6ImVsLWkzNWExNWI1ZjI1IiwiY29kaWdvIjoiMzYiLCJ0aXBvIjoiMSIsInBhcmFtZXRybyI6e30sImNoYXZlIjp7fSwicHJveHkiOnRydWV9/servicos/certidao-negativa-de-debitos/detalhar/1" class="btn-autoatt">
+                        <img src="./assets/images/autoatt/icone-autoatt.svg" alt="" class="img-btn-autoatt">
+                        <span class="txt-btn-autoatt">Certid&atilde;o Negativa de D&eacute;bitos</span>
+                    </a>
+
+                    <a href="https://matinhos.atende.net/autoatendimento/servicos/guias-divida-ativa/detalhar/1" class="btn-autoatt">
+                        <img src="./assets/images/autoatt/icone-autoatt.svg" alt="" class="img-btn-autoatt">
+                        <span class="txt-btn-autoatt">D&iacute;vida Ativa - Consulta e Guias</span>
+                    </a>
+
+                    <a href="#" class="btn-autoatt" data-toggle="modal" data-target="#myModal1">
+                        <img src="./assets/images/autoatt/icone-autoatt.svg" alt="" class="img-btn-autoatt">
+                        <span class="txt-btn-autoatt">Outros Servi&ccedil;os</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="auto_servicos">
+    <div class="container container_info_servicos">
+        <div class="controle_info">
+            <div class="control_info_servicos">
+                <p class="t1-servicos">
+                    Est&atilde;o Dispon&iacute;veis
+                </p>
+                <p class="t2-servicos">
+                    186
+                </p>
+                <p class="t3-servicos">
+                    Servi&ccedil;os
+                </p>
+            </div>
+            <div class="infos_icones">
+                <p class="fa-fas" >
+                    <i class="fa fa-unlock-alt" aria-hidden="true"></i>61 Dispensam Login
+                </p>
+                <p  class="fa-fas">
+                    <i class="fa fa-lock" aria-hidden="true"></i>125 Necessitam Login
+                </p>
+                <p  class="fa-fas">
+                    <i class="fa fa-info-circle" aria-hidden="true"></i>7 Servi&ccedil;os Informativos
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="modal fade" id="Servicos-autoatt" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content conteudo-modal">
+            <div class="modal-header topo-modal">
+                <h5 class="modal-title" id="exampleModalLabel">Servi&ccedil;os - Autoatendimento</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/emissao-do-recibo-de-pagamento/detalhar/1" class="btn-autoatt">
+                    <span class="txt-btn-autoatt">Emiss&atilde;o do recibo de pagamento - Holerite</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/inscricao-concurso-publico-e-processo-seletivo/detalhar/1" class="btn-autoatt">
+                    <span class="txt-btn-autoatt">Inscri&ccedil;&otilde;es PSS. Processo Seletivos e Concurso
+                        P&uacute;blico</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/enviar-proposta-de-licitacoes/detalhar/1" class="btn-autoatt">
+                    <span class="txt-btn-autoatt">Enviar proposta de licita&ccedil;&otilde;es</span>
+                </a>
+
+                <a href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4255" class="btn-autoatt">
+                    <span class="txt-btn-autoatt">Solicita&ccedil;&atilde;o da Carteira de Identifica&ccedil;&atilde;o
+                        de Doen&ccedil;as Ocultas</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/entrega-de-atestado-medico/detalhar/1" class="btn-autoatt">
+                    <span class="txt-btn-autoatt">Entrega de Atestado M&eacute;dico</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/guias-de-iptu/detalhar/1" class="btn-autoatt">
+                    <span class="txt-btn-autoatt">Guias do IPTU do Exerc&iacute;cio - N&atilde;o colocar d&iacute;gito 0
+                        no final do cadastro</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/embed/data/eyJpZCI6ImVsLWk2Yjk0M2RkNjBjIiwiY29kaWdvIjoiMTkiLCJ0aXBvIjoiMSIsInBhcmFtZXRybyI6e30sImNoYXZlIjp7fSwicHJveHkiOnRydWV9/servicos/consulta-de-processo-digital/detalhar/1" class="btn-autoatt">
+                    <span class="txt-btn-autoatt">Consulta de Processo Digital..</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/embed/data/eyJpZCI6ImVsLWkzNWExNWI1ZjI1IiwiY29kaWdvIjoiMzYiLCJ0aXBvIjoiMSIsInBhcmFtZXRybyI6e30sImNoYXZlIjp7fSwicHJveHkiOnRydWV9/servicos/certidao-negativa-de-debitos/detalhar/1" class="btn-autoatt">
+                    <span class="txt-btn-autoatt">Certid&atilde;o Negativa de D&eacute;bitos</span>
+                </a>
+
+                <a href="https://matinhos.atende.net/autoatendimento/servicos/guias-divida-ativa/detalhar/1" class="btn-autoatt">
+                    <span class="txt-btn-autoatt">D&iacute;vida Ativa - Consulta e Guias</span>
+                </a>
+
+                <a href="" class="btn-autoatt">
+                    <span class="txt-btn-autoatt">Outros Servi&ccedil;os</span>
+                </a>
+            </div>
+            <div class="modal-footer rodape-modal">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="myModal1" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                        aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel" style='color:#000'>Outros Servi&ccedil;os</h4>
+            </div>
+            <div class="modal-body">
+                <a class="btn btn-primary" role="button" data-toggle="collapse" href="#collapseExample"
+                    aria-expanded="false" aria-controls="collapseExample">
+                    EDITAIS E PUBLICA&Ccedil;&Otilde;ES
+                </a>
+                <div class="collapse" id="collapseExample">
+                    <div class="well">
+                        <a style='color:#000' href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4230">Editais Inovar 2021</a>
+                        <br>
+                        <hr>
+                        <a style='color:#000' href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4233">Editais Inovar 2023</a>
+                    </div>
+                </div>
+
+                <a class="btn btn-primary" role="button" data-toggle="collapse" href="#collapseExample1"
+                    aria-expanded="false" aria-controls="collapseExample">
+                    PROCURADORIA E COMUNICADO
+                </a>
+                <div class="collapse" id="collapseExample1">
+                    <div class="well">
+                        <a style='color:#000' href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4234">Editais</a>
+
+                    </div>
+                </div>
+
+                <a class="btn btn-primary" role="button" data-toggle="collapse" href="#collapseExample2"
+                    aria-expanded="false" aria-controls="collapseExample">
+                    PUBLICA&Ccedil;&Otilde;ES - SPU
+                </a>
+                <div class="collapse" id="collapseExample2">
+                    <div class="well">
+                        <a style='color:#000' href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4235">Publica&ccedil;&otilde;es</a>
+
+                    </div>
+                </div>
+
+                <a class="btn btn-primary" role="button" data-toggle="collapse" href="#collapseExample3"
+                    aria-expanded="false" aria-controls="collapseExample">
+                    EDITAIS DE CONCURSOS E PROCESSO SELETIVO
+                </a>
+                <div class="collapse" id="collapseExample3">
+                    <div class="well">
+                        <a style='color:#000' href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4237">Editais</a>
+
+                    </div>
+                </div>
+                <a class="btn btn-primary" role="button" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12304&sessao=5e88b81bb5ba5e">
+                    AUXILIO ATLETA
+                </a>
+                <a class="btn btn-primary" role="button" data-toggle="collapse" href="#collapseExample5"
+                    aria-expanded="false" aria-controls="collapseExample">
+                    EMISS&Atilde;O DE ALVAR&Aacute;
+                </a>
+                <div class="collapse" id="collapseExample5">
+                    <div class="well">
+                        <a style='color:#000' href="https://matinhos.atende.net/autoatendimento/servicos/embed/data/eyJpZCI6ImVsLWlmZTJkNmY4N2RjIiwiY29kaWdvIjoiMzciLCJ0aXBvIjoiMSIsInBhcmFtZXRybyI6e30sImNoYXZlIjp7fSwicHJveHkiOnRydWV9/servicos/impressao-do-alvara/detalhar/1">Emiss&atilde;o de Alvar&aacute; </a>
+                        <hr>
+                        <a style='color:#000' href="https://matinhos.atende.net/autoatendimento/servicos/embed/data/eyJpZCI6ImVsLWk4Y2UwNzU4ZTk2IiwiY29kaWdvIjoiNDYiLCJ0aXBvIjoiMSIsInBhcmFtZXRybyI6e30sImNoYXZlIjp7fSwicHJveHkiOnRydWV9/servicos/guias-de-issalvara/detalhar/1">Emiss&atilde;o de Guias Iss / Alvar&aacute; </a>
+                    </div>
+                </div>
+                <a href="https://www.prefeitura156.pr.gov.br/prefeitura156/homePublico.do?action=iniciarProcessoComPrefeitura&id=34" class="btn btn-primary" role="button">
+                    ATENDE CIDAD&Atilde;O
+                </a>
+                <a href="https://salas-apps.pr.sebrae.com.br/painelcontrole/administrador.php" class="btn btn-primary" role="button">
+                    SALA DO EMPREENDEDOR
+                </a>
+                <a href="https://tinyurl.com/bdcwjbxy" class="btn btn-primary" role="button">
+                    <!-- usado encurtador de link -->
+                    ATUALIZA&Ccedil;&Atilde;O DE ENDERE&Ccedil;O
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</div>    </div>
+
+    <footer>
+        <div class="fundo-rodape">
+    <div class="container-rodape">
+        <div class="controle-rodape">
+            <div class="controle-rodape-superior">
+                <a href="https://matinhos.pr.gov.br" class="brasao-rodape">
+                    <img src="./assets/images/rodape/logo-rodape.png" alt="" class="img-brasao-rodape">
+                    <span class="cnpj-rodape">CNPJ: 76.017.466/0001-61</span>
+                </a>
+
+                <div class="portal-cidadao">
+                    <h3 class="titulo-portal">PORTAL DO CIDAD&Atilde;O</h3>
+                    <div class="controle-item-rodape">
+                        <div class="acesso-rapido-rodape">
+                            <h4 class="titulo-campo-rodape">ACESSO R&Aacute;PIDO</h4>
+                            <a href="https://matinhos.pr.gov.br/index?sessao=b054603368ixb0&id=4254" class="item-rodape">Acesso &agrave; informa&ccedil;&atilde;o</a>
+                            <a href="https://matinhos.atende.net/autoatendimento/" class="item-rodape">Autoatendimento</a>
+                            <a href="#divservicos" class="item-rodape">Cidad&atilde;o</a>
+                            <a href="https://matinhos.atende.net/transparencia/" class="item-rodape">Transpar&ecirc;ncia</a>
+                        </div>
+
+                        <div class="localizacao-rodape">
+                            <h4 class="titulo-campo-rodape">LOCALIZA&Ccedil;&Atilde;O</h4>
+                            <span class="item-rodape">
+                                Rua Pastor Elias Abra&atilde;o, 22 - CEP: 83260-000 - Centro - Matinhos - Paran&aacute;                            </span>
+                            <a href="https://maps.app.goo.gl/QQy6rj8hEty3MTNQA" class="item-rodape" target="_blank">
+                                <img src="./assets/images/rodape/endereco.svg" alt="" class="img-endereco">
+                                <span>abrir no Mapa</span>
+                            </a>
+                        </div>
+
+                        <div class="contatos-rodape">
+                            <h4 class="titulo-campo-rodape">CONTATOS</h4>
+                            <a href="tel:(41) 3971-6000" class="item-rodape">
+                                <img src="./assets/images/rodape/fone.svg" alt="" class="img-fone-rodape">
+                                <span>(41) 3971-6000</span>
+                            </a>
+                            <a href="mailto:gabinete@matinhos.pr.gov.br" class="item-rodape">
+                                <img src="./assets/images/rodape/email.svg" alt="" class="img-email-rodape">
+                                <span>gabinete@matinhos.pr.gov.br</span>
+                            </a>
+                        </div>
+
+                        <div class="horario-att-rodape">
+                            <h4 class="titulo-campo-rodape">HOR&Aacute;RIO DE ATENDIMENTO</h4>
+                            <span class="item-rodape">De Segunda a Sextadas 08H00 &agrave;s 11H30 e das 13H00 &agrave;s 17H00</span>
+                        </div>
+                    </div>
+
+                    <div class="panel-group controle-item-rodape-responsivo" id="accordion" role="tablist" aria-multiselectable="true">
+                        <div class="panel panel-default corpo-item-responsivo corpo-item-responsivo">
+                            <div class="panel-heading titulo-item-responsivo titulo-item-responsivo" role="tab" id="headingOne">
+                                <h4 class="panel-title txt-campo-responsivo">
+                                    <a role="button" data-toggle="collapse" data-parent="#accordion" href="#acesso_rapido" aria-expanded="true" aria-controls="acesso_rapido">
+                                        ACESSO R&Aacute;PIDO
+                                    </a>
+                                </h4>
+                            </div>
+                            <div id="acesso_rapido" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingOne">
+                                <div class="panel-body">
+                                    <a href="" class="item-rodape">Acesso &agrave; informa&ccedil;&atilde;o</a>
+                                    <a href="" class="item-rodape">Autoatendimento</a>
+                                    <a href="" class="item-rodape">Cidad&atilde;o</a>
+                                    <a href="" class="item-rodape">Transpar&ecirc;ncia</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel panel-default corpo-item-responsivo">
+                            <div class="panel-heading titulo-item-responsivo" role="tab" id="headingTwo">
+                                <h4 class="panel-title txt-campo-responsivo">
+                                    <a class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#localizacao_rodape" aria-expanded="false" aria-controls="localizacao_rodape">
+                                        LOCALIZA&Ccedil;&Atilde;O
+                                    </a>
+                                </h4>
+                            </div>
+                            <div id="localizacao_rodape" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
+                                <div class="panel-body">
+                                    <span class="item-rodape">
+                                        Rua Pastor Elias Abra&atilde;o, 22 - CEP: 83260-000 - Centro - Matinhos - Paran&aacute;                                    </span>
+                                    <a href="https://maps.app.goo.gl/QQy6rj8hEty3MTNQA" class="item-rodape"
+                                        target="_blank">
+                                        <img src="./assets/images/rodape/endereco.svg" alt="" class="img-endereco">
+                                        <span>abrir no Mapa</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel panel-default corpo-item-responsivo">
+                            <div class="panel-heading titulo-item-responsivo" role="tab" id="headingThree">
+                                <h4 class="panel-title txt-campo-responsivo">
+                                    <a class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#contatos" aria-expanded="false" aria-controls="contatos">
+                                        CONTATOS
+                                    </a>
+                                </h4>
+                            </div>
+                            <div id="contatos" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingThree">
+                                <div class="panel-body">
+                                    <a href="tel:(41) 3971-6000" class="item-rodape">
+                                        <img src="./assets/images/rodape/fone.svg" alt="" class="img-fone-rodape">
+                                        <span>(41) 3971-6000</span>
+                                    </a>
+                                    <a href="mailto:gabinete@matinhos.pr.gov.br" class="item-rodape">
+                                        <img src="./assets/images/rodape/email.svg" alt="" class="img-email-rodape">
+                                        <span>gabinete@matinhos.pr.gov.br</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel panel-default corpo-item-responsivo">
+                            <div class="panel-heading titulo-item-responsivo" role="tab" id="headingThree">
+                                <h4 class="panel-title txt-campo-responsivo">
+                                    <a class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#horario_atendimento" aria-expanded="false" aria-controls="horario_atendimento">
+                                        HOR&Aacute;RIO DE ATENDIMENTO
+                                    </a>
+                                </h4>
+                            </div>
+                            <div id="horario_atendimento" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingThree">
+                                <div class="panel-body">
+                                    <span class="">De Segunda a Sextadas 08H00 &agrave;s 11H30 e das 13H00 &agrave;s 17H00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="redes-sociais">
+                    <div class="controle-redes">
+                        <ul class="controle-icones-redes">
+                            <li class="icone-rede-social active">
+                                <a data-toggle="tab" href="#facebook" class="">
+                                    <img src="./assets/images/rodape/facebook.svg" alt="" class="img-icone-rede">
+                                </a>
+                            </li>
+                            <li class="icone-rede-social">
+                                <a data-toggle="tab" href="#instagram" class="">
+                                    <img src="./assets/images/rodape/instagram.svg" alt="" class="img-icone-rede">
+                                </a>
+                            </li>
+                            <li class="icone-rede-social"><a data-toggle="tab" href="#youtube" class="">
+                                    <img src="./assets/images/rodape/youtube.svg" alt="" class="img-icone-rede">
+                                </a>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content">
+                            <!-- <div id="facebook" class="tab-pane fade in active">
+                                <iframe src="https://www.nike.com.br/" frameborder="0" class="frame-icone"></iframe>
+                            </div> -->
+                            <div id="instagram" class="tab-pane fade">
+                                <iframe src="https://br.puma.com/" frameborder="0" class="frame-icone"></iframe>
+                            </div>
+                            <div id="youtube" class="tab-pane fade">
+                                <iframe src="https://www.youtube.com/" frameborder="0" class="frame-icone"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controle-rodape-inferior">
+                <a href="https://matinhos.pr.gov.br/index.php?sessao=115499dbbbma11" class="mapa-site">
+                    <img src="./assets/images/rodape/mapa-site.svg" alt="" class="img-mapa">
+                    <span class="txt-mapa">MAPA DO SITE</span>
+                </a>
+
+                <span class="ultima-att">&Uacute;ltima atualiza&ccedil;&atilde;o do site:
+                    03/12/2026 13:47:18 </span>
+
+                <a href="https://ingadigital.com.br/" class="logo-inga" target="_blank">
+                    <img src="./assets/images/rodape/inga_logo.svg" alt="" class="img-inga">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>    </footer>
+
+    <!-- JAVASCRIPT DO SITE -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://matinhos.pr.gov.brassets/js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"
+        integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous">
+    </script>
+    <script type="text/javascript" src="https://matinhos.pr.gov.br/assets/js/main.js"></script>
+
+    <!-- JS DE CONFIG CDNS -->
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js">
+    </script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js">
+    </script>
+    <script type="text/javascript" src="https://matinhos.pr.gov.br/assets/flash/js/jquery.flashy.min.js"></script>
+    <script type="text/javascript" src="https://matinhos.pr.gov.br/assets/flash/js/jquery.flashy.js"></script>
+    <script type="text/javascript" src="https://matinhos.pr.gov.br/assets/flash/js/main.js"></script>
+    <script src="https://matinhos.pr.gov.br/cookie/caixa.js"></script>
+    <script src="https://matinhos.pr.gov.br/assets/js/animacao.js"></script>
+    <script src="https://matinhos.pr.gov.br/assets/js/bootstrap-dropdownhover.min.js"></script>
+
+    <!-- SCRIPT DO MODAL -->
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $('#popup-modal_3').modal('show');
+            $('#popup-modal_2').modal('show');
+            $('#popup-modal_1').modal('show');
+        });
+    </script>
+
+    <!-- SCRIPT DE BARRA DE PESQUISA -->
+    <script>
+        function openNav() {
+            document.getElementById("pesquisa").style.height = "100%";
+        }
+
+        function closeNav() {
+            document.getElementById("pesquisa").style.height = "0%";
+        }
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BNYBGSD5ZN"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-BNYBGSD5ZN');
+    </script>
+
+    <script>
+        $(function() {
+            $('.smoothScroll').click(function() {
+                if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location
+                    .hostname == this.hostname) {
+                    var target = $(this.hash);
+                    target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+                    if (target.length) {
+                        $('html,body').animate({
+                            scrollTop: target.offset().top
+                        }, 1000); // The number here represents the speed of the scroll in milliseconds
+                        return false;
+                    }
+                }
+            });
+        });
+    </script>
+
+    <!-- ACESSIBILIDADE -->
+    <script type="text/javascript" src="https://matinhos.pr.gov.br/assets/js/alterar-contraste.js"></script>
+    <script src="https://matinhos.pr.gov.br/assets/js/fonte.js"></script>
+
+    <!-- Menu Lateral -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $('#menu-lateral').hide();
+        });
+
+        $(window).scroll(function(event) {
+            if ($(window).width() > "1374") {
+                event.stopPropagation();
+                if ($(window).scrollTop() > '460' && $(window).scrollTop() <= '2500') {
+                    $('#menu-lateral').show('fade');
+                } else {
+                    $('#menu-lateral').hide('fade');
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

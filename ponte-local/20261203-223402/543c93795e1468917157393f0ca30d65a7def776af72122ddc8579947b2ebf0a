@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Terra Rica</title>
+
+
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Content-Language" content="PT-BR" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="Prefeitura, prefeitura municipal de terra rica, terra rica" />
+    <meta name="author" content="Luiz Neto - Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+    <meta name="URL" content="https://www.terrarica.pr.gov.br/" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+
+    <meta name="document-distribution" content="Global" />
+    <meta property="og:site_name" content="Prefeitura Municipal de Terra Rica">
+    <meta property="og:title" content="Prefeitura Municipal de Terra Rica" />
+    <meta property="og:description" content="Site Institucional da Prefeitura de Terra Rica" />
+    <meta property="og:image" itemprop="image" content="https://www.terrarica.pr.gov.br/images/220x220.png">
+    <meta property="og:type" content="website" />
+    <meta property="og:updated_time" content="1796338216" />
+    <link rel="icon" href="https://www.terrarica.pr.gov.br/images/32x32.png" sizes="32x32" />
+    <link rel="icon" href="https://www.terrarica.pr.gov.br/images/192x192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="https://www.terrarica.pr.gov.br/images/220x220.png" />
+    <meta name="msapplication-TileImage" content="https://www.terrarica.pr.gov.br/images/220x220.png" />
+    <link rel="shortcut icon" href="https://www.terrarica.pr.gov.br/images/220x220.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Candal&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Oswald:400,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://www.terrarica.pr.gov.br//css/lightbox.css">
+    <link rel="stylesheet" type="text/css" href="https://www.terrarica.pr.gov.br//css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.terrarica.pr.gov.br//css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.terrarica.pr.gov.br//css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.terrarica.pr.gov.br//css/owl.theme.default.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.terrarica.pr.gov.br//css/main.css">
+    <link rel="stylesheet" type="text/css" href="https://www.terrarica.pr.gov.br//cookie/style.css">
+
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.terrarica.pr.gov.br//js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+
+    <script>
+        $(window).scroll(function(event) {
+            if ($(window).width() > "992") {
+                event.stopPropagation();
+                if ($(window).scrollTop() > '10' && $(window).scrollTop() <= '1910') {
+                    $('#menu-lateral').show('fade');
+                } else {
+                    $('#menu-lateral').hide('fade');
+                }
+            }
+        });
+    </script>
+</head>
+
+<body onscroll="botaoFlutua()">
+
+    <div class="cookie-container">
+    <p class="cookie-txt">
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a <a href="https://www.terrarica.pr.gov.br//index.php?sessao=p0" style="line-height: 2; text-decoration:underline">politica de privacidade</a>?
+    </p>
+    <button class="cookie-btn">Sim</button>
+    <button onclick="parentNode.remove()" class="cookie-btn">N&atilde;o</button>
+</div>
+
+<script src="main.js"></script><div class="div-botoes-laterais" id="div-botoes-laterais" style="z-index: 999;">
+  <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=6e6d47b3cdc16e&id_cliente=53" target="_blank">
+    <div class="div-botao-lateral">
+      <img class="img-botao-lateral" src="https://www.terrarica.pr.gov.br//images/covid-19.png" alt="Covid-19">
+      <p class="p-botao-lateral">COVID-19</p>
+    </div>
+  </a>
+</div>
+
+<style>
+.div-botoes-laterais {
+  position: fixed;
+  right: -40px;
+  top: 130px;
+  display: none;
+}
+.div-botao-lateral {
+  background-color: #f1f1f1;
+  width: 145px;
+  margin-top: 15px;
+  border-radius: 10px 0 0 10px;
+  height: 100px;
+}
+
+
+.img-botao-lateral {
+  width: 45px;
+  margin: 9px 0 0 34px;
+}
+
+.p-botao-lateral{
+  width: 110px;
+  text-align: center;
+  margin: 6px 0 0 0;
+  font-size: 12px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+</style>
+
+<script>
+  function botaoFlutua() {
+    document.getElementById("div-botoes-laterais").style.display = "block";
+  }
+</script><div class="container-fluid container-topo no-padding">
+    <div class="container no-padding">
+        <div class="row row-topo">
+            <div class="hidden-lg  hidden-md col-xs-12 divLogo">
+                <a href="https://www.terrarica.pr.gov.br/">
+                    <img src="https://www.terrarica.pr.gov.br//images/terraRica.svg" alt="Logo Prefeitura" class="img-responsive">
+                </a>
+            </div>
+            <div class="no-padding logo_nome col-lg-6 col-md-8 hidden-sm hidden-xs">
+                <a href="https://www.terrarica.pr.gov.br/">
+                    <img src="https://www.terrarica.pr.gov.br//images/logo.png" alt="Logo Prefeitura" class="img-responsive">
+                </a>
+            </div>
+            <div class="col-lg-4 col-md-4 hidden-sm hidden-xs no-padding meio-topo">
+                <div id="infos-topo">
+                    <span class="span-topo">
+                        <!-- <i class="fa fa-envelope" aria-hidden="true"></i>  -->
+                        <img src="https://www.terrarica.pr.gov.br//images/vector-01.svg">
+                         Av. Claudio Domingos Soletti, 1120                    </span>
+
+                    <span class="span-topo">
+                        <!-- <i class="fa fa-envelope" aria-hidden="true"></i>  -->
+                        <img src="https://www.terrarica.pr.gov.br//images/vector-03.svg">
+                        (44) 3441-8500                    </span>
+
+                    <span class="span-topo">
+                        <!-- <i class="fa fa-envelope" aria-hidden="true"></i>  -->
+                        <img src="https://www.terrarica.pr.gov.br//images/vector-04.svg">
+                        contato@terrarica.pr.gov.br                    </span>
+                </div>
+                <div class="rede-social-topo">
+
+                     <p>Redes Sociais </p> 
+
+                    <div class="redes-topo">
+                        <a href="https://instagram.com/prefeituradeterrarica?igshid=MzRlODBiNWFlZA==" target="_blank">
+                            <i class="fa fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/prefeituradeterrarica?mibextid=ZbWKwL" target="_blank">
+                            <i class="fa fa-facebook-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-2 hidden-xs hidden-sm hidden-md" logo-topo>
+                <div class="">
+                    <header></header>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div> <div class="container-fluid container-menu no-padding">
+     <div class="container no-padding">
+         <div class="row row-menu no-padding">
+             <nav class="col-lg-12 col-xs-12 no-padding">
+                 <div id="nav-principal" class="navbar col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding" role="navigation">
+                     <div class="navbar-header hidden-lg hidden-md hidden-sm col-xs-12">
+                         <button type="button" onclick="exibirFormulario(true)" style="margin-left: 15px; float: left;" class="btn-pesquisa hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa">
+                             <span class="glyphicon glyphicon-search" style="color: #FFF; font-size: 20px; line-height: 37px;"></span>
+                         </button>
+                         <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#menu-principal" style="border-color: #FFF !important;">
+                             <span class="icon-bar"></span>
+                             <span class="icon-bar"></span>
+                             <span class="icon-bar"></span>
+                         </button>
+                     </div>
+                     <div class="collapse navbar-collapse  col-lg-12 col-md-12 col-sm-12 col-xs-12" id="menu-principal" style="padding: 0;width: 100%">
+                         <ul class="navbar-nav alinhamentoMenu" id="navbar-top" style="margin: 0;">
+                             <li class="li_menor col-lg-menu hidden-xs" id="li_menu">
+                                 <a class="link-menu home" href="https://www.terrarica.pr.gov.br/ ">
+                                     <!-- <i class="fa fa-home" aria-hidden="true"></i> -->
+                                     <img src="https://www.terrarica.pr.gov.br//images/vector-06.svg">
+                                 </a>
+                             </li>
+                             <li class="dropdown">
+                                 <a href="" class="dropdown-toggle menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="bounceIn">
+                                     GEST&Atilde;O ATUAL<i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                                     <img class="hidden-xs" src="https://www.terrarica.pr.gov.br//images/vector-07.svg">
+                                 </a>
+                                 <ul class="dropdown-menu dropdownhover-bottom">
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+                                     </li>
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                     </li>
+                                 </ul>
+                             </li>
+                             <li class="hidden-sm hidden-xs">
+                                 <span class="pipe-menu"></span>
+                             </li>
+                             <li class="dropdown">
+                                 <a href="" class="dropdown-toggle menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="bounceIn">
+                                     SECRETARIAS
+                                     <i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                                     <img class="hidden-xs" src="https://www.terrarica.pr.gov.br//images/vector-07.svg">
+                                 </a>
+                                 <ul class="dropdown-menu dropdownhover-bottom">
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=2042">
+                                                 Administrativo                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=2043">
+                                                 Assist&ecirc;ncia Social                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3371">
+                                                 Controladoria                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3477">
+                                                 Diretoria da Agricultura                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3478">
+                                                 Diretoria da Ind&uacute;stria e Com&eacute;rcio                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3980">
+                                                 Diretoria do Meio Ambiente                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3476">
+                                                 Distrital                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=2047">
+                                                 Educa&ccedil;&atilde;o e Cultura                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3470">
+                                                 Esporte                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3359">
+                                                 Gabinete                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3373">
+                                                 Prefeito                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3370">
+                                                 Procuradoria                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=2044">
+                                                 Sa&uacute;de                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3473">
+                                                 Secretaria Municipal de Obras, Via&ccedil;&atilde;o e Servi&ccedil;os Urbanos                                             </a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368svb0&id=3471">
+                                                 Turismo e lazer                                             </a>
+                                         </li>
+                                                                      </ul>
+                             </li>
+                             <li class="hidden-sm hidden-xs">
+                                 <span class="pipe-menu"></span>
+                             </li>
+                             <li class="dropdown">
+                                 <a href="" class="dropdown-toggle menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="bounceIn">
+                                     SERVI&Ccedil;OS
+                                     <i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                                     <img class="hidden-xs" src="https://www.terrarica.pr.gov.br//images/vector-07.svg">
+                                 </a>
+                                 <ul class="dropdown-menu">
+                                                                                  <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368agb0" target="_parent">Agenda Cultural</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368avb0" target="_parent">Aniversariantes</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368xab0" target="_parent">Telefones Úteis</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368a2b0" target="_parent">Links Úteis</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368gub0" target="_parent">Guia Comercial</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368z5b0" target="_parent">Galeria de Eventos</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368dwb0" target="_parent">Downloads</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368h7b0" target="_parent">Avisos Públicos</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368ptb0" target="_parent">Pontos Turísticos</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368ppb0" target="_parent">Papéis de Parede</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368cmb0" target="_parent">Conselhos Municipais</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368vnb0" target="_parent">Cursos</a>
+                                             </li>
+                                                                                      <li>
+                                                 <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=53&sessao=2030a21330nt20" target="_parent">Notificações</a>
+                                             </li>
+                                                                                                                   <li>
+                                             <a href="http://www.diariomunicipal.com.br/amp/" target="_blank">Di&aacute;rio Eletr&ocirc;nico</a>
+                                         </li>
+                                                                              <li>
+                                             <a href="http://www.terrarica.pr.gov.br/index.php?sessao=b054603368a1b0" target="_blank">Sala do Empreendedor</a>
+                                         </li>
+                                                                              <li>
+                                             <a href="https://terraricapr.equiplano.com.br:7496/contribuinte/" target="_blank">Atendimento ao Contribuinte</a>
+                                         </li>
+                                     
+                                     <li>
+                                         <a href="https://www1.consignet.com.br/portal/#!/terrarica">Consignet.</a>
+                                     </li>
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368b1b0&id=179">Solicita&ccedil;&atilde;o de Receitas M&eacute;dicas (Uso Cont&iacute;nuo)</a>
+                                     </li>
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368pdb0">Plano Diretor</a>
+                                     </li>
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368b1b0&id=157">Formul&aacute;rios</a>
+                                     </li>
+                                 </ul>
+                             </li>
+                             <li class="hidden-sm hidden-xs">
+                                 <span class="pipe-menu"></span>
+                             </li>
+                             <li class="dropdown">
+                                 <a href="" class="dropdown-toggle menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="bounceIn">IMPRENSA<i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                                     <img class="hidden-xs" src="https://www.terrarica.pr.gov.br//images/vector-07.svg">
+                                 </a>
+                                 <ul class="dropdown-menu dropdownhover-bottom">
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368agb0">Agenda Cultural</a>
+                                     </li>
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                     </li>
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368l0b0">Galeria V&iacute;deos</a>
+                                     </li>
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368ipb0">Informativos</a>
+                                     </li>
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                     </li>
+                                 </ul>
+                             </li>
+                             <li class="hidden-sm hidden-xs">
+                                 <span class="pipe-menu"></span>
+                             </li>
+                             <li class="dropdown">
+                                 <a href="" class="dropdown-toggle menu menu-sem-borda acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="bounceIn">
+                                     CONTATO
+                                     <i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                                     <img class="hidden-xs" src="https://www.terrarica.pr.gov.br//images/vector-07.svg">
+                                 </a>
+                                 <ul class="dropdown-menu">
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368fpb0">Contato</a>
+                                     </li>
+                                     <li>
+                                         <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria</a>
+                                     </li>
+                                     <li>
+                                         <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=53&sessao=6d4e437c9euv6d">Ouvidoria</a>
+                                     </li>
+                                 </ul>
+                             </li>
+                             <li class="hidden-sm hidden-xs">
+                                 <span class="pipe-menu"></span>
+                             </li>
+                             <li class="dropdown">
+                                 <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=e55238a6f0ode5&id_cliente=53" class="dropdown-toggle menu menu-sem-borda acessibilidade" target="_blank">
+                                     ATIVIDADES ESCOLARES
+                                     <i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                                     <!-- <img class="hidden-xs" src="https://www.terrarica.pr.gov.br//images/vector-07.svg"> -->
+                                 </a>
+                             </li>
+                             <li class="hidden-xs">
+                                 <a href="#" class="link-menu dropdown-toggle home acessibilidade" style="padding: 0px" onclick="exibirFormulario(true)" id="li_pesquisa">
+                                     <i id="bt_pesquisa" class="fa fa-search" aria-hidden="true" style="font-size: 24px;"></i>
+                                 </a>
+                             </li>
+                         </ul>
+                     </div>
+                 </div>
+             </nav>
+         </div>
+     </div>
+ </div>
+
+
+
+
+ <div id="conteudo-pesquisa" class="row" style="padding:10px;">
+     <div class="container">
+         <form name="buscanews" class="" action="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+             <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding">
+                 <input type="text" class="form-control" id="ipt-pesquisa" name="busca" placeholder="O que voc&ecirc; procura?" title="Campo pesquisar">
+             </div>
+             <div class="col-lg-offset-0 col-lg-1 col-md-offset-0 col-md-1 col-sm-offset-0 col-sm-1 col-xs-offset-0 col-xs-10">
+                 <button type="submit" class="btn-pesquisa" id="btn-pesquisa" title="BotÃ£o Pesquisar"><span class="glyphicon glyphicon-search"></span></button>
+             </div>
+         </form>
+         <button type="button" onclick="exibirFormulario(false)" class="btn-pesquisa pull-right" title="BotÃ£o Cancelar"><span class="glyphicon glyphicon-remove"></span></button>
+     </div>
+ </div>
+ <!-- <div class="divAcessibilidade hidden-xs hidden-sm">
+    <header></header>
+</div> -->
+      <style>
+    .modal-popup .modal-header {
+      width: 30px;
+      margin: 0 0 0 25%;
+      background: red;
+      border: none;
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 30px;
+    }
+
+    .modal-popup .modal-header button {
+      color: #FFF !important;
+      opacity: 1 !important;
+    }
+
+    @media (min-width: 1300px) {
+      .modal-popup img {
+        width: 50% !important;
+        padding-top: 30px;
+        margin: 0 auto !important;
+      }
+    }
+  </style>
+  <div id="popup-modal_1" class="modal fade modal-popup" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" style="width: 100%;">
+      <div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+        <!-- <span id="timer_popup" style="font-size: 20px; color: #fff">00:08</span> -->
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">x</button>
+        </div>
+        <div class="modal-body" style="padding: 0">
+
+                      <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+              <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=53&sessao=a313336fdbcsa3">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/121126090401_vagas_para_professores_em_terra_rica_png.png" class="img-responsive" style="width: 70%; padding-top: 30px; margin-left: 20%;">
+              </a>
+            </div>
+                  </div>
+      </div>
+    </div>
+  </div>
+
+<div class="container-fluid Banner acessibilidade no-padding">
+    <div class="container banners no-padding">
+        <div class="row hidden-xs no-padding" id="banner-menu" >
+            <div id="banner_principal" class="carousel slide hidden-sm hidden-xs no-padding " data-ride="carousel">
+                
+                                    <ol class="carousel-indicators" >
+                                                <li data-target="#banner_principal" data-slide-to="0" class="active"></li>
+                                                <li data-target="#banner_principal" data-slide-to="1" class=""></li>
+                                                <li data-target="#banner_principal" data-slide-to="2" class=""></li>
+                                                <li data-target="#banner_principal" data-slide-to="3" class=""></li>
+                                                <li data-target="#banner_principal" data-slide-to="4" class=""></li>
+                                                <li data-target="#banner_principal" data-slide-to="5" class=""></li>
+                                                <li data-target="#banner_principal" data-slide-to="6" class=""></li>
+                                                <li data-target="#banner_principal" data-slide-to="7" class=""></li>
+                                                <li data-target="#banner_principal" data-slide-to="8" class=""></li>
+                                            </ol>
+
+                    <a class="banprev" href="#banner_principal" role="button" data-slide="prev">
+                        <!-- <i class="fa fa-angle-left botao-banner" aria-hidden="true"></i> -->
+                        <img class="img-responsive" src="https://www.terrarica.pr.gov.br//images/vector-09.svg">
+                    </a>
+                    <a class="bannext" href="#banner_principal" role="button" data-slide="next">
+                        <!-- <i class="fa fa-angle-right botao-banner" aria-hidden="true"></i> -->
+                        <img class="img-responsive" src="https://www.terrarica.pr.gov.br//images/vector-10.svg">
+                    </a>
+                
+                <div class="carousel-inner">
+                    
+                        <div class="item active">
+                        <a href="https://forms.gle/5KMPbzTwhKZ5oJ9a7" target="_blank">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/080726081654_whatsapp_image_20260708_at_08_12_24_jpeg.jpeg"
+                                title="Lei Aldir Blanc "
+                                class="img-responsive"
+                                style="width: 100%"                            
+                                alt="Lei Aldir Blanc ">
+                        </a>
+                        </div>
+
+                            
+                        <div class="item ">
+                        <a href="https://terraricapr.equiplano.com.br:7496/contribuinte/#/stmIptu2Via/iptuSegundaVia" target="_blank">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/020226142241_opcao_capa_1__png.png"
+                                title="IPTU 2026"
+                                class="img-responsive"
+                                style="width: 100%"                            
+                                alt="IPTU 2026">
+                        </a>
+                        </div>
+
+                            
+                        <div class="item ">
+                        <a href="https://forms.gle/a3WRCTaNNpRwy8eFA" target="_blank">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/270825142323_aldir_blanc_png.png"
+                                title="CONSULTA PUBLICA ALDIR BLANC 2"
+                                class="img-responsive"
+                                style="width: 100%"                            
+                                alt="CONSULTA PUBLICA ALDIR BLANC 2">
+                        </a>
+                        </div>
+
+                            
+                        <div class="item ">
+                        <a href="" target="_blank">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/300725110018_copia_de_iptu_2025__ordem_capa_contracapa_anverso_verso_png.png"
+                                title="HORARIOS DA BALSA"
+                                class="img-responsive"
+                                style="width: 100%"                            
+                                alt="HORARIOS DA BALSA">
+                        </a>
+                        </div>
+
+                            
+                        <div class="item ">
+                        <a href="https://forms.gle/Bme7pmeTMaNV1Ris8" target="_blank">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/040425105429_iptu_2025__ordem_capa_contracapa_anverso_verso_4_png.png"
+                                title="PLANO PLURIANUAL CONSULTA P&Uacute;BLICA"
+                                class="img-responsive"
+                                style="width: 100%"                            
+                                alt="PLANO PLURIANUAL CONSULTA P&Uacute;BLICA">
+                        </a>
+                        </div>
+
+                            
+                        <div class="item ">
+                        <a href="" target="_blank">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/020226142315_contra_capa_2__png.png"
+                                title="DENGUE"
+                                class="img-responsive"
+                                style="width: 100%"                            
+                                alt="DENGUE">
+                        </a>
+                        </div>
+
+                            
+                        <div class="item ">
+                        <a href="" target="_blank">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/050417191149_paranapanema_jpg.jpg"
+                                title="Rio Paranapanema"
+                                class="img-responsive"
+                                style="width: 100%"                            
+                                alt="Rio Paranapanema">
+                        </a>
+                        </div>
+
+                            
+                        <div class="item ">
+                        <a href="" target="_blank">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/100325182925_iptu_2025__ordem_capa_contracapa_anverso_verso_3_png.png"
+                                title="Tr&ecirc;s Morrinhos"
+                                class="img-responsive"
+                                style="width: 100%"                            
+                                alt="Tr&ecirc;s Morrinhos">
+                        </a>
+                        </div>
+
+                            
+                        <div class="item ">
+                        <a href="" target="_blank">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/050417190233_3morrihos_jpg.jpg"
+                                title="Tr&ecirc;s Morrinhos"
+                                class="img-responsive"
+                                style="width: 100%"                            
+                                alt="Tr&ecirc;s Morrinhos">
+                        </a>
+                        </div>
+
+                            
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="container-fluid container-icones">   
+    <div class="container icones-centro no-padding">
+        <div class="row alinha-center">  
+            <div class="icone">
+                <a href="" data-toggle="modal" data-target="#transparenciaModal">
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/vector-11.svg" alt="Icone Tr&acirc;nsparencia">
+                        <figcaption class="acessibilidade3">Portal da <span class="acessibilidade3">Transpar&ecirc;ncia</span> </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+          <div class="icone">
+            <a style="cursor: pointer;" data-toggle="modal" data-target="#modalLegislacao">
+                <figure class="alinha-icon-col">
+                <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/vector-12.svg" alt="Icone Legisla&ccedil;&atilde;o">
+                <figcaption class="acessibilidade3">Legisla&ccedil;&atilde;o <span class="acessibilidade3">Municipal</span></figcaption>
+                </figure>
+            </a>
+            </div>
+
+            <div class="icone">
+                <a href="https://terraricapr.equiplano.com.br:7496/transparencia/contratos" target="_blank">
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/botaocontratos.svg" alt="Icone Licita&ccedil;&otilde;es">
+                        <figcaption class="acessibilidade3">Contratos <span class="acessibilidade3">Aditivos</span></figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icone">
+                <a href="http://www.diariomunicipal.com.br/amp/" target="_blank">
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/diario.svg" alt="Icone Ouvidoria">
+                        <figcaption class="acessibilidade3">Di&aacute;rio <br><span class="acessibilidade3">Eletr&ocirc;nico</span></figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icone">
+                <!-- <a href="http://holerite.pmterrarica.sysmar.com.br/" target="_blank"> -->
+               <a href="https://terraricapr.equiplano.com.br:7496/esportal/srhlogincontrachequebs.carregar.logic" target="_blanck" >
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/vector-14.svg" alt="Icone Di&aacute;rio Oficial">
+                        <figcaption class="acessibilidade3">Holerite <br><span class="acessibilidade3">Online</span></figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icone">
+                
+               <a href="http://terraricaprscp.equiplano.com.br:5496/tramitacaoProcesso/#/abertura-processo/entidade/496" target="_blanck" >
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/protoWeb.svg" alt="Procolo Web">
+                        <figcaption class="acessibilidade3">Protocolo<br><span class="acessibilidade3">Web</span></figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icone">
+                <a href="https://www1.consignet.com.br/portal/#!/terrarica" target="_blank">
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/vector-18-consignet.svg" alt="Acesso Consignet">
+                        <figcaption class="acessibilidade3">Acesso <span class="acessibilidade3">Consignet</span></figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icone">
+                <a href="https://www.esnfs.com.br/" target ="_blank">
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/vector-15.svg" alt="Icone Atos Normativos">
+                        <figcaption class="acessibilidade3">Nota Fiscal <span class="acessibilidade3">Eletr&ocirc;nica</span> </figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icone">
+                <a href="https://terraricapr.equiplano.com.br:7496/contribuinte/#/" target ="_blank">
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/contribuinte.svg" alt="Icone Atos Normativos">
+                        <figcaption class="acessibilidade3">Atendimento <span class="acessibilidade3">Contribuinte</span> </figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icone">
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=53&sessao=aa303a2fa4uvaa" target="_blank">
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/vector-16.svg" alt="Icone Ouvidoria">
+                        <figcaption class="acessibilidade3">Acesso <br><span class="acessibilidade3">Ouvidoria</span></figcaption>
+                    </figure>
+                </a>
+            </div>
+           <!-- <div class="icone">
+                <a href="http://itr.vast.com.br/admin.php" target="_blank">
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/itr.svg" alt="Icone Ouvidoria">
+                        <figcaption class="acessibilidade3">Cadastro <br><span class="acessibilidade3">Rural</span></figcaption>
+                    </figure>
+                </a>
+            </div> -->
+            <div class="icone">
+                <a href="https://radardatransparencia.atricon.org.br/" target="_blank">
+                    <figure class="alinha-icon-col">
+                        <img class="img-acesso-rapido" src="https://www.terrarica.pr.gov.br//images/radar-terrarica.svg" alt="Radar">
+                        <figcaption class="acessibilidade3">Radar da <br><span class="acessibilidade3">Transpar&ecirc;ncia</span></figcaption>
+                    </figure>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+        <!-- Modal Transparencia -->
+        <div id="transparenciaModal" class="modal fade" role="dialog">
+            <div class="modal-dialog">
+
+                <!-- Modal content-->
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                        <h4 class="modal-title">Transpar&ecirc;ncia</h4>
+                    </div>
+                    <div class="modal-body">
+                        <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=53" target="_blank">Portal da Transpar&ecirc;ncia do Munic&iacute;pio</a>
+                        <br>
+                        &nbsp;
+                        <br>
+                        <a href="https://terraricapr.equiplano.com.br:7496/transparencia/" target="_blank">Portal da Transpar&ecirc;ncia do Fundo de Previd&ecirc;ncia</a>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+      <div class="modal fade" id="modalLegislacao" role="dialog">
+          <div class="modal-dialog">
+
+            <!-- Modal content-->
+            <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Legisla&ccedil;&atilde;o</h4>
+            </div>
+            <div class="modal-body">
+                <p><a href="https://leismunicipais.com.br/camara/pr/terra-rica" target="_blank">Leis Municipais</a></p>
+                <br>
+                <p><a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=53&sessao=d62f2e2eb7ljd6&tela=atos&tipo=3,4,5,22,23,32,50,14" target="_blank">
+                Decretos, Portarias, Editais, Atos Normativos</a></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>        
+            </div>
+
+        </div>
+        </div><div class="container-fluid Noticias acessibilidade no-padding">
+    <div class="container" id="containerNoticia">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12" style="padding: 0;">
+                <div class="col-xs-12 texto-icones acessibilidade">
+                    <p class="acessibilidade2">NOT&Iacute;CIAS</p>
+                </div>
+            </div>
+                        <div class="row noticias">
+                <div class="col-lg-8 col-sm-12 col-xs-12 noticias-destaque">
+
+                    <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                                    <div class="item">
+                                <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481165">
+                                    <figure>
+                                                                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/010726145920_whatsapp_image_20260701_at_14_43_44_jpeg.jpeg" alt="Campanha de vacina&ccedil;&atilde;o contra raiva - Castrapet e IAT">
+                                        <figcaption class="acessibilidade2">Campanha de vacina&ccedil;&atilde;o contra raiva - Castrapet e IAT</figcaption>
+                                    </figure>
+                                </a>
+                            </div>
+                                                    <div class="item">
+                                <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368vfb0&id=1480772">
+                                    <figure>
+                                                                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/160626170050_castrapet_fotos__png.png" alt="CASTRAPET PARAN&Aacute; ">
+                                        <figcaption class="acessibilidade2">CASTRAPET PARAN&Aacute; </figcaption>
+                                    </figure>
+                                </a>
+                            </div>
+                                                    <div class="item">
+                                <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368vfb0&id=1480233">
+                                    <figure>
+                                                                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/030626150859_whatsapp_image_20260603_at_09_35_40_jpeg.jpeg" alt="MAIO LARANJA - A LUTA CONTRA O ABUSO CONTRA A CRIAN&Ccedil;A E O ADOLESCENTE ">
+                                        <figcaption class="acessibilidade2">MAIO LARANJA - A LUTA CONTRA O ABUSO CONTRA A CRIAN&Ccedil;A E O ADOLESCENTE </figcaption>
+                                    </figure>
+                                </a>
+                            </div>
+                                                    <div class="item">
+                                <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368vfb0&id=1475921">
+                                    <figure>
+                                                                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/281125092830_rosa_aquarela_florescer_citrus_vinho_rotulo_png.png" alt="INSCRI&Ccedil;&Otilde;ES ABERTAS - EDITAL DE CHAMAMENTO P&Uacute;BLICO PARA PARA ESPET&Aacute;CULO DE NATAL">
+                                        <figcaption class="acessibilidade2">INSCRI&Ccedil;&Otilde;ES ABERTAS - EDITAL DE CHAMAMENTO P&Uacute;BLICO PARA PARA ESPET&Aacute;CULO DE NATAL</figcaption>
+                                    </figure>
+                                </a>
+                            </div>
+                                                    <div class="item">
+                                <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368vfb0&id=1471532">
+                                    <figure>
+                                                                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/030625145016_10img2931jpg_jpg.jpg" alt="5 DE JUNHO: DIA DO MEIO  AMBIENTE ">
+                                        <figcaption class="acessibilidade2">5 DE JUNHO: DIA DO MEIO  AMBIENTE </figcaption>
+                                    </figure>
+                                </a>
+                            </div>
+                                            </div>
+
+                </div>
+                <div class="col-lg-4 ultimas-noticias">
+
+                                            <div class="col-xs-12 item-ultimas">
+                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368vfb0&id=1473495">
+                                <figure>
+                                    <img class="item-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/200825084614_nova_logo_sala_do_empreendedor__jpg.jpg" alt="Sala do Empreendedor ">
+                                    <figcaption class="acessibilidade4">Sala do Empreendedor </figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="col-xs-12 item-ultimas">
+                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368vfb0&id=1473478">
+                                <figure>
+                                    <img class="item-ultimas" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/190825160025_2_jpg.jpg" alt="Realiza&ccedil;&atilde;o da pintura na Avenida Claudio Domingo Soletti">
+                                    <figcaption class="acessibilidade4">Realiza&ccedil;&atilde;o da pintura na Avenida Claudio Domingo Soletti</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                    
+                </div>
+                <div class="row">
+                    <div class="col-xs-12 alinhamento" style="margin: 10px 0px 40px 0px;    margin-top:0px;">
+                        <div class="col-md-5 col-xs-8" style="padding: 0;background: #E6E6E6;">
+                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368n5b0">
+                                <p class="acessibilidade" style="padding: 10px;text-align: center; font-weight: 300;color: #000;font-size: 17px;">VER TODAS AS NOT&Iacute;CIAS</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container-fluid container-obras">
+  <div class="container">
+      <div class="row">        
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12" style="padding: 0;">
+            <div class="col-xs-12 texto-icones">
+                <p id="" class="acessibilidade2">GALERIA DE OBRAS</p>
+            </div>
+        </div>
+      </div>  
+            <div class="row obra">   
+        <div class="owl-obra owl-carousel owl-theme owl-loaded owl-drag">
+                        <div class="item">
+                  <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368ovb0&id=3419">
+                      <div class="col-sm-12" style="padding-bottom: 20px;">
+                        <div class="thumbnail">
+                          <div class="caption text-center">
+                            <h4 id="thumbnail-label"class="acessibilidade4">
+                              Rede de Esgoto no Conjunto Santo Ant&ocirc;nio de P&aacute;dua                             </h4>
+                            <div class="position-relative">
+                              <img class="responsive" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/" alt="Rede de Esgoto no Conjunto Santo Ant&ocirc;nio de P&aacute;dua "/>
+                            </div>
+                            <div class="thumbnail-description smaller acessibilidade"></div>
+                            </div>         
+                        </div>
+                      </div>
+                  </a>
+              </div>
+                        <div class="item">
+                  <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368ovb0&id=2664">
+                      <div class="col-sm-12" style="padding-bottom: 20px;">
+                        <div class="thumbnail">
+                          <div class="caption text-center">
+                            <h4 id="thumbnail-label"class="acessibilidade4">
+                              Revitaliza&ccedil;&atilde;o Pra&ccedil;a Padre Eduardo                            </h4>
+                            <div class="position-relative">
+                              <img class="responsive" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/011119155637_praca21_jpg.jpg" alt="Revitaliza&ccedil;&atilde;o Pra&ccedil;a Padre Eduardo"/>
+                            </div>
+                            <div class="thumbnail-description smaller acessibilidade">O projeto foi conquistado com a parceria do prefeito Julio Leite e o senador...</div>
+                            </div>         
+                        </div>
+                      </div>
+                  </a>
+              </div>
+                        <div class="item">
+                  <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368ovb0&id=1914">
+                      <div class="col-sm-12" style="padding-bottom: 20px;">
+                        <div class="thumbnail">
+                          <div class="caption text-center">
+                            <h4 id="thumbnail-label"class="acessibilidade4">
+                              Constru&ccedil;&atilde;o Salas de Aula CMEI Jo&atilde;o Marcos                            </h4>
+                            <div class="position-relative">
+                              <img class="responsive" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/110119165230_img7598_jpg.JPG" alt="Constru&ccedil;&atilde;o Salas de Aula CMEI Jo&atilde;o Marcos"/>
+                            </div>
+                            <div class="thumbnail-description smaller acessibilidade">A Secretaria Municipal de Educa&ccedil;&atilde;o e Cultura ir&aacute; ampliar a...</div>
+                            </div>         
+                        </div>
+                      </div>
+                  </a>
+              </div>
+                        <div class="item">
+                  <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368ovb0&id=1913">
+                      <div class="col-sm-12" style="padding-bottom: 20px;">
+                        <div class="thumbnail">
+                          <div class="caption text-center">
+                            <h4 id="thumbnail-label"class="acessibilidade4">
+                              Cobertura da Escola Municipal Rita de C&aacute;ssia                            </h4>
+                            <div class="position-relative">
+                              <img class="responsive" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/110119164558_img7624_jpg.JPG" alt="Cobertura da Escola Municipal Rita de C&aacute;ssia"/>
+                            </div>
+                            <div class="thumbnail-description smaller acessibilidade">Prefeitura Promove Obras Escola Rita de C&aacute;ssia
+
+Enquanto os alunos...</div>
+                            </div>         
+                        </div>
+                      </div>
+                  </a>
+              </div>
+                        <div class="item">
+                  <a href="https://www.terrarica.pr.gov.br/index.php?sessao=b054603368ovb0&id=1912">
+                      <div class="col-sm-12" style="padding-bottom: 20px;">
+                        <div class="thumbnail">
+                          <div class="caption text-center">
+                            <h4 id="thumbnail-label"class="acessibilidade4">
+                              Recapeamento Ecosul                            </h4>
+                            <div class="position-relative">
+                              <img class="responsive" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/53/110119164008_img7667_jpg.JPG" alt="Recapeamento Ecosul"/>
+                            </div>
+                            <div class="thumbnail-description smaller acessibilidade">Recupera&ccedil;&atilde;o Malha Vi&aacute;ria
+
+A Prefeitura de Terra Rica...</div>
+                            </div>         
+                        </div>
+                      </div>
+                  </a>
+              </div>
+            
+        </div>     
+      </div>              
+  </div>
+</div>
+    <div class="row row-hr" style="background:#008001; padding-bottom: 50px;">
+    <div class="row no-padding" style="background-color:#008001" >
+        <div class="container no-padding" id="rodape" style=" border-bottom: 1px solid #FFFFFF">
+            <div class="col-lg-12 text-center">
+                <p  style="color: #FFFFFF; padding-top: 15px; padding-bottom: 15px; font-weight: 600;" class="acessibilidade">Hor&aacute;rio de atendimento: de segunda a sexta das 7h30m &agrave;s 11h30m e das 13h &agrave;s 17h</p>
+            </div> 
+        </div> 
+    </div> 
+
+    
+    <div class="container">
+        <div class="col-lg-12 col-xs-12 hidden-sm hidden-xs " id="rodape">
+            <div id="rodape_geral">
+                <div id="links_rodape" style="margin-top: 50px" >
+                    <table class="col-lg-12 col-xs-12">
+                        <tr>
+                            <td class="col-lg-2 col-md-2 col-sm-2" style="vertical-align: text-top; padding: 0">
+                                <ul class="titulo_links justificado" style="padding-bottom: 10px"><p class="tituloRodape acessibilidade">O MUNIC&Iacute;PIO</p>
+                                                                    <li><a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368ncb0&id=1763">Bandeira</a></li>
+                                                                        <li><a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368ncb0&id=1762">Bras&atilde;o</a></li>
+                                                                        <li><a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368ncb0&id=1764">Hist&oacute;ria</a></li>
+                                                                    </ul>
+                            </td>                      
+                           
+                            <td class="col-lg-2 col-md-2 col-sm-2" style="vertical-align: text-top; padding: 0">
+                                <ul class="titulo_links  justificado" style="padding-bottom: 10px;"><p class="tituloRodape acessibilidade">GEST&Atilde;O ATUAL</p>
+                                    <li ><a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a></li>
+                                    <li><a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+                                </ul>
+                            </td>
+
+                            <td class="col-lg-2 col-md-2 col-sm-2" style="vertical-align: text-top; padding: 0">
+                                <ul class="titulo_links justificado" colspan="2" style="padding-bottom: 10px"><p class="tituloRodape acessibilidade">SECRETARIAS</p>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=2042">Administrativo</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=2043">Assist&ecirc;ncia Social</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3371">Controladoria</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3477">Diretoria da Agricultura</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3478">Diretoria da Ind&uacute;stria e Com&eacute;rcio</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3980">Diretoria do Meio Ambiente</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3476">Distrital</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=2047">Educa&ccedil;&atilde;o e Cultura</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3470">Esporte</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3359">Gabinete</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3373">Prefeito</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3370">Procuradoria</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=2044">Sa&uacute;de</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3473">Secretaria Municipal de Obras, Via&ccedil;&atilde;o e Servi&ccedil;os Urbanos</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368svb0&id=3471">Turismo e lazer</a>
+                                    </li>
+                                                                </ul>
+                            </td>
+                            
+                            <td class="col-lg-2 col-md-2 col-sm-2" style="vertical-align: text-top; padding: 0">
+                                <ul class="titulo_links  justificado" colspan="2" style="padding-bottom: 10px"><p class="tituloRodape acessibilidade">SERVI&Ccedil;OS</p>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368agb0" target="_blank">Agenda Cultural</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368avb0" target="_blank">Aniversariantes</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368xab0" target="_blank">Telefones Úteis</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368a2b0" target="_blank">Links Úteis</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368gub0" target="_blank">Guia Comercial</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368z5b0" target="_blank">Galeria de Eventos</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368dwb0" target="_blank">Downloads</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368h7b0" target="_blank">Avisos Públicos</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368ptb0" target="_blank">Pontos Turísticos</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368ppb0" target="_blank">Papéis de Parede</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368cmb0" target="_blank">Conselhos Municipais</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368vnb0" target="_blank">Cursos</a>
+                                        </li>
+                                                                        <li>
+                                            <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368t1b0" target="_blank">Notificações</a>
+                                        </li>
+                                                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368a4b0" target="_blank">E-mails &Uacute;teis</a>
+                                    </li>
+                                </ul>
+                            </td>                           
+
+                            <td class="col-lg-2 col-md-2 col-sm-2" style="vertical-align: text-top; padding: 0">
+                                <ul class="titulo_links justificado" colspan="2" style="padding-bottom: 10px"><p class="tituloRodape acessibilidade">IMPRENSA</p>
+                                <li>
+                                    <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368agb0">Agenda Cultural</a>
+                                </li>
+                                <li>
+                                    <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+                                <li>
+                                    <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368l0b0">Galeria V&iacute;deos</a>
+                                </li>
+                                <li>
+                                    <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368ipb0">Informativos</a>
+                                </li>
+                                <li>
+                                    <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                </li>
+                                </ul>
+                            </td>
+                
+                            <td class="col-lg-2 col-md-2 col-sm-2" style="vertical-align: text-top; padding: 0">
+                                <ul class="titulo_links justificado" colspan="2" style="padding-bottom: 10px"><p class="tituloRodape acessibilidade">CONTATO</p>
+                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368ctb0" >Fale Conosco</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.terrarica.pr.gov.br//index.php?sessao=b054603368gfb0">Controladoria</a>
+                                    </li>
+                                    <li>
+                                        <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=53&sessao=6d4e437c9euv6d" target="_blank">Ouvidoria</a>
+                                    </li>
+                                </ul>
+                                <a href="http://webmail.terrarica.pr.gov.br/" target="_blank"><ul class="titulo_links justificado" colspan="2" style="padding-bottom: 10px"><p class="tituloRodape acessibilidade">WEBMAIL</p></ul></a>
+                            </td>
+                        </tr>                        
+                    </table>
+                </div>
+            </div>              
+        </div>
+    </div>
+</div>
+
+
+<div class="row" style="background-color: #FFFFFF;">
+    <div class="container"  id="rodape-inferior">
+        <div class="col-lg-4 col-md-5 col-sm-12 col-xs-12 alinhamento" style="padding-bottom:10px; padding-top:10px;">
+            <p class="no-margin acessibilidade" style="color: #000; text-align: center; line-height: 30px;font-size: 12px;font-weight: 500;">
+                &Uacute;ltima Atualiza&ccedil;&atilde;o do site:&nbsp &nbsp02/12/2026 12:27:40            </p>
+        </div>
+        <div class="col-lg-6 col-md-5 col-sm-12 col-xs-12 alinhamento" style="padding-bottom:10px; padding-top:10px;">
+            <div class="col-md-3 hidden-sm hidden-xs alinhamento">
+                <p style="color: #000; padding-right: 10px; font-size: 16px; letter-spacing: 1px" class="acessibilidade">DOWNLOADS</p>
+            </div>
+            <div class="hidden-sm hidden-xs">
+                <span class="pipe-menu-footer"></span>
+            </div> 
+            <div class="col-lg-3 col-md-2 col-sm-3 col-xs-4 alinhamento" id="logo_google-play" style="padding: 0; justify-content: flex-end">
+                <a href="http://ingadigital.com.br" target="_blank"><img class="img-responsive" src="https://www.terrarica.pr.gov.br//images/appstore.svg"/></a>
+            </div>
+            <div class="col-lg-3 col-md-2 col-sm-3 col-xs-4 alinhamento" id="logo_app-store" style="padding-right: 0; justify-content: flex-start">
+                <a href="http://ingadigital.com.br" target="_blank"><img class="img-responsive" src="https://www.terrarica.pr.gov.br//images/googleplay.svg"/></a>
+            </div>
+        </div>
+        
+        <div class="col-lg-2 col-md-1 col-sm-2 col-xs-2 alinhamento" id="logo_inga" style="padding: 10px 0px;">
+            <a href="http://ingadigital.com.br" target="_blank"><img class="img-responsive" src="https://www.terrarica.pr.gov.br//images/vector-17.svg"/></a>
+        </div>
+    </div>
+</div>    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v4.0"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.0/dist/jquery.validate.js"></script>
+    <!-- <script src="https://cdnjs.com/libraries/jquery.mask"></script> -->
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.maskedinput-1.1.2.js"></script>
+
+    <script type="text/javascript" src="https://www.terrarica.pr.gov.br//js/bootstrap-dropdownhover.min.js"></script>
+    <script type="text/javascript" src="https://www.terrarica.pr.gov.br//js/owl.carousel.min.js"></script>
+    <script type="text/javascript" src="https://www.terrarica.pr.gov.br//js/main.js"></script>
+    <script type="text/javascript" src="https://www.terrarica.pr.gov.br/js/rafaelmln_acessibilidade.js"></script>
+    <script src="https://www.terrarica.pr.gov.br//cookie/main.js"></script>
+
+    <!-- SCRIPT DO MODAL -->
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $('#popup-modal_1').modal('show');
+            $('#popup-modal_2').modal('show');
+            $('#popup-modal_3').modal('show');
+            $('#popup-modal_4').modal('show');
+        });
+    </script>
+    <!-- SCRIPT DO MODAL -->
+    <script type="text/javascript">
+        /*IniciaÃ§Ã£o e configuraÃ§Ã£o da biblioteca de acessibilidade*/
+        $(document).ready(function() {
+            $('header').rafaelmln_acessibilidade({
+                'color': '#4F5B6A', //cor dos textos
+                'background': 'transparent', //cor de fundo da barra de acessibilidade
+                'item_menuprincipal': true, //adicionar ou nÃ£o item de acesso rÃ¡pido ao menu [true|false]
+                'elemento_menuprincipal': '#menu ul>li>a', //caso o item de acesso rÃ¡pido ao menu seja requerido, indicar ...
+                'item_busca': false, //adicionar ou nÃ£o item de acesso rÃ¡pido a busca do site [true|false]
+                'item_conteudocentral': true, //adicionar ou nÃ£o item de acesso rÃ¡pido ao conteÃºdo principal do site [true|false]
+                'item_altocontraste': true, //adicionar ou nÃ£o item de alto contraste [true|false]
+                'elemento_busca': '#ipt-pesquisa',
+                'elemento_conteudocentral': '.icones-centro',
+                'estilo_altocontraste': 'https://www.terrarica.pr.gov.br//css/contraste.css',
+            });
+        });
+    </script>
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $(".owl-carousel").owlCarousel({
+                navigation: false,
+                nav: true,
+                autoplay: true,
+                autoWidth: false,
+                slideBy: 1,
+                dots: true,
+                margin: 0,
+                loop: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    }
+                }
+            });
+        });
+
+       
+        function openNav() {
+            document.getElementById("pesquisa").style.height = "100%";
+        }
+
+        function closeNav() {
+            document.getElementById("pesquisa").style.height = "0%";
+        }
+
+        function playerSessao() {
+            var width = 360;
+            var height = 80;
+            var left = (screen.width - width) / 2;
+            var top = ((screen.height - height) / 2) - 30;
+            window.open('https://www.terrarica.pr.gov.br//player_sessao.php', 'at', 'height=' + height + ', width=' + width + ',status=no, toolbar=no, resizable=no, scrollbars=no, minimizable=no, left=' + left + ', top=' + top);
+        }
+        (function(i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r;
+            i[r] = i[r] || function() {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date();
+            a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0];
+            a.async = 1;
+            a.src = g;
+            m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', '', 'auto');
+        ga('send', 'pageview');
+    </script>
+    <script type="text/javascript">
+        $(document).ready(function() {
+
+            function showAnimateLateral(element) {
+                var descriptionElement = element.getElementsByClassName("description")[0];
+                var prevWidth = "50px"
+                descriptionElement.style.visibility = "hidden";
+                descriptionElement.style.display = "block";
+                element.style.width = 'auto'
+                var endWidth = getComputedStyle(element).width
+                element.style.width = prevWidth
+                element.offsetWidth // force repaint
+                element.style.transition = 'width .1s ease-in-out'
+                element.style.width = endWidth
+                element.addEventListener('transitionend', function transitionEnd(event) {
+                    if (event.propertyName == 'width') {
+                        element.style.transition = ''
+                        element.style.width = 'auto'
+                        descriptionElement.style.visibility = "visible";
+                        element.removeEventListener('transitionend', transitionEnd, false)
+                    }
+                }, false)
+            }
+
+            function hideAnimateLateral(element) {
+                var descriptionElement = element.getElementsByClassName("description")[0];
+                element.style.width = getComputedStyle(element).width
+                element.style.transition = 'width .1s ease-in-out'
+                element.offsetWidth // force repaint
+                element.style.width = '50px'
+                descriptionElement.style.display = "none";
+            }
+
+            $('#menu-lateral li').mouseenter(function() {
+                var element = document.getElementById('menu-lateral').children[0].children[$(this).index()];
+                showAnimateLateral(element);
+            }).mouseleave(function() {
+                var element = document.getElementById('menu-lateral').children[0].children[$(this).index()];
+                hideAnimateLateral(element);
+            });
+            $("#menu-lateral").mouseleave(function() {
+                $(this).find('li').each(function(index) {
+                    hideAnimateLateral(document.getElementById('menu-lateral').children[0].children[$(this).index()]);
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

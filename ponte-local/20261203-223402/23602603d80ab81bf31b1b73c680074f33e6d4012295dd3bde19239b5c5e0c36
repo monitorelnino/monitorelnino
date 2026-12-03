@@ -1,0 +1,2126 @@
+
+<!doctype html>
+<html>
+    <head>
+            <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prefeitura de Santa Tereza do oeste</title>
+
+    <link rel="shortcut icon" href="/imagens/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="/imagens/favicon.ico" type="image/x-icon">
+
+    <meta name="generator" content="">
+    <meta name="description" content="Prefeitura de Santa Tereza do este">
+    <meta name="abstract" content="Prefeitura de Santa Tereza do oeste">
+    <meta name="keywords" content="Prefeitura de Santa Tereza do oeste">
+
+
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="http://santatereza.pr.gov.br/site/" rel="canonical">
+
+    <!-- Bootstrap core CSS -->
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/variaveis.css" rel="stylesheet">
+
+    <!-- Owl Stylesheets -->
+    <link rel="stylesheet" href="/js/owlcarousel/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="/js/owlcarousel/assets/owl.theme.default.min.css">
+
+    <!-- Material Design Bootstrap -->
+    <link href="/css/mdb.min.css" rel="stylesheet">
+
+    <!-- Css Stylo Geral -->
+    <link href="/css/style.css" rel="stylesheet">
+    <link href="/css/modules/topo.css" rel="stylesheet">
+    <link href="/css/modules/responsive.css" rel="stylesheet">
+    <link href="/css/modules/home-servicos.css" rel="stylesheet">
+    <link href="/css/modules/footer.css" rel="stylesheet">
+
+    <link href="/css/front/default.header.acessibilidade.css" type="text/css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Raleway:300,400,500,600,700,800,900" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Raleway" rel="stylesheet"> 
+
+
+    <link href="/css/front/default.header.acessibilidade.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/home.eventos.css" type="text/css" rel="stylesheet">
+    <link href="/css/modules/barra-titulos-internas.css" type="text/css" rel="stylesheet">
+
+    <link href="/css/front/modulos/noticias.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/obras.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/secretarias.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/licitacao.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/gabinete.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/turismo.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/faq.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/contato.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/concursos.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/entidades.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/legislacao.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/chamamento.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/termo.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/parceria.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/atos.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/boletins.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/eventos.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/home.eventos.css" type="text/css" rel="stylesheet">
+    <link href="/css/front/modulos/home.obras.css" type="text/css" rel="stylesheet">
+
+    <link href="/header/assets/header.css" type="text/css" rel="stylesheet">
+    <link href="/footer/assets/footer.css" type="text/css" rel="stylesheet">
+
+    <!-- SCRIPTS -->
+    <!-- JQuery -->
+    <script type="text/javascript" src="/js/newsite/jquery-3.3.1.min.js"></script>
+    <!-- Bootstrap tooltips -->
+    <script type="text/javascript" src="/js/newsite/popper.min.js"></script>
+    <!-- Bootstrap core JavaScript -->
+    <script type="text/javascript" src="/js/newsite/bootstrap.min.js"></script>
+    <!-- MDB core JavaScript -->
+    <script type="text/javascript" src="/js/newsite/mdb.min.js"></script>
+
+    <!-- javascript -->
+    <script src="/js/owlcarousel/owl.carousel.js"></script>
+
+    <script src="/js/open-search/open-search.js" type="text/javascript"></script>
+
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+    <script src="/bootstrap/dist/js/ie10-viewport-bug-workaround.js" type="text/javascript"></script>
+
+    <script src="/js/menu.js" type="text/javascript"></script>
+    
+    <link href="/js/slider-pro-master/css/slider-pro.css" rel="stylesheet" type="text/css"/>
+    <script src="/js/slider-pro-master/js/jquery.sliderPro.js" type="text/javascript"></script>
+    <link href="/js/slider-pro-master/css/examples.css" rel="stylesheet" type="text/css"/>
+
+    <!-- Mensagem deslizante de mensagens -->
+    <script type="text/javascript" src="/js/jquery-sliding-message/jquery.slidingmessage.js"></script>
+    <script type="text/javascript" src="/js/jquery-sliding-message/showMsg.js"></script>
+    <script type="text/javascript" src="/js/jquery.validate.js"></script>
+    <script type="text/javascript" src="/js/jquery.form.js"></script>
+    <script src="/js/acessibilidade/acessibilidade.jquery.js" type="text/javascript"></script>
+    <!-- Fim Mensagem deslizante de mensagens -->
+    
+    <script type="text/javascript">
+        $(function(){   
+             var nav = $('#menuHeader');   
+             $(window).scroll(function () { 
+                 if ($(this).scrollTop() > 30) { 
+                     nav.addClass("menu-fixo");
+                 } else { 
+                     nav.removeClass("menu-fixo");
+                 } 
+             });  
+         });
+     </script>
+
+    <!-- Script Geral -->
+
+    <script type="text/javascript">
+        var popOverSettings = {
+            container: 'body',
+            html: true,
+            selector: '.checksum-info',
+            trigger: 'focus'
+        };
+        $(document).ready(function ($) {
+            "use strict";
+            /*-------------------------------------------------*/
+            /* =  Search animation
+             /*-------------------------------------------------*/
+            var searchToggle = $('.open-search-link'),
+                inputAnime = $(".formulario-busca"),
+                body = $('body');
+
+            searchToggle.on('click', function (event) {
+                event.preventDefault();
+
+                if (inputAnime.hasClass('active')) {
+                    inputAnime.addClass('active');
+                } else {
+                    inputAnime.removeClass('active');
+                }
+            });
+
+            body.on('click', function () {
+                inputAnime.removeClass('active');
+            });
+
+            var elemBinds = $('.open-search-link, .formulario-busca');
+            elemBinds.bind('click', function (e) {
+                e.stopPropagation();
+            });
+
+            $(function () {
+                $('[data-toggle="tooltip"]').tooltip()
+            });
+        });
+
+        $(document).ready(function () {
+            $('#banner-principal-home').owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 4000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('.servicos').owlCarousel({
+                loop: false,
+                margin: 20,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('#secretarias-home').owlCarousel({
+                loop: false,
+                margin: 10,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 3
+                    }
+                }
+            });
+            $('#banner-noticias-home').owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('#noticias-home').owlCarousel({
+                loop: true,
+                margin: 15,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('#mais-noticias-home').owlCarousel({
+                loop: true,
+                margin: 15,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 3
+                    }
+                }
+            });
+            $('#banner-fino-home').owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 7000,
+                animateIn: 'fadeIn',
+                animateOut: 'fadeOut',
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('#home-licitacoes').owlCarousel({
+                loop: true,
+                margin: 20,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 10000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('#home-obras').owlCarousel({
+                loop: true,
+                margin: 20,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 10000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 3
+                    }
+                }
+            });
+            $('#home-turismo').owlCarousel({
+                loop: true,
+                margin: 15,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 13000,
+                animateIn: 'fadeIn',
+                animateOut: 'fadeOut',
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('#home-video').owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                autoplay: false,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('#galeria-home').owlCarousel({
+                loop: false,
+                margin: 10,
+                nav: true,
+                dots: true,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 7000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 2
+                    }
+                }
+            });
+            $('#eventos-home').owlCarousel({
+                loop: false,
+                margin: 10,
+                nav: false,
+                dots: true,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 7000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 4
+                    }
+                }
+            });
+            $('#concursos-home').owlCarousel({
+                loop: true,
+                margin: 20,
+                nav: true,
+                dots: true,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 7000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('#vagas-home').owlCarousel({
+                loop: true,
+                margin: 20,
+                nav: true,
+                dots: true,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 7000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('#galeria-imagens-noticiaview').owlCarousel({
+                loop: false,
+                margin: 10,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 7000,
+                responsive: {
+                    0: {
+                        items: 2
+                    },
+                    600: {
+                        items: 2
+                    },
+                    1000: {
+                        items: 4
+                    }
+                }
+            });
+            $('.acessoRapido').owlCarousel({
+                loop: true,
+                margin: 7,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 6000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 3
+                    },
+                    1200: {
+                        items: 7
+                    }
+                }
+            });
+            $('#veja-mais').owlCarousel({
+                loop: true,
+                margin: 5,
+                nav: true,
+                dots: false,
+                responsiveClass: true,
+                autoplay: true,
+                autoplayTimeout: 6000,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    },
+                    1200: {
+                        items: 1
+                    }
+                }
+            });
+            $('#noticias').owlCarousel({
+                loop: false,
+                margin: 0,
+                nav: false,
+                dots: true,
+                responsiveClass: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 1
+                    },
+                    1000: {
+                        items: 1
+                    }
+                }
+            });
+            $('.pagina-transparencia').owlCarousel({
+                loop: false,
+                margin: 0,
+                nav: true,
+                dots: true,
+                responsiveClass: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 3
+                    },
+                    1000: {
+                        items: 4
+                    }
+                }
+            });
+            
+            $('body').popover(popOverSettings);
+            
+            wow = new WOW({
+                boxClass: 'wow', // default
+                animateClass: 'animated', // default
+                offset: 0, // default
+                mobile: true, // default
+                live: true // default
+            });
+            wow.init();
+        });
+    </script>
+    <!-- Script Geral -->
+
+    <!-- Window Locker -->
+    <script type="text/javascript" src="/js/spin/spin.min.js"></script>
+    <script type="text/javascript" src="/js/spin/spin-windowlock/spin-windowlock.js"></script>
+    <!-- /Window Locker -->
+
+    <script type="text/javascript" src="/js/plenus/popup-init.js"></script>
+
+    <style>
+        .wow {
+            visibility: hidden;
+        }
+    </style>
+     
+        <!--<link href="/js/calendario/zabuto_calendar.css" rel="stylesheet" type="text/css"/>
+        <script src="/js/calendario/zabuto_calendar.js"></script>-->
+    </head>
+        
+    <body>
+        <div class="container-fluid">
+    <!-- Exibido em resolução mobile (< 1200px) -->
+    <div class="row d-lg-none"><header id="menuMobile" class="col-12">
+    <div class="row">
+        <div class="col-12">
+            <div class="pull-left">
+                <a href="/" alt="Ir para página inicial">
+                    <img src="/imagens/logoPequena.png" class="logo-mobile img-fluid">
+                </a>
+            </div>
+            <div class="pull-right">
+                <button type="button" class="btn-menu-mobile" data-toggle="collapse" data-target="#collapseMenuMobile" aria-expanded="false" aria-controls="collapseMenuMobile">
+                    <i class="fa fa-fw fa-bars"></i>
+                </button>
+            </div>
+            <div class="pull-right d-none">
+                <button type="button" class="btn-menu-mobile" data-toggle="collapse" data-target="#collapseAcessibilidadeMobile" aria-expanded="false" aria-controls="collapseAcessibilidadeMobile">
+                    <i class="fa fa-fw fa-wheelchair"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapseAcessibilidadeMobile">
+        <div class="row caixa-acessibilidade">
+            <h4 class="col-12 text-center">
+                <span class="fa fa-wheelchair" aria-hidden="true"></span>
+                <span>Opções de acessibilidade</span>
+            </h4>
+            <nav class="col-12">
+                <div class="row">
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <a role="button" class="link-opcao" data-acc-action="fontBigger">
+                            <span class="fa fw-fa fa-search-plus" aria-hidden="true"></span>
+                            <span>Aumentar fonte</span>
+                        </a>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <a role="button" class="link-opcao" data-acc-action="fontSmaller">
+                            <span class="fa fw-fa fa-search-minus" aria-hidden="true"></span>
+                            <span>Reduzir fonte</span>
+                        </a>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <a role="button" class="link-opcao" data-acc-action="toggleContrast">
+                            <span class="fa fw-fa fa-adjust" aria-hidden="true"></span>
+                            <span>Alto contraste</span>
+                        </a>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <a role="button" class="link-opcao" data-acc-action="reset">
+                            <span class="fa fw-fa fa-refresh" aria-hidden="true"></span>
+                            <span>Desfazer opções</span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapseMenuMobile">
+        <div class="row">
+            <nav class="col-12">
+                <ul><li><a href="/" target="_self" class="link-submenu">INICIO</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/" target="_blank" class="link-submenu">GOVERNO DIGITAL</a></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-154" aria-expanded="false" aria-controls="mob-submenu-clps-154">PREFEITURA<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-154"><ul><li><a href="https://santatereza.pr.gov.br/gabinete/" target="_self" class="link-submenu">GABINETE</a></li><li><a href="/pagina/739_PRESTACAO-DE-CONTAS.html" target="_self" class="link-submenu">PRESTAÇÃO DE CONTAS</a></li><li><a href="https://santatereza.pr.gov.br/secretariaView/69_DEPARTAMENTO-DE-CONTROLE-INTERNO.html" target="_self" class="link-submenu">CONTROLADORIA</a></li><li><a href="/pagina/533_PLANO-DIRETOR.html" target="_self" class="link-submenu">PLANO DIRETOR</a></li><li><a href="https://santatereza.pr.gov.br/localizacao/" target="_self" class="link-submenu">LOCALIZAÇÃO</a></li><li><a href="/pagina/690_APRESENTACAO.html" target="_self" class="link-submenu">APRESENTAÇÃO</a></li><li><a href="/pagina/688_HISTORICO.html" target="_self" class="link-submenu">HISTORICO</a></li><li><a href="/pagina/689_HINO-MUNICIPAL.html" target="_self" class="link-submenu">HINO MUNICIPAL</a></li><li><a href="https://cidades.ibge.gov.br/brasil/pr/santa-tereza-do-oeste/panorama" target="_blank" class="link-submenu">POPULAÇÃO</a></li><li><a href="https://www.camarasantatereza.pr.gov.br/camara/membros/exercicio/0" target="_self" class="link-submenu">LEGISLATIVO</a></li></ul></div></li><li><a href="/secretarias/" target="_self" class="link-submenu">SECRETARIAS</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1/" target="_blank" class="link-submenu">TRANSPARÊNCIA</a></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-300" aria-expanded="false" aria-controls="mob-submenu-clps-300">LEIS<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-300"><ul><li><a href="https://santatereza.pr.gov.br/legislacao/?idCategoriaLegislacao=5" target="_self" class="link-submenu">DECRETOS</a></li><li><a href="https://santatereza.pr.gov.br/legislacao/?idCategoriaLegislacao=10" target="_self" class="link-submenu">LEIS</a></li><li><a href="https://santatereza.pr.gov.br/legislacao/?idCategoriaLegislacao=8" target="_self" class="link-submenu">PORTARIAS</a></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-332" aria-expanded="false" aria-controls="mob-submenu-clps-332">ACESSO A INFORMAÇÃO<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-332"><ul><li><a href="/pagina/734_REGULAMENTACAO.html" target="_self" class="link-submenu">REGULAMENTAÇÃO</a></li><li><a href="/pagina/750_LGPD.html" target="_self" class="link-submenu">LGPD</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/requerimento-acesso-a-informacoes" target="_self" class="link-submenu">REQUERIMENTO ONLINE</a></li></ul></div></li></ul></div></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-337" aria-expanded="false" aria-controls="mob-submenu-clps-337">RH<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-337"><ul><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-349" aria-expanded="false" aria-controls="mob-submenu-clps-349">REQUERIMENTOS<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-349"><ul><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/requerimento-geral" target="_blank" class="link-submenu">GERAL</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/requerimento-professores" target="_blank" class="link-submenu">PROFESSORES</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/requerimento-servidores" target="_blank" class="link-submenu">SERVIDORES</a></li></ul></div></li><li><a href="https://santaterezadooeste.flexponto.com/" target="_blank" class="link-submenu">PONTO DIGITAL</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/portal-servidor/" target="_blank" class="link-submenu">MINHA FOLHA</a></li></ul></div></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-166" aria-expanded="false" aria-controls="mob-submenu-clps-166">SERVIÇOS<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-166"><ul><li><a href="/pagina/728_CARTA-DE-SERVICOS.html" target="_self" class="link-submenu">CARTA DE SERVIÇOS</a></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-310" aria-expanded="false" aria-controls="mob-submenu-clps-310">DIÁRIO OFICIAL<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-310"><ul><li><a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1/diario-oficial" target="_blank" class="link-submenu">DIÁRIO OFICIAL NOVO</a></li><li><a href="https://publicacoesmunicipais.com.br/eatos/santaterezadooeste" target="_blank" class="link-submenu">DIÁRIO OFICIAL ANTIGO</a></li></ul></div></li><li><a href="/pagina/800_Defesa-Civil.html" target="_self" class="link-submenu">Defesa Civil</a></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-316" aria-expanded="false" aria-controls="mob-submenu-clps-316">EDITAL<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-316"><ul><li><a href="/pagina/710_CONCURSO-2026.html" target="_self" class="link-submenu">CONCURSO 2026</a></li></ul></div></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-296" aria-expanded="false" aria-controls="mob-submenu-clps-296">ESTRUTURA<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-296"><ul><li><a href="/pagina/720_COMPETENCIAS-ATRIBUICOES.html" target="_self" class="link-submenu">COMPETÊNCIAS/ ATRIBUIÇÕES</a></li><li><a href="/pagina/525_ESTRUTURA-ORGANIZACIONAL.html" target="_self" class="link-submenu">ESTRUTURA ORGANIZACIONAL</a></li><li><a href="/pagina/522_ENDERECOS.html" target="_self" class="link-submenu">ENDEREÇOS</a></li><li><a href="/pagina/528_TELEFONES-DE-CONTATO.html" target="_self" class="link-submenu">TELEFONES DE CONTATO</a></li></ul></div></li><li><a href="https://santatereza.ctmgeo.com.br/mapa/modulos/cadastro-imobiliario/" target="_self" class="link-submenu">GEORREFERENCIAMENTO</a></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-319" aria-expanded="false" aria-controls="mob-submenu-clps-319">HORÁRIO ATENDIMENTO<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-319"><ul><li><a href="#" target="_self" class="link-submenu">EDUCAÇÃO</a></li><li><a href="/pagina/731_SAUDE.html" target="_self" class="link-submenu">SAÚDE</a></li><li><a href="/pagina/721_SECRETARIAS.html" target="_self" class="link-submenu">SECRETARIAS</a></li></ul></div></li><li><a href="/pagina/691_ILUMINACAO-PUBLICA.html" target="_self" class="link-submenu">ILUMINAÇÃO PUBLICA</a></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-327" aria-expanded="false" aria-controls="mob-submenu-clps-327">PESQUISAS SATISFAÇÃO<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-327"><ul><li><a href="/pagina/729_PORTAL.html" target="_self" class="link-submenu">PORTAL</a></li></ul></div></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-324" aria-expanded="false" aria-controls="mob-submenu-clps-324">UFM<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-324"><ul><li><a href="/pagina/727_2026.html" target="_self" class="link-submenu">2026</a></li></ul></div></li><li><a href="/pagina/556_SALA-DO-EMPREENDEDOR.html" target="_self" class="link-submenu">SALA DO EMPREENDEDOR</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/protocolo" target="_blank" class="link-submenu">PROTOCOLO ONLINE</a></li></ul></div></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-8" aria-expanded="false" aria-controls="mob-submenu-clps-8">TRIBUTOS<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-8"><ul><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-345" aria-expanded="false" aria-controls="mob-submenu-clps-345">DECLARAÇÃO<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-345"><ul><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/declaracao-de-encerramento-da-obra-para-fim-tributario" target="_self" class="link-submenu">ISS CONSTRUÇÃO</a></li></ul></div></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/alvara" target="_blank" class="link-submenu">GUIA DE ALVARÁ</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/emissao-de-iptu" target="_self" class="link-submenu">IPTU</a></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-347" aria-expanded="false" aria-controls="mob-submenu-clps-347">REQUERIMENTOS<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-347"><ul><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/requerimento-servicos-tributarios" target="_self" class="link-submenu">GERAL</a></li></ul></div></li><li><a href="/pagina/521_LAUDO-VTN.html" target="_self" class="link-submenu">LAUDO VTN</a></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-281" aria-expanded="false" aria-controls="mob-submenu-clps-281">NOTA ELETRÔNICA<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-281"><ul><li><a href="https://santaterezadooeste.oxy.elotech.com.br/iss/home" target="_self" class="link-submenu">ISS</a></li><li><a href="https://www.nfse.gov.br/EmissorNacional/Login?ReturnUrl=%2fEmissorNacional" target="_blank" class="link-submenu">MEI NACIONAL</a></li></ul></div></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/contribuinte/certidao-negativa" target="_self" class="link-submenu">CERTIDÃO NEGATIVA</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/contribuinte/cadastros?contexto=certidoes&tipo=cpf" target="_self" class="link-submenu">EMISSÃO DE CERTIDÃO</a></li></ul></div></li><li><a role="button" class="link-submenu" data-toggle="collapse" data-target="#mob-submenu-clps-13" aria-expanded="false" aria-controls="mob-submenu-clps-13">CONTATO<i class="fa fa-chevron-down pull-right"></i></a><div class="collapse" id="mob-submenu-clps-13"><ul><li><a href="/contato/" target="_self" class="link-submenu">FALE CONOSCO</a></li><li><a href="/localizacao/" target="_self" class="link-submenu">LOCALIZAÇÃO</a></li><li><a href="/faq/" target="_self" class="link-submenu">PERGUNTAS FREQUENTES</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/ouvidoria" target="_blank" class="link-submenu">OUVIDORIA</a></li><li><a href="/faq" target="_self" class="link-submenu">FAQ</a></li></ul></div></li></ul>            </nav>
+        </div>
+    </div>
+</header>
+</div>
+    <!-- Exibido em resolução desktop (> 1200px) -->
+    <div class="row d-none d-lg-block"><div class="barra-acessibilidade" id="barra-acessibilidade">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="nome">
+                    <div class="icone"><span class="fa fa-wheelchair" aria-hidden="true"></span></div>
+                    Acessibilidade
+                </div>
+                <div class="fontes">
+                    <div class="alterar" id="increaseFont">A+</div>
+                    <div class="alterar" id="decreaseFont">A-</div>
+                </div>
+                <div class="contraste">
+                    <div class="alterar" id="changeColorAcess">Contraste</div>
+                </div>
+                <div class="contraste">
+					<div class="alterar" id="resetFont" id="changeColorDefault"><i class="fa fa-refresh" aria-hidden="true"></i> 
+					Retornar acessibilidade
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="barra barra-topo-info">
+    <div class="container">
+        <div class="topo-info-box">
+            <div class="row">
+                <div class="col-lg-3 col-md-12 col-sm-12">
+                <!--<div class="clima-topo">
+                        <div id="climatempo-icon-container">
+                            <a id="clima-tempo-link" href="https://www.cptec.inpe.br/previsao-tempo/ms/jaraguari" target="_blank">
+                                <span class="clima-title">Previsão do Tempo</span> 
+                                <img class="clima-img" src="/imagens/icontempo/cl.png" id="climatempo-icon" alt=""/>
+                                <span class="clima-temp" id="climatempo-temperatura-container"></span>
+                            </a>
+                        </div>
+                    </div>-->
+                </div>
+                <div class="col-lg-9 col-md-12 col-sm-12">
+                    <ul class="list-menu-topo">
+                        <li class="mapasite">
+                            <a href="/pagina/562_Mapa.html" title="Mapa do Site">
+                                <i class="fa fa-sitemap"></i> 
+                                <!-- <img src="/uploads/diagrama.png" alt="Diagrama"> -->
+                                <div class="descricao">
+                                    Mapa do Site
+                                </div>
+                            </a>
+                        </li>
+                        <li class="acessibilidade">
+                            <a href="#" id="acessibilidade" title="Acessibilidade">
+                                <i class="fa fa-wheelchair"></i> 
+                                <div class="descricao">
+                                    Acessibilidade
+                                </div>
+                            </a>
+                        </li>
+                        <li class="ouvidoria">
+                            <a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/ouvidoria" title="Ouvidoria">
+                                <i class="fa fa-comments"></i> 
+                                <div class="descricao">
+                                    Ouvidoria
+                                </div>
+                            </a>
+                        </li>
+                        <li class="acessoinfo">
+                            <a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/ouvidoria" title="Acesso a Informação">
+                                <i class="fa fa-info-circle"></i> 
+                                <div class="descricao">
+                                    Acesso à Informação
+                                </div>
+                            </a>
+                        </li>
+                        <li class="portaltransp">
+                            <a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1/" title="Portal da Tranparência">
+                                <i class="fa fa-search"></i> 
+                                <div class="descricao">
+                                    Portal da Transparência
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="barra barra-topo-logo">
+    <div class="container">
+        <div class="topo-logo-box">
+            <div class="row">
+                <div class="col-lg-5 col-md-12 col-sm-12 logo-topo">
+                    <a href="/" title="Prefeitura de Santa Tereza Do Oeste">
+                        <img src="/uploads/siteDescricao/logosantatereza.png" class="img-fluid" />
+                    </a>
+<!--                    <a href="https://www.rededecontrole.gov.br/verifique-adesao-pnpc/" title="PNPC">
+                        <img src="/uploads/siteDescricao/PNPC.png" class="img-fluid">
+                    </a>-->
+                </div>
+                <div class="col-7 d-none d-xl-block d-lg-block d-md-none d-xl-none">
+                    <div class="row">
+                        <!--<div class="col-lg-12 col-md-12 col-sm-12">
+                            <ul class="list-menu-topo">
+                                <li class="acessibilidade">
+                                    <a href="#" id="acessibilidade" title="Acessibilidade">
+                                        <i class="fa fa-wheelchair"></i> Acessibilidade
+                                    </a>
+                                </li>
+                                <li class="ouvidoria">
+                                    <a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/ouvidoria" title="Ouvidoria">
+                                        <i class="fa fa-comments"></i> Ouvidoria
+                                    </a>
+                                </li>
+                                <li class="acessoinfo">
+                                    <a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/ouvidoria" title="Acesso a Informação">
+                                        <i class="fa fa-info-circle"></i> &nbsp;Acesso à Informação
+                                    </a>
+                                </li>
+                                <li class="portaltransp">
+                                    <a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1/"
+                                       title="Portal da Tranparência">
+                                       <i class="fa fa-search"></i> &nbsp;Portal da Transparência
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>-->
+                        <div class="col-lg-12 col-md-12 col-sm-12">
+                            <div class="telefone-topo">
+                                (45) 3124-1000 
+                                <div class="icon">
+                                    <i class="fa fa-fw fa-phone"></i> 
+                                    <div class="marcador"></div>
+                                </div>
+                            </div>
+                            <div class="atendimento-topo">
+                                2ª à 6º das 7h às 13h                                <div class="icon">
+                                    <i class="fa fa-fw fa-clock-o" aria-hidden="true"></i>
+                                    <div class="marcador"></div>
+                                </div>
+                            </div>                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="placeholderMenuDesktop" class="container-fluid"><!-- Deixe isso aqui, vlw --></div>
+<header id="menuDesktopFixo" class="container-fluid">
+	<div class="container">
+		<div class="row">
+			<div class="caixa-logo">
+				<a href="/" title="Prefeitura de Santa Tereza Do Oeste">
+					<img src="/imagens/logoPequena.png" class="logo-pequena">
+				</a>
+			</div>
+			<div class="caixa-links">
+				<nav>
+					<ul class="top-level"><li><a href="/" target="_self">INICIO</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/" target="_blank">GOVERNO DIGITAL</a></li><li><a role="button" id="desk-menu-ddown-154" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">PREFEITURA <i class="fa fa-caret-down"></i></a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-menu-ddown-154"><li class=""><a href="https://santatereza.pr.gov.br/gabinete/" target="_self" class="dropdown-item">GABINETE</a></li><li class=""><a href="/pagina/739_PRESTACAO-DE-CONTAS.html" target="_self" class="dropdown-item">PRESTAÇÃO DE CONTAS</a></li><li class=""><a href="https://santatereza.pr.gov.br/secretariaView/69_DEPARTAMENTO-DE-CONTROLE-INTERNO.html" target="_self" class="dropdown-item">CONTROLADORIA</a></li><li class=""><a href="/pagina/533_PLANO-DIRETOR.html" target="_self" class="dropdown-item">PLANO DIRETOR</a></li><li class=""><a href="https://santatereza.pr.gov.br/localizacao/" target="_self" class="dropdown-item">LOCALIZAÇÃO</a></li><li class=""><a href="/pagina/690_APRESENTACAO.html" target="_self" class="dropdown-item">APRESENTAÇÃO</a></li><li class=""><a href="/pagina/688_HISTORICO.html" target="_self" class="dropdown-item">HISTORICO</a></li><li class=""><a href="/pagina/689_HINO-MUNICIPAL.html" target="_self" class="dropdown-item">HINO MUNICIPAL</a></li><li class=""><a href="https://cidades.ibge.gov.br/brasil/pr/santa-tereza-do-oeste/panorama" target="_blank" class="dropdown-item">POPULAÇÃO</a></li><li class=""><a href="https://www.camarasantatereza.pr.gov.br/camara/membros/exercicio/0" target="_self" class="dropdown-item">LEGISLATIVO</a></li></ul></li><li><a href="/secretarias/" target="_self">SECRETARIAS</a></li><li><a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1/" target="_blank">TRANSPARÊNCIA</a></li><li><a role="button" id="desk-menu-ddown-300" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">LEIS <i class="fa fa-caret-down"></i></a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-menu-ddown-300"><li class=""><a href="https://santatereza.pr.gov.br/legislacao/?idCategoriaLegislacao=5" target="_self" class="dropdown-item">DECRETOS</a></li><li class=""><a href="https://santatereza.pr.gov.br/legislacao/?idCategoriaLegislacao=10" target="_self" class="dropdown-item">LEIS</a></li><li class=""><a href="https://santatereza.pr.gov.br/legislacao/?idCategoriaLegislacao=8" target="_self" class="dropdown-item">PORTARIAS</a></li><li class="dropdown-submenu"><a id="desk-submenu-ddown-332" class="dropdown-item">ACESSO A INFORMAÇÃO</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-332"><li class=""><a href="/pagina/734_REGULAMENTACAO.html" target="_self" class="dropdown-item">REGULAMENTAÇÃO</a></li><li class=""><a href="/pagina/750_LGPD.html" target="_self" class="dropdown-item">LGPD</a></li><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/requerimento-acesso-a-informacoes" target="_self" class="dropdown-item">REQUERIMENTO ONLINE</a></li></ul></li></ul></li><li><a role="button" id="desk-menu-ddown-337" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">RH <i class="fa fa-caret-down"></i></a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-menu-ddown-337"><li class="dropdown-submenu"><a id="desk-submenu-ddown-349" class="dropdown-item">REQUERIMENTOS</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-349"><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/requerimento-geral" target="_blank" class="dropdown-item">GERAL</a></li><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/requerimento-professores" target="_blank" class="dropdown-item">PROFESSORES</a></li><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/requerimento-servidores" target="_blank" class="dropdown-item">SERVIDORES</a></li></ul></li><li class=""><a href="https://santaterezadooeste.flexponto.com/" target="_blank" class="dropdown-item">PONTO DIGITAL</a></li><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/portal-servidor/" target="_blank" class="dropdown-item">MINHA FOLHA</a></li></ul></li><li><a role="button" id="desk-menu-ddown-166" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">SERVIÇOS <i class="fa fa-caret-down"></i></a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-menu-ddown-166"><li class=""><a href="/pagina/728_CARTA-DE-SERVICOS.html" target="_self" class="dropdown-item">CARTA DE SERVIÇOS</a></li><li class="dropdown-submenu"><a id="desk-submenu-ddown-310" class="dropdown-item">DIÁRIO OFICIAL</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-310"><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1/diario-oficial" target="_blank" class="dropdown-item">DIÁRIO OFICIAL NOVO</a></li><li class=""><a href="https://publicacoesmunicipais.com.br/eatos/santaterezadooeste" target="_blank" class="dropdown-item">DIÁRIO OFICIAL ANTIGO</a></li></ul></li><li class=""><a href="/pagina/800_Defesa-Civil.html" target="_self" class="dropdown-item">Defesa Civil</a></li><li class="dropdown-submenu"><a id="desk-submenu-ddown-316" class="dropdown-item">EDITAL</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-316"><li class=""><a href="/pagina/710_CONCURSO-2026.html" target="_self" class="dropdown-item">CONCURSO 2026</a></li></ul></li><li class="dropdown-submenu"><a id="desk-submenu-ddown-296" class="dropdown-item">ESTRUTURA</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-296"><li class=""><a href="/pagina/720_COMPETENCIAS-ATRIBUICOES.html" target="_self" class="dropdown-item">COMPETÊNCIAS/ ATRIBUIÇÕES</a></li><li class=""><a href="/pagina/525_ESTRUTURA-ORGANIZACIONAL.html" target="_self" class="dropdown-item">ESTRUTURA ORGANIZACIONAL</a></li><li class=""><a href="/pagina/522_ENDERECOS.html" target="_self" class="dropdown-item">ENDEREÇOS</a></li><li class=""><a href="/pagina/528_TELEFONES-DE-CONTATO.html" target="_self" class="dropdown-item">TELEFONES DE CONTATO</a></li></ul></li><li class=""><a href="https://santatereza.ctmgeo.com.br/mapa/modulos/cadastro-imobiliario/" target="_self" class="dropdown-item">GEORREFERENCIAMENTO</a></li><li class="dropdown-submenu"><a id="desk-submenu-ddown-319" class="dropdown-item">HORÁRIO ATENDIMENTO</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-319"><li class=""><a href="#" target="_self" class="dropdown-item">EDUCAÇÃO</a></li><li class=""><a href="/pagina/731_SAUDE.html" target="_self" class="dropdown-item">SAÚDE</a></li><li class=""><a href="/pagina/721_SECRETARIAS.html" target="_self" class="dropdown-item">SECRETARIAS</a></li></ul></li><li class=""><a href="/pagina/691_ILUMINACAO-PUBLICA.html" target="_self" class="dropdown-item">ILUMINAÇÃO PUBLICA</a></li><li class="dropdown-submenu"><a id="desk-submenu-ddown-327" class="dropdown-item">PESQUISAS SATISFAÇÃO</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-327"><li class=""><a href="/pagina/729_PORTAL.html" target="_self" class="dropdown-item">PORTAL</a></li></ul></li><li class="dropdown-submenu"><a id="desk-submenu-ddown-324" class="dropdown-item">UFM</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-324"><li class=""><a href="/pagina/727_2026.html" target="_self" class="dropdown-item">2026</a></li></ul></li><li class=""><a href="/pagina/556_SALA-DO-EMPREENDEDOR.html" target="_self" class="dropdown-item">SALA DO EMPREENDEDOR</a></li><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/protocolo" target="_blank" class="dropdown-item">PROTOCOLO ONLINE</a></li></ul></li><li><a role="button" id="desk-menu-ddown-8" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">TRIBUTOS <i class="fa fa-caret-down"></i></a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-menu-ddown-8"><li class="dropdown-submenu"><a id="desk-submenu-ddown-345" class="dropdown-item">DECLARAÇÃO</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-345"><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/declaracao-de-encerramento-da-obra-para-fim-tributario" target="_self" class="dropdown-item">ISS CONSTRUÇÃO</a></li></ul></li><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/alvara" target="_blank" class="dropdown-item">GUIA DE ALVARÁ</a></li><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/emissao-de-iptu" target="_self" class="dropdown-item">IPTU</a></li><li class="dropdown-submenu"><a id="desk-submenu-ddown-347" class="dropdown-item">REQUERIMENTOS</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-347"><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/requerimento-servicos-tributarios" target="_self" class="dropdown-item">GERAL</a></li></ul></li><li class=""><a href="/pagina/521_LAUDO-VTN.html" target="_self" class="dropdown-item">LAUDO VTN</a></li><li class="dropdown-submenu"><a id="desk-submenu-ddown-281" class="dropdown-item">NOTA ELETRÔNICA</a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-submenu-ddown-281"><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/iss/home" target="_self" class="dropdown-item">ISS</a></li><li class=""><a href="https://www.nfse.gov.br/EmissorNacional/Login?ReturnUrl=%2fEmissorNacional" target="_blank" class="dropdown-item">MEI NACIONAL</a></li></ul></li><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/contribuinte/certidao-negativa" target="_self" class="dropdown-item">CERTIDÃO NEGATIVA</a></li><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/contribuinte/cadastros?contexto=certidoes&tipo=cpf" target="_self" class="dropdown-item">EMISSÃO DE CERTIDÃO</a></li></ul></li><li><a role="button" id="desk-menu-ddown-13" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">CONTATO <i class="fa fa-caret-down"></i></a><ul class="dropdown-menu" role="menu" aria-labelledby="desk-menu-ddown-13"><li class=""><a href="/contato/" target="_self" class="dropdown-item">FALE CONOSCO</a></li><li class=""><a href="/localizacao/" target="_self" class="dropdown-item">LOCALIZAÇÃO</a></li><li class=""><a href="/faq/" target="_self" class="dropdown-item">PERGUNTAS FREQUENTES</a></li><li class=""><a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/ouvidoria" target="_blank" class="dropdown-item">OUVIDORIA</a></li><li class=""><a href="/faq" target="_self" class="dropdown-item">FAQ</a></li></ul></li><li class="open-search-link"><a role="button" id="btnOpenSearchDesktop"><i class="fa fa-search"></i></a></li></ul>				</nav>
+			</div>
+			<div class="col-12 atendimento">
+				<form class="formulario-busca" method="GET" id="form_pesquisar_home" action="/busca/">
+					<input type="search" placeholder="Pesquisar" name="q"/>
+					<button type="submit">
+						<i class="fa fa-search"></i>
+					</button>
+					<div class="overlay"></div>
+				</form>
+			</div>
+		</div>
+	</div>
+</header>
+</div>
+</div>
+
+<div class="menu-lateral-flutuante">
+    <ul>
+                <li>
+            <a href="https://www.facebook.com/profile.php?id=100015085690388" title="Facebook"><i class="fa fa-facebook"></i></a>
+        </li>
+                        <li>
+            <a href="https://www.youtube.com/channel/UCbFcNYgDjN7Btkyhrf5YtsQ" title="Youtube"><i class="fa fa-youtube"></i></a>
+        </li>
+                        <li>
+            <a href="https://www.instagram.com/santaterezapref/" title="Instagram"><i class="fa fa-instagram"></i></a>
+        </li>
+                    </ul>
+</div>
+
+<script type="text/javascript" src="/header/assets/header.js"></script>        <div class="container-fluid" style="padding-left: 0px; padding-right: 0px;">
+    <div class="row no-gutters">
+        <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 wow fadeInLeft">
+            <div id="banner-home-mobile" class="d-sm-block d-md-block d-lg-none d-xl-none">
+                            </div>
+
+            <div id="banner-home" class="d-none d-sm-none d-md-none d-lg-block d-xl-block">
+                <!-- Banners Slider -->
+<section>
+    <div id="banner-principal-home" class="owl-carousel owl-theme">
+        <div class="item">
+            <a href="https://santatereza.ddns.com.br/site/pagina?slug=selo-ouro-em-transpar-encia-p-ublica">
+                <img class="d-block w-100" src="/uploads/banner/bannersantaterezapntp1920x370.png" alt="Selo Ouro em Transparência Pública" />
+            </a>
+        </div>
+        <div class="item">
+            <a href="#">
+                <img class="d-block w-100" src="/uploads/banner/santa-tereza.jpg" alt="Bem-vindo" />
+            </a>
+        </div>
+        <div class="item">
+            <a href="https://santatereza.ddns.com.br/site/?p=cronograma">
+                <img class="d-block w-100" src="/uploads/banner/coleta.jpg" alt="COLETA SELETIVA" />
+            </a>
+        </div>
+        <div class="item">
+            <a href="https://santatereza.ddns.com.br/site/?p=dengue">
+                <img class="d-block w-100" src="/uploads/banner/dengue_(532).jpg" alt="DENGUE" />
+            </a>
+        </div>
+        <div class="item">
+            <a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/ouvidoria">
+                <img class="d-block w-100" src="/uploads/banner/ouvidoria_(228).jpg" alt="OUVIDORIA" />
+            </a>
+        </div>
+        <div class="item">
+            <a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1/diario-oficial">
+                <img class="d-block w-100" src="/uploads/banner/diario.jpg" alt="DIÁRIO OFICIAL ELETRÔNICO" />
+            </a>
+        </div>
+        <div class="item">
+            <a href="https://santatereza.pr.gov.br/pagina/710_CONCURSO-2026.html">
+                <img class="d-block w-100" src="/uploads/banner/concurso.jpg" alt="Concurso 2026" />
+            </a>
+        </div>
+        <div class="item">
+            <a href="https://santatereza.pr.gov.br/pagina/735_Iptu-2026.html">
+                <img class="d-block w-100" src="/uploads/banner/banneriptu.jpg" alt="Iptu 2026" />
+            </a>
+        </div>
+        <div class="item">
+            <a href="https://wa.me/554531241002?text=Ol%C3%A1%3A%20Bem%20vindo%20a%20Canal%20Atendimento%20Santa%20Tereza!">
+                <img class="d-block w-100" src="/uploads/banner/banneratendimentosantatereza2.png" alt="Atendimento Santa Tereza" />
+            </a>
+        </div>
+    </div>
+</section>
+<!--/.Banners Slider-->            </div>
+        </div>
+    </div>
+</div>
+
+<div class="barra barra-menu-acesso-informacao">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12">
+                <div class="owl-carousel owl-theme acessoRapido">
+    <div class="item">
+        <a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1/licitacoes"  title="Licitações">
+        <div class="bloco">
+            <i class="fa fa-gavel" aria-hidden="true"></i>
+            <div class="texto">
+                Licitações
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/ouvidoria"  target="_blank"  title="OUVIDORIA">
+        <div class="bloco">
+            <i class="fa fa-headphones" aria-hidden="true"></i>
+            <div class="texto">
+                OUVIDORIA
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1"  target="_blank"  title="Portal da Transparência">
+        <div class="bloco">
+            <i class="fa fa-search" aria-hidden="true"></i>
+            <div class="texto">
+                Portal da Transparência
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="/pagina/518_Covid.html"  target="_blank"  title="Informações COVID">
+        <div class="bloco">
+            <i class="fa fa-certificate" aria-hidden="true"></i>
+            <div class="texto">
+                Informações COVID
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="https://publicacoesmunicipais.com.br/eatos/santaterezadooeste"  target="_blank"  title="Diario Oficial">
+        <div class="bloco">
+            <i class="fa fa-building-o" aria-hidden="true"></i>
+            <div class="texto">
+                Diario Oficial
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="https://santatereza.pr.gov.br/pagina/533_Plano-Diretor.html"  title="Plano Diretor">
+        <div class="bloco">
+            <i class="fa fa-file-text-o" aria-hidden="true"></i>
+            <div class="texto">
+                Plano Diretor
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="https://www.dengue.pr.gov.br/Pagina/Boletins-da-Dengue"  target="_blank"  title="Boletins Dengue">
+        <div class="bloco">
+            <i class="fa fa-list-alt" aria-hidden="true"></i>
+            <div class="texto">
+                Boletins Dengue
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="https://santatereza.pr.gov.br/secretariaView/63_SECRETARIA-DE-SAUDE.html"  title="Sercretária de Saúde">
+        <div class="bloco">
+            <i class="fa fa-bus" aria-hidden="true"></i>
+            <div class="texto">
+                Sercretária de Saúde
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="http://c3193prd.cloudmv.com.br/transparency-portal/home"  title="Transparência Saúde">
+        <div class="bloco">
+            <i class="fa fa-ambulance" aria-hidden="true"></i>
+            <div class="texto">
+                Transparência Saúde
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="https://santatereza.pr.gov.br/pagina/511_Educacao.html"  target="_blank"  title="Conselho Municipal">
+        <div class="bloco">
+            <i class="fa fa-bars" aria-hidden="true"></i>
+            <div class="texto">
+                Conselho Municipal
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="/pagina/767_Publicacao-Ata-Reuniao-PNAB-alteracao.html"  title="Lei Aldir Blanc-PNAB">
+        <div class="bloco">
+            <i class="fa fa-star" aria-hidden="true"></i>
+            <div class="texto">
+                Lei Aldir Blanc-PNAB
+            </div>
+        </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="https://santatereza.pr.gov.br/pagina/556_Sala-do-Empreendedor.html"  target="_blank"  title="Sala do Empreendedor">
+        <div class="bloco">
+            <i class="fa " aria-hidden="true"></i>
+            <div class="texto">
+                Sala do Empreendedor
+            </div>
+        </div>
+        </a>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="barra barra-base">
+    <div class="container">
+        <div class="row wow fadeInUp">
+            <!-- Notícias Principais -->
+            <div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 wow fadeInLeft">
+                <h2 class="titulo">
+                    <a href="/noticias/" title="Notícias">
+                        <div class="icone">
+                            <i class="fa fa-newspaper-o"></i>
+                            <span></span>
+                        </div>
+                        Notícias 
+                    </a>
+                </h2>
+                <div class="noticias-principais">
+                    <div id="noticias-home" class="owl-carousel owl-theme noticias">
+                            <div class="item">
+        <a href="/noticiasView/?id=1961" title="Governo Federal fortalece a Cultura por meio da Política Nacional Aldir Blanc">
+            <div class="bloco">
+                <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_800x500_doc6.png')" >
+
+                </div>
+                <div class="base">
+                    <div class="descricao">
+                        <div class="secretaria">
+                            Geral
+                            <span><i class="fa fa-clock-o" aria-hidden="true"></i> 26/11/2026</span>
+                        </div>
+                        <div class="titulo">
+                            Governo Federal fortalece a Cultura por meio da Política Nacional Aldir Blanc
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="/noticiasView/?id=1959" title="FEIRA DO PRODUTOR">
+            <div class="bloco">
+                <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_800x500_indisponivel.jpg')" >
+
+                </div>
+                <div class="base">
+                    <div class="descricao">
+                        <div class="secretaria">
+                            Geral
+                            <span><i class="fa fa-clock-o" aria-hidden="true"></i> 14/11/2026</span>
+                        </div>
+                        <div class="titulo">
+                            FEIRA DO PRODUTOR
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+    </div>
+    <div class="item">
+        <a href="/noticiasView/?id=1957" title="13º RODEIO - FESTA DO PEÃO DE SANTA TEREZA DO OESTE">
+            <div class="bloco">
+                <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_800x500_banner_(421).png')" >
+
+                </div>
+                <div class="base">
+                    <div class="descricao">
+                        <div class="secretaria">
+                            Geral
+                            <span><i class="fa fa-clock-o" aria-hidden="true"></i> 03/11/2026</span>
+                        </div>
+                        <div class="titulo">
+                            13º RODEIO - FESTA DO PEÃO DE SANTA TEREZA DO OESTE
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+    </div>
+                       </div>
+                </div>
+            </div>
+            <div class="col-xl-6 col-lg-6 col-md-12 col-sm-12 wow fadeInLeft">
+                <h2 class="titulo">
+                    <a href="/servicos/" title="Acesso Rápido">
+                        <div class="icone">
+                            <i class="fa fa-newspaper-o"></i>
+                            <span></span>
+                        </div>
+                        Acesso Rápido 
+                    </a>
+                </h2>
+                <ul class="nav nav-tabs" role="tablist">
+    <li class="nav-item" data-toggle="tooltip" data-placement="top" title="Geral">
+        <a href="#tb0" class="nav-link active"
+           id="tab0" data-toggle="tab" role="tab" aria-controls="home"
+           aria-selected="true">Geral</a>
+    </li>
+    <li class="nav-item" data-toggle="tooltip" data-placement="top" title="Saúde">
+        <a href="#tb1" class="nav-link "
+           id="tab1" data-toggle="tab" role="tab" aria-controls="home"
+           aria-selected="true">Saúde</a>
+    </li>
+    <li class="nav-item" data-toggle="tooltip" data-placement="top" title="Tecnologia">
+        <a href="#tb2" class="nav-link "
+           id="tab2" data-toggle="tab" role="tab" aria-controls="home"
+           aria-selected="true">Tecnologia</a>
+    </li>
+    <li class="nav-item" data-toggle="tooltip" data-placement="top" title="Meio Ambiente">
+        <a href="#tb3" class="nav-link "
+           id="tab3" data-toggle="tab" role="tab" aria-controls="home"
+           aria-selected="true">Meio Ambiente</a>
+    </li>
+    <li class="nav-item" data-toggle="tooltip" data-placement="top" title="Educação">
+        <a href="#tb4" class="nav-link "
+           id="tab4" data-toggle="tab" role="tab" aria-controls="home"
+           aria-selected="true">Educação</a>
+    </li>
+    <li class="nav-item" data-toggle="tooltip" data-placement="top" title="Cultura e Turismo">
+        <a href="#tb5" class="nav-link "
+           id="tab5" data-toggle="tab" role="tab" aria-controls="home"
+           aria-selected="true">Cultura e Turismo</a>
+    </li>
+    <li class="nav-item" data-toggle="tooltip" data-placement="top" title="Empreendedor">
+        <a href="#tb6" class="nav-link "
+           id="tab6" data-toggle="tab" role="tab" aria-controls="home"
+           aria-selected="true">Empreendedor</a>
+    </li>
+    <li class="nav-item" data-toggle="tooltip" data-placement="top" title="Assistência Social">
+        <a href="#tb7" class="nav-link "
+           id="tab7" data-toggle="tab" role="tab" aria-controls="home"
+           aria-selected="true">Assistência Social</a>
+    </li>
+</ul>
+<div class="tab-content">
+    <div class="tab-pane fade show active" id="tb0" role="tabpanel" aria-labelledby="tab0">
+        <div class="owl-carousel owl-theme servicos">
+            <div class="item">
+                <div class="row no-gutters">
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1/licitacoes" target="" title="Licitações">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-gavel" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Licitações
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/pagina/528_Telefones-e-Ramais.html" target="" title="LISTA DE TELEFONES">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-volume-control-phone" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        LISTA DE TELEFONES
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/ouvidoria" target="_blank" title="OUVIDORIA">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-headphones" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        OUVIDORIA
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santaterezadooeste.oxy.elotech.com.br/portaltransparencia/1" target="_blank" title="Portal da Transparência">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-search" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Portal da Transparência
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="/pagina/518_Covid.html" target="_blank" title="Informações COVID">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-certificate" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Informações COVID
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade show " id="tb1" role="tabpanel" aria-labelledby="tab1">
+        <div class="owl-carousel owl-theme servicos">
+            <div class="item">
+                <div class="row no-gutters">
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/uploads/pagina/arquivos/programacao-anual-de-saude-2021.pdf" target="" title="PROGRAMAÇÃO 2021">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-taxi" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        PROGRAMAÇÃO 2021
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://www.dengue.pr.gov.br/Pagina/Boletins-da-Dengue" target="_blank" title="Boletins Dengue">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-list-alt" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Boletins Dengue
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/secretariaView/63_SECRETARIA-DE-SAUDE.html" target="" title="Sercretária de Saúde">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-bus" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Sercretária de Saúde
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/uploads/pagina/arquivos/PLANO-DE-SAUDE-2022-2025.pdf" target="" title="Plano municipal de saude 2022-2025">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-address-card-o" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Plano municipal de saude 2022-2025
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="http://c3193prd.cloudmv.com.br/transparency-portal/home" target="" title="Transparência Saúde">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-ambulance" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Transparência Saúde
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade show " id="tb2" role="tabpanel" aria-labelledby="tab2">
+        <div class="owl-carousel owl-theme servicos">
+            <div class="item">
+                <div class="row no-gutters">
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/pagina/750_LGPD.html" target="" title="LGPD">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-align-justify" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        LGPD
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/legislacaoView/?id=3488" target="" title="Estratégia">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-bar-chart" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Estratégia
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/pagina/734_REGULAMENTACAO.html" target="" title="Regulamentação">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-align-center" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Regulamentação
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/legislacaoView/?id=3470" target="" title="Designação">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-angle-double-right" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Designação
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/legislacaoView/?id=3471" target="" title="Gestores">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-angle-double-left" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Gestores
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/legislacaoView/?id=3476" target="" title="Portaria">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-hashtag" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Portaria
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/legislacaoView/?id=3487" target="" title="Assinatura">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-magic" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Assinatura
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade show " id="tb3" role="tabpanel" aria-labelledby="tab3">
+        <div class="owl-carousel owl-theme servicos">
+            <div class="item">
+                <div class="row no-gutters">
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/pagina/687_Parque-Natural-Municipal-Algenir-Antonio-Renosto.html" target="" title="Parque Natural Municipal Algenir Antonio Renosto">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-picture-o" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Parque Natural Municipal Algenir Antonio Renosto
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/poda-de-arvores" target="" title="Poda de Árvores">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-picture-o" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Poda de Árvores
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/coleta-de-volumosos" target="" title="Coleta de volumosos">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-bitbucket" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Coleta de volumosos
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santaterezadooeste.oxy.elotech.com.br/governo-digital/servicos/preservacao-e-recuperacao-de-nascentes" target="" title="Preservação e recuperação de nascentes">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-tree" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Preservação e recuperação de nascentes
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade show " id="tb4" role="tabpanel" aria-labelledby="tab4">
+        <div class="owl-carousel owl-theme servicos">
+            <div class="item">
+                <div class="row no-gutters">
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="/pagina/514_Plano-Municipal.html" target="" title="Plano Municipal de Educação">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-product-hunt" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Plano Municipal de Educação
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/uploads/pagina/arquivos/LEI-DE-REESTRUTURACAO-DO-CACS.pdf" target="" title="Eleição de diretores">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-etsy" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Eleição de diretores
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="/pagina/502_Lista-de-Espera-Cmeis.html" target="" title="Lista espera Cmei">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-etsy" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Lista espera Cmei
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="/pagina/515_Endereco-de-Escolas.html" target="" title="Lista de Contatos">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-whatsapp" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Lista de Contatos
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/pagina/511_Educacao.html" target="_blank" title="Conselho Municipal">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-bars" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Conselho Municipal
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade show " id="tb5" role="tabpanel" aria-labelledby="tab5">
+        <div class="owl-carousel owl-theme servicos">
+            <div class="item">
+                <div class="row no-gutters">
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/secretariaView/59_SECRETARIA-DE-CULTURA-E-TURISMO.html" target="_blank" title="Cultura e Turismo">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-book" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Cultura e Turismo
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="/pagina/767_Publicacao-Ata-Reuniao-PNAB-alteracao.html" target="" title="Lei Aldir Blanc-PNAB">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Lei Aldir Blanc-PNAB
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade show " id="tb6" role="tabpanel" aria-labelledby="tab6">
+        <div class="owl-carousel owl-theme servicos">
+            <div class="item">
+                <div class="row no-gutters">
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/pagina/556_Sala-do-Empreendedor.html" target="_blank" title="Sala do Empreendedor">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa " aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Sala do Empreendedor
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://www.instagram.com/saladoempreendedor.sto?igsh=anZ0aGlubHk2MnN3" target="" title="INSTAGRAM">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-user" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        INSTAGRAM
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://www.facebook.com/share/1CNQonhAag/?mibextid=qi2Omg" target="" title="FACEBOOK">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-facebook-official" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        FACEBOOK
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tab-pane fade show " id="tb7" role="tabpanel" aria-labelledby="tab7">
+        <div class="owl-carousel owl-theme servicos">
+            <div class="item">
+                <div class="row no-gutters">
+                        <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-xs-12 nopadding">
+                            <a href="https://santatereza.pr.gov.br/secretariaView/51_SECRETARIA-DE-ASSISTENCIA-SOCIAL.html" target="" title="Assistência Social">
+                                <div class="bloco" style="background: #18478D" >
+                                    <div class="icone">
+                                        <i class="fa fa-blind" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="texto">
+                                        Assistência Social
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+<div class="barra barra-cinza-home">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="titulo">
+                    <a href="/noticias/" title="Mais Notícias ">
+                        <div class="icone">
+                            <i class="fa fa-newspaper-o"></i>
+                            <span></span>
+                        </div>
+                        Mais Notícias 
+                    </a>
+                </h2>
+                <div class="noticias-principais">
+                    <div id="mais-noticias-home" class="owl-carousel owl-theme noticias">
+                        
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1956" title="13º RODEIO - FESTA DO PEÃO FOI UM SUCESSO ">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_banner.png')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 03/11/2026</span>
+                            </div>
+                            <div class="titulo">
+                                13º RODEIO - FESTA DO PEÃO FOI UM SUCESSO 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1955" title="13º RODEIO - FESTA DE PEÃO ">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_rodeio1.png')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 03/11/2026</span>
+                            </div>
+                            <div class="titulo">
+                                13º RODEIO - FESTA DE PEÃO 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1960" title=" Feira do Produtor recebeu com alegria a Associação Amor que Late">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_indisponivel.jpg')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 31/10/2026</span>
+                            </div>
+                            <div class="titulo">
+                                 Feira do Produtor recebeu com alegria a Associação Amor que Late
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1954" title="Dia das Crianças">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_dia-das-criancas_(453).png')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 27/10/2026</span>
+                            </div>
+                            <div class="titulo">
+                                Dia das Crianças
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1953" title="SANTA TEREZA DO OESTE EM TRANSFORMAÇÃO!">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_whatsapp-image-2026-10-27-at-093936.png')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 27/10/2026</span>
+                            </div>
+                            <div class="titulo">
+                                SANTA TEREZA DO OESTE EM TRANSFORMAÇÃO!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1952" title="13ª Festa do Peão de Santa Tereza do Oeste">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_whatsapp-image-2026-10-27-at-085543.png')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 27/10/2026</span>
+                            </div>
+                            <div class="titulo">
+                                13ª Festa do Peão de Santa Tereza do Oeste
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1951" title="Prefeitura investe na construção de creche para ampliar o atendimento à educação infantil ...">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_captura-de-tela-2026-10-14-152953.png')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 14/10/2026</span>
+                            </div>
+                            <div class="titulo">
+                                Prefeitura investe na construção de creche para ampliar o atendimento à educação infantil ...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1950" title="As obras do Parque Natural Algenir Antônio Renosto seguem avançando em Santa Tereza do Oeste.">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_79359572410014173496137561.jpg')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 14/10/2026</span>
+                            </div>
+                            <div class="titulo">
+                                As obras do Parque Natural Algenir Antônio Renosto seguem avançando em Santa Tereza do Oeste.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1949" title="Rainha do Rodeio - 13ª Festa do Peão de Santa Tereza do Oeste">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_rainha.png')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 21/09/2026</span>
+                            </div>
+                            <div class="titulo">
+                                Rainha do Rodeio - 13ª Festa do Peão de Santa Tereza do Oeste
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1948" title="Desfile Cívico marca as comemorações da Independência do Brasil">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_whatsapp-image-2026-09-21-at-141922.png')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 21/09/2026</span>
+                            </div>
+                            <div class="titulo">
+                                Desfile Cívico marca as comemorações da Independência do Brasil
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1947" title="Planejamento e informação para acompanhar de perto a produção agrícola do nosso município...">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_indisponivel.jpg')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 09/09/2026</span>
+                            </div>
+                            <div class="titulo">
+                                Planejamento e informação para acompanhar de perto a produção agrícola do nosso município...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="item">
+        <div class="pequena">
+            <a href="/noticiasView/?id=1945" title="A Sala do Empreendedor de Santa Tereza do Oeste, em parceria com o a vigilância Sanitária e o...">
+                <div class="bloco">
+                    <div class="imagem" style="background: url('/uploads/noticia/thumbs/thumb_350x260_785325035179227071844173144778220471909510807n.jpg')" >
+                        
+                    </div>
+                    <div class="base">
+                        <div class="descricao">
+                            <div class="secretaria">
+                                Geral
+                                <span><i class="fa fa-clock-o" aria-hidden="true"></i> 24/08/2026</span>
+                            </div>
+                            <div class="titulo">
+                                A Sala do Empreendedor de Santa Tereza do Oeste, em parceria com o a vigilância Sanitária e o...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        
+
+<footer>
+    <div class="caixa-principal container">
+        <div class="row">
+            <div class="col-12 col-lg-4 col-xl-6">
+                <div class="caixa-logo">
+                    <img src="/imagens/logoRodape.png">
+
+                    <div class="footer-barra02">
+                        <ul>
+                                                            <li>
+                                    <a href="https://www.facebook.com/profile.php?id=100015085690388" title="Facebbok"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+                                </li>
+                                                                                                                    <li>
+                                    <a href="https://www.instagram.com/santaterezapref/" title="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                                </li>
+                                                                                        <li>
+                                    <a href="https://www.youtube.com/channel/UCbFcNYgDjN7Btkyhrf5YtsQ" title="Youtube"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+                                </li>
+                                                    </ul>
+                    </div>
+                </div>
+                <div class="caixa-botoes">
+                    <ul class="row">
+                        <li class="col-3 col-sm-6 col-md-6 col-lg-6 col-xl-12">
+                            <a href="/contato" class="link-btn">
+                                <i class="fa fa-fw fa-pencil-square-o" aria-hidden="true"></i>
+                                <span>Contato</span>
+                            </a>
+                        </li>
+                        <li class="col-3 col-sm-6 col-md-6 col-lg-6 col-xl-12">
+                            <a href="/localizacao" class="link-btn">
+                                <i class="fa fa-fw fa-map-marker" aria-hidden="true"></i>
+                                <span>Localização</span>
+                            </a>
+                        </li>
+                        <li class="col-3 col-sm-6 col-md-6 col-lg-6 col-xl-12">
+                            <a href="/faq" class="link-btn">
+                                <i class="fa fa-fw fa-question-circle" aria-hidden="true"></i>
+                                <span>Dúvidas</span>
+                            </a>
+                        </li>
+
+                                                <li class="col-3 col-sm-6 col-md-6 col-lg-6 col-xl-12">
+                            <a href="https://webmail.santatereza.pr.gov.br/" target="_blank" class="link-btn">
+                                <i class="fa fa-fw fa-envelope" aria-hidden="true"></i>
+                                <span>Webmail</span>
+                            </a>
+                        </li>
+                                            </ul>
+                </div>
+            </div>
+            <div class="caixa-contatos col-12 col-lg-8 col-xl-6">
+                                <div class="info-contato endereco">
+                    <div class="icone"><i class="fa fa-fw fa-map" aria-hidden="true"></i></div>
+                    <div class="texto">
+                        <span>Avenida Paraná</span>
+                        <span>61</span>
+                                                <span> - Centro</span>
+                                                                        <br>
+                        <span>CEP&nbsp;85825-000</span>
+                                                                        <br>
+                        <span>Santa Tereza do Oeste - PR</span>
+                                            </div>
+                </div>
+                
+                                <div class="info-contato telefone">
+                    <div class="icone"><i class="fa fa-fw fa-phone" aria-hidden="true"></i></div>
+                    <div class="texto"><span>(45) 3124-1000</span></div>
+                </div>
+                
+                                <div class="info-contato telefone">
+                    <div class="icone"><i class="fa fa-fw fa-envelope" aria-hidden="true"></i></div>
+                    <div class="texto"><span>prefeitura@santatereza.pr.gov.br</span></div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="row caixa-copyright">
+        <div class="col-12">
+            <span>2026</span>
+            <span> &copy; </span>
+            <span>Prefeitura de Santa Tereza Do Oeste</span>
+            <span> &bullet; </span>
+            <a href="https://plenusgestaopublica.com.br/" target="_blank" title="Plenus Gestão Pública">
+                <span>Desenvolvido por: </span>
+                <img src="/imagens/plenus.png" class="img-fluid">
+            </a>
+        </div>
+    </div>
+</footer>
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+   <div vw-plugin-wrapper>
+       <div class="vw-plugin-top-wrapper"></div>
+   </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+ new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+
+
+<!-- Banner LGPD -->
+<div class="banner-lgpd-consent-container">
+    <div class="banner-lgpd-consent">
+        <div class="banner-lgpd-consent__column">
+            Utilizamos cookies essenciais e tecnologias semelhantes de acordo com a nossa &nbsp;<a href="/pagina/457_LGPD-Politica-de-Privacidade.html">Política de Privacidade</a>&nbsp; e, ao continuar navegando, você concorda com estas condições.
+        </div>
+        <div class="banner-lgpd-consent__column">
+            <button class="btn btn-warning" id="bt-lgpd">Concordo</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function setCookie(name, value, duration) {
+        var cookie = name + "=" + escape(value) +
+        ((duration) ? "; expires=" + duration.toGMTString() : "");
+
+        document.cookie = cookie;
+    }
+    function getCookie(name) {
+        var cookies = document.cookie;
+        var prefix = name + "=";
+        var begin = cookies.indexOf("; " + prefix);
+
+        if (begin == -1) {
+
+            begin = cookies.indexOf(prefix);
+
+            if (begin != 0) {
+                return null;
+            }
+
+        } else {
+            begin += 2;
+        }
+
+        var end = cookies.indexOf(";", begin);
+
+        if (end == -1) {
+            end = cookies.length;                        
+        }
+
+        return unescape(cookies.substring(begin + prefix.length, end));
+    }
+        
+    $( "#bt-lgpd" ).click(function() {
+        var data = new Date(2090,0,01);
+        setCookie('banner_lgpd', '1', data);
+        
+        if(getCookie('banner_lgpd') == '1'){
+            $('.banner-lgpd-consent-container').hide();
+        }
+    });
+    
+    if(getCookie('banner_lgpd') == '1'){
+        $('.banner-lgpd-consent-container').hide();
+    }
+    
+    
+</script>
+<!-- Banner LGPD -->  
+        <script src="/js/calendario/calendario.home.js"></script>
+        <script>
+            $(document).ready(function () {
+                // Selecionar secretaria
+                $('#formSecretaria').on('change', function () {
+                    $(this).submit();
+                });
+            });
+        </script>
+        <script type="text/javascript">
+            $(document).ready(function ($) {
+                $('#example5').sliderPro({
+                    width: 670,
+                    height: 326,
+                    orientation: 'vertical',
+                    loop: false,
+                    arrows: true,
+                    buttons: false,
+                    thumbnailsPosition: 'right',
+                    thumbnailPointer: true,
+                    thumbnailWidth: 290,
+                    breakpoints: {
+                        800: {
+                            thumbnailsPosition: 'bottom',
+                            thumbnailWidth: 270,
+                            thumbnailHeight: 100
+                        },
+                        500: {
+                            thumbnailsPosition: 'bottom',
+                            thumbnailWidth: 120,
+                            thumbnailHeight: 50
+                        }
+                    }
+                });
+            });
+        </script>
+    </body>
+</html>
+

@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Pontal do ParanÃ¡</title>
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.pontaldoparana.pr.gov.br//js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+
+  <meta charset="utf-8" />
+
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, prefeitura municipal de Pontal do Parana, Pontal do parana" />
+  <meta name="author" content=" Carlos Pessin - Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pontaldoparana.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+
+  <link rel="shortcut icon" href="https://www.pontaldoparana.pr.gov.br/images/bandeira.svg" type="image/x-icon">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css?family=Exo:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="https://www.pontaldoparana.pr.gov.br//css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.pontaldoparana.pr.gov.br//css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.pontaldoparana.pr.gov.br//css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.pontaldoparana.pr.gov.br//css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.pontaldoparana.pr.gov.br//css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.pontaldoparana.pr.gov.br//css/inga_css.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.pontaldoparana.pr.gov.br//css/media.css" />
+
+  <link rel="stylesheet" type="text/css" href="https://www.pontaldoparana.pr.gov.br/css/main.css">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GKSZPG1767"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-GKSZPG1767');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Raleway&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <header>
+    <!-- MEDALHA (fora do container, dentro do <header>) -->
+<div class="medalha-topo">
+  <img
+    src="https://www.pontaldoparana.pr.gov.br/images/medalha.png"
+    alt="Medalha"
+    class="img-medalha-topo"
+  >
+</div>
+
+<div class="container logo-menu">
+
+  <div class="div-logo-menu-content">
+    <div class="grupo-logos-topo">
+
+      <a class="a-logo" href="https://www.pontaldoparana.pr.gov.br/">
+        <img
+          src="https://www.pontaldoparana.pr.gov.br/images/bandeira-topo.png"
+          alt="Prefeitura de Pontal do ParanÃ¡"
+          class="img-responsive img-brasao-topo"
+        >
+      </a>
+
+    </div>
+  </div>
+
+  <div class="box-acessibilidade">
+
+    <div class="div-acessibilidade">
+      <div class="div-button-acessibilidade">
+
+        <span class="dropVlibras">
+          <a
+            href="https://www.gov.br/governodigital/pt-br/vlibras/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="color: #fff;"
+          >
+            Libras
+            <img src="https://www.pontaldoparana.pr.gov.br/images/libras.svg" alt="Libras">
+          </a>
+
+          <div class="dropVlibras-content">
+            <a
+              href="https://www.gov.br/governodigital/pt-br/vlibras/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="https://www.ingadigital.com.br/transparencia/images/vlibras.gif"
+                alt="VLibras"
+              >
+            </a>
+
+            <p class="infoVlibras">
+              <a
+                href="https://www.gov.br/governodigital/pt-br/vlibras/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                O conte&uacute;do desse portal pode ser acess&iacute;vel
+                em Libras usando o <b>VLibras</b>
+              </a>
+            </p>
+          </div>
+        </span>
+
+        <span class="span-traco-left hidden-sm hidden-xs">|</span>
+
+        <button
+          type="button"
+          class="button-acessibilidade"
+          title="Aumentar fonte dos textos"
+          onclick="fonte('a');"
+        >A+</button>
+
+        <button
+          type="button"
+          class="button-acessibilidade"
+          title="Diminuir fonte dos textos"
+          onclick="fonte('d');"
+        >A-</button>
+
+        <button
+          type="button"
+          class="button-acessibilidade"
+          title="Restaurar tamanho da fonte"
+          onclick="fonte('n');"
+        >A</button>
+
+        <button
+          type="button"
+          class="button-acessibilidade"
+          id="item_altocontraste"
+          onclick="alto_contraste('https://www.pontaldoparana.pr.gov.br/css/contraste.css')"
+          title="Ativar/desativar alto contraste no site"
+        >
+          <i class="fa fa-adjust no-padding" aria-hidden="true"></i>
+        </button>
+
+      </div>
+
+      <span class="span-traco-left hidden-sm hidden-xs">|</span>
+      <span class="span-acessibilidade">Acessibilidade</span>
+      <i class="fa fa-wheelchair hidden-sm hidden-xs" aria-hidden="true"></i>
+    </div>
+
+    <div class="informacao-topo">
+
+      <ul class="lista-informacoes-topo">
+
+        <li>
+          <img
+            src="https://www.pontaldoparana.pr.gov.br/images/icone-localizacao.svg"
+            alt=""
+          >
+          <span>Rodovia PR-407, Km 19, 215 - Praia de Leste</span>
+
+          <a
+            href="https://www.youtube.com/channel/UCMKDfEeICqL1AZfL3jifiVQ"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="botao-youtube-topo"
+          >
+            <img
+              src="https://www.pontaldoparana.pr.gov.br/images/youtube.svg"
+              class="botao-uteis2"
+              alt="LicitaÃ§Ãµes ao Vivo"
+            >
+          </a>
+        </li>
+
+        <li>
+          <img
+            src="https://www.pontaldoparana.pr.gov.br/images/icone-telefone.svg"
+            alt=""
+          >
+          <span>0800 000 0974</span>
+        </li>
+
+        <li>
+          <img
+            src="https://www.pontaldoparana.pr.gov.br/images/icone-email.svg"
+            alt=""
+          >
+          <span>prefeitura@pontaldoparana.pr.gov.br</span>
+
+          <a
+            href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368xab0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="botao-uteis"
+          >
+            <strong>Telefones &Uacute;teis</strong>
+          </a>
+        </li>
+
+        <li class="horario-atendimento">
+          HOR&Aacute;RIO DE ATENDIMENTO: DE SEGUNDA A SEXTA
+          DAS 08H00 &Agrave;S 12H00 E DAS 13H30 &Agrave;S 17H00
+        </li>
+
+      </ul>
+
+    </div>
+
+    <div class="radar">
+      <a
+        class="link-radar"
+        href="https://radardatransparencia.atricon.org.br/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <img
+          class="img-radar"
+          src="https://www.pontaldoparana.pr.gov.br/images/radar_teixeira.svg"
+          alt=""
+        >
+        <span class="titulo-radar">Radar da Transpar&ecirc;ncia</span>
+      </a>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="box-menu">
+  <div class="container acessibilidade" style="position: relative;">
+    <div class="controle-menu-responsivo">
+      <div class="div-menu">
+        <script src="https://www.pontaldoparana.pr.gov.br//partes/2-logo_menu/menu_responsivo/menu.js"></script>
+
+<nav class="nav-menu-responsivo">
+  <ul class="ul-menu">
+
+    <div class="container-fluid no-padding">
+
+      <div class="navbar-header">
+        <button type="button" onclick="openSearch()" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i class="fa fa-search" aria-hidden="true"></i></button>
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <li>
+      <div class="div-menu-responsivo">
+
+        <ul class="ul-menu-responsivo" id="navContainer">
+
+          <li class="li-menu" id="button-menu-home">
+            <a href="https://www.pontaldoparana.pr.gov.br/"><img src="https://www.pontaldoparana.pr.gov.br//images/homepage.svg" class="acessibilidade"></a>
+          </li>
+          <li class="dropdown li-menu-responsivo">
+
+            <a href="#" class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">MUNIC&Iacute;PIO
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ncb0&id=1842">
+                      A Cidade                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ncb0&id=1837">
+                      Bandeira                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ncb0&id=1838">
+                      Bras&atilde;o                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ncb0&id=1841">
+                      Hino do Munic&iacute;pio                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ncb0&id=1836">
+                      Hist&oacute;ria do Munic&iacute;pio                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ncb0&id=1970">
+                      Manual de M&iacute;dia                    </a>
+                  </li>
+                            <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368ppb0">Galeria de Fotos</a>
+              </li>
+            </ul>
+          </li>
+          <li class="dropdown li-menu-responsivo">
+            <a href="#" class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">GEST&Atilde;O ATUAL
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368vvb0">Composi&ccedil;&atilde;o da C&acirc;mara</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="http://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368cmb0" target="_blank">Conselhos Municipais</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368d0b0">Nosso Compromisso</a>
+              </li>
+            </ul>
+          </li>
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">SECRETARIAS
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3450">
+                    Administra&ccedil;&atilde;o, Inova&ccedil;&atilde;o e Tecnologia                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3945">
+                    Controladoria Interna                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3462">
+                    Esportes, Cultura Lazer e Juventude                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3453">
+                    Finan&ccedil;as e Or&ccedil;amento                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3578">
+                    Gabinete                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=4000">
+                    Habita&ccedil;&atilde;o e Assuntos Fundi&aacute;rios                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3467">
+                    Obras e Servi&ccedil;os P&uacute;blicos                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3455">
+                    Planejamento Urbano e Infraestrutura                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3456">
+                    Procuradoria Geral                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3457">
+                    Secretaria da Fam&iacute;lia e Desenvolvimento Social                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3459">
+                    Secretaria de Educa&ccedil;&atilde;o                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=4100">
+                    Secretaria de Governo                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3679">
+                    Secretaria de Meio Ambiente                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3452">
+                    Secretaria de Sa&uacute;de                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3461">
+                    Seguran&ccedil;a P&uacute;blica                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3458">
+                    Turismo e Desenvolvimento Econ&ocirc;mico                  </a>
+                </li>
+              
+            </ul>
+
+          </li>
+
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">SERVI&Ccedil;OS
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://pontaldoparana.1doc.com.br/atendimento" target="_blank"> Central de Atendimentos</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://138.219.76.112:8181/portaltransparencia/1/" target="_blank"> CIAS - Transpar&ecirc;ncia</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://pontaldoparana.eloweb.net/portaltransparencia/publicacoes/1588" target="_blank"> Controle Interno</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=7fe636a36ed17f&id_cliente=12183" target="_blank"> Di&aacute;rio Oficial at&eacute; o 741</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368vfb0&id=1384340" target="_self"> Edifica&ccedil;&otilde;es Municipais</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://sites.google.com/escola.pr.gov.br/smedpontaldoparana/p%C3%A1gina-inicial?authuser=1" target="_blank"> Educa&ccedil;&atilde;o</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368b4b0" target="_blank"> Formul&aacute;rios</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368ixb0&id=3737" target="_blank"> Gest&atilde;o Praia</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://aphrodite.pontaldoparana.pr.gov.br:5555/glpi" target="_blank"> Help Desk</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://openid.oxy.elotech.com.br/auth/realms/pontaldoparana/protocol/openid-connect/auth?client_id=portal-servidor&redirect_uri=http%3A%2F%2Fpontaldoparana.oxy.elotech.com.br%2Fportal-servidor%2Fhome&state=2a38d8c6-f91a-4dbe-86eb-b4994562ad77&response_mo" target="_blank"> Portal do Servidor</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://pontaldoparana.1doc.com.br/b.php?pg=o/wp&s=pontaldoparana" target="_blank"> Protocolo</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368ixb0&id=3736" target="_blank"> Servi&ccedil;o de Inspe&ccedil;&atilde;o Municipal de Produtos de Origem Animal - SIM/POA</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://pontaldoparana.1doc.com.br/" target="_blank"> Servi&ccedil;os Internos</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://pontalsaude.pontaldoparana.pr.gov.br:9090" target="_blank"> WEBsaude</a>
+                </li>
+                            
+                <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368b1b0&id=463">Cadastro Habitacional</a>
+                </li>
+
+
+              
+                <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368b1b0&id=241">Fale com o IPTU</a>
+                </li>
+
+
+              
+                <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368b1b0&id=496">Formul&aacute;rio de Sugest&otilde;es Sobre o Plano de Cargos, Carreiras e Vencimentos dos Servidores Municipais</a>
+                </li>
+
+
+              
+                <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368b1b0&id=240">Formul&aacute;rio para Ilumina&ccedil;&atilde;o P&uacute;blica</a>
+                </li>
+
+
+              
+                <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368b1b0&id=423">Teste Seletivo</a>
+                </li>
+
+
+              
+            </ul>
+
+          </li>
+
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">IMPRENSA
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368z5b0">Calend&aacute;rio de Eventos</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">CONTATO
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=729143f1adct72&id_cliente=12183" target="_blank">Fale Conosco</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://pontaldoparana.1doc.com.br/b.php?pg=wp/wp&itd=10" target="_blank">Ouvidoria</a>
+              </li>
+            </ul>
+          </li>
+          <li class="dropdown li-menu-responsivo pesquisa"><a onclick="openSearch()"><i class="fa fa-search" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <div id="div-opacity"></div>
+    </li>
+    <li class="hidden-xs"></li>
+    <li class="li-menu">
+      <button id="button-menu-responsivo"><i class="fa fa-bars icons-ul" aria-hidden="true"></i></button>
+    </li>
+  </ul>
+</nav>
+<div id="conteudo-pesquisa" class="overlay">
+  <span style="display: flex;justify-content: flex-end;font-size: 24px; padding-right: 12px;" class="closebtn" onclick="closeSearch()" title="Close Overlay">x</span>
+  <div class="overlay-content">
+    <form name="buscanews" class="" action="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+      <div class="col-lg-12 busca" style="display: flex;justify-content: center;">
+        <input type="text" class="styleInputBusca input-text" placeholder="Digite o que procura..." name="search">
+        <button type="submit btn-default">BUSCAR</button>
+      </div>
+    </form>
+  </div>
+</div>
+<script>
+  function openSearch() {
+    document.getElementById("conteudo-pesquisa").style.display = "block";
+  }
+
+  function closeSearch() {
+    document.getElementById("conteudo-pesquisa").style.display = "none";
+  }
+</script>      </div>
+    </div>
+  </div>
+</div>  </header>
+
+  <section>
+    <!-- Popup -->
+	<div id="popup-modal_1" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="#" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/061126104004_814_14__post__refis_comercio_2_pdf_3_png.png" class="img-responsive" style="object-fit: cover; height: auto; width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  		<div id="popup-modal_2" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="#" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/111126153710_design_sem_nome__20261111t150441_237_png.png" class="img-responsive" style="object-fit: cover; height: auto; width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<div class="div-banner acessibilidade">
+  <div class="container no-padding">
+              <div id="myCarousel" class="carousel slide" data-ride="carousel">
+
+          <div class="carousel-inner">
+
+
+                            <div class="item active">
+                              <ol class="carousel-indicators" style="z-index:1;">
+
+                                <li data-target="#myCarousel" data-slide-to="0" class="active carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="1" class=" carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="2" class=" carousel-indicator-banner"></li>
+                            
+            </ol>
+                  <a href="https://festivaldocaranguejo.com.br/">
+                    <img class="img-banner" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/131126144817_814_3__banner1920x450_pdf_3_png.png" alt="FESTIVAL DO CARANGUEJO">
+                  </a>
+                </div>
+                            <div class="item ">
+                              <ol class="carousel-indicators" style="z-index:1;">
+
+                                <li data-target="#myCarousel" data-slide-to="0" class="active carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="1" class=" carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="2" class=" carousel-indicator-banner"></li>
+                            
+            </ol>
+                  <a href="">
+                    <img class="img-banner" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/080926112833_design_sem_nome__20260908t111649_719_png.png" alt="obras">
+                  </a>
+                </div>
+                            <div class="item ">
+                              <ol class="carousel-indicators" style="z-index:1;">
+
+                                <li data-target="#myCarousel" data-slide-to="0" class="active carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="1" class=" carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="2" class=" carousel-indicator-banner"></li>
+                            
+            </ol>
+                  <a href="">
+                    <img class="img-banner" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/061126104022_814_3__banner1920x450_pdf_2_png.png" alt="REFISPONTAL">
+                  </a>
+                </div>
+               
+          </div>
+            <!-- Left and right controls -->
+          <a class="left left2 carousel-control" href="#myCarousel" data-slide="prev">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-left" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a class="right right2 carousel-control" href="#myCarousel" data-slide="next">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-right" aria-hidden="true"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+</div><div class="container div-icones-centro acessibilidade">
+  <div class="icones-centros">
+    <div class="div-icones ico-1">
+      <a href="#" data-toggle="modal" data-target="#Modal-Transparencia">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/portal-transparencia.svg" alt="A&ccedil;&atilde;o Social" target="__blank">
+          <p class="acessibilidade">Portal <br> Transpar&ecirc;ncia</p>
+        </div>
+      </a>
+      <a href="https://leismunicipais.com.br/legislacao-municipal/3423/leis-de-pontal-do-parana" target="__blank">
+        <div class="div-icone educacao">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/leis-municipais.svg" alt="Icone Educa&ccedil;&atilde;o e Cultura">
+          <p class="acessibilidade">Leis<br> Municipais</p>
+        </div>
+      </a>
+      <a href="http://www.diariomunicipal.com.br/amp/pesquisar?busca_avancada%5B__paper%5D=1&busca_avancada%5BentidadeUsuaria%5D=15475&busca_avancada%5Bnome_orgao%5D=&busca_avancada%5Btitulo%5D=&busca_avancada%5Btexto%5D=&busca_avancada%5BdataInicio%5D=25%2F03%2F2021&busca_avancada%5BdataFim%5D=25%2F03%2F2021&g-recaptcha-response=03AGdBq25Df1zofVHXNMhWowx6hnPTDsVRkKhiEccf-H4OJsqBrjoBin3_rhbBeWRaod8MXMQJDwaqUk-npBefHiIdq1RZ8tENLVrTGNPlMFerIJ5mH8kSsl1sPiym1kJId93VVaJrdoTb8sflbKuRiLmybhFro3sjTfzlX--y_Zh1Q7sZclvG66e4mx2j6v2lOLnRxCrvBaLcBLftsRZXFogLmHH4oay9InGHt437dMfdaEq1DUQnLLEiu2oiCC5ZD0-i_QrWR5gFK2ym8sITH_dgVVjtkH6eCZHsjKz7TXjlDM3bzjJprOjzsSg6LgbHvtmRFgKaDIiMRCqA6av2IW3gDLBe2Z9zk6_4m9wH6jyDHw-z6jHhzAGdonPFQe72OZf-umY-A4hv_7-Dp3AP4kInyNxJ85pT-Io_Ozh109Vf8cREeZwqsIlx8-gnnudKywWbnsRhbEVYaPWXZIMQo9QRiRDRvOlvCg&busca_avancada%5B_token%5D=i_0l_kXtbgZN14OSY9aSoTwrbC2bvFcl4CjBFqaz92c" target="__blank">
+        <div class="div-icone adm-financas">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/diario-oficial.svg" alt="Administra&ccedil;&atilde;o e Finan&ccedil;as">
+          <p class="acessibilidade">Di&aacute;rio<br> Oficial</p>
+        </div>
+      </a>
+      <a href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368ipb0" target="__blank">
+        <div class="div-icone servicos">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/editais-diversos.svg" alt="Servi&ccedil;os P&uacute;blicos">
+          <p class="acessibilidade">Editais <br>Diversos</p>
+        </div>
+      </a>
+      <a href="https://pontaldoparana.1doc.com.br/b.php?pg=wp/wp&itd=10" target="__blank">
+        <div class="div-icone seguranca">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/ouvidoria-publica.svg" alt="Icone Seguran&ccedil;a">
+          <p class="acessibilidade">Ouvidoria <br> Municipal</p>
+        </div>
+      </a>
+      <a href="#" data-toggle="modal" data-target="#Modal-NFE">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/nota-fiscal.svg" alt="Icone Sa&uacute;de">
+          <p class="acessibilidade">Nota Fiscal <br> Eletr&ocirc;nica</strong></p>
+        </div>
+      </a>
+
+      <a href="#" data-toggle="modal" data-target="#Modal-Covid-19">
+        <div class="div-icone esporte">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/transparencia.svg" alt="Esporte">
+          <p class="acessibilidade">Coronav&iacute;rus</p>
+        </div>
+      </a>
+      <a style="cursor: pointer;" data-toggle="modal" data-target="#Modal-IPTU">
+        <div class="div-icone gabinete">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/iptu.svg" alt="Icone Gabinete">
+          <p class="acessibilidade">IPTU e Consulta<br>a CND</strong></p>
+        </div>
+      </a>
+      <a href="https://pontaldoparana.1doc.com.br/b.php?pg=wp/wp&itd=9" target="__blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/iluminacao.svg" alt="Icone Urbanismo e Obras">
+          <p class="acessibilidade">Ilumina&ccedil;&atilde;o <br>P&uacute;blica</p>
+        </div>
+      </a>
+
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12183&sessao=a9d18f2198ela9" target="__blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/lista-espera.svg" alt="Icone Jur&iacute;dico">
+          <p class="acessibilidade">Lista de <br> Espera Creches</p>
+        </div>
+      </a>
+
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12183&sessao=9c86dfe5c5cs9c" target="__blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/cursos-publicos.svg" alt="Ind&uacute;stria e Com&eacute;rcio">
+          <p class="acessibilidade">Concursos e <br>Testes Seletivos</p>
+        </div>
+      </a>
+
+      <a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/licitacoes" target="__blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/processos.svg" alt="Icone Agricultura e Meio Ambiente">
+          <p class="acessibilidade">Processos<br> Licitat&oacute;rios</p>
+        </div>
+      </a>
+
+      <a href="https://pontaldoparana.1doc.com.br/b.php?pg=wp/detalhes&itd=11" target="__blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/esic.svg" alt="E-SIC">
+          <p class="acessibilidade">Acesso a Informa&ccedil;&atilde;o</p>
+        </div>
+      </a>
+
+      <a href="https://pontaldoparana.1doc.com.br/b.php?pg=o/wp&s=pontaldoparana" target="__blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/protocolo1.svg" alt="Protocolo">
+          <p class="acessibilidade">Protocolo</p>
+        </div>
+      </a>
+
+      <a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/publicacoes/2786" target="__blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/fundarias.svg" alt="RegularizaÃ§Ã£o FundiÃ¡ria">
+          <p class="acessibilidade">Regulariza&ccedil;&atilde;o<br> Fundi&aacute;ria</p>
+        </div>
+      </a>
+      <a href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368svb0&id=3455" target="__blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/urbanismo.svg" alt="C&acirc;mara T&eacute;cnica de Urbanismo">
+          <p class="acessibilidade">Projetos / Servi&ccedil;os<br>de urbanismo</p>
+        </div>
+      </a>
+      <a href="http://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3336" target="__blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/lgpd.svg" alt="LGPD">
+          <p class="acessibilidade">LGPD - Prote&ccedil;&atilde;o de<br> Dados</p>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12183&sessao=994a1d95e9pd99" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/plano.svg" alt="LGPD">
+          <p class="acessibilidade">Plano<br>Diretor</p>
+        </div>
+      </a>
+      <!-- <a href="https://cyberbullying.pontaldoparana.pr.gov.br" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/cyberbulling.svg" alt="CyberBullyng">
+          <p class="acessibilidade">Diga NÃ£o<br>Ao Cyberbulling</p>
+        </div>
+      </a> -->
+      <a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/1/publicacoes/3384" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/pca.svg" alt="CyberBullyng">
+          <p class="acessibilidade">Plano Anual<br>de Contrata&ccedil;&otilde;es</p>
+        </div>
+      </a>
+      <a href="https://cyberbullying.pontaldoparana.pr.gov.br/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/cyberbuli.svg" alt="CyberBullyng">
+          <p class="acessibilidade">Cyberbulling</p>
+        </div>
+      </a>
+      <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12183&sessao=90914ef7fdcm90" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/credenciados.svg" alt="CyberBullyng">
+          <p class="acessibilidade">Credenciamentos</p>
+        </div>
+      </a>
+      <a href="#" data-toggle="modal" data-target="#Modal-ObrasAoVivo">
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/obras.svg" alt="Obras oa Vivo">
+          <p class="acessibilidade">Obras ao Vivo</p>
+        </div>
+      </a>
+      <a href="https://pontalasuapraia.com.br/" target="_blank" >
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/turismo1.svg" alt="Turismo">
+          <p class="acessibilidade">Turismo</p>
+        </div>
+      </a>
+      <a  href="#" data-toggle="modal" data-target="#Modal-consulta"  target="_blank" >
+        <div class="div-icone">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/consultappp.svg" alt="Consulta">
+          <p class="acessibilidade">Consulta PPP<br> P&uacute;blica </p>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Portal da Transparncia-->
+<div id="Modal-Transparencia" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h4 class="modal-title">Portal da Transpar&ecirc;ncia</h4>
+      </div>
+      <div class="modal-body">
+        <P><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/?entidade=1" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i>Transpar&ecirc;ncia - Prefeitura - Eloweb - até 13/06/2025</a> </P>
+        <P><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/1" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i>Transpar&ecirc;ncia - Prefeitura - Oxy - a partir 16/06/2025</a> </P>
+        <P><a href="http://cias.pontaldoparana.pr.gov.br:8181/portaltransparencia/1/" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Portal da Transpar&ecirc;ncia - CIAS</a> </P>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- Modal Consulta -->
+<div id="Modal-consulta" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h4 class="modal-title">Consulta PPP</h4>
+      </div>
+      <div class="modal-body">
+        <P><a href="https://pontalinteligente.netlify.app/" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i>  Pontal inteligente</a> </P>
+        <P><a href="https://drive.google.com/drive/folders/1cjoRletUDQ4tan7Mitc5e299JMS5fWMn?usp=sharing" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i>Documenta&ccedil;&atilde;o</a> </P>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Modal Covid-19-->
+<div id="Modal-Covid-19" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h4 class="modal-title">Covid-19</h4>
+      </div>
+      <div class="modal-body">
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/servidores-covid" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Servidores Covid-19 - A partir folha de pgto 07/2020</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/publicacoes/1406" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Planejamento e Informa&ccedil;&otilde;es Gerais COVID-19</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/licitacoes-covid" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Licita&ccedil;&otilde;es</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/contratos-covid" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Aquisi&ccedil;&otilde;es/Contratos/Atas</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/receitas-covid" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Receitas</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/empenhos-covid/cf" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Despesas Empenhadas</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/liquidacoes-covid/todos" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Despesas Liquidadas</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/liquidacoes-covid/pagas" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Despesas Pagas</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/receitaxdespesa-covid" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Receita X Despesa</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/publicacoes/21" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Publica&ccedil;&otilde;es/Boletins/Legisla&ccedil;&atilde;o/Recomenda&ccedil;&otilde;es MP</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/publicacoes/1405" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Planos e A&ccedil;&otilde;es da Educa&ccedil;&atilde;o</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/publicacoes/1408" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Plano de A&ccedil;&otilde;es Assist&ecirc;ncia Social</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/publicacoes/1409" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Plano de A&ccedil;&otilde;es Sa&uacute;de</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/publicacoes/1444" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Central de Atendimento e Monitoramento COVID-19</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/publicacoes/1544/977" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> PSS Covid-19</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/publicacoes/1664" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Plano Municipal de vacina&ccedil;&atilde;o</a></p>
+        <p><a href="https://pontaldoparana.oxy.elotech.com.br/portaltransparencia/publicacoes/1685" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Decretos e Leis COVID-19</a></p>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Modal IPTU-->
+<div id="Modal-IPTU" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h4 class="modal-title">IPTU E CONSULTA A CND</h4>
+      </div>
+      <div class="modal-body">
+        <P><a href="https://pontaldoparana.oxy.elotech.com.br/portal-contribuinte/inicio" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Link Principal</a> </P>
+        <P><a href="https://pontaldoparana.oxy.elotech.com.br/portal-contribuinte/consulta-debitos" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Consulta D&eacute;bitos</a> </P>
+        <P><a href="https://pontaldoparana.oxy.elotech.com.br/portal-contribuinte/consulta-carne" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Emiss&atilde;o de 2 via de IPTU</a> </P>
+        <P><a href="https://pontaldoparana.oxy.elotech.com.br/portal-contribuinte/emissao-certidoes" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Emiss&atilde;o de Certid&otilde;es</a> </P>
+        <P><a href="https://pontaldoparana.oxy.elotech.com.br/portal-contribuinte/autenticar-documento" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Autenticar Documento</a> </P>
+        <P><a href="https://pontaldoparana.oxy.elotech.com.br/portal-contribuinte/consulta-cadastral" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Consulta Cadastral</a> </P>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- Modal Credenciados-->
+<div id="Modal-Credenciados" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h4 class="modal-title">CREDENCIAMENTOS </h4>
+      </div>
+      <div class="modal-body">
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3726" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Credenciamento 06/2024</a></p>
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3729" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i>Credenciamento 07/2024 </a></p>
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3746" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Credenciamento 08/2024</a></p>
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3756" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Credenciamento 09/2024</a></p>
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3789" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i>Credenciamento 10/2024 </a></p>
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3823" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Credenciamento 12/2024</a></p>
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3841" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Retifica&ccedil;&atilde;o cred. 12/2024</a></p>
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3856" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Credenciamento 15/2024</a></p>
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3875" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Credenciamento 16/2024</a></p>
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3913" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Credenciamento 02/2025</a></p>
+        <p><a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=b054603368ixb0&id=3919" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Errata Cred. 02/2025</a></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Modal Obras ao vivo-->
+<div id="Modal-ObrasAoVivo" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h4 class="modal-title">Obras ao Vivo </h4>
+      </div>
+      <div class="modal-body">
+        <p><a href="http://rtsp.pontaldoparana.pr.gov.br:1984/stream.html?src=marco&mode=webrtc,mse,hls,mjpeg" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Marco 0</a></p>
+        <p><a href="http://rtsp.pontaldoparana.pr.gov.br:1984/stream.html?src=molhe&mode=webrtc,mse,hls,mjpeg" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Molhe Pontal do Sul </a></p>
+      </div>
+      <!-- <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div> -->
+    </div>
+
+  </div>
+
+</div>
+
+<!-- MODAL NOTA FISCAL ELETRONICA -->
+<div id="Modal-NFE" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h4 class="modal-title">NOTA FISCAL ELETR&Ocirc;NICA</h4>
+      </div>
+      <div class="modal-body">
+        <P>
+            <a href="https://pontaldoparana.oxy.elotech.com.br/iss/home" target="_blank">
+                Nota Fiscal at&eacute; 31-12-2025
+            </a> 
+        </P>
+        <P>
+            <a href="https://www.nfse.gov.br/EmissorNacional/Login?ReturnUrl=%2fEmissorNacional" target="_blank">
+                Nota Fiscal a partir de 1-1-2026
+            </a> 
+        </P>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+<div class="div-noticias acessibilidade">
+  <div class="container">
+    <div class="div-h1">
+      <h1><span class="acessibilidade tittle-icon">DI&Aacute;RIO DE </span><span class="acessibilidade tittle-icon-2"> NOT&Iacute;CIAS</span></h1>
+      <hr class="tracado">
+    </div>
+    
+    <div class="div-bloco-noticias">
+      <div class="div-outras">
+
+         
+            <div class="bloco-outras">
+              <a href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484162">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/gd_031226163625_whatsapp_image_20261203_at_16_29_05_jpeg.jpeg" alt="">
+                <div class="acessibilidade descricao-outras">
+                  <h1 class="acessibilidade">ANTT aprova duplica&ccedil;&atilde;o da PR-407 e popula&ccedil;&atilde;o &eacute; convidada para reuni&otilde;es informativas </h1>
+                </div>
+              </a>
+            </div>
+        
+         
+            <div class="bloco-outras">
+              <a href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484157">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/gd_031226155037_whatsapp_image_20261203_at_15_31_26_jpeg.jpeg" alt="">
+                <div class="acessibilidade descricao-outras">
+                  <h1 class="acessibilidade">Amlipa participa de reuni&atilde;o com Sergio Moro </h1>
+                </div>
+              </a>
+            </div>
+        
+         
+            <div class="bloco-outras">
+              <a href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484151">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/gd_031226143046_4940988819398397150_jpg.jpg" alt="">
+                <div class="acessibilidade descricao-outras">
+                  <h1 class="acessibilidade">Carreta de P&atilde;es e Confeitos oferece workshops gratuitos de gastronomia em Pontal do Paran&aacute; </h1>
+                </div>
+              </a>
+            </div>
+        
+         
+            <div class="bloco-outras">
+              <a href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484142">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/gd_031226095913_whatsapp_image_20261203_at_09_52_30_jpeg.jpeg" alt="">
+                <div class="acessibilidade descricao-outras">
+                  <h1 class="acessibilidade">O Festival do Caranguejo 2026 est&aacute; chegando a Pontal do Paran&aacute;!</h1>
+                </div>
+              </a>
+            </div>
+        
+         
+            <div class="bloco-outras">
+              <a href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484123">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/gd_021226151147_4936485219771026732_jpg.jpg" alt="">
+                <div class="acessibilidade descricao-outras">
+                  <h1 class="acessibilidade">Santo Edhem inicia parceria com o Banco de Ra&ccedil;&atilde;o de Pontal do Paran&aacute; </h1>
+                </div>
+              </a>
+            </div>
+        
+         
+            <div class="bloco-outras">
+              <a href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484121">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12183/gd_021226144738_4936485219771026693_jpg.jpg" alt="">
+                <div class="acessibilidade descricao-outras">
+                  <h1 class="acessibilidade">Sete pinguins-de-Magalh&atilde;es s&atilde;o soltos no oceano em Pontal do Paran&aacute; </h1>
+                </div>
+              </a>
+            </div>
+        
+        
+      </div>
+    </div>
+    <div class="div-button">
+      <a href="https://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368n5b0">
+        <span class="acessibilidade">VER TODAS AS NOT&Iacute;CIAS</span>
+      </a>
+    </div>
+  </div>
+</div><div class="div-acesso-rapido acessibilidade">
+  <div class="container">
+  <div class="div-h1">
+      <h1><span class="tittle-icon">ACESSO A </span><span  class="tittle-icon-2"> SERVI&Ccedil;OS</span></h1>
+      <hr class="tracado">
+  </div>
+
+
+  <div class="outros-servicos">
+    <div class="div-links efeito-hover">
+
+      <a  href="#" data-toggle="modal" data-target="#Modal-AreaRestrita">
+        <div class="div-icone-baixo">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/servidores.svg" alt="&Iacute;cone Tributos Web">
+          <p class="acessibilidade">Servidores</p>
+        </div>
+      </a>
+
+      <a href="http://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368xab0" target="_blank" target="__blank">
+        <div class="div-icone-baixo">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/telefone-uteis.svg" alt="&Iacute;cone Protocolos de Obras">
+            <p class="acessibilidade">Telefones &Uacute;teis</p>
+        </div>
+      </a>
+
+      <a href="http://www.pontaldoparana.pr.gov.br/index.php?sessao=b054603368h7b0" target="_blank" target="__blank">
+        <div class="div-icone-baixo">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/avisos-publicos.svg" alt="&Iacute;cone Portal do Contribuinte">
+            <p class="acessibilidade">Avisos P&uacute;blicos</p>  
+        </div>
+      </a>
+
+      <a href="https://sites.google.com/escola.pr.gov.br/portal-da-educa/p%C3%A1gina-inicial?fbclid=IwAR3kEdJr_QVCp67dnWiKebrhPkHBa_U6OkeWVfRaUvLKpjyQLpipmw_e3vY" target="__blank">
+        <div class="div-icone-baixo">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/educacao-infantil.svg" alt="&Iacute;cone Concursos">
+            <p class="acessibilidade">Educa&ccedil;&atilde;o</p>
+        </div>
+      </a>
+
+      <a href="https://pontalmail.pontaldoparana.pr.gov.br:8443/mail?adminPreAuth=1#1" target="_blank">
+        <div class="div-icone-baixo">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/webmail.svg" alt="&Iacute;cone Links &uacute;teis">
+            <p class="acessibilidade">WebMail</p>
+        </div>
+      </a>
+
+      <a href="http://cias.pontaldoparana.pr.gov.br:8181/portaltransparencia/1/" target="__blank">
+        <div class="div-icone-baixo">
+          <img src="https://www.pontaldoparana.pr.gov.br//images/CIAS.svg" alt="&Iacute;cone Links &uacute;teis">
+            <p class="acessibilidade">CIAS</p>
+        </div>
+      </a>
+
+      <a href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/12183/080621083723_formulario_para_cadastramento_habitacional_1convertido_pdf.pdf"  target="__blank">
+        <div class="div-icone-baixo" >
+          <img src="https://www.pontaldoparana.pr.gov.br//images/CADASTRO HABITACIONAL.svg" alt="Icone Jur&iacute;dico">
+          <p class="acessibilidade">Cadastro <br> Habitacional</p>
+        </div>
+      </a>
+
+      <a href="http://pontalasuapraia.com.br/"  target="__blank">
+        <div class="div-icone-baixo" >
+          <img src="https://www.pontaldoparana.pr.gov.br//images/turismo.svg" alt="Icone Jur&iacute;dico">
+          <p class="acessibilidade">Turismo</p>
+        </div>
+      </a>
+
+      <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12183&sessao=9b81f84142029b"  target="__blank">
+        <div class="div-icone-baixo" >
+          <img src="https://www.pontaldoparana.pr.gov.br//images/E-SIC.svg" alt="Icone Jur&iacute;dico">
+          <p class="acessibilidade">Acesso &agrave; <br> Informa&ccedil;&atilde;o</p>
+        </div>
+      </a>
+
+      <!-- <a href="http://www.pontaldoparana.pr.gov.br//imagens/14-bt_acesso_servidor.svg"  target="__blank">
+        <div class="div-icone-baixo" >
+          <img src="https://www.pontaldoparana.pr.gov.br//images/acesso_servidor.svg" alt="Icone Jur&iacute;dico">
+          <p class="acessibilidade">Acesso ao <br> Servidor</p>
+        </div>
+      </a> -->
+    </div>
+  </div>
+</div>
+</div>
+
+  <!-- MODAL AREA RESTRITA -->
+<div id="Modal-AreaRestrita" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h4 class="modal-title">Acesso ao Servidor</h4>
+      </div>
+      <div class="modal-body">
+        <P>
+            <a href="https://www.pontaldoparana.pr.gov.br/?sessao=a2a1bec95cdwa2" target="_blank">
+                Editais
+            </a> 
+        </P>
+        <P>
+            <a href="http://controlemunicipal.com.br" target="_blank">
+                Sistema de Gest&atilde;o
+            </a> 
+        </P>
+        <P>
+            <a href="https://pontalmail.pontaldoparana.pr.gov.br:8443/mail?adminPreAuth=1#1" target="_blank">
+                Webmail
+            </a> 
+        </P>
+        <P>
+            <a href=" https://openid.oxy.elotech.com.br/auth/realms/pontaldoparana/protocol/openid-connect/auth?client_id=minha-conta-frontend&redirect_uri=https%3A%2F%2Fpontaldoparana.oxy.elotech.com.br%2F&state=5f01a352-29c1-4a0f-847b-cc2d40fd44b9&response_mode=fragment&response_type=code&scope=openid" target="_blank">
+                Oxy Processos
+            </a> 
+        </P>
+        <P>
+            <a href="https://pontaldoparana.1doc.com.br/b.php?pg=o/login&n=3" target="_blank">
+                Acesso Protocolo 1doc
+            </a> 
+        </P>
+        <P>
+            <a href="https://acesso.pontaldoparana.eloweb.net/" target="_blank">
+                 Acesso Protocolo Elotech
+            </a> 
+        </P>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<div class="div-redes acessibilidade">
+  <div class="container">
+    <div class="div-h1">
+      <h1><span class="acessibilidade tittle-icon">REDES </span><span class="acessibilidade tittle-icon-2"> SOCIAIS</span></h1>
+      <hr class="tracado">
+    </div>
+    <div class="flex">
+      <div class="box-botoes-redes-sociais">
+        <div class="botao-redes-social" onclick="changeFunc()">
+          <a>
+            <img id="facebook_foto" src="https://www.pontaldoparana.pr.gov.br//images/facebook_ativo.svg">
+          </a>
+        </div>
+
+        <div class="botao-redes-social" onclick="changeFunc2()">
+          <a>
+            <img id="instagram_foto" src="https://www.pontaldoparana.pr.gov.br//images/insta_inativo.svg">
+          </a>
+        </div>
+
+        <!-- <div class="botao-redes-social" onclick="changeFunc3()">
+          <a>
+            <img id="youtube_foto" src="https://www.pontaldoparana.pr.gov.br//images/youtube_inativo.svg">
+          </a>
+        </div> -->
+      </div>
+      <div class="" id="facebook">
+        <script src="https://apps.elfsight.com/p/platform.js" defer></script>
+        <div class="elfsight-app-8ef1bb44-99c9-4777-a8e1-33a322b66350"></div>
+      </div>
+      <div class="" style="display:none" id="instagram">
+        <!-- Elfsight Instagram Feed | Untitled Instagram Feed 2 -->
+        <script src="https://elfsightcdn.com/platform.js" async></script>
+        <div class="elfsight-app-b85b0ea5-9409-4fdd-8909-bdd6631e6645" data-elfsight-app-lazy></div>
+      </div>
+      <div class="" id="youtube">
+        <script src="https://apps.elfsight.com/p/platform.js" defer></script>
+        <div class="elfsight-app-d8343932-2331-4eba-85ba-72491a2ff3af"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function changeFunc() {
+    document.querySelector('#facebook').style.display = "block";
+    document.querySelector('#instagram').style.display = "none";
+    document.querySelector('#youtube').style.display = "none";
+
+    document.getElementById("facebook_foto").src = "https://www.pontaldoparana.pr.gov.br//images/facebook_ativo.svg";
+    document.getElementById("instagram_foto").src = "https://www.pontaldoparana.pr.gov.br//images/insta_inativo.svg";
+    document.getElementById("youtube_foto").src = "https://www.pontaldoparana.pr.gov.br//images/youtube_inativo.svg";
+  }
+
+  function changeFunc2() {
+    document.querySelector('#facebook').style.display = "none";
+    document.querySelector('#instagram').style.display = "block";
+    document.querySelector('#youtube').style.display = "none";
+
+    document.getElementById("facebook_foto").src = "https://www.pontaldoparana.pr.gov.br//images/facebook_inativo.svg";
+    document.getElementById("instagram_foto").src = "https://www.pontaldoparana.pr.gov.br//images/instagram_ativo.svg";
+    document.getElementById("youtube_foto").src = "https://www.pontaldoparana.pr.gov.br//images/youtube_inativo.svg";
+  }
+
+  function changeFunc3() {
+    document.querySelector('#facebook').style.display = "none";
+    document.querySelector('#instagram').style.display = "none";
+    document.querySelector('#youtube').style.display = "block";
+
+    document.getElementById("facebook_foto").src = "https://www.pontaldoparana.pr.gov.br//images/facebook_inativo.svg";
+    document.getElementById("instagram_foto").src = "https://www.pontaldoparana.pr.gov.br//images/insta_inativo.svg";
+    document.getElementById("youtube_foto").src = "https://www.pontaldoparana.pr.gov.br//images/youtube_inativo.svg";
+  }
+</script>  </section>
+  <footer>
+    
+<!-- <div class="rodape acessibilidade">
+  <div class="container">
+
+    <div class="col-sm endereco">
+      <div class="div-endereco acessibilidade">
+        <p class="txt-horario">HORÁRIO DE ATENDIMENTO: DE SEGUNDA A SEXTA DAS 8H00 &Aacute;S 12H00 E DAS 13H30 &Aacute;S 17H00 </p>
+      </div>
+    </div>
+
+    <div class="endereco-box">
+      <div class="div-rodape">
+        <a href="" class="btn-mapa">
+          <img src="" alt="" class="img-mapa">
+          <p class="txt-mapa">Mapa do site</p>
+        </a>
+
+        <div class="div-atualizacao">
+          <p class="acessibilidade">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 02/03/2020 - 13:15:29</p>
+        </div>
+
+        <div class="div-logo-inga">
+          <a class="acessibilidade" href="http://www.ingadigital.com.br" target="_blank">
+            <img src="https://www.pontaldoparana.pr.gov.br/images/inga_logo.svg" alt="Link do site da Inga Digital">
+          </a>
+        </div>
+      </div>
+  </div>
+</div> -->
+
+<div class="fundo-rodape acessibilidade">
+  <div class="container">
+    <div class="horario">
+      <p class="txt-horario">HORÁRIO DE ATENDIMENTO: DE SEGUNDA A SEXTA DAS 8H00 &Aacute;S 12H00 E DAS 13H30 &Aacute;S 17H00 </p>
+    </div>
+
+    <div class="divisoria"></div>
+
+    <div class="info">
+      <a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=115499dbbbma11" class="btn-mapa" style="text-decoration: none">
+        <img src="https://www.pontaldoparana.pr.gov.br/images/mapa-site.svg" alt="Mapa do Site" class="img-mapa">        
+        <p class="txt-mapa">Mapa do site</p>
+      </a>
+
+      <div class="att">
+        <p class="txt-ultima-att">Última atualização do site: 03/12/2026 16:36:26</p>
+      </div>
+
+      <a href="http://www.ingadigital.com.br" class="logo-inga" target="_blank">
+        <img src="https://www.pontaldoparana.pr.gov.br/images/inga_logo.svg" alt="" class="img-inga">
+      </a>
+    </div>
+
+    <div class="info-responsivo">
+      <div class="btn-rodape">
+        <a href="https://www.pontaldoparana.pr.gov.br//index.php?sessao=115499dbbbma11" class="btn-mapa" style="text-decoration: none">
+          <img src="https://www.pontaldoparana.pr.gov.br/images/mapa-site.svg" alt="Mapa do Site" class="img-mapa">        
+          <p class="txt-mapa">Mapa do site</p>
+        </a>
+
+        <a href="http://www.ingadigital.com.br" class="logo-inga" target="_blank">
+          <img src="https://www.pontaldoparana.pr.gov.br/images/inga_logo.svg" alt="" class="img-inga">
+        </a>
+      </div>
+      
+      <div class="att">
+        <p class="txt-ultima-att">Última atualização do site: 03/12/2026 16:36:26</p>
+      </div>
+    </div>
+  </div>
+</div>
+  </footer>
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.0/dist/jquery.validate.js"></script>
+  <!-- <script src="https://cdnjs.com/libraries/jquery.mask"></script> -->
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.maskedinput-1.1.2.js"></script>
+
+  <script type="text/javascript" src="https://www.pontaldoparana.pr.gov.br//js/bootstrap-dropdownhover.min.js"></script>
+  <script type="text/javascript" src="https://www.pontaldoparana.pr.gov.br//js/owl.carousel.min.js"></script>
+  <script type="text/javascript" src="https://www.pontaldoparana.pr.gov.br//js/main.js"></script>
+  <script type="text/javascript" src="https://www.pontaldoparana.pr.gov.br//js/rafaelmln_acessibilidade.js"></script>
+  <script src="https://kit.fontawesome.com/225e425954.js" crossorigin="anonymous"></script>
+
+
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    })
+  </script>
+  </body>
+
+</html>

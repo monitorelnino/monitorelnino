@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de MANOEL RIBAS</title>
+  <!-- CONFIG META DO SITE -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de MANOEL RIBAS, MANOEL RIBAS" />
+  <meta name="author" content="Moro - Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="http://www.manoelribas.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.manoelribas.pr.gov.br//assets/images/brasao-manoel-ribas.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//assets/css/inga_css.css" />
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,800,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:ital,wght@0,100;0,600;0,800;0,900;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <!-- FONTES DO SITE -->
+
+
+
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//assets/css/conteudo-interno.css" />
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.manoelribas.pr.gov.br//cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.manoelribas.pr.gov.br/assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.manoelribas.pr.gov.br/assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+  <!-- MULT ICONS CSS -->
+  <link link rel="alternate stylesheet" href="https://www.manoelribas.pr.gov.br/assets/css/mult-class.css">
+
+</head>
+
+<body class="no-padding">
+  <header class="bg-topo">
+    
+<div class="">
+
+  <div class="container topo text-center no-padding">
+
+    <div class="row">
+
+      <div class="acessibilidade-label col-lg-3 col-md-5 col-sm-5 hidden-xs no-padding acessibilidade text-left">
+        <div class="col-lg-6 col-md-6 col-sm-6 hidden-xs no-padding acessibilidade">
+          Acessibilidade <img src="https://www.manoelribas.pr.gov.br/assets/images/wheelchair.svg" alt="" style="margin-left: 10px;">
+        </div>
+
+        <div class="acessibilidade-topo col-lg-6 col-md-6 col-sm-6 hidden-xs no-padding acessibilidade">
+          <div class="buttons-acessibilidade no-padding acessibilidade text-right">
+            <button onClick="fonte('a');">A+</button>
+            <button onClick="fonte('d');">A-</button>
+            <button id="contrast"><i class="fa fa-adjust" aria-hidden="true"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div id="conteudo-pesquisa" class="col-lg-4 col-md-4 hidden-sm hidden-xs">
+
+        <form name="buscanews" action="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+          <div class="input-group">
+            <input type="text" class="acessibilidade form-control placeholder1" placeholder="O que procura?" id="ipt-pesquisa" name="busca" value="" title="Campo pesquisar">
+            <span class="input-group-addon">
+              <button class="fa fa-search" style="background:transparent;border:none;color: #c3b6b6;" aria-label="Pesquisar"></button>
+            </span>
+          </div>
+        </form>
+
+      </div>
+
+      <div id="conteudo-pesquisa-responsivo" class="overlay">
+        <span class="closebtn" onclick="closeSearch()" title="Close Overlay">x</span>
+        <div class="overlay-content">
+          <form name="buscanews" class="" action="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+            <div class="col-lg-12 busca">
+              <input type="text" class="input-text" placeholder="Digite o que procura..." name="search">
+              <button type="submit btn-default"><i class="fa fa-search" aria-hidden="true"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="hidden-lg hidden-md col-sm-1 hidden-xs icone-busca-responsivo">
+        <a class="fa fa-search" style="background:transparent;border:none;color: #fff;" aria-label="Pesquisar" onclick="openSearch()"></a>
+      </div>
+
+      <div class="acessibilidade-label col-lg-5 col-md-5 col-sm-5 col-xs-12 no-padding acessibilidade">
+
+        <div class="acessibilidade-label col-lg-7 col-md-5 col-sm-5 col-xs-7 no-padding acessibilidade text-right">
+          <div class="acesso-informacao" class="borda-icones">
+            <a class="icones-redes" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=16&sessao=686d257e1c0268" target="_blank">
+              <!-- <img src="http://www.ingainformatica.com.br/pmmanoelribas/www//assets/images/acessibilidade.svg" style="margin: 10px;"> -->
+              <img src="https://www.manoelribas.pr.gov.br/assets/images/acessibilidade.svg" style="margin: 10px;">
+            </a>
+            <span class="txt-info">Acesso &agrave; Informa&ccedil;&atilde;o</span>
+            
+            <a href="https://manoelribaspr.equiplano.com.br:7097/transparencia/faq" class="btn-faq" target="_blank">
+              <i class="fa fa-comment" aria-hidden="true" style="color: #000;"></i>
+              <span class="txt-faq">FAQ</span>
+            </a>
+          </div>
+        </div>
+        <div class="acessibilidade-label col-lg-5 col-md-5 col-sm-5 col-xs-5 no-padding acessibilidade text-right">
+          <div class="redes-sociais" class="borda-icones">
+            <a class="icones-redes" href="https://www.facebook.com/prefeiturademanoelribas" target="_blank"><img src="https://www.manoelribas.pr.gov.br//assets/images/icone-facebook.svg" style="margin: 10px;"></a>
+            <a class="icones-redes"  href="https://www.instagram.com/prefeiturademanoelribas" target="_blank"><img src="https://www.manoelribas.pr.gov.br//assets/images/icone-instagram.svg" style="margin: 10px;"></a>
+            <a class="icones-redes"><img src="https://www.manoelribas.pr.gov.br//assets/images/icone-youtube.svg" style="margin: 10px;"></a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<script>
+  function openSearch() {
+    document.getElementById("conteudo-pesquisa-responsivo").style.display = "block";
+  }
+
+  function closeSearch() {
+    document.getElementById("conteudo-pesquisa-responsivo").style.display = "none";
+  }
+</script><div class="container-fluid logo-menu no-padding">
+  <div class="container no-padding">
+    <div class="row">
+
+      <div class="logo-topo col-xs-12 col-sm-12 col-md-12 col-lg-4 no-padding">
+        <a href="https://www.manoelribas.pr.gov.br/">
+          <div class="logo-topo-img">
+            <img src="https://www.manoelribas.pr.gov.br/assets/images/logo_site.png" alt="" title="Logo">
+          </div>
+        </a>
+      </div>
+
+      <div class="menu-topo col-xs-12 col-sm-12 col-md-12 col-lg-8 no-padding">
+        <nav class="navbar navbar-default">
+          <div class="container-fluid no-padding" style="background: white;">
+
+            <div class="navbar-header">
+              <button type="button" onclick="openSearch()" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i class="fa fa-search" aria-hidden="true"></i></button>
+              <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+            </div>
+
+            <div class="collapse navbar-collapse no-padding" id="bs-example-navbar-collapse-1">
+              <ul class="nav navbar-nav">
+                <li class="dropdown">
+                  <a href=" https://www.manoelribas.pr.gov.br/"><i class="fa fa-home"></i></a>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">O MUNIC&Iacute;PIO </a>
+                  <ul class="dropdown-menu">
+                    
+                        <li>
+                          <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1155">
+                            A Cidade                          </a>
+                        </li>
+                                              <li role="separator" class="divider"></li>
+                        
+                        <li>
+                          <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1160">
+                            Aeroporto Municipal                          </a>
+                        </li>
+                                              <li role="separator" class="divider"></li>
+                        
+                        <li>
+                          <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1157">
+                            C&acirc;mara de Vereadores                          </a>
+                        </li>
+                                              <li role="separator" class="divider"></li>
+                        
+                        <li>
+                          <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1998">
+                            Diagn&oacute;stico Socioecon&ocirc;mico                          </a>
+                        </li>
+                                              <li role="separator" class="divider"></li>
+                        
+                        <li>
+                          <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1999">
+                            Plano Diretor                          </a>
+                        </li>
+                                              <li role="separator" class="divider"></li>
+                        
+                        <li>
+                          <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1158">
+                            S&iacute;mbolos do Munic&iacute;pio                          </a>
+                        </li>
+                                      </ul>
+                </li>
+
+                <span class="divider">|</span>
+
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">GEST&Atilde;O ATUAL </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li>
+                  </ul>
+                </li>
+
+                <span class="divider">|</span>
+
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">SECRETARIAS </a>
+                  <ul class="dropdown-menu">
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1799">Administra&ccedil;&atilde;o</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1271">Agricultura</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=3106">Assist&ecirc;ncia Social</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=3107">Compras e Licita&ccedil;&atilde;o</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1274">Controle Interno</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1706">Cultura</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=4212">DEFESA CIVIL </a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1270">Desenvolvimento Econ&ocirc;mico e Inova&ccedil;&atilde;o</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=4028">Desenvolvimento Rural</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1228">Educa&ccedil;&atilde;o</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1289">Esporte e Lazer</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1276">Finan&ccedil;as</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1797">Gest&atilde;o Ambiental</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1275">Obras</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=4027">Planejamento </a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=4166">Recursos Humanos</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1273">Sa&uacute;de</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=4160">Secretaria da Mulher</a>
+
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                      </ul>
+                </li>
+
+                <span class="divider">|</span>
+
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">SERVI&Ccedil;OS </a>
+                  <ul class="dropdown-menu">
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368csb0">Concursos</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="http://manoelribas.pr.gov.br/index.php?sessao=b054603368sib0" target="_blank"> Carta de Servi&ccedil;os</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                          <li>
+                        <a class="acessibilidade" href="http://manoelribas.pr.gov.br/index.php?sessao=b054603368ipb0" target="_blank"> Informativo</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                      <!-- <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368pvb0&id=588&id_categoria=0 " target="_blank"> Visite Manoel Ribas</a> -->
+                    </li>
+                    <li role="separator" class="divider"></li>
+                  </ul>
+                </li>
+
+                <span class="divider">|</span>
+
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">IMPRENSA </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368obb0">Galeria de Obras</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a></li>
+                  </ul>
+                </li>
+
+                <span class="divider">|</span>
+
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">CONTATO </a>
+                  <ul class="dropdown-menu">
+                    <li><a href="https://manoelribas.1doc.com.br/b.php?pg=wp/detalhes&itd=7">&nbsp;e-SIC</a></li> <!-- https://leideacesso.sistemas4r.com.br/login.aspx -->
+                    <li role="separator" class="divider"></li>
+                    <li><a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ctb0">&nbsp;Fale Conosco</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a href="https://manoelribas.1doc.com.br/b.php?pg=wp/wp&itd=6" target="_blank">&nbsp;Ouvidoria</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a href="http://webmail.manoelribas.pr.gov.br/">&nbsp;Webmail</a></li>
+                    <li><a href="http://www.manoelribas.pr.gov.br//index.php?sessao=b054603368b1b0&id=545">&nbsp;Ouvidoria Aeroporto</a></li>
+                  </ul>
+                </li>
+
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+    </div>
+  </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.manoelribas.pr.gov.br/index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368p0b0&id= -->  </header>
+  <div class="conteudo-interno">
+    <!-- Popup -->
+<div class="container-fluid banner">
+  <div class="row">
+          <div id="banner-carousel" class="carousel slide" data-ride="carousel">
+                <ol class="carousel-indicators" >
+                        <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                            <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                            <li data-target="#banner-carousel" data-slide-to="2" class=""></li>
+                            <li data-target="#banner-carousel" data-slide-to="3" class=""></li>
+                        </ol>
+
+        <div class="carousel-inner">
+                          
+              <div class="item active" id="banner">
+                <a href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1270">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/16/031026150603_imagem_do_codex_3_de_out__de_2026_150117_png.png" 
+                    title="Sala do Empreendedor" 
+                    class="img-responsive"
+                    alt="Sala do Empreendedor"> 
+                </a>    
+              </div>  
+            
+                          
+              <div class="item " id="banner">
+                <a href="https://manoelribas.1doc.com.br/b.php?pg=o/wp">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/16/080125153858_bannergovernodigital_jpg.jpg" 
+                    title="Governo Digital " 
+                    class="img-responsive"
+                    alt="Governo Digital "> 
+                </a>    
+              </div>  
+            
+                          
+              <div class="item " id="banner">
+                <a href="http://200.150.98.146:8091/portaltransparencia/">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/16/280921184642_boletimprancheta1copiar2_png.png" 
+                    title="Portal de Transpar&ecirc;ncia" 
+                    class="img-responsive"
+                    alt="Portal de Transpar&ecirc;ncia"> 
+                </a>    
+              </div>  
+            
+                          
+              <div class="item " id="banner">
+                <a href="https://manoelribas.1doc.com.br/b.php?pg=wp/wp&itd=6">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/16/280921184602_boletimprancheta1copiar_png.png" 
+                    title="Ouvidoria" 
+                    class="img-responsive"
+                    alt="Ouvidoria"> 
+                </a>    
+              </div>  
+            
+                        <div class="carousel-button-slider">
+              <a class="left-slider" href="#banner-carousel" data-slide="prev">
+                  <img src="https://www.manoelribas.pr.gov.br//assets/images/seta1.svg" class="img-responsive">
+              </a>
+              <a class="right-slider" href="#banner-carousel" data-slide="next">
+                  <img src="https://www.manoelribas.pr.gov.br//assets/images/seta2.svg" class="img-responsive">
+              </a>
+            </div>
+        </div>
+      </div>
+      </div>
+</div><div class="div-icones-centro acessibilidade">
+  <div class="container container-acesso-rapido">
+
+    <div class="titulo-icones col-xs-12 no-padding">
+      <h1>O QUE EU<br> PRECISO?</h1>
+      <hr class="borda">
+
+    </div>
+
+    <div class="div-icones col-xs-12 no-padding">
+      <a href="https://manoelribaspr.equiplano.com.br:7097/transparencia/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/transparencia-icone.svg" alt="Portal da Transpar&ecirc;ncia">
+          <p class="acessibilidade"><i>Portal da</i> <strong>Transpar&ecirc;ncia</strong> </p>
+        </div>
+      </a>
+      <a href="https://manoelribaspr.equiplano.com.br:7097/transparencia/licitacoes" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/licitacao-icone.svg" alt="Processos Licitat&oacute;rios">
+          <p class="acessibilidade"><i>Processos</i> <strong>Licitat&oacute;rios</strong> </p>
+        </div>
+      </a>
+
+      <!-- <a data-toggle="modal" data-target="#leis">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/Legislacao-icone.svg" alt="Legisla&ccedil;&atilde;o Municipal">
+          <p class="acessibilidade"><i>Legisla&ccedil;&atilde;o</i> <strong>Municipal</strong></p>
+        </div>
+      </a> -->
+      
+      <a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368csb0 " target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/concurso-icone.svg" alt="TAC">
+          <p class="acessibilidade"><i>Concursos</i> <strong>Publicos</strong></p>
+        </div>
+      </a>
+
+      <a href="https://manoelribaspr.equiplano.com.br:7097/esportal/esportalprincipal.index.logic" target="_blank" target="_blank"><!-- https://manoelribas.oxy.elotech.com.br/iss/home   // http://187.95.212.245:8081/WebEloPortalRH -->
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/portal-servidor.svg" alt="ITP Vacina&ccedil;&atilde;o">
+          <p class="acessibilidade"><i>Portal do</i> <strong> Servidor</strong></p>
+        </div>
+      </a>
+      <!--http://187.95.212.245:8091/portal-contribuinte/inicio-->
+      <a href="https://manoelribaspr.equiplano.com.br:7097/contribuinte/#/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/contribuinte.svg" alt="ITP COVID">
+          <p class="acessibilidade"><i>Portal do</i> <strong>Contribuinte</strong> </p>
+        </div>
+      </a>
+      <a href="https://www.esnfs.com.br/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/notasFiscais-icone.svg" alt="ITP">
+          <p class="acessibilidade"><i>Notas</i> <strong>Fiscais</strong></p>
+        </div>
+      </a>
+      <!-- <a href="https://www.manoelribas.pr.gov.br//?id_cliente=16&sessao=b054603368uvb0" target="_blank"> -->
+      <a href="https://manoelribas.1doc.com.br/b.php?pg=wp/wp&itd=6" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/whatsapp-icone.svg" alt="Di&acute;rio Oficial">
+          <p class="acessibilidade"><i> Ouvidoria</i> <strong>Municipal</strong></p>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=16&sessao=b9b450df64d1b9" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/diarioOficial1.svg" alt="Di&acute;rio Oficial">
+          <p class="acessibilidade"><i> Di&aacute;rio</i> <strong>Oficial</strong></p>
+        </div>
+      </a>
+      <!-- <a href="https://www.youtube.com/channel/UCYgYIDySEcjhvAFSXBGYn6w" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/licitacaoAoVivo-manoelRibas.svg" alt="Licita&ccedil;&otilde;es Ao Vivo">
+          <p class="acessibilidade"><i> Licita&ccedil;&otilde;es</i> <strong>Ao Vivo</strong></p>
+        </div>
+      </a> -->
+      <a href="https://leismunicipais.com.br/prefeitura/pr/manoelribas" target="_blank">
+        <div class="div-icone">
+          <img style="width: 90%;" src="https://www.manoelribas.pr.gov.br//assets/images/leis.svg" alt="Licita&ccedil;&otilde;es Ao Vivo">
+        </div>
+      </a>
+      <a href="https://manoelribas.1doc.com.br/b.php?pg=wp/detalhes&itd=7" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/e-sic.svg" alt="e-sic" style="width: 20%;">
+          <p class="acessibilidade"><i>E-</i> <strong>sic</strong></p>
+        </div>
+      </a>
+      <!-- <a href="http://200.150.82.210:4243/portalservidor#/" target="_blank">
+        <div class="div-icone ">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/escala.svg" alt="Holerite">
+          <p class="acessibilidade"><i>Escala M&eacute;dica</i> <strong>Odontol&oacute;gicos</strong> </p>
+        </div>
+      </a> -->
+      <!-- <a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368h5b0" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/evento.svg" alt="Holerite">
+          <p class="acessibilidade"><i>Eventos</i> <strong>H&iacute;storicos</strong></p>
+        </div>
+      </a> -->
+      <a href="https://radardatransparencia.atricon.org.br/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/radar.svg" alt="Radar">
+          <p class="acessibilidade"><i>Radar da</i> <strong>Transpar&ecirc;ncia</strong></p>
+        </div>
+      </a>
+      <!-- <a data-toggle="modal" data-target="#digital" style="cursor: pointer;">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/manoel_ribas_digital.svg" alt="Radar" style="width: 20%;">
+          <p class="acessibilidade"><i>Manoel Ribas</i> <strong>Digital</strong></p>
+        </div>
+      </a> -->
+      <a href="https://manoelribas.1doc.com.br/b.php?pg=o/wp" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/governo_digital2.svg" alt="Governo Digital" style="width: 20%;">
+          <p class="acessibilidade"><i>Governo</i> <strong>Digital</strong></p>
+        </div>
+      </a>
+      <a href="https://manoelribas.oportunidades.myskills.com.br/#/home" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/empregos_manoel_ribas.svg" alt="Radar" style="width: 20%;">
+          <p class="acessibilidade"><i>Manoel Ribas</i> <strong>+ Emprego</strong></p>
+        </div>
+      </a>
+      <a href="https://www.boaspraticasods.pr.gov.br/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/ods.svg" alt="Radar" style="width: 20%;">
+          <p class="acessibilidade"><i>Boas Pr&aacute;ticas</i> <strong>ODS</strong></p>
+        </div>
+      </a>
+      <a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ixb0&id=3944" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/lei_paulo.svg" alt="Lei Paulo Gustavo" style="width: 20%;">
+          <p class="acessibilidade"><i>Lei</i> <strong>Paulo Gustavo</strong></p>
+        </div>
+      </a>
+      <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=16&sessao=bcb1634f99abbc" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/aldir_blanc.svg" alt="Aldir Blanc" style="width: 20%;">
+          <p class="acessibilidade"><i>Lei</i> <strong>Aldir Blanc</strong></p>
+        </div>
+      </a>
+      <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=16&sessao=7d81f5f501c87d" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/PSS.svg" alt="PSS" style="width: 20%;">
+          <p class="acessibilidade"><i>Processo Seletivo</i> <strong>Simplifcado</strong></p>
+        </div>
+      </a>
+      <a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ixb0&id=4381" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/reciclavel.svg" alt="PSS" style="width: 20%;">
+          <p class="acessibilidade"><i>Coleta dos</i> <strong>Recicl&aacute;veis</strong></p>
+        </div>
+      </a>
+      <a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ixb0&id=4388" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.manoelribas.pr.gov.br//assets/images/pesquisa.svg" alt="PSS" style="width: 20%;">
+          <p class="acessibilidade"><i>Pesquisa de </i> <strong>Satisfa&ccedil;&atilde;o</strong></p>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<!-- MODAL LEIS  -->
+<div class="container">
+  <div class="modal fade" id="leis" role="dialog">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title"></h4>
+        </div>
+        <div class="modal-body">
+          <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+            <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="http://www.ingadigital.com.br/transparencia/?id_cliente=16&sessao=90167afbcclj90&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">
+              <span class="download">Legisla&ccedil;&atilde;o Municipal</span>
+            </a>
+          </li>
+          <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+            <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://leismunicipais.com.br/legislacao-municipal/3352/leis-de-manoel-ribas" target="_blank">
+              <span class="download">Legisla&ccedil;&atilde;o Manoel Ribas</span>
+            </a>
+          </li>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="modal fade" id="digital" role="dialog">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title"></h4>
+        </div>
+        <div class="modal-body">
+          <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+            <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://manoel-ribas-digital-ivmm.glide.page/dl/783bbb/s/486016/r/DLBQBZkCQqCN.aV-MExAsw" target="_blank">
+              <span class="download">Ilumina&ccedil;&atilde;o P&uacute;blica</span>
+            </a>
+          </li>
+          <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+            <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://manoel-ribas-digital-ivmm.glide.page/dl/783bbb/s/6ab939/r/1FAGr9huS6GH4wIOW7hpcw" target="_blank">
+              <span class="download">Coleta</span>
+            </a>
+          </li>
+          <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+            <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://manoel-ribas-digital-ivmm.glide.page/dl/783bbb/s/522c94/r/a-.7GIbZSSDKSZotlhfF-pg" target="_blank">
+              <span class="download">Escala M&eacute;dica</span>
+            </a>
+          </li>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container noticias">
+    <div class="titulo-noticia">
+        <h1>NOT&Iacute;CIAS</h1>
+    </div>
+    <div class="noticias-lista col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+        <div class="noticias-destaque col-xs-12 col-sm-12 col-md-12 col-lg-6 no-padding">
+            <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                    <div class="item">
+                        <a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368vfb0&id=1480431">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/16/gd_300626115848_100626152343capturarjpg_jpg.jpg" alt="Amplia&ccedil;&atilde;o do CMEI PAS avan&ccedil;a e refor&ccedil;a o compromisso com oferta de vagas na Educa&ccedil;&atilde;o Infantil em Manoel Ribas">
+                                <figcaption class="acessibilidade">Amplia&ccedil;&atilde;o do CMEI PAS avan&ccedil;a e refor&ccedil;a o compromisso com oferta de vagas na Educa&ccedil;&atilde;o Infantil em Manoel Ribas</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368vfb0&id=1479406">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/16/gd_060526202753_van_jpg.JPG" alt="Munic&iacute;pio recebe novo ve&iacute;culo para fortalecimento das atividades esportivas">
+                                <figcaption class="acessibilidade">Munic&iacute;pio recebe novo ve&iacute;culo para fortalecimento das atividades esportivas</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                            </div>
+        </div>
+        <div class="ultimas-noticias col-xs-12 col-sm-12 col-md-12 col-lg-6">
+            <div class="item-ultimas hidden-xs hidden-sm col-md-4 col-lg-4 no-padding">
+
+
+                <div class="grid-ultimas">
+                    
+                        <div class="grid-img-0">
+                            <a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368vfb0&id=1480404"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/16/131126141426_escaladasestrategiasdesaudedafamiliapage0001_jpg.jpg" alt="">
+                        </div>
+                        <div class="grid-info-0">
+                            <div class="grid-info-titulo-0">ESCALA DAS ESTRAT&Eacute;GIAS DE SAUDE DA FAMILIA - M&Ecirc;S DE NOVEMBRO</div>
+                            <div class="grid-info-resumo-0"></div>
+                            </a>
+                        </div>
+                    
+                        <div class="grid-img-1">
+                            <a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368vfb0&id=1479409"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/16/060526224518_capturar_jpg.JPG" alt="">
+                        </div>
+                        <div class="grid-info-1">
+                            <div class="grid-info-titulo-1">Rua Tiradentes recebe obras de pavimenta&ccedil;&atilde;o asf&aacute;ltica</div>
+                            <div class="grid-info-resumo-1">A Prefeitura de Manoel Ribas concluiu os trabalhos de infraestrutura na Rua Tiradentes. A via recebeu nova pavimenta&ccedil;&atilde;o asf&aacute;ltica, visando melhorar o tr&aacute;fego e a seguran&ccedil;a dos moradores locais....</div>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="botao-ver-todas">
+    <div class="col-xs-12 col-lg-12 alinha-center">
+        <a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOT&Iacute;CIAS</a>
+    </div>
+</div>
+</div>  </div>
+  <footer>
+    
+
+
+
+<div class="container-fluid horario-menu-rodape no-padding">
+  <div class="container">
+    <div class="acessibilidade col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+      <div class="menu-rodape-central">
+        <div class="titulo-rodape">
+          <h1>FALE <br> CONOSCO</h1>
+        </div>
+        <div class="redes-sociais-rodape">
+          <div class="facebbok-rodape">
+
+            <a href="https://www.facebook.com/prefeiturademanoelribas" target="_blank"><img src="https://www.manoelribas.pr.gov.br//assets/images/facebook-rodape.svg" class="img-responsive"></a>
+          </div>
+          <div>
+            <a href="https://www.instagram.com/prefeiturademanoelribas" target="_blank"><img src="https://www.manoelribas.pr.gov.br//assets/images/instagram-rodape.svg" class="img-responsive"></a>
+          </div>
+          <div>
+            <a href=""><img src="https://www.manoelribas.pr.gov.br//assets/images/youtube-rodape.svg" class="img-responsive"></a>
+          </div>
+        </div>
+        <div class="atendimento text-center">
+          <div class="atendimento-telefonico">
+            <h1>Atendimento telef&ocirc;nico</h1>
+            <span>Atendimento de Segunda a Sexta</span>
+            <span class="acessibilidade tituloHorario">HOR&Aacute;RIO DE
+                ATENDIMENTO AO P&Uacute;BLICO: 8h &agrave;s 12h - 13h &agrave;s 17h</span>
+            <div id="telefone_rodape" style="padding-left: 10px;">
+              <!-- <span style="color: black;"> <i class="fa fa-phone" aria-hidden="true" style="font-size: 23px"></i>&nbsp;&nbsp;(43) 3435-1223</span><br> -->
+              <span style="color: black;"> <i class="fa fa-phone" aria-hidden="true" style="font-size: 23px"></i>&nbsp;&nbsp;0800 000 4329</span>
+            </div>
+          </div>
+          <div class="centrais-atendimento">
+            <h1>CENTRAIS DE ATENDIMENTO</h1>
+            <span>Caso voc&ecirc; precise de um atendimento personalizado a <br> servi&ccedil;os que n&atilde;o est&atilde;o dispon&iacute;veis online.</span>
+            <div id="endereco_rodape" style="padding-left: 10px;">
+              <span style="color: black;"><i class="fa fa-map-marker" aria-hidden="true" title="Localizaç&atilde;o" style="font-size: 23px"></i>Rua 7 de Setembro - Centro - Manoel Ribas</span>
+            </div>
+            <div id="email_rodape" style="padding-left: 10px;">
+              <span style="color: blacke;"><i class="fa fa-envelope" style="font-size: 18px"></i>contato@manoelribas.pr.gov.br</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid bg-topo no-padding" style="border-bottom: 1px solid #457fb0;border-top: 1px solid #457fb0;">
+  <div class="container">
+    <div class="menu-rodape hidden-xs col-sm-12 col-md-12 col-lg-12 no-padding">
+      <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+        <ul>
+          <li class="acessibilidade titulo-menu-rodape acessibilidade">Munic&iacute;pio</li>
+                        <li>
+                <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1155">
+                  A Cidade                </a>
+              </li>
+                        <li>
+                <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1160">
+                  Aeroporto Municipal                </a>
+              </li>
+                        <li>
+                <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1157">
+                  C&acirc;mara de Vereadores                </a>
+              </li>
+                        <li>
+                <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1998">
+                  Diagn&oacute;stico Socioecon&ocirc;mico                </a>
+              </li>
+                        <li>
+                <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1999">
+                  Plano Diretor                </a>
+              </li>
+                        <li>
+                <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ncb0&id=1158">
+                  S&iacute;mbolos do Munic&iacute;pio                </a>
+              </li>
+                  </ul>
+      </div>
+      <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+        <ul>
+          <li class="acessibilidade titulo-menu-rodape acessibilidade">Gest&atilde;o Atual</li>
+          <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+          <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+          <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+        <ul>
+          <li class="acessibilidade titulo-menu-rodape acessibilidade">Secretarias</li>
+
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1799">Administra&ccedil;&atilde;o</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1271">Agricultura</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=3106">Assist&ecirc;ncia Social</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=3107">Compras e Licita&ccedil;&atilde;o</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1274">Controle Interno</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1706">Cultura</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=4212">DEFESA CIVIL </a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1270">Desenvolvimento Econ&ocirc;mico e Inova&ccedil;&atilde;o</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=4028">Desenvolvimento Rural</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1228">Educa&ccedil;&atilde;o</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1289">Esporte e Lazer</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1276">Finan&ccedil;as</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1797">Gest&atilde;o Ambiental</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1275">Obras</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=4027">Planejamento </a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=4166">Recursos Humanos</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=1273">Sa&uacute;de</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368svb0&id=4160">Secretaria da Mulher</a>
+            </li>
+                  </ul>
+      </div>
+      <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+        <ul>
+          <li class="titulo-menu-rodape acessibilidade">Servi&ccedilos</a></li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368csb0">Concursos</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="http://manoelribas.pr.gov.br/index.php?sessao=b054603368sib0" target="_blank"> Carta de Servi&ccedil;os</a>
+            </li>
+                      <li>
+              <a class="acessibilidade" href="http://manoelribas.pr.gov.br/index.php?sessao=b054603368ipb0" target="_blank"> Informativo</a>
+            </li>
+                  </ul>
+      </div>
+      <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+        <ul>
+          <li class="titulo-menu-rodape acessibilidade">Imprensa</a></li>
+          <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368obb0">Galeria de Obras</a></li>
+          <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a></li>
+          <li><a class="acessibilidade" href="https://www.manoelribas.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+        <ul>
+          <li class="titulo-menu-rodape acessibilidade">Contato</a></li>
+          <li><a href="https://manoelribas.1doc.com.br/b.php?pg=wp/detalhes&itd=7">&nbsp;e-SIC</a></li>
+          <li><a href="https://www.manoelribas.pr.gov.br//index.php?sessao=b054603368ctb0">&nbsp;Fale Conosco</a></li>
+          <li><a href="https://manoelribas.1doc.com.br/b.php?pg=wp/wp&itd=6" target="_blank">&nbsp;Ouvidoria</a></li>
+          <li><a href="http://webmail.manoelribas.pr.gov.br/">&nbsp;Webmail</a></li>
+          <li><a href="http://www.manoelribas.pr.gov.br//index.php?sessao=b054603368b1b0&id=545">&nbsp;Ouvidoria Aeroporto</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div> 
+
+
+
+<div class="rodape-estilo" class="container-fluid att-download no-padding" style="background-color: #EDEDED;">
+  <div class="container no-padding">
+    <div class="rodape-estilo" class="row no-padding" style="background-color: #EDEDED;">
+      <div>
+        <img src="https://www.manoelribas.pr.gov.br/assets/images/brasao-manoel-ribas.png" style="margin-bottom: 10px;">
+        <span>Rua 7 de Setembro - Centro - Manoel Ribas - Paran&aacute;<span>
+      </div>
+
+      <div>
+       <p class="text-center">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 16:52:30</p>
+      </div>
+      <div class="inga-digital ">
+        <div>
+          <a href="http://www.ingadigital.com.br" target="_blank">
+            <img src="https://www.manoelribas.pr.gov.br/assets/images/inga-logo.svg" alt="Inga Digital">
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>  </footer>
+  <!-- JAVASCRIPT DO SITE -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.manoelribas.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.manoelribas.pr.gov.br//assets/js/main.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- GOOGLE ANALITICS -->
+  <script>
+    (function(i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r;
+      i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date();
+      a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0];
+      a.async = 1;
+      a.src = g;
+      m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', '', 'auto');
+    ga('send', 'pageview');
+  </script>
+  <!-- GOOGLE ANALITICS -->
+
+  <!-- SCRIPTS SECTION LIGHTBOX-->
+  <script type="text/javascript" src="https://www.manoelribas.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.manoelribas.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.manoelribas.pr.gov.br//assets/flash/js/main.js"></script>
+  <!-- /end SCRIPTS SECTION LIGHTBOX-->
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.manoelribas.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://www.manoelribas.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+
+  <!-- JS DO MULTI-ITENS -->
+  <script type="text/javascript" src="https://www.manoelribas.pr.gov.br//assets/js/mult-icons.js"> </script>
+
+  <!-- COOKIE -->
+  <script src="https://www.manoelribas.pr.gov.br//cookie/caixa.js"></script>
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+
+</body>
+
+</html>

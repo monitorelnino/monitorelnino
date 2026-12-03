@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Amp&eacute;re</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de AMPERE, AMPERE" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pmampere.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.ampere.pr.gov.br/assets/images/ico.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+
+
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/css/inga_css.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/css/uikit.min.css" />
+  <link href="https://www.ampere.pr.gov.br/assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://www.ampere.pr.gov.br/assets/css/animate.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://www.ampere.pr.gov.br/assets/css/bootstrap-dropdownhover.min.css">
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/css/conteudo-interno.css" />
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.ampere.pr.gov.br/cookie/style.css">
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.ampere.pr.gov.br/assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.ampere.pr.gov.br/assets/css/claro.css" title="1">
+  <style>
+
+  </style>
+  <!-- ACESSIBILIDADE -->
+</head>
+
+<body>
+  <header>
+    <div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://www.ampere.pr.gov.br/index.php?sessao=b054603368p0b0&id= -->
+<div class="cor-topo">
+  <div class="container topo">
+    <div class="row icones-topo">
+      <div class="no-padding acessibilidade hidden-xs">
+        <i class="fa fa-map-marker" aria-hidden="true"></i>
+        R. Maring&aacute;, 279 - CEP: - Centro - AMPERE - Paran&aacute;      </div>
+      <div class="telefone-email-topo no-padding hidden-xs">
+        <div class="telefone-topo acessibilidade ">
+          <i class="fa fa-phone" aria-hidden="true"></i>
+          <span>&nbsp;<strong>(46) 3547-1122</strong></span>
+          <ul id="hidden">
+          </ul>
+
+        </div>
+      </div>
+      <div class="email-topo acessibilidade hidden-md hidden-sm hidden-xs">
+        <i class="fa fa-envelope" aria-hidden="true"></i>
+              </div>
+      <div class="acessibilidade-topo no-padding">
+        <div class="libras-topo  location-acessibilidade hidden-md hidden-sm hidden-xs">
+          <span class="dropVlibras">
+            <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+              <img src="https://www.ampere.pr.gov.br/assets/images/libras.svg" alt="">
+            </a>
+            <div class="dropVlibras-content">
+              <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+              </a>
+              <p class="infoVlibras">
+                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+              </p>
+            </div>
+        </div>
+        </span>
+        <div class="font-topo location-AB">
+          <button onClick="fonte('a');">A+</button>
+          <button onClick="fonte('d');">A-</button>
+        </div>
+        <div class="contraste-topo">
+          <button id="contrast"><i class="fa fa-adjust" aria-hidden="true"></i></button>
+        </div>
+        <div class="acessibilidade-icon hidden-sm">
+          <i class="fa fa-wheelchair" aria-hidden="true"></i> Acessibilidade
+        </div>
+      </div>
+    </div>
+  </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    <div class="cor-fundo">
+  <div class="container topo-bandeira">
+    <div class="topo-pref">
+      <div class="logo-pref">
+        <a href="https://www.ampere.pr.gov.br">
+          <img src="https://www.ampere.pr.gov.br/assets/images/logo-pref.png" class="responsive-img" />
+        </a>
+      </div>
+      <div class="busca-redes">
+
+        <div id="conteudo-pesquisa" class="col-lg-10 col-md-10 hidden-xs">
+
+          <form name="buscanews" action="https://www.ampere.pr.gov.br/index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+            <div class="input-group">
+              <input type="text" class="acessibilidade form-control placeholder1" placeholder="Busca" id="ipt-pesquisa" name="busca" value="" title="Campo pesquisar">
+              <span class="input-group-addon">
+                <button class="fa fa-search" style="background:transparent;border:none;color: #c3b6b6;" aria-label="Pesquisar"></button>
+              </span>
+            </div>
+          </form>
+        </div>
+        <div class="pesquisa hidden-lg hidden-md hidden-sm hidden-xs">
+          <a href="#openModal">
+            <img src="https://www.ampere.pr.gov.br/assets/images/procurar.svg">
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="openModal" class="modalDialog">
+    <div> <a href="#close" title="Close" class="close">X</a>
+
+      <div class="overlay-content">
+        <form name="buscanews" class="" action="https://www.ampere.pr.gov.brindex.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+          <div class="col-lg-12 busca">
+            <input type="text" class="input-text" placeholder="O que voc&ecirc; est&aacute; procurando?" name="search">
+            <button type="submit btn-default"><i class="fa fa-search" aria-hidden="true"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- <div class="modal fade" id="whats" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">TELEFONES PARA CONTATO</h5>
+        </div>
+        <div class="modal-body">
+          <li>(42) 3459-1109</li>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div> --><div class="fundo-container">
+  <div class="container">
+    <nav class="navbar navbar-default">
+      <div class="responsivo navbar-header hidden-lg hidden-md">
+        <a href="#openModal" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i class="fa fa-search" aria-hidden="true" style="color: #fff;"></i></a>
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+      </div>
+      <div class="dropdown collapse navbar-collapse no-padding" id="bs-example-navbar-collapse-1">
+        <ul class="nav navbar-nav menu-topo-nav">
+          <li class="dropdown home hidden-xs hidden-sm ">
+            <a href=" https://www.ampere.pr.gov.br"><img src="https://www.ampere.pr.gov.br/assets/images/home-page.svg"></img></a>
+          </li>
+          <li class="acessbilidade dropdown">
+            <a href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">O Munic&iacute;pio <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </a>
+            <ul class="acessbilidade dropdown-menu" acessbilidade>
+              
+                  <li>
+                    <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1988">
+                      Clima                    </a>
+                  </li>
+              
+                  
+                  <li>
+                    <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1990">
+                      Dados geogr&aacute;ficos                    </a>
+                  </li>
+              
+                  
+                  <li>
+                    <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1989">
+                      Economia do Munic&iacute;pio                    </a>
+                  </li>
+              
+                  
+                  <li>
+                    <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1983">
+                      Hist&oacute;ria                    </a>
+                  </li>
+              
+                  
+                  <li>
+                    <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1986">
+                      Ind&uacute;stria Dominante                    </a>
+                  </li>
+              
+                  
+                  <li>
+                    <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1987">
+                      Popula&ccedil;&atilde;o                    </a>
+                  </li>
+              
+                  
+                  <li>
+                    <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1985">
+                      Principais Produtos Agrossilvopastoris                    </a>
+                  </li>
+              
+            </ul>
+          </li>
+
+          <li class="acessbilidade dropdown">
+            <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Gest&atilde;o Atual <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </a>
+            <ul class="acessbilidade dropdown-menu">
+              <li><a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+              <li><a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+            </ul>
+          </li>
+
+
+          <li class="acessbilidade dropdown">
+            <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Secretarias <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </a>
+            <ul class="acessbilidade dropdown-menu">
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3916">Administra&ccedil;&atilde;o</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3924">Agricultura e Meio Ambiente</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3922">Assist&ecirc;ncia Social</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3927">Controle e Supervis&atilde;o</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3917">Cultura</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3918">Educa&ccedil;&atilde;o</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3926">Esporte</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3919">Finan&ccedil;as</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=4060">Industria, Com&eacute;rcio e inova&ccedil;&atilde;o/Sala Do Empreendedor</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3921">Obras e Urbanismo</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=4167">Planejamento e Engenharia</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3923">Rodovi&aacute;rio</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3925">Sa&uacute;de</a>
+
+                </li>
+
+                              <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=4276">Turismo</a>
+
+                </li>
+
+                            <li>
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=a1317c1d7dosa1" target="_blank"></i>Conselho Municipal de Sa&uacute;de</a>
+              </li>
+            </ul>
+
+          </li>
+
+
+          <li class="acessbilidade dropdown">
+            <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Servi&ccedil;os <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </a>
+            <ul class="dropdown-menu">
+                              <li>
+                  <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=65c9af490abf65" target="_blank"> Benefici&aacute;rios do Bolsa Fam&iacute;lia</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=d8f6069528csd8" target="_blank"> Concursos P&uacute;blicos</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=d8f6069528odd8" target="_blank"> Requerimentos</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="https://www.tce.pr.gov.br/" target="_blank"> Conv&ecirc;nios Estaduais</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://ingainformatica.com.br/pmampere/www/index.php?sessao=si&id=121" target="_blank"> Carta de Servi&ccedil;os</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=80718571fdws80" target="_blank"> Lista de Medicamentos</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=adc6a7c802pdad" target="_blank"> Plano Diretor</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="https://portalampere.biofinger.com.br/" target="_blank"> Rel&oacute;gio Ponto</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="https://ampere.e-publica.net/e-servidor/web/#/login" target="_blank"> Emiss&atilde;o de Contracheque</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=752eee57c5at75" target="_blank"> Atividades Pedag&oacute;gicas Complementares</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://ouvprod01.saude.gov.br/ouvidor/CadastroDemandaPortal.do" target="_blank"> Ouvidoria SUS</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://ingainformatica.com.br/pmampere/www//index.php?sessao=b054603368ixb0&id=2906" target="_blank"> SIM</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="https://ampere.1doc.com.br/b.php?pg=o/central_servicos&tab=orgao&filter=01JZ0WNB2YVKKVB45PP6X7QAZD" target="_blank"> Protocolos Servidores</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://ingainformatica.com.br/pmampere/www//index.php?sessao=b054603368ixb0&id=2907" target="_blank"> Orienta&ccedil;&otilde;es da Vigil&acirc;ncia Sanit&aacute;ria</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://ingainformatica.com.br/pmampere/www//index.php?sessao=b054603368ixb0&id=2908" target="_blank"> Preven&ccedil;&atilde;o Corona V&iacute;rus</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://ingainformatica.com.br/pmampere/www//index.php?sessao=b054603368ixb0&id=2905" target="_blank"> Transpar&ecirc;ncia - Enfrentamento ao Coronav&iacute;rus</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="https://www.dioems.com.br/" target="_blank"> Di&aacute;rio Oficial</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="https://servicos.tce.pr.gov.br/TCEPR/Tribunal/Relacon/Entidade" target="_blank"> Obras Publicas</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://ampere.pr.gov.br/index.php?sessao=b054603368b4b0" target="_blank"> Formul&aacute;rios</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=e8bdecf45dc8e8" target="_blank"> Concurso - PSS</a>
+                </li>
+                              <li>
+                  <a class="acessibilidade" href="https://transparencia.e-publica.net/epublica-portal/#/ampere/portal/publicacaoarquivoGroupFile?params=%7B%22parent%22:%22724%22,%22property%22:%22publicacaoArquivo.nivel02Id%22%7D&entidade=1509" target="_blank"> Chamamentos</a>
+                </li>
+                          </ul>
+          </li>
+
+          <li class="acessbilidade dropdown">
+            <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Imprensa <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </a>
+            <ul class="acessibilidade dropdown-menu">
+              <!-- <li>
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368agb0"></i>&nbsp;Agenda Cultural</a>
+              </li>
+
+              <li>
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368h5b0"></i>&nbsp;Eventos Hist&oacute;ricos</a>
+              </li>
+
+              <li>
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368z5b0"></i></img>&nbsp;Galeria de Eventos</a>
+              </li>
+
+              <li>
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368l0b0"></i>&nbsp;Galeria de V&iacute;deos</a>
+              </li> -->
+
+              <li>
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368n5b0"></i>&nbsp;Not&iacute;cias</a>
+              </li>
+              <li>
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ipb0"></i>&nbsp;Informativos</a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="acessbilidade dropdown">
+            <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Contato <i class="fa fa-chevron-down" aria-hidden="true"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a href="https://ampere.1doc.com.br/b.php?pg=o/wp&service=01K2MD5Y31MFSP8AXFQENVPVG9" target="_blank"></i>&nbsp;Fale Conosco</a>
+              </li>
+              <li>
+                <a href="https://ampere.1doc.com.br/b.php?pg=wp/wp&itd=6&iser=01JZ2W0Y38QC01J6R5YRFEK0NP" target="_blank"></i>&nbsp;Ouvidoria</a>
+              </li>
+              <li>
+                <a href="https://ampere.1doc.com.br/b.php?pg=wp/wp&itd=7&is=961207&iser=01JZ2WFEZFQEFG5FY7FE0RH9S3" target="_blank"></i>&nbsp;e-SIC</a>
+              </li>
+            </ul>
+          </li>
+          <div class="pesquisa hidden-lg hidden-md hidden-sm hidden-xs">
+            <a href="#openModal hidden-xs">
+              <img src="https://www.ampere.pr.gov.br/assets/images/procurar.svg">
+            </a>
+          </div>
+        </ul>
+
+      </div>
+
+
+
+
+
+      <div id="openModal" class="modalDialog">
+        <div> <a href="#close" title="Close" class="close">X</a>
+
+          <div class="overlay-content">
+            <form name="buscanews" class="" action="https://www.ampere.pr.gov.brindex.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+              <div class="col-lg-12 busca">
+                <input type="text" class="input-text" placeholder="O que voc&ecirc; est&aacute; procurando?" name="search">
+                <button type="submit btn-default"><i class="fa fa-search" aria-hidden="true"></i></button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+  </div>
+</div><!-- Popup -->
+	<div id="popup-modal_1" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="https://ampere.1doc.com.br/b.php?pg=wp/wp&s=ampere&itd=14&g_id_assunto=3820611">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/061126104357_poupup2027_jpeg.jpeg" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<script>
+	$(document).ready(function () {
+		$('#popup-modal_1').modal('show');
+		$('#popup-modal_2').modal('show');
+	});
+</script><div class="fundo-baner">
+  <div class="container hidden-xs">
+          <div id="banner-carousel" class="carousel slide" data-ride="carousel" data-anima="esquerda">
+                <ol class="carousel-indicators" uk-scrollspy="cls: uk-animation-slide-top; delay: 10; repeat: false">
+                      <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                      <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                      <li data-target="#banner-carousel" data-slide-to="2" class=""></li>
+                  </ol>
+
+
+        <a class="left-slider" href="#banner-carousel" data-slide="prev">
+          <img src="https://www.ampere.pr.gov.br/assets/images/seta-esquerda.svg">
+        </a>
+
+        <div class="carousel-inner">
+          
+            <div class="item active" id="banner">
+              <a href="https://ampere.1doc.com.br/b.php?pg=o/wp&service=01M7KY8C5QD03JGW825JWRF3WH&s=ampere">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/171126020910_img20261116wa0004_jpg.jpg" title="Matriculas Pre-Escola 2027" class="img-responsive" alt="Matriculas Pre-Escola 2027">
+              </a>
+            </div>
+
+          
+            <div class="item " id="banner">
+              <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=adc6a7c802pdad">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/081026143622_bannerplanodiretor_jpeg.jpeg" title="Plano diretor" class="img-responsive" alt="Plano diretor">
+              </a>
+            </div>
+
+          
+            <div class="item " id="banner">
+              <a href="https://ampere.1doc.com.br/b.php?pg=o/wp">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/010725075142_web_banner_1100_x_280_png.png" title="Ampere Digital" class="img-responsive" alt="Ampere Digital">
+              </a>
+            </div>
+
+          
+        </div>
+
+        <a class="right-slider" href="#banner-carousel" data-slide="next">
+          <img src="https://www.ampere.pr.gov.br/assets/images/seta-direita.svg">
+        </a>
+      </div>
+      </div>
+</div><div class="container div-icones-centro acessibilidade">
+  <div class="icones-centros">
+    <div class="div-icones ico-1">
+
+      <a href="https://transparencia.e-publica.net/epublica-portal/#/ampere/portal?entidade=1509" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/transparencia.svg" alt="Portal da Transpar&ecirc;cia" target="_blank">
+          <p class="acessibilidade">Portal da </p>
+          <span class="acessibilidade">Transpar&ecirc;cia</span>
+        </div>
+      </a>
+      <a href="https://transparencia.e-publica.net/epublica-portal/#/ampere/portal" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/covid-19.svg" alt="Coronav&iacute;rus Trarnspar&ecirc;ncia">
+          <p class="acessibilidade">Coronav&iacute;rus</p>
+          <span class="acessibilidade">Transpar&ecirc;ncia</span>
+        </div>
+      </a>
+      <a href="https://transparencia.e-publica.net/epublica-portal/#/ampere/portal/compras/licitacaoTable" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/licitacao.svg" alt="Processos Licitat&oacute;rios">
+          <p class="acessibilidade">Processos</p>
+          <span class="acessibilidade">Licitat&oacute;rios</span>
+        </div>
+      </a>
+      <a href="https://transparencia.e-publica.net/epublica-portal/#/ampere/portal/publicacaoarquivoGroupFile?params=%7B%22parent%22:%22346%22,%22property%22:%22publicacaoArquivo.nivel02Id%22%7D" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/legislacao.svg" alt="Legisla&ccedil;&atilde;o Municipal">
+          <p class="acessibilidade">Legisla&ccedil;&atilde;o</p>
+          <span class="acessibilidade">Municipal</span>
+        </div>
+      </a>
+      <a href="http://nfse1.publica.inf.br/ampere_nfse/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/nota_fiscal.svg" alt="Nota Fiscal">
+          <p class="acessibilidade">Nota Fiscal</p>
+          <span class="acessibilidade">ISS Reten&ccedil;&atilde;o</span>
+        </div>
+      </a>
+      <a href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/radar-da-transparencia-publica.html" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/radar_ampere.svg" alt="radar transparencia">
+          <p class="acessibilidade">RADAR DA</p>
+          <span class="acessibilidade">TRANSPAR&Ecirc;NCIA</span>
+        </div>
+      </a>
+      <a href="http://nfse1.publica.inf.br/ampere_cidadaoweb/jsp/alvara/emissao.jsp" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/alvara.svg" alt="Emiss&atilde;o de Alvar&aacute;">
+          <p class="acessibilidade">Emiss&atilde;o</p>
+          <span class="acessibilidade">de Alvar&aacute;</span>
+        </div>
+      </a>
+      <a href="http://nfse1.publica.inf.br/ampere_sefaz/jsp/cnd/index.jsp" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/certidao-negativa.svg" alt="Certid&atilde;o Negativa">
+          <p class="acessibilidade">Certid&atilde;o</p>
+          <span class="acessibilidade">Negativa</span>
+        </div>
+      </a>
+      <a href="http://nfse1.publica.inf.br/ampere_sefaz/jsp/externo/debitoContigencia/consulta.jsp" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/consulta.svg" alt="Consulta e Emiss&atilde;o de D&iacute;vidas">
+          <p class="acessibilidade">Consulta e</p>
+          <span class="acessibilidade">Emiss&atilde;o de D&iacute;vidas</span>
+        </div>
+      </a>
+      <a href="http://nfse1.publica.inf.br/ampere_sefaz/jsp/cnd/consulta/consulta.jsp" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/validacao.svg" alt="Valida&ccedil;&atilde;o CND">
+          <p class="acessibilidade">Valida&ccedil;&atilde;o</p>
+          <span class="acessibilidade">CND</span>
+        </div>
+      </a>
+
+      <a href="http://ingainformatica.com.br/pmampere/www//index.php?sessao=b054603368ixb0&id=2904" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/requerimentos.svg" alt="Requerimentos e Leis Tribut&aacute;rias">
+          <p class="acessibilidade">Requerimentos e</p>
+          <span class="acessibilidade">Leis Tribut&aacute;rias</span>
+        </div>
+      </a>
+      <a href="http://nfse1.publica.inf.br/ampere_protocolo/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/itbi.svg" alt="ITBI Consulta">
+          <p class="acessibilidade">ITBI</p>
+          <span class="acessibilidade">Consulta</span>
+        </div>
+      </a>
+
+      <!-- <a href="https://www.empresafacil.pr.gov.br/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/empresa.svg" alt="Empresa F&aacute;cil">
+          <p class="acessibilidade">Empresa</p>
+          <span class="acessibilidade">F&aacute;cil</span>
+        </div>
+      </a> -->
+
+      <a href="https://ampere.1doc.com.br/b.php?pg=o/central_servicos&tab=orgao&filter=01JZ0WNB2YVKKVB45PP6X7QAZD" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/empresa-facil.svg" alt="Empresa F&aacute;cil">
+          <p class="acessibilidade">Protocolos<br>Servidores</p>
+        </div>
+      </a>
+
+      <a href="http://nfse1.publica.inf.br/ampere_eiptu/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/iptu.svg" alt="IPTU">
+          <p class="acessibilidade">IPTU</p>
+        </div>
+      </a>
+
+      <a href="http://nfse1.publica.inf.br/ampere_cidadaoweb//jsp/cartorios/index.jsp" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/certidao-quitacao.svg" alt="Certid&atilde;o de Quita&ccedil;&atilde;o">
+          <p class="acessibilidade">Certid&atilde;o de</p>
+          <span class="acessibilidade">Quita&ccedil;&atilde;o</span>
+        </div>
+      </a>
+
+      <a href="https://ampere.1doc.com.br/b.php?pg=o/wp" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.ampere.pr.gov.br/assets/images/cidadao.svg" alt="Fala Cidad&atilde;o">
+          <p class="acessibilidade">Central de </p>
+          <span class="acessibilidade">Atendimento</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</div><div class="div-redes acessibilidade">
+  <div class="container">
+    <div class="titulo-noticia">
+      <h1 class="uk-scrollspy-inview" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false"><span class="acessibilidade tittle-icon">Redes Sociais</span></h1>
+      <hr class="tracado">
+    </div>
+    <div class="flex">
+      <div class="box-botoes-redes-sociais">
+        <div class="botao-redes-social" onclick="changeFunc()">
+          <a>
+            <img id="facebook_foto" src="https://www.ampere.pr.gov.br/assets/images/facebook_ativo.svg">
+          </a>
+        </div>
+      </div>
+      <div class="" id="facebook">
+        <script src="https://apps.elfsight.com/p/platform.js" defer></script>
+        <div class="elfsight-app-0ba1ad02-e96c-41fd-8dee-7eacea654e73"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  setTimeout(function() {
+    document.querySelector('#instagram').style.display = "none";
+    document.querySelector('#youtube').style.display = "none";
+  }, 7000);
+
+  function changeFunc() {
+    document.querySelector('#facebook').style.display = "block";
+    document.querySelector('#instagram').style.display = "none";
+    document.querySelector('#youtube').style.display = "none";
+
+    document.getElementById("facebook_foto").src = "https://www.ampere.pr.gov.br/assets/images/facebook_ativo.svg";
+    document.getElementById("instagram_foto").src = "https://www.ampere.pr.gov.br/assets/images/insta_inativo.svg";
+    document.getElementById("youtube_foto").src = "https://www.ampere.pr.gov.br/assets/images/youtube_inativo.svg";
+  }
+</script>
+<div class="fundo-noticias">
+  <div class="container noticias acessibilidade">
+    <div class="titulo-noticia acessibilidade">
+      <h1 class="acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">Not&iacute;cias em Destaque</h1>
+    </div>
+    <div class="noticias-lista col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+      <div class="noticias-destaque col-xs-12 col-sm-12 col-md-8 col-lg-8 no-padding">
+        <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                      <div class="item img-container">
+              <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481440">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/gd_160726084354_geminigeneratedimageapgvh5apgvh5apgv_png.png" alt="Consulta P&uacute;blica - Elabora&ccedil;&atilde;o da LOA 2027">
+                  <figcaption class="acessibilidade">Consulta P&uacute;blica - Elabora&ccedil;&atilde;o da LOA 2027</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item img-container">
+              <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vfb0&id=1473456">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/gd_190825145513_img20250819wa0007_jpg.jpg" alt="Amp&eacute;re avan&ccedil;a na pol&iacute;tica de compras p&uacute;blicas com defini&ccedil;&atilde;o de segmentos priorit&aacute;rios ">
+                  <figcaption class="acessibilidade">Amp&eacute;re avan&ccedil;a na pol&iacute;tica de compras p&uacute;blicas com defini&ccedil;&atilde;o de segmentos priorit&aacute;rios </figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item img-container">
+              <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vfb0&id=1472318">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/gd_070725150153_img2_jpg.jpg" alt="Programa Cidade Compras">
+                  <figcaption class="acessibilidade">Programa Cidade Compras</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item img-container">
+              <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vfb0&id=1470386">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/gd_160425141832_poupupabitacional_jpg.jpg" alt="Programa Habitacional">
+                  <figcaption class="acessibilidade">Programa Habitacional</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item img-container">
+              <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vfb0&id=1451190">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/gd_201222125124_shutterstockimage_3_png.png" alt="CONCURSO P&Uacute;BLICO N&ordm; 01/2022">
+                  <figcaption class="acessibilidade">CONCURSO P&Uacute;BLICO N&ordm; 01/2022</figcaption>
+                </figure>
+              </a>
+            </div>
+                  </div>
+      </div>
+      <div class="ultimas-noticias col-xs-12 col-sm-12 col-md-4 col-lg-4">
+        <div class="item-ultimas hidden-xs hidden-sm col-md-12 col-lg-4 no-padding">
+
+
+          <div class="grid-ultimas">
+
+                      </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="ultimas">
+  <div class="container">
+    <div class="titulo-noticia acessibilidade">
+      <h1 class="acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">&Uacute;ltimas Not&iacute;cias</h1>
+    </div>
+    <div class="noticias-destaques">
+      <div class="ultimas-noticias no-padding">
+        <div class="item-ultimas-destaque no-padding">
+
+
+          <div class="grid-ultimas-destaque">
+
+            
+              <div class="grid-imagem-0 " uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481877"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/070826142348_whatsapp_image_20260807_at_10_40_40_jpeg.jpeg" alt="">
+                  <figcaption class="acessibilidade">Declara&ccedil;&atilde;o ITR</figcaption>
+                </a>
+              </div>
+            
+              <div class="grid-imagem-1 " uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vfb0&id=1476765"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/200126095554_arte_minha_casa_jpeg.jpeg" alt="">
+                  <figcaption class="acessibilidade">Inscri&ccedil;&otilde;es para o Programa Minha Casa Minha Vida</figcaption>
+                </a>
+              </div>
+            
+              <div class="grid-imagem-2 " uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vfb0&id=1466258"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/120824112123_luto_jpeg.jpeg" alt="">
+                  <figcaption class="acessibilidade">Luto Oficial</figcaption>
+                </a>
+              </div>
+            
+              <div class="grid-imagem-3 " uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vfb0&id=1462401"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/260124161214_whatsapp_image_20240126_at_15_57_50_1_jpeg.jpeg" alt="">
+                  <figcaption class="acessibilidade">LEIL&Atilde;O DE BENS M&Oacute;VEIS E IM&Oacute;VEIS </figcaption>
+                </a>
+              </div>
+            
+              <div class="grid-imagem-4 " uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                <a href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vfb0&id=1462214"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12261/180124105912_baner_aprendiz_jpg.jpg" alt="">
+                  <figcaption class="acessibilidade">Processo Seletivo Jovem aprendiz</figcaption>
+                </a>
+              </div>
+                      </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="botao-ver-todas" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+    <div class="custom-btn btn-10">
+      <a id="btn" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOT&Iacute;CIAS</a>
+    </div>
+  </div>
+</div>  </div>
+  <footer>
+    <div class="container-fluid bg-topo no-padding" data-anima="esquerda">
+
+  <div class="cor-fundo">
+    <div class="row fundo-container titulo-roda hidden-xs">
+      <a name="mapa-topo"></a>
+      <p>Hor&aacute;rio de atendimento ao p&uacute;blico: 07:45 &aacute;s 11:45 / 13:15 &aacute;s 17:15</p>
+    </div>
+    <div class="topo-rodape container">
+      <div class="menu-rodape hidden-xs no-padding">
+        <div class="no-padding col-menu">
+          <ul>
+            <li class="acessibilidade titulo-menu-rodape acessibilidade">O Munic&iacute;pio</li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1988">
+                    Clima                  </a>
+                </li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1990">
+                    Dados geogr&aacute;ficos                  </a>
+                </li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1989">
+                    Economia do Munic&iacute;pio                  </a>
+                </li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1983">
+                    Hist&oacute;ria                  </a>
+                </li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1986">
+                    Ind&uacute;stria Dominante                  </a>
+                </li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1987">
+                    Popula&ccedil;&atilde;o                  </a>
+                </li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368ncb0&id=1985">
+                    Principais Produtos Agrossilvopastoris                  </a>
+                </li>
+                      </ul>
+        </div>
+        <div class="no-padding col-menu">
+          <ul>
+            <li class="acessibilidade titulo-menu-rodape acessibilidade">Gest&atilde;o Atual</li>
+            <li><a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+            <li><a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+          </ul>
+        </div>
+        <div class="no-padding col-menu">
+          <ul>
+            <li class="acessibilidade  titulo-menu-rodape acessibilidade">Secretarias</li>
+
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3916">Administra&ccedil;&atilde;o</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3924">Agricultura e Meio Ambiente</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3922">Assist&ecirc;ncia Social</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3927">Controle e Supervis&atilde;o</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3917">Cultura</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3918">Educa&ccedil;&atilde;o</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3926">Esporte</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3919">Finan&ccedil;as</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=4060">Industria, Com&eacute;rcio e inova&ccedil;&atilde;o/Sala Do Empreendedor</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3921">Obras e Urbanismo</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=4167">Planejamento e Engenharia</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3923">Rodovi&aacute;rio</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=3925">Sa&uacute;de</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.ampere.pr.gov.br/index.php?sessao=b054603368svb0&id=4276">Turismo</a>
+              </li>
+                      </ul>
+        </div>
+        <div class="no-padding col-menu">
+          <ul>
+            <li class="titulo-menu-rodape acessibilidade">Servi&ccedil;os</a></li>
+                          <li>
+                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=65c9af490abf65" target="_blank"> Benefici&aacute;rios do Bolsa Fam&iacute;lia</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=d8f6069528csd8" target="_blank"> Concursos P&uacute;blicos</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=d8f6069528odd8" target="_blank"> Requerimentos</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.tce.pr.gov.br/" target="_blank"> Conv&ecirc;nios Estaduais</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://ingainformatica.com.br/pmampere/www/index.php?sessao=si&id=121" target="_blank"> Carta de Servi&ccedil;os</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=80718571fdws80" target="_blank"> Lista de Medicamentos</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=adc6a7c802pdad" target="_blank"> Plano Diretor</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://portalampere.biofinger.com.br/" target="_blank"> Rel&oacute;gio Ponto</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://ampere.e-publica.net/e-servidor/web/#/login" target="_blank"> Emiss&atilde;o de Contracheque</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=752eee57c5at75" target="_blank"> Atividades Pedag&oacute;gicas Complementares</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://ouvprod01.saude.gov.br/ouvidor/CadastroDemandaPortal.do" target="_blank"> Ouvidoria SUS</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://ingainformatica.com.br/pmampere/www//index.php?sessao=b054603368ixb0&id=2906" target="_blank"> SIM</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://ampere.1doc.com.br/b.php?pg=o/central_servicos&tab=orgao&filter=01JZ0WNB2YVKKVB45PP6X7QAZD" target="_blank"> Protocolos Servidores</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://ingainformatica.com.br/pmampere/www//index.php?sessao=b054603368ixb0&id=2907" target="_blank"> Orienta&ccedil;&otilde;es da Vigil&acirc;ncia Sanit&aacute;ria</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://ingainformatica.com.br/pmampere/www//index.php?sessao=b054603368ixb0&id=2908" target="_blank"> Preven&ccedil;&atilde;o Corona V&iacute;rus</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://ingainformatica.com.br/pmampere/www//index.php?sessao=b054603368ixb0&id=2905" target="_blank"> Transpar&ecirc;ncia - Enfrentamento ao Coronav&iacute;rus</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.dioems.com.br/" target="_blank"> Di&aacute;rio Oficial</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://servicos.tce.pr.gov.br/TCEPR/Tribunal/Relacon/Entidade" target="_blank"> Obras Publicas</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://ampere.pr.gov.br/index.php?sessao=b054603368b4b0" target="_blank"> Formul&aacute;rios</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12261&sessao=e8bdecf45dc8e8" target="_blank"> Concurso - PSS</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://transparencia.e-publica.net/epublica-portal/#/ampere/portal/publicacaoarquivoGroupFile?params=%7B%22parent%22:%22724%22,%22property%22:%22publicacaoArquivo.nivel02Id%22%7D&entidade=1509" target="_blank"> Chamamentos</a>
+              </li>
+                      </ul>
+        </div>
+        <div class="no-padding col-menu">
+          <ul>
+            <li class="titulo-menu-rodape acessibilidade">Contato</a></li>
+            <li><a href="https://ampere.1doc.com.br/b.php?pg=o/wp&service=01K2MD5Y31MFSP8AXFQENVPVG9">&nbsp;Fale Conosco</a></li>
+            <li><a href="https://ampere.1doc.com.br/b.php?pg=wp/wp&itd=6&iser=01JZ2W0Y38QC01J6R5YRFEK0NP"></i>&nbsp;Ouvidoria</a></li>
+            <li><a href="https://ampere.1doc.com.br/b.php?pg=wp/wp&itd=7&is=961207&iser=01JZ2WFEZFQEFG5FY7FE0RH9S3"></i>&nbsp;e-SIC</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="colorir-container">
+  <div class="rodape-estilo" class="container-fluid att-download no-padding">
+    <div class="container no-padding">
+      <div class="rodape-estilo" class="row no-padding" style="background-color:#FFFFFF;">
+
+        <div>
+          <span class="text-center">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 26/11/2026 14:15:56</span>
+        </div>
+
+        <div class="inga-digital ">
+          <div>
+            <a href="http://www.ingadigital.com.br" target="_blank">
+              <img src="https://www.ampere.pr.gov.br/assets/images/inga-logo.svg" alt="Inga Digital">
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>  </footer>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.ampere.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.ampere.pr.gov.br/assets/js/main.js"></script>
+
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+
+  <!-- JS DE CONFIG CDNS -->
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- GOOGLE ANALITICS -->
+  <script>
+    (function(i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r;
+      i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date();
+      a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0];
+      a.async = 1;
+      a.src = g;
+      m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', '', 'auto');
+    ga('send', 'pageview');
+  </script>
+  <!-- GOOGLE ANALITICS -->
+
+  <!-- scripts-section lightbox-->
+  <!-- <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script> -->
+  <script type="text/javascript" src="https://www.ampere.pr.gov.br/assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.ampere.pr.gov.br/assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.ampere.pr.gov.br/assets/flash/js/main.js"></script>
+  <!-- <script src="https://www.ampere.pr.gov.br/assets/js/bootstrap.min.js"></script> -->
+  <script src="https://www.ampere.pr.gov.br/assets/js/bootstrap-dropdownhover.min.js"></script>
+  <script src="https://www.ampere.pr.gov.br/assets/js/animacao.js"></script>
+  <script src="https://www.ampere.pr.gov.br/cookie/caixa.js"></script>
+  <!-- /end scripts-section lightbox-->
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.ampere.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://www.ampere.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+</body>
+
+</html>

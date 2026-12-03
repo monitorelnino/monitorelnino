@@ -1,0 +1,1527 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Cruzeiro do Oeste</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de CRUZEIRO DO OESTE, CRUZEIRO DO OESTE" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pmcruzeirodoeoeste.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- CONFIG META TAG FACEBOOK -->
+  <meta name="facebook-domain-verification" content="ku809sagrjfgsg5yshzbnf8wwkiith"/>
+  <!-- CONFIG META TAG FACEBOOK -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.cruzeirodooeste.pr.gov.br//assets/images/logo.svg" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <!-- <link rel="stylesheet" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/animate.min.css"> -->
+  <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/lightbox.css">
+  <!-- <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/animate.min.css"> -->
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/uikit.min.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/inga_css.css">
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" /> -->
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?%20family=%20Open+Sans:wght@300%20&%20family=%20Poppins%20&%20family=%20Quicksand:wght@300%20&%20display=swap" rel="stylesheet">
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/conteudo-interno.css" />
+
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cruzeirodooeste.pr.gov.br//cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.cruzeirodooeste.pr.gov.br//assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M1B9V9PMYE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-M1B9V9PMYE');
+  </script>
+
+</head>
+
+<body onscroll="btnlateral()">
+  <header>
+    <div class="div_lateral" id="Btn_lateral">
+
+  <div class="divBtnlateral">
+    <a target="_blank" href="https://www.facebook.com/prefeituradecruzeirodooest">
+      <div class="uiverseFace">
+        <div class="tooltip">Facebook</div>
+        <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/facebook.svg" alt="">
+      </div>
+    </a>
+    <a target="_blank" href="https://www.youtube.com/channel/UC6qhnU-teoQKEKlGH5C6RBg">
+      <div class="uiverseYoutube">
+        <div class="tooltipY">Youtube</div>
+        <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/youtube.svg" alt="">
+      </div>
+    </a>
+    <a target="_blank" href="https://www.instagram.com/prefeituracdo/?hl=pt">
+      <div class="uiverseInsta">
+        <div class="tooltipI">Instagram</div>
+        <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/instagram.svg" alt="">
+      </div>
+    </a>
+  </div>
+
+</div>
+
+<style>
+  .div_lateral {
+    position: fixed;
+    left: auto;
+    top: 160px;
+    display: none;
+    z-index: 99;
+  }
+
+  .divBtnlateral {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+
+  .tooltip,
+  .tooltipY,
+  .tooltipI {
+    position: absolute;
+    top: auto;
+    font-size: 20px;
+    color: #ffffff;
+    padding: 7px 8px;
+    border-radius: 0px 5px 5px 0px;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+
+
+  .uiverseFace:hover .tooltip,
+  .uiverseYoutube:hover .tooltipY,
+  .uiverseInsta:hover .tooltipI {
+    left: 50px;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+
+
+  .uiverseFace:hover,
+  .uiverseYoutube:hover,
+  .uiverseInsta:hover,
+  .uiverseFace:hover .tooltip,
+  .uiverseYoutube:hover .tooltipY,
+  .uiverseInsta:hover .tooltipI,
+  .uiverseFace:hover.tooltip::before,
+  .uiverseYoutube:hover .tooltipY::before,
+  .uiverseInsta:hover .tooltipI::before {
+    background: #1B4374;
+    color: #ffffff;
+  }
+
+  /* ######################################## */
+</style>
+
+<script>
+  function btnlateral() {
+    document.getElementById("Btn_lateral").style.display = "block";
+  }
+</script><div class="fundoTopo2">
+    <div class="container containerTopo">
+        <div class="controleTopo">
+            <div class="acessibilidade-topo acessibilidade ">
+                <div class="space"></div>
+                <div class="mapaSite">
+                    <a style="text-decoration: none;" href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=115499dbbbma11">
+                        <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/mapa.svg" alt="">
+                        <span class="mapaTitulo acessibilidade">Mapa do Site</span>
+                    </a>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="top-libras">
+                    <span class="dropVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffffffab;">
+                            <img class="img-libras" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/mao.svg" alt="Libras">
+                        </a>
+                        <div class="dropVlibras-content">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                            </a>
+                            <p class="infoVlibras">
+                                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site
+                                    pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                            </p>
+                        </div>
+                    </span>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="font-topo location-AB">
+                    <button class="btnA acessibilidade" onClick="fonte('a');">A+</button>
+                    <button class="btnA acessibilidade" onClick="fonte('d');">A-</button>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="contraste-topo">
+                    <button id="contrast"><img class="img-contraste acessibilidade" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/contraste.svg" alt=""></button>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="acessibilidade-icon acessibilidade">
+                    Acessibilidade
+                    <img class="img-cadeira" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/cadeira.svg" alt="Cadeira">
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <a href="" class="informacao" data-toggle="modal" data-target="#AcessoInfo">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/acesso.svg" alt="">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .fundoTopo2 {
+        position: fixed;
+        width: 100%;
+        /* background: #1b4374; */
+        background: linear-gradient(90deg, rgba(68,55,142,1) 0%, rgba(0,168,203,1) 30%, rgba(0,185,119,1) 70%, rgba(0,202,36,1) 100%);
+        height: auto;
+        padding: 5px;
+        z-index: 3;
+    }
+
+    @media(max-width:540px) {
+
+        .fundoTopo2 {
+            padding: 1rem;
+        }
+    }
+
+    @media(max-width: 375px) {
+        .fundoTopo2 {
+            padding: 1rem;
+        }
+    }
+</style>
+<div class="fundoTopo">
+    <div class="container containerTopo">
+        <div class="controleTopo">
+            <div class="horario">
+                <span class="atendimento acessibilidade">
+                    Segunda &agrave; Sexta: Das 08H &agrave;s 11H30Min. Das 13h &agrave;s 16H30Min.                </span>
+            </div>
+            <div class="acessibilidade-topo acessibilidade ">
+                <div class="space"></div>
+                <div class="mapaSite">
+                    <a style="text-decoration: none;" href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=115499dbbbma11">
+                        <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/mapa.svg" alt="">
+                        <span class="mapaTitulo acessibilidade">Mapa do Site!</span>
+                    </a>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="top-libras">
+                    <span class="dropVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffffffab;">
+                            <img class="img-libras" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/mao.svg" alt="Libras">
+                        </a>
+                        <div class="dropVlibras-content">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                            </a>
+                            <p class="infoVlibras">
+                                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site
+                                    pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                            </p>
+                        </div>
+                    </span>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="font-topo location-AB">
+                    <button class="btnA acessibilidade" onClick="fonte('a');">A+</button>
+                    <button class="btnA acessibilidade" onClick="fonte('d');">A-</button>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="contraste-topo">
+                    <button id="contrast"><img class="img-contraste acessibilidade" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/contraste.svg" alt=""></button>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="acessibilidade-icon acessibilidade">
+                    Acessibilidade
+                    <img class="img-cadeira" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/cadeira.svg" alt="Cadeira">
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <a href="" class="informacao" data-toggle="modal" data-target="#AcessoInfo">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/acesso.svg" alt="">
+                </a>
+            </div>
+        </div>
+    </div>
+    
+</div>
+    <div class="modal fade" id="AcessoInfo" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title tituloModal">Portal da Transpar&ecirc;ncia</h4>
+                </div>
+                <div class="modal-body">
+                    <a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/1/" target="_blank">
+                        <h3>Prefeitura Municipal de Cruzeiro do Oeste</h3>
+                    </a>
+                    <a href="http://177.72.160.42:7474/transparencia/" target="_blank">
+                        <h3>Fundo de Previd&ecirc; Municipal</h3>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+<div class="topoMenu">
+    <div class="container contaninerTopo">
+        <div class="controleMenu">
+            <div class="logosTopo">
+                <!-- <a href="https://www.cruzeirodooeste.pr.gov.br/" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false"><img class="imgTopo_logo" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/logo.svg" alt=""></a>
+                <a href="https://www.cruzeirodooeste.pr.gov.br/" uk-scrollspy="cls: uk-animation-slide-bottom; delay: 300; repeat: false"><img class="imgTopo_obj" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/objetivos.png" alt=""></a>
+                <a href="https://www.cruzeirodooeste.pr.gov.br/" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false"><img class="imgTopo_dino" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/dinossauros.png" alt=""></a> -->
+                <a href="https://www.cruzeirodooeste.pr.gov.br/" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false"><img class="imgTopo_dino" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/topo_cruzeiro.png" alt=""></a>
+            </div>
+
+            <nav class="navbar navbar-default">
+                <a href="" class="imgHome hidden-xs"><img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/home2.svg" alt=""></a>
+                <div class="container-fluid">
+                    <!-- Brand and toggle get grouped for better mobile display -->
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        <a href="" class="imgHome hidden-lg hidden-sm hidden-md" data-toggle="modal" data-target="#Noticias"><img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/lupa.svg" alt=""></a>
+                    </div>
+
+                    <!-- Collect the nav links, forms, and other content for toggling -->
+                    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade tituloMenu" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Munic&iacute;pio<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade acessibilidade">
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1892">Defesa Civil</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=2022">Galeria de Fotos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1890">Hino Oficial</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1891">Localiza&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1888">Nossa Hist&oacute;ria</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1889">Origem do Nome</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                        <li class="li-submenu">
+                                        <a class="a-submenu" href="http://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368elb0">Institui&ccedil;&otilde;es de Ensino Municipais</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="http://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368hlb0">Hospitais e Postos de Sa&uacute;de</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Gest&atilde;o Atual<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Secretarias<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade">
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4115">Controle Interno</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4109">Procuradoria Jur&iacute;dica</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4107">Secretaria de Administra&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4104">Secretaria de Agricultura e Meio Ambiente</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4110">Secretaria de Assist&ecirc;ncia Social</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4106">Secretaria de Desenvolvimento Econ&ocirc;mico, Turismo, Ci&ecirc;ncias e Tecnologias</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4108">Secretaria de Educa&ccedil;&atilde;o e Cultura</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4105">Secretaria de Esporte</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4103">Secretaria de Finan&ccedil;as</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4112">Secretaria de Gabinete</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4102">Secretaria de Obras, Via&ccedil;&otilde;es e Servi&ccedil;os</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4099">Secretaria de Planejamento Urbano</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368svb0&id=4101">Secretaria de Sa&uacute;de</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                    </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Servi&ccedil;os<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade">
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12211&sessao=ea47eaa0eccmea" target="_blank"> Chamamento P&uacute;blico</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12211&sessao=7f01e8c3d0cs7f" target="_blank"> Concursos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368dwb0" target="_blank"> Download</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368b4b0" target="_blank"> Formul&aacute;rios</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368hlb0" target="_blank"> Hospitais e Postos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368elb0" target="_blank"> Institui&ccedil;&otilde;es de Ensino</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://cruzeirodooeste.oxy.elotech.com.br/iss/home" target="_blank"> ISS Online</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://cruzeirodooeste.oxy.elotech.com.br/cidadao" target="_blank"> ITBI ONLINE</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://leismunicipais.com.br/prefeitura/pr/cruzeiro-do-oeste" target="_blank"> Legisla&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://cruzeirodooeste.eloweb.net/portaltransparencia/licitacoes" target="_blank"> Licita&ccedil;&otilde;es</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://intranet.govtech.com.br/cruzeirodooeste/" target="_blank"> Memorando Online</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://cruzeirodooeste.eloweb.net/portal-contribuinte/inicio" target="_blank"> Portal do Contribuinte</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://cruzeirodooeste.eloweb.net/WebEloPortalRH/app/main?execution=e2s1" target="_blank"> Portal do Servidor (Ativos)</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://serverwebapp.sysmar.com.br:8184/holerite/servlet/hindex" target="_blank"> Portal do Servidor (Inativos)</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=2b8d322335c82b&id_cliente=12211" target="_blank"> Processo Seletivo</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://cruzeirodooeste.eloweb.net/protocolo/consultaProcesso" target="_blank"> Protocolo Online</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368xsb0&novo_cliente=12211&ntipo=4" target="_blank"> Publica&ccedil;&otilde;es Legais</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://cruzeirodooeste-saude.ids.inf.br/cruzeirodooeste/" target="_blank"> Sistema de Sa&uacute;de</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://webmail.cruzeirodooeste.pr.gov.br/" target="_blank"> Webmail</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                    
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Imprensa<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav navbar-right">
+                            <li class="dropdown ">
+                                <a href="" id="Contato" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Contato<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12211&sessao=b054603368ctb0" target="_blank">Contato</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.ingadigital.com.br/transparencia/?id_cliente=12211&sessao=b054603368uvb0" target="_blank">Ouvidoria</a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                        </ul>
+
+
+                    </div><!-- /.navbar-collapse -->
+                </div><!-- /.container-fluid -->
+                <a href="#" class="imgHome hidden-xs" data-toggle="modal" data-target="#Noticias"><img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/lupa.svg" alt=""></a>
+            </nav>
+
+        </div>
+
+    </div>
+    <div class="horario">
+        <span class="atendimento acessibilidade">
+            Segunda &agrave; Sexta: Das 08H &agrave;s 11H30Min. Das 13h &agrave;s 16H30Min.        </span>
+    </div>
+</div>
+<div class="container">
+    <div class="modal fade" id="Noticias" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title tituloModal">Busca Not&iacute;cias</h4>
+                </div>
+                <div class="modal-body">
+                    <div id="conteudo-pesquisa">
+                        <form class="form-pesquisa" name="buscanews" action="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                            <div class="input-group">
+                                <input type="text" class="acessibilidade form-control placeholder1" id="ipt-pesquisa" placeholder="Busca Not&iacute;cias" name="busca" value="" title="Campo pesquisar">
+                                <span class="input-group-addon">
+                                    <button class="btn-lupa">
+                                        <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/lupa.svg" alt="lupa">
+                                    </button>
+                                </span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    <!-- Popup -->
+	<div id="popup-modal_1" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/1/licitacoes/detalhes?entidade=1&exercicio=2026&tipoLicitacao=4&licitacao=2" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/231126082918_selecao_da_identidade_visual_hub_cdo_png.png" alt="SELE&Ccedil;&Atilde;O DA IDENTIDADE VISUAL OFICIAL DO HUB CDO - HUB DE INOVA&Ccedil;&Atilde;O DE CRUZEIRO DO OESTE " class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  		<div id="popup-modal_2" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="https://docs.google.com/forms/d/e/1FAIpQLSeZalSyOmBMxa_PTPAwQYSjcD4RkUfd1jK_wJnfOKi7Yvze8A/viewform" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/041126084318_iptu_verde_sustentabilidade_que_valoriza_a_cidade_png.png" alt="IPTU VERDE" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<div class="fundoAcesso">
+    <div class="container acessoRapido">
+        <div class="tituloAcesso ">
+            <h3 id="tituloIcones" class="acessibilidade"
+                uk-scrollspy="cls: uk-animation-slide-top; delay: 800; repeat: false">ACESSO R&Aacute;PIDO</h3>
+        </div>
+        <!-- responsivo -->
+        <a class="btn btn-primary  btn_acesso" role="button" data-toggle="collapse" href="#btnResponsivo"
+            aria-expanded="false" aria-controls="collapseExample"
+            uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false">
+            ACESSO R&Aacute;PIDO
+        </a>
+        <!-- responsivo -->
+
+        <div class="controleAcesso">
+            <a href="#" class="btnAcesso2" data-toggle="modal" data-target="#Portal"
+                uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/portal_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">PORTAL<br>TRANSPAR&Ecirc;NCIA</p>
+            </a>
+
+            <a href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/panel.html"
+                class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false"
+                target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/radar_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">RADAR DA<br> TRANSPAR&Ecirc;NCIA P&Uacute;BLICA</p>
+            </a>
+
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12211&sessao=b054603368uvb0"
+                class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false"
+                target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/ouvidoria_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">OUVIDORIA</p>
+            </a>
+
+            <a href="https://www.ingabyte.com.br/sistema/arquivos/12211/230126144439_arquivo_carta_21_01_26_pdf.pdf"
+                class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false"
+                target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/carta_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">CARTA DE SERVI&Ccedil;OS<br> AOS USU&Aacute;RIOS</p>
+            </a>
+
+            <a href="" class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false"
+                target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/mp_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">RECOMENDA&Ccedil;&Otilde;ES DO<br> MINIST&Eacute;RIO P&Uacute;BLICO
+                </p>
+            </a>
+
+            <a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/1/esic" class="btnAcesso1"
+                uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/esic_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade" style="padding-top: 19px;">E-SIC</p>
+            </a>
+
+            <a href="https://leismunicipais.com.br/prefeitura/pr/cruzeiro-do-oeste" class="btnAcesso1"
+                uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/legisla_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">LEGISLA&Ccedil;&Atilde;O</p>
+            </a>
+
+            <a href="https://ilustrado.com.br/publicacoes-legais/" class="btnAcesso1"
+                uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/diario_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">DI&Aacute;RIO OFICIAL</p>
+            </a>
+
+            <a href="https://cruzeirodooeste.eloweb.net/portal-contribuinte/inicio" class="btnAcesso2"
+                uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/contribuinte_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">PORTAL DO<br> CONTRIBUINTE</p>
+            </a>
+
+            <a href="https://cruzeirodooeste.oxy.elotech.com.br/iss/home" class="btnAcesso1"
+                uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/iss_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">ISS ONLINE</p>
+            </a>
+
+            <a href="https://cruzeirodooeste.oxy.elotech.com.br/cidadao/" class="btnAcesso1"
+                uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/itbi_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">ITBI ONLINE</p>
+            </a>
+
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12211&sessao=7f01e8c3d0cs7f"
+                class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false"
+                target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/concurso_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">CONCURSOS</p>
+            </a>
+
+            <a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/licitacoes" class="btnAcesso1"
+                uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/licita_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">LICITA&Ccedil;&Otilde;ES</p>
+            </a>
+
+            <a href="https://www.youtube.com/@prefeituramunicipaldecruze9504/streams" class="btnAcesso1"
+                uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/licitavivo_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">LICITA&Ccedil;&Otilde;ES AO VIVO</p>
+            </a>
+
+            <a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/1/audiencias-publicas" class="btnAcesso1"
+                uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/audiencia_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">AUDI&Ecirc;NCIAS P&Uacute;BLICAS</p>
+            </a>
+
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=2b8d322335c82b&id_cliente=12211"
+                class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false"
+                target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/processo_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">PROCESSO<br> SELETIVO</p>
+            </a>
+
+            <a href="https://intranet.govtech.com.br/cruzeirodooeste/" class="btnAcesso1"
+                uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/intranet_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">INTRANET</p>
+            </a>
+
+            <a href="https://servicos.tce.pr.gov.br/TCEPR/Tribunal/Relacon/Obra/ObraConsulta/Contratado/?f=eyJFc2ZlcmFfaWRFc2ZlcmEiOiIzIiwiRXN0cnV0dXJhQWRtaW5pc3RyYWNhb19pZEVzdHJ1dHVyYURlQWRtaW5pc3RyYWNhbyI6IjAiLCJOYXR1cmV6YUp1cmlkaWNhX2lkTmF0dXJlemFKdXJpZGljYSI6IjAiLCJNdW5pY2lwaW9faWRNdW5pY2lwaW8iOiIxOTQ3IiwiaWRQZXNzb2EiOiIwIiwibm1QZXNzb2EiOiIiLCJuckRvY3VtZW50byI6IiIsImlkTXVuaWNpcGlvIjoiMTk0NyIsImlkRXNmZXJhIjoiMyIsImlkRXN0cnV0dXJhRGVBZG1pbmlzdHJhY2FvIjoiMCIsImlkTmF0dXJlemFKdXJpZGljYSI6IjAiLCJuclJlZ1BvclBhZ2luYSI6MjAsImlkc1NpdHVhY2FvIjoiIiwiaWRzRm9udGVSZWN1cnNvIjoiIiwiZmxGaWx0cm9FeGVjdXRhZG8iOnRydWUsIm5yT3JkZW0iOjAsIm5yUGFnaW5hIjoxfQ=="
+                class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false"
+                target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/obras_icon.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">OBRAS P&Uacute;BLICAS</p>
+            </a>
+
+            <a href="https://turismo.cruzeirodooeste.pr.gov.br/"
+                    class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/turismo.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">TURISMO</p>
+                </a>
+
+
+            <!-- <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-BptX-f_jwfkQXZWh5iLsCUWLPtaSQW-1H7m0NhtVZHo7aA/viewform"
+                class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false"
+                target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/satisfacao.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">PESQUISA DE SATISFA&Ccedil;&Atilde;O</p>
+            </a> -->
+        </div>
+
+        <!-- REPONSIVO  -->
+
+        <div class="collapse" id="btnResponsivo">
+            <div class="controleAcesso1">
+                <a href="" class="btnAcesso2" data-toggle="modal" data-target="#Portal"
+                    uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/portal_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">PORTAL<br>TRANSPAR&Ecirc;NCIA</p>
+                </a>
+
+                <a href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/panel.html"
+                    class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/radar_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">RADAR DA<br> TRANSPAR&Ecirc;NCIA P&Uacute;BLICA</p>
+                </a>
+
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12211&sessao=b054603368uvb0"
+                    class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/ouvidoria_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade" style="padding-top: 17px;">OUVIDORIA</p>
+                </a>
+
+                <a href="https://www.ingabyte.com.br/sistema/arquivos/12211/251023145105_carta_de_servicos_pdf.pdf"
+                    class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/carta_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">CARTA DE SERVI&Ccedil;OS<br> AOS USU&Aacute;RIOS</p>
+                </a>
+
+                <a href="" class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/mp_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">RECOMENDA&Ccedil;&Otilde;ES DO<br> MINIST&Eacute;RIO
+                        P&Uacute;BLICO</p>
+                </a>
+
+                <a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/1/esic" class="btnAcesso1"
+                    uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/esic_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade" style="padding-top: 19px;">E-SIC</p>
+                </a>
+
+                <a href="https://leismunicipais.com.br/prefeitura/pr/cruzeiro-do-oeste" class="btnAcesso1"
+                    uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/legisla_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">LEGISLA&Ccedil;&Atilde;O</p>
+                </a>
+
+                <a href="https://ilustrado.com.br/publicacoes-legais/" class="btnAcesso1"
+                    uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/diario_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">DI&Aacute;RIO OFICIAL</p>
+                </a>
+
+                <a href="https://cruzeirodooeste.eloweb.net/portal-contribuinte/inicio" class="btnAcesso2"
+                    uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/contribuinte_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">PORTAL DO<br> CONTRIBUINTE</p>
+                </a>
+
+                <a href="https://cruzeirodooeste.oxy.elotech.com.br/iss/home" class="btnAcesso1"
+                    uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/iss_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">ISS ONLINE</p>
+                </a>
+
+                <a href="https://cruzeirodooeste.oxy.elotech.com.br/cidadao/" class="btnAcesso1"
+                    uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/itbi_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">ITBI ONLINE</p>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12211&sessao=7f01e8c3d0cs7f"
+                    class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/concurso_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">CONCURSOS</p>
+                </a>
+
+                <a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/licitacoes" class="btnAcesso1"
+                    uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/licita_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">LICITA&Ccedil;&Otilde;ES</p>
+                </a>
+
+                <a href="https://www.youtube.com/@prefeituramunicipaldecruze9504/streams" class="btnAcesso1"
+                    uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/licitavivo_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">LICITA&Ccedil;&Otilde;ES AO VIVO</p>
+                </a>
+
+                <a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/1/audiencias-publicas"
+                    class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/audiencia_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">AUDI&Ecirc;NCIAS P&Uacute;BLICAS</p>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=2b8d322335c82b&id_cliente=12211"
+                    class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/processo_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">PROCESSO<br> SELETIVO</p>
+                </a>
+
+                <a href="https://intranet.govtech.com.br/cruzeirodooeste/" class="btnAcesso1"
+                    uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/intranet_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">INTRANET</p>
+                </a>
+
+                <a href="https://servicos.tce.pr.gov.br/TCEPR/Tribunal/Relacon/Obra/ObraConsulta/Contratado/?f=eyJFc2ZlcmFfaWRFc2ZlcmEiOiIzIiwiRXN0cnV0dXJhQWRtaW5pc3RyYWNhb19pZEVzdHJ1dHVyYURlQWRtaW5pc3RyYWNhbyI6IjAiLCJOYXR1cmV6YUp1cmlkaWNhX2lkTmF0dXJlemFKdXJpZGljYSI6IjAiLCJNdW5pY2lwaW9faWRNdW5pY2lwaW8iOiIxOTQ3IiwiaWRQZXNzb2EiOiIwIiwibm1QZXNzb2EiOiIiLCJuckRvY3VtZW50byI6IiIsImlkTXVuaWNpcGlvIjoiMTk0NyIsImlkRXNmZXJhIjoiMyIsImlkRXN0cnV0dXJhRGVBZG1pbmlzdHJhY2FvIjoiMCIsImlkTmF0dXJlemFKdXJpZGljYSI6IjAiLCJuclJlZ1BvclBhZ2luYSI6MjAsImlkc1NpdHVhY2FvIjoiIiwiaWRzRm9udGVSZWN1cnNvIjoiIiwiZmxGaWx0cm9FeGVjdXRhZG8iOnRydWUsIm5yT3JkZW0iOjAsIm5yUGFnaW5hIjoxfQ=="
+                    class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/obras_icon.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">OBRAS P&Uacute;BLICAS</p>
+                </a>
+
+                <a href="https://turismo.cruzeirodooeste.pr.gov.br/"
+                    class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/turismo.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">TURISMO</p>
+                </a>
+
+                <!-- <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-BptX-f_jwfkQXZWh5iLsCUWLPtaSQW-1H7m0NhtVZHo7aA/viewform"
+                    class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false"
+                    target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/satisfacao.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">PESQUISA DE SATISFA&Ccedil;&Atilde;O</p>
+                </a> -->
+            </div>
+        </div>
+        <!-- REPONSIVO  -->
+    </div>
+</div>
+
+<div class="container">
+    <div class="modal fade" id="Portal" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title tituloModal">Portal da Transpar&ecirc;ncia</h4>
+                </div>
+                <div class="modal-body">
+                    <a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/1/" target="_blank">
+                        <h3>Prefeitura Municipal de Cruzeiro do Oeste</h3>
+                    </a>
+                    <a href="http://177.72.160.42:7474/transparencia/" target="_blank">
+                        <h3>Fundo de Previd&ecirc;ncia Municipal</h3>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fundo_banner">
+    <div class="container banner_container">
+        <div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
+
+            
+            <!-- Wrapper for slides -->
+                            <div class="carousel-inner" role="listbox">
+                                            <div class="item active" id="banner">
+                            <a href="">
+                                <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/251126120136_site_prefeitura_png.png" title="Selo Diamante" class="img-responsive" alt="Selo Diamante">
+                            </a>
+                        </div>
+                                            <div class="item " id="banner">
+                            <a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/1/licitacoes/detalhes?entidade=1&exercicio=2026&tipoLicitacao=4&licitacao=2">
+                                <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/231126094453_selecao_da_identidade_visual_hub_cdo_png.png" title="SELE&Ccedil;&Atilde;O DA IDENTIDADE VISUAL OFICIAL DO HUB CDO - HUB DE INOVA&Ccedil;&Atilde;O DE CRUZEIRO DO OESTE " class="img-responsive" alt="SELE&Ccedil;&Atilde;O DA IDENTIDADE VISUAL OFICIAL DO HUB CDO - HUB DE INOVA&Ccedil;&Atilde;O DE CRUZEIRO DO OESTE ">
+                            </a>
+                        </div>
+                                            <div class="item " id="banner">
+                            <a href="https://forms.gle/JrFmdUPHJPaavyMC6">
+                                <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/171126085114_chamamento_publico_natalino_2026_png.png" title="Chamamento Edital 006/2026" class="img-responsive" alt="Chamamento Edital 006/2026">
+                            </a>
+                        </div>
+                                            <div class="item " id="banner">
+                            <a href="https://forms.gle/fAoYod7PiEZudTG97">
+                                <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/301025080827_whatsapp_image_20251023_at_13_14_05_1_jpeg.jpeg" title="recadastra saude" class="img-responsive" alt="recadastra saude">
+                            </a>
+                        </div>
+                                            <div class="item " id="banner">
+                            <a href="https://is.gd/T5kkOn">
+                                <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/060425231726_banner_site_png.png" title="dengue" class="img-responsive" alt="dengue">
+                            </a>
+                        </div>
+                    
+                </div>
+                        <!-- Controls -->
+            <a class="left carousel-control seta_esquerda" href="#carousel-example-generic" role="button" data-slide="next">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/seta_esquerda.svg" class="img-responsive">
+
+            </a>
+            <a class="right carousel-control seta_direita" href="#carousel-example-generic" role="button" data-slide="prev">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/seta_direita.svg" class="img-responsive">
+
+            </a>
+        </div>
+    </div>
+</div><div class="fundoLinks">
+    <div class="container acessoLinks">
+        <div class="tituloLinks ">
+            <h3 id="tituloIcones" class="acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 800; repeat: false">LINKS &Uacute;TEIS</h3>
+        </div>
+        <!-- responsivo -->
+        <a class="btn btn-primary  btn_acesso" role="button" data-toggle="collapse" href="#collapseExample1" aria-expanded="false" aria-controls="collapseExample" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false">
+            LINKS &Uacute;TEIS
+        </a>
+        <!-- responsivo -->
+
+        <div class="controleLinks">
+            <a href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=b054603368ncb0&id=1892" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/defesa.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">DEFESA CIVIL</p>
+            </a>
+
+            <a href="https://www.empresafacil.pr.gov.br/" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/empresa.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">EMPRESA F&Aacute;CIL</p>
+            </a>
+
+            <a href="https://cruzeiro.geomunicipal.com.br" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/sistema.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">SISTEMA DE<br> GEST&Atilde;O GLOBAL</p>
+            </a>
+
+            <a href="https://www.ibge.gov.br/cidades-e-estados/pr/cruzeiro-do-oeste.html" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/censo.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">CENSO 2022</p>
+            </a>
+
+            <a href="https://leismunicipais.com.br/a1/lei-organica-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/lei_organica.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">LEI ORG&Acirc;NICA<br> DO MUNIC&Iacute;PIO</p>
+            </a>
+
+            <a href="https://leismunicipais.com.br/a1/plano-diretor-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/plano_diretor.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">PLANO DIRETOR</p>
+            </a>
+
+            <a href="https://leismunicipais.com.br/a1/codigo-tributario-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/codigo.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">C&Oacute;DIGO TRIBUT&Aacute;RIO</p>
+            </a>
+
+            <a href="https://leismunicipais.com.br/a1/codigo-de-obras-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/codigo_obras.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">C&Oacute;DIGO DE OBRAS</p>
+            </a>
+
+            <a href="https://leismunicipais.com.br/a1/plano-de-zoneamento-uso-e-ocupacao-do-solo-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/zoneamento.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">ZONEAMENTO, USO E<br> OCUPA&Ccedil;&Atilde;O DO SOLO</p>
+            </a>
+
+            <a href="https://cruzeirodooeste.oxy.elotech.com.br/iss/home" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/issqn.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">ISSQN (ISS)</p>
+            </a>
+
+            <a href="https://leismunicipais.com.br/a1/parcelamento-do-solo-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/parcelamento.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">PARCELAMENTO<br> DO SOLO</p>
+            </a>
+
+            <a href="https://cruzeirodooeste-saude.ids.inf.br/cruzeirodooeste/" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/portal_saude.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">PORTAL DA SA&Uacute;DE</p>
+            </a>
+
+            <a href="http://ingainformatica.com.br/cruzeirodooeste/www//index.php?sessao=b054603368elb0" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/portal_educacao.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">PORTAL DA EDUCA&Ccedil;&Atilde;O</p>
+            </a>
+
+            <a href="https://cruzeirodooeste.eloweb.net/portal-contribuinte/inicio" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/protocolo_online.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">PROTOCOLO<br> ONLINE</p>
+            </a>
+
+            <a href="" class="btnLinks" data-toggle="modal" data-target="#Servidor" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/portal_servidor.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">PORTAL DO<br> SERVIDOR</p>
+            </a>
+
+            <a href="https://webmail.cruzeirodooeste.pr.gov.br/" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/webmail.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">WEBMAIL</p>
+            </a>
+
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12211&sessao=af1f7ce625ucaf" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/culture-svgrepo-com.svg" alt="" class="imgAcesso" style="width: 25%;"></img>
+                <p class="tituloBtn acessibilidade">CULTURA</p>
+            </a>
+            
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-BptX-f_jwfkQXZWh5iLsCUWLPtaSQW-1H7m0NhtVZHo7aA/viewform" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/satisfacao.svg" alt="" class="imgAcesso" style="width: 25%;"></img>
+                <p class="tituloBtn acessibilidade">PESQUISA DE SATISFA&Ccedil;&Atilde;O</p>
+            </a>
+
+        </div>
+
+        <!-- REPONSIVO  -->
+
+        <div class="collapse" id="collapseExample1">
+            <div class="controleLinks1">
+                <a href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=b054603368ncb0&id=1892" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/defesa.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">DEFESA CIVIL</p>
+                </a>
+
+                <a href="https://www.empresafacil.pr.gov.br/" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/empresa.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">EMPRESA F&Aacute;CIL</p>
+                </a>
+
+                <a href="https://cruzeiro.geomunicipal.com.br" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/sistema.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">SISTEMA DE<br> GEST&Atilde;O GLOBAL</p>
+                </a>
+
+                <a href="https://www.ibge.gov.br/cidades-e-estados/pr/cruzeiro-do-oeste.html" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/censo.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">CENSO 2022</p>
+                </a>
+
+                <a href="https://leismunicipais.com.br/a1/lei-organica-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/lei_organica.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">LEI ORG&Acirc;NICA<br> DO MUNIC&Iacute;PIO</p>
+                </a>
+
+                <a href="https://leismunicipais.com.br/a1/plano-diretor-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/plano_diretor.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">PLANO DIRETOR</p>
+                </a>
+
+                <a href="https://leismunicipais.com.br/a1/codigo-tributario-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/codigo.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">C&Oacute;DIGO TRIBUT&Aacute;RIO</p>
+                </a>
+
+                <a href="https://leismunicipais.com.br/a1/codigo-de-obras-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/codigo_obras.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">C&Oacute;DIGO DE OBRAS</p>
+                </a>
+
+                <a href="https://leismunicipais.com.br/a1/plano-de-zoneamento-uso-e-ocupacao-do-solo-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/zoneamento.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">ZONEAMENTO, USO E<br> OCUPA&Ccedil;&Atilde;O DO SOLO</p>
+                </a>
+
+                <a href="https://cruzeirodooeste.oxy.elotech.com.br/iss/home" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/issqn.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">ISSQN (ISS)</p>
+                </a>
+
+                <a href="https://leismunicipais.com.br/a1/parcelamento-do-solo-cruzeiro-do-oeste-pr" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/parcelamento.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">PARCELAMENTO<br> DO SOLO</p>
+                </a>
+
+                <a href="http://c1695prd.cloudmv.com.br/sigss/login" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/portal_saude.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">PORTAL DA SA&Uacute;DE</p>
+                </a>
+
+                <a href="http://ingainformatica.com.br/cruzeirodooeste/www//index.php?sessao=b054603368elb0" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/portal_educacao.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">PORTAL DA EDUCA&Ccedil;&Atilde;O</p>
+                </a>
+
+                <a href="" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/protocolo_online.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">PROTOCOLO<br> ONLINE</p>
+                </a>
+
+                <a href="" class="btnLinks" data-toggle="modal" data-target="#Servidor" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/portal_servidor.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">PORTAL DO<br> SERVIDOR</p>
+                </a>
+
+                <a href="https://webmail.cruzeirodooeste.pr.gov.br/" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 1500; repeat: false" target="_blank">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/webmail.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">WEBMAIL</p>
+                </a>
+            </div>
+        </div>
+        <!-- REPONSIVO  -->
+    </div>
+</div>
+<div class="container">
+    <div class="modal fade" id="Servidor" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title tituloModal">Portal do Servidor</h4>
+                </div>
+                <div class="modal-body">
+                    <a href="https://cruzeirodooeste.eloweb.net/WebEloPortalRH/app/login?execution=e1s1" target="_blank">
+                        <h3>Holerite Prefeitura</h3>
+                    </a>
+                    <a href="http://serverwebapp.sysmar.com.br:8184/holerite/servlet/hindex" target="_blank">
+                        <h3>Holerite Fundo de Previd&ecirc;ncia</h3>
+                    </a>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div><!-- Cruzeiro do Oeste -->
+
+
+<div class="fundoNoticias">
+    <div class="container containerNoticias">
+        <div class="titulo_noticia ">
+            <h3 id="tituloNoticias" class="acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 800; repeat: false">NOT&Iacute;CIAS</h3>
+        </div>
+        <div class="noticias-destaques" uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+
+            <div class="item-ultimas-destaque no-padding">
+
+
+                <div class="grid-ultimas-destaque">
+
+                    
+                        <div class="grid-imagem-0 ">
+                            <a href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484076"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/011226103435_1_jpeg.jpeg" alt="">
+                                <figcaption class="acessibilidade">Torneio da Melhor Idade re&uacute;ne mais de 100 participantes em Cruzeiro do Oeste</figcaption>
+                            </a>
+                        </div>
+                    
+                        <div class="grid-imagem-1 ">
+                            <a href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484004"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/261126161108_vaar_png.png" alt="">
+                                <figcaption class="acessibilidade">Cruzeiro do Oeste alcan&ccedil;a resultado hist&oacute;rico na educa&ccedil;&atilde;o e atende 100% das condicionalidades do VAAR pela primeira vez</figcaption>
+                            </a>
+                        </div>
+                    
+                        <div class="grid-imagem-2 ">
+                            <a href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483962"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/251126120923_selo_diamante_png.png" alt="">
+                                <figcaption class="acessibilidade">Cruzeiro do Oeste avan&ccedil;a do Selo Plus para o Selo Diamante no programa O Esporte Que Queremos</figcaption>
+                            </a>
+                        </div>
+                    
+                        <div class="grid-imagem-3 ">
+                            <a href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483625"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/061126110626_whatsapp_image_20261106_at_11_00_2012_jpeg.jpeg" alt="">
+                                <figcaption class="acessibilidade">Cruzeiro do Oeste recebe dois novos &ocirc;nibus escolares para refor&ccedil;ar a frota municipal</figcaption>
+                            </a>
+                        </div>
+                    
+                        <div class="grid-imagem-4 ">
+                            <a href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483505"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/301026144923_whatsapp_image_20261027_at_08_54_43_jpeg.jpeg" alt="">
+                                <figcaption class="acessibilidade">Outubro Rosa: a&ccedil;&atilde;o da Secretaria de Sa&uacute;de de Cruzeiro do Oeste realiza quase 100 atendimentos a mulheres</figcaption>
+                            </a>
+                        </div>
+                    
+                        <div class="grid-imagem-5 ">
+                            <a href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483087"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12211/141026111647_whatsapp_image_20261014_at_10_51_33_1_jpeg.jpeg" alt="">
+                                <figcaption class="acessibilidade">Concilia Paran&aacute; realiza mutir&atilde;o de atendimentos em Cruzeiro do Oeste nesta quarta-feira (14)</figcaption>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+
+        </div>
+        <div class="div_vertodas" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+            <a id="btnVertodas" href="https://www.cruzeirodooeste.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOT&Iacute;CIAS</a>
+        </div>
+    </div>
+
+</div>  </div>
+  <footer>
+    <div class="fundoRodape">
+    <div class="container container_rodape">
+        <div class="controleRodape">
+            <div class="brasao_redes">
+                <div class="brasao">
+                    <a href=""><img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/novo_rodape_brasao.png" alt=""></a>
+                </div>
+                <div class="redesSocial">
+                    <a href="https://www.facebook.com/prefeituradecruzeirodooeste/"><img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/facebook.svg" alt=""></a>
+                    <a href="https://www.youtube.com/channel/UC6qhnU-teoQKEKlGH5C6RBg"><img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/youtube.svg" alt=""></a>
+                    <a href="https://www.instagram.com/prefeituracdo/?hl=pt"><img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/instagram.svg" alt=""></a>
+                </div>
+            </div>
+            <!-- <div class="objetivos">
+                <a href=""><img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/obj_rodape.png" alt=""></a>
+            </div> -->
+            <div class="btnInfomacoes">
+
+                <a class="btnRodape" role="button" data-toggle="collapse" href="#contato" aria-expanded="false" aria-controls="collapseExample">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/telefone.svg" alt="">
+                    <p class="titulo_btnRodape">Contato</p>
+                    </img>
+                </a>
+                <div class="collapse" id="contato" data-placement="right">
+                    <div class="well contato_lista">
+                        <a class="contato-submenu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12211&sessao=b054603368ctb0" target="_blank">
+                            Contato
+                        </a>
+                        <a class="contato-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368fpb0">
+                            Fale com o Prefeito
+                        </a>
+                        <a class="contato-submenu" href="https://www.cruzeirodooeste.pr.gov.br/index.php?sessao=b054603368gfb0">
+                            Controladoria
+                        </a>
+                        <a class="contato-submenu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12211&sessao=b054603368uvb0">
+                            Ouvidoria
+                        </a>
+                    </div>
+                </div>
+
+                <a class="btnRodape" role="button" data-toggle="collapse" href="#localizacao" aria-expanded="false" aria-controls="collapseExample">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/localizacao.svg" alt="">
+                    <p class="titulo_btnRodape">Localiza&ccedil;&atilde;o</p>
+                    </img>
+                </a>
+                <div class="collapse div_mapa" id="localizacao">
+                    <div class="well mapa">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d17135.02100441702!2d-53.07166892704208!3d-23.785914376678097!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1spm%20cruzeiro%20do%20oeste!5e0!3m2!1spt-BR!2sbr!4v1701974166597!5m2!1spt-BR!2sbr" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <a href="https://cruzeirodooeste.eloweb.net/portaltransparencia/1/perguntas" class="btnRodape">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/duvidas.svg" alt="">
+                    <p class="titulo_btnRodape">D&uacute;vidas</p>
+                    </img>
+                </a>
+                <a href="https://webmail.cruzeirodooeste.pr.gov.br/" class="btnRodape">
+                    <img src="https://www.cruzeirodooeste.pr.gov.br//assets/images/email.svg" alt="">
+                    <p class="titulo_btnRodape">Webmail</p>
+                    </img>
+                </a>
+
+            </div>
+            <div class="Informacao">
+                <a href="" class="infoRodape">
+                    <img class="img_cep" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/localizacao.svg" alt="">
+                    <p class="tituloInfo">
+                        Rua Jo&atilde;o Ormindo de Resende, 686<br>CEP:
+                        87400-000 - Cruzeiro do Oeste - PR
+                    </p></img>
+                </a>
+                <a href="" class="infoRodape">
+                    <img class="img_telefone" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/telefone.svg" alt="">
+                    <p class="tituloInfo"><strong>
+                            (44) 3676-8150                        </strong></p></img>
+                </a>
+                <a href="" class="infoRodape">
+                    <img class="img_email" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/email.svg" alt="">
+                    <p class="tituloInfo">
+                        prefeitura@cruzeirodooeste.pr.gov.br                    </p></img>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fundo_rodape_atualizacao">
+    <div class="container containerRodape">
+        <div class="atualizacao_rodape">
+            <div class="atualizacaoRodape">
+                <span class="tituloAtualizacao">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 10:12:23</span>
+            </div>
+            <div class="horario2">
+                <span class="atendimento acessibilidade">
+                    Segunda &agrave; Sexta: Das 08H &agrave;s 11H30Min. Das 13h &agrave;s 16H30Min.                </span>
+            </div>
+            <div class="logo-inga">
+                <a href="https://www.ingadigital.com.br/">
+                    <img class="img-inga-rodape" src="https://www.cruzeirodooeste.pr.gov.br//assets/images/logo_inga.svg" alt="IngaDigital">
+                </a>
+            </div>
+        </div>
+    </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.cruzeirodooeste.pr.gov.br/index.php?sessao=p0"><strong>Ver nossa pol&iacute;tica de privacidade?</strong></a>
+    </div>
+  </div>
+</div>
+
+
+  </footer>
+  <!-- JAVASCRIPT DO SITE -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.cruzeirodooeste.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.cruzeirodooeste.pr.gov.br//assets/js/main.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://www.cruzeirodooeste.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.cruzeirodooeste.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.cruzeirodooeste.pr.gov.br//assets/flash/js/main.js"></script>
+  <script src="https://www.cruzeirodooeste.pr.gov.br//cookie/caixa.js"></script>
+  <!-- <script src="https://www.cruzeirodooeste.pr.gov.br//assets/js/animacao.js"></script> -->
+  <script src="https://www.cruzeirodooeste.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_1').modal('show');
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_3').modal('show');
+      $('#popup-modal_4').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ME0DKX94RE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-ME0DKX94RE');
+  </script>
+  <script>
+    $(function() {
+      // This will select everything with the class smoothScroll
+      // This should prevent problems with carousel, scrollspy, etc...
+      $('.smoothScroll').click(function() {
+        if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+          var target = $(this.hash);
+          target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+          if (target.length) {
+            $('html,body').animate({
+              scrollTop: target.offset().top
+            }, 1000); // The number here represents the speed of the scroll in milliseconds
+            return false;
+          }
+        }
+      });
+    });
+
+    // Change the speed to whatever you want
+    // Personally i think 1000 is too much
+    // Try 800 or below, it seems not too much but it will make a difference
+  </script>
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.cruzeirodooeste.pr.gov.br//assets/js/alterar-contraste.js"></script>
+  <script src="https://www.cruzeirodooeste.pr.gov.br//assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+</body>
+
+</html>
