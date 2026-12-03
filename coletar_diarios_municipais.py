@@ -37,25 +37,12 @@ FONTE_QD = "Querido Diário (diário municipal)"
 PAUSA_ENTRE_CONSULTAS = 0.25   # segundos; cortesia com a API pública
 JANELA_SEMANAL = 7             # dias; todo indexado no Querido Diário é consultado uma vez por semana (editoria, 14/10)
 
-# 21/09/2026: o Querido Diário migrou de domínio. O host antigo (queridodiario.ok.org.br/api)
-# ainda resolve, mas responde 302 para api.queridodiario.org.br a cada chamada — verificado nesta
-# data, e confirmado pela configuração de produção do próprio projeto (okfn-brasil/querido-diario-
-# deployment). Depender do redirect custa uma viagem extra em cada uma das 5.571 consultas da
-# varredura e quebra no dia em que o host antigo deixar de redirecionar. Passamos a chamar o
-# domínio novo direto, com o antigo como RESERVA: se o novo falhar por rede, a consulta é repetida
-# no antigo antes de virar lacuna, para que uma troca de endereço nunca derrube a varredura inteira.
+# Domínio novo do Querido Diário direto; o antigo (que responde 302 para o novo) fica de RESERVA se o novo falhar por rede.
 QD_API = "https://api.queridodiario.org.br/gazettes?{params}"
 QD_API_RESERVA = "https://queridodiario.ok.org.br/api/gazettes?{params}"
 TERMOS_RESPOSTA = ['"situação de emergência"', '"estado de calamidade pública"']
-# 24/09/2026 (§194): a lista saiu de três para nove frases, e cada acréscimo veio do NOME REAL de um
-# plano já no banco, nunca de palpite. Medido contra os 134 planos conhecidos: "plano de ação" casava
-# com ZERO deles (Teresina publica "Planos de ação", e a frase exata não alcançava), enquanto ficavam
-# de fora "Plano Operacional de Enfrentamento à Estiagem" (Manaus), "Plano Preventivo de Chuvas de
-# Verão" (São Paulo) e as siglas PLANCON/PLAMCON/PLACON, que é como boa parte dos municípios nomeia o
-# instrumento. Conferido na API em 24/09: o analisador do Querido Diário resolve plural — "planos de
-# contingência" devolve o mesmo que "plano de contingência" —, então a lista não precisa das flexões.
-# O limite conhecido, e o motivo de não alargar mais (§186): termo genérico enche a fila humana de
-# ruído, e fila com ruído gasta o tempo de quem deveria julgar documento.
+# Frases tiradas do NOME REAL de planos do banco (§194), nunca de palpite; a API resolve plural, então sem flexões.
+# Termo genérico não entra (§186): enche a fila de ruído.
 TERMOS_PISTA = ['"plano de contingência"', '"El Niño"', '"plano de ação"',
                 '"PLANCON"', '"PLAMCON"', '"PLACON"',
                 '"plano operacional"', '"plano preventivo"', '"plano de enfrentamento"']
@@ -63,12 +50,7 @@ PAD_PLANO = re.compile(TERMO_PLANO + r"[^.]{0,160}", re.I)
 
 
 def ordem_prioridade(por_cod: dict, cadastro: dict, pop: dict) -> list:
-    # 21/09/2026 (§123): a lista curada em data/cadastro_prioritarios.json pode omitir uma UF —
-    # PI está em por_uf (pct 21,0) mas ficou fora de ordem_prioridade_uf_por_percentual. Com o
-    # rank fixo 99, toda UF ausente empatava num balde único e a ordem entre elas ficava
-    # indefinida (dependia da ordem de iteração do dict). Agora as ausentes entram logo após a
-    # lista curada, entre si por percentual decrescente do próprio cadastro: posição
-    # determinística e derivada do dado, sem reordenar as UFs que a lista já nomeia.
+    # UF ausente da lista curada entra logo depois dela, por percentual decrescente do cadastro (§123): ordem determinística.
     ufs = list(cadastro.get("ordem_prioridade_uf_por_percentual") or sorted({r["uf"] for r in por_cod.values()}))
     por_uf = cadastro.get("por_uf") or {}
     ausentes = sorted((u for u in por_uf if u not in ufs), key=lambda u: -(por_uf[u].get("pct") or 0))
@@ -94,10 +76,8 @@ def tamanho_para_cobrir(n_pendentes: int, hoje_iso: str, ate_iso: str, minimo: i
 # aplicada em um só. Não fica cópia: é o que o §213 e o §222 ensinaram a não fazer.
 
 
-# Decisões que ESTE canal produz. Existe nomeado por causa do §213: o §194 criou
-# `sem_edicao_no_periodo` e a palavra ficou de fora de DUAS listas — a do `log_busca`, que matou a
-# varredura, e a de `verificar_consistencia.py`, que reprovou o portão depois. Quem produz a
-# decisão declara o conjunto; quem confere importa daqui. Assim as listas não podem divergir.
+# Decisões que ESTE canal produz (§213): quem produz declara o conjunto e quem confere importa daqui,
+# para as listas não divergirem.
 DECISOES_DOM = ("sem_cobertura_qd", "sem_edicao_no_periodo", "coberto_sem_mencao",
                 "com_excerto", "registro", "erro")
 
@@ -182,10 +162,7 @@ def cobertura_qd(cod: str, desde: str, resposta_com_diario: bool = False):
     # do município é ATUALIZADA, preservando os campos do outro escritor (`nivel_qd`, `ultima_falha`).
     mun = cache.setdefault("municipios", {})
     hoje = hoje_editorial().isoformat()
-    # 25/09/2026 (§212, terceiro arquivo): o acerto em cache NÃO pode gravar. Antes, toda chamada
-    # regravava `cobertura_qd.json` (418 kB) e, pior, lia e regravava `verificacao_municipal.json`
-    # (2 MB) — nos 3.428 municípios da varredura, cerca de 13 GB de entrada e saída para não mudar
-    # nada. Agora só grava quem mudou.
+    # Acerto em cache não grava (§212): só grava quem mudou.
     anterior = dict(mun.get(cod) or {})
     if resposta_com_diario:
         mun[cod] = {**anterior, "cobertura_qd": True, "data_teste": hoje}
@@ -255,22 +232,11 @@ def coletar_lote(lote: int, tamanho: int, desde: str, pendentes_desde: str = "",
     atos = ler("atos_resposta.json"); pistas = ler("pistas_imprensa.json", {"_governanca": "", "pistas": []})
     pistas.setdefault("pistas", [])
     vistos = {(e["nome"], e["uf"], e["data"], e.get("causa")) for e in atos["eventos"]}
-    # 21/09/2026 (achado real, revisão da fila de pistas): pistas["pistas"].append() nunca teve
-    # deduplicação — ao contrário de atos_resposta.json (dedup por `vistos` acima), a mesma
-    # menção reaparecia como pista nova a cada rodada que tocasse a mesma janela de datas.
-    # Achado concreto: Ouro Branco/AL, mesmo decreto 021/2026, mesmo hash_evidencia, mesmo trecho
-    # — duas pistas idênticas na fila, a segunda registrada dois dias depois da primeira. Chave de
-    # deduplicação: (ibge, url, trecho) — a mesma menção no mesmo documento não deveria virar duas
-    # entradas na fila só porque a rodada rodou de novo sobre uma data já coberta.
+    # Pista deduplicada por (ibge, url, trecho): a mesma menção no mesmo documento não vira duas ao rodar de novo.
     vistos_pistas = {(p.get("ibge"), p.get("url"), p.get("trecho")) for p in pistas["pistas"]}
     n_ok = n_lac = novos = npist = 0
-    # 25/09/2026: varredura nacional. Sem lote, cada município lê e regrava o log de buscas
-    # (20 MB) e o livro de fontes (12 MB) — nos 2.965 pendentes de hoje, dezenas de gigabytes de
-    # entrada e saída e outras tantas janelas em que uma interrupção deixa o arquivo pela metade.
-    # É o mesmo arquivo que foi corrompido assim em 21/09. Os dois lotes acumulam em memória e
-    # descarregam de 250 em 250; o `finally` garante que o que sobrou chegue ao disco mesmo se a
-    # rodada for interrompida, porque perder 2.900 registros por causa de um Ctrl-C seria pior
-    # do que a E/S que o lote evita.
+    # Lotes do log de buscas e do livro de fontes descarregam de 250 em 250 (§212); o `finally` grava o resto se a
+    # rodada for interrompida.
     abrir_lote_log()
     abrir_lote_livro()
     try:
@@ -308,10 +274,7 @@ def _varrer(alvo, por_cod, desde, atos, pistas, vistos, vistos_pistas):
             # PR-N0 §1.2 (06/09/2026): distinguir "não indexado" de "sem menção". Teste de cobertura por
             # território (sem querystring, size=1), guardado em data/cobertura_qd.json (uma vez por janela).
             coberto = cobertura_qd(cod, desde)
-            # §194 (24/09/2026): o teste acima não tem recorte de data, então um município cujo
-            # diário está indexado mas PAROU de ser publicado no índice sai como "indexado". Este
-            # segundo teste pergunta o que importa para a rodada: existe alguma edição DENTRO da
-            # janela? Sem ele, "não havia onde procurar" era registrado como "procuramos e não há".
+            # Segundo teste (§194): há edição DENTRO da janela? Sem ela, "não havia onde procurar" não vira "procuramos e não há".
             edicoes = edicoes_no_periodo(cod, desde) if coberto is True else None
             decisao = decisao_para_vazio(coberto, edicoes)
             MOTIVO = {
