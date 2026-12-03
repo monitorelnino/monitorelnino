@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Califórnia</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de CALIFORNIA, CALIFORNIA" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.california.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://california.pr.gov.br/assets/images/favicon.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/assets/css/lightbox.css">
+  <!-- <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br//assets/css/animate.min.css"> -->
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/assets/css/uikit.min.css" />
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/assets/css/inga_css.css">
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" /> -->
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: 'Qanelas';
+      src: url('assets/fonte/QanelasRegular.otf') format('opentype');
+    }
+  </style>
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/assets/css/conteudo-interno.css" />
+
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://california.pr.gov.br/cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://california.pr.gov.br/assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://california.pr.gov.br/assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VNMB9FV4YP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-VNMB9FV4YP');
+  </script>
+
+</head>
+
+<body>
+  <header>
+    <div class="fundoTopo2">
+    <div class="container containerTopo">
+        <div class="controleTopo">
+            <div class="acessibilidade-topo acessibilidade ">
+                <div class="space"></div>
+                <div class="mapaSite">
+                    <a style="text-decoration: none;" href="https://california.pr.gov.br/index.php?sessao=115499dbbbma11">
+                        <img src="https://california.pr.gov.br/assets/images/mapa.svg" alt="">
+                        <span class="mapaTitulo acessibilidade">Mapa do site</span>
+                    </a>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="top-libras">
+                    <span class="dropVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffffffab;">
+                            <img class="img-libras" src="https://california.pr.gov.br/assets/images/mao.svg" alt="Libras">
+                        </a>
+                        <div class="dropVlibras-content">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                            </a>
+                            <p class="infoVlibras">
+                                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site
+                                    pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                            </p>
+                        </div>
+                    </span>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="font-topo location-AB">
+                    <button class="btnA acessibilidade" onClick="fonte('a');">A+</button>
+                    <button class="btnA acessibilidade" onClick="fonte('d');">A-</button>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="contraste-topo">
+                    <button id="contrast"><img class="img-contraste acessibilidade" src="https://california.pr.gov.br/assets/images/contraste.svg" alt=""></button>
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <div class="acessibilidade-icon acessibilidade">
+                    Acessibilidade
+                    <img class="img-cadeira" src="https://california.pr.gov.br/assets/images/cadeira.svg" alt="Cadeira">
+                </div>
+                <span style="color: #ffffffab" class="espaco">|</span>
+                <a href="" class="informacao" data-toggle="modal" data-target="#AcessoInfo">
+                    <img src="https://california.pr.gov.br/assets/images/acesso.svg" alt="">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .fundoTopo2 {
+        position: fixed;
+        width: 100%;
+        background-color: #000A64;
+        height: auto;
+        padding-bottom: 15px;
+        z-index: 3;
+    }
+
+    @media(max-width:540px) {
+
+        .fundoTopo2 {
+            padding: 1rem;
+        }
+    }
+
+    @media(max-width: 375px) {
+        .fundoTopo2 {
+            padding: 1rem;
+        }
+    }
+</style><div class="topoMenu">
+    <div class="container contaninerTopo">
+        <div class="controleMenu">
+            <div class="logosTopo">
+                <a href="https://california.pr.gov.br/" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+                    <img class="imgTopo_dino" src="https://california.pr.gov.br//assets/images/Logo_PM_California.png" alt="Logo da Prefeitura">
+                </a>
+            </div>
+            <nav class="navbar navbar-default">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="imgHome hidden-lg hidden-sm hidden-md" data-toggle="modal" data-target="#Noticias"><img src="https://california.pr.gov.br//assets/images/lupa.svg" alt="Buscar notícia"></a>
+                </div>
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                    <div class="conteudo-menu">
+                        <a href="https://california.pr.gov.br/" class="imgHome hidden-xs"><img src="https://california.pr.gov.br//assets/images/home2.svg" alt="Home"></a>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade tituloMenu" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Munic&iacute;pio<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade acessibilidade">
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368ncb0&id=1812">Bandeira</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368ncb0&id=1811">Bras&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368ncb0&id=1305">Hino</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368ncb0&id=1304">Hist&oacute;ria</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368ncb0&id=1361">Mapa</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                    
+                                    <!-- <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368ncb0">Nossa Cidade</a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Gestão Atual<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368gab0">Conheça o Prefeito</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368vvb0">Composição da Câmara</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368d0b0">Nosso Compromisso</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Secretarias<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade">
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368svb0&id=1900">SAUDE - Secretaria Municipal de Sa&uacute;de</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368svb0&id=3856">SEAFIPLAN - Secretaria Municipal de Administra&ccedil;&atilde;o, Finan&ccedil;as e Planejamento</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368svb0&id=1903">SEDU - Secretaria Municipal de Educa&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368svb0&id=1909">SEHADO - Secretaria Municipal de Habita&ccedil;&atilde;o, Desenvolvimento Econ&ocirc;mico e Obras</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368svb0&id=4138">SEICOMTURC - Secretaria Municipal de Inova&ccedil;&atilde;o, Comunica&ccedil;&atilde;o Social, Turismo e  Cultura</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368svb0&id=1899">SEIMOB - Secretaria Municipal de Infraestrutura e Mobilidade Urbana</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368svb0&id=1902">SEMA - Secretaria Municipal de Meio Ambiente e Agricultura</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368svb0&id=4221">SEMIPCD - Secretaria Municipal da Mulher, Idoso e Pessoas com Defici&ecirc;ncia - SEMIPCD</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368svb0&id=1908">SESLA - Secretaria Municipal de Esportes e Lazer</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368svb0&id=1901">SMASC - Secretaria Municipal de Assist&ecirc;ncia Social e Cidadania</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                    </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Servi&ccedil;os<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade">
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://california.pr.gov.br//index.php?sessao=b054603368inb0">Imóveis Notificados</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://california.pr.gov.br//index.php?sessao=b054603368a4b0">E-mails da Prefeitura</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://california.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://california.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://california.pr.gov.br//index.php?sessao=b054603368csb0">Concursos/PSS</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://california.pr.gov.br//index.php?sessao=b054603368hlb0">Hospitais e Postos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://california.pr.gov.br//index.php?sessao=b054603368ljb0">Legislação</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://webmail.california.pr.gov.br/" target="_blank"> Webmail</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://california.pr.gov.br/index.php?sessao=b054603368ptb0" target="_blank"> Turismo</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://suporteti.herokuapp.com/public/index.xhtml" target="_blank"> Suporte T&eacute;cnico</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://california.pr.gov.br/index.php?sessao=b054603368ixb0&id=3982" target="_blank"> SIM Municipal</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.california.pr.gov.br/index.php?sessao=b0546033a9b0" target="_blank"> Protocolo</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://california.eloweb.net/portaltransparencia/perguntas" target="_blank"> Perguntas Frequentes </a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://california.pr.gov.br/index.php?sessao=b054603368ixb0&id=3986" target="_blank"> Esporte</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                    
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Imprensa<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368n5b0">Notícias</a>
+                                    </li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Fotos</a>
+                                    </li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368ixb0&id=4260">PNAB</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav navbar-right">
+                            <li class="dropdown ">
+                                <a href="" id="Contato" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Contato<i class="fa fa-chevron-down pull-right"></i></a>
+                                <ul class="dropdown-menu acessibilidade">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=b054603368ctb0" target="_blank">Contato</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=b054603368uvb0" target="_blank">Ouvidoria</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="http://california.pr.gov.br/index.php?sessao=b054603368xab0" target="_blank">Telefones &Uacute;teis</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://california.oxy.elotech.com.br/portaltransparencia/1/perguntas" target="_blank">Perguntas Frequentes</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <a href="#" class="imgHome hidden-xs" data-toggle="modal" data-target="#Noticias"><img src="https://california.pr.gov.br//assets/images/lupa.svg" alt=""></a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <div class="horario">
+        <span class="atendimento acessibilidade">
+            De segunda &agrave; sexta-feira das 08:00 &agrave;s 11:45 - 13:00 &agrave;s 17:15.        </span>
+    </div>
+</div>
+<div class="container">
+    <div class="modal fade" id="Noticias" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title tituloModal">Buscar</h4>
+                </div>
+                <div class="modal-body">
+                    <div id="conteudo-pesquisa">
+                        <form class="form-pesquisa" name="buscanews" action="https://california.pr.gov.br/index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                            <div class="input-group">
+                                <input type="text" class="acessibilidade form-control placeholder1" id="ipt-pesquisa" placeholder="Busca" name="busca" value="" title="Campo pesquisar">
+                                <span class="input-group-addon">
+                                    <button class="btn-lupa">
+                                        <img src="https://california.pr.gov.br//assets/images/lupa.svg" alt="lupa">
+                                    </button>
+                                </span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    <!-- Popup -->
+	<div id="popup-modal_1" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="#" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/15/051126213008_popup_whatsapp_png.png" alt="WhatsApp" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<div class="fundoAcesso">
+    <div class="container acessoRapido">
+        <div class="tituloAcesso ">
+            <h3 id="tituloIcones" class="acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 800; repeat: false">ACESSO RÁPIDO</h3>
+        </div>
+        <!-- responsivo -->
+        <a class="btn btn-primary  btn_acesso" role="button" data-toggle="collapse" href="#btnResponsivo" aria-expanded="false" aria-controls="collapseExample" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false">
+            ACESSO RÁPIDO
+        </a>
+        <!-- responsivo -->
+
+        <div class="controleAcesso">
+            <a class="btnAcesso2" data-toggle="modal" data-target="#diario" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/diario.svg" alt="Diário Oficial" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Diário Oficial</p>
+            </a>
+
+            <a href="https://california.oxy.elotech.com.br/portaltransparencia/" class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/transparencia.svg" alt="Portal da Transparência" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Transparência</p>
+            </a>
+
+            <a href="https://california.oxy.elotech.com.br/portaltransparencia/1/licitacoes" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/licitacao.svg" alt="Licitação" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Licitação</p>
+            </a>
+
+            <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=7034943f5acs70" class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/concurso.svg" alt="Concursos" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Editais e Concursos</p>
+            </a>
+
+            <a class="btnAcesso2" data-toggle="modal" data-target="#leis" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/leis.svg" alt="Legislação" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Legislação</p>
+            </a>
+
+            <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=2d291a898f022d" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/esic.svg" alt="e-SIC" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade" style="padding-top: 19px;">E-SIC</p>
+            </a>
+
+            <a href="https://california.pr.gov.br//index.php?sessao=b054603368inb0" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/protocolo.svg" alt="Protocolo" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Notificação Fiscal de Postura</p>
+            </a>
+
+            <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=5be37b3e4fuv5b" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/ouvidoria.svg" alt="Ouvidoria" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Ouvidoria</p>
+            </a>
+
+            <a href="https://california.oxy.elotech.com.br/governo-digital/servidor/" class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/portalrh.svg" alt="Portal RH" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Portal RH</p>
+            </a>
+
+            <a href="https://california.pr.gov.br/index.php?sessao=b054603368a1b0" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/empreendedor.svg" alt="Sala do Empreendedor" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Sala do<br>Empreendedor</p>
+            </a>
+
+            <a href="https://california.oxy.elotech.com.br/iss/" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/notafiscal.svg" alt="Nota Fiscal" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Nota Fiscal<br>Eletrônica</p>
+            </a>
+
+            <a href="https://california.oxy.elotech.com.br/portal-contribuinte/inicio" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/contribuinte.svg" alt="Portal do Contribuinte" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Portal do<br>Contribuinte</p>
+            </a>
+        </div>
+
+        <!-- REPONSIVO  -->
+
+        <div class="collapse" id="btnResponsivo">
+            <div class="controleAcesso1">
+                <a class="btnAcesso2" data-toggle="modal" data-target="#diario" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/diario.svg" alt="Diário Oficial" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Diário Oficial</p>
+                </a>
+
+                <a href="https://california.oxy.elotech.com.br/portaltransparencia/" class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/transparencia.svg" alt="Portal da Transparência" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Transparência</p>
+                </a>
+
+                <a href="https://california.eloweb.net/portaltransparencia/1/licitacoes" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/licitacao.svg" alt="Licitação" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Licitação</p>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=7034943f5acs70" class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/concurso.svg" alt="Concursos" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Concurso</p>
+                </a>
+
+                <a class="btnAcesso2" data-toggle="modal" data-target="#leis" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/leis.svg" alt="Legislação" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Legislação</p>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=2d291a898f022d" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/esic.svg" alt="e-SIC" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade" style="padding-top: 19px;">E-SIC</p>
+                </a>
+
+                <a href="https://california.pr.gov.br/index.php?sessao=b054603368a8b0&tela=a9" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/protocolo.svg" alt="Protocolo" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Protocolo</p>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=5be37b3e4fuv5b" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/ouvidoria.svg" alt="Ouvidoria" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Ouvidoria</p>
+                </a>
+
+                <a href="https://california.oxy.elotech.com.br/governo-digital/servidor/" class="btnAcesso2" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/portalrh.svg" alt="Portal RH" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Portal RH</p>
+                </a>
+
+                <a href="https://california.pr.gov.br/index.php?sessao=b054603368a1b0" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/empreendedor.svg" alt="Sala do Empreendedor" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Sala do<br>Empreendedor</p>
+                </a>
+
+                <a href="https://california.oxy.elotech.com.br/iss/" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/notafiscal.svg" alt="Nota Fiscal" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Nota Fiscal<br>Eletrônica</p>
+                </a>
+
+                <a href="https://california.eloweb.net/portal-contribuinte/" class="btnAcesso1" uk-scrollspy="cls: uk-animation-slide-right; delay: 950; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/contribuinte.svg" alt="Portal do Contribuinte" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Portal do<br>Contribuinte</p>
+                </a>
+            </div>
+        </div>
+        <!-- REPONSIVO  -->
+    </div>
+</div>
+
+<div class="container">
+    <div class="modal fade" id="diario" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h3 class="modal-title tituloModal">Diario Oficial</h3>
+                </div>
+                <div class="modal-body">
+                    <a href="https://www.diariomunicipal.com.br/amp/pesquisar?entidadeUsuaria=calif%C3%B3rnia" target="_blank">
+                        <h4>
+                            <i class="fa fa-globe" aria-hidden="true"></i>
+                            A partir de 2013
+                        </h4>
+                    </a>
+                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=9156a0715dd191" target="_blank">
+                        <h4>
+                            <i class="fa fa-globe" aria-hidden="true"></i>
+                            Até 2012
+                        </h4>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <div class="modal fade" id="leis" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h3 class="modal-title tituloModal">Legislação</h3>
+                </div>
+                <div class="modal-body">
+                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=a6b4f51440lja6&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">
+                        <h4>
+                            <i class="fa fa-globe" aria-hidden="true"></i>
+                            Leis
+                        </h4>
+                    </a>
+                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=95ac49cc76lj95&tela=atos&tipo=3,4,5,22,23,32" target="_blank">
+                        <h4>
+                            <i class="fa fa-globe" aria-hidden="true"></i>
+                            Atos
+                        </h4>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo_banner">
+    <div class="container banner_container">
+        <div id="carrossel-banner" class="carousel slide" data-ride="carousel">
+                                        <div class="carousel-inner" role="listbox">
+                    
+                </div>
+                        <a class="left carousel-control seta_esquerda" href="#carrossel-banner" role="button" data-slide="next">
+                <img src="https://california.pr.gov.br/assets/images/seta_esquerda.svg" class="img-responsive">
+            </a>
+            <a class="right carousel-control seta_direita" href="#carrossel-banner" role="button" data-slide="prev">
+                <img src="https://california.pr.gov.br/assets/images/seta_direita.svg" class="img-responsive">
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="fundoNoticias">
+    <div class="container containerNoticias">
+        <div class="titulo_noticia ">
+            <h3 id="tituloNoticias" class="acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 800; repeat: false">NOTÍCIAS</h3>
+        </div>
+        <div class="noticias-destaques" uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+            <div class="item-ultimas-destaque no-padding">
+                <div class="grid-ultimas-destaque">
+                                            <div class="grid-imagem-0 ">
+                            <a href="https://california.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483891"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/15/191126211418_tamanho_ideal_para_manchete_no_site_png.png" alt="">
+                                <figcaption class="acessibilidade">Festa de Calif&oacute;rnia promete movimentar a cidade e toda a regi&atilde;o neste fim de semana</figcaption>
+                            </a>
+                        </div>
+                                            <div class="grid-imagem-1 ">
+                            <a href="https://california.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483835"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/15/181126075143_tamanho_ideal_para_manchete_no_site_png.png" alt="">
+                                <figcaption class="acessibilidade">IBGE abre 3 vagas tempor&aacute;rias para recenseadores em CALIF&Oacute;RNIA</figcaption>
+                            </a>
+                        </div>
+                                            <div class="grid-imagem-2 ">
+                            <a href="https://california.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483499"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/15/291026224915_aniversario_de_california_1_png.png" alt="">
+                                <figcaption class="acessibilidade">&Eacute; oficial! Bruno e Barretto est&atilde;o confirmados em Calif&oacute;rnia</figcaption>
+                            </a>
+                        </div>
+                                            <div class="grid-imagem-3 ">
+                            <a href="https://california.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482973"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/15/061026213904_img2261_jpg.jpg" alt="">
+                                <figcaption class="acessibilidade">Motiva Paran&aacute; realiza reuni&atilde;o p&uacute;blica para apresenta&ccedil;&atilde;o das obras do Contorno de Calif&oacute;rnia e duplica&ccedil;&atilde;o da BR-376</figcaption>
+                            </a>
+                        </div>
+                                            <div class="grid-imagem-4 ">
+                            <a href="https://california.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482784"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/15/260926140516_mg1419_jpg.jpg" alt="">
+                                <figcaption class="acessibilidade">Forte temporal atinge Calif&oacute;rnia e causa estragos no munic&iacute;pio</figcaption>
+                            </a>
+                        </div>
+                                            <div class="grid-imagem-5 ">
+                            <a href="https://california.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482445"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/15/060926111027_dji202609051023220003d_jpg.jpg" alt="">
+                                <figcaption class="acessibilidade">Prefeitura de Calif&oacute;rnia realiza desfile c&iacute;vico em celebra&ccedil;&atilde;o &agrave; P&aacute;tria</figcaption>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+        <div class="div_vertodas" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+            <a id="btnVertodas" href="https://california.pr.gov.br/index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOTÍCIAS</a>
+        </div>
+    </div>
+</div><div class="fundoLinks">
+    <div class="container acessoLinks">
+        <div class="tituloLinks ">
+            <h3 id="tituloIcones" class="acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 800; repeat: false">LINKS &Uacute;TEIS</h3>
+        </div>
+        <!-- responsivo -->
+        <a class="btn btn-primary  btn_acesso" role="button" data-toggle="collapse" href="#collapseExample1" aria-expanded="false" aria-controls="collapseExample" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false">
+            LINKS &Uacute;TEIS
+        </a>
+        <!-- responsivo -->
+
+        <div class="controleLinks">
+            <a href="https://radardatransparencia.atricon.org.br/" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/radar.svg" alt="Radar da Transparência" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Radar da Transparência</p>
+            </a>
+            <a href="https://www.gov.br/receitafederal/pt-br" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/receita.svg" alt="Receita Federal" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Receita Federal</p>
+            </a>
+            <a href="http://california.pr.gov.br//index.php?sessao=b054603368xab0" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/tele2.svg" alt="" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Telefones &Uacute;teis</p>
+            </a>
+            <a href="http://www.tce.pr.gov.br/" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                <img src="https://california.pr.gov.br/assets/images/tce.svg" alt="Tribunal de Contas do Paraná" class="imgAcesso"></img>
+                <p class="tituloBtn acessibilidade">Tribunal de Contas do Paraná</p>
+            </a>
+        </div>
+
+        <!-- REPONSIVO  -->
+        <div class="collapse" id="collapseExample1">
+            <div class="controleLinks1">
+                <a href="https://radardatransparencia.atricon.org.br/" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/radar.svg" alt="Radar da Transparência" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Radar da Transparência</p>
+                </a>
+                <a href="https://www.gov.br/receitafederal/pt-br" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/receita.svg" alt="Receita Federal" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Receita Federal</p>
+                </a>
+                <a href="http://california.pr.gov.br//index.php?sessao=b054603368xab0" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/facebook.svg" alt="" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Telefones &Uacute;teis</p>
+                </a>
+                <a href="http://www.tce.pr.gov.br/" class="btnLinks" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/tce.svg" alt="Tribunal de Contas do Paraná" class="imgAcesso"></img>
+                    <p class="tituloBtn acessibilidade">Tribunal de Contas do Paraná</p>
+                </a>
+            </div>
+        </div>
+        <!-- REPONSIVO  -->
+    </div>
+</div>  </div>
+  <footer>
+    <div class="fundoRodape">
+    <div class="container container_rodape">
+        <div class="controleRodape">
+            <div class="brasao_redes">
+                <div class="brasao">
+                    <a href="https://california.pr.gov.br/">
+                        <img src="https://california.pr.gov.br/assets/images/logo-rodape.png" alt="Logo da Prefeitura">
+                    </a>
+                </div>
+                <div class="redesSocial">
+                    <a href="https://www.facebook.com/prefeituracalifornia"><img src="https://california.pr.gov.br/assets/images/facebook-rodape.svg" alt="Facebook"></a>
+                    <a href="https://www.youtube.com/@prefeituradecalifornia2898"><img src="https://california.pr.gov.br/assets/images/youtube.svg" alt="Youtube"></a>
+                    <a href="https://www.instagram.com/prefeituradecalifornia/"><img src="https://california.pr.gov.br/assets/images/instagram.svg" alt="Instagram"></a>
+                </div>
+            </div>
+            <div class="btnInfomacoes">
+
+                <a class="btnRodape" role="button" data-toggle="collapse" href="#contato" aria-expanded="false" aria-controls="collapseExample">
+                    <img src="https://california.pr.gov.br/assets/images/telefone.svg" alt="Ícone de telefone">
+                    <p class="titulo_btnRodape">Contato</p>
+                </a>
+                <div class="collapse" id="contato" data-placement="right">
+                    <div class="well contato_lista">
+                        <a class="contato-submenu" href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=b054603368ctb0" target="_blank">
+                            Contato
+                        </a>
+                        <a class="contato-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368fpb0">
+                            Fale com o Prefeito
+                        </a>
+                        <a class="contato-submenu" href="https://california.pr.gov.br/index.php?sessao=b054603368gfb0">
+                            Controladoria
+                        </a>
+                        <a class="contato-submenu" href="https://www.ingadigital.com.br/transparencia/?id_cliente=15&sessao=b054603368uvb0">
+                            Ouvidoria
+                        </a>
+                    </div>
+                </div>
+
+                <a class="btnRodape" role="button" data-toggle="collapse" href="#localizacao" aria-expanded="false" aria-controls="collapseExample">
+                    <img src="https://california.pr.gov.br/assets/images/localizacao.svg" alt="Ícone de localização">
+                    <p class="titulo_btnRodape">Localização</p>
+                    </img>
+                </a>
+                <div class="collapse div_mapa" id="localizacao">
+                    <div class="well mapa">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1827.1241943308976!2d-51.35794954902845!3d-23.667073679670892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ec83005aeafbef%3A0x3bf46147cfd14519!2sPrefeitura%20Municipal%20de%20Calif%C3%B3rnia!5e0!3m2!1spt-BR!2sbr!4v1739909834300!5m2!1spt-BR!2sbr" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <a class="btnRodape" href="https://california.eloweb.net/portaltransparencia/1/perguntas" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/duvida.svg" alt="Ícone de dúvidas">
+                    <p class="titulo_btnRodape">Dúvidas</p>
+
+                </a>
+                <a class="btnRodape" href="https://webmail.california.pr.gov.br/" target="_blank">
+                    <img src="https://california.pr.gov.br/assets/images/email.svg" alt="Ícone de e-mail">
+                    <p class="titulo_btnRodape">Webmail</p>
+
+                </a>
+
+            </div>
+            <div class="Informacao">
+                <a class="infoRodape">
+                    <img class="img_cep" src="https://california.pr.gov.br/assets/images/localizacao.svg" alt="ícone de localização">
+                    <p class="tituloInfo">
+                        Rua 17 de dezembro, 149<br>
+                        CEP 86820-000 - Centro
+                    </p>
+                </a>
+                <a class="infoRodape">
+                    <img class="img_telefone" src="https://california.pr.gov.br/assets/images/telefone.svg" alt="Ícone de telefone">
+                    <p class="tituloInfo"><strong>
+                            (43) 3429-1242                         </strong></p>
+                </a>
+                <a class="infoRodape">
+                    <img class="img_email" src="https://california.pr.gov.br/assets/images/email.svg" alt="ícone de E-mail">
+                    <p class="tituloInfo">
+                        gabinete@california.pr.gov.br                    </p>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="fundo_rodape_atualizacao">
+    <div class="container containerRodape">
+        <div class="atualizacao_rodape">
+            <div class="atualizacaoRodape">
+                <span class="tituloAtualizacao">Última atualização do site: 03/12/2026 09:55:08</span>
+            </div>
+            <div class="logo-inga">
+                <a href="https://www.ingadigital.com.br/">
+                    <img class="img-inga-rodape" src="https://california.pr.gov.br/assets/images/logo-inga.svg" alt="Logo da Ingá Digital">
+                </a>
+            </div>
+        </div>
+    </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://california.pr.gov.br/index.php?sessao=p0"><strong>Ver nossa pol&iacute;tica de privacidade?</strong></a>
+    </div>
+  </div>
+</div>
+
+
+  </footer>
+  <!-- JAVASCRIPT DO SITE -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://california.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://california.pr.gov.br/assets/js/main.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+  <!-- <script type="text/javascript" src="https://california.pr.gov.br/assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://california.pr.gov.br/assets/flash/js/jquery.flashy.js"></script> 
+  <script type="text/javascript" src="https://california.pr.gov.br/assets/flash/js/main.js"></script> -->
+  <script src="https://california.pr.gov.br/cookie/caixa.js"></script>
+  <script src="https://california.pr.gov.br/assets/js/bootstrap-dropdownhover.min.js"></script>
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_1').modal('show');
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_3').modal('show');
+      $('#popup-modal_4').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <script>
+    $(function() {
+      // This will select everything with the class smoothScroll
+      // This should prevent problems with carousel, scrollspy, etc...
+      $('.smoothScroll').click(function() {
+        if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+          var target = $(this.hash);
+          target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+          if (target.length) {
+            $('html,body').animate({
+              scrollTop: target.offset().top
+            }, 1000); // The number here represents the speed of the scroll in milliseconds
+            return false;
+          }
+        }
+      });
+    });
+
+    // Change the speed to whatever you want
+    // Personally i think 1000 is too much
+    // Try 800 or below, it seems not too much but it will make a difference
+  </script>
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://california.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://california.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,2012 @@
+
+
+
+<!DOCTYPE html>
+<html translate="no">
+
+<head>
+
+    <meta charset="ISO-8859-1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+		<title>Prefeitura Municipal de Porto Xavier</title>
+		<meta name="description" content="Prefeitura Municipal de Porto Xavier">
+		<meta name="author" content="Prefeitura Municipal de Porto Xavier">
+		<meta name="keywords" content="Prefeitura Municipal de Porto Xavier, Prefeitura, rs.gov.br, abase">
+	<meta name="robots" content="index, follow">
+	
+	
+	
+	<link rel="canonical" href="https://portoxavier.rs.gov.br/site"/>
+	 <!-- <meta name="google-site-verification" content="rYZ_VUKgKg_Na5V3EgGbPh6DxAWL29pgWD-QtzicGmo" /> -->
+
+
+    <!-- Favicon -->
+    <link rel="icon" href="../../../Arquivos/200/brasao.png" type="image/png" />
+
+    <!--Bootstrap Framework Version 3.3.7-->
+    <link href="/site/Layout/2019/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="/site/Layout/2019/css/owl.slider.css" rel="stylesheet">
+
+    <!-- Medical Icons -->
+    <link href="/site/Layout/2019/css/medical-icons.css" type="text/css" rel="stylesheet">
+
+
+    <!-- Stylesheets -->
+    <link href="/site/Layout/2019/css/style.css" type="text/css" rel="stylesheet" id="style">
+    <link href="/site/Layout/2019/css/components.css" type="text/css" rel="stylesheet" id="components">
+
+    <!--- Custom CSS Padrao -->
+    <link href="/site/Layout/2019/css/abase.css" type="text/css" rel="stylesheet" id="components">
+
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/2019/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/2019/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/200/custon.css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <!-- JQuery Version 3.1.0 -->
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+    <!--Google Fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Volkhov:400,400i" rel="stylesheet">
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-98880668-9", "auto");
+  ga("send", "pageview");
+
+</script>
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+	
+    <header class="header-1">
+			<!-- Header Style 1 -->
+			<div class="topbar">
+			<!-- Topbar -->
+			<div class="container">
+				<div class="row">
+				
+						<div class="col-md-9">
+							<ul class="social">
+									<li><a href="https://www.facebook.com/prefeiturapxoficial"><i class="fa fa-facebook"></i></a></li>
+																	<li><a href=" https://twitter.com/prefeitura_px"><i class="fa fa-twitter"></i></a></li>
+																	<li><a href="https://www.instagram.com/prefeiturapxoficial/"><i class="fa fa-instagram"></i></a></li>
+																	<li><a href="https://www.youtube.com/channel/UCSQPQ0cMkISSiXPR4Fycq5g"><i class="fa fa-youtube"></i></a></li>
+								<li onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+								<li onclick="rolar('menu');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+								<li onclick="rolar('footer');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+								<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+								<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>	
+								<li id="aumenta_fonte"><a href="javascript:void(0);"> A+</a></li>
+								<li id="reduz_fonte"><a href="javascript:void(0);"> A-</a></li>
+								<li id="altocontraste"><a href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+									<li><a href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+							</ul>
+						</div>
+				</div>		
+			</div>
+		</div> 
+		<nav class="navbar navbar-default">	
+            <!-- Navigation Bar -->	
+            <div class="container">
+                <div class="navbar-header">	
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+								
+					
+						<a class="navbar-brand" href="http://portoxavier.rs.gov.br/site">
+							<img class="brasao" src="/site/Brasoes/200/cabecalho.png" alt="Prefeitura Municipal de Porto Xavier"> <!-- Logo -->
+						</a>
+					
+																		
+                    <div class="titpref">
+					
+                        <span class="left sub-text"></span>
+						
+							<h1 class="number left"></h1>
+                    </div>
+                </div>			
+                <div class="collapse navbar-collapse" id="main-navigation">
+					
+                    <!-- Main Menu -->
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="mega-sub-menu">
+                            <a href="http://portoxavier.rs.gov.br/site"><h2>Início</h2></a>
+                        </li>
+                        
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Institucional</h2></a>
+							<ul id="menu-base1" class="mega-dropdown">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/3834-conselhos-municipais">
+												<h3>
+													Conselhos Municipais
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3820-estrutura-organizacionalorganograma">
+												<h3>
+													Estrutura Organizacional/Organograma
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/197-prefeito-e-vice-prefeito">
+												<h3>
+													Prefeito e Vice-Prefeito
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="" target="_self">
+														<h3>
+															Secretarias
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/193-psecretaria-municipal-de-educaccedilatildeo-cultura-e-desportop">
+																<h3>
+																	<p>Secretaria Municipal de Educa&ccedil;&atilde;o, Cultura e Desporto</p>
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+															<a href="https://portoxavier.rs.gov.br/site/conteudos/196-psecretaria-municipal-da-fazendap" target="_self">
+																<h3>
+																	Secretaria Municipal da Fazenda
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/190-secretaria-municipal-de-administraccedilatildeo">
+																<h3>
+																	Secretaria Municipal de Administra&ccedil;&atilde;o
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+															<a href="https://portoxavier.rs.gov.br/site/conteudos/199-psecretaria-municipal-de-agricultura-abastecimento-e-meio-ambientep" target="_self">
+																<h3>
+																	Secretaria Municipal de Agricultura, Abastecimento e Meio Ambiente
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/194-secretaria-municipal-de-assistecircncia-social-e-habitaccedilatildeo">
+																<h3>
+																	Secretaria Municipal de Assist&ecirc;ncia Social e Habita&ccedil;&atilde;o
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/189-secretaria-municipal-de-coordenaccedilatildeo-e-planejamento">
+																<h3>
+																	Secretaria Municipal de Coordena&ccedil;&atilde;o e Planejamento
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/195-secretaria-municipal-de-desenvolvimento-turismo-e-mercosul">
+																<h3>
+																	Secretaria Municipal de Desenvolvimento, Turismo e Mercosul
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+															<a href="https://portoxavier.rs.gov.br/site/conteudos/191-psecretaria-municipal-de-obras-e-infraestruturap" target="_self">
+																<h3>
+																	Secretaria Municipal de Obras e Infraestrutura
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/192-secretaria-municipal-de-sauacutede">
+																<h3>
+																	Secretaria Municipal de Sa&uacute;de
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3868-video-institucional">
+												<h3>
+													Vídeo Institucional
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Munic&#237;pio</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/211-contatos">
+												<h3>
+													Contatos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3523-hino-de-porto-xavier">
+												<h3>
+													Hino de Porto Xavier
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/198-historia-do-municipio">
+												<h3>
+													História do Município
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/269-mapas-do-municipio">
+												<h3>
+													Mapas do Município
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Informa&#231;&#245;es</h2></a>
+							<ul id="menu-base1" class="mega-dropdown">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/2334-controle--interno">
+												<h3>
+													Controle  Interno
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3168-escolas-municipais">
+												<h3>
+													Escolas Municipais
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2245-frota-de-veiculos-do-municipo">
+												<h3>
+													Frota de veículos do Municípo
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.portoxavier.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=79&amp;busca=" target="_blank">
+												<h3>
+													Lei Aldir Blanc
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2225-lei-de-acesso-a-informacao">
+												<h3>
+													Lei de Acesso à Informação
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2609-perguntas-frequentes">
+												<h3>
+													Perguntas Frequentes
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="" target="_blank">
+														<h3>
+															Quadro Funcional
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/7244-estagiaacuterios">
+																<h3>
+																	Estagi&aacute;rios
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/3014-servidores-municipais">
+																<h3>
+																	Servidores Municipais
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/3095-tabela-remuneratoacuteria-de-cargos">
+																<h3>
+																	Tabela Remunerat&oacute;ria de Cargos
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>COVID-19</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/3649-covid-19">
+												<h3>
+													COVID-19
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="" target="_self">
+												<h3>
+													DECRETO COVID-19 FUNCIONAMENTO, ATENDIMENTO PUBLICO
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="" target="_blank">
+												<h3>
+													DECRETO Nº 3.342
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.portoxavier.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=74&amp;busca=" target="_self">
+												<h3>
+													DECRETOS
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="" target="_self">
+												<h3>
+													DECRETOS DA CALAMIDADE PÚBLICA 2020
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+                                                <li>
+                            <a href="#"><i class="glyphicon glyphicon-search"></i></a>
+                            <ul class="sub-menu sub-menu2">
+                                <!-- Sub Menu -->
+                                <li class="mega-sub-menu">
+                                    <div class="widget">
+                                        <form class="search" method="get" action="/site/Pesquisa/Index">
+                                            <!-- Search Form -->
+                                            <div class="input-group">
+                                                <input type="text" name="q" class="form-control2" placeholder="Pesquisar">
+                                                <span class="input-group-btn">
+                                                    <button class="btnpesquisa" value="Pesquisar" type="submit"><i class="fa fa-paper-plane"></i></button>
+                                                </span>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <!--
+                        <li>
+                            <div class="mt-10">
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-time"></i>&nbsp8h  s 12h e 13:30h  s 16:30h</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-map-marker"></i>&nbspRua Helmuth Smidt,854</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-phone-alt"></i>&nbspFone:55 3535 4900</span>
+                            </div>
+                        </li>
+                        -->
+                    </ul>
+                </div>
+            </div>		
+        </nav>
+	</header>
+	
+    <!-- Banner --->
+	
+			<div class="anything-slider">			
+				<div class="slider-items owl-carousel">					
+						<!-- Slide -->
+						<div class="banner-container">						
+								<a href="" target="_blank">
+									<img src="https://sp1-object.adentro.com.br/sites/200/Indefinido/2150610/qcuxf7eor7yunq8hizjx_1920PX2.png" class="img-responsive banner" alt="Prefeitura Municipal de Porto Xavier">
+								</a>
+							
+						</div>
+						<!-- Slide -->
+						<div class="banner-container">						
+								<a href="https://sp1-object.adentro.com.br/sites/200/ConteudosDiversos/2150574/cjl5v60gzz1mfbm2a4ja_CALENDARIODEEVENTOS20261.doc" target="_blank">
+									<img src="https://sp1-object.adentro.com.br/sites/200/Indefinido/2150587/1yywwfbqik322pbt2y6z_1920PX.png" class="img-responsive banner" alt="Prefeitura Municipal de Porto Xavier">
+								</a>
+							
+						</div>
+				</div>
+			</div>
+	 <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+            
+    <ul class="abase-flex-row largura pb-30 mt-10 no-padding">
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://transparencia.abase.com.br/home/JZwA7ByQxEU=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-search"></i>
+								<span class="count">Portal da Transpar&#234;ncia</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://www.portoxavier.rs.gov.br/site/licitacoes" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-legal"></i>
+								<span class="count">Licita&#231;&#245;es</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://www.portoxavier.cespro.com.br/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-file-text-o"></i>
+								<span class="count">Legisla&#231;&#227;o Municipal</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://iss.abase.com.br/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-money"></i>
+								<span class="count">NFS-e / ISS-e</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://www.portoxavier.rs.gov.br/site/contratos" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-book"></i>
+								<span class="count">Contratos</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://www.portoxavier.rs.gov.br/site/contaspublicas" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-paste"></i>
+								<span class="count">Contas P&#250;blicas</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://www.educacaofiscal.rs.gov.br/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-line-chart"></i>
+								<span class="count">Educa&#231;&#227;o Fiscal</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://transparencia.abase.com.br/emendas-por-parlamentar/JZwA7ByQxEU=?" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-classic fa-solid fa-handshake"></i>
+								<span class="count">Emendas Parlamentares</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+    </ul>
+    
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+                                            <div style="margin: 10px 0;" class="col-xs-12 inner-title">
+                                                <div class="col-xs-12 no-padding">
+                                                            <a href="https://www.portoxavier.rs.gov.br/site/editais?pagina=1&amp;tipo=1627&amp;busca=" target="_blank" class="col-xs-6 col-md-6 m10" style="display:inline-table !important">
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/200/LinksDestaque/2138667/8ssckm9x3s1qdfutrfox_827453eb-d841-4b68-b6b5-fdd0b810d21c.jpeg" alt="Destaque">                                                             </a>
+                                                            <a href="https://sp1-object.adentro.com.br/sites/200/Conteudos/2097614/2rtufxg6b6z4sf8lmk37_balsa.jpeg" target="_blank" class="col-xs-6 col-md-6 m10" style="display:inline-table !important">
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/200/LinksDestaque/0/ahzwle4eoywruithz7qu_BALSA.jpg" alt="Destaque">                                                             </a>
+                                        </div>
+                                    </div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+<!-- _Noticias2019_1 -->
+
+    <style>
+        .ntd-wrap {
+            --ntd-cor: #0a47a9;
+            --ntd-cor-clara: #dceaff;
+            --ntd-fundo: #f5f5f5;
+            --ntd-texto: #555;
+            padding: 24px 15px;
+        }
+
+        .ntd-card {
+            display: flex;
+            align-items: stretch;
+            gap: 40px;
+            background: var(--ntd-fundo);
+            border-radius: 16px;
+            padding: 22px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, .06);
+        }
+
+        .ntd-texto {
+            flex: 1 1 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 0 0 20px;
+            min-width: 0;
+        }
+
+        .ntd-data {
+            font-size: 14px;
+            color: #222;
+            margin-bottom: 8px;
+        }
+
+        .ntd-categoria {
+            align-self: flex-start;
+            background: var(--ntd-cor-clara);
+            color: var(--ntd-cor);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .ntd-titulo {
+            margin: 0 0 18px;
+            font-size: 28px;
+            line-height: 1.25;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .ntd-titulo a {
+            color: var(--ntd-cor) !important;
+            text-decoration: none !important;
+        }
+
+        .ntd-titulo a:hover,
+        .ntd-titulo a:focus-visible {
+            text-decoration: underline !important;
+        }
+
+        .ntd-desc {
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--ntd-texto);
+            display: -webkit-box;
+            -webkit-line-clamp: 4;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .ntd-desc p {
+            margin: 0;
+        }
+
+        .ntd-img {
+            flex: 1 1 45%;
+            display: block;
+            border-radius: 40px 4px 40px 4px;
+            overflow: hidden;
+            min-height: 280px;
+            background: #e6e6e6;
+        }
+
+        .ntd-img img {
+			width: 100%;
+			height: 300px;
+			min-height: 300px;
+			object-fit: cover;
+			display: block;
+		}
+
+        @media (max-width: 767px) {
+            .ntd-card {
+                flex-direction: column-reverse;
+                gap: 18px;
+                padding: 14px;
+            }
+
+            .ntd-texto {
+                padding: 0 4px 6px;
+            }
+
+            .ntd-titulo {
+                font-size: 22px;
+            }
+
+            .ntd-img,
+            .ntd-img img {
+                min-height: 200px;
+            }
+        }
+    </style>
+    <div class="col-sm-12 col-md-12 no-padding">
+        <div class="ntd-wrap">
+            <article class="ntd-card">
+                <div class="ntd-texto">
+                    <span class="ntd-data">30 de novembro de 2026 &#224;s 09:31</span>
+                    <span class="ntd-categoria">Educa&#231;&#227;o, Cultura e Desporto</span>
+
+                    <h2 class="ntd-titulo">
+                        <a href="/site/noticias/educacao-cultura-e-desporto/915760-pescola-de-porto-xavier-conquista-o-1ordm-lugar-no-precircmio-estadual-de-educaccedilatildeo-fiscalp"><p>Escola de Porto Xavier conquista o 1&ordm; lugar no Pr&ecirc;mio Estadual de Educa&ccedil;&atilde;o Fiscal</p></a>
+                    </h2>
+
+                    <div class="ntd-desc">
+                        
+                    </div>
+                </div>
+
+                <a class="ntd-img" href="/site/noticias/educacao-cultura-e-desporto/915760-pescola-de-porto-xavier-conquista-o-1ordm-lugar-no-precircmio-estadual-de-educaccedilatildeo-fiscalp" tabindex="-1" aria-hidden="true">
+                    <img src="https://sp1-object.adentro.com.br/sites/200/Noticias/2198408/n2ugdswmogt17brjaj6g_Noticias_Da_Semana_Post_Feed_Para_Instagram_Vermelho_E_Branco_1_min.png" alt="&lt;p&gt;Escola de Porto Xavier conquista o 1&amp;ordm; lugar no Pr&amp;ecirc;mio Estadual de Educa&amp;ccedil;&amp;atilde;o Fiscal&lt;/p&gt;" />
+                </a>
+            </article>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+<!-- _Noticias2019_1 -->
+
+    <div class="col-sm-12 col-md-12 no-padding pb-10">
+		<div class="col-sm-12 mt-20">
+            <div class="heading-block">
+                <h2 class="heading">NOTÍCIAS </h2>
+            </div>
+        </div>
+            <div class="col-sm-12 col-md-3 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/imprensa/915652-ptravessia-de-balsa-suspensa-nesta-quarta-feira-2511p');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/200/Noticias/2197216/pt4xnesuiwh1yekb825u_WhatsApp_Image_2026-11-06_at_08.00.48_1_min.jpeg" alt="&lt;p&gt;TRAVESSIA DE BALSA SUSPENSA NESTA QUARTA-FEIRA (25/11)&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>TRAVESSIA DE BALSA SUSPENSA NESTA QUARTA-FEIRA (25/11)</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 25/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Imprensa">
+                                    <span class="btn btn-primary btn-sm">Imprensa</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-3 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/imprensa/915651-prio-uruguai-nova-atualizaccedilatildeo-do-niacutevel-das-aacuteguas-em-porto-xavierp');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/200/Noticias/2197214/lklsdmw695cmd1qwyl5z_WhatsApp_Image_2026-11-25_at_14.34.55_min.jpeg" alt="&lt;p&gt;RIO URUGUAI: NOVA ATUALIZA&amp;Ccedil;&amp;Atilde;O DO N&amp;Iacute;VEL DAS &amp;Aacute;GUAS EM PORTO XAVIER&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>RIO URUGUAI: NOVA ATUALIZA&Ccedil;&Atilde;O DO N&Iacute;VEL DAS &Aacute;GUAS EM PORTO XAVIER</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 25/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Imprensa">
+                                    <span class="btn btn-primary btn-sm">Imprensa</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-3 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/imprensa/915630-prio-uruguai-atualizaccedilatildeo-do-niacutevel-das-aacuteguas-em-porto-xavierp');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/200/Noticias/2196930/kniw5dibv2bolcrx0qfi_WhatsApp_Image_2026-11-25_at_09.13.08_min.jpeg" alt="&lt;p&gt;RIO URUGUAI: ATUALIZA&amp;Ccedil;&amp;Atilde;O DO N&amp;Iacute;VEL DAS &amp;Aacute;GUAS EM PORTO XAVIER&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>RIO URUGUAI: ATUALIZA&Ccedil;&Atilde;O DO N&Iacute;VEL DAS &Aacute;GUAS EM PORTO XAVIER</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 25/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Imprensa">
+                                    <span class="btn btn-primary btn-sm">Imprensa</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-3 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915365-pporto-xavier-conquista-1ordm-lugar-em-gestatildeo-e-governanccedila-entre-3935-municiacutepios-brasileirosp');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/200/Noticias/2194485/crayw1muzpiuhv45lete_Noticias_Da_Semana_Post_Feed_Para_Instagram_Vermelho_E_Branco_min.png" alt="&lt;p&gt;PORTO XAVIER CONQUISTA 1&amp;ordm; LUGAR EM GEST&amp;Atilde;O E GOVERNAN&amp;Ccedil;A ENTRE 3.935 MUNIC&amp;Iacute;PIOS BRASILEIROS&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>PORTO XAVIER CONQUISTA 1&ordm; LUGAR EM GEST&Atilde;O E GOVERNAN&Ccedil;A ENTRE 3.935 MUNIC&Iacute;PIOS BRASILEIROS</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 16/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Administra&#231;&#227;o">
+                                    <span class="btn btn-primary btn-sm">Administra&#231;&#227;o</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="widget widget-tags btnNot1Rodape">
+            <ul class="widget-list">
+                <li><a href="/site/noticias">Mais Notícias</a></li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+    <div class="col-md-12 col-sm-12 acesso3 department-single pb-10 mt-30">
+        <!-- Variavel 1 te vira magrão -->
+        <aside class="sidebar acesso3">
+            <div class="widget widget-departments">
+                <h4 class="">Acesso Rápido</h4>
+                <ul class="largura col-md-12">
+                            <li class="col-md-12">
+                                <a href="http://www.portoxavier.rs.gov.br/site/conteudos/971-cresu">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-list"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>CRESU</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.convenios.gov.br/siconv/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>SICONV</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portaldoservidor.gespamweb.com.br/portoxavier">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Servidor</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://portaldocidadao.portoxavier.rs.gov.br">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-user"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Cidad&#227;o</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portaldocidadao.portoxavier.rs.gov.br/consulta-itbi-v2">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-classic fa-solid fa-handshake"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>ITBI</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://leismunicipais.com.br/leis/rs/portoxavier/?o=tcers">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-balance-scale"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Legisla&#231;&#227;o Mun. BLM</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://www.portoxavier.rs.gov.br/site/sic/consultasic">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Consultar e-SIC</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://px.gespamweb.com.br/gestores">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-line-chart"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Gestores</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://ambiental.portoxavier.rs.gov.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-leaf"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal Ambiental</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://www.portoxavier.rs.gov.br/site/concursos">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-pencil-square-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Concursos e Sele&#231;&#245;es</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://www.portoxavier.rs.gov.br/site/editais">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-book"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Editais</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://www.portoxavier.rs.gov.br/site/diarias">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-money"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Di&#225;rias</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.portoxavier.rs.gov.br/site/conteudos/769-ltcat">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>LTCAT</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.portoxavier.rs.gov.br/site/conteudos/301-faps">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-user"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>FAPS</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://px.gespamweb.com.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-globe"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>GespamWeb</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://www.portoxavier.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=6&amp;busca=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Repasses e Transfer&#234;ncias</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portoxavier.rs.gov.br/site/obras">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-paperclip"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Programas/A&#231;&#245;es Proj./Obras</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="http://transparencia.abase.com.br/patrimonio/JZwA7ByQxEU=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-cab"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Patrim&#244;nio P&#250;blico</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.portoxavier.rs.gov.br/site/cartasservico">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-envelope"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Carta de Servi&#231;os</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://desif.abase.com.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-line-chart"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>DESIF</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.portoxavier.rs.gov.br/site/conteudos/3525-espaco-saude">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-heartbeat"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Espa&#231;o Sa&#250;de</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.portoxavier.rs.gov.br/site/conteudos/3741-vacinacao-covid-19">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-ambulance"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Vacina&#231;&#227;o Covid-19</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.portoxavier.rs.gov.br/site/editais?pagina=1&amp;tipo=1627&amp;busca=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa "></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Lei Aldir Blanc 2</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portoxavier.rs.gov.br/site/ouvidoria">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-comments"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Ouvidoria</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portoxavier.rs.gov.br/site/conteudos/3822-programas-de-radio">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-music"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Programas de R&#225;dio</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portoxavier.rs.gov.br/site/conteudos/4359-passe-livre-estudantil">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Passe Livre Estudantil</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portoxavier.rs.gov.br/site/obras?pagina=1&amp;tipo=47&amp;busca=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-tasks"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Conv&#234;nios Estado RS</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portoxavier.rs.gov.br/site/conteudos/4645-eleicao-conselho-tutelar-2023">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-archive"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Elei&#231;&#227;o/Conselho Tutelar.2023</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://fornecedor.gespamweb.com.br">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fas fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Fornecedor </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portoxavier.rs.gov.br/site/conteudos/5174-levantamento-rapido-de-indices-para-aedes-aegypti-liraa">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-chart-pie"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Boletim LIRAa</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portoxavier.rs.gov.br/site/conteudos/5277-pchamamento-puacuteblico-nordm0012024p">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-bullhorn"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>CHAMAMENTO P&#218;BLICO</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.portoxavier.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=79&amp;busca=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-book"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Lei Aldir Blanc 2</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portoxavier.rs.gov.br/site/conteudos/5962-plista-de-espera-emeisp">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-tasks"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Lista Espera Vagas </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+    <div class="faq mt-30 pb-10">
+        <div class="col-sm-6">
+                    <a href="../../../../../site/licitacoes/54199-conc">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Concorr&#234;ncia Presencial 010/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 09h25min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54099-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Preg&#227;o Presencial 037/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>02/12/2026 09h36min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54302-inexigibilidade-0412026">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    INEXIGIBILIDADE 041/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>01/12/2026 08h28min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/contaspublicas/30779-rreo">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    RREO SICONFI 5&#176;BIMESTRE 2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>30/11/2026 18h56min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54297-conc">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Concorr&#234;ncia Eletr&#244;nica 011/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>30/11/2026 15h49min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54191-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Preg&#227;o Eletr&#244;nico 023/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>27/11/2026 16h21min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/53773-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Preg&#227;o Presencial 035/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>27/11/2026 14h24min</div>
+                            </div>
+                        </div>
+                    </a>
+        </div>
+
+    </div>
+
+
+
+    <div id="fb-root"></div>
+    <script>
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = "//connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v23.0";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+        $(window).resize(function () {
+            if (this.resizeTO) clearTimeout(this.resizeTO);
+            this.resizeTO = setTimeout(function () {
+                $(this).trigger('resizeEnd');
+            }, 500);
+        });
+        $(window).bind('resizeEnd', function () {
+            var url = $('#$WrapperID').data('refresh');
+            $('#$WrapperID').fadeOut("slow", function () {
+                $('#$WrapperID').load(url, { width: $('#$HTMLID').width() },
+                    function () {
+                        FB.XFBML.parse(document.getElementById('$WrapperID'),
+                            function () {
+                                $('#$WrapperID').fadeIn("slow");
+                            });
+                    })
+            });
+        });
+    </script>
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="sidebar side-bar right-sidebar">
+            <div class="widget most-commented">
+                <div class="col-xs-12 no-padding">
+                    <div class="section-title-center blue-border">
+                        <h2>Facebook</h2>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="fb-page" data-href="https://www.facebook.com/prefeiturapxoficial" data-show-posts="true" data-height="550" data-width="650"
+                         data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+                        <div class="fb-xfbml-parse-ignore">
+                            <blockquote cite="https://www.facebook.com/prefeiturapxoficial">
+                                <a href="https://www.facebook.com/prefeiturapxoficial">Prefeitura Municipal de Porto Xavier</a>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+<div class="pb-20 mt-20">
+    <div class="container mt-40">
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="logo-slider">
+                    <div class="slider-items">  
+                        <div>
+                            <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1">
+                                <img src="/site/Layout/2019/images/4.png" alt="Licitacon">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://radardatransparencia.atricon.org.br/index.html">
+                                <img src="/site/Layout/2019/images/TP.png" alt="TP">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="http://portoxavier.rs.gov.br/site/sic">
+                                <img src="/site/Layout/2019/images/3.png" alt="SIC">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa">
+                                <img src="/site/Layout/images/DividaIcone.png" alt="Licitacon">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://receita.fazenda.rs.gov.br/lista/4296/informativo-pit">
+                                <img src="/site/Layout/2019/images/InformativoPitSA.png" alt="INFORMATIVO PIT">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://www.devolveicms.rs.gov.br/inicial">
+                                <img src="/site/Layout/2019/images/DEVOVEICMS.png" alt="DEVOLVE ICMS">
+                            </a>
+                        </div>	
+                        <div>
+                            <a href="http://portoxavier.rs.gov.br/site/ouvidoria">
+                                <img src="/site/Layout/2019/images/1.png" alt="Ouvidoria">
+                            </a>
+                        </div>
+						<div>
+							<a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed" alt="Cadastro">                  
+								<img style="height:50px;" src="/site/Layout/2019/images/5.png" alt="Cadastro" class="img-responsive">
+							</a>
+						</div>
+						<div>
+                            <a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx">
+                                <img src="/site/Layout/2019/images/imgReceitaFed.png" alt="Receita Certa" class="img-responsive">
+                            </a>
+                        </div>
+					</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+<div class="col-sm-12 col-md-6 pb-10 mt-30">
+    <div class="department-box-2" style="text-align: left;">
+        <div class="body">
+            <h4 class="heading"> <span class="color1">Informações</span></h4>
+            <ul class="contact-list">
+                <li class="color1">
+                    <i class="fa fa-phone"></i>Telefone:<strong>(55) 3354-0700</strong>
+                </li>
+            </ul>
+            <ul class="contact-list">
+                <li class="color1">
+                    <i class="fa fa-clock-o"></i>Horário de Atendimento:<strong>8h &#224;s 12h e das 14h &#224;s 17h</strong>
+                </li>
+            </ul>
+            <ul class="contact-list">
+                <li class="color1">
+                    <i class="glyphicon glyphicon-map-marker"></i>Endereço: <strong>Rua Tiradentes, n&#186; 540</strong>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div> 
+
+
+    <div class="col-sm-6 pb-10">
+        <aside class="sidebar">
+                <div class="widget widget-video">
+                    <h4 class="heading">Turismo - Porto Xavier</h4>
+                    <iframe style="width: 100%; height: 315px;" src="https://www.youtube.com/embed/R4ZWzgiIwpM?si=Cg5f8-YrX3gYDZRG"
+                            frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                </div>
+        </aside>
+
+        <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Videos">+ Vídeos </a> </div>
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-8">
+        <div class="container">
+
+
+
+        <div style="margin: 10px 0;" class="col-xs-12 inner-title">
+            <div class="col-xs-12 no-padding lnkDesq1">
+            <a href="https://www.portoxavier.cespro.com.br/visualizarDiploma.php?cdMunicipio=7782&amp;cdDiploma=20212829&amp;NroLei=2.829&amp;Word=2829&amp;Word2=" target="_blank" class="col-sm-6 col-md-4 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/200/LinksDestaque/804/nfwyhjmv4cozizui7iup_PPA.jpg" alt="Destaque">         </a>
+            <a href="https://portoxavier.cespro.com.br/visualizarDiploma.php?cdMunicipio=7782&amp;cdDiploma=20243016" target="_self" class="col-sm-6 col-md-4 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/200/LinksDestaque/1654/og89uui1fj1x32qogfgn_LDO.jpg" alt="Destaque">         </a>
+            <a href="https://portoxavier.cespro.com.br/visualizarDiploma.php?cdMunicipio=7782&amp;cdDiploma=20243017" target="_self" class="col-sm-6 col-md-4 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/200/LinksDestaque/1653/qsmvwz7gr3nhqi8gx3aa_LOA.jpg" alt="Destaque">         </a>
+    </div>
+    </div>
+<br />
+        </div>
+    </div>
+    <div class="rowabase r-9">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-27.9065','-55.1389'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+        </section>		
+    </div>
+    <!-- Fim  Layout -->
+	
+	<!-- Primary Footer -->	
+
+	<div class="container">
+        <div class="row">
+			<form>
+				<button formaction="../site/mapasite" allign="center">Mapa Do Site</button>
+			</form>	
+		</div>	
+	</div>	
+		<!--------------------- Rodap  ----------------------->
+		
+    <footer id="footer" class="footer-1">
+        <!-- Footer Style 1 -->
+            <div class="footer-pri pt-20 pb-40">
+                <!-- Primary Footer -->
+                <div class="container">
+                    <div class="row">
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Institucional</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="/site/conteudos/3834-conselhos-municipais">
+                                                            Conselhos Municipais
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/3820-estrutura-organizacionalorganograma">
+                                                            Estrutura Organizacional/Organograma
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/197-prefeito-e-vice-prefeito">
+                                                            Prefeito e Vice-Prefeito
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="">Secretarias</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/3868-video-institucional">
+                                                            Vídeo Institucional
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Informa&#231;&#245;es</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="/site/conteudos/2334-controle--interno">
+                                                            Controle  Interno
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/3168-escolas-municipais">
+                                                            Escolas Municipais
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2245-frota-de-veiculos-do-municipo">
+                                                            Frota de veículos do Municípo
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.portoxavier.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=79&amp;busca=">Lei Aldir Blanc</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2225-lei-de-acesso-a-informacao">
+                                                            Lei de Acesso à Informação
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2609-perguntas-frequentes">
+                                                            Perguntas Frequentes
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2610-quadro-funcional">
+                                                            Quadro Funcional
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Munic&#237;pio</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="/site/conteudos/211-contatos">
+                                                            Contatos
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/3523-hino-de-porto-xavier">
+                                                            Hino de Porto Xavier
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/198-historia-do-municipio">
+                                                            História do Município
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/269-mapas-do-municipio">
+                                                            Mapas do Município
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+
+                        <div class="col-sm-3">
+                            <div class="widget widget-flickr">
+                                <h4 class="heading">Links &Uacute;teis</h4>
+                                <ul>
+                                        <li>
+                                            <a href="http://www.portoxavier.rs.gov.br/site/sic" target="_blank">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/200/LinksDestaque/71/dwguwbwbwxouum02hvty_sic_249N..pngsic_249N.png" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="http://www2.tce.rs.gov.br/portal/page/portal/tcers/" target="_blank">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/200/LinksDestaque/812/8stdkf5f7d4gd3cn7dxi_tce_256B_250P_266R..pngtce_256B_250P_266R.png" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="http://www.cnm.org.br" target="_blank">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/200/LinksDestaque/813/eaf56ca7s00eltrgqkk5_cnm_295U_258L_316S..pngcnm_295U_258L_316S.png" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="http://www.famurs.com.br" target="_blank">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/200/LinksDestaque/814/tc94sz2yk5it1c92ampw_famurs_2855_265Q_2570..pngfamurs_2855_265Q_2570.png" alt="">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="https://api.whatsapp.com/send/?phone=555533540736&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank">
+                                                    <img src="../../../https://sp1-object.adentro.com.br/sites/200/LinksDestaque/0/vy60lpgw4f9pe88sz4d2_8stdkf5f7d4gd3cn7dxi_tce_256B_250P_266R.1.png8stdkf5f7d4gd3cn7dxi_tce_256B_250P_266R. (1)" alt="">
+                                            </a>
+                                        </li>
+                                </ul>
+                            </div>
+                            <div class="widget widget-about">
+                                <ul class="social social-2x">
+                                        <li><a href="https://www.facebook.com/prefeiturapxoficial"><i class="fa fa-facebook"></i></a></li>
+                                                                            <li><a href=" https://twitter.com/prefeitura_px"><i class="fa fa-twitter"></i></a></li>
+                                                                            <li><a href="https://www.instagram.com/prefeiturapxoficial/"><i class="fa fa-instagram"></i></a></li>
+                                                                            <li><a href="https://www.youtube.com/channel/UCSQPQ0cMkISSiXPR4Fycq5g"><i class="fa fa-youtube"></i></a></li>
+                                                                        <li><a href=" "><i class="fa fa-envelope"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+		
+		        <div class="footer-sec">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+				
+                    <div class="col-sm-12">
+
+                            <a style="float: left;" class="left" href="http://portoxavier.rs.gov.br/site">
+                                <img src="/site/Brasoes/200/rodape.png" class="left tamanhoB" alt="Prefeitura Municipal de Porto Xavier">  <!-- Logo Municipio  -->
+                            </a>
+						
+
+                        <span>Prefeitura Municipal de Porto Xavier</span><br> <!-- Titulo Site  -->									
+                        <span>Rua Tiradentes, n&#186; 540</span><br> <!-- Endere o  -->
+                        <span>(55) 3354-0700 / comunica@pmportoxavier.com.br </span><br> <!-- Contato  -->
+						
+						<br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>
+                        <div id="modal-feed" class="modal fade" role="dialog">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <form action="/site/Home/Feed" method="post">
+                                        <div class="modal-header">
+                                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                            <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                        </div>
+                                        <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                            <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                            <button type="submit" class="btn btn-primary">Confirmar</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		        <div class="box-cookies hide">
+            <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.<a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank"> Nossa Política de Privacidade</a></p>
+            <button class="btn-cookies">Aceitar!</button>
+        </div>
+        <div class="footer-sec footer-sec-abase">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <a style="float: left;" class="left" href="http://www.abase.com.br" target="_blank">
+                            <img src="/site/Layout/images/logo-abase512.png" alt="Logo da Abase" style="height: 80px;">         <!-- Logo Abase -->
+                        </a>
+                        <span>Todos direitos reservados 2026 - Abase Sistemas e Solu&ccedil;&otilde;es LTDA</span><br>
+							<span>Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Solu&ccedil;&otilde;es Ltda</a></span>                        
+						<br />
+                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Nossa Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-------------- Fim Rodapé --------------->
+    <div id="back" ><i class="fa fa-angle-up"></i></div>
+
+    <!-- Modal -->
+    
+
+    
+
+
+    <!-- Bootstrap Version 3.3.7 -->
+    <script src="/site/Layout/2019/js/bootstrap.min.js" type="text/javascript"></script>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>
+
+    <!-- Bootstrap Select (Dropdown Styling) -->
+    <script src="/site/Layout/2019/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+    <!-- Appear JS -->
+    <script src="/site/Layout/2019/js/jquery.appear.js" type="text/javascript"></script>
+
+    <!-- Count To JS -->
+    <script src="/site/Layout/2019/js/jquery.countTo.js" type="text/javascript"></script>
+
+    <!-- jQuery UI (Date Picker) -->
+    <script src="/site/Layout/2019/js/jquery-ui.min.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/jquery.prettyPhoto.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/site/Layout/2019/js/script.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/acessibilidade.js"></script>
+
+    <!-- Padrao JS -->
+    <script src="/site/Layout/2019/js/padrao.js"></script>
+
+
+    <script>
+        (() => {
+            if (!localStorage.pureJavaScriptCookies) {
+                document.querySelector(".box-cookies").classList.remove('hide');
+            }
+
+            const acceptCookies = () => {
+                document.querySelector(".box-cookies").classList.add('hide');
+                localStorage.setItem("pureJavaScriptCookies", "accept");
+            };
+
+            const btnCookies = document.querySelector(".btn-cookies");
+
+            btnCookies.addEventListener('click', acceptCookies);
+        })();
+
+        /* AJUSTE DE IMAGENS */
+        resize();
+        window.onresize = resize;
+        window.setTimeout('resize()', 2000);
+        function resize() {
+
+            $('.cp-thumb img').replaceWith(function (i, v) {
+                if (this.src.indexOf('plus.png') == -1) {
+                    return $('<div />', {
+                        style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                    })
+                }
+            })
+        }
+
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+
+        function imprimir(idElemento) {
+            document.getElementById(idElemento).addEventListener("click", function () {
+                var printContents = document.getElementById('impressao').innerHTML;
+                var originalContents = document.body.innerHTML;
+                document.body.innerHTML = printContents;
+                window.print();
+                document.body.innerHTML = originalContents;
+            });
+        }
+		
+		var owl = $('.owl-carousel');
+		owl.owlCarousel({
+				items: 1,
+				loop:true,
+				margin:100,
+				autoplay:true,
+				autoplayTimeout:10000,
+				autoplayHoverPause:true
+		});        
+    </script>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+  </script>
+</body>
+</html>

@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Alto Piquiri;</title>
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+
+  <meta charset="utf-8" />
+
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, prefeitura municipal de Alto Piquiri;, Alto Piquiri;" />
+  <meta name="author" content=" Hedon Stralhoti - Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="http://www.altopiquiri.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+
+  <link rel="shortcut icon" href="https://www.altopiquiri.pr.gov.br/assets/images/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <link
+    href="https://fonts.googleapis.com/css?family=Exo:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i"
+    rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="https://www.altopiquiri.pr.gov.br/assets/css/lightbox.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <!-- <link rel="stylesheet" type="text/css" href="https://www.altopiquiri.pr.gov.br/assets/css/bootstrap-dropdownhover.min.css"> -->
+  <link rel="stylesheet" type="text/css" href="https://www.altopiquiri.pr.gov.br/assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.altopiquiri.pr.gov.br/assets/css/owl.theme.default.min.css">
+  <!-- <link rel="stylesheet" type="text/css" href="https://www.altopiquiri.pr.gov.br/assets/css/inga_css.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.altopiquiri.pr.gov.br/assets/css/media.css" /> -->
+
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/01-topo.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/02-brasao.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/03-menu-topo.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/04-banner.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/05-bemvindo.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/06-acesso-rapido.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/07-diario-noticias.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/08-galeria-de-midia.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/09-horario-atendimento.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/10-atalhos.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/11-menu-inferior.css">
+  <link rel="stylesheet" href="https://www.altopiquiri.pr.gov.br/assets/css/12-atualizacao.css">
+
+  <link rel="stylesheet" type="text/css" href="https://www.altopiquiri.pr.gov.br//cookie/style.css">
+  <!-- UIkit CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.23.11/dist/css/uikit.min.css" />
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.23.11/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.23.11/dist/js/uikit-icons.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Raleway&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;900&display=swap" rel="stylesheet">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@900&display=swap" rel="stylesheet">
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+  <header>
+    <div class="control">
+    <div class="container">
+        <div class="controller-menu">
+            <div class="item-menu">
+                <a href="index.php?sessao=115499dbbbma11">
+                    <p>Mapa do Site</p>
+                    <img src="assets/images/mapadosite.svg" alt="Mapa do Site">
+                </a>
+            </div>
+            <div class="barra"></div>
+            <div class="item-menu">
+                <a href="#offcanvas-flip" class="control-link" uk-toggle>
+                    <p>Acessibilidade</p>
+                    <img src="assets/images/acessibilidade.svg" alt="Acessibilidade">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="offcanvas-flip" uk-offcanvas="flip: true; overlay: true">
+    <div class="uk-offcanvas-bar">
+        <button class="uk-offcanvas-close" type="button" uk-close></button>
+        <hr style="margin-top: 10px;">
+        <h3>Acessibilidade</h3>
+        <div class="font-topo location-AB">
+
+
+            <button class="btn-a" id="contrast"><img class="item-contraste acessibilidade"
+                    src="https://www.altopiquiri.pr.gov.br/assets/images/contraste.svg" alt=""></button>
+
+
+            <button class="btnFonte" onClick="fonte('a');" title="Aumentar fonte dos textos"
+                alt="Aumentar fonte dos textos"><strong>A+</strong></button>
+            <button class="btnFonte" onClick="fonte('d');" title="Diminuir fonte dos textos"
+                alt="Diminuir fonte dos textos"><strong>A-</strong></button>
+            <span class="dropVlibras">
+                <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                    <img class="img-libras" src="https://www.altopiquiri.pr.gov.br/assets/images/libras.svg" alt="Libras">
+                </a>
+
+
+
+                <div class="dropVlibras-content">
+                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                        <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                    </a>
+                    <p class="infoVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser
+                            acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                    </p>
+
+
+
+
+                </div>
+            </span>
+        </div>
+        <br>
+        <hr>
+        <div class="informa">
+            <ul class="uk-list">
+                <h3>Visualiza&ccedil;&atilde;o</h3>
+                <li>
+                    <p>Os seguintes recursos melhoram a visualiza&ccedil;&atilde;o das informa&ccedil;&otilde;es:</p>
+                </li>
+                <li>
+                    <p>Tamanho do texto</p>
+                </li>
+                <li>
+                    <p>Para recursos relacionados ao tamanho do texto, utilize os bot&otilde;es localizados na parte
+                        superior esquerda.</p>
+                </li>
+            </ul>
+            <ul class="uk-list">
+
+                <li>
+                    <p><strong>A+</strong> : Aumentar o tamanho do texto </p>
+                </li>
+                <li>
+                    <p><strong>A-</strong> : Diminuir o tamanho do texto </p>
+                </li>
+                <hr>
+                <li>
+                    <h3>Alto-Contraste</h3>
+                    <p>Para o recurso de alto-contraste, utilize o bot&atilde;o localizado na parte superior direita.
+                    </p>
+                    <p><img class="img-contraste acessibilidade" src="https://www.altopiquiri.pr.gov.br//assets/images/contraste.svg"
+                            alt=""> : Altera para tema escuro </p>
+
+                </li>
+                <hr>
+                <li>
+                    <h3>Libras</h3>
+                    <p>O conte&uacute;do do Portal da Transpar&ecirc;ncia est&aacute; acess&iacute;vel em Libras
+                        atrav&eacute;s do VLibras , o tradutor autom&aacute;tico da L&iacute;ngua Portuguesa para a
+                        L&iacute;ngua Brasileira de Sinais. Utilize o bot&atilde;o localizado na parte superior direita.
+                    </p>
+                    <p><img class="img-libras" src="https://www.altopiquiri.pr.gov.br//assets/images/libras.svg" alt="Libras"> : Traduzir o
+                        texto para Libras </p>
+
+                </li>
+                <hr>
+                <li>
+                    <h3>Navega&ccedil;&atilde;o</h3>
+                    <p>Para conhecer a estrutura de do site, utilize o mapa do site.</p>
+                    <a href="https://www.altopiquiri.pr.gov.br/index.php?sessao=115499dbbbma11">
+                        <img class="img-libras" src="https://www.altopiquiri.pr.gov.br/assets/images/mapa_branco.svg" alt="Libras">
+                        <span>Mapa Site</span>
+                    </a>
+
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<style>
+    .btnFonte {
+        background: transparent;
+        border: none;
+    }
+
+    .uk-offcanvas-close {
+        background: red;
+        border-radius: 20px;
+    }
+
+    .uk-offcanvas-close svg line {
+        stroke: white !important;
+    }
+
+    #contrast {
+        background: transparent;
+        border: none;
+        outline: none;
+        box-shadow: none;
+    }
+
+    html.high-contrast {
+        filter: grayscale(100%) contrast(1.5);
+    }
+</style><div class="control-topo">
+    <div class="container">
+        <div class="controller-topo">
+            <div id="menu" class="logo">
+                <a href="https://www.altopiquiri.pr.gov.br/">
+                    <img src="assets/images/logoAltoPiquiri.png" alt="Prefeitura de Alto Piquiri">
+                </a>
+            </div>
+            <div id="menu" class="itens">
+                <a class="redes-sociais" href="https://www.facebook.com/PrefeituradeAltoPiquiri1" target="_blank">
+                    <img src="assets/images/facebook.svg" alt="Facebook">
+                </a>
+                <a class="redes-sociais" href="https://www.instagram.com/prefapiquiri" target="_blank">
+                    <img src="assets/images/instagram.svg" alt="Instagram">
+                </a>
+                <a class="redes-sociais" href="https://altopiquiri.pr.gov.br/index.php?sessao=b054603368xab0" target="_blank">
+                    <img src="assets/images/telefone.svg" alt="Telefone">
+                </a>
+            </div>
+            <form id="menu" class="form-pesquisa" name="buscanews" action="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                <input type="text" class="acessibilidade texto-interno-busca form-control placeholder1" id="ipt-pesquisa" placeholder="Do que voc&ecirc; precisa?" name="busca" value="" title="Campo pesquisar">
+                <button class="btn-lupa"><img class="img-lupa" src="./assets/images/lupa-pesquisa.svg" alt="Lupa"></button>
+            </form>
+        </div>
+    </div>
+</div><div class="fundo-menu">
+    <div class="container no-padding">
+        <nav class="navbar navbar-default controle-menu">
+            <div class="responsivo navbar-header hidden-lg hidden-sm hidden-md menuResponsivo">
+                <button type="button" class="navbar-toggle collapsed bnt-responsivo-menu" data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-menu" aria-expanded="false">
+                    <i class="fa fa-bars img-btn-responsivo" aria-hidden="true" style="color: aliceblue;"></i>
+                </button>
+            </div>
+
+            <div class="dropdown collapse navbar-collapse no-padding acessibilidade" id="bs-example-navbar-collapse-menu">
+                <ul class="nav navbar-nav menu-topo-nav-2 controle-menu-2">
+
+                    <li class="dropdown home hidden-xs">
+                        <a href="https://www.altopiquiri.pr.gov.br/" style="padding-left:0px;">
+                            <img src="./assets/images/home.svg" alt="Home" class="icone-home">
+                        </a>
+                    </li>
+
+                    <!-- MUNICÃPIO -->
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">MUNIC&Iacute;PIO</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368ncb0&id=1199">
+                                        Hist&oacute;ria                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                        <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://matinhos.atende.net/cidadao/pagina/obituario-municipal">Obitu&aacute;rio Municipal</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- GESTÃƒO ATUAL -->
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">GEST&Atilde;O ATUAL</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- SECRETARIAS -->
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">SECRETARIAS</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368svb0&id=3033">
+                                        Administra&ccedil;&atilde;o                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368svb0&id=3352">
+                                        Agricultura, Ind&uacute;stria e Com&eacute;rcio                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368svb0&id=3036">
+                                        Assist&ecirc;ncia Social                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368svb0&id=3035">
+                                        Educa&ccedil;&atilde;o e Cultura                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368svb0&id=3037">
+                                        Esporte                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368svb0&id=3038">
+                                        Finan&ccedil;as e Planejamento                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368svb0&id=3353">
+                                        Obras, Transportes e Servi&ccedil;os P&uacute;blicos                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368svb0&id=3034">
+                                        Sa&uacute;de                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368svb0&id=4139">
+                                        Turismo                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                    </ul>
+                    </li>
+
+                    <!-- SERVIÃ‡OS -->
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">SERVI&Ccedil;OS</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368xwb0">
+                                        Secretarias                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368hlb0">
+                                        Unidades de Saúde                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368pdb0">
+                                        Plano Diretor                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368gsb0">
+                                        Portal da Transparência                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368agb0">
+                                        Agenda.                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368avb0">
+                                        Aniversariantes                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368pdb0">
+                                        Plano Diretor                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368h7b0">
+                                        Avisos Públicos                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368ptb0">
+                                        Pontos Turísticos                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b05460336899b0">
+                                        Fale Conosco Turismo                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=1120&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">
+                                        Leis Municipais                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu" href="http://45.225.146.100:8085/atoslegal/atosweb/" target="_blank">
+                                        E-LM                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu" href="http://45.225.146.100:8090/portal-contribuinte/" target="_blank">
+                                        Portal do Contribuinte                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu" href="http://45.225.146.100:8058/portaltransparencia/" target="_blank">
+                                        Portal do Transpar&ecirc;ncia                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu" href="http://45.225.146.100:8058/portaltransparencia/licitacoes" target="_blank">
+                                        Processos Licitat&oacute;rios                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu" href="https://altopiquiri.oxy.elotech.com.br/iss/home" target="_blank">
+                                        Tributos Web                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=1120&sessao=696e1e5b26sc69" target="_blank">
+                                        Atendimento Setor de Tributa&ccedil;&atilde;o                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                        <li class="menu-padding">
+                                <a class="acessibilidade text-menu" data-toggle="modal" data-target="#Prefim">Prefim</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu" data-toggle="modal" data-target="#tecno">Tecnologia</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- IMPRENSA -->
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">IMPRENSA</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- CONTATO -->
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">CONTATO</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368ctb0" target="_blank">Fale Conosco</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368fpb0" target="_blank">Fale com Prefeito</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </nav>
+    </div>
+</div>  </header>
+
+  <section>
+    
+<div class="fundo_banner">
+  <div class="container-fluid container_banner no-padding">
+    <div class="controle_banner">
+      <div id="carousel-example-banner" class="carousel slide corousel_geral" data-ride="carousel">
+                          <!-- Controle Slides Banner -->
+          <div class="carousel-inner banner_slide" role="listbox">
+                          <div class="item item_banner active" id="banner-0">
+                <a class="link_banner" href="https://www.facebook.com/photo/?fbid=1191428076877739&amp;set=pcb.1191428373544376">
+                  <img
+                    loading="lazy"
+                    src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1120/301126113817_copia_de_faltantes_em_consulta_e_exames_png.png"
+                    title="N&amp;atilde;o Falte. Avise! Sua Consulta Faz a Diferen&amp;ccedil;a."
+                    alt="N&amp;atilde;o Falte. Avise! Sua Consulta Faz a Diferen&amp;ccedil;a."
+                    class="img_banner">
+                </a>
+              </div>
+                          <div class="item item_banner " id="banner-1">
+                <a class="link_banner" href="https://www.facebook.com/photo/?fbid=1188291293858084&amp;set=pcb.1188291803858033">
+                  <img
+                    loading="lazy"
+                    src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1120/301126095726_combate_a_dengue_2026_site_png.png"
+                    title="A DENGUE N&amp;Atilde;O TEM VEZ EM 2026"
+                    alt="A DENGUE N&amp;Atilde;O TEM VEZ EM 2026"
+                    class="img_banner">
+                </a>
+              </div>
+                      </div>
+          <div class="controle_setas">
+            <a class="left carousel-control seta1" href="#carousel-example-banner" role="button" data-slide="next">
+              <span class="setas" aria-hidden="true"><img src="https://www.altopiquiri.pr.gov.br//assets/images/seta-esquerda.svg" alt="seta direita" class="img_seta"></span>
+            </a>
+            <a class="right carousel-control seta2" href="#carousel-example-banner" role="button" data-slide="prev">
+              <span class="setas" aria-hidden="true"><img src="https://www.altopiquiri.pr.gov.br//assets/images/seta-direita.svg" alt="seta direita" class="img_seta"></span>
+            </a>
+          </div>
+              </div>
+    </div>
+  </div>
+</div><div class="control-bemvindo">
+    <section class="boas-vindas">
+        <div class="container boas-vindas-conteudo">
+
+            <!-- <div class="boas-vindas-foto">
+                <img src="assets/images/prefeito.png" alt="Prefeito de Alto Piquiri">
+            </div> -->
+
+            <div data-aos="zoom-in" class="boas-vindas-texto acessibilidade">
+                <h2>Seja bem-vindo a Alto Piquiri</h2>
+
+                            </div>
+
+        </div>
+    </section>
+</div><div class="controller-acesso">
+    <div class="container container_acesso">
+        <div data-aos="zoom-out" class="acesso-rapido">
+            <h1>ACESSO R&Aacute;PIDO</h1>
+            <div class="item-acesso-rapido acessibilidade">
+                <a href="http://45.225.146.100:8090/portaltransparencia/" target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/portaltransparencia.svg" alt="Portal TransparÃªncia">
+                    <span>Portal Transpar&ecirc;ncia</span>
+                </a>
+
+                <a href="http://45.225.146.100:9003/sigep_elo/bi_painel/" target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/business.svg" alt="Portal Business">
+                    <span>Business Intelligence (BI)</span>
+                </a>
+
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1120&sessao=b054603368d1b0"
+                    target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/diarioOficial.svg" alt="DiÃ¡rio Oficial">
+                    <span>Di&aacute;rio Oficial</span>
+                </a>
+
+                <a href="#" data-toggle="modal" data-target="#modal-licitacoes">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/licitacoes.svg" alt="LicitaÃ§Ãµes">
+                    <span>Licita&ccedil;&otilde;es</span>
+                </a>
+
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1120&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32"
+                    target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/legislacao.svg" alt="LegislaÃ§Ã£o">
+                    <span>Legisla&ccedil;&atilde;o</span>
+                </a>
+
+                <a href="http://45.225.146.100:9003/atosweb/consulta_publica_atos/" target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/legislacao.svg" alt="LegislaÃ§Ã£o EletrÃ´nica">
+                    <span>Legisla&ccedil;&atilde;o Eletr&ocirc;nica</span>
+                </a>
+
+                <a href="http://45.225.146.100:8090/portal-contribuinte/" target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/portalcontribuente.svg" alt="Portal do Contribuinte">
+                    <span>Portal do Contribuinte</span>
+                </a>
+
+                <a href="http://45.225.146.100:8089/WebEloPortalRH/" target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/holeriteservidor.svg" alt="Holerite Servidor">
+                    <span>Holerite Servidor</span>
+                </a>
+
+                <a href="https://altopiquiri.iss.elotech.com.br/home" target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/tributosweb.svg" alt="Tributos Web">
+                    <span>Tributos Web</span>
+                </a>
+
+                <a href="http://45.225.146.100:8090/portal-contribuinte/consulta-carne" target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/iptu.svg" alt="IPTU">
+                    <span>IPTU</span>
+                </a>
+
+                <a href="#" data-toggle="modal" data-target="#modal-concursos-pss">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/concursos.svg" alt="Concursos / PSS">
+                    <span>Concursos / PSS</span>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=1120&sessao=3a35726e40ci3a"
+                    target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/controleinterno.svg" alt="Controle Interno">
+                    <span>Controle Interno</span>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=1120&sessao=45da8e7df6pf45"
+                    target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/recomendacoesMP.svg"
+                        alt="RecomendaÃ§Ãµes do MinistÃ©rio PÃºblico">
+                    <span>Recomenda&ccedil;&otilde;es do Minist&eacute;rio P&uacute;blico</span>
+                </a>
+
+                <a href="http://altopiquiri.pr.gov.br/index.php?sessao=b054603368ixb0&id=4059">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/defesacivil.svg" alt="Defesa Civil">
+                    <span>Defesa Civil</span>
+                </a>
+
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1120&sessao=29b6f4efd3uv29"
+                    target="_blank">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/ouvidoriamunicipal.svg" alt="Ouvidoria Municipal">
+                    <span>Ouvidoria Municipal</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal-licitacoes" tabindex="-1" role="dialog" aria-labelledby="titulo-modal-licitacoes">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+
+                    <h4 class="modal-title" id="titulo-modal-licitacoes">
+                        Processos Licitat&oacute;rios
+                    </h4>
+                </div>
+
+                <div class="modal-body">
+                    <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1120&sessao=b0546033683mb0"
+                        target="_blank">
+                        At&eacute; maio de 2016
+                    </a>
+
+                    <br><br>
+
+                    <a href="http://45.225.146.100:8090/portaltransparencia/licitacoes" target="_blank">
+                        A partir de junho de 2016
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal-concursos-pss" tabindex="-1" role="dialog"
+        aria-labelledby="titulo-modal-concursos-pss">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+
+                    <h4 class="modal-title" id="titulo-modal-concursos-pss">
+                        Concursos / PSS
+                    </h4>
+                </div>
+
+                <div class="modal-body">
+                    <a href="https://altopiquiri.pr.gov.br/index.php?sessao=b054603368csb0">
+                        Concursos
+                    </a>
+
+                    <br><br>
+
+                    <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=1120&sessao=4fdcd2325dc84f"
+                        target="_blank">
+                        PSS
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div><section class="secao-noticias">
+    <div class="container">
+        <div data-aos="fade-right" class="conteudo-noticias">
+            <h1>DI&Aacute;RIO DE NOT&Iacute;CIAS</h1>
+            <div class="controller-noticias">
+                <div class="noticia-principal">
+                    <div class="owl-noticia owl-carousel owl-theme">
+                                                    <div class="item fotoDestaque">
+                                <a href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483878">
+                                    <figure>
+                                        <div class="wrap-destaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1120/gd_191126143940_whatsapp_image_20261119_at_14_27_04_jpeg.jpeg"
+                                                alt="Prefeitura de Alto Piquiri abre Processo Seletivo Simplificado com oportunidades em 10 fun&ccedil;&otilde;es">
+                                            <figcaption class="acessibilidade t-destaque">
+                                                Prefeitura de Alto Piquiri abre Processo Seletivo Simplificado com oportunidades em 10 fun&ccedil;&otilde;es                                            </figcaption>
+                                        </div>
+                                    </figure>
+                                </a>
+                            </div>
+                                                    <div class="item fotoDestaque">
+                                <a href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483426">
+                                    <figure>
+                                        <div class="wrap-destaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1120/gd_271026163501_design_sem_nome_1_png.png"
+                                                alt="Alto Piquiri inicia elabora&ccedil;&atilde;o do Plano Municipal de Educa&ccedil;&atilde;o 2026-2036 e convida popula&ccedil;&atilde;o a participar">
+                                            <figcaption class="acessibilidade t-destaque">
+                                                Alto Piquiri inicia elabora&ccedil;&atilde;o do Plano Municipal de Educa&ccedil;&atilde;o 2026-2036 e convida popula&ccedil;&atilde;o a participar                                            </figcaption>
+                                        </div>
+                                    </figure>
+                                </a>
+                            </div>
+                                            </div>
+                </div>
+                <div class="noticia-lateral">
+                    <div class="grid-ultimas">
+                                                    <div class="grid-img-0 img-container">
+                                <a href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483644" class="link-ultima-noticia"
+                                    title="Novembro Azul: Secretaria Municipal de Saúde promove ações de prevenção e cuidado com a saúde do homem">
+                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1120/gd_091126090845_whatsapp_image_20261105_at_10_37_48_jpeg.jpeg"
+                                        alt="Novembro Azul: Secretaria Municipal de Saúde promove ações de prevenção e cuidado com a saúde do homem">
+
+                                    <figcaption class="acessibilidade titulo-ultima-noticia">
+                                        Novembro Azul: Secretaria Municipal de Saúde promove ações de prevenção e cuidado com a saúde do homem                                    </figcaption>
+                                </a>
+                            </div>
+                                                    <div class="grid-img-1 img-container">
+                                <a href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483253" class="link-ultima-noticia"
+                                    title="Estudantes de Alto Piquiri participam de viagem técnica e conhecem importantes destinos turísticos do Paraná">
+                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1120/gd_211026141450_1_1_jpeg.JPEG"
+                                        alt="Estudantes de Alto Piquiri participam de viagem técnica e conhecem importantes destinos turísticos do Paraná">
+
+                                    <figcaption class="acessibilidade titulo-ultima-noticia">
+                                        Estudantes de Alto Piquiri participam de viagem técnica e conhecem importantes destinos turísticos do Paraná                                    </figcaption>
+                                </a>
+                            </div>
+                                                    <div class="grid-img-2 img-container">
+                                <a href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483048" class="link-ultima-noticia"
+                                    title="Defesa Civil de Alto Piquiri inicia mês de conscientização nas escolas do município">
+                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1120/gd_091026152955_whatsapp_image_20261009_at_14_59_09_1_jpeg.jpeg"
+                                        alt="Defesa Civil de Alto Piquiri inicia mês de conscientização nas escolas do município">
+
+                                    <figcaption class="acessibilidade titulo-ultima-noticia">
+                                        Defesa Civil de Alto Piquiri inicia mês de conscientização nas escolas do município                                    </figcaption>
+                                </a>
+                            </div>
+                                                    <div class="grid-img-3 img-container">
+                                <a href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482960" class="link-ultima-noticia"
+                                    title="Alto Piquiri regulamenta processo para escolha de diretores da Rede Municipal de Ensino">
+                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1120/gd_061026141431_processo_de_avaliacao_de_merito_escolar_png.png"
+                                        alt="Alto Piquiri regulamenta processo para escolha de diretores da Rede Municipal de Ensino">
+
+                                    <figcaption class="acessibilidade titulo-ultima-noticia">
+                                        Alto Piquiri regulamenta processo para escolha de diretores da Rede Municipal de Ensino                                    </figcaption>
+                                </a>
+                            </div>
+                                                    <div class="grid-img-4 img-container">
+                                <a href="https://www.altopiquiri.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482895" class="link-ultima-noticia"
+                                    title="Outubro Rosa 2026: Prefeitura de Alto Piquiri reforça a importância da prevenção">
+                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1120/gd_021026144737_1_jpg.jpg"
+                                        alt="Outubro Rosa 2026: Prefeitura de Alto Piquiri reforça a importância da prevenção">
+
+                                    <figcaption class="acessibilidade titulo-ultima-noticia">
+                                        Outubro Rosa 2026: Prefeitura de Alto Piquiri reforça a importância da prevenção                                    </figcaption>
+                                </a>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+            <div class="controller-btn-noticia">
+                <div class="btn-noticia">
+                    <a href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368n5b0" class="botao-noticia acessibilidade">Ver todas as
+                        not&iacute;cias</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="controller-horario acessibilidade">
+    <div class="horario" uk-scrollspy="cls: uk-animation-slide-rigth; delay: 600; repeat: false">
+        <p class="tituloHorario">HOR&Aacute;RIO DE ATENDIMENTO:
+            SEGUNDA A SEXTA DAS 07:30 &Aacute;S 12:00 E DAS 13:30 &Agrave;S 17:00</p>
+    </div>
+</div><div class="controller-atalhos">
+    <div class=" container container-atalhos">
+        <div class="atalhos-itens acessibilidade" data-aos="fade-up" data-aos-offset="0">
+            <div class="item-atalho">
+                <a href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368ptb0">
+                    <div class="img-atalho">
+                        <img src="https://www.altopiquiri.pr.gov.br/assets/images/turismo2.svg" alt="Pontos TurÃ­sticos">
+                    </div>
+                    <span>Pontos Tur&iacute;sticos</span>
+                </a>
+            </div>
+            <div class="item-atalho">
+                <a href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368elb0">
+                    <div class="img-atalho">
+                        <img src="https://www.altopiquiri.pr.gov.br/assets/images/instituicoesDeEnsino.svg" alt="Escolas Municipais">
+                    </div>
+                    <span>Escolas Municipais</span>
+                </a>
+            </div>
+            <div class="item-atalho">
+                <a href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368a2b0">
+                    <div class="img-atalho">
+                        <img src="https://www.altopiquiri.pr.gov.br/assets/images/linksuteis.svg" alt="Links Ãšteis">
+                    </div>
+                    <span>Links &Uacute;teis</span>
+                </a>
+            </div>
+            <div class="item-atalho">
+                <a href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368hlb0">
+                    <div class="img-atalho">
+                        <img src="https://www.altopiquiri.pr.gov.br/assets/images/hospitais.svg" alt="Hospitais e Postos">
+                    </div>
+                    <span>Hospitais e Postos</span>
+                </a>
+            </div>
+            <div class="item-atalho">
+                <a href="https://www.altopiquiri.pr.gov.br/index.php?sessao=b054603368xab0">
+                    <div class="img-atalho">
+                        <img src="https://www.altopiquiri.pr.gov.br/assets/images/telefonesuteis.svg" alt="Telefones Ãšteis">
+                    </div>
+                    <span>Telefones &Uacute;teis</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>  </section>
+
+    <footer>
+      <div class="controller-inferior">
+    <div class="container container-inferior">
+        <div class="menu-inferior acessibilidade">
+            <div class="logoInforma">
+                <a href="https://www.altopiquiri.pr.gov.br/" target="_blank" class="linkLogo">
+                    <img src="https://www.altopiquiri.pr.gov.br//assets/images/logoAltoPiquiri.png" alt="" class="imgLogo">
+                </a>
+
+                <div class="infoRodape">
+                    <div class="menu-rodape">
+                        <img src="https://www.altopiquiri.pr.gov.br//assets/images/pin.svg" alt="EndereÃ§o">
+                        <p class="txtInfo">Rua Santos Dumont, 341 - CEP 87580-000 - Alto Piquiri - Paran&aacute;</p>
+                    </div>
+                    <div class="menu-rodape">
+                        <img src="https://www.altopiquiri.pr.gov.br//assets/images/telefone2.svg" alt="Telefone">
+                        <p class="txtInfo"><strong> (44) 3656-8000</strong></p>
+                    </div>
+                    <div class="menu-rodape">
+                        <img src="https://www.altopiquiri.pr.gov.br//assets/images/contato.svg" alt="E-mail">
+                        <p class="txtInfo">contato@altopiquiri.pr.gov.br</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="controller-atualizacao">
+    <div class="container">
+        <div class="atualizacao acessibilidade">
+            <div class="cnpj">
+                <p class="txt-att">CNPJ: 76.247.352/0001-08</p>
+            </div>
+            <div class="ultima-atualizacao">
+                <p class="txt-att">&Uacute;tima atualiza&ccedil;&atilde;o do site: 2026-12-03 10:40:19</p>
+            </div>
+            <div class="logoInga">
+                <a href="https://ingadigital.com.br/" target="_blank" class="logoingadigital">
+                    <img src="https://www.altopiquiri.pr.gov.br/assets/images/ingadigital.svg" alt="IngÃ¡ Digital">
+                </a>
+            </div>
+        </div>
+    </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning btn-cookie">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="https://www.altopiquiri.pr.gov.br//index.php?sessao=p0"><strong>Ver nossa pol&iacute;tica de privacidade?</strong></a>
+    </div>
+  </div>
+</div>
+
+
+    </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.0/dist/jquery.validate.js"></script>
+
+  <script src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.maskedinput-1.1.2.js"></script>
+
+  <script src="https://www.altopiquiri.pr.gov.br//cookie/caixa.js"></script>
+
+  <script src="https://www.altopiquiri.pr.gov.br/assets/js/bootstrap-dropdownhover.min.js"></script>
+
+  <!-- Owl carregado antes do main.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.2.1/owl.carousel.min.js"></script>
+
+  <!-- main.js jÃ¡ inicializa .owl-banner -->
+  <script src="https://www.altopiquiri.pr.gov.br/assets/js/main.js?v=3"></script>
+  <script src="https://www.altopiquiri.pr.gov.br/assets/js/animacao.js"></script>
+
+  <script type="text/javascript" src="https://www.altopiquiri.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://www.altopiquiri.pr.gov.br/assets/js/fonte.js"></script>
+
+  <script type="text/javascript">
+    $(document).ready(function () {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      once: true,
+      offset: 0,
+      disable: function () {
+        return window.innerWidth < 768;
+      }
+    });
+  </script>
+
+
+
+
+</body>
+
+</html>

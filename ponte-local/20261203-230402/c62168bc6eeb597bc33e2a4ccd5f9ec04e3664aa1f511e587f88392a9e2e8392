@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Querência do Norte</title>
+   <!-- CONFIG META DO SITE -->
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Content-Language" content="PT-BR" />
+  
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="Prefeitura, Prefeitura municipal de QUERENCIA DO NORTE, QUERENCIA DO NORTE" />
+    <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+    <meta name="URL" content="https://www.pmquerenciadonorte.pr.gov.br/" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+    <meta name="document-distribution" content="Global" />
+    <!-- CONFIG META DO SITE -->
+  
+    <!-- ICONE DA ABA DO NAVEGADOR -->
+    <link rel="icon"  href="https://www.querenciadonorte.pr.gov.br//assets/images/brasao-ico.png" type="image/x-icon" /> 
+    <!-- ICONE DA ABA DO NAVEGADOR -->
+  
+    <!-- CSS DE CONFIG CDNS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css"/>
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <!-- CSS DE CONFIG CDNS -->
+  
+    <!-- CSS PADRAO -->
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//assets/css/lightbox.css">
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//assets/css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//assets/css/owl.theme.default.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//assets/css/inga_css.css"/>
+    <link href="https://www.querenciadonorte.pr.gov.br//assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://www.querenciadonorte.pr.gov.br//assets/css/animate.min.css" rel="stylesheet">
+    <link href="https://www.querenciadonorte.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css" rel="stylesheet">
+    <!-- CSS PADRAO -->
+  
+    <!-- FONTES DO SITE -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <!-- FONTES DO SITE -->
+  
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//assets/css/conteudo-interno.css"/>
+  
+    <!-- css lightbox -->
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//assets/flash/css/style-light.css">
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//assets/flash/css/effect.css">
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//assets/flash/css/flashy.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.querenciadonorte.pr.gov.br//cookie/style.css">
+    <!-- /end css lightbox -->
+  
+    <!-- ACESSIBILIDADE -->
+    <link rel="alternate stylesheet" href="https://www.querenciadonorte.pr.gov.br/assets/css/escuro.css" title="2">
+    <link rel="alternate stylesheet" href="https://www.querenciadonorte.pr.gov.br/assets/css/claro.css" title="1">
+    <!-- ACESSIBILIDADE -->
+</head>
+<body>
+  <header>
+    <div class="cor-topo">
+    <div class="container topo">
+        <div class="row">
+            <div class="location no-padding acessibilidade hidden-xs">
+                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                Rua Waldemar dos Santos, 1197 - Centro - CEP:87930-000            </div>
+            <div class="telefone-email-topo no-padding ">
+                <div class="telefone-topo acessibilidade ">
+                    <i class="fa fa-phone" aria-hidden="true"></i>
+                    (44) 3462-1222
+                </div>
+            </div>
+            <div class="email-topo acessibilidade hidden-sm hidden-xs">
+                <i class="fa fa-envelope" aria-hidden="true"></i>
+                administracao@querenciadonorte.pr.gov.br            </div>
+            <div class="acessibilidade-topo no-padding">
+                <!-- <div class="space"></div>
+                <div class="libras-topo  location-acessibilidade">
+                    <span class="dropVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/libras.svg" alt="Libras">
+                        </a>
+                        <div class="dropVlibras-content">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                            </a>
+                            <p class="infoVlibras">
+                                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                            </p>
+                        </div>
+                </div>
+                </span> -->
+                <div class="font-topo location-AB">
+                    <button onClick="fonte('a');">A+</button>
+                    <button onClick="fonte('d');">A-</button>
+                </div>
+                <div class="contraste-topo">
+                    <button id="contrast"><i class="fa fa-adjust" aria-hidden="true"></i></button>
+                </div>
+                <div class="acessibilidade-icon hidden-sm">
+                    Acessibilidade<i class="fa fa-wheelchair" aria-hidden="true"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    <div class="cookie-container" id="cookie">
+    <p class="cookie-txt">
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=p0" style="line-height: 2; text-decoration:underline">politica de privacidade</a>?
+    </p>
+    <button class="cookie-btn">Sim</button>
+    <button onclick="parentNode.remove()" class="cookie-btn">N&atilde;o</button>
+</div>
+
+<script src="main.js"></script><div class="container topo-bandeira">
+    <div class="topo-pref">
+        <div class="logo-pref">
+            <a href="https://www.querenciadonorte.pr.gov.br/">
+                <img style="width: 60%;" src="https://www.querenciadonorte.pr.gov.br//assets/images/TOPO.png" class="responsive-img" />
+            </a>
+        </div>
+        <div class="redes-sociais">
+            <a data-toggle="modal" data-target="#facebook" target="_blank">
+                <img src="https://www.querenciadonorte.pr.gov.br//assets/images/facebook.png" id="imagem1">
+            </a>
+            <a href="https://www.instagram.com/prefeituradequerenciadonorte/?utm_medium=copy_link" target="_blank">
+                <img src="https://www.querenciadonorte.pr.gov.br//assets/images/instagran.png" id="imagem2">
+            </a>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="facebook" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Facebook</h5>
+      </div>
+      <div class="modal-body">
+        <a href="https://www.facebook.com/Banco-do-Empreendedor-Quer%C3%AAncia-do-NortePR-1697005633903232/" target="_blank">Banco do Empreendedor <br><br> </a>
+        <a href="https://www.facebook.com/claudineyneryvoluntariodefesacivilpr/" target="_blank">Coordenadoria Defesa Civil <br><br></a>
+        <a href="https://www.facebook.com/ggimqn/?hc_ref=ARS1guMU34MelzKGlkcIb4KDVPHpKbRYVXkbB3E2P_-JwMhhzU6ATyc2wLm29pynlFY" target="_blank">GGI Gabinete de Gest&atilde;o Integrada de Quer&ecirc;ncia do Norte - PR<br><br></a>
+        <a href="https://www.facebook.com/querenciadonortemunicipio/" target="_blank">Prefeitura Municipal <br><br></a>
+        <a href="https://www.facebook.com/turismoqcia/" target="_blank">Turismo de Quer&ecirc;ncia do Norte<br><br></a>
+        <a href="https://www.facebook.com/profile.php?id=100017721126408" target="_blank">UBS Denise Konrath<br><br></a>
+        <a href="https://www.facebook.com/ClaudineyNeryPhotographer" target="_blank">Claudiney Nery Photographer<br><br></a>
+        <a href="https://www.facebook.com/lourencomultiservice/" target="_blank">Quer&ecirc;ncia Acontece<br><br></a>
+        <a href="https://www.facebook.com/retur.parana" target="_blank">RETUR<br><br></a>
+        <a href="https://www.facebook.com/comafen/" target="_blank">COMAFEN<br><br></a>
+        <a href="https://www.facebook.com/ICMBio/" target="_blank">ICMBIO<br><br></a>
+        <a href="https://www.facebook.com/COMTUR-Quer%C3%AAncia-do-Norte-PR-717488368299921/" target="_blank">COMTUR<br><br></a>
+        <a href="https://www.facebook.com/ACIQUEN" target="_blank">ACIQUEN<br><br></a>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div><div class="fundo-container">
+    <div class="container">
+        <nav class="navbar navbar-default">
+            <div class="responsivo navbar-header hidden-lg hidden-md">
+                <a href="#openModal" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i class="fa fa-search" aria-hidden="true" style="color: green;"></i></a>
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+            <div class="dropdown collapse navbar-collapse no-padding" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav menu-topo-nav">
+                    <li class="dropdown home hidden-xs hidden-sm ">
+                        <a href=" https://www.querenciadonorte.pr.gov.br/"><img src="https://www.querenciadonorte.pr.gov.br//assets/images/homepage.svg"></img></a>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="acessibilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown">O Munic&iacute;pio </a>
+                        <ul class="dropdown-menu">
+                            
+                                    <li>
+                                        <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ncb0&id=1710">
+                                            Hino                                        </a>
+                                    </li>
+                            
+                                    
+                                    <li>
+                                        <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ncb0&id=1709">
+                                            Nossa Cidade                                        </a>
+                                    </li>
+                            
+                                    
+                                    <li>
+                                        <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ncb0&id=1711">
+                                            Programas                                        </a>
+                                    </li>
+                                                    </ul>
+                    </li>
+
+                    <li class="dropdown ">
+                        <a href="#" href="#" class=" acessibilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown">Gest&atilde;o Atual </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+
+                            <li><a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+
+                            <li><a class="acessibilidade" href="http://camaraquerenciadonorte.pr.gov.br/parlamentares/" target="_blank">Composi&ccedil;&atilde;o da C&acirc;mara</a></li>
+                            <li>
+                                <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=1b17ee9f4ew81b&id_cliente=13" target="_blank">Organograma</a>
+                            </li>
+                        </ul>
+                    </li>
+
+
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessibilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown">Secretarias </a>
+                        <ul class="dropdown-menu">
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3322">SECRETARIA MUNICIPAL DE ADMINISTRA&Ccedil;&Atilde;O GERAL</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3221">SECRETARIA MUNICIPAL DE AGRICULTURA E  DO DESENVOLVIMENTO ECON&Ocirc;MICO</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3222">SECRETARIA MUNICIPAL DE ASSIST&Ecirc;NCIA SOCIAL E DO TRABALHO</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3218">SECRETARIA MUNICIPAL DE EDUCA&Ccedil;&Atilde;O, ESPORTE E LAZER</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=4182">SECRETARIA MUNICIPAL DE MEIO AMBIENTE, TURISMO E CULTURA</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3219">SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3220">SECRETARIA MUNICIPAL DE SA&Uacute;DE</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3530">SECRETARIA MUNICIPAL DE SEGURAN&Ccedil;A  E DEFESA CIVIL</a>
+
+                                </li>
+
+                                                    </ul>
+                    </li>
+
+
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessibilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown">Servi&ccedil;os </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <!-- <a class="acessibilidade" href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ptb0" target="_blank">
+                                    Pontos Tur&iacute;sticos
+                                </a> -->
+
+                            </li>
+
+
+                                                            <li><a href="https://openid.oxy.elotech.com.br/auth/realms/OxyElotech/protocol/openid-connect/auth?client_id=itbi-cidadao&redirect_uri=https%3A%2F%2Fquerenciadonorte.oxy.elotech.com.br%2Fcidadao%2F&state=ef15d16b-b3a0-41d4-8468-27d42a58714a&response_mode=fragment&resp" target="_blank">ITBi WEB</a></li>
+                                                            <li><a href="http://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368vfb0&id=1436924" target="_blank">OXY CIDAD&Atilde;O</a></li>
+                                                    </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessibilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown">Imprensa </a>
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368n5b0">&nbsp;Not&iacute;cias</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368zyb0">&nbsp;Agenda de Eventos</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368z5b0">&nbsp;Galeria de Eventos</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368l0b0"></i>&nbsp;Galeria de V&iacute;deos</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368obb0">&nbsp;Galeria de Obras</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368h7b0">&nbsp;Avisos P&uacute;blicos</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessibilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown">Contato </a>
+                        <ul class="dropdown-menu">
+
+                            <li><a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368fpb0" target="_blank">&nbsp;Fale com o Prefeito</a></li>
+
+                            <li><a href=" http://www.ingadigital.com.br/transparencia/index.php?sessao=ed4027f192eied" target="_blank">&nbsp;e-SIC</a></li>
+
+                            <li><a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ctb0">&nbsp;Fale Conosco</a></li>
+
+                            <li><a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=6d4e437c9euv6d" target="_blank">&nbsp;Ouvidoria</a></li>
+
+                            <li><a href="https://webmail.querenciadonorte.pr.gov.br/">&nbsp;Webmail</a></li>
+                        </ul>
+
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessibilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown">CMEIS</a>
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=073702e682el07&id_cliente=13" target="_blank">&nbsp;Lista de Cadastro de Espera - CMEIS</a>
+                            </li>
+                        </ul>
+
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessibilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown">COVID-19</a>
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/licitacoes-covid" target="_blank">&nbsp;Licita&ccedil;&otilde;es</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/contratos-covid" target="_blank">&nbsp;Contratos/Atas</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/receitas-covid" target="_blank">&nbsp;Receitas</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/empenhos-covid/cf" target="_blank">&nbsp;Despesas Empenhadas</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/liquidacoes-covid/todos" target="_blank">&nbsp;Despesas Liquidadas</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/liquidacoes-covid/pagas" target="_blank">&nbsp;Despesas Pagas</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/receitaxdespesa-covid" target="_blank">&nbsp;Receita X Despesa</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/publicacoes/21" target="_blank">&nbsp;Publica&ccedil;&otilde;es</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/publicacoes/22" target="_blank">&nbsp;Boletins Epidemiol&oacute;gicos</a>
+                            </li>
+                            <li></li>
+                            <li>
+                                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/publicacoes/1023" target="_blank">&nbsp;Vacina&ccedil;&atilde;o</a>
+                            </li>
+                        </ul>
+
+                    </li>
+
+                     <li class="dropdown">
+                        <a href="#" href="#" class="acessibilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown">ATENDIMENTO M&Eacute;DICO</a>
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=6e14e9c219od6e" target="_blank">Atendimentos M&eacute;dicos</a>
+                            </li>
+                        </ul>
+
+                    </li>
+
+                    <li class="">
+                        <a href="http://www.controlemunicipal.com.br/site/secretaria/?id_secretaria=176" class="acessibilidade dropdown-toggle" type="button" target="_blank" data-hover="dropdown">TURISMO</a>
+                        <!--<ul class="dropdown-menu">
+
+                            <li>
+                                <a href="" target="_blank">Turismo</a>
+                            </li>
+                        </ul> -->
+                    </li>
+                    <div class="pesquisa hidden-xs hidden-sm">
+                        <a href="#openModal">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/procurar.svg">
+                        </a>
+                    </div>
+                </ul>
+
+            </div>
+            <div id="openModal" class="modalDialog">
+                <div> <a href="#close" title="Close" class="close">X</a>
+
+                    <div class="overlay-content">
+                        <form name="buscanews" class="" action="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+                            <div class="col-lg-12 busca">
+                                <input type="text" class="input-text" placeholder="O que voc&ecirc; est&aacute; procurando?" name="search">
+                                <button type="submit btn-default"><i class="fa fa-search" aria-hidden="true"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </div>
+</div><!-- Popup -->
+	<div id="popup-modal_1" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="#" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/140726091844_whatsapp_image_20260708_at_15_50_05_jpeg.jpeg" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<div class="container-fluid banner hidden-xs">
+  <div class="row">
+          <div id="banner-carousel" class="carousel slide" data-ride="carousel">
+                <ol class="carousel-indicators" >
+                        <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                        </ol>
+
+        <div class="carousel-inner">
+                          
+              <div class="item active" id="banner">
+                <a href="">
+
+                    <!-- EXCLUIR ESSE DEPOIS QUE TERMINAR O SITE -->
+                    <!-- <img src="https://www.querenciadonorte.pr.gov.br//assets/images/banner-exemplo.png"> -->
+
+                         <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/120625092954_banner_at_png.png" 
+                    title="foto" 
+                    class="img-responsive"
+                    alt="foto" style="width: 100%; height: 440px;"> 
+                </a>  
+              </div>  
+            
+                        <div class="carousel-button-slider">
+              <a class="left-slider" href="#banner-carousel" data-slide="prev">
+                  <img src="https://www.querenciadonorte.pr.gov.br//assets/images/seta-esquerda.svg" class="img-responsive">
+              </a>
+              <a class="right-slider" href="#banner-carousel" data-slide="next">
+                  <img src="https://www.querenciadonorte.pr.gov.br//assets/images/seta-direita.svg" class="img-responsive">
+              </a>
+            </div>
+        </div>
+      </div>
+      </div>
+</div><div class="corfundo-centro">
+    <div class="container container-acesso-rapido">
+        <div class="div-icones-centro acessibilidade">
+
+
+            <div class="div-icones col-xs-12 no-padding">
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=13" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.querenciadonorte.pr.gov.br//assets/images/portal-transparencia.svg"
+                            alt="Portal da Transpar&ecirc;ncia">
+                        <p class="acessibilidade">PORTAL DA <strong><br>TRANSPAR&Ecirc;NCIA</strong> </p>
+                    </div>
+                </a>
+                <a data-toggle="modal" data-target="#processos">
+                    <div class="div-icone">
+                        <img src="https://www.querenciadonorte.pr.gov.br//assets/images/processos-licitatorios.svg"
+                            alt="Processos Licitat&oacute;rios">
+                        <p class="acessibilidade">PROCESSOS <br><strong>LICITAT&Oacute;RIOS</strong> </p>
+                    </div>
+                </a>
+                <a data-toggle="modal" data-target="#nfe" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.querenciadonorte.pr.gov.br//assets/images/nota-fiscal.svg" alt="Fota Fiscal">
+                        <p class="acessibilidade">NOTA FISCAL<br><strong> ELETR&Ocirc;NICA</strong></p>
+                    </div>
+                </a>
+                <a data-toggle="modal" data-target="#diario" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.querenciadonorte.pr.gov.br//assets/images/diario.svg" alt="TAC">
+                        <p class="acessibilidade">DI&Aacute;RIO <br><strong>OFICIAL</strong></p>
+                    </div>
+                </a>
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=aefdc2ed36ljae&ntipo=3,4,5,18,19,20,22,23,32"
+                    target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.querenciadonorte.pr.gov.br//assets/images/legislacao.svg" alt="ITP Vacina&ccedil;&atilde;o">
+                        <p class="acessibilidade">LEGISLA&Ccedil;&Atilde;O<br><strong> MUNICIPAL</strong></p>
+                    </div>
+                </a>
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=1053fe81eacs10"
+                    target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.querenciadonorte.pr.gov.br//assets/images/concursos.svg" alt="ITP COVID">
+                        <p class="acessibilidade">CONCURSOS <br><strong>P&Uacute;BLICOS</strong> </p>
+                    </div>
+                </a>
+
+                <a data-toggle="modal" data-target="#servidor" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.querenciadonorte.pr.gov.br//assets/images/portal.svg" alt="ITP COVID">
+                        <p class="acessibilidade">PORTAL DO <br><strong>SERVIDOR</strong> </p>
+                    </div>
+                </a>
+                <a data-toggle="modal" data-target="#tributos">
+                    <div class="div-icone">
+                        <img src="https://www.querenciadonorte.pr.gov.br//assets/images/tributos.svg" alt="ITP COVID">
+                        <p class="acessibilidade">TRIBUTO <br><strong>WEB </strong> </p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Modal da licitação -->
+
+<div class="modal fade" id="processos" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">PROCESSOS LICITAT&Oacute;RIOS</h5>
+            </div>
+            <div class="modal-body">
+                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/licitacoes-covid"
+                    target="_blank">CONTRATA&Ccedil;&Otilde;ES COVID-19 <br><br> </a>
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=c1dc4a0cbd3kc1"
+                    target="_blank">LICITA&Ccedil;&Otilde;ES AT&Eacute; 2019 <br><br></a>
+                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/licitacoes" target="_blank">EDITAIS
+                    <br><br></a>
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=ff50e55a013kff&nc=13&id_modalidade=10&id_cliente=13"
+                    target="_blank">CHAMADA P&Uacute;BLICA/CREDENCIAMENTO <br><br></a>
+                <!-- <a href="https://www.youtube.com/channel/UCQloQjUz11LeET9EtjmIMfw" target="_blank">LICITA&Ccedil;&Otilde;ES AO VIVO <br><br></a> -->
+                <a href="https://www.youtube.com/@Licita%C3%A7%C3%B5esAoVivoQuer%C3%AAncia/featured" target="_blank">LICITA&Ccedil;&Otilde;ES AO VIVO <br><br></a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=971bf9dff3li97"
+                    target="_blank">LICITA&Ccedil;&Otilde;ES NA &Iacute;NTEGRA<br><br></a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=6f2a9c2b9bc26f"
+                    target="_blank">PCA - Plano de Contrata&ccedil;&atilde;o Anual<br><br></a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- Modal das Leis municipais -->
+
+
+
+
+<!-- modal do servidor -->
+
+<div class="modal fade" id="servidor" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Portal do Servidor</h5>
+            </div>
+            <div class="modal-body">
+                <a href="https://querenciadonorte.eloweb.net/WebEloPortalRH/app/main;jsessionid=F374F292098BF379E40F1D627587D746?execution=e1s1"
+                    target="_blank">ACESSO RESTRITO <br><br> </a>
+                <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=2127"
+                    target="_blank">DOWNLOAD DE REQUERIMENTOS <br><br></a>
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=537e4e5575es53"
+                    target="_blank">ESTATUTO DOS SERVIDORES - LEI 069/2003 <br><br></a>
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=9371a55aeelj93&tela=atos&tipo=3,4,5,22,23,32,50"
+                    target="_blank">ATOS NORMATIVOS <br><br></a>
+                <a href="https://www1.consignet.com.br/portal/#!/querenciadonorte" target="_blank">CONSIGNET<br><br></a>
+                <a href="https://www.flexicard.com.br/" target="_blank">FLEXICARD<br><br></a>
+                <a href="https://www.unimed.coop.br/site/web/paranavai" target="_blank">UNIMED<br><br></a>
+                <a href="http://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368a4b0" target="_blank">E-MAILS
+                    DA PREFEITURA<br><br></a>
+                <a href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/13/050321081219_pedido_de_estagio_pdf.pdf"
+                    target="_blank">CIEE - PEDIDO DE ESTÁGIO<br><br></a>
+                <!-- <a href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/13/SOLICITACAO_DE_DIARIAS.pdf" target="_blank">SOLICITAÇÃO DE DIARIAS<br><br></a> -->
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- modal do NFE -->
+
+<div class="modal fade" id="nfe" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Nota Fiscal Eletr&ocirc;nica</h5>
+            </div>
+            <div class="modal-body">
+                <a href="https://querenciadonorte.oxy.elotech.com.br/iss/home" target="_blank">NFE at&eacute; Dezembro de
+                    2025<br><br> </a>
+                <a href="https://www.nfse.gov.br/EmissorNacional/Login?ReturnUrl=%2fEmissorNacional" target="_blank">NFE
+                    a partir de 2026<br><br> </a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- modal do Diário Oficial -->
+
+<div class="modal fade" id="diario" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Di&aacute;rio Oficial</h5>
+            </div>
+            <div class="modal-body">
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=13&sessao=b054603368d1b0"
+                    target="_blank">PUBLICA&Ccedil;&Atilde;ES AT&Eacute; MAR&Ccedil;O DE 2022<br><br> </a>
+                <a href="https://www.diariomunicipal.com.br/amp/pesquisar" target="_blank">PUBLICA&Ccedil;&Otilde;ES A PARTIR DE
+                    ABRIL DE 2022<br><br> </a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL TRIBUTOS -->
+
+<div class="modal fade" id="tributos" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Tributos</h5>
+            </div>
+            <div class="modal-body">
+                <a href="https://querenciadonorte.eloweb.net/portal-contribuinte/inicio" target="_blank">PORTAL DO
+                    CONTRIBUINTE<br><br> </a>
+                <a href="https://www.querenciadonorte.pr.gov.br//arquivos/REQUERIMENTO.pdf" target="_blank">REQUERIMENTO DE PRESCRI&Ccedil;&Atilde;O DE
+                    CR&Eacute;DITOS TRIBUT&Aacute;RIOS<br><br> </a>
+                <a href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/13/170924110442_informativovtn2024basededeclaracaodoitraoanode2024_pdf.pdf "
+                    target="_blank">INFORMATIVO VTN 2024 -BASE DE DECLARA&Ccedil;&Atilde;O DO ITR AO ANO DE 2024<br><br> </a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container noticias acessibilidade">
+    <div class="titulo-noticia acessibilidade">
+        <h1 class="acessibilidade"> Di&aacute;rio de Not&iacute;cias </h1>
+    </div>
+    <div class="noticias-lista col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+        <div class="noticias-destaque col-xs-12 col-sm-12 col-md-12 col-lg-6 no-padding">
+            <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                    <div class="item">
+                        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482286">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/gd_290826103900_whatsapp_image_20260827_at_09_17_31_jpeg.jpeg" alt="Festa do Arroz 2026">
+                                <figcaption class="acessibilidade">Festa do Arroz 2026</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482000">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/gd_140826135830_e_com_profunda_tristeza_que_a_prefeitura_municipal_de_querencia_do_norte_comunica_o_falecimento_de_nosso_amigo_controladorinterno_do_municipio_cristiano_paulino_junqueira__irreparavel_perda__que__png.png" alt="NOTA DE PESAR">
+                                <figcaption class="acessibilidade">NOTA DE PESAR</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481320">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/gd_100726091650_whatsapp_image_20260709_at_17_21_18_jpeg.jpeg" alt="ATEN&Ccedil;&Atilde;O">
+                                <figcaption class="acessibilidade">ATEN&Ccedil;&Atilde;O</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481291">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/gd_080726155828_geminigeneratedimagegxiuzegxiuzegxiu_png.png" alt="Comunicado Oficial">
+                                <figcaption class="acessibilidade">Comunicado Oficial</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1480830">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/gd_190626105314_0180dd79a73349b5885e1c8eac8cb8bem1gwhxqwgcoaotmk0_png.png" alt="Aberturade PSS para contrata&ccedil;&atilde;o de Nutricionista">
+                                <figcaption class="acessibilidade">Aberturade PSS para contrata&ccedil;&atilde;o de Nutricionista</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1480125">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/gd_010626140056_prefeitura_querencia_do_norte__edital_1page0001_jpg.jpg" alt="Abertura de PSS de est&aacute;gio">
+                                <figcaption class="acessibilidade">Abertura de PSS de est&aacute;gio</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1480033">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/gd_290526151838_boletimdedengue2026_jpg.jpg" alt="Boletim informativo da dengue">
+                                <figcaption class="acessibilidade">Boletim informativo da dengue</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1479141">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/gd_220426140924_whatsapp_image_20260422_at_13_57_38_jpeg.jpeg" alt="Audi&ecirc;ncia P&uacute;blica">
+                                <figcaption class="acessibilidade">Audi&ecirc;ncia P&uacute;blica</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1476510">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/gd_060126140116_whatsapp_image_20260106_at_13_55_20_jpeg.jpeg" alt="Unidades de Conserva&ccedil;&atilde;o - RPPNS">
+                                <figcaption class="acessibilidade">Unidades de Conserva&ccedil;&atilde;o - RPPNS</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item">
+                        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1443306">
+                            <figure>
+                                                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/gd_160522125254_1a_jpg.jpg" alt="Passo a Passo para acompanhar o Di&aacute;rio Oficial dos Munic&iacute;pios">
+                                <figcaption class="acessibilidade">Passo a Passo para acompanhar o Di&aacute;rio Oficial dos Munic&iacute;pios</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                            </div>
+        </div>
+        <div class="ultimas-noticias col-xs-12 col-sm-12 col-md-12 col-lg-6">
+            <div class="item-ultimas hidden-xs hidden-sm col-md-4 col-lg-12 no-padding">
+
+
+                <div class="grid-ultimas">
+
+                    
+
+                        <div class="grid-img-10">
+                            <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1479089">
+                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/160426143657_boletimdedengue2026_png.png" alt="Boletim informativo da dengue">
+                                <figcaption class="acessibilidade">Boletim informativo da dengue</figcaption>
+                        </div>
+                    
+
+                        <div class="grid-img-11">
+                            <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1478574">
+                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/300326144642_comunicado_oficial_jpg.jpg" alt="PSS de est&aacute;gio para educa&ccedil;&atilde;o">
+                                <figcaption class="acessibilidade">PSS de est&aacute;gio para educa&ccedil;&atilde;o</figcaption>
+                        </div>
+                    
+
+                        <div class="grid-img-12">
+                            <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1478009">
+                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/170326083105_emprestimo_consignado_moderno_roxo_e_verde_limao_story_instagram_png.png" alt="IPTU 2026">
+                                <figcaption class="acessibilidade">IPTU 2026</figcaption>
+                        </div>
+                    
+
+                        <div class="grid-img-13">
+                            <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1477845">
+                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/13/100326163637_whatsapp_image_20260306_at_11_43_01_jpeg.jpeg" alt="Plantio de mudas">
+                                <figcaption class="acessibilidade">Plantio de mudas</figcaption>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="botao-ver-todas">
+    <div class="custom-btn btn-10 col-xs-12 col-lg-12 alinha-center">
+        <a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOT&Iacute;CIAS</a>
+    </div>
+</div>
+</div><div class="fundo-container">
+    <div class="container icones-baixo">
+        <div class="titulo-servicos acessibilidade">
+            <h1 class="acessibilidade">Outros Servi&ccedil;os </h1>
+        </div>
+        <div class="div-icone-baixos-rodape acessibilidade">
+            <div class="container-acesso-rapido-rodape">
+
+            <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vfb0&id=1436924" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/oxy.jpg" alt="oxy">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Oxy Cidad&atilde;o</p>
+                    </div>
+                </a>
+                <a href="https://openid.oxy.elotech.com.br/auth/realms/OxyElotech/protocol/openid-connect/auth?client_id=itbi-cidadao&redirect_uri=https%3A%2F%2Fquerenciadonorte.oxy.elotech.com.br%2Fcidadao%2F&state=ef15d16b-b3a0-41d4-8468-27d42a58714a&response_mode=fragment&response_type=code&scope=openid" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/itbi.png" alt="Itbi">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">ITBI WEB</p>
+                    </div>
+                </a>
+
+                <a href="https://www1.tce.pr.gov.br/" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/tcepr.svg" alt="Holerite">
+                        </div>
+                    </div>
+                </a>
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=13&sessao=48e9b6dc04pf48" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/procuradoria.svg" alt="prucuradoria da republica">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Procuradoria da Rep&uacute;blica <br> de Umuarama</p>
+                    </div>
+                </a>
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=13&sessao=48e9b6dc04pf48" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/promotoria.svg" alt="promotoria">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Promotoria de <br> Loanda</p>
+                    </div>
+                </a>
+                <a href="http://camaraquerenciadonorte.pr.gov.br/" target="_blank">
+                    <div class="div-icone-baixo ">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/camara-municipal.svg" alt="camara municipal">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Informa&ccedil;&otilde;es Online <br> C&acirc;mara Municipal</p>
+                    </div>
+                </a>
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12151" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/previdencia.svg" alt="previdencia">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Instituto Previdencia <br>de Quer&ecirc;ncia do Norte <br>QUERENCIAPREV</p>
+                    </div>
+                </a>
+               
+                <a href="http://www.portaltransparencia.gov.br/localidades/4121000-querencia-do-norte" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/portal-trans.png" alt="portal transparencia">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Portal da <br> transpar&ecirc;ncia</p>
+                    </div>
+                </a>
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=13&sessao=8178a5503bbf81" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img width="94px" height="86px" src="https://www.querenciadonorte.pr.gov.br//assets/images/bolsa-familia5.png" alt="Bolsa Familia">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Bolsa Fam&iacute;lia</p>
+                    </div>
+                </a>
+                
+                <a href="https://www.pia.pr.gov.br/" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/governo-pr.png" alt="governo parana" style="width: 135px;">
+                        </div>
+                    </div>
+                </a>
+                <a href="http://www.querenciadonorte.pr.gov.br//arquivos/codigo_postura.pdf" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/postura.png" alt="postura">
+                        </div>
+                    </div>
+                </a>
+                <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=3962" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/requerimento.png" alt="eventos">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Requerimentos </p>
+                    </div>
+                </a>
+               
+                <a href="https://www.gov.br/pt-br" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/gov_br.svg" alt="portal brasil" style="width: 150px;">
+                        </div>
+                    </div>
+                </a>
+               
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=13&sessao=48e9b6dc04pf48" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/gpatria.svg" alt="g patria">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Minist&eacute;rio <br>do Paran&aacute;</p>
+                    </div>
+                </a>
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=921918b89b1692" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/telefone.svg" alt="telefones uteis">
+                        </div>
+                        <p class="acessibilidade" id=icone-carosel>Telefones &Uacute;teis</p>
+                    </div>
+                </a>
+                <a href="http://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368a4b0" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/Email.svg" alt="E-mails prefeitura">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">E-mails Prefeitura</p>
+                    </div>
+                </a>
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=6d4e437c9euv6d" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/ouvidoria.svg" alt="Holerite">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Ouvidoria</p>
+                    </div>
+                </a>
+                <a data-toggle="modal" data-target="#municipais" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/conselhos.svg" alt="Legisla&ccedil;&atilde;o Municipal">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Conselhos Municipais</p>
+                    </div>
+                </a>
+                <a href="https://diariodonoroeste.com.br/" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/diario-querencia.svg" alt="diario do noroeste">
+                        </div>
+                    </div>
+                </a>
+                <a href="http://www.amunpar.com.br/" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/amunpar.png" alt="amupar" style="width: 88%;">
+                        </div>
+                    </div>
+                </a>
+                <a class="acessibilidade" style="text-decoration: none!important; cursor: pointer;" data-toggle="modal" data-target="#empreendedor">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/sala-do-empreendedor.png" alt="Sala do empreendedor" style="width: 88%;">
+                        </div>
+                    </div>
+                </a>
+               
+                <a href="https://webmail.querenciadonorte.pr.gov.br/" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/webmail.png" alt="webmail" style="width: 88%;">
+                        </div>
+                    </div>
+                </a>
+
+                <a href="http://ingainformatica.com.br/pmquerencia/www/index.php?sessao=b054603368svb0&id=3220" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/saude.svg" alt="prucuradoria da republica">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Secretaria Municipal<br>da Sa&uacute;de</p>
+                    </div>
+                </a>
+
+                <a href="https://querenciadonorte.eloweb.net/portaltransparencia/1/publicacoes/2079" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img src="https://www.querenciadonorte.pr.gov.br//assets/images/inspe.jpeg" alt="Servico Inspecao" style="width: 53%;">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Servi&ccedil;o de<br> Inspe&ccedil;&atilde;o Municipal</p>
+                    </div>
+                </a>
+
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=7acf23ceceei7a&?id_cliente=13" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img style="width: 110px;" src="https://www.querenciadonorte.pr.gov.br//assets/images/esic.png" alt="Servico Inspecao">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Servi&ccedil;o de<br>Informa&ccedil;&atilde;o ao Cidad&atilde;o</p>
+                    </div>
+                </a>
+
+                <a href="https://ampr.org.br/" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img style="width: 155px;;" src="https://www.querenciadonorte.pr.gov.br//assets/images/amp.png" alt="Servico Inspecao">
+                        </div>
+                        <!-- <p class="acessibilidade id=icone-carosel">AMPR</p> -->
+                    </div>
+                </a>
+
+                <a href="http://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368ixb0&id=566">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img style="width: 155px;;" src="https://www.querenciadonorte.pr.gov.br//assets/images/Logo_Meio_Ambiente.jpg" alt="Logo Meio Ambiente">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Unidades de Conserva&ccedil;&atilde;o<br>RPPNS</p>
+                        
+                    </div>
+                </a>
+               
+                <a href="https://www.querenciadonorte.pr.gov.br/arquivos/PLANO MUNICIPAL SEGURANCA ALIMENTAR QUERENCIA 2026-2029 revisado (1).pdf" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img style="width: 155px;" src="https://www.querenciadonorte.pr.gov.br//assets/images/Plano Municipal de Segurança Alimentar-sem-fundo.png" alt="Plano Municipal de Segurança Alimentar">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Plano Municipal de Segurança Alimentar</p>
+                    </div>
+                </a>
+
+                <a href="https://radardatransparencia.atricon.org.br/" target="_blank">
+                    <div class="div-icone-baixo">
+                        <div class="icone-baixo">
+                            <img style="width: 90px;" src="https://www.querenciadonorte.pr.gov.br//assets/images/radar-novo.svg" alt="Radar da transpar&ecirc;ncia">
+                        </div>
+                        <p class="acessibilidade id=icone-carosel">Radar da transpar&ecirc;ncia</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<div class="modal fade" id="municipais" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">CONSELHOS MUNCIPAIS</h5>
+      </div>
+      <div class="modal-body">
+        <a href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/13/050321081219_pedido_de_estagio_pdf.pdf" target="_blank"> CIEE - PEDIDO DE EST&Aacute;GIO <br><br> </a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=577" target="_blank"> ALIMENTA&Ccedil;&Atilde;O ESCOLAR <br><br> </a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=576" target="_blank"> ASSIST&Ecirc;NCIA SOCIAL <br><br></a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=575" target="_blank"> CONSEG <br><br></a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=574" target="_blank"> CMDCA <br><br></a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=573" target="_blank"> CMDI<br><br> </a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=571" target="_blank">COMTUR<br><br></a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=570" target="_blank"> CULTURA ESPORTE E LAZER<br><br></a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=569" target="_blank"> DESENVOLVIMENTO ECON&Ocirc;MICO <br><br></a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=568" target="_blank"> DESENVOLVIMENTO RURAL SUSTENT&Aacute;VEL <br><br> </a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=567" target="_blank"> EDUCA&Ccedil;&Atilde;O <br><br></a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=566" target="_blank"> MEIO AMBIENTE<br><br></a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ixb0&id=565" target="_blank"> SA&Uacute;DE <br><br></a>
+        <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368c1b0&id=729" target="_blank">CMDPI - CONSELHO MUNICIPAL DOS DIREITOS DA PESSOA IDOSA <br><br></a>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="empreendedor" role="dialog">
+  <div class="modal-dialog">
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h2 class="modal-title">SALA DO EMPREENDEDOR</h2>
+      </div>
+      <div class="modal-body">
+        <!-- <p><a href="https://wa.me/44991187225" target="_blank">WHATSAPP</a></p> -->
+        <p><a href="https://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao" target="_blank">EMISS&Atilde;O DE BOLETO</a></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>  </div>
+  <footer>
+    <div class="container-fluid bg-topo no-padding">
+    
+    <div class="cor-do-container">
+    <div class="row titulo-roda hidden-xs" style="none">
+        <p>HOR&Aacute;RIO DE ATENDIMENTO: Segunda a Sexta-feira das 08H00min &agrave;s 12H00min e das 13H30min &agrave;s 17H00min</p>
+    </div>
+        <div class="topo-rodape container">
+           <!-- <div class="menu-rodape hidden-xs col-sm-12 col-md-12 col-lg-12 no-padding"> Add botão do mapa :Felipe
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="acessibilidade titulo-menu-rodape acessibilidade">Munic&iacute;pio</li>
+                                                        <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ncb0&id=1710">
+                                        Hino                                    </a>
+                                </li>
+                                                        <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ncb0&id=1709">
+                                        Nossa Cidade                                    </a>
+                                </li>
+                                                        <li>
+                                    <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ncb0&id=1711">
+                                        Programas                                    </a>
+                                </li>
+                                            </ul>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="acessibilidade titulo-menu-rodape acessibilidade">Gest&atilde;o Atual</li>
+                        <li><a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+                        <li><a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+                        <li><a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="acessibilidade titulo-menu-rodape acessibilidade">Secretarias</li>
+
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3322">SECRETARIA MUNICIPAL DE ADMINISTRA&Ccedil;&Atilde;O GERAL</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3221">SECRETARIA MUNICIPAL DE AGRICULTURA E  DO DESENVOLVIMENTO ECON&Ocirc;MICO</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3222">SECRETARIA MUNICIPAL DE ASSIST&Ecirc;NCIA SOCIAL E DO TRABALHO</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3218">SECRETARIA MUNICIPAL DE EDUCA&Ccedil;&Atilde;O, ESPORTE E LAZER</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=4182">SECRETARIA MUNICIPAL DE MEIO AMBIENTE, TURISMO E CULTURA</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3219">SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3220">SECRETARIA MUNICIPAL DE SA&Uacute;DE</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368svb0&id=3530">SECRETARIA MUNICIPAL DE SEGURAN&Ccedil;A  E DEFESA CIVIL</a>
+                            </li>
+                                            </ul>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="titulo-menu-rodape acessibilidade">Servi&ccedil;os</a></li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368a2b0">Links Úteis</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368h5b0">Eventos Históricos</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ptb0">Pontos Turísticos</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ppb0">Papéis de Parede</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368vnb0">Cursos</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368i8b0">Atrativos Naturais</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ttb0">Gastronomia</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368rtb0">Hospedagem</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368fyb0">Multimídia</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b05460336899b0">Fale Conosco Turismo</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://openid.oxy.elotech.com.br/auth/realms/OxyElotech/protocol/openid-connect/auth?client_id=itbi-cidadao&redirect_uri=https%3A%2F%2Fquerenciadonorte.oxy.elotech.com.br%2Fcidadao%2F&state=ef15d16b-b3a0-41d4-8468-27d42a58714a&response_mode=fragment&resp" target="_blank"> ITBi WEB</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="http://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368vfb0&id=1436924" target="_blank"> OXY CIDAD&Atilde;O</a>
+                            </li>
+                                            </ul>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="titulo-menu-rodape acessibilidade">Imprensa</a></li>
+                        <li><a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368obb0">Galeria de Obras</a></li>
+                        <li><a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a></li>
+                        <li><a class="acessibilidade" href="https://www.querenciadonorte.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="titulo-menu-rodape acessibilidade">Contato</a></li>
+                        <li><a href="https://leideacesso.sistemas4r.com.br/login.aspx">&nbsp;e-SIC</a></li>
+                        <li><a href="https://www.querenciadonorte.pr.gov.br//index.php?sessao=b054603368ctb0">&nbsp;Fale Conosco</a></li>
+                        <li><a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=13&sessao=6d4e437c9euv6d" target="_blank">&nbsp;Ouvidoria</a></li>
+                        <li><a href="https://webmail.querenciadonorte.pr.gov.br/">&nbsp;Webmail</a></li>
+                    </ul>
+                </div>
+            </div> -->
+        </div>
+    </div>
+</div>
+
+
+
+<div class="colorir-container">
+  <div class="rodape-estilo" class="container-fluid att-download no-padding">
+    <div class="container no-padding">
+      <div class="rodape-estilo"  class="row no-padding" style="background-color: #007042; border-top: solid 0.5px #e1e1e1;">
+        
+        <div>
+          <span class="text-center">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 13:20:14</span>
+        </div>
+        <div class=mapa>
+                  <a href="http://www.querenciadonorte.pr.gov.br//index.php?sessao=115499dbbbma11" style="text-decoration: none;">
+                    <img class="imgMapa" src="https://www.querenciadonorte.pr.gov.br//assets/images/mapa.png" alt="Mapa">
+                    <span class="mapaSite">MAPA DO SITE</span>
+                  </a>
+                 </div>
+
+        <div>
+          <!-- <span>R. Sete de Setembro, 390 - Araruna, PR, 87260-000<span> -->
+             <span>Rua Waldemar dos Santos, 1197 - Centro - CEP:87930-000<span>
+        </div>
+
+        <div class="inga-digital ">
+          <div>
+            <a href="http://www.ingadigital.com.br" target="_blank">
+              <img src="https://www.querenciadonorte.pr.gov.br/assets/images/inga-logo.svg" alt="Inga Digital">
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>  </footer>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.querenciadonorte.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.querenciadonorte.pr.gov.br//assets/js/main.js"></script>
+
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  
+  <!-- JS DE CONFIG CDNS -->
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function () {
+        $('#popup-modal_2').modal('show');
+        $('#popup-modal_1').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+        document.getElementById("pesquisa").style.height = "100%";
+    }
+    function closeNav() {
+        document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- GOOGLE ANALITICS -->
+  <script>
+    (function(i,s,o,g,r,a,m){
+        i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+            (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+    ga('create', '', 'auto');
+    ga('send', 'pageview');
+  </script>
+  <!-- GOOGLE ANALITICS -->
+
+  <!-- scripts-section lightbox-->
+  <!-- <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script> -->
+  <script type="text/javascript" src="https://www.querenciadonorte.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.querenciadonorte.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.querenciadonorte.pr.gov.br//assets/flash/js/main.js"></script>
+  <script src="https://www.querenciadonorte.pr.gov.br//cookie/main.js"></script>
+ <!-- <script src="https://www.querenciadonorte.pr.gov.br//assets/js/bootstrap.min.js"></script> -->
+  <script src="https://www.querenciadonorte.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script> 
+  <!-- /end scripts-section lightbox-->
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.querenciadonorte.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://www.querenciadonorte.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+</body>
+</html>
+
+
+
+
+
+

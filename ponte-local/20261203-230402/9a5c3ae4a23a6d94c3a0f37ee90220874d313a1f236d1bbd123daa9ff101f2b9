@@ -1,0 +1,2137 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	<link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>
+	<title>Prefeitura do Munic&iacute;pio de Joaquim T&aacute;vora</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+	<meta http-equiv="Content-Language" content="PT-BR" />
+	<meta name="keywords" content="Joaquim Tavora Parana, Joaquim Tavora pr, Prefeitura de Joaquim Tavora, Prefeitura do Municipio de Joaquim Tavora, Prefeitura Municipal de Joaquim Tavora" />
+	<meta name="author" content="Design & Code By Bruno Fernando Sim�o - Ing� Digital Ltda. - www.ingadigital.com.br" />
+	<meta name="URL" content="https://www.joaquimtavora.pr.gov.br" />
+	<meta name="language" content="portuguese" />
+	<meta name="revisit-after" content="2 days" />
+	<meta name="document-state" content="Dynamic" />
+	<meta name="document-distribution" content="Global" />
+
+	<link rel="stylesheet" type="text/css" href="https://www.controlemunicipal.com.br/site/prefeitura/css/azul_vermelho.css" />
+	<link rel="stylesheet" type="text/css" href="https://www.joaquimtavora.pr.gov.br/styles.css" />
+	<link rel="stylesheet" type="text/css" href="https://www.joaquimtavora.pr.gov.br/menu.css" />
+	<link id="page_favicon" href="https://www.joaquimtavora.pr.gov.br/images/favicon.jpeg" rel="icon" type="image/x-icon" />
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" type="text/css" href="https://www.joaquimtavora.pr.gov.br/cookie/style.css">
+
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<script src="https://www.joaquimtavora.pr.gov.br/cookie/caixa.js"></script>
+	<script>
+		// Adiciona compatibilidade com $.browser para versões mais recentes do jQuery
+		(function() {
+			var matched, browser;
+
+			jQuery.uaMatch = function(ua) {
+				ua = ua.toLowerCase();
+
+				var match = /(chrome)[ \/]([\w.]+)/.exec(ua) ||
+					/(webkit)[ \/]([\w.]+)/.exec(ua) ||
+					/(opera)(?:.*version|)[ \/]([\w.]+)/.exec(ua) ||
+					/(msie) ([\w.]+)/.exec(ua) ||
+					ua.indexOf("compatible") < 0 && /(mozilla)(?:.*? rv:([\w.]+)|)/.exec(ua) || [];
+
+				return {
+					browser: match[1] || "",
+					version: match[2] || "0"
+				};
+			};
+
+			matched = jQuery.uaMatch(navigator.userAgent);
+			browser = {};
+
+			if (matched.browser) {
+				browser[matched.browser] = true;
+				browser.version = matched.version;
+			}
+
+			// Chrome is Webkit, but Webkit is also Safari.
+			if (browser.chrome) {
+				browser.webkit = true;
+			} else if (browser.webkit) {
+				browser.safari = true;
+			}
+
+			jQuery.browser = browser;
+		})();
+	</script>
+	<!-- <script type="text/javascript" src="http://code.jquery.com/jquery-1.7.min.js"></script> -->
+	<!-- <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/ddsmoothmenu.js"></script> -->
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.maskedinput-1.1.2.js"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.cycle.js"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.tinycarousel.js"></script>
+	<link href="https://www.controlemunicipal.com.br/site/prefeitura/css/lightbox.css" rel="stylesheet" type="text/css" />
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/prototype.js"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/scriptaculous.js?load=effects"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/lightbox.js"></script>
+	<!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script> -->
+
+	<!-- css lightbox -->
+	<link rel="stylesheet" type="text/css" href="https://www.joaquimtavora.pr.gov.br/assets/flash/css/style-light.css">
+	<link rel="stylesheet" type="text/css" href="https://www.joaquimtavora.pr.gov.br/assets/flash/css/effect.css">
+	<link rel="stylesheet" type="text/css" href="https://www.joaquimtavora.pr.gov.br/assets/flash/css/flashy.min.css">
+	<!-- /end css lightbox -->
+
+	<!-- ACESSIBILIDADE -->
+	<link rel="alternate stylesheet" href="https://www.joaquimtavora.pr.gov.br/css/escuro.css" title="2">
+	<link rel="alternate stylesheet" href="https://www.joaquimtavora.pr.gov.br/css/claro.css" title="1">
+	<!-- ACESSIBILIDADE -->
+
+	<script type="text/javascript">
+		jQuery.noConflict();
+
+		function setMask() {
+
+			jQuery('.telefone').focusout(function() {
+				var phone, element;
+				element = jQuery(this);
+				element.unmask();
+				phone = element.val().replace(/\D/g, '');
+				if (phone.length > 10) {
+					element.mask("(99) 99999-999?9");
+				} else {
+					element.mask("(99) 9999-9999?9");
+				}
+			}).trigger('focusout');
+			jQuery(".cpf").mask("[CPF REDIGIDO]");
+			jQuery(".cnpj").mask("99.999.999/9999-99");
+			jQuery(".cep").mask("99999-999");
+			jQuery(".data").mask("99/99/9999");
+			jQuery(".ano").mask("9999");
+			jQuery(".hora").mask("99:99");
+		}
+
+		jQuery(setMask);
+
+		// jQuery(document).ready(function(){
+
+		// 	var largura_tela = jQuery(window).width();
+		// 	if(largura_tela < 1920) {
+
+		// 		valor_left = (1920 - largura_tela) / 2;
+		// 		valor_left = "-"+valor_left+"px";
+		// 	} else {
+
+		// 		valor_left = (largura_tela - 1920) / 2;
+		// 		valor_left = valor_left+"px";
+		// 	}
+		// 	jQuery('#banner').css("left", valor_left);
+
+		// });
+
+		jQuery(window).on("resize", function() {
+
+			largura_tela = jQuery(window).width();
+			if (largura_tela < 1920) {
+
+				valor_left = (1920 - largura_tela) / 2;
+				valor_left = "-" + valor_left + "px";
+			} else {
+
+				valor_left = (largura_tela - 1920) / 2;
+				valor_left = valor_left + "px";
+			}
+			//jQuery('#banner').css("left", valor_left);
+			jQuery('#esconde_1').css("width", "500px");
+			jQuery('#esconde_2').css("width", "500px");
+			jQuery('#esconde_2').css("right", "0px");
+
+		});
+
+		jQuery(function() {
+
+			jQuery('#banner_slide').cycle({
+				fx: 'fade',
+				timeout: 6000,
+				speed: 500,
+				next: '.snext',
+				prev: '.sprev'
+			});
+
+			jQuery('#noticia_destaque_slide').cycle({
+				fx: 'fade',
+				timeout: 6000,
+				speed: 500,
+				next: '.nnext',
+				prev: '.nprev'
+			});
+
+			jQuery('#slide_news_galeria').cycle({
+				fx: 'fade',
+				timeout: 6000,
+				speed: 500,
+				next: '.gnext',
+				prev: '.gprev'
+			});
+
+			jQuery("#slider_obras").tinycarousel({
+				interval: true,
+				axis: 'x'
+			});
+
+		});
+
+		// ddsmoothmenu.init({
+		// 	mainmenuid: "nav", //menu DIV id
+		// 	orientation: 'h', //Horizontal or vertical menu: Set to "h" or "v"
+		// 	classname: 'ddsmoothmenu', //class added to menu's outer DIV
+		// 	contentsource: "markup" //"markup" or ["container_id", "path_to_menu_file"]
+		// });
+
+		var RecaptchaOptions = {
+			theme: 'clean'
+		};
+
+		//FIM Modal ################################################
+		function abrir_deiss() {
+			document.getElementById('popup_deiss').style.display = 'block';
+			/* setTimeout ("fechar()", 3000); */
+		}
+
+		function abrir_nfse() {
+			document.getElementById('popup_nfse').style.display = 'block';
+			/* setTimeout ("fechar()", 3000); */
+		}
+
+		function abrir_transparencia() {
+			document.getElementById('popup_transparencia').style.display = 'block';
+			/* setTimeout ("fechar()", 3000); */
+		}
+	</script>
+
+
+
+</head>
+
+<body>
+
+	<div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.joaquimtavora.pr.gov.br/index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368p0b0&id= -->
+	<div id="topo_geral" >
+		<div id="topo">
+
+			<a href="https://www.joaquimtavora.pr.gov.br" id="logo"></a>
+
+			<div id="menu2">
+				<a href="https://www.facebook.com/Prefeitura-de-Joaquim-T%C3%A1vora-106387794879080" target="_blank">
+					<img src="https://www.joaquimtavora.pr.gov.br/images/ico_facebook.png" />Facebook</a>
+				<!-- <i class="fa fa-facebook" aria-hidden="true" style="padding-left: 5px; font-size: 25px; margin-right: 10px; color: #ffffff;"></i>Facebook</a> -->
+				<a href="https://www.instagram.com/prefeituradejoaquimtavora/" target="_blank">
+					<!-- <img src="https://www.joaquimtavora.pr.gov.br/images/ico_instagram.png" />Instagram</a> -->
+					<i class="fa fa-instagram" aria-hidden="true" style="font-size: 25px; margin-right: 10px; color: #ffffff;"></i>Instagram</a>
+			</div>
+
+			<div id="menu">
+				<a href="https://www.joaquimtavora.pr.gov.br"><img src="https://www.joaquimtavora.pr.gov.br/images/ico_home.png" />P&aacute;gina Inicial</a>
+				<a href="http://webmail.joaquimtavora.pr.gov.br" target="_blank"><img src="https://www.joaquimtavora.pr.gov.br/images/ico_webmail.png" />Webmail</a>
+				<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ctb0" target="_self"><img src="https://www.joaquimtavora.pr.gov.br/images/ico_contato.png" />Fale Conosco</a>
+			</div>
+
+			
+				<a href="#" class="snext"></a>
+				<a href="#" class="sprev"></a>
+
+			
+		</div>
+	</div>
+
+	<div id="nav_geral">
+
+		<div id="nav" class="ddsmoothmenu">
+			<ul>
+				<li class="dropdown">
+					<a class="acessibilidade" style="text-align: center;">
+						Governo Atual&nbsp;
+						<img src="images/down.png" />
+					</a>
+					<div class="dropdown-content">
+						<a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368gab0"><span class="square">&#9642;</span>&nbsp;Conhe&ccedil;a o Prefeito</a>
+						<a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368gab0"><span class="square">&#9642;</span>&nbsp;Composi&ccedil;&atilde;o da C&acirc;mara</a>
+						<a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368gpb0"><span class="square">&#9642;</span>&nbsp;Galeria de Prefeitos</a>
+					</div>
+				</li>
+				<li class="dropdown">
+					<a class="acessibilidade" style="text-align: center;">
+						O Munic&iacute;pio&nbsp;<img src="images/down.png" />
+					</a>
+											<div class="dropdown-content">
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1691"><span class="square">&#9642;</span>&nbsp;ASPECTOS EDUCACIONAIS</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1557"><span class="square">&#9642;</span>&nbsp;ASPECTOS GEOGR&Aacute;FICOS</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1570"><span class="square">&#9642;</span>&nbsp;ASPECTOS HIST&Oacute;RICOS DO MUNIC&Iacute;PIO</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1688"><span class="square">&#9642;</span>&nbsp;ASPECTOS POPULACIONAIS E SOCIOECON&Ocirc;MICOS</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1689"><span class="square">&#9642;</span>&nbsp;ASPECTOS SOCIOCULTURAIS</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1690"><span class="square">&#9642;</span>&nbsp;CULTURA E EVENTOS</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1558"><span class="square">&#9642;</span>&nbsp;Demografia</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1559"><span class="square">&#9642;</span>&nbsp;Etimologia</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1687"><span class="square">&#9642;</span>&nbsp;Prefeitos</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1686"><span class="square">&#9642;</span>&nbsp;S&Iacute;MBOLOS MUNICIPAIS</a>
+													</div>
+										</li>
+				<li class="dropdown">
+					<a class="acessibilidade" style="text-align: center;">
+						Secretarias&nbsp;<img src="images/down.png" />
+					</a>
+											<div class="dropdown-content">
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3842"><span class="square">&#9642;</span>&nbsp;Administra&ccedil;&atilde;o e Fazenda</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=4165"><span class="square">&#9642;</span>&nbsp;Agricultura </a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3843"><span class="square">&#9642;</span>&nbsp;Assessoria Jur&iacute;dica do Gabinete</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3380"><span class="square">&#9642;</span>&nbsp;Assist&ecirc;ncia Social </a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3174"><span class="square">&#9642;</span>&nbsp;Educa&ccedil;&atilde;o</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3379"><span class="square">&#9642;</span>&nbsp;Esporte, Lazer e Turismo </a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3844"><span class="square">&#9642;</span>&nbsp;Gabinete </a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3938"><span class="square">&#9642;</span>&nbsp;Ind&uacute;stria, Com&eacute;rcio,Habita&ccedil;&atilde;o e Inova&ccedil;&atilde;o</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3175"><span class="square">&#9642;</span>&nbsp;Sa&uacute;de</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=4034"><span class="square">&#9642;</span>&nbsp;SIM/POA</a>
+															<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3377"><span class="square">&#9642;</span>&nbsp;Urbanismo, Obras P&uacute;blicas, Transporte e Via&ccedil;&atilde;o</a>
+													</div>
+												<ul>
+							<li><a>&nbsp;</a></li>
+						</ul>
+				</li>
+				<li class="dropdown">
+					<a class="acessibilidade" style="text-align: center;">
+						Servi&ccedil;os&nbsp;<img src="images/down.png" />
+					</a>
+					<div class="dropdown-content">
+						<a href="https://joaquimtavora.atende.net/autoatendimento/servicos/carta-de-servicos" target="_blank"><span class="square">&#9642;</span>&nbsp;Carta de Servi&ccedil;os</a>
+
+					</div>
+				</li>
+				<li class="dropdown" style="width: 240px; padding: 0;">
+					<a class="acessibilidade" style="width: 240px; height: 33px; background: #47b479; text-align: center;">
+						Imprensa&nbsp;<img src="images/down.png" />
+					</a>
+					<div class="dropdown-content">
+						<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ctb0" target="_self"><span class="square">&#9642;</span>&nbsp;Fale Conosco</a>
+						<a href="https://joaquimtavora.atende.net/autoatendimento/servicos/ouvidoria-municipal/" target="_blank"><span class="square">&#9642;</span>&nbsp;Ouvidoria</a>
+					</div>
+				</li>
+			</ul>
+		</div>
+
+	</div>
+
+		<div id="banner">
+		<div id="banner_slide">
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/161024103851_santuario_1_jpeg.jpeg" title="cidade" alt="cidade" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/090919141113_semtitulo2_png.png" title="rodeo" alt="rodeo" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/161024102554_pirambeira_1_jpeg.jpeg" title="bn" alt="bn" />
+				</a>
+							<a href="#" class="">
+					<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/161024103834_santuario_1_jpeg.jpeg" title="Igreja" alt="Igreja" />
+				</a>
+					</div>
+	</div>
+
+
+
+<div class="div-botoes-laterais2" id="div-botoes-laterais2">
+    <div class="acessibilidade-topo">
+        <div class="space"></div>
+        <div class="acessibilidade-icon">
+            <p>Acessibilidade</p>
+        </div>
+        <div class="font-topo location-AB">
+            <button onclick="fonte('a');"><strong>A+</strong></button>
+            <button onclick="fonte('d');"><strong>A-</strong></button>
+            <button onclick="fonte('n');"><strong>A</strong></button>
+        </div>
+        <div class="contraste-topo">
+            <button class="button-acessibilidade" id="item_altocontraste" onClick="alto_contraste('https://www.joaquimtavora.pr.gov.br/css/contraste.css')" title="Ativar/desativar alto contraste no site"><i class="fa fa-adjust" aria-hidden="true"></i></a>
+
+        </div>
+        <div class="top-libras">
+            <span class="dropVlibras">
+                <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank">
+                    <i class="fa fa-sign-language" aria-hidden="true"></i>
+                </a>
+                <div class="dropVlibras-content">
+                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                        <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                    </a>
+                    <p class="infoVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                    </p>
+                </div>
+            </span>
+        </div>
+    </div>
+</div>
+
+
+<style>
+    .fa-sign-language {
+        color: #000000;
+        font-size: 20px;
+    }
+
+    .acessibilidade-topo {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .acessibilidade-topo button {
+        background-color: transparent;
+    }
+
+
+    .div-botoes-laterais2 {
+        position: fixed;
+        right: 94%;
+        top: 140px;
+        z-index: 999;
+        background: #eeeeeeb3;
+        width: 115px;
+        height: 190px;
+        border: solid;
+        border-left: none;
+    }
+
+    .font-topo,
+    .location-AB {
+        flex-direction: column;
+        display: flex;
+        width: 29px;
+        gap: 1rem;
+    }
+
+    .img-botao-lateral {
+        width: 45px;
+        margin: 9px 0 0 34px;
+    }
+
+
+
+    /* CONFIGURAÇÕES LIBRAS */
+    .dropVlibras-content {
+        display: none;
+        position: absolute;
+        background-color: #f1f1f1;
+        padding: 10px;
+        box-shadow: 0px 1px 1px 0px rgb(0 0 0 / 20%);
+        z-index: 99;
+    }
+
+    .dropVlibras-content a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .infoVlibras {
+        text-align: center;
+        margin: 3px 0 0 0;
+    }
+
+    .dropVlibras-content a {
+        color: black;
+        text-decoration: none;
+    }
+
+    a:focus,
+    a:hover {
+        color: #23527c;
+        text-decoration: underline;
+    }
+
+    a:active,
+    a:hover {
+        outline: 0;
+        text-decoration: auto;
+    }
+
+    .dropVlibras {
+        position: relative;
+        display: inline-block;
+    }
+
+    .dropVlibras:hover .dropVlibras-content {
+        display: block;
+    }
+
+    .dropVlibras-content {
+        display: none;
+        position: absolute;
+        background-color: #f1f1f1;
+        padding: 10px;
+        box-shadow: 0px 1px 1px 0px rgb(0 0 0 / 20%);
+        z-index: 99;
+    }
+
+    .dropVlibras-content a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .infoVlibras {
+        text-align: center;
+        margin: 3px 0 0 0;
+    }
+
+    /* FINAL CONFIGURAÇÕES LIBRAS*/
+</style>
+
+<script>
+    function botaoLateral2() {
+        document.getElementById("div-botoes-laterais2").style.display = "block";
+    }
+</script>
+<div id="links_geral">
+
+
+
+	<div id="links">
+		<a href="https://www.ingadigital.com.br/transparencia/?id_cliente=123" target="blank"><img src="images/portal_transparencia.png" /></a>
+		<a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=123&sessao=56df4aa5b93m56" target="blank"><img src="images/processos_licitatorios.png" /></a>
+		<!-- <a href="http://45.160.238.251:8484/cidadao/" target="_blank"><img src="images/atendimento_cidadao.png" /></a> 26/09/24 -->
+		<!-- <a href="http://45.160.238.251:8585/tpnet" target="_blank"><img src="images/protocolo_internet.png" /></a> 16/10/2024 -->
+		<!--<a href="http://177.86.240.50:8484/deiss" target="_blank"> Mandado retirar dia 15/10/2024 <a href="javaScript:abrir_deiss()"><img src="images/declaracao_issqn.png" /></a>  --->
+		<!-- <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=123&sessao=9f15376120uv9f" target="blank"><img src="images/ouvidoria_municipal.png" /></a> -->
+		<a href="https://joaquimtavora.atende.net/autoatendimento/servicos/ouvidoria-municipal/" target="blank"><img src="images/ouvidoria_municipal.png" /></a>
+		<!-- <a href="javaScript:abrir_nfse()"><img src="images/portal_nfse.png" />--> </a><a href="https://nfse-joaquimtavora.atende.net/autoatendimento/servicos/nfse"><img src="images/portal_nfse.png" /></a>
+		<a href="https://joaquimtavora.atende.net/autoatendimento/servicos/solicitacao-de-acesso/detalhar/1"><img src="images/solicitacao_acesso.svg" style="width: 12%; height: 95%;" /></a>
+		<a href="https://joaquimtavora.atende.net/autoatendimento/servicos/carta-de-servicos"><img src="images/img_carta.svg" style="width: 12%; height: 95%;" /></a>
+	</div>
+</div>
+
+<div id="geral">
+
+	<div class="acessibilidade" id="esquerda">
+
+		<ul>
+
+	
+	<script>
+		$(".li-link").children('ul').forEach(element => {
+			console.log(element);
+		});
+	</script>
+
+	
+				<li class="acessibilidade"><a class="acessibilidade" href="https://joaquimtavora.atende.net/autoatendimento" target="_blank">
+						<p class="acessibilidade">Autoatendimento - Cidad&atilde;o  </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="https://joaquimtavora.atende.net/autoatendimento/servicos/e-troca-de-lampada-iluminacao-publica" target="_blank">
+						<p class="acessibilidade">Troca de L&acirc;mpada - Ilumina&ccedil;&atilde;o P&uacute;blica  </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="https://joaquimtavora.atende.net/autoatendimento/servicos/e-corte-e-poda-de-arvore" target="_blank">
+						<p class="acessibilidade">Corte e Poda de &Aacute;rvore  </p>
+					</a></li>
+
+		
+</ul>
+
+
+
+
+
+			
+		<div id="ultima_atualizacao" style="width: 100%; text-align: center; padding-bottom: 10px;">
+
+			<p><strong style="color: #000; text-align: center;">&Uacute;ltima Atualiza&ccedil;&atilde;o do site:&nbsp;&nbsp;</strong></p>
+
+			<p>03/12/2026 15:14:23</p>
+
+		</div>
+
+	
+	<!--
+
+<p>&nbsp;</p>
+
+<a href="https://play.google.com/store/apps/details?id=br.com.ingainformatica.servicos" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/link_servicos_play.png" /></a>
+
+-->
+		<!-- <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=123&sessao=cb48eb91e3elcb" style="width:200px" target="_blank">
+				<img alt="Esucacao" style="margin-bottom: 15px; margin-left: 10px;width: 200px;" src="https://www.joaquimtavora.pr.gov.br/images/educacao.png" />
+			</a> -->
+
+		<!-- <a href="https://joaquimtavora.celk.com.br/lista-publica" target="_blank">
+				<img alt="Gov Saúde" style="margin-bottom: 15px; margin-left: 10px;" src="https://www.joaquimtavora.pr.gov.br/images/govsaude.png" />
+			</a> 16/10/2024 -->
+
+		<a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368d1b0" target="_self">
+			<img alt="Di&aacute;rio Oficial" style="margin-bottom: 15px; margin-left: 10px;" src="https://www.joaquimtavora.pr.gov.br/images/bt_diario_oficial.jpg" />
+		</a>
+
+		<a href="https://joaquimtavora.atende.net/cidadao/acesso/tipo/2" target="_blank">
+			<img alt="Atende.net" style="margin-bottom: 15px; margin-left: 10px; width: 200px; height: 85px;" src="https://www.joaquimtavora.pr.gov.br/images/atendenet.png" />
+		</a>
+
+		<a href="https://api.whatsapp.com/send/?phone=5543991655947&text&type=phone_number&app_absent=0" target="_blank">
+			<img class="img_sala" alt="Sala do Empreendedor" style="margin-bottom: 15px; margin-left: 10px;" src="https://www.joaquimtavora.pr.gov.br/images/salaEmpreendedor.png" />
+		</a>
+
+		<a href="https://radardatransparencia.atricon.org.br/radar-da-transparencia-publica.html" target="_blank">
+			<img alt="Radar da Transparência" style="margin-bottom: 15px; margin-left: 10px;" src="https://www.joaquimtavora.pr.gov.br/images/radar.png" />
+		</a>
+
+
+
+		<!-- <iframe id="enquete" src="https://www.controlemunicipal.com.br/site/prefeitura/enquete/enquete.php?id_cliente=123&url=https://www.joaquimtavora.pr.gov.br" width="200" height="250" scrolling="yes" marginheight="0" marginwidth="0" frameborder="0" vspace="0" hspace="0">
+			</iframe> -->
+
+
+
+		<div style="clear: both;"></div>
+
+	</div>
+	<style>
+		.img_sala {
+			margin-bottom: 15px;
+			margin-left: 10px;
+			width: 195px;
+			border: solid 1px;
+			border-radius: 8px;
+		}
+	</style>
+
+	<div id="corpo">
+
+		
+        <div class="hidden-xs" id="popup_sis_1">
+            <a href="https://www.nfse.gov.br/EmissorNacional/Login?ReturnUrl=/EmissorNaciona?utm_source=chatgpt.com" target="_blank">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/291026194331_nfse_no_emissor_nacional_png.png" />
+            </a>
+            <div id="fechar_popup_sis_1" onclick="jQuery('#popup_sis_1').hide('slow')" title="Fechar Popup"></div>
+        </div>
+
+
+<div id="noticia">
+    <div id="busca">
+        <script>
+
+function validaBusca(){
+
+	if(document.buscanews.busca.value.length < 3 || document.buscanews.busca.value == "PESQUISAR NOT�CIAS"){
+
+		alert("Desculpe, seja mais especifico em sua busca!");
+
+		document.buscanews.busca.focus()
+
+		return false;
+
+	}
+
+	else{
+
+		return true;
+
+	}
+
+}
+
+</script>
+
+
+
+<form name="buscanews" action="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();">
+
+	<input type="text" name="busca" value="PESQUISAR" onblur="escrever(this);" onfocus="limpar(this);" />
+
+    <input type="submit" value="OK" />
+
+</form>    </div>
+    <div id="noticia_destaque">
+        <div id="noticia_destaque_slide">
+                            <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483632" class="corpo_destaque">
+                    <img class="foto_destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/gd_061126145105_whatsapp_image_20261106_at_14_50_21_jpeg.jpeg" alt="PREFEITURA DE JOAQUIM T&Aacute;VORA RECEBE 10 MOTOCULTIVADORES PARA FORTALECER A AGRICULTURA FAMILIAR" />
+                    <div class="conteudo_destaque">
+                        <p class="titulo acessibilidade">06/11/2026 - PREFEITURA DE JOAQUIM T&Aacute;VORA RECEBE 10 MOTOCULTIVADORES PARA FORTALECER A AGRICULTURA FAMILIAR</p>
+                        <p>&nbsp;</p>
+                        <p class="fonte acessibilidade">Assessoria </p>
+                        <p class="resumo acessibilidade">A Prefeitura Municipal de Joaquim T&aacute;vora recebeu 10 motocultivadores na manh&atilde; da &uacute;ltima quarta-feira (04), em entrega realizada no Almoxarifado Municipal. O momento contou com a presen&ccedil;a de agricultores, do prefeito municipal Gelson Mansur Nassar, do secret&aacute;rio municipal de Agricultura, Claudinei Vieira, e de Marcelo Bertapelli, t&eacute;cnico do IDR-Paran&aacute;.
+
+A aquisi&ccedil;&atilde;o foi viabilizada por meio de emenda impositiva do vereador e...</p>
+                    </div>
+                    <div class="corpo_passador">Ver Not&iacute;cia Completa</div>
+                </a>
+                            <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481395" class="corpo_destaque">
+                    <img class="foto_destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/gd_150726091138_dji0748_jpg_jpeg.jpeg" alt="PREFEITURA DE JOAQUIM T&Aacute;VORA DEPOSITA PRIMEIRA PARCELA DO 13&ordm; SAL&Aacute;RIO DE 480 SERVIDORES" />
+                    <div class="conteudo_destaque">
+                        <p class="titulo acessibilidade">15/07/2026 - PREFEITURA DE JOAQUIM T&Aacute;VORA DEPOSITA PRIMEIRA PARCELA DO 13&ordm; SAL&Aacute;RIO DE 480 SERVIDORES</p>
+                        <p>&nbsp;</p>
+                        <p class="fonte acessibilidade"></p>
+                        <p class="resumo acessibilidade">A Prefeitura de Joaquim T&aacute;vora realizou o dep&oacute;sito da primeira parcela do 13&ordm; sal&aacute;rio dos servidores p&uacute;blicos municipais. Ao todo, foram creditados R$ 1.156.632,39, beneficiando 480 servidores.
+
+O pagamento demonstra o compromisso da Administra&ccedil;&atilde;o Municipal com a valoriza&ccedil;&atilde;o do funcionalismo p&uacute;blico e a responsabilidade na gest&atilde;o dos recursos, garantindo que os direitos dos servidores sejam cumpridos dentro do...</p>
+                    </div>
+                    <div class="corpo_passador">Ver Not&iacute;cia Completa</div>
+                </a>
+                            <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1479874" class="corpo_destaque">
+                    <img class="foto_destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/gd_250526090635_240526whatsapp_image_20260524_at_09_57_44_jpeg.jpeg" alt="CONSTRUBLOCK, PREFEITURA E COHAPAR ENTREGAM RESIDENCIAL COM 107 CASAS EM JOAQUIM T&Aacute;VORA" />
+                    <div class="conteudo_destaque">
+                        <p class="titulo acessibilidade">25/05/2026 - CONSTRUBLOCK, PREFEITURA E COHAPAR ENTREGAM RESIDENCIAL COM 107 CASAS EM JOAQUIM T&Aacute;VORA</p>
+                        <p>&nbsp;</p>
+                        <p class="fonte acessibilidade">Assessoria </p>
+                        <p class="resumo acessibilidade">Na &uacute;ltima quarta-feira, dia 20 de maio, Joaquim T&aacute;vora viveu um momento hist&oacute;rico com a entrega de 107 unidades habitacionais, garantindo a realiza&ccedil;&atilde;o do sonho da casa pr&oacute;pria para dezenas de fam&iacute;lias tavorenses. A cerim&ocirc;nia reuniu autoridades municipais, representantes da Cohapar, lideran&ccedil;as locais e os novos moradores do empreendimento.
+
+O Prefeito Municipal Gelson Mansur Nassar destacou a import&acirc;ncia do investimento...</p>
+                    </div>
+                    <div class="corpo_passador">Ver Not&iacute;cia Completa</div>
+                </a>
+                            <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1477781" class="corpo_destaque">
+                    <img class="foto_destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/gd_090326155321_whatsapp_image_20260306_at_15_42_27_jpeg.jpeg" alt="PREFEITURA EMPOSSA OITO NOVAS PROFESSORAS PARA REDE MUNICIPAL DE ENSINO" />
+                    <div class="conteudo_destaque">
+                        <p class="titulo acessibilidade">09/03/2026 - PREFEITURA EMPOSSA OITO NOVAS PROFESSORAS PARA REDE MUNICIPAL DE ENSINO</p>
+                        <p>&nbsp;</p>
+                        <p class="fonte acessibilidade">Assessoria </p>
+                        <p class="resumo acessibilidade">Na semana passada, a Prefeitura Municipal realizou, na sala de reuni&otilde;es, a cerim&ocirc;nia de posse de oito novas professoras, que passam a integrar a rede municipal de ensino, refor&ccedil;ando o quadro de profissionais da educa&ccedil;&atilde;o do munic&iacute;pio.
+
+A solenidade contou com a presen&ccedil;a do prefeito Gelson Mansur Nassar e da secret&aacute;ria municipal de Educa&ccedil;&atilde;o, Fernanda Santos Carvalho Gon&ccedil;alves, que deram as boas-vindas &agrave;s novas...</p>
+                    </div>
+                    <div class="corpo_passador">Ver Not&iacute;cia Completa</div>
+                </a>
+                            <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1475249" class="corpo_destaque">
+                    <img class="foto_destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/gd_291025100352_whatsapp_image_20251029_at_09_38_34_jpeg.jpeg" alt="CONCURSO P&Uacute;BLICO DA PREFEITURA DE JOAQUIM T&Aacute;VORA" />
+                    <div class="conteudo_destaque">
+                        <p class="titulo acessibilidade">29/10/2025 - CONCURSO P&Uacute;BLICO DA PREFEITURA DE JOAQUIM T&Aacute;VORA</p>
+                        <p>&nbsp;</p>
+                        <p class="fonte acessibilidade">Assessoria </p>
+                        <p class="resumo acessibilidade">A Prefeitura Municipal informa que o edital do Concurso P&uacute;blico 2025 j&aacute; est&aacute; dispon&iacute;vel!
+
+Esta &eacute; a sua oportunidade de fazer parte da equipe que trabalha pelo desenvolvimento do nosso munic&iacute;pio.
+
+Confira todas as informa&ccedil;&otilde;es sobre cargos, sal&aacute;rios, prazos e requisitos no link abaixo:
+
+https://www.controlemunicipal.com.br/site/diario/publicacao.php?id= 292126&amp;id_cliente=123
+
+Transpar&ecirc;ncia e oportunidade: mais um...</p>
+                    </div>
+                    <div class="corpo_passador">Ver Not&iacute;cia Completa</div>
+                </a>
+                            <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1474319" class="corpo_destaque">
+                    <img class="foto_destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/gd_230925100424_whatsapp_image_20250923_at_10_03_37_1_jpeg.jpeg" alt="JOVENS PARTICIPAM DE CERIM&Ocirc;NIA DE JURAMENTO &Agrave; BANDEIRA E DISPENSA DO SERVI&Ccedil;O MILITAR " />
+                    <div class="conteudo_destaque">
+                        <p class="titulo acessibilidade">23/09/2025 - JOVENS PARTICIPAM DE CERIM&Ocirc;NIA DE JURAMENTO &Agrave; BANDEIRA E DISPENSA DO SERVI&Ccedil;O MILITAR </p>
+                        <p>&nbsp;</p>
+                        <p class="fonte acessibilidade">Assessoria </p>
+                        <p class="resumo acessibilidade">Na manh&atilde; desta ter&ccedil;a-feira (23), foi realizada a cerim&ocirc;nia de juramento &agrave; Bandeira e entrega dos Certificados de Dispensa de Incorpora&ccedil;&atilde;o, jovens que completam 18 anos em 2025 e foram dispensados da presta&ccedil;&atilde;o do Servi&ccedil;o Militar.
+
+Estiveram presentes o vice prefeito municipal Jair Mazoti, secret&aacute;rio de esportes Sebasti&atilde;o Anis Moreira, secret&aacute;rio de ind&uacute;stria e com&eacute;rcio Fabiano de Oliveira e o...</p>
+                    </div>
+                    <div class="corpo_passador">Ver Not&iacute;cia Completa</div>
+                </a>
+                            <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1473476" class="corpo_destaque">
+                    <img class="foto_destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/gd_190825155708_whatsapp_image_20250819_at_15_53_06_jpeg.jpeg" alt="PRODUTOR DE JOAQUIM T&Aacute;VORA RECEBE CERTIFICA&Ccedil;&Atilde;O DE PRODUTOS ORG&Acirc;NICOS" />
+                    <div class="conteudo_destaque">
+                        <p class="titulo acessibilidade">19/08/2025 - PRODUTOR DE JOAQUIM T&Aacute;VORA RECEBE CERTIFICA&Ccedil;&Atilde;O DE PRODUTOS ORG&Acirc;NICOS</p>
+                        <p>&nbsp;</p>
+                        <p class="fonte acessibilidade">Assessoria </p>
+                        <p class="resumo acessibilidade">Na manh&atilde; e tarde desta ter&ccedil;a-feira (19), no Centro de Eventos Al&iacute;cio Dias Reis, em Santo Ant&ocirc;nio da Platina, o produtor de Joaquim T&aacute;vora Lucas Fernando, conhecido popularmente como Peixinho, recebeu a certifica&ccedil;&atilde;o em produ&ccedil;&atilde;o org&acirc;nica durante um evento t&eacute;cnico promovido pelo IDR-Paran&aacute; (Instituto de Desenvolvimento Rural do Paran&aacute;).
+
+A certifica&ccedil;&atilde;o reconhece o trabalho desenvolvido pelo...</p>
+                    </div>
+                    <div class="corpo_passador">Ver Not&iacute;cia Completa</div>
+                </a>
+                            <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1473050" class="corpo_destaque">
+                    <img class="foto_destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/gd_030825095048_img7567_jpg.JPG" alt="ASFALTAMENTO E GALERIA DE &Aacute;GUAS PLUVIAIS TRANSFORMAM A AVENIDA SENADOR SOUZA NAVES, E NOVAS RUAS J&Aacute; EST&Atilde;O NO PLANEJAMENTO" />
+                    <div class="conteudo_destaque">
+                        <p class="titulo acessibilidade">03/08/2025 - ASFALTAMENTO E GALERIA DE &Aacute;GUAS PLUVIAIS TRANSFORMAM A AVENIDA SENADOR SOUZA NAVES, E NOVAS RUAS J&Aacute; EST&Atilde;O NO PLANEJAMENTO</p>
+                        <p>&nbsp;</p>
+                        <p class="fonte acessibilidade"></p>
+                        <p class="resumo acessibilidade">A Prefeitura de Joaquim T&aacute;vora segue avan&ccedil;ando com obras estruturantes que impactam diretamente a qualidade de vida da popula&ccedil;&atilde;o. Est&aacute; em andamento o asfaltamento da Avenida Senador Souza Naves, acompanhado da implanta&ccedil;&atilde;o de uma galeria de &aacute;guas pluviais para garantir o escoamento adequado da &aacute;gua da chuva, prevenir alagamentos e aumentar a durabilidade do pavimento.
+
+A obra representa mais do que uma melhoria vi&aacute;ria:...</p>
+                    </div>
+                    <div class="corpo_passador">Ver Not&iacute;cia Completa</div>
+                </a>
+                            <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1472519" class="corpo_destaque">
+                    <img class="foto_destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/gd_130725120418_a99c7c1164754edfbe5c800ef4e6f84e_jpg.jpg" alt="JOAQUIM T&Aacute;VORA CERTIFICA PRODUTOR ORG&Acirc;NICO E AGROIND&Uacute;STRIAS " />
+                    <div class="conteudo_destaque">
+                        <p class="titulo acessibilidade">13/07/2025 - JOAQUIM T&Aacute;VORA CERTIFICA PRODUTOR ORG&Acirc;NICO E AGROIND&Uacute;STRIAS </p>
+                        <p>&nbsp;</p>
+                        <p class="fonte acessibilidade"></p>
+                        <p class="resumo acessibilidade">Na &uacute;ltima sexta-feira, 11 de julho, o audit&oacute;rio da Prefeitura Municipal de Joaquim T&aacute;vora sediou um importante evento voltado ao fortalecimento do setor rural: a certifica&ccedil;&atilde;o de produ&ccedil;&atilde;o org&acirc;nica e a entrega da habilita&ccedil;&atilde;o ao Sistema Unificado Estadual de Sanidade Agroindustrial Familiar do Paran&aacute; (SUSAF/PR) para agroind&uacute;strias locais.
+
+A a&ccedil;&atilde;o foi promovida pela Secretaria Municipal de...</p>
+                    </div>
+                    <div class="corpo_passador">Ver Not&iacute;cia Completa</div>
+                </a>
+                    </div>
+        <a href="#" class="nnext"></a>
+        <a href="#" class="nprev"></a>
+    </div>
+    <div id="ultimas_noticias">
+                    <div class="corpo_ultima_noticia">
+                <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1472786">
+                    <p class="data_chapeu acessibilidade">22/07/2025 - </p>
+                    <p class="titulo_ultima_noticia acessibilidade">JOAQUIM T&Aacute;VORA VAI GANHAR PROGRAMA CASTRAPET</p>
+                    <p class="resumo_ultima_noticia acessibilidade">Dos 318 munic&iacute;pios que ser&atilde;o beneficiados pelo 5&ordm; ciclo do Programa Permanente de Esteriliza&ccedil;&atilde;o de C&atilde;es e Gatos (CastraPet Paran&aacute;), previsto para come&ccedil;ar neste segundo semestre, 84 receber&atilde;o o projeto pela primeira vez (26,4%). S&atilde;o...</p>
+                </a>
+            </div>
+                    <div class="corpo_ultima_noticia">
+                <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1472439">
+                    <p class="data_chapeu acessibilidade">10/07/2025 - Sa&uacute;de</p>
+                    <p class="titulo_ultima_noticia acessibilidade">POSTO DE SA&Uacute;DE CENTRAL ABERTO AT&Eacute; 22 HORAS</p>
+                    <p class="resumo_ultima_noticia acessibilidade">A Prefeitura Municipal, por meio da Secretaria Municipal de Sa&uacute;de, tem uma grande novidade para toda a popula&ccedil;&atilde;o Tavorense!
+
+&nbsp;
+
+A partir de segunda-feira, dia 14, o Posto de Sa&uacute;de Central ter&aacute; hor&aacute;rio estendido, funcionando das 18 &agrave;s 22...</p>
+                </a>
+            </div>
+                    <div class="corpo_ultima_noticia">
+                <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1472121">
+                    <p class="data_chapeu acessibilidade">27/06/2025 - </p>
+                    <p class="titulo_ultima_noticia acessibilidade">2&ordf; CONFER&Ecirc;NCIA DA MULHER &Eacute; REALIZADA EM JOAQUIM T&Aacute;VORA</p>
+                    <p class="resumo_ultima_noticia acessibilidade">Na tarde desta sexta-feira (27), a Prefeitura de Joaquim T&aacute;vora, em parceria com o Conselho Municipal dos Direitos da Mulher e a Secretaria de Assist&ecirc;ncia Social, realizou a 2&ordf; Confer&ecirc;ncia Municipal da Mulher, reunindo representantes da sociedade civil, autoridades e...</p>
+                </a>
+            </div>
+                    <div class="corpo_ultima_noticia">
+                <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1471501">
+                    <p class="data_chapeu acessibilidade">03/06/2025 - Habita&ccedil;&atilde;o </p>
+                    <p class="titulo_ultima_noticia acessibilidade">SOLENIDADE DE ENTREGA DOS T&Iacute;TULOS DE PROPRIEDADE - BAIRRO GREEN VALE</p>
+                    <p class="resumo_ultima_noticia acessibilidade">A Prefeitura Municipal de Joaquim T&aacute;vora tem a honra de convidar os moradores do Bairro Green Valle para participarem da cerim&ocirc;nia de entrega dos t&iacute;tulos de propriedade dos terrenos que aderiram ao Projeto de Regulariza&ccedil;&atilde;o Fundi&aacute;ria (REURB), conforme a Lei...</p>
+                </a>
+            </div>
+            </div>
+</div>
+
+<div id="obras">
+    <div id="slider_obras">
+        <a class="buttons next" href="#"></a>
+        <div class="viewport">
+            <ul class="overview">
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3516" title="ENTREGA DE ONIBUS ESTUDANTES UNIVERSIT&Aacute;RIOS DE OURINHOS">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_200226161509_whatsapp_image_20260220_at_16_14_19_jpeg.jpeg" alt="ENTREGA DE ONIBUS ESTUDANTES UNIVERSIT&Aacute;RIOS DE OURINHOS" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">ENTREGA DE ONIBUS ESTUDANTES UNIVERSIT&Aacute;RIOS DE OURINHOS</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3462" title="ASFALTAMENTO AVENIDA SENADOR SOUZA NAVES">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_030825095539_img7566_jpg.JPG" alt="ASFALTAMENTO AVENIDA SENADOR SOUZA NAVES" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">ASFALTAMENTO AVENIDA SENADOR SOUZA NAVES</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3415" title="ESCAVADEIRA HIDR&Aacute;ULICA">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_130325143505_whatsapp_image_20250311_at_07_04_19_jpeg.jpeg" alt="ESCAVADEIRA HIDR&Aacute;ULICA" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">ESCAVADEIRA HIDR&Aacute;ULICA</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3232" title="PLAYGROUND NO BAIRRO VISTA BELA">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_200923083040_3767355363539918937989105886957561836346193n_jpg.jpg" alt="PLAYGROUND NO BAIRRO VISTA BELA" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">PLAYGROUND NO BAIRRO VISTA BELA</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3231" title="SEM&Aacute;FORO CRUZAMENTO AVENIDA PARAN&Aacute;/SENADOR SOUZA NAVES">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_200923082626_3797285323597616798885989130429590457734682n_jpg.jpg" alt="SEM&Aacute;FORO CRUZAMENTO AVENIDA PARAN&Aacute;/SENADOR SOUZA NAVES" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">SEM&Aacute;FORO CRUZAMENTO AVENIDA PARAN&Aacute;/SENADOR SOUZA NAVES</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3230" title="ROLO COMPACTADOR DE SOLO">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180923092704_img2620_jpeg.jpeg" alt="ROLO COMPACTADOR DE SOLO" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">ROLO COMPACTADOR DE SOLO</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3228" title="CAL&Ccedil;AMENTO DA ESTRADA DO CEMIT&Eacute;RIO S&Atilde;O ROQUE DO PINHAL">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180923091206_djifly202308181458322041692381519476photooptimized_jpeg.jpeg" alt="CAL&Ccedil;AMENTO DA ESTRADA DO CEMIT&Eacute;RIO S&Atilde;O ROQUE DO PINHAL" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">CAL&Ccedil;AMENTO DA ESTRADA DO CEMIT&Eacute;RIO S&Atilde;O ROQUE DO PINHAL</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3227" title="VALE DA PIRAMBEIRA">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180923090804_djifly202308141558141701692039504020photooptimized_jpeg.jpeg" alt="VALE DA PIRAMBEIRA" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">VALE DA PIRAMBEIRA</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3226" title="CONSTRU&Ccedil;&Atilde;O DO POSTO DA POL&Iacute;CIA MILITAR E DEFESA CIVIL">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180923090550_djifly202308141610481811692040256245photooptimized_jpeg.jpeg" alt="CONSTRU&Ccedil;&Atilde;O DO POSTO DA POL&Iacute;CIA MILITAR E DEFESA CIVIL" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">CONSTRU&Ccedil;&Atilde;O DO POSTO DA POL&Iacute;CIA MILITAR E DEFESA CIVIL</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3225" title="UNIDADE DE SA&Uacute;DE DO BAIRRO VISTA BELA">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180923090242_0671d6168b2e47b7a07ad1e0808fb219_jpeg.jpeg" alt="UNIDADE DE SA&Uacute;DE DO BAIRRO VISTA BELA" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">UNIDADE DE SA&Uacute;DE DO BAIRRO VISTA BELA</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3224" title="CONSTRU&Ccedil;&Atilde;O CMEI BAIRRO VISTA BELA">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180923085535_djifly20230622151834781687457924227photooptimized_jpeg.jpeg" alt="CONSTRU&Ccedil;&Atilde;O CMEI BAIRRO VISTA BELA" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">CONSTRU&Ccedil;&Atilde;O CMEI BAIRRO VISTA BELA</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3043" title="ILUMINA&Ccedil;&Atilde;O P&Uacute;BLICA DA ESTRADA DO SANTU&Aacute;RIO SANT&Iacute;SSIMO NOME DE JESUS">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_130322195211_dji0318_jpg.JPG" alt="ILUMINA&Ccedil;&Atilde;O P&Uacute;BLICA DA ESTRADA DO SANTU&Aacute;RIO SANT&Iacute;SSIMO NOME DE JESUS" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">ILUMINA&Ccedil;&Atilde;O P&Uacute;BLICA DA ESTRADA DO SANTU&Aacute;RIO SANT&Iacute;SSIMO NOME DE JESUS</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3036" title="REFOR&Ccedil;O DA FROTA DE M&Aacute;QUINAS PESADAS">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_160222203319_2736446693273871227791456653267945103108122n_jpg.jpg" alt="REFOR&Ccedil;O DA FROTA DE M&Aacute;QUINAS PESADAS" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">REFOR&Ccedil;O DA FROTA DE M&Aacute;QUINAS PESADAS</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3033" title="AQUISI&Ccedil;&Atilde;O CAMINH&Atilde;O PIPA ZERO KM">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_090222155345_gd310122095845297e7633ecad45b6a32b1eecf563d8ffjpeg_jpeg.jpeg" alt="AQUISI&Ccedil;&Atilde;O CAMINH&Atilde;O PIPA ZERO KM" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">AQUISI&Ccedil;&Atilde;O CAMINH&Atilde;O PIPA ZERO KM</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3032" title="ENTREGA DE VIATURA POL&Iacute;CIA MILITAR TAVORENSE">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_070222104007_f7061dd186b04fc08abc8194390a43c1_jpg.jpg" alt="ENTREGA DE VIATURA POL&Iacute;CIA MILITAR TAVORENSE" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">ENTREGA DE VIATURA POL&Iacute;CIA MILITAR TAVORENSE</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3029" title="REFORMA E AMPLIA&Ccedil;&Atilde;O DO CMEI CHAPEUZINHO VERMELHO">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_310122132103_bfaa4d618d01401091cfcf94ffa7f028_jpeg.jpeg" alt="REFORMA E AMPLIA&Ccedil;&Atilde;O DO CMEI CHAPEUZINHO VERMELHO" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">REFORMA E AMPLIA&Ccedil;&Atilde;O DO CMEI CHAPEUZINHO VERMELHO</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3027" title="AMPLIA&Ccedil;&Atilde;O E REFORMA NA UNIDADE DE SA&Uacute;DE ASA BRANCA">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_310122093834_2702045612957955959382985403151213865255n_jpg.jpg" alt="AMPLIA&Ccedil;&Atilde;O E REFORMA NA UNIDADE DE SA&Uacute;DE ASA BRANCA" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">AMPLIA&Ccedil;&Atilde;O E REFORMA NA UNIDADE DE SA&Uacute;DE ASA BRANCA</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=3026" title="INAUGURA&Ccedil;&Atilde;O BASE M&Oacute;VEL DO SAMU (CENTRO DE EVENTOS JOAQUIM T&Aacute;VORA 28/01/22).">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_310122090618_fcaa547bdfc346398d71de65c8bfb31f_jpg.jpg" alt="INAUGURA&Ccedil;&Atilde;O BASE M&Oacute;VEL DO SAMU (CENTRO DE EVENTOS JOAQUIM T&Aacute;VORA 28/01/22)." />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">INAUGURA&Ccedil;&Atilde;O BASE M&Oacute;VEL DO SAMU (CENTRO DE EVENTOS JOAQUIM T&Aacute;VORA 28/01/22).</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2924" title="Trevo de Acesso ao Bairro S&atilde;o Lucas">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_230421144714_1776297831259852629193336620049123979262080n_jpg.jpg" alt="Trevo de Acesso ao Bairro S&atilde;o Lucas" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Trevo de Acesso ao Bairro S&atilde;o Lucas</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2920" title="Aquisi&ccedil;&atilde;o de Novos Ve&iacute;culos">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_070421143516_4ce0b205e6a344e78b5ccf986f820416_jpg.jpg" alt="Aquisi&ccedil;&atilde;o de Novos Ve&iacute;culos" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Aquisi&ccedil;&atilde;o de Novos Ve&iacute;culos</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2842" title="Cal&ccedil;amento Lajotas Sextavadas da Rua dos Coqueiros (Rua pr&oacute;xima a Super Creche)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_181220113616_aa46621805b548378f0e34e363653ac6_jpg.jpg" alt="Cal&ccedil;amento Lajotas Sextavadas da Rua dos Coqueiros (Rua pr&oacute;xima a Super Creche)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento Lajotas Sextavadas da Rua dos Coqueiros (Rua pr&oacute;xima a Super Creche)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2841" title="Asfaltamento da Rua:Dr.Lincoln Gra&ccedil;a (Delegacia at&eacute; o Cemit&eacute;rio)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_181220104846_359b28af9b3049eb8a23ac3bdfc26129_jpg.jpg" alt="Asfaltamento da Rua:Dr.Lincoln Gra&ccedil;a (Delegacia at&eacute; o Cemit&eacute;rio)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Asfaltamento da Rua:Dr.Lincoln Gra&ccedil;a (Delegacia at&eacute; o Cemit&eacute;rio)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2840" title="Cal&ccedil;amento e Cal&ccedil;adas da Rua Principal do bairro do Jo&aacute; at&eacute; em frente ao Campo">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_161220164638_c9cf3a32099e4b19a584db067febcda7_jpg.jpg" alt="Cal&ccedil;amento e Cal&ccedil;adas da Rua Principal do bairro do Jo&aacute; at&eacute; em frente ao Campo" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento e Cal&ccedil;adas da Rua Principal do bairro do Jo&aacute; at&eacute; em frente ao Campo</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2839" title="Pavimenta&ccedil;&atilde;o Asf&aacute;ltica ruas do Bairro S&atilde;o Sebasti&atilde;o">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_131220091239_b8d3818ad85a4793a507c148d8e0c975_jpg.jpg" alt="Pavimenta&ccedil;&atilde;o Asf&aacute;ltica ruas do Bairro S&atilde;o Sebasti&atilde;o" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Pavimenta&ccedil;&atilde;o Asf&aacute;ltica ruas do Bairro S&atilde;o Sebasti&atilde;o</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2838" title="Reforma do Pr&eacute;dio do SCFV (Antigo P.E.T.I)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_051220135541_1295952557113281461741431343419575767042056n_jpg.jpg" alt="Reforma do Pr&eacute;dio do SCFV (Antigo P.E.T.I)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Reforma do Pr&eacute;dio do SCFV (Antigo P.E.T.I)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2837" title="Amplia&ccedil;&atilde;o do CMEI Maria Aparecida Beruski">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_041220122519_1286064037106820662387511899405536695513538n_jpg.jpg" alt="Amplia&ccedil;&atilde;o do CMEI Maria Aparecida Beruski" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Amplia&ccedil;&atilde;o do CMEI Maria Aparecida Beruski</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2827" title="Asfalto em Ruas Pr&oacute;ximo ao Caf&eacute; Crebel">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_091220131639_c7a39636632b4c49bf8c553588092480_jpg.jpg" alt="Asfalto em Ruas Pr&oacute;ximo ao Caf&eacute; Crebel" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Asfalto em Ruas Pr&oacute;ximo ao Caf&eacute; Crebel</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2823" title="Asfalto em Ruas do Bairro Cucuia">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_241120101341_c19b12eeaf8c451793b8f075f19d6213_jpg.jpg" alt="Asfalto em Ruas do Bairro Cucuia" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Asfalto em Ruas do Bairro Cucuia</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2810" title="Pavimenta&ccedil;&atilde;o Asf&aacute;ltica Bairro Asa Branca">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_131020154658_1e5ed7a4546e4d7e88865dede483a44a_jpg.jpg" alt="Pavimenta&ccedil;&atilde;o Asf&aacute;ltica Bairro Asa Branca" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Pavimenta&ccedil;&atilde;o Asf&aacute;ltica Bairro Asa Branca</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2799" title="Visita Deputado Romanelli (06/08)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_070820094007_29eed0f08d114217b96f0d6ba342250d_jpg.jpg" alt="Visita Deputado Romanelli (06/08)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Visita Deputado Romanelli (06/08)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2798" title="Drenagem e Pavimenta&ccedil;&atilde;o Asf&aacute;ltica no Bairro Vista Bela">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_031020153903_img7295_jpg.JPG" alt="Drenagem e Pavimenta&ccedil;&atilde;o Asf&aacute;ltica no Bairro Vista Bela" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Drenagem e Pavimenta&ccedil;&atilde;o Asf&aacute;ltica no Bairro Vista Bela</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2797" title="Centro Recreativo do Idoso e Feira da Lua Tavorense">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_040820144711_33d37d2e44e947a389275f148b8f4457_jpg.jpg" alt="Centro Recreativo do Idoso e Feira da Lua Tavorense" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Centro Recreativo do Idoso e Feira da Lua Tavorense</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2796" title="Po&ccedil;o Artesiano e Casa de Tratamento Quim&iacute;co no Bairro do Ceboleiro">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_310720152729_faca4e6841974097a952f8f9b475f8f9_jpg.jpg" alt="Po&ccedil;o Artesiano e Casa de Tratamento Quim&iacute;co no Bairro do Ceboleiro" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Po&ccedil;o Artesiano e Casa de Tratamento Quim&iacute;co no Bairro do Ceboleiro</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2795" title="Aquisi&ccedil;&atilde;o de Dois &Ocirc;nibus Escolares">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_310720152329_41eb29147769478a81e88303374505b2_jpg.jpg" alt="Aquisi&ccedil;&atilde;o de Dois &Ocirc;nibus Escolares" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Aquisi&ccedil;&atilde;o de Dois &Ocirc;nibus Escolares</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2775" title="Pavimenta&ccedil;&atilde;o Lajotas Sextavadas da principal via de acesso ao bairro Green Vale">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_271120141900_a77f33500d174ca481b14b2ae25a7853_jpg.jpg" alt="Pavimenta&ccedil;&atilde;o Lajotas Sextavadas da principal via de acesso ao bairro Green Vale" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Pavimenta&ccedil;&atilde;o Lajotas Sextavadas da principal via de acesso ao bairro Green Vale</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2763" title="Cal&ccedil;amento Pedras Irregulares Estrada do Ca&ccedil;a e Pesca">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_080720160947_c001ec12ee1c492182c21d713787b4b8_jpg.jpg" alt="Cal&ccedil;amento Pedras Irregulares Estrada do Ca&ccedil;a e Pesca" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento Pedras Irregulares Estrada do Ca&ccedil;a e Pesca</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2762" title="Constru&ccedil;&atilde;o da nova Sede da Prefeitura e C&acirc;mara">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_020720094350_7ca3587fc005428d944f32f2f8ec1be7_jpg.jpg" alt="Constru&ccedil;&atilde;o da nova Sede da Prefeitura e C&acirc;mara" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Constru&ccedil;&atilde;o da nova Sede da Prefeitura e C&acirc;mara</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2752" title="Drenagem Bairro Green Valle">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_220620183223_a8d053ae8262403a8548ca332352a04a_jpeg.jpeg" alt="Drenagem Bairro Green Valle" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Drenagem Bairro Green Valle</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2751" title="Opera&ccedil;&atilde;o Tapa Buracos">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_170620192228_f8deceb1cfde4177a42e352e7a2c4ffc_jpeg.jpeg" alt="Opera&ccedil;&atilde;o Tapa Buracos" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Opera&ccedil;&atilde;o Tapa Buracos</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2750" title="Cal&ccedil;adas no Bairro Asa Branca e Morada do Vento">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_160620104935_42c29cf1556e495c817cefa748e06694_jpg.jpg" alt="Cal&ccedil;adas no Bairro Asa Branca e Morada do Vento" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;adas no Bairro Asa Branca e Morada do Vento</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2747" title="Arboriza&ccedil;&atilde;o, troca de gramado Avenida Souza Naves e Terminal Rodovi&aacute;rio">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_060620085120_10270413629239842310532548216844088268729296o_jpg.jpg" alt="Arboriza&ccedil;&atilde;o, troca de gramado Avenida Souza Naves e Terminal Rodovi&aacute;rio" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Arboriza&ccedil;&atilde;o, troca de gramado Avenida Souza Naves e Terminal Rodovi&aacute;rio</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2744" title="Reforma do Cemit&eacute;rio Municipal">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_040620123121_830180685888248484244741685031823316353024n_jpg.jpg" alt="Reforma do Cemit&eacute;rio Municipal" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Reforma do Cemit&eacute;rio Municipal</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2733" title="Amplia&ccedil;&atilde;o do Posto de Sa&uacute;de Central (Constru&ccedil;&atilde;o de Sanit&aacute;rios e Amplia&ccedil;&atilde;o da Sala de Recep&ccedil;&atilde;o).">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_250520150716_a95d8a9cfd9a4d65b0f4c3905444ba22_jpg.jpg" alt="Amplia&ccedil;&atilde;o do Posto de Sa&uacute;de Central (Constru&ccedil;&atilde;o de Sanit&aacute;rios e Amplia&ccedil;&atilde;o da Sala de Recep&ccedil;&atilde;o)." />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Amplia&ccedil;&atilde;o do Posto de Sa&uacute;de Central (Constru&ccedil;&atilde;o de Sanit&aacute;rios e Amplia&ccedil;&atilde;o da Sala de Recep&ccedil;&atilde;o).</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2729" title="Pavimenta&ccedil;&atilde;o Asf&aacute;ltica Acesso Santu&aacute;rio Sant&iacute;ssimo Nome de Jesus">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_070520150212_965846185728474400222156012991851198414848n_jpg.jpg" alt="Pavimenta&ccedil;&atilde;o Asf&aacute;ltica Acesso Santu&aacute;rio Sant&iacute;ssimo Nome de Jesus" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Pavimenta&ccedil;&atilde;o Asf&aacute;ltica Acesso Santu&aacute;rio Sant&iacute;ssimo Nome de Jesus</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2728" title="Constru&ccedil;&atilde;o do Centro de Atendimento ao Idoso">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_170720144314_c2775363e76241849f6ececaef93f31d_jpg.jpg" alt="Constru&ccedil;&atilde;o do Centro de Atendimento ao Idoso" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Constru&ccedil;&atilde;o do Centro de Atendimento ao Idoso</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2727" title="Piso em Granilite da Quadra Poliesportiva da Escola S&atilde;o Sebasti&atilde;o">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_280520191130_1008984525848612688208325167671424680198144n_jpg.jpg" alt="Piso em Granilite da Quadra Poliesportiva da Escola S&atilde;o Sebasti&atilde;o" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Piso em Granilite da Quadra Poliesportiva da Escola S&atilde;o Sebasti&atilde;o</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2726" title="Bairro 40 de Cima (Estrada Rural dos Galv&atilde;o)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_160420101540_934950975602489812820615972540659498745856n_jpg.jpg" alt="Bairro 40 de Cima (Estrada Rural dos Galv&atilde;o)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Bairro 40 de Cima (Estrada Rural dos Galv&atilde;o)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2725" title="Obras no Distrito do Jo&aacute;">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_100420101547_img6615_jpg.JPG" alt="Obras no Distrito do Jo&aacute;" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obras no Distrito do Jo&aacute;</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2724" title="Centro Recreativo e Esportivo do Bairro Asa Branca">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_160620104503_24c8c8fb3f6c40218e1b54ab50c60cf5_jpg.jpg" alt="Centro Recreativo e Esportivo do Bairro Asa Branca" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Centro Recreativo e Esportivo do Bairro Asa Branca</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2723" title="Cobertura da Quadra Poliesportiva da Escola Municipal S&atilde;o Jos&eacute;">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_080420155422_cf50afc416064e0d9f2695a458eae159_jpg.jpg" alt="Cobertura da Quadra Poliesportiva da Escola Municipal S&atilde;o Jos&eacute;" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cobertura da Quadra Poliesportiva da Escola Municipal S&atilde;o Jos&eacute;</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2719" title="Garagem para &Ocirc;nibus e Ve&iacute;culos da Educa&ccedil;&atilde;o">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_260320105217_907670405478519858550942412998414569570304n_jpg.jpg" alt="Garagem para &Ocirc;nibus e Ve&iacute;culos da Educa&ccedil;&atilde;o" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Garagem para &Ocirc;nibus e Ve&iacute;culos da Educa&ccedil;&atilde;o</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2718" title="Reurbaniza&ccedil;&atilde;o Avenida Paran&aacute; parte 2">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_060520100410_1acbd05f87974d2da32d5d89d34b64dc_jpg.jpg" alt="Reurbaniza&ccedil;&atilde;o Avenida Paran&aacute; parte 2" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Reurbaniza&ccedil;&atilde;o Avenida Paran&aacute; parte 2</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2717" title="Galeria de &Aacute;guas Pluviais Rua Geronimo Vaz Vieira, Munhoz da Rocha e Ten. Ubirajara (Parte Alta da Cidade)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_080320102039_881859055358898970513036063659533144686592n_jpg.jpg" alt="Galeria de &Aacute;guas Pluviais Rua Geronimo Vaz Vieira, Munhoz da Rocha e Ten. Ubirajara (Parte Alta da Cidade)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Galeria de &Aacute;guas Pluviais Rua Geronimo Vaz Vieira, Munhoz da Rocha e Ten. Ubirajara (Parte Alta da Cidade)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2695" title="Sinaliza&ccedil;&atilde;o Viaria Ruas e Avenidas">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180220151833_3733b38b7a59413cb9f3144e034e30dd_jpg.jpg" alt="Sinaliza&ccedil;&atilde;o Viaria Ruas e Avenidas" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Sinaliza&ccedil;&atilde;o Viaria Ruas e Avenidas</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2669" title="Readequa&ccedil;&atilde;o e Recoloca&ccedil;&atilde;o de Lajotas Sextavadas Bairro Vista Bela">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_201119102745_794308f97478400581e8fabb513188ae_jpg.jpg" alt="Readequa&ccedil;&atilde;o e Recoloca&ccedil;&atilde;o de Lajotas Sextavadas Bairro Vista Bela" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Readequa&ccedil;&atilde;o e Recoloca&ccedil;&atilde;o de Lajotas Sextavadas Bairro Vista Bela</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2662" title="Reforma do Est&aacute;dio Municipal Manoel Camelo">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_221019172158_7351574624320092335840922891213722712276992n_jpg.jpg" alt="Reforma do Est&aacute;dio Municipal Manoel Camelo" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Reforma do Est&aacute;dio Municipal Manoel Camelo</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2650" title="&Ocirc;nibus para Clube da Melhor Idade">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_300919104400_71199021429405914366369291504661649686528n_jpg.jpg" alt="&Ocirc;nibus para Clube da Melhor Idade" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">&Ocirc;nibus para Clube da Melhor Idade</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2646" title="Readequa&ccedil;&atilde;o Lajotas Sextavadas Rodovi&aacute;ria">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_260919113259_15a84167c1f04e94b02040280162fa08_jpg.jpg" alt="Readequa&ccedil;&atilde;o Lajotas Sextavadas Rodovi&aacute;ria" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Readequa&ccedil;&atilde;o Lajotas Sextavadas Rodovi&aacute;ria</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2113" title="Reforma de Ponte Bairro Pinheirinho (MENINO)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_070819105831_603398370d044db9b80cb22dd23882ec_jpg.jpg" alt="Reforma de Ponte Bairro Pinheirinho (MENINO)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Reforma de Ponte Bairro Pinheirinho (MENINO)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2095" title="Paisagismo, Sinaliza&ccedil;&atilde;o Vi&aacute;ria e Cal&ccedil;adas na Avenida Senador Souza Naves">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_120819155158_8fff64681eea423ebc095d846d144c8b_jpg.jpg" alt="Paisagismo, Sinaliza&ccedil;&atilde;o Vi&aacute;ria e Cal&ccedil;adas na Avenida Senador Souza Naves" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Paisagismo, Sinaliza&ccedil;&atilde;o Vi&aacute;ria e Cal&ccedil;adas na Avenida Senador Souza Naves</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2091" title="Recupera&ccedil;&atilde;o de Vias Urbanas">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180719093818_38d9717b4fff47a3b3e21b02c2d83034_jpg.jpg" alt="Recupera&ccedil;&atilde;o de Vias Urbanas" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Recupera&ccedil;&atilde;o de Vias Urbanas</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2023" title="Recoloca&ccedil;&atilde;o de Lajotas Sextavadas Rua Miguel Dias">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290519104904_9b377e6065864e1bb3f0a3e6893b3e4b_jpg.jpg" alt="Recoloca&ccedil;&atilde;o de Lajotas Sextavadas Rua Miguel Dias" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Recoloca&ccedil;&atilde;o de Lajotas Sextavadas Rua Miguel Dias</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2022" title="Vesti&aacute;rio e Sanit&aacute;rio na Garagem Municipal (Departamento de Obras)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_120819155040_a5962ad18c4548adb1ef7181589bc95a_jpg.jpg" alt="Vesti&aacute;rio e Sanit&aacute;rio na Garagem Municipal (Departamento de Obras)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Vesti&aacute;rio e Sanit&aacute;rio na Garagem Municipal (Departamento de Obras)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2017" title="Constru&ccedil;&atilde;o de Mini Quadra Coberta P.E.T.I">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_300719150357_650073653773221929080755253531660628000768n_jpg.jpg" alt="Constru&ccedil;&atilde;o de Mini Quadra Coberta P.E.T.I" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Constru&ccedil;&atilde;o de Mini Quadra Coberta P.E.T.I</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2016" title="Ponte no Bairro Jacar&eacute; (Antiga propriedade da Fam&iacute;lia Bega)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_130519103635_a0e0bd50599a4c24aed71df2084fd7df_jpg.jpg" alt="Ponte no Bairro Jacar&eacute; (Antiga propriedade da Fam&iacute;lia Bega)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Ponte no Bairro Jacar&eacute; (Antiga propriedade da Fam&iacute;lia Bega)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2006" title="Recupera&ccedil;&atilde;o da Estrada Rural &Aacute;gua da Pi&ccedil;arra">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290419151343_cf543000e1fc4322b0708a6a2d694ef8_jpg.jpg" alt="Recupera&ccedil;&atilde;o da Estrada Rural &Aacute;gua da Pi&ccedil;arra" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Recupera&ccedil;&atilde;o da Estrada Rural &Aacute;gua da Pi&ccedil;arra</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=2004" title="Estrada Rural do Bairro Revelino">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_160419162434_1268c6c2a78c41b29945e8e987fc7580_jpg.jpg" alt="Estrada Rural do Bairro Revelino" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Estrada Rural do Bairro Revelino</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1967" title="Recape asf&aacute;ltico Rua Pedro Soares (Pra Cima da Linha do Trem)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_260319210508_fe10aa756eda4a43bff8b8fecbecf1cb_jpg.jpg" alt="Recape asf&aacute;ltico Rua Pedro Soares (Pra Cima da Linha do Trem)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Recape asf&aacute;ltico Rua Pedro Soares (Pra Cima da Linha do Trem)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1954" title="Execu&ccedil;&atilde;o de Rotat&oacute;ria na Avenida Get&uacute;lio Vargas">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_270219152648_5065827619965194071330795515098175431507968n_jpg.jpg" alt="Execu&ccedil;&atilde;o de Rotat&oacute;ria na Avenida Get&uacute;lio Vargas" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Execu&ccedil;&atilde;o de Rotat&oacute;ria na Avenida Get&uacute;lio Vargas</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1938" title="Recupera&ccedil;&atilde;o Asfaltica da Rua Miguel Dias">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_010219112250_eaab1a8691ce4265a6eecff702e9e8e1_jpg.jpg" alt="Recupera&ccedil;&atilde;o Asfaltica da Rua Miguel Dias" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Recupera&ccedil;&atilde;o Asfaltica da Rua Miguel Dias</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1910" title="Cal&ccedil;amento Estrada Principal e Cal&ccedil;adas do Bairro do Cruzeiro">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_010520111227_ec7bc8c5af34481799dfd7749d7f713e_jpg.jpg" alt="Cal&ccedil;amento Estrada Principal e Cal&ccedil;adas do Bairro do Cruzeiro" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento Estrada Principal e Cal&ccedil;adas do Bairro do Cruzeiro</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1901" title="Pavimenta&ccedil;&atilde;o Asfaltica Prolongamento da Avenida Senador Souza Naves">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_051218103836_809eea3e2fef43f8946b41664d1bb45a_jpg.jpg" alt="Pavimenta&ccedil;&atilde;o Asfaltica Prolongamento da Avenida Senador Souza Naves" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Pavimenta&ccedil;&atilde;o Asfaltica Prolongamento da Avenida Senador Souza Naves</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1862" title="Amplia&ccedil;&atilde;o do Posto de Sa&uacute;de S&atilde;o Roque do PInhal">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_010219111102_32828e874f8e4fb2b325ad13ab25e815_jpg.jpg" alt="Amplia&ccedil;&atilde;o do Posto de Sa&uacute;de S&atilde;o Roque do PInhal" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Amplia&ccedil;&atilde;o do Posto de Sa&uacute;de S&atilde;o Roque do PInhal</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1831" title="Pintura do Pr&eacute;dio onde funciona o Departamento de Educa&ccedil;&atilde;o, Conselho Tutelar, Emater e Banco Social">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_020718085515_3635701117061614361688795693632522747904000n_jpg.jpg" alt="Pintura do Pr&eacute;dio onde funciona o Departamento de Educa&ccedil;&atilde;o, Conselho Tutelar, Emater e Banco Social" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Pintura do Pr&eacute;dio onde funciona o Departamento de Educa&ccedil;&atilde;o, Conselho Tutelar, Emater e Banco Social</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1828" title="Constru&ccedil;&atilde;o da Cozinha Central ">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_220519153841_c8308ae2521242c39bd6c6e8efaef0d3_jpg.jpg" alt="Constru&ccedil;&atilde;o da Cozinha Central " />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Constru&ccedil;&atilde;o da Cozinha Central </p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1826" title="Recupera&ccedil;&atilde;o Asfaltica Avenida Paran&aacute; Sa&iacute;da para Carl&oacute;polis">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180618101533_3536071616870104147506487976989956532862976n_jpg.jpg" alt="Recupera&ccedil;&atilde;o Asfaltica Avenida Paran&aacute; Sa&iacute;da para Carl&oacute;polis" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Recupera&ccedil;&atilde;o Asfaltica Avenida Paran&aacute; Sa&iacute;da para Carl&oacute;polis</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1825" title="Cal&ccedil;amento Asfalto em Frente ao Gin&aacute;sio de Esportes Miguel D. Nicolelli">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180618101145_5eea54d3ff254bc5a6dc4602f6208722_jpg.jpg" alt="Cal&ccedil;amento Asfalto em Frente ao Gin&aacute;sio de Esportes Miguel D. Nicolelli" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento Asfalto em Frente ao Gin&aacute;sio de Esportes Miguel D. Nicolelli</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1824" title="Reurbaniza&ccedil;&atilde;o dos Passeios da Avenida Paran&aacute;">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_140618183534_352106571683292378455785870617736647016448n_jpg.jpg" alt="Reurbaniza&ccedil;&atilde;o dos Passeios da Avenida Paran&aacute;" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Reurbaniza&ccedil;&atilde;o dos Passeios da Avenida Paran&aacute;</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1823" title="Drenagem (Galerias e Bueiros), na Avenida Senador Souza Naves">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_090919135138_5a5295bfc8394ad7929b8c102e963ef0_jpg.jpg" alt="Drenagem (Galerias e Bueiros), na Avenida Senador Souza Naves" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Drenagem (Galerias e Bueiros), na Avenida Senador Souza Naves</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1820" title="Micro-&Ocirc;nibus para APAE do Munic&iacute;pio">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_140618180730_gd1406181148378530467b504940e3a2f91311fbb11d85jpg_jpg.jpg" alt="Micro-&Ocirc;nibus para APAE do Munic&iacute;pio" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Micro-&Ocirc;nibus para APAE do Munic&iacute;pio</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1817" title="Opera&ccedil;&atilde;o Tapa Buracos no Bairro Tr&ecirc;s Meninas">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_060618103753_753171cf36ae44d1a24d2503a76f895a_jpg.jpg" alt="Opera&ccedil;&atilde;o Tapa Buracos no Bairro Tr&ecirc;s Meninas" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Opera&ccedil;&atilde;o Tapa Buracos no Bairro Tr&ecirc;s Meninas</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1816" title="Obra de Galerias Pluviais na Avenida Get&uacute;lio Vargas/Pedro Soares/Dr.Lincoln Gra&ccedil;a/Miguel Dias">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_210618143828_22fdd5d8864c4c0cae0c923ba15fac06_jpg.jpg" alt="Obra de Galerias Pluviais na Avenida Get&uacute;lio Vargas/Pedro Soares/Dr.Lincoln Gra&ccedil;a/Miguel Dias" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra de Galerias Pluviais na Avenida Get&uacute;lio Vargas/Pedro Soares/Dr.Lincoln Gra&ccedil;a/Miguel Dias</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1813" title="Constru&ccedil;&atilde;o Super Creche Bairro Asa Branca">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_260518204829_3371428916649701936213377411775060697939968n_jpg.jpg" alt="Constru&ccedil;&atilde;o Super Creche Bairro Asa Branca" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Constru&ccedil;&atilde;o Super Creche Bairro Asa Branca</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1809" title="Constru&ccedil;&atilde;o de Ponte Estrada Jo&aacute;/Antena (Ponte do Bambu)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_020718084818_3647442817105224690661094176765724385083392n_jpg.jpg" alt="Constru&ccedil;&atilde;o de Ponte Estrada Jo&aacute;/Antena (Ponte do Bambu)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Constru&ccedil;&atilde;o de Ponte Estrada Jo&aacute;/Antena (Ponte do Bambu)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1808" title="Cal&ccedil;amento com lajotas Sextavadas e coloca&ccedil;&atilde;o de meio fio no prolongamento da Rua Herculano Chaves Madureira">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_140518181630_3255754616535560447627524297579452159754240n_jpg.jpg" alt="Cal&ccedil;amento com lajotas Sextavadas e coloca&ccedil;&atilde;o de meio fio no prolongamento da Rua Herculano Chaves Madureira" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento com lajotas Sextavadas e coloca&ccedil;&atilde;o de meio fio no prolongamento da Rua Herculano Chaves Madureira</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1804" title="Cal&ccedil;amento com Lajotas Sextavadas e meio fio prolongamento das Ruas Jos&eacute; Joaquim Correia e Corn&eacute;lio Bagatim">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_280418161611_3128658616352537399263162427475314805309440n_jpg.jpg" alt="Cal&ccedil;amento com Lajotas Sextavadas e meio fio prolongamento das Ruas Jos&eacute; Joaquim Correia e Corn&eacute;lio Bagatim" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento com Lajotas Sextavadas e meio fio prolongamento das Ruas Jos&eacute; Joaquim Correia e Corn&eacute;lio Bagatim</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1799" title="Cal&ccedil;amento com Pedras Irregulares Estrada Cruzeiro/Jo&aacute;">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_010520111708_39cb8d3b08da487e909b122ee56b44e2_jpg.jpg" alt="Cal&ccedil;amento com Pedras Irregulares Estrada Cruzeiro/Jo&aacute;" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento com Pedras Irregulares Estrada Cruzeiro/Jo&aacute;</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1795" title="Recupera&ccedil;&atilde;o, Readequa&ccedil;&atilde;o e Constru&ccedil;&atilde;o de Ponte da Estrada Rural do Bairro Pedreira">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_280418164800_314451288408916694281461923934126411350016n_jpg.jpg" alt="Recupera&ccedil;&atilde;o, Readequa&ccedil;&atilde;o e Constru&ccedil;&atilde;o de Ponte da Estrada Rural do Bairro Pedreira" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Recupera&ccedil;&atilde;o, Readequa&ccedil;&atilde;o e Constru&ccedil;&atilde;o de Ponte da Estrada Rural do Bairro Pedreira</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1794" title="Cal&ccedil;amento com Lajotas Sextavadas, meio fio no final da Rua Bar&atilde;o do Rio Branco">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_210318085824_2949648616000462934470618243285685595799552n_jpg.jpg" alt="Cal&ccedil;amento com Lajotas Sextavadas, meio fio no final da Rua Bar&atilde;o do Rio Branco" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento com Lajotas Sextavadas, meio fio no final da Rua Bar&atilde;o do Rio Branco</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1793" title="Revitaliza&ccedil;&atilde;o da Pra&ccedil;a Central de Joaquim T&aacute;vora">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_130219100126_4824dcad42bf487e9ea462a82fbbe9e4_jpg.jpg" alt="Revitaliza&ccedil;&atilde;o da Pra&ccedil;a Central de Joaquim T&aacute;vora" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Revitaliza&ccedil;&atilde;o da Pra&ccedil;a Central de Joaquim T&aacute;vora</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1792" title="Ve&iacute;culos Novos para sa&uacute;de &Ocirc;nibus e Ambul&acirc;ncia; Obras Trator e Caminh&atilde;o de Lixo Recicl&aacute;vel">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_150318184155_2919709015945362573313986898044504775852032n_jpg.jpg" alt="Ve&iacute;culos Novos para sa&uacute;de &Ocirc;nibus e Ambul&acirc;ncia; Obras Trator e Caminh&atilde;o de Lixo Recicl&aacute;vel" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Ve&iacute;culos Novos para sa&uacute;de &Ocirc;nibus e Ambul&acirc;ncia; Obras Trator e Caminh&atilde;o de Lixo Recicl&aacute;vel</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1789" title="Cal&ccedil;amento Lajotas Sextavadas Prolongamento Rua:Dr.Lincoln Gra&ccedil;a (Pr&oacute;ximo ao Parque)">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_120318155828_image_1_png.png" alt="Cal&ccedil;amento Lajotas Sextavadas Prolongamento Rua:Dr.Lincoln Gra&ccedil;a (Pr&oacute;ximo ao Parque)" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento Lajotas Sextavadas Prolongamento Rua:Dr.Lincoln Gra&ccedil;a (Pr&oacute;ximo ao Parque)</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1783" title="Reforma do Vel&oacute;rio Municipal">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_180218102335_2775254815658692801980962646700039071078360n_jpg.jpg" alt="Reforma do Vel&oacute;rio Municipal" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Reforma do Vel&oacute;rio Municipal</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1768" title="Visita do Presidente da Sanepar Mounir a nova Esta&ccedil;&atilde;o de Tratamento de Esgoto de Joaquim T&aacute;vora">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_061117165252_109667dc57c94aad991148e58e71686d_jpg.jpg" alt="Visita do Presidente da Sanepar Mounir a nova Esta&ccedil;&atilde;o de Tratamento de Esgoto de Joaquim T&aacute;vora" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Visita do Presidente da Sanepar Mounir a nova Esta&ccedil;&atilde;o de Tratamento de Esgoto de Joaquim T&aacute;vora</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1764" title="Cal&ccedil;amento com Lajotas Sextavadas, Rua Sete de Setembro">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_241017204449_2268805014564039344779657912518671947471782n_jpg.jpg" alt="Cal&ccedil;amento com Lajotas Sextavadas, Rua Sete de Setembro" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento com Lajotas Sextavadas, Rua Sete de Setembro</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1762" title="Constru&ccedil;&atilde;o de Parque, Campo de Futebol Society e Pista Skate Pr&oacute;ximo a Esta&ccedil;&atilde;o Ferrovi&aacute;ria">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_220518175324_3311497916609000606950178136528689996234752n_jpg.jpg" alt="Constru&ccedil;&atilde;o de Parque, Campo de Futebol Society e Pista Skate Pr&oacute;ximo a Esta&ccedil;&atilde;o Ferrovi&aacute;ria" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Constru&ccedil;&atilde;o de Parque, Campo de Futebol Society e Pista Skate Pr&oacute;ximo a Esta&ccedil;&atilde;o Ferrovi&aacute;ria</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1758" title="Cal&ccedil;amento com Lajotas Sextavadas, meio fio e Cal&ccedil;adas Rua das Bananeiras Bairro S&atilde;o Sebasti&atilde;o">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_140917214330_2172855414235291744321081416399787086430492n_jpg.jpg" alt="Cal&ccedil;amento com Lajotas Sextavadas, meio fio e Cal&ccedil;adas Rua das Bananeiras Bairro S&atilde;o Sebasti&atilde;o" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento com Lajotas Sextavadas, meio fio e Cal&ccedil;adas Rua das Bananeiras Bairro S&atilde;o Sebasti&atilde;o</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1755" title="Local Onde Ser&atilde;o Constru&iacute;das 67 casas Populares">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_130917160518_3cede9b08ed04afc96728cb5a3d667e1_jpg.jpg" alt="Local Onde Ser&atilde;o Constru&iacute;das 67 casas Populares" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Local Onde Ser&atilde;o Constru&iacute;das 67 casas Populares</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1750" title="Constru&ccedil;&atilde;o de Ponte Bairro Col&ocirc;nia S&atilde;o Miguel">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_071017093751_cc3ec714335e4ea39324241c66dae4a1_jpg.jpg" alt="Constru&ccedil;&atilde;o de Ponte Bairro Col&ocirc;nia S&atilde;o Miguel" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Constru&ccedil;&atilde;o de Ponte Bairro Col&ocirc;nia S&atilde;o Miguel</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1743" title="Recupera&ccedil;&atilde;o da Estrada Rural da &Aacute;gua da Limeira">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_060917153758_2143027714172412383942351778297363532817191n_jpg.jpg" alt="Recupera&ccedil;&atilde;o da Estrada Rural da &Aacute;gua da Limeira" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Recupera&ccedil;&atilde;o da Estrada Rural da &Aacute;gua da Limeira</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1732" title="Pavimenta&ccedil;&atilde;o Distrito do S&atilde;o Roque do Pinhal com Lajotas Sextavadas">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_160220193906_img6476_jpg.JPG" alt="Pavimenta&ccedil;&atilde;o Distrito do S&atilde;o Roque do Pinhal com Lajotas Sextavadas" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Pavimenta&ccedil;&atilde;o Distrito do S&atilde;o Roque do Pinhal com Lajotas Sextavadas</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1720" title="Recupera&ccedil;&atilde;o da Estrada Rural que liga Joaquim T&aacute;vora ao Jo&aacute;/Antena">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_220817152312_473746c2fe10462aa394cbc35bfa9ecd_jpg.jpg" alt="Recupera&ccedil;&atilde;o da Estrada Rural que liga Joaquim T&aacute;vora ao Jo&aacute;/Antena" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Recupera&ccedil;&atilde;o da Estrada Rural que liga Joaquim T&aacute;vora ao Jo&aacute;/Antena</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1704" title="Recape e recupera&ccedil;&atilde;o asf&aacute;ltica ruas do centro da cidade.">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_090817092133_3c7eff9758cd405a99bba4b980f033be_jpg.jpg" alt="Recape e recupera&ccedil;&atilde;o asf&aacute;ltica ruas do centro da cidade." />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Recape e recupera&ccedil;&atilde;o asf&aacute;ltica ruas do centro da cidade.</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1409" title="Troca de ilumina&ccedil;&atilde;o Bairro Vila Nova">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_040216151002_iluminacao_vila_nova_2_jpg.jpg" alt="Troca de ilumina&ccedil;&atilde;o Bairro Vila Nova" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Troca de ilumina&ccedil;&atilde;o Bairro Vila Nova</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1408" title="Obra de Reparo de Lajotas Bairro Vila Nova">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_040216160249_rest_lajotas_vila_novas_6_jpg.jpg" alt="Obra de Reparo de Lajotas Bairro Vila Nova" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra de Reparo de Lajotas Bairro Vila Nova</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1407" title="Obra Cobertura Quadra Escola S&atilde;o Sebasti&atilde;o">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_110216091009_img0577_jpg.jpg" alt="Obra Cobertura Quadra Escola S&atilde;o Sebasti&atilde;o" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra Cobertura Quadra Escola S&atilde;o Sebasti&atilde;o</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1406" title="Obra de Pintura Pr&eacute;dio Prefeitura">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_040216160910_pintura_prefeitura_3_jpg.jpg" alt="Obra de Pintura Pr&eacute;dio Prefeitura" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra de Pintura Pr&eacute;dio Prefeitura</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1405" title="Obra Constru&ccedil;&atilde;o de 42 Casas Populares">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_190917100355_972257fbf1884680ba95b179ddfc49e9_jpg.jpg" alt="Obra Constru&ccedil;&atilde;o de 42 Casas Populares" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra Constru&ccedil;&atilde;o de 42 Casas Populares</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1404" title="Obra de cal&ccedil;amento Ruas destru&iacute;das pelo excesso de chuva ">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_040216161859_rest__ruas_danif__pelas_chuvas_5_jpg.jpg" alt="Obra de cal&ccedil;amento Ruas destru&iacute;das pelo excesso de chuva " />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra de cal&ccedil;amento Ruas destru&iacute;das pelo excesso de chuva </p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1403" title="Replantio de &agrave;rvores">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_040216162006_replatiu_de_avores_4_jpg.jpg" alt="Replantio de &agrave;rvores" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Replantio de &agrave;rvores</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1402" title="Obra de amplia&ccedil;&atilde;o de 4500 mts Rede de &Aacute;gua Bairro Rancho Alegre">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_040216162157_rancho_alegre_2_jpg.jpg" alt="Obra de amplia&ccedil;&atilde;o de 4500 mts Rede de &Aacute;gua Bairro Rancho Alegre" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra de amplia&ccedil;&atilde;o de 4500 mts Rede de &Aacute;gua Bairro Rancho Alegre</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1401" title="Obra de Perfura&ccedil;&atilde;o de Po&ccedil;o Artesiano Bairro Antena e Ceboleiro">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_040216163743_poco_artesiano_antena_5_jpg.jpg" alt="Obra de Perfura&ccedil;&atilde;o de Po&ccedil;o Artesiano Bairro Antena e Ceboleiro" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra de Perfura&ccedil;&atilde;o de Po&ccedil;o Artesiano Bairro Antena e Ceboleiro</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1400" title="Obra de Pavimenta&ccedil;&atilde;o e Cal&ccedil;ada Bairro Vista Bella">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_040216164000_asfalto_vista_bela_6_jpg.jpg" alt="Obra de Pavimenta&ccedil;&atilde;o e Cal&ccedil;ada Bairro Vista Bella" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra de Pavimenta&ccedil;&atilde;o e Cal&ccedil;ada Bairro Vista Bella</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1399" title="Trevo de acesso Greem Valle">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_050216090613_trevo_guapirama_1_jpg.jpg" alt="Trevo de acesso Greem Valle" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Trevo de acesso Greem Valle</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1396" title="Obra de Cal&ccedil;adas S&atilde;o Roque do Pinhal">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_110216093227_obras_020216_018_jpg.jpg" alt="Obra de Cal&ccedil;adas S&atilde;o Roque do Pinhal" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra de Cal&ccedil;adas S&atilde;o Roque do Pinhal</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1393" title="Obra Posto de Sa&uacute;de do Jo&aacute;">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_110216094321_obras_020216_048_jpg.jpg" alt="Obra Posto de Sa&uacute;de do Jo&aacute;" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra Posto de Sa&uacute;de do Jo&aacute;</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1392" title="Obras de Tapa Buracos Asfalto">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_110216091454_img20151117114659136_jpg.jpg" alt="Obras de Tapa Buracos Asfalto" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obras de Tapa Buracos Asfalto</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1391" title="Obra de Ponte Bairro Batateiro">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290116103311_1_091_jpg.jpg" alt="Obra de Ponte Bairro Batateiro" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra de Ponte Bairro Batateiro</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1390" title="Obra de Ponte Bairro &Aacute;gua Verde">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290116102921_1_107_jpg.jpg" alt="Obra de Ponte Bairro &Aacute;gua Verde" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra de Ponte Bairro &Aacute;gua Verde</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1389" title="Obra Galeria Fluvial e Esgoto S&atilde;o Roque do Pinhal">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290116102618_coruja_5_jpg.jpg" alt="Obra Galeria Fluvial e Esgoto S&atilde;o Roque do Pinhal" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra Galeria Fluvial e Esgoto S&atilde;o Roque do Pinhal</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1388" title="Obra Galeria Fluvial Bairro S&atilde;o Sebasti&atilde;o">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290116101642_manilhas_para_galerias_avenida_009_jpg.jpg" alt="Obra Galeria Fluvial Bairro S&atilde;o Sebasti&atilde;o" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Obra Galeria Fluvial Bairro S&atilde;o Sebasti&atilde;o</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1387" title="Nova Farm&aacute;cia Posto de Sa&uacute;de Central">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290116094842_img20150624wa0033_jpg.jpg" alt="Nova Farm&aacute;cia Posto de Sa&uacute;de Central" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Nova Farm&aacute;cia Posto de Sa&uacute;de Central</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1386" title="Reforma cal&ccedil;adas,banheiros,cadeiras, rede de esgoto do CENTRO DE EVENTOS">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290116094605_reformas_16_jpg.jpg" alt="Reforma cal&ccedil;adas,banheiros,cadeiras, rede de esgoto do CENTRO DE EVENTOS" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Reforma cal&ccedil;adas,banheiros,cadeiras, rede de esgoto do CENTRO DE EVENTOS</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1385" title="Cal&ccedil;amento estrada Pinhalzinho">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290116094056_obras_9_jpg.jpg" alt="Cal&ccedil;amento estrada Pinhalzinho" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Cal&ccedil;amento estrada Pinhalzinho</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1384" title="In&iacute;cio e T&eacute;rmino Cal&ccedil;amento com Pedras Irregulares Bairro do 40 de Baixo">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290116093459_obras_62_jpg.jpg" alt="In&iacute;cio e T&eacute;rmino Cal&ccedil;amento com Pedras Irregulares Bairro do 40 de Baixo" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">In&iacute;cio e T&eacute;rmino Cal&ccedil;amento com Pedras Irregulares Bairro do 40 de Baixo</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ovb0&id=1383" title="Estrada Ca&ccedil;a e Pesca - Patrulha do Campo">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/123/tb_290116092702_obras_76_jpg.jpg" alt="Estrada Ca&ccedil;a e Pesca - Patrulha do Campo" />
+                            <div>
+                                <p class="acessibilidade" style="color: #af1b1b; font-weight: bold; font-size: 11pt; text-align: center;">Estrada Ca&ccedil;a e Pesca - Patrulha do Campo</p>
+                            </div>
+                        </a>
+                    </li>
+                            </ul>
+        </div>
+        <a class="buttons prev" href="#"></a>
+    </div>
+</div>
+<div>
+    <!-- <a href="http://www.controlemunicipal.com.br/inga/sistema/arquivos/123/010421151106_denuncias_de_fura_fila_joaquim_tavora_pdf.pdf" target="_blank">
+        <img src="images/denuncia.png" alt="" style="width: 200px;margin: 30px 0 0 10px; height: 168px; object-fit: contain;">
+    </a>
+
+    <a href=" http://www.ingadigital.com.br/transparencia/index.php?id_cliente=123&sessao=b08d487fadvcb0" target="_blank">
+        <img src="images/vacina_covid.png" alt="" style="width: 200px;margin: 30px 0 0 10px; height: 168px; object-fit: contain;">
+    </a>
+
+    <a href="http://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1430339" target="_blank">
+        <img src="images/decretos.png" alt="" style="width: 200px;margin: 30px 0 0 10px; height: 168px; object-fit: contain;">
+    </a>
+
+    <a href="http://www.controlemunicipal.com.br/inga/sistema/arquivos/123/240521090516_disque_denuncia_jpeg.jpeg" target="_blank">
+        <img src="images/Disque_denuncia_covid.png" alt="" style="width: 200px;margin: 30px 0 0 10px; height: 168px; object-fit: contain;">
+    </a>
+
+    <a href="https://drive.google.com/drive/folders/1vzVNdnnXvlXbP1poTWtJfvpS4Q33_yuu" target="_blank">
+        <img src="images/plano_diretor.jpeg" alt="" style="width: 200px;margin: 30px 0 0 10px; height: 200px; object-fit: contain;">
+    </a>
+    <a href="https://drive.google.com/drive/folders/1vzVNdnnXvlXbP1poTWtJfvpS4Q33_yuu" target="_blank">
+        <img src="images/disque_denuncia covid.png" alt="" style="width: 238px;margin: 30px 0 0 10px; height: 200px; object-fit: contain;">
+    </a> -->
+    <!-- <a title="Acesse a sala do empreendedor" href="http://www.salasdoempreendedor.com.br/consulta.php?cidade=113" target="_blank">
+        <img alt="Sala do Empreendedor" style="width: 200px" src="https://www.joaquimtavora.pr.gov.br/images/sala_empreendedor.png" />
+    </a>
+
+    <a href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/radar-da-transparencia-publica.html" target="_blank">
+        <img src="images/radar-joaquim.png" alt="" style="width: 238px; height: 186px; object-fit: contain;">
+    </a>
+
+    <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=123&sessao=cb48eb91e3elcb" style="width:200px" target="_blank">
+				<img alt="Esucacao" style="margin-bottom: 15px; margin-left: 10px;width: 200px;" src="https://www.joaquimtavora.pr.gov.br/images/educacao.png" />
+			</a> -->
+
+</div>	</div>
+
+</div>
+
+<!-- <div>
+        <a href="http://www.controlemunicipal.com.br/inga/sistema/arquivos/123/010421151106_denuncias_de_fura_fila_joaquim_tavora_pdf.pdf" target="_blank">
+          <img src="images/denuncia.png" alt="" style="width: 400px;margin: 30px 0 0 10px;">
+        </a>
+
+        <a href=" http://www.ingadigital.com.br/transparencia/index.php?id_cliente=123&sessao=b08d487fadvcb0" target="_blank">
+          <img src="images/vacina_covid.png" alt="" style="width: 400px;margin: 30px 0 0 10px;">
+        </a>
+
+        <br>
+
+		<a href="http://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368vfb0&id=1426575" target="_blank">
+          <img src="images/decretos.png" alt="" style="width: 200px;margin: 30px 0 0 10px;">
+        </a>
+
+		<a href="http://www.controlemunicipal.com.br/inga/sistema/arquivos/123/240521090516_disque_denuncia_jpeg.jpeg" target="_blank">
+          <img src="images/Disque_denuncia_covid.png" alt="" style="width: 200px;margin: 30px 0 0 10px;">
+        </a>
+
+</div> -->
+<div style="clear: both;"></div>
+<div style="clear: both; height: 15px;"></div>
+<div style="width: 100%; height: 40px; background: #236d45;">
+	<p class="acessibilidade" style="color: #FFF; text-align: center; font-size: 14pt; vertical-align: middle; padding-top: 12px;">
+		Hor&aacute;rio de Atendimento: Segunda a Sexta, das 7h30 as 11h30 e das 13h as 17h	</p>
+</div>
+<div id="rodape_geral">
+	<div id="rodape">
+		<a href="https://www.joaquimtavora.pr.gov.br" id="logo_rodape"></a>
+		<div id="endereco">
+			<p class="acessibilidade"><img src="images/ico_localizacao.png" />Rua:Jo&atilde;o Rodrigues de Almeida n&ordm; 387  - S&atilde;o Lucas - 86455-000 - JOAQUIM TAVORA - Paran&aacute;</p>
+		</div>
+		<div id="telefone">
+			<p class="acessibilidade"><img src="images/ico_telefone.png" />(43)3559-1122 / (43)988333750 / (43)988328539 / (43)988334579 / (43) 3559-1810 (Ouvidoria Geral) &nbsp;&nbsp;<img src="images/ico_webmail.png" /></p>
+		</div>
+		<a href="http://www.ingadigital.com.br" target="_blank" id="logo_inga" title="Ing&aacute; Digital Ltda. - &quot;O seu sistema onde voc&ecirc; estiver!&quot;"></a>
+	</div>
+</div>
+<div style="clear: both;"></div>
+
+<div class="mapa_site">
+	<p class="btn-mapa" style="cursor: pointer;">
+		MAPA DO SITE
+		<i class="fa fa-chevron-down"></i>
+	</p>
+</div>
+<div id="links_rodape_geral" class="mapas" style="display: none;">
+	<div id="links_rodape">
+		<table style="width: 100%;">
+			<tr class="acessibilidade">
+				<td style="width: 16%;"><strong>GOVERNO ATUAL</strong></td>
+				<td style="width: 16%;"><strong>SECRETARIAS</strong></td>
+				<td style="width: 16%;"><strong>O MUNIC&Iacute;PIO</strong></td>
+				<td colspan="2"><strong style="width: 95%;">SERVI&Ccedil;OS</strong></td>
+				<td style="width: 16%;"><strong>IMPRENSA</strong></td>
+			</tr>
+			<tr>
+				<td>&nbsp;</td>
+			</tr>
+			<tr>
+				<td>
+					<ul>
+						<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a a Prefeito</a></li>
+						<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368gab0">Composi&ccedil;&atilde;o da C&acirc;mara</a></li>
+						<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+					</ul>
+				</td>
+				<td>
+					<ul>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3174">Educa&ccedil;&atilde;o</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3175">Sa&uacute;de</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3377">Urbanismo, Obras P&uacute;blicas, Transporte e Via&ccedil;&atilde;o</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3379">Esporte, Lazer e Turismo </a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3380">Assist&ecirc;ncia Social </a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3842">Administra&ccedil;&atilde;o e Fazenda</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3843">Assessoria Jur&iacute;dica do Gabinete</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3844">Gabinete </a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=3938">Ind&uacute;stria, Com&eacute;rcio,Habita&ccedil;&atilde;o e Inova&ccedil;&atilde;o</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=4034">SIM/POA</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368svb0&id=4165">Agricultura </a></li>
+											</ul>
+				</td>
+				<td>
+					<ul>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1691">ASPECTOS EDUCACIONAIS</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1557">ASPECTOS GEOGR&Aacute;FICOS</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1570">ASPECTOS HIST&Oacute;RICOS DO MUNIC&Iacute;PIO</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1688">ASPECTOS POPULACIONAIS E SOCIOECON&Ocirc;MICOS</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1689">ASPECTOS SOCIOCULTURAIS</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1690">CULTURA E EVENTOS</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1558">Demografia</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1559">Etimologia</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1687">Prefeitos</a></li>
+													<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ncb0&id=1686">S&Iacute;MBOLOS MUNICIPAIS</a></li>
+											</ul>
+				</td>
+				<td>
+					<ul>
+						<!-- <li><a class="acessibilidade" href="Resource id #9" target="_blank">Transpar&ecirc;ncia</a></li>
+							<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b0546033683mb0" target="_self">Licita&ccedil;&otilde;es</a></li>
+							<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ljb0" target="_self">Legisla&ccedil;&atilde;o</a></li>
+							<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368csb0" target="_self">Concursos</a></li>
+							<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368obb0">Obras</a></li>
+							<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368hlb0">Hospitais e Postos</a></li>
+							<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368elb0">Escolas Municipais</a></li> -->
+						<!-- <li><a class="acessibilidade" href="https://joaquimtavora.atende.net/autoatendimento/servicos/carta-de-servicos" target="_blank">Carta de Servi&ccedil;os</a></li> -->
+
+													<li>
+								<a class="acessibilidade" href="https://joaquimtavora.atende.net/autoatendimento" target="_blank"> Autoatendimento - Cidad&atilde;o </a>
+							</li>
+													<li>
+								<a class="acessibilidade" href="https://joaquimtavora.atende.net/autoatendimento/servicos/e-corte-e-poda-de-arvore" target="_blank"> Corte e Poda de &Aacute;rvore </a>
+							</li>
+													<li>
+								<a class="acessibilidade" href="https://joaquimtavora.atende.net/autoatendimento/servicos/e-troca-de-lampada-iluminacao-publica" target="_blank"> Troca de L&acirc;mpada - Ilumina&ccedil;&atilde;o P&uacute;blica </a>
+							</li>
+						
+						<!--  -->
+					</ul>
+				</td>
+				<td>
+					<ul>
+						<li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368ctb0" target="_self">Fale Conosco</a></li>
+						<!-- <li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li> -->
+						<li><a class="acessibilidade" href="https://joaquimtavora.atende.net/autoatendimento/servicos/ouvidoria-municipal/" target="_blank">Ouvidoria</a></li>
+						<!-- <li><a class="acessibilidade" href="https://www.joaquimtavora.pr.gov.br/index.php?sessao=b054603368b0">Controladoria</a></li> -->
+					</ul>
+				</td>
+			</tr>
+		</table>
+	</div>
+</div>
+<script>
+	document.addEventListener("DOMContentLoaded", function() {
+		const btnMapa = document.querySelector(".btn-mapa");
+		const divMapas = document.querySelector(".mapas");
+
+		btnMapa.addEventListener("click", function() {
+			if (divMapas.style.display === "none" || divMapas.style.display === "") {
+				divMapas.style.display = "block"; // Mostra a div
+			} else {
+				divMapas.style.display = "none"; // Oculta a div
+			}
+		});
+	});
+
+	$(document).ready(function() {
+		$(".btn-mapa").click(function() {
+			$(".mapas").toggle(); // Alterna entre mostrar e esconder a div
+		});
+	});
+</script>
+
+<div id="popup_deiss">
+
+	<a href="#" onclick="jQuery('#popup_deiss').hide('slow')" id="fechar_popup_deiss" title="Fechar"><strong>X</strong></a>
+
+	<h2 style="color: #606060;padding: 15px 0 0 15px;">DEISS</h2>
+
+	<p>&nbsp;</p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="https://www.joaquimtavora.pr.gov.br/arquivos/DECRETO  3.115 - REGULAMENTO NOTA FISCAL ELETRONICA.pdf" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Decreto Regulamentador dos sistemas NFS-e e DEISS</strong></a></p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="https://www.joaquimtavora.pr.gov.br/arquivos/DECRETO 3.116 - REGULAMENTO MANUAIS DE PROCEDIMENTOS.pdf" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Decreto Regulamentador dos Manuais de Procedimentos</strong></a></p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="https://www.joaquimtavora.pr.gov.br/arquivos/DECRETO 3.117 - SERVICOS WEB ISSQN.pdf" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Decreto Regulamentador dos WebServices</strong></a></p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="https://www.joaquimtavora.pr.gov.br/arquivos/Solucao ISS - Manual_Procedimentos_DEISS_JoaquimTavora.pdf" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Manual de Procedimentos do sistema DEISS</strong></a></p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="http://45.160.238.251:8484/deiss/" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Acesse o sistema</strong></a></p>
+</div>
+
+<div id="popup_nfse">
+
+	<a href="#" onclick="jQuery('#popup_nfse').hide('slow')" id="fechar_popup_nfse" title="Fechar"><strong>X</strong></a>
+
+	<h2 style="color: #606060;padding: 15px 0 0 15px;">NFSE</h2>
+
+	<p>&nbsp;</p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="https://www.joaquimtavora.pr.gov.br/arquivos/nfse/DECRETO  3.115 - REGULAMENTO NOTA FISCAL ELETRONICA.pdf" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Decreto Regulamentador dos sistemas NFS-e e DEISS</strong></a></p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="https://www.joaquimtavora.pr.gov.br/arquivos//nfse/DECRETO 3.116 - REGULAMENTO MANUAIS DE PROCEDIMENTOS.pdf" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Decreto Regulamentador dos Manuais de Procedimentos</strong></a></p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="https://www.joaquimtavora.pr.gov.br/arquivos/nfse/DECRETO 3.117 - SERVICOS WEB ISSQN.pdf" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Decreto Regulamentador dos WebServices</strong></a></p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="https://www.joaquimtavora.pr.gov.br/arquivos//nfse/Solucao ISS - Manual_Procedimentos_NFS-e_Versao 2.02_JoaquimTavora.pdf" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Manual de Procedimentos do sistema NFS-e</strong></a></p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="https://youtu.be/Wvxw90ASCRU" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Como emitir uma NFS-e </strong></a></p>
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;"><a href="http://45.160.238.251:8585/NFSe.Portal/" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/disquete.jpg" /><strong>Acesse o sistema</strong></a></p>
+</div>
+
+<div id="popup_transparencia">
+
+	<a href="#" onclick="jQuery('#popup_transparencia').hide('slow')" id="fechar_popup_transparencia" title="Fechar"><strong>X</strong></a>
+
+	<h2 style="color: #606060;padding: 15px 0 0 15px;">Aviso</h2>
+
+	<p>&nbsp;</p>
+	<p style="font-size: 14pt;">Devido &agrave; manuten&ccedil;&atilde;o e troca de nosso servidor, pode ocasionar o mal funcionamento do Portal, estamos trabalhando para regularizar o mais r&aacute;pido poss&iacute;vel. Desculpe pelo transtorno.</p>
+
+	<p style="font-size: 14pt; padding: 15px 0 0 15px;">
+		<a href="Resource id #9" target="_blank"><strong type="button" class="btn btn-primary" style="font-size: 14pt;">Seguir para o Portal da Transpar&ecirc;ncia</strong></a>
+	</p>
+
+</div>
+
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/assets/js/jquery.min.js"></script>
+<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+<script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+<script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+
+<script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/assets/flash/js/jquery.flashy.min.js"></script>
+<script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/assets/flash/js/jquery.flashy.js"></script>
+
+<!-- ACESSIBILIDADE -->
+<!-- <script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/assets/js/alterar-contraste.js"></script> -->
+<script src="https://www.joaquimtavora.pr.gov.br/assets/js/fonte.js"></script>
+<!-- ACESSIBILIDADE -->
+
+<link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+<script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/js/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/js/owl.carousel.min.js"></script>
+<script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/js/bootstrap-dropdownhover.min.js"></script>
+<script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/js/inga_lightbox.js"></script>
+<script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/js/lightbox.js"></script>
+<script type="text/javascript" src="https://www.joaquimtavora.pr.gov.br/js/rafaelmln_acessibilidade.js"></script>
+
+<script type="text/javascript" src="">
+	/*Iniciação e configuração da biblioteca de acessibilidade*/
+	$(document).ready(function() {
+		$('header').rafaelmln_acessibilidade({
+			'color': '#fff', //cor dos textos
+			'background': 'transparent', //cor de fundo da barra de acessibilidade
+			'item_menuprincipal': true, //adicionar ou não item de acesso rápido ao menu [true|false]
+			'elemento_menuprincipal': '#menu ul>li>a', //caso o item de acesso rápido ao menu seja requerido, indicar ...
+			'item_busca': false, //adicionar ou não item de acesso rápido a busca do site [true|false]
+			'item_conteudocentral': true, //adicionar ou não item de acesso rápido ao conteúdo principal do site [true|false]
+			'item_altocontraste': true, //adicionar ou não item de alto contraste [true|false]
+			'elemento_busca': '#ipt-pesquisa',
+			'elemento_conteudocentral': '.icones-centro',
+			'estilo_altocontraste': 'https://www.joaquimtavora.pr.gov.br/css/contraste.css',
+		});
+	});
+</script>
+
+<div vw class="enabled">
+	<div vw-access-button class="active"></div>
+	<div vw-plugin-wrapper>
+		<div class="vw-plugin-top-wrapper"></div>
+	</div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+	new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+
+</body>
+
+</html>

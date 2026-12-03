@@ -1,0 +1,2080 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+    <link href="/site/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Prefeitura de Santa B&#225;rbara do Sul - RS</title>
+		<meta name="description" content="Prefeitura de Santa B&#225;rbara do Sul - RS" />
+		<meta name="keywords" content="Prefeitura de Santa B&#225;rbara do Sul - RS, Prefeitura, rs.gov.br, abase, camara">
+    <meta name="robots" content="index,follow">
+
+    <link rel="shortcut icon" href="../../../Arquivos/340/brasao.png" type="image/png" />
+
+    <!-- Custom CSS -->
+    <link href="/site/Layout/css/custom.css" rel="stylesheet">
+    <!-- Color CSS -->
+    <link href="../../../Arquivos/340/custom.css" rel="stylesheet">
+    <!-- Mega Menu -->
+    <link href="/site/Layout/css/mega-menu.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap-theme.min.css" rel="stylesheet">
+    <!-- Materialize CSS -->
+    <link href="/site/Layout/css/materialize.css" rel="stylesheet">
+    
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Owl Slider -->
+    <link href="/site/Layout/css/owl.slider.css" rel="stylesheet">
+    <!-- Abase -->
+    <link href="/site/Layout/css/abase.css" rel="stylesheet">
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/mapsOpen/leaflet.css" rel="stylesheet">
+
+    <script src="/site/Layout/js/jquery-1.11.2.min.js"></script>
+    <script src="/site/Layout/js/jquery.prettyPhoto.js"></script>
+    <script src="/site/Layout/mapsOpen/leaflet.js"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-98880668-23", "auto");
+  ga("send", "pageview");
+
+</script>    <style>
+        #salvaContraste {
+            color: black;
+            height: 40px !important;
+            margin-left: 20px !important;
+        }
+
+        .searchBox {
+            padding: 0.05cm;
+        }
+    </style>
+</head>
+<body>
+
+    <!--  .searchBox { width: 50%; } -->
+    <!-- Main Wrapper Start -->
+    <div id="wrapper" class="wrapper">
+
+        <!-- Header Start -->
+        <div id="cp-header" class="cp-header">
+            <!-- BARRA DE ACESSIBILIDADE -->
+            <div class="cp-topbar" id="topo">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12 col-md-6 col-lg-5" style="padding-right:0px !important; padding-left: 0px !important">
+                            <ul class="toplinks">
+                                <li st class="waves-button" onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="fa fa-folder-o"></i> Ir para conteúdo</a></li>
+                                <li class="waves-button" onclick="rolar('menu');"><a href="javascript:void(0);"><i class="fa fa-bars "></i> Ir para menu</a></li>
+                                <li class="waves-button" onclick="rolar('footer');"><a href="javascript:void(0);"><i class="fa fa-angle-double-down"></i> Ir para rodapé</a></li>
+                                <li class="waves-button"><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-hand-paper-o"></i> Libras</a></li>
+								<li class="waves-button" id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-xs-3 col-sm-2 col-md-1" style="padding-right:0px !important; padding-left: 20px !important">
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="aumenta_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-plus"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="reduz_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-minus"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!--    <div class="col-xs-6 col-sm-6 col-md-5" style="padding-right:0px !important; padding-left: 0px !important">-->
+                        <div class="col-xs-9 col-sm-7 col-md-4" style="padding-right:0px !important; padding-left: 20px !important">
+                            <ul class="toplinks">
+                                <li class="waves-button" id="altocontraste"><a href="javascript:void(0);">ALTO CONTRASTE</a></li>
+                                    <li class="waves-button"><a href="/painel" target="_blank">ACESSO RESTRITO</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-2 col-md-1 col-lg-2 right" style="padding-right:0px !important; padding-left: 0px !important">
+                            <div class="searchBox">
+                                <form action="/site/Busca/Index" id="cse-search-box2">
+                                    <input type="hidden" name="cx" value="002068025997486153223:ojq-undmzze">
+                                    <input type="hidden" name="ie" value="UTF-8">
+
+                                    <!-- Pesquisa Google -->
+                                    <table>
+                                        <tr>
+                                            <td style="color: #000;">
+                                                <input class="input_pesquisa_google" type="text" placeholder="Buscar com Google" name="q" size="15" style="border-style: double;font-family: sans-serif;border-radius: 2px;border-width: 1px;border-color: #E8E8E8;padding: 0px;">
+                                            </td>
+                                            <td>
+                                                <input type="submit" name="sa" value="Ir" style="border: 1px double; padding-top: 2px; padding-bottom: 2px; padding-left: 15px; padding-right: 15px; margin-left: 5px; border-radius: 2px;">
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                </form>
+                            </div>
+                        </div>
+                        <!--   </div>-->
+
+
+                    </div>
+                </div>
+            </div>
+            <!-- FIM BARRA DE ACESSIBILIDADE -->
+            <!-- CABEÇALHO PREFITURA -->
+            <div class="cp-logo-row" style="padding:15px 0;">
+                <div class="container">
+                    <div class="row">
+                                <div class="col-md-2">
+                        <div class="logo">
+                            <a href="http://www.santabarbaradosul.rs.gov.br/site">
+                                <img class="brasao" src="/site/Brasoes/340/cabecalho.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS">
+                            </a>
+                        </div>
+                    </div>					
+                            <div class="col-md-10">
+                    <div class="col-md-12 no-padding">
+                        <h1 class="pull-right">Prefeitura de Santa B&#225;rbara do Sul - RS</h1>
+                    </div>
+
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+                                 Endereço: Av. Eduardo de Brito, Largo Ildefonso Gomes Moreira, 101, Bairro Cerutti.
+                        </h4>
+
+                    </div>
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+
+
+
+
+                                 Horário de Atendimento: 07:00 &#224;s 13:00
+
+                                 Telefone: Central (55) 9 2000 7948
+                        </h4>
+							
+
+                    </div>
+
+				
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <ul class="pull-right margin-off no-padding">
+							
+							<!-- covid mauricio 
+-->
+							                                                                                                                                                                                                                                                                                            <!-- <li class="">
+                                    <a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank"><img id="DevolveIcms" src="~/Layout/images/DEVOVEICMS.png" style="height:40px !important; margin-left:20px !important" /></a>
+                                </li> -->
+                                    <li class="">
+                                        <a href="/site/sic" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/acesso a informação.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+                                    <li class="">
+                                        <a href="/site/faleconosco" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/faleConosco.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+
+                                                            <li class="">
+                                    <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Licitacon.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                </li>
+														                                                                    <li class="">
+                                            <a href="https://sistema.ouvidorias.gov.br/publico/RS/SantaB%C3%A1rbaradoSul/Manifestacao/RegistrarManifestacao" target="_blank"><img src="/site/Layout/images/gallery/EOuv.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                        </li>
+                                    <li class="">
+                                        <a href="/site/ouvidoria" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Ouvidoria75.png" style="height:40px !important; margin-left:5px !important;" /></a>
+                                    </li>
+
+                                <li class=""><a href="https://www.facebook.com/profile.php?id=61571917567635" target="_blank"><i id="salvaContraste" class="fa fa-facebook" style="height:40px !important; margin-left:5px !important;"></i></a></li>
+                                                                                                                    <li class=""><a href="https://www.instagram.com/prefeiturasantabarbaradosul" target="_blank"><i id="salvaContraste" class="fa fa-instagram" style="height:40px !important; margin-left:5px !important;"></i></a></li>
+                                                    </ul>
+
+                    </div>
+                </div>
+                <!-- FIM col-md-10 -->
+            </div>
+        </div>
+    </div>
+    <!-- FIM CABEÇALHO PREFITURA -->
+    <!-- Mega Menu Start -->
+    <div class="cp-megamenu" id="menu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="cp-mega-menu">
+                        <label for="mobile-button"><i class="fa fa-bars"></i></label>
+                        <!-- mobile click button to show menu -->
+                        <input id="mobile-button" type="checkbox">
+                        <ul class="collapse main-menu">
+                            <!-- Brasão menor quando rola a pag
+                            <li class="slogo">
+                                <a href="javascript:void(0);" onclick="rolar('topo');">
+                                    <img src="~/Brasoes/340/menu.png" alt="">
+                                </a>
+                            </li>
+                                -->
+
+                            <li>
+                                <a href="http://www.santabarbaradosul.rs.gov.br/site">
+                                    Início
+                                </a>
+                            </li>
+
+							
+                                <li>
+                                    <a href="javascript:void(0);">COVID-19</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="/site/conteudos/3869-legislacao-covid-19">
+                                                            Legislação Covid-19
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://ti.saude.rs.gov.br/covid19/" target="_blank">
+                                                            Painel Coronavírus RS
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="" target="_blank">
+                                                            Painel Vacinação Estadual
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/vacinas-covid/278-transparen" target="_blank">
+                                                            Painel Vacinação Municipal
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/3870-plano-municipal-de-vacinacao">
+                                                            Plano Municipal de Vacinação
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="" target="_blank">
+                                                            Planos e ações iniciais
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="http://transparencia.abase.com.br/covid-19/%C3%87MudU4GjOJw=?modalidade=&amp;status=0&amp;mes=&amp;ano=&amp;finalidade=&amp;licitacao=&amp;covid=1&amp;tipo=" target="_blank">
+                                                            Portal da Transparência
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Cidade e Turismo</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/prefeitos" target="_self">
+                                                            Galeria de Prefeitos
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/438-historia">
+                                                            História
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/905-mapa-da-cidade">
+                                                            Mapa da cidade
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/pontos-turisticos" target="_self">
+                                                            Pontos Turísticos 
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Secretarias</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/874-passistecircncia-socialp" target="_self">
+                                                            Assistência Social
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/447-pfazendap" target="_self">
+                                                            Fazenda
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/448-pinduacute" target="_blank">
+                                                            Indústria e Comércio e Turismo
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/452-pobrasp" target="_self">
+                                                            Obras
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/450-psauacutedep" target="_blank">
+                                                            Saúde
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/451-pagricultu" target="_blank">
+                                                            Secretaria Municipal de Agricultura e Meio Ambiente
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/449-psecretaria-municipal-de-educaccedilatildeo-cultura-desporto-e-lazerp" target="_self">
+                                                            Secretaria Municipal de Educação, Cultura, Desporto e Lazer
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/446-padministraccedilatildeop" target="_blank">
+                                                            Secretarias de Administração
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Estrutura Administrativa</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/445-passessori" target="_self">
+                                                            Assessoria de Comunicação e Imprensa
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2606-assessoria-de-planejamento-e-desenvolvimento">
+                                                            Assessoria de Planejamento e Desenvolvimento
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/444-passessori" target="_blank">
+                                                            Assessoria Jurídica
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/442-chefia-de-gabinete">
+                                                            Chefia de Gabinete
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/440-pprefeito-municipalp" target="_blank">
+                                                            Prefeito Municipal
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/441-pvice-prefeito-municipalp" target="_blank">
+                                                            Vice-Prefeito Municipal
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">D&#250;vidas </a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/cartasservico" target="_self">
+                                                            Cartas de Serviço
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/895-coleta-de-lixo">
+                                                            Coleta de Lixo
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/876-lei-de-acesso-a-informacao">
+                                                            Lei de Acesso a Informação
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/894-licenciamento-ambiental">
+                                                            Licenciamento Ambiental
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/2605-pperguntas-frequentesp" target="_self">
+                                                            Perguntas frequentes
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/875-portal-transparecircncia">
+                                                            Portal Transpar&ecirc;ncia
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/5216-rpps---impas">
+                                                            RPPS - Impas
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/5079-psuporte-comprascontrataccedilotildeesp" target="_blank">
+                                                            Suporte Compras/Contratações
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Comunica&#231;&#227;o e Imprensa</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/1814-pidentidade-visual-prefeiturap" target="_self">
+                                                            Identidade Visual Prefeitura
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.youtube.com/channel/UCLzHXu1RebDJE4teE_S88Rg" target="_self">
+                                                            Web TV
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Contatos</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/439-pcontatosp" target="_self">
+                                                            Contatos
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                            <li class="search-bar">
+                                <i class="fa fa-search"></i>
+                                <ul class="" style="margin-top: 20px;">
+                                    <li>
+                                        <form method="get" action="/site/Pesquisa/Index">
+                                            <table>
+                                                <tr>
+                                                    <td>
+                                                        <input type="text" name="q" placeholder="Faça sua pesquisa aqui" required="required">
+                                                    </td>
+                                                    <td>
+                                                        <input type="submit" value="Pesquisar">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </form>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Mega Menu End -->
+</div>
+<!-- Header End -->
+<!-- Main Featured Slider -->
+    <div class="cp-banner-container">
+        <div class="owl-carousel owl-theme full-news-slider">
+
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Indefinido/2171953/6dt74joay3hfey4ulqev_fullbanner.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="https://www.prefeitura.pethos.com.br/cursos/index.php?fbclid=IwY2xjawS4iFRleHRuA2FlbQIxMABicmlkETFmWkkyVnRtYXFDSEg0OEJic3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHi02ZKU-i3V1BqO5mSR5PZFjwmVlnSFdKgyc2mA5MlTzPGC2_6bxTrKBrMIY_aem_jmN_3xrgLx-J6khsZKrqAA#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Indefinido/2147543/nvkzeystzmv5mz76kts2_bannercorreto_.jpg" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Indefinido/2117474/x1m0s0i7sdpun5epflrb_Coversandocomanossagente_FullBanner.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Concursos/2106728/o6nv9agvytfw3of0mln0_DefesaCivil2026_FulBannercopiar.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Indefinido/2146315/vujpe1e48a45fb0693iq_Cidadaolegal_fullbaner_1Sorteio.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Indefinido/2131166/fm6lon3hc47u6n299uzf_GestaoCidadecopiar.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Concursos/1970214/c3k5fdyzql25qbl8fepz_coletaceletivabannernovo.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Concursos/2076812/mwsbzkib8b17h4c1py90_BANNNERCIDADAO.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Concursos/1984720/d0l0ytjg567gnaoze1zm_BANNERCHIK.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Concursos/2069118/nyphj7xtqzrt6em2x40n_BANNERREURB.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Concursos/1969745/y0p5qk1tetc140tvayus_okcorreto.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/340/Concursos/1984911/rp6ztoev6vvhn2idqfpl_banner-novo-numero-.png" alt="Prefeitura de Santa B&#225;rbara do Sul - RS"></a>
+                        </div>
+
+        </div>
+    </div>
+
+<!-- Main Featured End -->
+<!-- Main Content Start -->
+<div class="main-content" id="conteudo">
+
+    
+    <section>
+        
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+        <div style="margin: 10px 0;" class="col-xs-12 inner-title">
+            <div class="col-xs-12 no-padding lnkDesq1">
+            <a href="https://sosenchentes.rs.gov.br/inicial" target="_blank" class="col-sm-6 col-md-6 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/340/LinksDestaque/1955803/9tplkhgd4v8i7la5qdyf_SOS-SUL.jpeg" alt="Destaque">         </a>
+            <a href="https://www.diariomunicipal.com.br/famurs/" target="_blank" class="col-sm-6 col-md-6 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/340/LinksDestaque/1955726/wp2ndodtl3v6wpdakvt2_GravacaodeTela2025-01-11as12.04.34.jpeg" alt="Destaque">         </a>
+    </div>
+    </div>
+<br />
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+<div id="acesso-rapido-custom-btn">
+
+    <center>
+            <style>
+            .margin-acesso-rapido {
+                margin-left: 3px !important;
+                margin-right: 3px !important;
+            }
+            </style>
+                                        <div class="col-xs-12 inner-title m30">
+                                            <div class="col-xs-12 no-padding">
+                                            <div class="abase2 no-padding col-xs-12">
+                                                <div class="abase2 section-title-center blue-border">
+                                                    <h2>Acesso Rápido</h2>
+                                                </div>
+                                            </div>
+                                            <div class="col-xs-12 no-padding AlturaIgual">
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://portalcidadaosantabarbaradosul.gespamweb.com.br/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal do Cidad&#227;o
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://portalcidadaosantabarbaradosul.gespamweb.com.br/guia-pagamento-v2" target="_self">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa far fa-file-alt"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    IPTU | Taxas | ISSQN | Alvar&#225;
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://portaldoservidor.gespamweb.com.br/santabarbaradosul" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal do Servidor
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://transparencia.abase.com.br/home/&#199;MudU4GjOJw=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-search"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal da Transpar&#234;ncia
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://portalcidadaosantabarbaradosul.gespamweb.com.br/consulta-itbi-v2" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-home"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    ITBI
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://desif.abase.com.br/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-money"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    DESIF
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://leismunicipais.com.br/leis/rs/santabarbaradosul/?o=tcers" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Legisla&#231;&#227;o Municipal BLM
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://cespro.com.br/visualizarLegislacao.php?cdMunicipio=7848" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Cespro - Santa B&#225;rbara
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.santabarbaradosul.rs.gov.br/site/leis" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Leis
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.santabarbaradosul.rs.gov.br/site/contaspublicas?pagina=1&amp;tipo=219&amp;busca=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    LOA
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.santabarbaradosul.rs.gov.br/site/contaspublicas?pagina=1&amp;tipo=221&amp;busca=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    LDO
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/5216-rpps---impas" target="_self">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-wheelchair"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    RPPS - Impas
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.santabarbaradosul.rs.gov.br/site/contaspublicas" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Contas P&#250;blicas
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.santabarbaradosul.rs.gov.br/site/editais" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Editais | Resolu&#231;&#245;es | Portarias
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.santabarbaradosul.rs.gov.br/site/licitacoes" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-legal"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Licita&#231;&#245;es
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://transparencia.abase.com.br/folha-de-pagamento/&#199;MudU4GjOJw=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-money"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Cargos e Sal&#225;rios
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.santabarbaradosul.rs.gov.br/site/contratos" target="_self">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-globe"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Contratos e Aditivos
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://fornecedor.gespamweb.com.br/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal do Fornecedor 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://nfg.sefaz.rs.gov.br/site/index.aspx" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-sticky-note"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Nota Fiscal Ga&#250;cha
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://iss.abase.com.br" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Nota Fiscal de Servi&#231;o Eletr&#244;nica NFS-e 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://atendimento.receita.rs.gov.br/informativos-pit" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-chart-pie"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    PIT - Programa de Integra&#231;&#227;o Tribut&#225;ria
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.santabarbaradosul.rs.gov.br/painel/publico/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Banco de Oportunidades 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.santabarbaradosul.rs.gov.br/site/contaspublicas?pagina=1&amp;tipo=220&amp;busca=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    PPA
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/4867-educacao" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Educa&#231;&#227;o 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.santabarbaradosul.rs.gov.br/site/concursos" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Concursos e Sele&#231;&#245;es
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://portaldocidadao.santabarbaradosul.rs.gov.br:8001/emissao-iptu-v2" target="_self">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Dados do seu Im&#243;vel
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://santabarbaradosul.gespamweb.com.br/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-globe"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Gespam Web
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-4 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.santabarbaradosul.rs.gov.br/site/atas" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-list"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Atas
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                            </div>
+                                    </div>
+                                </div>
+
+    </center>
+</div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+<!-- _NoticiasOK -->
+
+        <div class="col-xs-12 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                    <h2>Notícias</h2>
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Noticias">+ Notícias </a> </div>
+            </div>
+            <ul class="grid">
+
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915887-pvisita-institucional-ao-gabinete-do-prefeitop');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/340/Noticias/2199714/9kd7wvnr9z1mzsaarevx_ASDRFGSDFGHFGH.png" alt="&lt;p&gt;VISITA INSTITUCIONAL AO GABINETE DO PREFEITO&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915887-pvisita-institucional-ao-gabinete-do-prefeitop">
+                                                      <p>VISITA INSTITUCIONAL AO GABINETE DO PREFEITO</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 03/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/assistencia-social/915886-pencerramento-dos-cursos-de-maquiagem-e-manicurep');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/340/Noticias/2199706/328l2d4x7f5qq8iyv4uw_DSFGDFGDFGDGDFGDGDFG-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado.jpg" alt="&lt;p&gt;Encerramento dos cursos de Maquiagem e Manicure&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/assistencia-social">Assist&#234;ncia Social</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/assistencia-social/915886-pencerramento-dos-cursos-de-maquiagem-e-manicurep">
+                                                      <p>Encerramento dos cursos de Maquiagem e Manicure</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 03/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915856-p4-de-dezembro-ndash-dia-de-santa-baacuterbarap');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/340/Noticias/2199407/mdag7zmudty4cd1ygfie_sdfhgfsghjgfhfghfghfghfgh.jpg" alt="&lt;p&gt;4 DE DEZEMBRO &amp;ndash; DIA DE SANTA B&amp;Aacute;RBARA&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915856-p4-de-dezembro-ndash-dia-de-santa-baacuterbarap">
+                                                      <p>4 DE DEZEMBRO &ndash; DIA DE SANTA B&Aacute;RBARA</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 02/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/saude/915855-pcomunicado-ndash-secretaria-municipal-de-sauacutedep');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/340/Noticias/2199406/yzs6doz1irza11tu7aip_SGHDFGHFSGHFGHFG.jpg" alt="&lt;p&gt;COMUNICADO &amp;ndash; SECRETARIA MUNICIPAL DE SA&amp;Uacute;DE&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/saude">Sa&#250;de</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/saude/915855-pcomunicado-ndash-secretaria-municipal-de-sauacutedep">
+                                                      <p>COMUNICADO &ndash; SECRETARIA MUNICIPAL DE SA&Uacute;DE</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 02/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/industria-e-comercio/915854-pdicas-da-secretaria-de-industria-comeacutercio-e-turismop');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/340/Noticias/2199403/efkmea9igst3l9ydi6ds_DFHGDFGHJFGHJKFHJKHJK.jpg" alt="&lt;p&gt;DICAS DA SECRETARIA DE INDUSTRIA COM&amp;Eacute;RCIO E TURISMO&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/industria-e-comercio">Ind&#250;stria e Com&#233;rcio</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/industria-e-comercio/915854-pdicas-da-secretaria-de-industria-comeacutercio-e-turismop">
+                                                      <p>DICAS DA SECRETARIA DE INDUSTRIA COM&Eacute;RCIO E TURISMO</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 02/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915849-p&#127876;-2ordm-natal-no-interior-reuacutene-alunos-da-rede-municipal-de-ensinop');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/340/Noticias/2199361/j3je9ytcd1dq7nwdq0px_sdfgsdfghfghfghf.jpg" alt="&lt;p&gt;&#127876; 2&amp;ordm; Natal no Interior re&amp;uacute;ne alunos da Rede Municipal de Ensino&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915849-p&#127876;-2ordm-natal-no-interior-reuacutene-alunos-da-rede-municipal-de-ensinop">
+                                                      <p>🎄 2&ordm; Natal no Interior re&uacute;ne alunos da Rede Municipal de Ensino</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 02/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/alerta/915827-p⚠️-alerta-meteoroloacutegico--risco-de-tempestadep');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/340/Noticias/2199174/lf5ntqtk0w9f6w8mdvcw_sDFGSDFSADFFSDF.jpg" alt="&lt;p&gt;⚠️ **ALERTA METEOROL&amp;Oacute;GICO | RISCO DE TEMPESTADE**&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-orange waves-effect waves-button" href="/site/noticias/alerta">ALERTA</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/alerta/915827-p⚠️-alerta-meteoroloacutegico--risco-de-tempestadep">
+                                                      <p>⚠️ **ALERTA METEOROL&Oacute;GICO | RISCO DE TEMPESTADE**</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 02/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/saude/915826-psanta-baacuterbara-do-sul-realizou-dia-d-de-mobilizaccedilatildeo-contra-a-denguep');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/340/Noticias/2199156/fjlrsykht846y8qy1j16_DSFGDFGDFGDGDFGDGDFG-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado-Recuperado1x_3-1.jpg" alt="&lt;p&gt;SANTA B&amp;Aacute;RBARA DO SUL REALIZOU DIA D DE MOBILIZA&amp;Ccedil;&amp;Atilde;O CONTRA A DENGUE&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/saude">Sa&#250;de</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/saude/915826-psanta-baacuterbara-do-sul-realizou-dia-d-de-mobilizaccedilatildeo-contra-a-denguep">
+                                                      <p>SANTA B&Aacute;RBARA DO SUL REALIZOU DIA D DE MOBILIZA&Ccedil;&Atilde;O CONTRA A DENGUE</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 02/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+    <div id="fb-root"></div>
+    <script>
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = "//connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v23.0";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+        $(window).resize(function () {
+            if (this.resizeTO) clearTimeout(this.resizeTO);
+            this.resizeTO = setTimeout(function () {
+                $(this).trigger('resizeEnd');
+            }, 500);
+        });
+        $(window).bind('resizeEnd', function () {
+            var url = $('#$WrapperID').data('refresh');
+            $('#$WrapperID').fadeOut("slow", function () {
+                $('#$WrapperID').load(url, { width: $('#$HTMLID').width() },
+                    function () {
+                        FB.XFBML.parse(document.getElementById('$WrapperID'),
+                            function () {
+                                $('#$WrapperID').fadeIn("slow");
+                            });
+                    })
+            });
+        });
+    </script>
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="sidebar side-bar right-sidebar">
+            <div class="widget most-commented">
+                <div class="col-xs-12 no-padding">
+                    <div class="section-title-center blue-border">
+                        <h2>Facebook</h2>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="fb-page" data-href="https://www.facebook.com/profile.php?id=61571917567635" data-show-posts="true" data-height="550" data-width="650"
+                         data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+                        <div class="fb-xfbml-parse-ignore">
+                            <blockquote cite="https://www.facebook.com/profile.php?id=61571917567635">
+                                <a href="https://www.facebook.com/profile.php?id=61571917567635">Prefeitura de Santa B&#225;rbara do Sul - RS</a>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+<!-- _Albuns -->
+
+        <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Álbuns</h2>
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Albuns">+ Álbuns </a> </div>
+            </div>
+            <ul class="grid">
+
+                        <li class="col-xs-6 col-sm-12">
+                        <div class="cp-news-post-excerpt" style="cursor: pointer;">
+                            <ul class="cp-gallery-grid gallery">
+
+
+
+                                        <li>
+                                            <div class="cp-thumb">
+
+
+                                                        <img src="https://sp1-object.adentro.com.br/sites/340/Albuns/2114650/or3ojnuf0cnudswc2f7w_IMG_1688.jpg" alt="CANOAGEM 2026">
+                                                        <div class="gallery-hover">
+                                                            <a href="https://sp1-object.adentro.com.br/sites/340/Albuns/2114650/or3ojnuf0cnudswc2f7w_IMG_1688.jpg" data-rel="prettyPhoto" title="" rel="album[1530]">
+                                                                <a id="abrirAlbum-1530" href="javascript:void();" onclick="carregarImagens('1530', 'https://sp1-object.adentro.com.br/sites/340/Albuns/2114650/or3ojnuf0cnudswc2f7w_IMG_1688.jpgIMG_1688.jpg')">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </a>
+                                                        </div>
+
+
+                                            </div>
+                                        </li>
+                                        <noscript class="alb-1530">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/340/Albuns/2114650/or3ojnuf0cnudswc2f7w_IMG_1688.jpg" alt="CANOAGEM 2026">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/340/Albuns/2114650/or3ojnuf0cnudswc2f7w_IMG_1688.jpg" data-rel="prettyPhoto" title="" rel="album[1530]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-1530">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/340/Albuns/2114651/5vrb67gbkxudknqwwchq_IMG_1746.jpg" alt="CANOAGEM 2026">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/340/Albuns/2114651/5vrb67gbkxudknqwwchq_IMG_1746.jpg" data-rel="prettyPhoto" title="" rel="album[1530]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-1530">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/340/Albuns/2114652/vpe8syhqhg3mpnvwuczr_IMG_1758.jpg" alt="CANOAGEM 2026">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/340/Albuns/2114652/vpe8syhqhg3mpnvwuczr_IMG_1758.jpg" data-rel="prettyPhoto" title="" rel="album[1530]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-1530">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/340/Albuns/2114653/orncak0vuus72ft3apud_IMG_1838.jpg" alt="CANOAGEM 2026">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/340/Albuns/2114653/orncak0vuus72ft3apud_IMG_1838.jpg" data-rel="prettyPhoto" title="" rel="album[1530]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-1530">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/340/Albuns/2114655/xkfqksgl6o8jipl2vyxg_IMG_1985.jpg" alt="CANOAGEM 2026">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/340/Albuns/2114655/xkfqksgl6o8jipl2vyxg_IMG_1985.jpg" data-rel="prettyPhoto" title="" rel="album[1530]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-1530">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/340/Albuns/2114656/w4bqnptc60v24fagvnfg_IMG_2030.jpg" alt="CANOAGEM 2026">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/340/Albuns/2114656/w4bqnptc60v24fagvnfg_IMG_2030.jpg" data-rel="prettyPhoto" title="" rel="album[1530]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-1530">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/340/Albuns/2114657/x1ufw5yw8gpsynxxoyno_IMG_2070.jpg" alt="CANOAGEM 2026">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/340/Albuns/2114657/x1ufw5yw8gpsynxxoyno_IMG_2070.jpg" data-rel="prettyPhoto" title="" rel="album[1530]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-1530">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/340/Albuns/2114658/7vvc9khde42h3bn1hnn6_IMG_1997.jpg" alt="CANOAGEM 2026">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/340/Albuns/2114658/7vvc9khde42h3bn1hnn6_IMG_1997.jpg" data-rel="prettyPhoto" title="" rel="album[1530]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+
+                            </ul>
+                            <div class="cp-post-content">
+                                <div class="catname"></div>
+                                <div style="overflow: hidden;height:50px;">
+                                    <h3>
+                                        <a href="javascript:void(0);" onclick="$('#abrirAlbum-1530').click()">
+                                                    CANOAGEM 2026
+                                        </a>
+                                    </h3>
+                                </div>
+                                    <ul class="cp-post-tools">
+                                        <li><i class="icon-1"></i> 01/04/2026</li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </li>
+            </ul>
+        </div>
+    </div>
+
+<script>
+    function carregarImagens(codigo, arquivo) {
+        $('.alb-' + codigo).each(function (index) {
+            $(this).replaceWith(function () {
+                return this.textContent || this.innerText;
+            });
+        });
+        $("a[rel^='album[" + codigo + "']").prettyPhoto({
+            inline_markup: '<div class="pp_inline">{content}</div></br><a href="../../' + arquivo + '">Download</a>',
+        });
+        $("a[rel^='album[" + codigo + "']")[0].click();
+    }
+</script>
+
+
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Últimas Atualizações</h2>
+                </div>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="no-padding">
+
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/editais/18936-portaria-n-7712026-ferias-mes-de-dezembro26" style="font-size: 15px">PORTARIA N.&#186; 771/2026 F&#201;RIAS MES DE DEZEMBRO/26</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 12h45min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/contaspublicas/30791-bala" style="font-size: 15px">Balancete Or&#231;ament&#225;rio da Receita - Outubro 2026</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 12h34min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/contaspublicas/30790-bala" style="font-size: 15px">Balancete Or&#231;ament&#225;rio da Receita - Setembro 2026</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 12h33min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/contaspublicas/30789-rece" style="font-size: 15px">Receitas - Outubro 2026</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 10h28min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/contaspublicas/30788-rece" style="font-size: 15px">Receitas - Setembro 2026</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 10h27min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                </ul>
+
+            </div>
+        </div>
+
+        
+    </div>
+<div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+        
+            <div class="col-sm-12 mt-30 pb-10 col-md-6 abase-flex-row" id="tempo">
+            </div>
+
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/2019/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+                html += "<div class=\"col-md-4 col-sm-12 AlturaI\">" +
+                    "<div class=\"social-box PrevColor\">" +
+                    "<h5 class=\"heading\">" + diaDaSemana + " - " + dia + "</h5>" +
+                    "<div style=\"font-size: 70px;\">" +
+                    "<div class=\"clearfix bshadow0 pbs\">" +
+                    "<span class=\"icon-ch\">" +
+                  ""+ imagem + "" +
+                    "</span>" +
+                    "</div>" +
+                    "</div>" +
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h5 class=\"heading\">" + tempo + "</h5>" +
+                    "</div>" +
+                    "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-28.3672','-53.2479'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+    </section>
+
+</div>
+<!-- Main Content End -->
+	<div class="container">
+		<div class="col-xs-12 cp-topsocial no-padding">
+			<ul class="margin-off" style="text-align:center;">
+					<li class="" style="height:fit-content">
+						<a href="http://www.educacaofiscal.rs.gov.br/media/yfvjptly/informativo-35.pdf" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/InformativoPitSA.png" style="height:89px; width:250px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/imgReceitaFed.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://www.devolveicms.rs.gov.br/inicial" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/DEVOVEICMS.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://radardatransparencia.atricon.org.br/index.html" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/TP.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://receita.fazenda.rs.gov.br/conteudo/16753/informativo-pit-n%C2%BA-9---fevereiro-2022" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/receita-estadual.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+									<li class="" style="height:fit-content">
+						<a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa" style="height:fit-content" target="_blank"><img id="salvaContraste" src="/site/Layout/images/DividaIcone.png" style="height:89px !important; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+																							</ul>
+		</div>
+	</div>
+<!-- Footer Start -->
+<footer id="footer" class="footer">
+        <div class="footer-three">
+            <div class="container">
+                <div class="row">
+                    <form>
+                        <button formaction="../site/mapasite" allign="left">Mapa Do Site</button>
+                    </form>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>COVID-19</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="/site/conteudos/3869-legislacao-covid-19">
+                                                Legislação Covid-19
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://ti.saude.rs.gov.br/covid19/" target="_blank">
+                                                Painel Coronavírus RS
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Painel Vacinação Estadual
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/vacinas-covid/278-transparen" target="_blank">
+                                                Painel Vacinação Municipal
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/3870-plano-municipal-de-vacinacao">
+                                                Plano Municipal de Vacinação
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Planos e ações iniciais
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="http://transparencia.abase.com.br/covid-19/%C3%87MudU4GjOJw=?modalidade=&amp;status=0&amp;mes=&amp;ano=&amp;finalidade=&amp;licitacao=&amp;covid=1&amp;tipo=" target="_blank">
+                                                Portal da Transparência
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Secretarias</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/874-passistecircncia-socialp" target="_blank">
+                                                Assistência Social
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/447-pfazendap" target="_blank">
+                                                Fazenda
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/448-pinduacute" target="_blank">
+                                                Indústria e Comércio e Turismo
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/452-pobrasp" target="_blank">
+                                                Obras
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/450-psauacutedep" target="_blank">
+                                                Saúde
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/451-pagricultu" target="_blank">
+                                                Secretaria Municipal de Agricultura e Meio Ambiente
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/449-psecretaria-municipal-de-educaccedilatildeo-cultura-desporto-e-lazerp" target="_blank">
+                                                Secretaria Municipal de Educação, Cultura, Desporto e Lazer
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/446-padministraccedilatildeop" target="_blank">
+                                                Secretarias de Administração
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>D&#250;vidas </span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/cartasservico" target="_blank">
+                                                Cartas de Serviço
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/895-coleta-de-lixo">
+                                                Coleta de Lixo
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/876-lei-de-acesso-a-informacao">
+                                                Lei de Acesso a Informação
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/894-licenciamento-ambiental">
+                                                Licenciamento Ambiental
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/2605-pperguntas-frequentesp" target="_blank">
+                                                Perguntas frequentes
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/875-portal-transparecircncia">
+                                                Portal Transpar&ecirc;ncia
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/5216-rpps---impas">
+                                                RPPS - Impas
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.santabarbaradosul.rs.gov.br/site/conteudos/5079-psuporte-comprascontrataccedilotildeesp" target="_blank">
+                                                Suporte Compras/Contratações
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+
+                    <div class="col-xs-12 col-sm-6 col-md-2">
+                        <div class="col-xs-12 no-padding">
+                            <div class="titulo-rodape">
+                                <span>Link Úteis</span>
+                            </div>
+                        </div>
+                        <ul class="cp-post-content">
+
+                                <li>
+                                    <a href="https://www.diariomunicipal.com.br/famurs/" target="_blank">
+                                            <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/340/LinksDestaque/1955724/4ncg1knyro691dhnz31b_GravacaodeTela2025-01-11as12.04.34.jpeg" alt="">
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="http://www.tce.rs.gov.br" target="_blank">
+                                            <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/340/LinksDestaque/899/2ecp4gcchh0e35o051e2_tce_256B_292K..png" alt="">
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://santabarbaradosul.geprev.com.br/portal" target="_blank">
+                                            <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/340/LinksDestaque/900/n3huwowqcvl6qdcj7a1p_DIARIOOFICIAL.png" alt="">
+                                    </a>
+                                </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+<div class="footer-one footer-widgets">
+    <div class="box-cookies hide">
+        <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.</p>
+        <button class="btn-cookies">Aceitar!</button>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-2">
+                <a href="javascript:void(0);" onclick="rolar('topo');">
+                    <img src="/site/Brasoes/340/rodape.png" class="brasao-rp" alt="LOGO PREFEITURA">
+                </a>
+            </div>
+            <div class="col-md-8 marTB-Rodape texto-info-rodape">
+                <span>
+                    Prefeitura de Santa B&#225;rbara do Sul - RS
+                    <br />
+Av. Eduardo de Brito, Largo Ildefonso Gomes Moreira, 101, Bairro Cerutti.                    <br />
+Central (55) 9 2000 7948                                             / comunicacao@santabarbaradosul.rs.gov.br
+                    <br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>				
+                    <div id="modal-feed" class="modal fade" role="dialog">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <form action="/site/Home/Feed" method="post">
+                                    <div class="modal-header">
+                                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                        <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                    </div>
+                                    <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                        <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                        <button type="submit" class="btn btn-primary">Confirmar</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+                                                                                    </div>
+    </div>
+</div>
+    <div class="footer-four">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2">
+                    <a href="http://www.abase.com.br" target="_blank">
+						<img src="/site/Layout/images/logo-abase512.png" alt="Abase Sistemas" style="height: 80px;">
+                    </a>
+                </div>
+                <div class="col-md-8">
+                    <p>
+                        Todos direitos reservados 2026 © Abase Sistemas e Soluções LTDA
+                        <br />
+                        Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Soluções Ltda</a>                        
+						<br />
+                        Nossa <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Política de Privacidade</a>
+                    </p>
+                </div>
+                <div class="col-md-2">
+                        <a href="/painel" style="float:right;">
+                            <img src="/site/Layout/images/cadeado.png" style="height: 32px; " alt="Acesso Administrativo" />
+                        </a>
+                                                        </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer End -->
+
+</div>
+<!-- Main Wrapper End -->
+<!-- Js Files-->
+<script src="/site/Layout/js/jquery-migrate-1.2.1.min.js"></script>
+<script src="/site/Layout/js/bootstrap.min.js"></script>
+<script src="/site/Layout/js/materialize.min.js"></script>
+<script src="/site/Layout/js/owl.carousel.min.js"></script>
+<script src="/site/Layout/js/custom.js"></script>
+<script src="/site/Layout/js/acessibilidade.js"></script>
+<script src="/site/Scripts/jquery.jqprint-0.3.js"></script>
+
+
+<script>
+    (() => {
+        if (!localStorage.pureJavaScriptCookies) {
+            document.querySelector(".box-cookies").classList.remove('hide');
+        }
+
+        const acceptCookies = () => {
+            document.querySelector(".box-cookies").classList.add('hide');
+            localStorage.setItem("pureJavaScriptCookies", "accept");
+        };
+
+        const btnCookies = document.querySelector(".btn-cookies");
+
+        btnCookies.addEventListener('click', acceptCookies);
+    })();
+
+    /* AJUSTE DE IMAGENS */
+    resize();
+    window.onresize = resize;
+    window.setTimeout('resize()', 2000);
+    function resize() {
+
+        $('.cp-thumb img').replaceWith(function (i, v) {
+            if (this.src.indexOf('plus.png') == -1) {
+                return $('<div />', {
+                    style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                })
+            }
+        })
+    }
+</script>
+
+
+<script>
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+        function imprimir(idElemento) {
+            $("#" + idElemento).jqprint();
+            return (false);
+        }
+
+            
+        if ($(".full-news-slider").length) {
+            $(".full-news-slider").owlCarousel({
+                autoPlay: 10000,
+                autoplayHoverPause: true,
+                navigation: true,
+                slideSpeed: 2000,
+                paginationSpeed: 2000,
+                pagination: false,
+                singleItem: true
+            });
+        }
+        
+</script>
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+	  $('.search-bar > i').on('click', function (e) {
+		e.stopPropagation();
+	
+		let menu = $(this).siblings('ul');
+	
+		$('.search-bar ul').not(menu).hide();
+	
+		menu.stop(true, true).slideToggle(150);
+	});
+	
+	$(document).on('click', function () {
+		$('.search-bar ul').hide();
+	});
+	
+	$('.search-bar ul').on('click', function (e) {
+		e.stopPropagation();
+	});
+  </script>
+  
+</body>
+
+</html>

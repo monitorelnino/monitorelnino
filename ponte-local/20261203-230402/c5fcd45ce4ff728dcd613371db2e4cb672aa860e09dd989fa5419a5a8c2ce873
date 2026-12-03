@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Sao Joao do Ivai</title>
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.saojoaodoivai.pr.gov.br//js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+
+    <meta charset="utf-8" />
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Content-Language" content="PT-BR" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="Prefeitura, prefeitura municipal de Sao Joao do ivai, Sao joao do Ivai" />
+    <meta name="author" content=" - Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+    <meta name="URL" content="https://www.saojoaodoivai.pr.gov.br/" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+    <meta name="document-distribution" content="Global" />
+
+    <link rel="shortcut icon" href="https://www.saojoaodoivai.pr.gov.br/images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Exo:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://www.saojoaodoivai.pr.gov.br//css/lightbox.css">
+    <link rel="stylesheet" type="text/css" href="https://www.saojoaodoivai.pr.gov.br//css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.saojoaodoivai.pr.gov.br//css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.saojoaodoivai.pr.gov.br//css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.saojoaodoivai.pr.gov.br//css/owl.theme.default.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.saojoaodoivai.pr.gov.br//css/inga_css.css" />
+    <link rel="stylesheet" type="text/css" href="https://www.saojoaodoivai.pr.gov.br//cookie/style.css">
+
+    <link rel="stylesheet" type="text/css" href="https://www.saojoaodoivai.pr.gov.br/css/main.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Raleway&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+    <!-- <script>
+        $(window).scroll(function (event) {
+            if ($(window).width() > "992") {
+                event.stopPropagation();
+                if ($(window).scrollTop() > '10' && $(window).scrollTop() <= '1910') {
+                    $('#menu-lateral').show('fade');
+                } else {
+                    $('#menu-lateral').hide('fade');
+                }
+            }
+        });
+    </script> -->
+</head>
+
+<body onscroll="myFunction()">
+    <header>
+        <div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.saojoaodoivai.pr.gov.br/index.php?sessao=p0" target="_blank">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368p0b0&id= --><!-- <div class="div-botoes-laterais" id="div-botoes-laterais">
+  <a href="https://www.facebook.com/Prefeitura-Municipal-de-S%C3%A3o-Jo%C3%A3o-Do-Iva%C3%AD-333801596681311" target="_blank">
+    <div class="div-botao-lateral">
+      <img class="img-botao-lateral" src="https://www.saojoaodoivai.pr.gov.br//images/facebook1.svg" alt="Facebook">
+    </div>
+  </a>
+</div> 26/02/2025 -->
+
+<div class="div-botoes-laterais-direita" id="div-botoes-laterais-direita">
+  <a href="http://coronavirus.saojoaodoivai.pr.gov.br/" target="_blank">
+    <div class="div-botao-lateral-direita">
+      <img class="img-botao-lateral-direita" src="https://www.saojoaodoivai.pr.gov.br/images/covid-19.png" alt="Covid-19">
+      <p class="p-botao-lateral-direita">COVID-19</p>
+    </div>
+  </a>
+</div>
+
+<style>
+.div-botoes-laterais {
+  position: fixed;
+  left: 0;
+  top: 210px;
+  display: none;
+  z-index: 99;
+}
+.div-botao-lateral {
+  background-color: #DDD;
+  width: 85px;
+  margin-top: 0px;
+  border-radius: 0px 10px 10px 0px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img-botao-lateral {
+  width: 45px;
+  margin: 0px;
+}
+
+.p-botao-lateral{
+  width: 110px;
+  text-align: center;
+  margin: 6px 0 0 0;
+  font-size: 12px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.div-botoes-laterais-direita {
+  position: fixed;
+  right: -40px;
+  top: 160px;
+  display: none;
+  z-index: 99;
+}
+.div-botao-lateral-direita {
+  background-color: #f1f1f1;
+  width: 145px;
+  margin-top: 15px;
+  border-radius: 10px 0 0 10px;
+  height: 100px;
+}
+
+.img-botao-lateral-direita {
+  width: 45px;
+  margin: 9px 0 0 34px;
+}
+
+.p-botao-lateral-direita{
+  width: 110px;
+  text-align: center;
+  margin: 6px 0 0 0;
+  font-size: 12px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+</style>
+
+<script>
+  function myFunction() {
+    document.getElementById("div-botoes-laterais").style.display = "block";
+    document.getElementById("div-botoes-laterais-direita").style.display = "block";
+  }
+</script><div class="div-topo acessibilidade">
+  <div class="container">
+    <div class="div-topo-content">
+
+      <div class="div-endereco">
+        <i class="fa fa-map-marker" aria-hidden="true"></i>
+        Av. Curitiba, 563 - Centro - CEP 86930-000 - S&atilde;o Jo&atilde;o do Iva&iacute; - Paran&aacute;
+      </div>
+
+      <span class="span-traco-center">|</span>
+
+      <div class="div-telefone">
+        <i class="fa fa-phone" aria-hidden="true"></i> 43 3477 8400      </div>
+
+      <span class="span-traco-center">|</span>
+
+      <div class="div-email">
+        <i class="fa fa-envelope" aria-hidden="true"></i> prefeitura@saojoaodoivai.pr.gov.br      </div>
+
+    </div>
+  </div>
+</div><div class="div-logo-menu acessibilidade">
+  <div class="container">
+
+    <div class="div-logo-menu-content">
+
+      <a class="a-logo" href="https://www.saojoaodoivai.pr.gov.br/">
+        <div class="div-logo">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/logoCorreta.png" alt="sao joao do ivai" class="img-logo">
+          <div class="div-logo-nome">
+            <img class="div-logo-nome" src="https://www.saojoaodoivai.pr.gov.br//images/pref_sao_joao_ivai.svg" alt="sao joao do ivai">
+            
+          </div>
+        </div>
+      </a>
+      <div class="selo-corrupcao">
+        <img src="https://www.saojoaodoivai.pr.gov.br//images/SELO.png">
+      </div>
+
+      <div class="div-acessibilidade">
+        <div class="div-button-acessibilidade">
+          <div class="div-button-contraste">
+            <button class="button-acessibilidade" id="item_altocontraste" onClick="alto_contraste('https://www.saojoaodoivai.pr.gov.br/css/contraste.css')" title="Ativar/desativar a alto contraste no site"></button>
+          </div>
+          <button class="button-acessibilidade-font" title="Aumentar fonte dos textos" alt="Aumentar fonte dos textos" onClick="fonte('a');">A+</button>
+          <button class="button-acessibilidade-font" title="Diminuir fonte dos textos" alt="Aumentar fonte dos textos" onClick="fonte('d');">A-</button>
+        </div>
+        <span class="span-traco-left">|</span>
+        <div class="div-button-acessibilidade">
+          <button class="button-acessibilidade-font" onClick="alto_contraste('https://www.saojoaodoivai.pr.gov.br/css/contraste.css')" id="Acessibilidade" style="margin-bottom: 7%;">Acessibilidade</button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+<div class="div-menu-background">
+
+    <div class="div-menu">
+
+        <script src="https://www.saojoaodoivai.pr.gov.br//partes/menu_responsivo/menu_responsivo/menu.js"></script>
+
+<nav class="nav-menu-responsivo">
+  <ul class="ul-menu">
+    <li class="li-menu" id="button-menu-home">
+      <a href="https://www.saojoaodoivai.pr.gov.br/"><i class="fa fa-home icons-ul acessibilidade"></i></a>
+    </li>
+
+    <li>
+      <div class="div-menu-responsivo">
+        <div class="div-logo-responsivo">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/brasao.png" alt="Logo sao joao do ivai">
+        </div>
+        <ul class="ul-menu-responsivo">
+          <li class="li-menu-responsivo acessibilidade">
+            Munic&iacute;pio <i class="fa fa-angle-down" aria-hidden="true"></i>
+            <ul class="ul-submenu-responsivo">
+                                <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368ncb0&id=1386">Hist&oacute;ria</a>
+                  </li>
+                          </ul>
+          </li>
+          <li class="li-menu-responsivo acessibilidade">
+            Gest&atilde;o Atual <i class="fa fa-angle-down" aria-hidden="true"></i>
+            <ul class="ul-submenu-responsivo">
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+              </li>
+              <li class="li-submenu">
+              <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368vvb0">Composi&ccedil;&atilde;o da C&acirc;mara</a>
+              </li>
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+              </li>
+            </ul>
+          </li>
+          <li class="li-menu-responsivo acessibilidade">
+            Secretarias <i class="fa fa-angle-down" aria-hidden="true"></i>
+            <ul class="ul-submenu-responsivo">
+                                <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=4129">Agricultura e Meio Ambiente</a>
+                  </li>
+                                <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=1775">Assist&ecirc;ncia Social</a>
+                  </li>
+                                <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=3716">Desenvolvimento Econ&ocirc;mico, Turismo e Habita&ccedil;&atilde;o</a>
+                  </li>
+                                <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=1776">Educa&ccedil;&atilde;o</a>
+                  </li>
+                                <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=3720">Finan&ccedil;as </a>
+                  </li>
+                                <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=4250">Governo</a>
+                  </li>
+                                <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=1774">Obras e Servi&ccedil;os</a>
+                  </li>
+                                <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=4187">Planejamento e Administra&ccedil;&atilde;o</a>
+                  </li>
+                                <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368svb0&id=4127">Sa&uacute;de </a>
+                  </li>
+                          </ul>
+          </li>
+          <li class="li-menu-responsivo acessibilidade">
+            Servi&ccedil;os <i class="fa fa-angle-down" aria-hidden="true"></i>
+            <ul class="ul-submenu-responsivo">
+              
+                <li class="li-submenu">
+                  <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368agb0" target="_parent">Agenda Cultural</a>
+                </li>
+
+              
+                <li class="li-submenu">
+                  <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368h7b0" target="_parent">Avisos Públicos</a>
+                </li>
+
+              
+                <li class="li-submenu">
+                  <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368cmb0" target="_parent">Conselhos Municipais</a>
+                </li>
+
+              
+                <li class="li-submenu">
+                  <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368dwb0" target="_parent">Downloads</a>
+                </li>
+
+              
+                <li class="li-submenu">
+                  <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368h5b0" target="_parent">Eventos Históricos</a>
+                </li>
+
+              
+                <li class="li-submenu">
+                  <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368z5b0" target="_parent">Galeria de Eventos</a>
+                </li>
+
+              
+                <li class="li-submenu">
+                  <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368gpb0" target="_parent">Galeria de Prefeitos</a>
+                </li>
+
+              
+                <li class="li-submenu">
+                  <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368gub0" target="_parent">Guia Comercial</a>
+                </li>
+
+              
+                <li class="li-submenu">
+                  <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368ppb0" target="_parent">Papéis de Parede</a>
+                </li>
+
+                                  <li class="li-submenu">
+                      <a class="a-submenu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=59&sessao=b054603368pdb0" target="_blank">Plano Diretor</a>
+                  </li> 
+                <li class="li-submenu">
+                  <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368ptb0" target="_parent">Pontos Turísticos</a>
+                </li>
+
+              
+              
+                  <li class="li-submenu">
+                    <a class="a-submenu" href="" target="_blank">COVID</a>
+                  </li>
+
+              
+                  <li class="li-submenu">
+                    <a class="a-submenu" href="https://saojoaodoivai.oxy.elotech.com.br/iss/home" target="_blank">Emiss&atilde;o NF-E</a>
+                  </li>
+
+              
+                  <li class="li-submenu">
+                    <a class="a-submenu" href="" target="_blank">Formul&aacute;rios</a>
+                  </li>
+
+              
+                  <li class="li-submenu">
+                    <a class="a-submenu" href="https://saojoaodoivai.eloweb.net/WebEloPortalRH/" target="_blank">Holerite Externo</a>
+                  </li>
+
+              
+                  <li class="li-submenu">
+                    <a class="a-submenu" href="http://177.220.189.211:8090/portaltransparencia/licitacoes" target="_blank">Licita&ccedil;&otilde;es </a>
+                  </li>
+
+              
+                  <li class="li-submenu">
+                    <a class="a-submenu" href="https://www.youtube.com/channel/UCSxNC8K-4QodpfpN_QzHTfQ" target="_blank">Licita&ccedil;&otilde;es Ao Vivo</a>
+                  </li>
+
+                                  <li class="li-submenu">
+                      <a class="a-submenu" href="https://saojoaodoivai.1doc.com.br/b.php?pg=wp/wp&itd=5" target="_blank">Ouvidoria</a>
+                  </li> 
+
+                          </ul>
+          </li>
+          <li class="li-menu-responsivo acessibilidade">
+            Imprensa <i class="fa fa-angle-down" aria-hidden="true"></i>
+            <ul class="ul-submenu-responsivo">
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+              </li>
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+              </li>
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+              </li>
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+              </li>
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+              </li>
+            </ul>
+          </li>
+          <li class="li-menu-responsivo acessibilidade">
+            Contato <i class="fa fa-angle-down" aria-hidden="true"></i>
+            <ul class="ul-submenu-responsivo">
+              <li class="li-submenu">
+                <a class="a-submenu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=59&sessao=b054603368ctb0" target="_blank">Contato</a>
+              </li>
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria</a>
+              </li>
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+              </li>
+              <li class="li-submenu">
+                <a class="a-submenu" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=59&sessao=8291711a0cuv82" target="_blank">Ouvidoria</a>
+              </li>
+            </ul>
+          </li>
+          <li class="li-menu hidden-lg hidden-md hidden-sm">
+            <button id="div-close"><i class="fa fa-outdent icons-ul" aria-hidden="true"></i></button>
+          </li>
+        </ul>
+      </div>
+      <div id="div-opacity"></div>
+    </li>
+    <li class="li-menu button-search-menu">
+      <button onclick="exibirFormulario(true)"><i class="fa fa-search icons-ul acessibilidade"></i></button>
+    </li>
+    <li class="li-menu">
+      <button id="button-menu-responsivo"><i class="fa fa-bars icons-ul" aria-hidden="true"></i></button>
+    </li>
+  </ul>
+</nav>
+
+
+<!-- PESQUISA TEMP -->
+
+<div id="conteudo-pesquisa" class="row" style="padding:10px;">
+  <div class="container">
+    <form name="buscanews" 
+          class="" 
+          action="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368bxb0" 
+          method="post" 
+          onSubmit="return validaBusca();"
+          id="form-pesquisa">
+      <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding">
+          <input type="text" class="form-control" id="ipt-pesquisa" name="busca" placeholder="O que voc&ecirc; procura?" title="Campo pesquisar">
+      </div>
+      <div class="col-lg-offset-0 col-lg-1 col-md-offset-0 col-md-1 col-sm-offset-0 col-sm-1 col-xs-offset-0 col-xs-10">
+          <button type="submit" class="btn-pesquisa" id="btn-pesquisa" title="BotÃ£o Pesquisar"><span class="glyphicon glyphicon-search"></span></button>
+      </div>
+    </form>
+    <button  type="button" onclick="exibirFormulario(false)" class="btn-pesquisa pull-right"  title="BotÃ£o Cancelar"><span class="glyphicon glyphicon-remove"></span></button>
+  </div>
+</div>
+    </div>
+</div>    </header>
+
+    <section>
+        <style>
+
+@media screen and (max-width: 767px){
+
+	.modal-popup .modal-header{
+		margin: 0 0 0 0!important;
+	}
+}
+</style>
+
+<!-- Popup -->
+<div class="div-banner acessibilidade">
+  <div class="container-fluid no-padding">
+              <div id="myCarousel" class="carousel slide" data-ride="carousel">
+            <ol class="carousel-indicators" style="z-index:1;">
+
+                            <li data-target="#myCarousel" data-slide-to="0" class="active carousel-indicator-banner"></li>
+                            <li data-target="#myCarousel" data-slide-to="1" class=" carousel-indicator-banner"></li>
+                        </ol>
+          <div class="carousel-inner">
+                            <div class="item active">
+                  <a href="" target="_blank">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/59/270225085947_meio_ambiente_43_999676049_jpg.jpg" alt="Meio ambiente ">
+                  </a>
+                </div>
+                            <div class="item ">
+                  <a href="" target="_blank">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/59/220125135509_whatsapp_image_20250122_at_13_53_09_jpeg.jpeg" alt="lago">
+                  </a>
+                </div>
+               
+          </div>
+            <!-- Left and right controls -->
+          <!-- <a class="left left2 carousel-control" href="#myCarousel" data-slide="prev">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-left" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a class="right right2 carousel-control" href="#myCarousel" data-slide="next">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-right" aria-hidden="true"></i>
+            </div>
+          </a> -->
+        </div>
+      </div>
+</div><div class="div-icones-centro acessibilidade">
+  <div class="container">
+
+    <div class="div-icones">
+      <a href="https://saojoaodoivai.eloweb.net/protocolo/">
+        <div class="div-icone">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/concursos.svg" alt="Icone Concursos">
+          <p>Protocolo <br> Web</p>
+        </div>
+      </a>
+      <a href="https://saojoaodoivai.eloweb.net/portaltransparencia/">
+        <div class="div-icone">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/transparencia.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+          <p>Portal <br> Transpar&ecirc;ncia</p>
+        </div>
+      </a>
+      <a href="http://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368d1b0&id_cliente=59">
+        <div class="div-icone">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/diariooficial.svg" alt="Icone Di&aacute;rio Oficial">
+          <p>Di&aacute;rio <br> Oficial</p>
+        </div>
+      </a>
+      <a href="http://www.saojoaodoivai.pr.gov.br/index.php?&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32">
+        <div class="div-icone">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/legislacao.svg" alt="Icone Legisla&ccedil;&atilde;o">
+          <p>Legisla&ccedil;&atilde;o <br> Municipal </p>
+        </div>
+      </a>
+      <a href="https://saojoaodoivai.eloweb.net/portaltransparencia/licitacoes" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/licitacoes.svg" alt="Icone Licita&ccedil;&atilde;o">
+          <p>Processos <br> Licitat&oacute;rio</p>
+        </div>
+      </a>
+
+      <a href="http://www.saojoaodoivai.pr.gov.br/index.php?&sessao=b054603368csb0&id_cliente=59">
+        <div class="div-icone">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/concursos.svg" alt="Icone Concursos">
+          <p>Concursos <br> P&uacute;blico</p>
+        </div>
+      </a>
+      <a href="https://saojoaodoivai.oxy.elotech.com.br/iss/home" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/tributosweb.svg" alt="Icone Tributos WEB">
+          <p>Emiss&atilde;o <br> NF-E</p>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=59&sessao=8291711a0cuv82" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/ouvidoria.svg" alt="Icone Servidor">
+          <p>Ouvidoria <br> Municipal</p>
+        </div>
+      </a>
+      <a href="https://saojoaodoivai.eloweb.net/portal-contribuinte/" target="_blank">
+        <div class="div-icone">
+          <img src="https://www.saojoaodoivai.pr.gov.br//images/portalcontribuinte.svg" alt="Portal do Contribuinte" style="height: 41px;">
+          <p>Portal do Contribuinte</p>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</div>
+<div class="div-noticias acessibilidade">
+    <div class="container">
+        <div class="div-h1">
+            <h1>Ag&ecirc;ncia de Not&iacute;cias</h1>
+            <div class="borda-azul"> </div>
+        </div>
+        <div class="div-bloco-noticias">
+
+            <div class="div-destaque">
+                <div id="carouselNoticia" class="carousel slide" data-ride="carousel">
+                    <div class="carousel-inner">
+
+                        
+                            <div class="item active">
+                                <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1477481">
+                                    <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/59/gd_250226092803_tb240226102250convitespng_png.png" alt="CONVITE IMPORTANTE: AUDI&Ecirc;NCIA P&Uacute;BLICA " style="width:100%;">
+                                    <div class="carousel-caption">
+                                        <p>CONVITE IMPORTANTE: AUDI&Ecirc;NCIA P&Uacute;BLICA </p>
+                                    </div>
+                                </a>
+
+                            </div>
+
+                        
+                            <div class="item ">
+                                <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1477408">
+                                    <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/59/gd_230226140258_artes_feed__6_jpg.jpg" alt="INSCRI&Ccedil;&Otilde;ES ABERTAS PARA O GERA&Ccedil;&Atilde;O DO AMANH&Atilde;! " style="width:100%;">
+                                    <div class="carousel-caption">
+                                        <p>INSCRI&Ccedil;&Otilde;ES ABERTAS PARA O GERA&Ccedil;&Atilde;O DO AMANH&Atilde;! </p>
+                                    </div>
+                                </a>
+
+                            </div>
+
+                        
+                            <div class="item ">
+                                <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1477381">
+                                    <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/59/gd_200226115634_3_jpg.jpg" alt="PREPARE-SE PARA O RONCO DOS MOTORES! VEM A&Iacute; O MOTOCROSS! " style="width:100%;">
+                                    <div class="carousel-caption">
+                                        <p>PREPARE-SE PARA O RONCO DOS MOTORES! VEM A&Iacute; O MOTOCROSS! </p>
+                                    </div>
+                                </a>
+
+                            </div>
+
+                        
+                    </div>
+
+                    <!-- Left and right controls -->
+                    <a class="left carousel-control" href="#carouselNoticia" data-slide="prev">
+                        <div class="div-icon-banner">
+                            <i class="fa fa-angle-left" aria-hidden="true"></i>
+                        </div>
+                    </a>
+                    <a class="right carousel-control" href="#carouselNoticia" data-slide="next">
+                        <div class="div-icon-banner">
+                            <i class="fa fa-angle-right" aria-hidden="true"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="div-outras">
+
+                                    <div class="bloco-outras">
+                        <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1478353">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/59/gd_230326120940_whatsapp_image_20260323_at_12_05_55_jpeg.jpeg" alt="">
+                            <div class="descricao-outras">
+                                <p>Canal tribut&aacute;rio pelo WhatsApp</p>
+                            </div>
+                        </a>
+                    </div>
+
+                                    <div class="bloco-outras">
+                        <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1477945">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/59/gd_130326140358_artes_feed__9_jpg.jpg" alt="">
+                            <div class="descricao-outras">
+                                <p>Prefeitura de S&atilde;o Jo&atilde;o do Iva&iacute; libera IPTU 2026 com 20% de desconto para pagamento &agrave; vista</p>
+                            </div>
+                        </a>
+                    </div>
+
+                
+            </div>
+        </div>
+        <div class="div-button">
+            <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368n5b0">
+                <span>VER TODAS AS NOT&Iacute;CIAS</span>
+            </a>
+        </div>
+    </div>
+</div><div class="div-acesso-rapido acessibilidade">
+  <div class="container">
+
+    <div class="div-h1">
+      <h1>Acesso R&aacute;pido</h1>
+      <div class="borda-azul"> </div>
+    </div>
+
+  <div class="div-links">
+      <!-- <div class="quadro-branco">
+        <a href="https://saojoaodoivai.1doc.com.br/b.php?pg=wp/wp&itd=4" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/chamados_tecnicos.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Chamados T&eacute;cnicos</p>
+          </div>
+        </a>
+      </div> -->
+      <div class="quadro-branco">
+        <a href="https://www.empresafacil.pr.gov.br/" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/requerimento_alvara.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Requerimento de Alvar&aacute;</p>
+          </div>
+        </a>
+      </div>
+      <!-- <div class="quadro-branco">
+        <a href="http://192.168.0.15:8081/WebEloPortalRH" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/holerite_interno.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Holerite Interno</p>
+          </div>
+        </a>
+      </div> -->
+      <div class="quadro-branco">
+        <a href="https://saojoaodoivai.eloweb.net/WebEloPortalRH/" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/holerite_externo.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Holerite Externo</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco">
+        <a href="http://179.189.20.90:33321/" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/e-sus.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>E-SUS</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco">
+        <a href="http://www.sbk.net.br/sanepar/" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/taxa-lixo.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Taxa de Coleta de Lixo</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco">
+        <a href="https://saojoaodoivai.1doc.com.br/b.php?pg=wp/wp&itd=3&ss=2" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/oficios2.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Of&iacute;cios</p>
+          </div>
+        </a>
+      </div>
+    
+      <div class="quadro-branco">
+        <a href="http://www.salasdoempreendedor.com.br/consulta.php?cidade=79" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/sala-empreendedor.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Sala do Empreendedor</p>
+          </div>
+        </a>
+      </div>
+      <!-- <div class="quadro-branco">
+        <a href="http://192.168.0.15:8081/portaltransparencia/" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/intranet.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Intranet</p>
+          </div>
+        </a>
+      </div> -->
+      <div class="quadro-branco">
+        <a href="http://webmail.saojoaodoivai.pr.gov.br/" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/webmail.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Webmail</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco">
+        <a href="http://cmsaojoaodoivai.pr.gov.br/" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/camara-municipal.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>C&acirc;mara Municipal</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco">
+        <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368obb0" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/galeria-obras.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Galeria de Obras</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco">
+        <a href="http://celepar7.pr.gov.br/sima/cotdiap.asp" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/cotacao-agricola.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Cota&ccedil;&atilde;o Agr&iacute;cola</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco">
+        <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368z5b0" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/galeria-eventos.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Galeria de Eventos</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco">
+        <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368cmb0" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/conselho-municipal.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Conselhos Municipais</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco">
+        <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368izb0" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/oportunidades-trabalho.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Oportunidades de Trabalho</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco">
+        <a href="http://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368c0b0" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/cooperativas.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Cooperativas</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-branco esquerdo">
+        <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368cxb0" target="_blank">
+          <div class="div-icone">
+            <img src="https://www.saojoaodoivai.pr.gov.br//images/agroindustria-familiar.svg" alt="Icone Portal da Transpar&ecirc;ncia">
+            <p>Agroind&uacute;stria Familiar</p>
+          </div>
+        </a>
+      </div>
+      <div class="quadro-vazio">
+
+      </div>
+    </div>
+
+  </div>
+</div>    </section>
+    <footer>
+        <div class="div-horario acessibilidade">
+  <div class="container">
+      <p>HORARIO DE ATENDIMENTO: Segunda a Sexta-feira: das 8h00min &agrave;s 12h00min e das 13h30min &agrave;s 16h30min</p>
+  </div>
+</div><div class="div-menu-rodape acessibilidade">
+  <div class="container">
+  
+    <div class="div-menus">
+
+      <div class="div-menu">
+        <h5>MUNIC&Iacute;PIO</h5>
+          
+            <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368ncb0&id=1386">Hist&oacute;ria</a>
+
+                </div>
+
+      <div class="div-menu">
+        <h5>GEST&Atilde;O ATUAL</h5>
+        <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+        <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368vvb0">Composi&ccedil;&atilde;o da C&acirc;mara</a>
+        <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+      </div>
+
+      <div class="div-menu">
+        <h5>SECRETARIAS</h5>
+                    <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368svb0&id=4129">Agricultura e Meio Ambiente</a>
+                    <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368svb0&id=1775">Assist&ecirc;ncia Social</a>
+                    <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368svb0&id=3716">Desenvolvimento Econ&ocirc;mico, Turismo e Habita&ccedil;&atilde;o</a>
+                    <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368svb0&id=1776">Educa&ccedil;&atilde;o</a>
+                    <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368svb0&id=3720">Finan&ccedil;as </a>
+                    <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368svb0&id=4250">Governo</a>
+                    <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368svb0&id=1774">Obras e Servi&ccedil;os</a>
+                    <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368svb0&id=4187">Planejamento e Administra&ccedil;&atilde;o</a>
+                    <a href="https://www.saojoaodoivai.pr.gov.br//index.php?sessao=b054603368svb0&id=4127">Sa&uacute;de </a>
+              </div>
+
+      <div class="div-menu">
+        <h5 class="titulo">SERVI&Ccedil;OS</h5>
+                          <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368agb0" target="_parent">Agenda Cultural</a>
+              </li>
+                          <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368h7b0" target="_parent">Avisos Públicos</a>
+              </li>
+                          <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368cmb0" target="_parent">Conselhos Municipais</a>
+              </li>
+                          <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368dwb0" target="_parent">Downloads</a>
+              </li>
+                          <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368h5b0" target="_parent">Eventos Históricos</a>
+              </li>
+                          <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368z5b0" target="_parent">Galeria de Eventos</a>
+              </li>
+                          <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368gpb0" target="_parent">Galeria de Prefeitos</a>
+              </li>
+                          <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368gub0" target="_parent">Guia Comercial</a>
+              </li>
+                          <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368ppb0" target="_parent">Papéis de Parede</a>
+              </li>
+                              <li class="li-submenu">
+                    <a class="a-submenu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=59&sessao=b054603368pdb0" target="_blank">Plano Diretor</a>
+                </li>               <li class="li-submenu">
+                <a class="a-submenu" href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368ptb0" target="_parent">Pontos Turísticos</a>
+              </li>
+                  </div>
+
+      <div class="div-menu">
+        
+              <li class="li-submenu">
+                <a class="a-submenu" href="" target="_blank">COVID</a>
+              </li>
+
+          
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://saojoaodoivai.oxy.elotech.com.br/iss/home" target="_blank">Emiss&atilde;o NF-E</a>
+              </li>
+
+          
+              <li class="li-submenu">
+                <a class="a-submenu" href="" target="_blank">Formul&aacute;rios</a>
+              </li>
+
+          
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://saojoaodoivai.eloweb.net/WebEloPortalRH/" target="_blank">Holerite Externo</a>
+              </li>
+
+          
+              <li class="li-submenu">
+                <a class="a-submenu" href="http://177.220.189.211:8090/portaltransparencia/licitacoes" target="_blank">Licita&ccedil;&otilde;es </a>
+              </li>
+
+          
+              <li class="li-submenu">
+                <a class="a-submenu" href="https://www.youtube.com/channel/UCSxNC8K-4QodpfpN_QzHTfQ" target="_blank">Licita&ccedil;&otilde;es Ao Vivo</a>
+              </li>
+
+          
+              <li class="li-submenu">
+                <a class="a-submenu" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=59&sessao=d48501dd06uvd4" target="_blank">Ouvidoria</a>
+              </li>
+
+                </div>
+
+
+      <div class="div-menu-dropdown">
+
+        <script src="https://www.saojoaodoivai.pr.gov.br//partes/menu_rodape/menu_dropdown_rodape/menu_dropdown_rodape.js"></script>
+
+<nav class="nav-menu-responsivo">
+  <ul class="rodape">
+    <li>
+      <div class="div-menu-responsivo">
+
+          <li class="li-menu-responsivo acessibilidade">
+            <h5 class="titulo">IMPRENSA</h5>
+            
+            <ul class="ul-submenu-responsivo">
+              <li class="li-submenu">
+                <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+              </li>
+              <li class="li-submenu">
+                <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+              </li>
+              <li class="li-submenu">
+                <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+              </li>
+              <li class="li-submenu">
+                <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+              </li>
+              <li class="li-submenu">
+                <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+              </li>
+            </ul>
+          </li>
+          <li class="li-menu-responsivo acessibilidade titulo">
+            <h5 class="titulo">CONTATO</h5>
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=59&sessao=b054603368ctb0" target="_blank">Contato</a>
+
+                <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria</a>
+
+
+                <a href="https://www.saojoaodoivai.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=59&sessao=8291711a0cuv82" target="_blank">Ouvidoria</a>
+          </li>
+        </ul>
+      </div>
+      <div id="div-opacity"></div>
+    </li>
+  </ul>
+</nav>
+      </div>
+    </div>
+
+  </div>
+</div>
+<div class="cor-fundo-rodape">
+    <div class="container">
+        <div class="atualiza-rodape">
+            <div class="atualizacao-rodape">
+                <div>
+                    <span class="acessibilidade">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 16:05:46</span>
+                </div>
+
+            </div>
+            <div class="logo-inga">
+                <a href="http://www.ingadigital.com.br/" target="blank">
+                    <img class="img-inga" src="https://www.saojoaodoivai.pr.gov.br/images/Inga_Publica.svg" alt="IngaDigital">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>    </footer>
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.0/dist/jquery.validate.js"></script>
+    <!-- <script src="https://cdnjs.com/libraries/jquery.mask"></script> -->
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.maskedinput-1.1.2.js"></script>
+
+    <script type="text/javascript" src="https://www.saojoaodoivai.pr.gov.br//js/bootstrap-dropdownhover.min.js"></script>
+    <script type="text/javascript" src="https://www.saojoaodoivai.pr.gov.br//js/owl.carousel.min.js"></script>
+    <script type="text/javascript" src="https://www.saojoaodoivai.pr.gov.br//js/main.js"></script>
+    <script type="text/javascript" src="https://www.saojoaodoivai.pr.gov.br//js/rafaelmln_acessibilidade.js"></script>
+    <script src="https://www.saojoaodoivai.pr.gov.br//cookie/caixa.js"></script>
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $('#popup-modal_1').modal('show');
+            $('#popup-modal_2').modal('show');
+            $('#popup-modal_3').modal('show');
+        });
+
+        function openNav() {
+            document.getElementById("pesquisa").style.height = "100%";
+        }
+
+        function closeNav() {
+            document.getElementById("pesquisa").style.height = "0%";
+        }
+
+        function playerSessao() {
+            var width = 360;
+            var height = 80;
+            var left = (screen.width - width) / 2;
+            var top = ((screen.height - height) / 2) - 30;
+            window.open('https://www.saojoaodoivai.pr.gov.br//player_sessao.php', 'at', 'height=' + height + ', width=' + width + ',status=no, toolbar=no, resizable=no, scrollbars=no, minimizable=no, left=' + left + ', top=' + top);
+        }
+        (function(i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r;
+            i[r] = i[r] || function() {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date();
+            a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0];
+            a.async = 1;
+            a.src = g;
+            m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', '', 'auto');
+        ga('send', 'pageview');
+    </script>
+
+</body>
+
+</html>

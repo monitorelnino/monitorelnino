@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Teixeira Soares;</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de TEIXEIRA SOARES, TEIXEIRA SOARES" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="http://www.teixeirasoares.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.teixeirasoares.pr.gov.br//assets/images/logo.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/animate.min.css" rel="stylesheet">
+  <link href="assets/css/bootstrap-dropdownhover.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//assets/css/inga_css.css" />
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,300i,400,400i,500,500i,600,600i,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Martel&family=Oswald&family=Poppins:wght@400;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap" rel="stylesheet">
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//assets/css/conteudo-interno.css" />
+
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.teixeirasoares.pr.gov.br//cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.teixeirasoares.pr.gov.br/assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.teixeirasoares.pr.gov.br/assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+</head>
+
+<body class="no-padding">
+  <header>
+    <div class="fundo">
+    <div class="container topo">
+        <div class="row">
+            <div class="topo-icones">
+                <div class="portal-topo efeito-topo hidden-xs">
+                    <a class="lupa-protocolo" href="https://teixeirasoares.1doc.com.br/b.php?pg=wp/wp&itd=5" target="_blank">
+                        <!-- <img src="https://www.teixeirasoares.pr.gov.br//assets/images/lupa-topo.svg" alt="&Iacute;cone de Lupa"> -->
+                        <i class="fa fa-search"></i>
+                        e-Protocolo
+                    </a>
+                </div>
+                <div class="portal-topo efeito-topo hidden-xs">
+                    <a href="https://teixeirasoares.1doc.com.br/b.php?pg=wp/detalhes&itd=7" target="_blank">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/informacao.svg" alt="&Iacute;cone de Informa&ccedil;&atilde;o">
+                        e-SIC
+                    </a>
+                </div>
+                <div class="portal-topo efeito-topo hidden-xs">
+                    <a href="https://teixeirasoares.1doc.com.br/b.php?pg=wp/wp&itd=6" target="_blank">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/ouvidoria.svg" alt="&Iacute;cone da Ouvidoria">
+                        Ouvidoria
+                    </a>
+                </div>
+                <div class="portal-topo efeito-topo">
+                    <a href="https://webmail.teixeirasoares.pr.gov.br/" target="_blank">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/webmail.svg" alt="&Iacute;cone do Webmail">
+                        Webmail
+                    </a>
+                </div>
+                <div class="portal-topo dropdown fundo-dropdown">
+                    <button class="dropbtn">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/acessibilidade.svg" alt="&Iacute;cone de Acessibilidade">
+                        Acessibilidade
+                    </button>
+                    <div class="dropdown-content">
+                        <a onClick="fonte('a');">A+
+                            <strong>Aumentar fonte</strong>
+                        </a>
+                        <a onClick="fonte('d');">A-
+                            <strong>Diminuir fonte</strong>
+                        </a>
+                        <a id="item_altocontraste" onClick="alto_contraste('https://www.teixeirasoares.pr.gov.br/assets/css/contraste.css')" title="Ativar/desativar a alto contraste no site">
+                            <i class="fa fa-adjust" aria-hidden="true"></i>
+                            <strong>Alterar o contraste</strong>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function openSearch() {
+        document.getElementById("conteudo-pesquisa-responsivo").style.display = "block";
+    }
+
+    function closeSearch() {
+        document.getElementById("conteudo-pesquisa-responsivo").style.display = "none";
+    }
+</script>
+
+<script>
+    // Get all the links inside the menu
+    var dropdownLinks = document.querySelectorAll(".dropdown-content a");
+
+    // Add a click event listener to each link
+    dropdownLinks.forEach(function(link) {
+        link.addEventListener("click", function(event) {
+            // Prevent the default action of the link (redirecting to the href)
+            event.preventDefault();
+
+            // Do something else here (e.g. update the page with the link's data)
+        });
+    });
+</script><div class="cor-fundo">
+  <div class="container topo-bandeira">
+    <div class="topo-pref">
+      <div class="logo-pref">
+        <a href="https://www.teixeirasoares.pr.gov.br/">
+          <img src="https://www.teixeirasoares.pr.gov.br//assets/images/brasao.png" class="responsive-img" alt="Logo da Prefeitura" />
+        </a>
+      </div>
+      <div class="busca-redes">
+        <div class="location no-padding acessibilidade">
+          <i class="fa fa-map-marker" aria-hidden="true"></i>
+          Rua XV de Novembro, 135 - Centro        </div>
+        <div class="telefone-topo acessibilidade">
+          <i class="fa fa-phone" aria-hidden="true"></i>
+          <i style="padding-left: 5px;" class="fa fa-whatsapp" aria-hidden="true"></i>
+          <strong>(42) 3460-1155</strong>
+        </div>
+        <div class="email-topo acessibilidade">
+          <i class="fa fa-envelope" aria-hidden="true"></i>
+          prefeitura@teixeirasoares.pr.gov.br        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="openModal" class="modalDialog">
+    <div> <a href="#" title="Close" class="close">X</a>
+
+      <div class="overlay-content">
+        <form name="buscanews" class="" action="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+          <div class="col-lg-12 busca">
+            <input type="text" id="ipt-pesquisa2" class="input-text" placeholder="Buscar not&iacute;cia" name="search">
+            <label for="ipt-pesquisa2">.</label>
+            <button type="submit btn-default"><i class="fa fa-search" aria-hidden="true"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    <div class="fundo-menu-topo">
+    <div class="menu-topo no-padding">
+        <div class="container no-padding">
+            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+
+                <nav class="navbar navbar-default">
+                    <div class="responsivo navbar-header hidden-lg hidden-md">
+                        <a href="#busca-noticia" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i class="fa fa-search" aria-hidden="true"></i></a>
+                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                    </div>
+
+                    <div class="collapse navbar-collapse no-padding" id="bs-example-navbar-collapse-1">
+                        <ul class="nav navbar-nav menu-topo-nav">
+                            <li class="dropdown hidden-xs hidden-sm">
+                                <a href=" https://www.teixeirasoares.pr.gov.br/"><i class="fa fa-home"></i></a>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Munic&iacute;pio <i class="fa fa-chevron-down" aria-hidden="true"></i> </a>
+                                <ul class="dropdown-menu">
+                                    
+                                            <li>
+                                                <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368ncb0&id=1589">
+                                                    Bandeira                                                </a>
+                                            </li>
+                                    
+                                            
+                                            <li>
+                                                <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368ncb0&id=1588">
+                                                    Bras&atilde;o                                                 </a>
+                                            </li>
+                                    
+                                            
+                                            <li>
+                                                <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368ncb0&id=1590">
+                                                    Hino                                                </a>
+                                            </li>
+                                    
+                                            
+                                            <li>
+                                                <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368ncb0&id=1591">
+                                                    Hist&oacute;ria                                                </a>
+                                            </li>
+                                                                    </ul>
+                            </li>
+
+
+                            <li class="dropdown ">
+                                <a href="#" class="dropdown-toggle acessibilidade drop-link" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Gest&atilde;o Atual <i class="fa fa-chevron-down" aria-hidden="true"></i> </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+
+                                    <li><a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368vvb0">Composi&ccedil;&atilde;o da C&acirc;mara</a></li>
+
+                                    <li><a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+
+                                    <li><a class="acessibilidade" href="https://teixeirasoarespr.equiplano.com.br:7004/transparencia/estruturaOrganizacional" target="_blank">Estrutura Organizacional</a></li>
+                                </ul>
+                            </li>
+
+
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Secretarias <i class="fa fa-chevron-down" aria-hidden="true"></i> </a>
+                                <ul class="dropdown-menu">
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=2762">Agricultura</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=3999">Controladoria-Geral do Munic&iacute;pio - CGM</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=2759">Educa&ccedil;&atilde;o</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=3779">Esporte e Lazer</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=3891">Industria Comercio e Turismo</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=3137">Meio Ambiente e Servi&ccedil;os Urbanos.</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=2760">Obras, Arquitetura e Engenharia</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=3998">Procuradoria-Geral do Munic&iacute;pio - PGM</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=2764">Secret&aacute;rio de Sa&uacute;de</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=2763">Secretaria de Administra&ccedil;&atilde;o, Planejamento e Recursos Humanos</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=2761">Secretaria de Assist&ecirc;ncia Social </a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=3323">Secretaria de Finan&ccedil;as</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368svb0&id=3138">Via&ccedil;&atilde;o e Servi&ccedil;os Rodoviarios</a>
+
+                                        </li>
+
+                                                                    </ul>
+                            </li>
+
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Departamentos <i class="fa fa-chevron-down" aria-hidden="true"></i> </a>
+                                <ul class="dropdown-menu">
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=373">Ag&ecirc;ncia do Trabalhador</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=376">Agendamento de Exames Laboratoriais</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=443">Defesa Civil</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=379">Departamento de Comunica&ccedil;&atilde;o Social</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=378">Departamento de Cultura</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=94">Departamento de Recursos Humanos</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=91">Departamento de Tr&acirc;nsito</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=98">Departamento de Tributa&ccedil;&atilde;o</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=377">Equipe Multiprofissional de Aten&ccedil;&atilde;o Especializada em Sa&uacute;de Mental</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=375">Instituto de Identifica&ccedil;&atilde;o</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=374">Sala do Empreendedor</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=96">Setor de Contabilidade</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=97">Setor de Inform&aacute;tica e Tecnologia</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=103">Setor de Licita&ccedil;&atilde;o e Compras</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=100">Setor de Planejamento e Projetos Federais e Estaduais</a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=104">Setor de Tesouraria </a>
+
+                                        </li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b05460336896b0&id=105">Setor de Vigil&acirc;ncia Sanit&aacute;ria</a>
+
+                                        </li>
+
+                                                                    </ul>
+                            </li>
+
+
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade " data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Servi&ccedil;os <i class="fa fa-chevron-down" aria-hidden="true"></i> </a>
+                                <ul class="dropdown-menu">
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12083&sessao=67e62ff7de3m67" target="_blank"> Licita&ccedil;&otilde;es</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="http://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1408622" target="_blank"> Minist&eacute;rio P&uacute;blico</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="https://teixeirasoarespr.equiplano.com.br:7004/transparencia/transfVolunContratosParcerias" target="_blank"> Parcerias (Lei Federal n&ordm; 13.019/14)</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="http://www.teixeirasoares.pr.gov.br/titulabrasil/" target="_blank"> Titula Brasil (Lei Federal n&ordm; 11.952/2009)</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="https://teixeirasoarespr.equiplano.com.br:7004/esportal/srhlogincontrachequebs.carregar.logic" target="_blank"> Contra Cheque</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="http://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368ptb0" target="_blank"> Turismo</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="http://teixeirasoares.pr.gov.br/index.php?sessao=b054603368sib0" target="_blank"> Carta de Servi&ccedil;os ao Usu&aacute;rio</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12083&sessao=9e4ac5bde1039e" target="_blank"> Perguntas Frequentes</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="https://teixeirasoarespr.equiplano.com.br:7004/contribuinte/#/" target="_blank"> Ao Cidad&atilde;o (Portal do Contribuinte)</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="" target="_blank"> Galeria de Aquisi&ccedil;&otilde;es</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368ixb0&id=4197" target="_blank"> Relat&oacute;rio de Gest&atilde;o</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12083&sessao=07cfde51efab07" target="_blank"> Lei Aldir Blanc</a>
+                                        </li>
+                                                                            <li class="acessibilidade">
+                                            <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/inicio.php?time=1793899090#" target="_blank"> Calend&aacute;rio Institucional de Eventos </a>
+                                        </li>
+                                                                    </ul>
+                            </li>
+
+
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Contato <i class="fa fa-chevron-down" aria-hidden="true"></i> </a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12083&sessao=bc1e7f9a7dctbc" target="_blank">Fale Conosco</a></li>
+                                    <li><a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368fpb0" target="_blank">Fale com o Prefeito</a></li>
+                                    <li><a href="https://teixeirasoares.1doc.com.br/b.php?pg=wp/wp&itd=6" target="_blank">Ouvidoria</a></li>
+                                    <li><a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368xab0" target="_blank">Telefones e Ramais</a></li>
+
+                                </ul>
+                            </li>
+                            <li class="dropdown hidden-xs hidden-sm">
+                                <a href="#openModal">
+                                    <img src="https://www.teixeirasoares.pr.gov.br//assets/images/pesquisa.svg" alt="Lupa de Pesquisa">
+                                </a>
+                            </li>
+
+                            <div class="pesquisa hidden-lg hidden-xs hidden-md">
+                                <a href="#openModal">
+                                    <img src="https://www.teixeirasoares.pr.gov.br//assets/images/pesquisa.svg" alt="Lupa de Pesquisa">
+                                </a>
+                            </div>
+
+                        </ul>
+                    </div>
+                    <div id="busca-noticia" class="modalDialog">
+                        <div> <a href="#" title="Close" class="close">X</a>
+
+                            <div class="overlay-content">
+                                <form name="buscanews" class="" action="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+                                    <div class="bloco-input-pesquisa col-lg-12 busca">
+                                        <input type="text" id="ipt-pesquisa2" class="input-text" placeholder="Buscar" name="search">
+                                        <label for="ipt-pesquisa2">.</label>
+                                        <button type="submit btn-default"><i class="fa fa-search" aria-hidden="true"></i></button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</div><div class="container-fluid banner hidden-xs">
+  <div class="row">
+          <div id="banner-carousel" class="carousel slide" data-ride="carousel">
+                <ol class="carousel-indicators" >
+                        <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                            <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                            <li data-target="#banner-carousel" data-slide-to="2" class=""></li>
+                            <li data-target="#banner-carousel" data-slide-to="3" class=""></li>
+                            <li data-target="#banner-carousel" data-slide-to="4" class=""></li>
+                            <li data-target="#banner-carousel" data-slide-to="5" class=""></li>
+                        </ol>
+
+        <div class="carousel-inner">
+                          
+              <div class="item active" id="banner">
+                <a href="">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/011226095955_whatsapp_image_20261201_at_09_59_34_jpeg.jpeg" style="height: 550px;object-fit: fill; width: 100%"
+                    title="NATAL" 
+                    class="img-responsive"
+                    alt="Banner da Prefeitura"> 
+                </a>  
+              </div>  
+            
+                          
+              <div class="item " id="banner">
+                <a href="">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/151026112604_whatsapp_image_20261015_at_11_25_24_jpeg.jpeg" style="height: 550px;object-fit: fill; width: 100%"
+                    title="Whatsapp" 
+                    class="img-responsive"
+                    alt="Banner da Prefeitura"> 
+                </a>  
+              </div>  
+            
+                          
+              <div class="item " id="banner">
+                <a href="https://eu.surveymars.com/q/iE76uYOi3">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/050926181209_whatsapp_image_20260905_at_18_11_51_jpeg.jpeg" style="height: 550px;object-fit: fill; width: 100%"
+                    title="Pesquisa de Satisfa&ccedil;&atilde;o Consultas P&uacute;blicas" 
+                    class="img-responsive"
+                    alt="Banner da Prefeitura"> 
+                </a>  
+              </div>  
+            
+                          
+              <div class="item " id="banner">
+                <a href="">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/170626142627_whatsapp_image_20260617_at_14_24_54_jpeg.jpeg" style="height: 550px;object-fit: fill; width: 100%"
+                    title="UNIFORMES E MATERIAIS ESCOLARES" 
+                    class="img-responsive"
+                    alt="Banner da Prefeitura"> 
+                </a>  
+              </div>  
+            
+                          
+              <div class="item " id="banner">
+                <a href="">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/290426095604_whatsapp_image_20260429_at_09_55_50_jpeg.jpeg" style="height: 550px;object-fit: fill; width: 100%"
+                    title="Munic&iacute;pio fortalece transpar&ecirc;ncia e participa&ccedil;&atilde;o social" 
+                    class="img-responsive"
+                    alt="Banner da Prefeitura"> 
+                </a>  
+              </div>  
+            
+                          
+              <div class="item " id="banner">
+                <a href="">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/290426154551_whatsapp_image_20260429_at_15_43_16_jpeg.jpeg" style="height: 550px;object-fit: fill; width: 100%"
+                    title="asfalto" 
+                    class="img-responsive"
+                    alt="Banner da Prefeitura"> 
+                </a>  
+              </div>  
+            
+                        <div class="carousel-button-slider">
+              <a class="left-slider" href="#banner-carousel" data-slide="prev">
+                  <img src="https://www.teixeirasoares.pr.gov.br//assets/images/seta-esquerda.svg" alt="Seta esquerda do banner" class="img-responsive">
+              </a>
+              <a class="right-slider" href="#banner-carousel" data-slide="next">
+                  <img src="https://www.teixeirasoares.pr.gov.br//assets/images/seta-direita.svg" alt="Seta direita do banner" class="img-responsive">
+              </a>
+            </div>
+        </div>
+      </div>
+      </div>
+</div><!-- Popup -->
+	<div id="popup-modal_1" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px !important; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="https://eu.surveymars.com/q/duYl7ogk5" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/290526165932_popup_png.png" alt="Pesquisa de Satisfa&ccedil;&atilde;o" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<div class="alinha-itens icones-centro">
+    <div class="container-icones">
+        <div class="row">
+            <div class="div-icones-centro">
+
+                <div class="icones">
+                    <a href="https://teixeirasoarespr.equiplano.com.br:7004/transparencia/" target="_blank" class="acessibilidade" style="text-decoration: none!important; cursor: pointer;">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/transparencia.svg" alt="TRANSPARENCIA">
+                            </div>
+                            <figcaption class="acessibilidade">TRANSPAR&Ecirc;NCIA</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <div class="icones">
+                    <a href="http://c2143prd.cloudmv.com.br/transparency-portal/home" target="_blank" class="acessibilidade" style="text-decoration: none!important; cursor: pointer;">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/transparencia_saude.svg" alt="TRANSPARENCIA SAUDE">
+                            </div>
+                            <figcaption class="acessibilidade">TRANSPAR&Ecirc;NCIA SA&Uacute;DE</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <div class="icones">
+                    <a href="https://www.diariomunicipal.com.br/amp/" target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/diario.svg" alt="DIARIO OFICIAL">
+                            </div>
+                            <figcaption class="acessibilidade">DI&Aacute;RIO OFICIAL</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <div class="icones">
+                    <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12083&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/legislacao.svg" alt="LEIS">
+                            </div>
+                            <figcaption class="acessibilidade">LEGISLA&Ccedil;&Atilde;O</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <div class="icones">
+                    <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12083&sessao=ad092e3b53ljad&tela=atos&tipo=3,4,5,22,23,32,50" target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/atos.svg" alt="Atos Normativos">
+                            </div>
+                            <figcaption class="acessibilidade">ATOS NORMATIVOS</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <div class="icones">
+                    <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12083&sessao=b0546033683mb0" target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/licitacao.svg" alt="LICITACOES">
+                            </div>
+                            <figcaption class="acessibilidade">LICITA&Ccedil;&Otilde;ES</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <div class="icones">
+                    <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368cmb0" target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/conselho.svg" alt="CONSELHOS">
+                            </div>
+                            <figcaption class="acessibilidade">CONSELHOS MUNICIPAIS</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <!-- <div class="icones">
+                    <a href="https://www.esnfs.com.br/" target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/rpps.svg" alt="NOTA FISCAL">
+                            </div>
+                            <figcaption class="acessibilidade">NOTA FISCAL</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div> -->
+              
+                <div class="icones">
+                    <a class="acessibilidade" style="text-decoration: none!important; cursor: pointer;" data-toggle="modal" data-target="#servicos">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/servicos.svg" alt="Servicos">
+                            </div>
+                            <figcaption class="acessibilidade">SERVI&Ccedil;OS <br>AO CIDAD&Atilde;O</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <div class="icones">
+                    <a href="https://radardatransparencia.atricon.org.br/" target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/radar_teixeira.svg" alt="RADAR">
+                            </div>
+                            <figcaption class="acessibilidade">RADAR DA TRANSPAR&Ecirc;NCIA</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <div class="icones">
+                    <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12083&sessao=f8bb0e6e5ecsf8" target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/pss.svg" alt="PSS">
+                            </div>
+                            <figcaption class="acessibilidade">CONCURSOS <br>E PSS</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <div class="icones">
+                    <a class="acessibilidade" style="text-decoration: none!important; cursor: pointer;" data-toggle="modal" data-target="#central">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/central-atende.svg" alt="Central Atendimentos">
+                            </div>
+                            <figcaption class="acessibilidade">PREFEITURA<br>DIGITAL</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <div class="icones">
+                    <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12083&sessao=9e4ac5bde1039e" target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/perguntas_frequentes.svg" alt="Perguntas Frequentes">
+                            </div>
+                            <figcaption class="acessibilidade">PERGUNTAS<br>FREQUENTES</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+                <!-- <div class="icones">
+                    <a href="..." target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/pesquisa-blacks.svg" alt="Pesquisa de Satisfação">
+                            </div>
+                            <figcaption class="acessibilidade">PESQUISA DE SATISFA&Ccedil;&Atilde;O</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div> -->
+                <!-- <div class="icones">
+                    <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12083&sessao=1ed23dbb17a41e" target="_blank">
+                        <figure>
+                            <div class="zoom">
+                                <img class="tamanho-icone" src="https://www.teixeirasoares.pr.gov.br//assets/images/Assistencia-social.svg" alt="Assistência-social">
+                            </div>
+                            <figcaption class="acessibilidade">Assist&ecirc;ncia<br>Social</p>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div> -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL TRANSPARENCIA -->
+<div class="modal fade" id="transparencia" role="dialog">
+    <div class="modal-dialog">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h2 class="modal-title">TRANSPARENCIA</h2>
+            </div>
+            <div class="modal-body">
+                <p><a href="https://teixeirasoarespr.equiplano.com.br:7004/transparencia/" target="_blank">Portal da Transpar&ecirc;ncia Municipal</a></p>
+                <br>
+                <p><a href="http://c2143prd.cloudmv.com.br/transparency-portal/home" target="_blank">Portal da Transpar&ecirc;ncia Sa&uacute;de</a></p>
+                
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL TRANSPARENCIA -->
+
+
+<!-- Modal Imprensa -->
+<div class="modal fade" id="imprensa" role="dialog">
+    <div class="modal-dialog">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h2 class="modal-title">IMPRENSA</h2>
+            </div>
+            <div class="modal-body">
+                <p><a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368agb0" target="_blank">Agenda Cultural</a></p>
+                <br>
+                <p><a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368h5b0" target="_blank">Eventos Hist&oacute;ricos</a></p>
+                <br>
+                <p><a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368ipb0" target="_blank">Informativos</a></p>
+                <br>
+                <p><a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368z5b0" target="_blank">Galeria de Eventos</a></p>
+                <br>
+                <p><a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368l0b0" target="_blank">Galeria de V&iacute;deos</a></p>
+                <br>
+                <p><a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368n5b0" target="_blank">Not&iacute;cias</a></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Serviços ao Cidadão -->
+<div class="modal fade" id="servicos" role="dialog">
+    <div class="modal-dialog">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h2 class="modal-title">SERVI&Ccedil;OS AO CIDAD&Atilde;O</h2>
+            </div>
+            <div class="modal-body">
+                <p><a href="https://teixeirasoarespr.equiplano.com.br:7004/contribuinte/#/" target="_blank">Portal do Contribuinte</a></p>
+                <br>
+                <p><a href="https://teixeirasoarespr.equiplano.com.br:7004/contribuinte/#/stmCertidaoNegativa/certidaoNegativa" target="_blank">Certid&atilde;o negativa de d&eacute;bitos</a></p>
+                <br>
+                <p><a href="http://teixeirasoarespr.equiplano.com.br:7474/esportal/stmcertidaosemcadastro.load.logic" target="_blank">Certid&atilde;o negativa de cadastro</a></p>
+                <br>
+                <p><a href="https://teixeirasoarespr.equiplano.com.br:7004/contribuinte/#/stmCertidao/validacaoCertidao" target="_blank">Valida&ccedil;&atilde;o de Certid&atilde;o</a></p>
+                <br>
+                <p><a href="https://teixeirasoarespr.equiplano.com.br:7004/contribuinte/#/stmAlvaraValidacao/alvaraValidacao" target="_blank">Valida&ccedil;&atilde;o do Alvar&aacute;</a></p>
+                <br>
+                <p><a href="https://teixeirasoarespr.equiplano.com.br:7004/contribuinte/#/stmIptu2Via/iptuSegundaVia" target="_blank">IPTU 2&ordf; Via do carn&ecirc;</a></p>
+                <br>
+                <p><a href="http://teixeirasoarespr.equiplano.com.br:7474/esportal/stmalvara.list.logic" target="_blank">Emiss&atilde;o de Alvar&aacute;</a></p>
+                <br>
+                <p><a href="https://teixeirasoarespr.equiplano.com.br:7004/contribuinte/#/stmCarneAE/reimpressao" target="_blank">Impress&atilde;o e atualiz&ccedil;&atilde;o de guias</a></p>
+                <br>
+                <p><a href="https://www.esnfs.com.br/" target="_blank">Nota Fiscal</a></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- # Fim  Modal Serviços ao Cidadão  -->
+
+<!-- Modal Central de Atendimentos   -->
+<div class="modal fade" id="central" role="dialog">
+    <div class="modal-dialog">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h2 class="modal-title">PREFEITURA DIGITAL</h2>
+            </div>
+            <div class="modal-body">
+                <p><a href="https://teixeirasoares.1doc.com.br/atendimento" target="_blank">Central de Atendimento</a></p><br>
+                <p><a href="https://teixeirasoares.1doc.com.br/b.php?pg=wp/wp&itd=5" target="_blank">e-Protocolo</a></p><br>
+                <p><a href="https://teixeirasoares.1doc.com.br/b.php?pg=wp/wp&itd=6" target="_blank">Ouvidoria</a></p><br>
+                <p><a href="https://teixeirasoares.1doc.com.br/b.php?pg=wp/detalhes&itd=7" target="_blank">Pedidos e-Sic</a></p><br>
+                <p><a href="https://webmail.teixeirasoares.pr.gov.br/" target="_blank">Webmail</a></p><br>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- #Fim  Modal Central de Atendimentos -->
+
+<div class="fundo-noticias-cor">
+    <div class="container noticias acessibilidade">
+        <div class="noticia-titulo acessibilidade">
+            Di&aacute;rio de Not&iacute;cias
+        </div>
+        <div class="noticias-lista col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+            <div class="noticias-destaque col-xs-12 col-sm-12 col-md-12 col-lg-7 no-padding">
+                <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                            <div class="item">
+                            <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484073">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/gd_011226094323_whatsapp_image_20261130_at_20_06_07_jpeg.jpeg" alt=" A MAGIA DO NATAL EST&Aacute; CHEGANDO!">
+                                    <figcaption class="acessibilidade"> A MAGIA DO NATAL EST&Aacute; CHEGANDO!</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item">
+                            <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483432">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/gd_281026094256_whatsapp_image_20261028_at_09_42_03_jpeg.jpeg" alt="28 de Outubro - Dia do Funcion&aacute;rio P&uacute;blico">
+                                    <figcaption class="acessibilidade">28 de Outubro - Dia do Funcion&aacute;rio P&uacute;blico</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item">
+                            <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482692">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/gd_210926145119_whatsapp_image_20260921_at_14_41_23_jpeg.jpeg" alt=" EDITAL DE CONVOCA&Ccedil;&Atilde;O N&ordm; 10/2026">
+                                    <figcaption class="acessibilidade"> EDITAL DE CONVOCA&Ccedil;&Atilde;O N&ordm; 10/2026</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item">
+                            <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482670">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/gd_180926202415_whatsapp_image_20260918_at_20_22_48_jpeg.jpeg" alt=" DETERMINA&Ccedil;&Atilde;O SOBRE A GUARDA DE VE&Iacute;CULOS OFICIAIS">
+                                    <figcaption class="acessibilidade"> DETERMINA&Ccedil;&Atilde;O SOBRE A GUARDA DE VE&Iacute;CULOS OFICIAIS</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item">
+                            <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482654">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/gd_180926113040_whatsapp_image_20260918_at_11_30_21_jpeg.jpeg" alt="RETIFICA&Ccedil;&Atilde;O - AUDI&Ecirc;NCIA P&Uacute;BLICA LOA 2027">
+                                    <figcaption class="acessibilidade">RETIFICA&Ccedil;&Atilde;O - AUDI&Ecirc;NCIA P&Uacute;BLICA LOA 2027</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item">
+                            <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482586">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/gd_150926094222_whatsapp_image_20260915_at_09_40_09_1_jpeg.jpeg" alt="AUDI&Ecirc;NCIA P&Uacute;BLICA">
+                                    <figcaption class="acessibilidade">AUDI&Ecirc;NCIA P&Uacute;BLICA</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item">
+                            <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482541">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/gd_100926194957_whatsapp_image_20260910_at_19_47_40_jpeg.jpeg" alt="EDITAL DE CHAMAMENTO P&Uacute;BLICO N&ordm; 16/2026">
+                                    <figcaption class="acessibilidade">EDITAL DE CHAMAMENTO P&Uacute;BLICO N&ordm; 16/2026</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item">
+                            <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482470">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/gd_080926111823_whatsapp_image_20260908_at_11_16_43_jpeg.jpeg" alt="EDITAL DE AUDI&Ecirc;NCIA P&Uacute;BLICA">
+                                    <figcaption class="acessibilidade">EDITAL DE AUDI&Ecirc;NCIA P&Uacute;BLICA</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item">
+                            <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482244">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/gd_270826140220_whatsapp_image_20260827_at_14_00_42_jpeg.jpeg" alt=" CHAMAMENTO P&Uacute;BLICO - PSS N&ordm; 001/2026">
+                                    <figcaption class="acessibilidade"> CHAMAMENTO P&Uacute;BLICO - PSS N&ordm; 001/2026</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item">
+                            <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482148">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/gd_210826163241_whatsapp_image_20260821_at_16_29_23_jpeg.jpeg" alt="OBRAS E CONQUISTAS PARA TEIXEIRA SOARES">
+                                    <figcaption class="acessibilidade">OBRAS E CONQUISTAS PARA TEIXEIRA SOARES</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+            <div class="ultimas-noticias col-xs-12 col-sm-12 col-md-12 col-lg-5">
+                <div class="item-ultimas hidden-xs hidden-sm col-md-4 col-lg-4 no-padding">
+
+
+                    <div class="grid-ultimas">
+
+                                                    <div class="grid-img-0">
+                                <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484146"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/031226112759_whatsapp_image_20261203_at_11_27_08_jpeg.jpeg" alt="03 DE DEZEMBRO | DIA INTERNACIONAL DA PESSOA COM DEFICI&Ecirc;NCIA">
+                                    <figcaption class="acessibilidade">03 DE DEZEMBRO | DIA INTERNACIONAL DA PESSOA COM DEFICI&Ecirc;NCIA</figcaption>
+                            </div>
+                                                    <div class="grid-img-1">
+                                <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484140"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12083/031226092231_whatsapp_image_20261203_at_07_00_26_jpeg.jpeg" alt=" A AMAS CONVIDA!">
+                                    <figcaption class="acessibilidade"> A AMAS CONVIDA!</figcaption>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="botao-ver-todas alinha-center">
+        <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">MAIS NOT&Iacute;CIAS</a>
+    </div>
+</div><div class="div-acesso-rapido acessibilidade">
+    <div class="container">
+        <div class="div-h1 titulo-servicos">
+            <h1>Servi&ccedil;os</h1>
+        </div>
+        <div class="tracado-div">
+            <p class="acessibilidade" class="tracado"></p>
+        </div>
+
+        <div class="outros-servicos">
+            <div class="div-links">
+                <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368elb0" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/ensino.svg" alt="Ensino">
+                        <p class="acessibilidade texto-linha">INSTITUI&Ccedil;&Otilde;ES DE ENSINO</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368hlb0" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/hospitais.svg" alt="Hospitais e Postos">
+                        <p class="acessibilidade">HOSPITAIS E POSTOS</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368z5b0" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/eventos.svg" alt="Eventos">
+                        <p class="acessibilidade">GALERIA DE EVENTOS</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368ptb0" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/turismo.svg" alt="Turismo">
+                        <p class="acessibilidade">PONTOS TUR&Iacute;STICOS</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368xab0" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/telefone.svg" alt="Telefones">
+                        <p class="acessibilidade">TELEFONES &Uacute;TEIS</p>
+                    </div>
+                </a>
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12083&sessao=b054603368pdb0" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/plano-diretor.svg" alt="Plano Diretor">
+                        <p class="acessibilidade">PLANO DIRETOR</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368a4b0" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/emails.svg" alt="E-mails Oficiais da Prefeitura">
+                        <p class="acessibilidade texto-linha">E-MAILS DA PREFEITURA</p>
+                    </div>
+                </a>
+                <a href="https://teixeirasoarespr.equiplano.com.br:7004/esportal/srhlogincontrachequebs.carregar.logic" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/contracheque.svg" alt="Contra Cheque">
+                        <p class="acessibilidade">CONTRA CHEQUE</p>
+                    </div>
+                </a>
+              
+                <a href="https://teixeirasoarespr.equiplano.com.br:7004/transparencia/" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/mp.svg" alt="Ministério Público">
+                        <p class="acessibilidade">MINIST&Eacute;RIO <br>P&Uacute;BLICO</p>
+                    </div>
+                </a>
+                <a href="https://teixeirasoarespr.equiplano.com.br:7004/transparencia/menuCustomizavel?idAcao=50196" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/legislacao.svg" alt="LGPD">
+                        <p class="acessibilidade">LGPD</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368owb0" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/aquisicao.svg" alt="Galeria de Aquisições">
+                        <p class="acessibilidade">GALERIA DE AQUISI&Ccedil;&Otilde;ES</p>
+                    </div>
+                </a>
+                <a href="https://teixeirasoarespr.equiplano.com.br:7004/transparencia/transfVolunContratosParcerias" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/parcerias.svg" alt="Parcerias">
+                        <p class="acessibilidade">PARCERIAS <br>LEI N&ordm; 13.019/14</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368vfb0&id=1433020" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/editais-intimacao.svg" alt="Editais ITR">
+                        <p class="acessibilidade">EDITAIS <br>INTIMA&Ccedil;&Atilde;O ITR</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br//titulabrasil/" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/titula-brasil.svg" alt="Titula Brasil">
+                        <p class="acessibilidade">TITULA BRASIL <br>LEI N&ordm; 11.952/2009</p>
+                    </div>
+                </a>
+                <!-- <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368vfb0&id=1420145" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/pss.svg" alt="Processo Seletivo Simplificado">
+                        <p class="acessibilidade">PSS 01-2021</p>
+                    </div>
+                </a> -->
+               
+                <a href="https://www.teixeirasoaresprev.pr.gov.br/" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/rpps.svg" alt="RPPS">
+                        <p class="acessibilidade">RPPS</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368vfb0&id=1411200" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/covid.svg" alt="Covid-19">
+                        <p class="acessibilidade">COVID-19</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368ixb0&id=4352" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/audiencia.svg" alt="Covid-19">
+                        <p class="acessibilidade">AUDI&Ecirc;NCIA P&Uacute;BLICA</p>
+                    </div>
+                </a>
+                <a href="https://www.teixeirasoares.pr.gov.br/index.php?sessao=b054603368ixb0&id=4361" target="_blank">
+                    <div class="div-icone">
+                        <img src="https://www.teixeirasoares.pr.gov.br//assets/images/calendar.svg" alt="Covid-19">
+                        <p class="acessibilidade">CALEND&Aacute;RIO INSTITUCIONAL </p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>  </div>
+  <footer>
+    <div class="container-fluid bg-topo no-padding">
+    <div class="cor-do-container">
+        <div class="container">
+            <div class="titulo-hora hidden-xs">
+                <h2>HOR&Aacute;RIO DE ATENDIMENTO: Segunda &agrave; Sexta-Feira, das 9:00 &agrave;s 11:30 - 13:30 &agrave;s 17:00</h2>
+            </div>
+        </div>
+    </div>
+</div><div class="container-fluid bg-rodape">
+    <div class="container">
+        <div class="grid-container-rodape">
+
+            <div class="rodape">
+                <div class="area-brasao">
+                    <div class="brasao">
+                        <a href="https://www.teixeirasoares.pr.gov.br/">
+                            <img src="https://www.teixeirasoares.pr.gov.br//assets/images/logo.png" alt="">
+                        </a>
+                    </div>
+                    <div class="titulo-rodape">
+                        <p class="titulo-1">PREFEITURA MUNICIPAL DE</p>
+                        <p class="titulo-2">TEIXEIRA SOARES</p>
+                    </div>
+                </div>
+                <div class="info fonte-baixo">
+                    <div class="ico-local"><img src="https://www.teixeirasoares.pr.gov.br//assets/images/ico-local.svg" alt=""></div>
+                    <div class="desc-local acessibilidade">Rua XV de Novembro, 135 - Centro</div>
+                    <div class="ico-tel fa fa-whatsapp"><img src="https://www.teixeirasoares.pr.gov.br//assets/images/ico-tel.svg" alt=""></div>
+                    <div class="desc-tel acessibilidade"><strong>(42) 3460-1155</strong><i style="padding-left: 5px;"aria-hidden="true"></i>
+                    </div>
+                    <div class="ico-email"><img src="https://www.teixeirasoares.pr.gov.br//assets/images/ico-email.svg" alt=""></div>
+                    <div class="desc-email acessibilidade">prefeitura@teixeirasoares.pr.gov.br</div>
+                </div>
+                <div class="rede-social">
+                    <div class="redes-sociais">
+                        <div class="instagram">
+                        <a href="https://www.instagram.com/prefteixeirasoares/" target="_blank">
+                            <img src="https://www.teixeirasoares.pr.gov.br//assets/images/instagram.svg" alt="Instagram">
+                        </a>
+                    </div>
+                    <div class="facebook">
+                        <a href="https://www.facebook.com/teixeirasoarespr/" target="_blank">
+                            <img src="https://www.teixeirasoares.pr.gov.br//assets/images/facebook.svg" alt="Facebook">
+                        </a>
+                    </div>
+                    <div class="youtube">
+                        <a href="https://www.youtube.com/" target="_blank">
+                            <img src="https://www.teixeirasoares.pr.gov.br//assets/images/youtube.svg" alt="Youtube">
+                        </a>
+                    </div>
+                    <div class="whatsapp">
+                        <a href="https://wa.me/554234601155" target="_blank">
+                            <img src="https://www.teixeirasoares.pr.gov.br//assets/images/logo-whatsapp.svg" alt="RADAR">
+                        </a>
+                    </div>
+                    </div>
+                    <div class="radar">
+                        <div class="radar-transparencia">
+                        <a href="https://radardatransparencia.atricon.org.br/" target="_blank">
+                            <img src="https://www.teixeirasoares.pr.gov.br//assets/images/radar_teixeira.svg" alt="RADAR">
+                        </a>
+                    </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div><div class="download-rodape-inga">
+    <div class="container alinha-center no-padding">
+        <div class="info-rodape">
+            <div class="controleMapa">
+                <a class="linkMapa" href="https://www.teixeirasoares.pr.gov.br//index.php?sessao=115499dbbbma11">
+                    <img src="https://www.teixeirasoares.pr.gov.br//assets/images/mapa-site-branco.svg" alt="">
+                    <p class="tMapa">MAPA DO SITE</p>
+                </a>
+            </div>
+            <div class="div-atualizacao">
+                <div class="div-ajuste">
+                    <p class="CNPJ titulo_info">CNPJ: 75.963.850/0001-94</p>
+                    <p class="RazaoSocial titulo_info">Raz&atilde;o Social: PREFEITURA MUNICIPAL DE TEIXEIRA SOARES</p>
+                </div>    
+            </div>
+            <div class="container-rodape">
+                <div class="fonte alinha-start borda-rodape margem-rodape">
+                    <div class="col-xs-12 no-padding ultima-att">
+                        <span class="acessibilidade">&Uacute;ltima Atualiza&ccedil;&atilde;o do site:
+                            03/12/2026 15:17:39</span>
+                    </div>
+                </div>
+                <div class="logo-inga alinha-end">
+                    <a href="http://ingadigital.com.br" target="_blank">
+                        <img style="width: 65px; height: 42px;" src="https://www.teixeirasoares.pr.gov.br//assets/images/inga-logo.svg"
+                            alt="Logo Marca Inga Digital">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://teixeirasoares.pr.gov.br/index.php?sessao=p0" accesskey="s" title="Pol&iacute;tica de privacidade" target="_self">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://www.teixeirasoares.pr.gov.br//index.php?sessao=b054603368p0b0&id= -->  </footer>
+  <!-- JAVASCRIPT DO SITE -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.teixeirasoares.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.teixeirasoares.pr.gov.br//assets/js/main.js"></script>
+  <script type="text/javascript" src="https://www.teixeirasoares.pr.gov.br//assets/js/rafaelmln_acessibilidade.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- SCRIPT DO CARROSSEL -->
+  <script>
+    $('.owl-media').owlCarousel({
+      loop: false,
+      margin: 10,
+      nav: true,
+      dots: false,
+      navText: ["<img src='assets/images/seta-esquerda-obras.svg'>", "<img src='assets/images/seta-direita-obras.svg'>"],
+      responsive: {
+        0: {
+          items: 1
+        },
+        414: {
+          items: 1,
+          margin: 16
+        },
+        600: {
+          items: 2,
+          margin: 10
+        },
+        1024: {
+          items: 2,
+          margin: 2
+        },
+        1100: {
+          items: 3,
+          margin: 2
+        },
+      }
+    })
+  </script>
+  <!-- SCRIPT DO CARROSSEL -->
+
+  <!-- GOOGLE ANALITICS -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y9YTBCQM0S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-Y9YTBCQM0S');
+  </script>
+  <!-- GOOGLE ANALITICS -->
+
+  <!-- scripts-section lightbox-->
+  <!-- <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script> -->
+  <script type="text/javascript" src="https://www.teixeirasoares.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.teixeirasoares.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.teixeirasoares.pr.gov.br//assets/flash/js/main.js"></script>
+  <script src="https://www.teixeirasoares.pr.gov.br//cookie/caixa.js"></script>
+  <!-- /end scripts-section lightbox-->
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.teixeirasoares.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://www.teixeirasoares.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+
+  <noscript>
+    Caro leitor!
+    Se voc&ecirc; estiver lendo esta mensagem &eacute; porque o seu navegador n&atilde;o suporta
+    "javascripts" ou porque a permiss&atilde;o de executar "javascripts" est&aacute;
+    desabilitada.
+    Click no endere&ccedil;o a seguir para ver o conte&uacute;do <a href="pag01.htm">P&aacute;gina 1</a>em uma p&aacute;gina sem "javascripts".
+  </noscript>
+
+</body>
+
+</html>

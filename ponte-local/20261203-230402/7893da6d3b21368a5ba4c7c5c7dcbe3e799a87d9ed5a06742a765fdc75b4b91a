@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Guamiranga</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de GUAMIRANGA, GUAMIRANGA" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pmguamiranga.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.guamiranga.pr.gov.br//assets/images/brasao.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://www.guamiranga.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/css/uikit.min.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/css/inga_css.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?%20family=%20Open+Sans:wght@300%20&%20family=%20Poppins%20&%20family=%20Quicksand:wght@300%20&%20display=swap" rel="stylesheet">
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/css/conteudo-interno.css" />
+
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.guamiranga.pr.gov.br//cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.guamiranga.pr.gov.br//assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.guamiranga.pr.gov.br//assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M1B9V9PMYE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-M1B9V9PMYE');
+  </script>
+
+</head>
+
+<body>
+  <header>
+    <div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.inaja.pr.gov.br/index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368p0b0&id= -->
+<div class="fundo-topo">
+    <div class="container no-padding">
+        <div class="controle-acessibilidade acessibilidade">
+
+            <div class="parte-esquerda">
+                <div class="endereco-topo ">
+                    <img class="img-endereco" src="https://www.guamiranga.pr.gov.br//assets/images/ponto_azul.svg" alt="Endereço">
+                    <p class="txt-endereco acessibilidade">Rua Diogo Emanuel de Almeida, 234  - CEP: 84435-050</p>
+                </div>
+            </div>
+
+            <div class="parte-centro">
+                <div class="telefone-topo">
+                    <img class="img-telefone" src="https://www.guamiranga.pr.gov.br//assets/images/telefone_azul.svg" alt="Telefone">
+                    <p class="txt-fone acessibilidade">(42)3438-1148</p>
+                </div>
+                <span class="separador">|</span>
+                <div class="email-topo">
+                    <img class="img-email" src="https://www.guamiranga.pr.gov.br//assets/images/e-mail.azul.svg" alt="E-mail">
+                    <p class="txt-email acessibilidade">prefeitura@guamiranga.pr.gov.br</p>
+                </div>
+            </div>
+
+            <div class="parte-direita">
+                <div class="top-libras">
+                    <span class="dropVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                            <img class="img-libras" src="https://www.guamiranga.pr.gov.br//assets/images/libras_azul.svg" alt="Libras">
+                        </a>
+                        <div class="dropVlibras-content">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                            </a>
+                            <p class="infoVlibras">
+                                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                            </p>
+                        </div>
+                    </span>
+                </div>
+                <span class="separador">|</span>
+                <div class="font-topo location-AB">
+                    <button onClick="fonte('a');"><strong>A+</strong></button>
+                    <button onClick="fonte('d');"><strong>A-</strong></button>
+                </div>
+                <span class="separador">|</span>
+                <div class="contraste-topo">
+                    <button id="contrast"><img class="img-contraste acessibilidade" src="https://www.guamiranga.pr.gov.br//assets/images/contraste_azul.svg" alt=""></i></button>
+                </div>
+                <span class="separador">|</span>
+                <div class="acessibilidade-icon">
+                    <img class="img-cadeira" src="https://www.guamiranga.pr.gov.br//assets/images/acessibilidade-azul.svg" alt="Cadeira">
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-brasao">
+    <div class="container no-padding">
+        <div class="controle-topo">
+            <div class="brasao">
+                <a href="https://www.guamiranga.pr.gov.br/">
+                    <img class="img-brasao" src="https://www.guamiranga.pr.gov.br//assets/images/brasao-topoo.png" alt="img-brasao">
+                </a>
+            </div>
+            
+            <div class="pesquisa-topo">
+                <div class="busca-noticia">
+                    <div id="conteudo-pesquisa">
+                        <form class="form-pesquisa" name="buscanews" action="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                            <div class="input-group">
+                                <input type="text" class="acessibilidade form-control placeholder1" id="ipt-pesquisa" placeholder="Busca Not&iacute;cias" name="busca" value="" title="Campo pesquisar">
+                                <span class="input-group-addon">
+                                    <button class="btn-lupa">
+                                        <img src="https://www.guamiranga.pr.gov.br//assets/images/lupa.svg" alt="lupa">
+                                    </button>
+                                </span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="icones-redes">
+                <a class="icon-redes" href="https://www.facebook.com/share/1BExPjqqWV/?mibextid=wwXIfr" target="blank">
+                    <img class="img-redes img-face" src="https://www.guamiranga.pr.gov.br//assets/images/face.svg" alt="facebook">
+                </a>
+
+                <a class="icon-redes" href="https://www.instagram.com/prefeituradeguamiranga?igsh=ZXoxcDNpb2k1bG9q" target="blank">
+                    <img class="img-redes img-insta" src="https://www.guamiranga.pr.gov.br//assets/images/instagram-colorido.png" alt="instagram">
+                </a>
+
+                <a class="icon-redes" href="https://webmail.guamiranga.pr.gov.br/" target="blank">
+                    <img class="img-redes img-webmail" src="https://www.guamiranga.pr.gov.br//assets/images/logo-webmail.svg" alt="WebMail">
+                </a>
+
+                <!-- <div class="icon-redes">
+                    <div class="youtube">
+                        <a class="icon-youtube" href="https://www.letras.mus.br/hinos-de-cidades/1784674/" target="blank">
+                            <img class="img-redes" src="https://www.guamiranga.pr.gov.br//assets/images/youtube.svg" alt="youtube">
+                        </a>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-container">
+    <div class="container no-padding">
+        <nav class="navbar navbar-default">
+            <div class="responsivo navbar-header hidden-lg hidden-md">
+                <a href="#openModal" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i
+                        class="fa fa-search" aria-hidden="true"></i></a>
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+            <div class="dropdown collapse navbar-collapse no-padding" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav menu-topo-nav">
+                    <li class="dropdown home hidden-xs">
+                        <a href=" https://www.guamiranga.pr.gov.br/"><img src="https://www.guamiranga.pr.gov.br//assets/images/home_azul.svg"></img></a>
+                    </li>
+                    <li class="acessbilidade dropdown">
+                        <a href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">Munic&iacute;pio <i
+                                class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessbilidade dropdown-menu">
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ncb0&id=1243">
+                                    Dados Econ&ocirc;micos                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ncb0&id=1240">
+                                    Dados Geogr&aacute;ficos                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ncb0&id=1241">
+                                    Dados Populacionais                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ncb0&id=1244">
+                                    Hino                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ncb0&id=1237">
+                                    Hist&oacute;rico Completo                                </a>
+                            </li>
+                                                                                    <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ncb0&id=1239">
+                                    Principais Datas                                </a>
+                            </li>
+                                                    </ul>
+                    </li>
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">Gest&atilde;o Atual <i
+                                class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessbilidade dropdown-menu">
+                            <li><a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368vpb0">Conhe&ccedil;a o
+                                    Prefeito</a></li>
+                            <li><a class="acessibilidade" href="https://www.guamiranga.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com
+                                    o
+                                    Prefeito</a></li>
+                            <li><a class="acessibilidade" href="https://www.guamiranga.pr.gov.br/index.php?sessao=b054603368gab0">Composi&ccedil;&atilde;o da C&acirc;mara</a></li>
+                        </ul>
+                    </li>
+
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">Secretarias <i class="fa fa-chevron-down"
+                                aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessbilidade dropdown-menu">
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3687">ASSESSSORIA DE PLANEJAMENTO</a>
+
+                            </li>
+
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3914">Controle Interno</a>
+
+                            </li>
+
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3964">Identifica&ccedil;&atilde;o e Junta Militar</a>
+
+                            </li>
+
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3374">Secretaria de Administra&ccedil;&atilde;o</a>
+
+                            </li>
+
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3193">Secretaria de Agricultura</a>
+
+                            </li>
+
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3192">Secretaria de Educa&ccedil;&atilde;o e Cultura</a>
+
+                            </li>
+
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3191">Secretaria de Finan&ccedil;as</a>
+
+                            </li>
+
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3195">Secretaria de Obras e Servi&ccedil;os Urbanos</a>
+
+                            </li>
+
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3190">Secretaria de Sa&uacute;de</a>
+
+                            </li>
+
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3913">Secretaria Esportes, Turismo, Ind&uacute;stria e Com&eacute;rcio</a>
+
+                            </li>
+
+                                                        <li>
+                                <a class="acessibilidade"
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368svb0&id=3194">Secretaria Municipal de Assist&ecirc;ncia Social, Pol&iacute;ticas para a Mulher, Pessoa Idosa e Igualdade Racial</a>
+
+                            </li>
+
+                                                    </ul>
+                    </li>
+
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">Serviços <i class="fa fa-chevron-down"
+                                aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368xwb0">Secretarias</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ncb0">Nossa Cidade</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368#b0">Serviços</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ljb0">Legislação</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368uvb0">Ouvidoria</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368a4b0">E-mails da Prefeitura</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368hlb0">Unidades de Saúde</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368csb0">Concursos/PSS</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368xwb0">Secretarias e Departamentos</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368pdb0">Plano Diretor</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368a2b0">Link's Úteis</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ptb0">Turismo</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368b4b0">Formulários</a>
+                            </li>
+
+                                                        <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368mpb0">Mapas</a>
+                            </li>
+
+                            
+                            <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368xab0">Telefones �teis</a>
+                            </li>
+
+                            
+                            <li><a href="http://www.guamiranga.pr.gov.br/index.php?sessao=b054603368ixb0&id=340"
+                                    target="_blank">Contracheque</a></li>
+
+                            
+                            <li><a href="http://www.ingadigital.com.br/transparencia/?id_cliente=105&sessao=32efe391b3sc32"
+                                    target="_blank">SIC - Servi&ccedil;os de Informa&ccedil;&otilde;es ao Cidad&atilde;o</a></li>
+
+                            
+                            <li><a href="http://guamirangapr.equiplano.com.br:7137/esportal/esportalprincipal.index.logic"
+                                    target="_blank">Portal do Servidor</a></li>
+
+                            
+                            <li><a href="http://guamirangapr.equiplano.com.br:7137/transparencia/menuCustomizavel?idAcao=50057"
+                                    target="_blank">Carta de Servi&ccedil;os</a></li>
+
+                            
+                            <li><a href="https://www1.tce.pr.gov.br/conteudo/prestacao-de-contas-municipios/214/area/250"
+                                    target="_blank">Parecer Tribunal de Contas. TCE/PR</a></li>
+
+                            
+                            <li><a href="http://cmguamiranga.pr.gov.br/"
+                                    target="_blank">Portal do Legislativo Municipal</a></li>
+
+                            
+                            <li><a href="http://guamirangapr.equiplano.com.br:7137/transparencia/menuCustomizavel?idAcao=50061"
+                                    target="_blank">Portal do FunPrev</a></li>
+
+                            
+                            <li><a href="http://guamirangapr.equiplano.com.br:7137/transparencia/faq"
+                                    target="_blank">FAQ: &quot;Perguntas Respondidas Frequentemente&quot;</a></li>
+
+                            
+                            <li><a href="https://radardatransparencia.atricon.org.br/"
+                                    target="_blank">Radar da Transpar&ecirc;ncia P&uacute;blica</a></li>
+
+                            
+                            <li><a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=105&sessao=be9b2eb222cibe"
+                                    target="_blank">Controladoria Interna</a></li>
+
+                            
+                            <li><a href="https://www.esnfs.com.br/nfssecurity.check.logic"
+                                    target="_blank">Emiss&atilde;o de Nota Fiscal </a></li>
+
+                            
+                            <li><a href="http://guamirangapr.equiplano.com.br:7137/contribuinte/#/"
+                                    target="_blank">Emiss&atilde;o de IPTU E TAXAS </a></li>
+
+                            
+                            <li><a href=""
+                                    target="_self">Enquetes </a></li>
+
+                            
+                            <li><a href="http://guamirangapr.equiplano.com.br:7137/transparencia/menuCustomizavel?idAcao=50147"
+                                    target="_blank">Pesquisa de Satisfa&ccedil;&atilde;o </a></li>
+
+                                                    </ul>
+                    </li>
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">Imprensa <i class="fa fa-chevron-down"
+                                aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessibilidade dropdown-menu">
+
+                            <li>
+                                <a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368n5b0"></i>&nbsp;Not&iacute;cias</a>
+                            </li>
+                            <li>
+                                <a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ipb0"></i>&nbsp;Informativos</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">Contato <i class="fa fa-chevron-down"
+                                aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a
+                                    href="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368ctb0">&nbsp;Fale
+                                    Conosco</a></li>
+                        </ul>
+                    </li>
+                    <div class="pesquisa hidden-lg hidden-md hidden-sm hidden-xs">
+                        <a href="#openModal hidden-xs">
+                            <img src="https://www.guamiranga.pr.gov.br//assets/images/procurar.svg">
+                        </a>
+                    </div>
+                </ul>
+
+            </div>
+
+            <div id="openModal" class="modalDialog">
+                <div>
+                    <a href="#close" title="Fechar" class="close">X</a>
+
+                    <div class="overlay-content">
+                        <form name="buscanews" class=""
+                            action="https://www.guamiranga.pr.gov.br//index.php?sessao=b054603368bxb0"
+                            method="POST" onSubmit="return validaBusca();" id="form-pesquisa">
+
+                            <div class="col-lg-12 busca">
+                                <input type="text" class="input-text" placeholder="O que você está procurando?"
+                                    name="busca" id="overlay-content" value=""
+                                    title="Campo de pesquisa">
+
+                                <button type="submit" class="btn-default" aria-label="Buscar">
+                                    <i class="fa fa-search fafa-busca" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    <!-- Popup -->
+<style>
+	.padding-teste1 {
+		padding-right: 50% !important;
+	}
+
+	.padding-teste2 {
+		padding-left: 50% !important;
+	}
+
+	@media screen and (min-width: 450px) {
+		#modal-popup {
+			width: 100%;
+			object-fit: contain;
+			height: 680px;
+		}
+	}
+</style>

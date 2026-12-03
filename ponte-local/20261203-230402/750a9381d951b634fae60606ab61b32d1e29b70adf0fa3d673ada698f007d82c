@@ -1,0 +1,2245 @@
+
+
+
+<!DOCTYPE html>
+<html translate="no">
+
+<head>
+
+    <meta charset="ISO-8859-1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+		<title>Boa Vista do Buric&#225;</title>
+		<meta name="description" content="Boa Vista do Buric&#225;">
+		<meta name="author" content="Boa Vista do Buric&#225;">
+		<meta name="keywords" content="Boa Vista do Buric&#225;, Prefeitura, rs.gov.br, abase">
+	<meta name="robots" content="index, follow">
+	
+	
+	
+	<link rel="canonical" href="https://boavistadoburica.rs.gov.br/site"/>
+	 <!-- <meta name="google-site-verification" content="rYZ_VUKgKg_Na5V3EgGbPh6DxAWL29pgWD-QtzicGmo" /> -->
+
+
+    <!-- Favicon -->
+    <link rel="icon" href="../../../Arquivos/940/brasao.png" type="image/png" />
+
+    <!--Bootstrap Framework Version 3.3.7-->
+    <link href="/site/Layout/2019/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="/site/Layout/2019/css/owl.slider.css" rel="stylesheet">
+
+    <!-- Medical Icons -->
+    <link href="/site/Layout/2019/css/medical-icons.css" type="text/css" rel="stylesheet">
+
+
+    <!-- Stylesheets -->
+    <link href="/site/Layout/2019/css/style.css" type="text/css" rel="stylesheet" id="style">
+    <link href="/site/Layout/2019/css/components.css" type="text/css" rel="stylesheet" id="components">
+
+    <!--- Custom CSS Padrao -->
+    <link href="/site/Layout/2019/css/abase.css" type="text/css" rel="stylesheet" id="components">
+
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/2019/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/2019/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/940/custon.css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <!-- JQuery Version 3.1.0 -->
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+    <!--Google Fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Volkhov:400,400i" rel="stylesheet">
+
+
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+	
+    <header class="header-1">
+			<!-- Header Style 1 -->
+			<div class="topbar">
+			<!-- Topbar -->
+			<div class="container">
+				<div class="row">
+				
+						<div class="col-md-9">
+							<ul class="social">
+									<li><a href="https://www.facebook.com/prefeituramunicipaldeboavistadoburica?locale=pt_BR"><i class="fa fa-facebook"></i></a></li>
+																																<li onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+								<li onclick="rolar('menu');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+								<li onclick="rolar('footer');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+								<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+								<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>	
+								<li id="aumenta_fonte"><a href="javascript:void(0);"> A+</a></li>
+								<li id="reduz_fonte"><a href="javascript:void(0);"> A-</a></li>
+								<li id="altocontraste"><a href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+									<li><a href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+							</ul>
+						</div>
+				</div>		
+			</div>
+		</div> 
+		<nav class="navbar navbar-default">	
+            <!-- Navigation Bar -->	
+            <div class="container">
+                <div class="navbar-header">	
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+								
+					
+						<a class="navbar-brand" href="http://boavistadoburica.rs.gov.br/site">
+							<img class="brasao" src="/site/Brasoes/940/cabecalho.png" alt="Boa Vista do Buric&#225;"> <!-- Logo -->
+						</a>
+					
+																		
+                    <div class="titpref">
+					
+                        <span class="left sub-text">Prefeitura Municipal de</span>
+						
+							<h1 class="number left">Boa Vista do Buric&#225;</h1>
+                    </div>
+                </div>			
+                <div class="collapse navbar-collapse" id="main-navigation">
+					
+                    <!-- Main Menu -->
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="mega-sub-menu">
+                            <a href="http://boavistadoburica.rs.gov.br/site"><h2>Início</h2></a>
+                        </li>
+                        
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Munic&#237;pio</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://boavistadoburica.rs.gov.br/Arquivos/940/Atas/4315/atadeposse2017_206M.pdf" target="_blank">
+												<h3>
+													Ata de Posse
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2435-bandeira-e-brasao">
+												<h3>
+													Bandeira e Brasão
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/3359-pcarta-de-serviccedilos-ao-usuaacuterionbspp" target="_self">
+												<h3>
+													CARTA DE SERVIÇOS AO USUÁRIO
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://boavistadoburica.rs.gov.br/site/prefeitos" target="_blank">
+												<h3>
+													Histórico de Prefeitos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2482-historicos-de-boa-vista-do-burica">
+												<h3>
+													Históricos de Boa Vista do Buricá
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2481-lei-de-criacao">
+												<h3>
+													Lei de Criação
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://boavistadoburica.rs.gov.br/Arquivos/940/Leis/46424/leiorgnicaboavistadoburic_286A.pdf" target="_blank">
+												<h3>
+													Lei Orgânica 
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2480-regimento-interno">
+												<h3>
+													Regimento Interno 
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Gabinete do Prefeito </h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://boavistadoburica.rs.gov.br/site/conteudos/3368-gabinete-do-prefeito" target="_blank">
+												<h3>
+													Gabinete do Prefeito 
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Secretarias</h2></a>
+							<ul id="menu-base1" class="mega-dropdown">
+
+										<li class="verdelaft">
+											<a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/3359-carta-de-servicos-ao-usuario" target="_blank">
+												<h3>
+													Carta aos Usuários 
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2428-pcompras-e-licitaccedilotildeesp" target="_self">
+												<h3>
+													Compras e Licitações
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2427-conselho-tutelar">
+												<h3>
+													Conselho Tutelar
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2429-psecretaria-da-educaccedilatildeop" target="_self">
+												<h3>
+													Secretaria da Educação
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/3490-psecretaria-da-sauacutedep" target="_self">
+												<h3>
+													Secretaria da Saúde
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2430-psecretari" target="_self">
+														<h3>
+															Secretaria de Administração/Gabinete
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+															<a href="https://boavistadoburica.rs.gov.br/site/conteudos/2430-secretaria-de-administracaogabinete" target="_blank">
+																<h3>
+																	SECRETARIA DE ADMINISTRAÇÃO/GABINETE
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+															<a href="" target="_self">
+																<h3>
+																	Secretaria Municipal de Administração 
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="verdelaft">
+											<a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2431-psecretaria-de-agricultura-e-meio-ambientep" target="_self">
+												<h3>
+													Secretaria de Agricultura e Meio Ambiente
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2432-secretaria-de-assistencia-social">
+												<h3>
+													Secretaria de Assistência Social
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2433-psecretaria-de-comunicaccedilotildeesp" target="_self">
+												<h3>
+													Secretaria de Comunicações
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2434-psecretaria-de-cultura-desporto-lazer-e-turismop" target="_self">
+												<h3>
+													Secretaria de Cultura, Desporto, Lazer e Turismo
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3937-secretaria-de-financas">
+												<h3>
+													SECRETARIA DE FINANÇAS
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3492-secretaria-de-obras" target="_blank">
+												<h3>
+													Secretaria de Obras
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://boavistadoburica.rs.gov.br/site/conteudos/3493-secretaria-planejamento" target="_blank">
+												<h3>
+													Secretaria de Planejamento
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3491-psecretaria-desenvolvimento-econocircmicop" target="_blank">
+												<h3>
+													Secretaria Desenvolvimento Econômico
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Localidades</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/2483-bairro-palmeiras">
+												<h3>
+													Bairro Palmeiras
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2484-beato-roque">
+												<h3>
+													Beato Roque
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2485-bom-principio">
+												<h3>
+													Bom Princípio
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2486-ivagaci">
+												<h3>
+													Ivagaci
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2487-linha-almeida">
+												<h3>
+													Linha Almeida
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2488-linha-alpargatas">
+												<h3>
+													Linha Alpargatas
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2489-linha-cacador">
+												<h3>
+													Linha Caçador
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2490-linha-coqueiro">
+												<h3>
+													Linha Coqueiro
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2491-linha-pardo">
+												<h3>
+													Linha Pardo
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2492-vista-alta">
+												<h3>
+													Vista Alta
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Turismo</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/3041-alimentacao-e-hospedagem">
+												<h3>
+													Alimentação e Hospedagem
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3039-eventos">
+												<h3>
+													Eventos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3046-informacoes-uteis">
+												<h3>
+													Informações úteis
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://boavistadoburica.rs.gov.br/site/pontos-turisticos" target="_self">
+												<h3>
+													Lugares para conhecer
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>D&#250;vidas</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/2494-lei-acesso-a-informacao">
+												<h3>
+													LEI ACESSO A INFORMAÇÃO
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/2495-perguntas-e-respostas">
+												<h3>
+													PERGUNTAS E RESPOSTAS
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Carta aos Usu&#225;rios</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/3359-carta-de-servicos-ao-usuario" target="_blank">
+												<h3>
+													Carta aos Usuários
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://sp1-object.adentro.com.br/sites/940/Conteudos/2066932/vqqmwj8eyxgtz71ijxg6_RELATORIOPESQUISA.pdf" target="_blank">
+												<h3>
+													Pesquisa de Avaliação
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+                                                <li>
+                            <a href="#"><i class="glyphicon glyphicon-search"></i></a>
+                            <ul class="sub-menu sub-menu2">
+                                <!-- Sub Menu -->
+                                <li class="mega-sub-menu">
+                                    <div class="widget">
+                                        <form class="search" method="get" action="/site/Pesquisa/Index">
+                                            <!-- Search Form -->
+                                            <div class="input-group">
+                                                <input type="text" name="q" class="form-control2" placeholder="Pesquisar">
+                                                <span class="input-group-btn">
+                                                    <button class="btnpesquisa" value="Pesquisar" type="submit"><i class="fa fa-paper-plane"></i></button>
+                                                </span>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <!--
+                        <li>
+                            <div class="mt-10">
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-time"></i>&nbsp8h  s 12h e 13:30h  s 16:30h</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-map-marker"></i>&nbspRua Helmuth Smidt,854</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-phone-alt"></i>&nbspFone:55 3535 4900</span>
+                            </div>
+                        </li>
+                        -->
+                    </ul>
+                </div>
+            </div>		
+        </nav>
+	</header>
+	
+    <!-- Banner --->
+	
+                            <img src="https://sp1-object.adentro.com.br/sites/940/Indefinido/2138386/qeo026m5lwtvz3tdoyy2_bvb.jpg" class="img-responsive banner" alt="Boa Vista do Buric&#225;">
+	 <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+            
+    <ul class="abase-flex-row largura pb-30 mt-10 no-padding">
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.youtube.com/watch?v=-OWtOIDrI4Y" target="_blank">
+							<div class="caixa2">
+								<i class="fa fas fa-landmark"></i>
+								<span class="count">A Hist&#243;ria de Boa Vista do Buric&#225;</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://iss.abase.com.br/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-file-text-o"></i>
+								<span class="count">ISS/NFS-e</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://boavistadoburica.rs.gov.br/site/ouvidoria" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-commenting-o"></i>
+								<span class="count">Ouvidoria</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://portalambientalbvb.gespamweb.com.br/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-leaf"></i>
+								<span class="count">Licenciamento Ambiental </span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://boavistadoburica.gespamweb.com.br/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-classic fa-solid fa-display"></i>
+								<span class="count">Gespam Web</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://portalcidadaoboavistadoburica.gespamweb.com.br/" target="_blank">
+							<div class="caixa2">
+								<i class="fa far fa-file-alt"></i>
+								<span class="count">Portal do Cidad&#227;o</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://portaldoservidor.gespamweb.com.br/bvb" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-user"></i>
+								<span class="count">Portal do Servidor</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://boavistadoburica.gespamweb.com.br/gestores" target="_blank">
+							<div class="caixa2">
+								<i class="fa "></i>
+								<span class="count">Gestores </span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://boavistadoburica.rs.gov.br/site/subportais/4" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-laptop"></i>
+								<span class="count">Sala do Empreendedor</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://fornecedor.gespamweb.com.br/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-users"></i>
+								<span class="count">Portal do Fornecedor</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://boavistadoburica.rs.gov.br/site//obras" target="_self">
+							<div class="caixa2">
+								<i class="fa fa-cubes"></i>
+								<span class="count">Obras</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://transparencia.abase.com.br/convenios/WkaZ9hL8hQw=?" target="_blank">
+							<div class="caixa2">
+								<i class="fa far fa-file-alt"></i>
+								<span class="count">Emendas Parlamentares</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://portalcidadaoboavistadoburica.gespamweb.com.br/processo-digital-v2/54" target="_blank">
+							<div class="caixa2">
+								<i class="fa fas fa-money-bill-alt"></i>
+								<span class="count">Micro Cr&#233;dito </span>
+                    </div>
+						</a>
+				</div>
+				</li>
+    </ul>
+    
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+<div class="col-sm-12">
+
+
+
+</div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+<div class="col-md-4 col-sm-12 pb-20 mt-30 no-padding">
+    <!-- Variavel 1 -->
+
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://famurs.com.br/remume">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-list fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Farm&#225;cia MunicipalﾠﾠListaﾠdeﾠ Medicamentos Dispon&#237;veis</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.boavistadoburica.rs.gov.br/site/leis">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-classic fa-solid fa-scale-balanced fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">LEIS MUNICIPAIS</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://boavistadoburica.cespro.com.br/visualizarIndicePorAssunto.php?cdMunicipio=7282&amp;cdTipoDiploma=26915">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fas fa-book fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">LEIS MUNICIPAIS COMPILADAS (CESPRO)</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="http://transparencia.abase.com.br/home/WkaZ9hL8hQw=">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-search fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Transpar&#234;ncia</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://boavistadoburica.rs.gov.br/site/contaspublicas">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-money fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Contas P&#250;blicas</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://boavistadoburica.rs.gov.br/site/licitacoes">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-legal fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Licitac&#245;es</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://boavistadoburica.rs.gov.br/site/contratos">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-pencil-square-o fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Contratos</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://boavistadoburica.rs.gov.br/site/editais">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-file-text-o fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Editais Administrativo</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://boavistadoburica.rs.gov.br/site/concursos">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-file-text-o fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Concursos</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://boavistadoburica.rs.gov.br/site/contaspublicas?pagina=1&amp;tipo=1112&amp;busca=">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-money fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Presta&#231;&#227;o de Contas</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.boavistadoburica.rs.gov.br/site/subportais/90">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-users fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">RPPS</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://leismunicipais.com.br/leis/rs/boavistadoburica/?o=tcers">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-balance-scale fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Legisla&#231;&#227;o Municipal BLM</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="http://www.cnm.org.br/">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-list fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">CNM</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://coronavirus.rs.gov.br/inicial">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-ambulance fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Informa&#231;&#245;es Covid-19</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/940/Conteudos/3723/cvrqh3j8r9gs8t82p7qo_WhatsApp%20Image%202021-06-21%20at%2014.55.07%20(1).jpeg">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-leaf fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Placa de Licenciamento</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://boavistadoburica.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=220&amp;busca=">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-users fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Conselhos</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://sp1-object.adentro.com.br/sites/940/Conteudos/2159645/5g8hg1mim4leo272b53y_CALENDARIODEEVENTOS-202612.pdf">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-classic fa-regular fa-calendar-days fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Calend&#225;rio de Eventos 2026</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/5834-pplano-mun">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-graduation-cap fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Educa&#231;&#227;o </h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://boavistadoburica.rs.gov.br/site/conteudos/6477-psauacutedep">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-ambulance fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Sa&#250;de</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://paineis.tcers.tc.br/extensions/licitacon/mapa.html">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-legal fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Licitacon Obras</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="http://131.108.77.77:8101/gestores">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa  fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Gestores Sa&#250;de</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://camaraboavistadoburica.rs.gov.br/site/julgamentos">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-classic fa-solid fa-handshake fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Contas de Governo</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/7336-plgpd---le">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-classic fa-regular fa-paste fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">LGPD</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-12 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="  https://fornecedor.gespamweb.com.br">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fas fa-users fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Portal do Fornecedor</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+</div>
+
+
+
+
+<!-- _Noticias2019_1 -->
+
+    <div class="col-sm-12 col-md-8 no-padding pb-5">
+            <div class="col-sm-12 col-md-6 no-padding pb-5 mt-5">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915762-pfeica-2026-teraacute-entrada-estacionamento-e-shows-gratuitosp');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/940/Noticias/2198444/x86pprv6l935i9zxvqd6_907944067_1651294070008965_698904015968839080_n_min.jpg" alt="&lt;p&gt;FEICA 2026 ter&amp;aacute; entrada, estacionamento e shows gratuitos&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:60px">
+                                <h5 class="heading"><p>FEICA 2026 ter&aacute; entrada, estacionamento e shows gratuitos</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 30/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Administra&#231;&#227;o">
+                                    <span class="btn btn-primary btn-sm">Administra&#231;&#227;o</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-6 no-padding pb-5 mt-5">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/desenvolvimento-economico/915761-psorteionbspnota-fiscal-gauacutechap');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/940/Noticias/2198435/6su11vmt5zs8895pwgay_NFG_min.jpg" alt="&lt;p&gt;Sorteio&amp;nbsp;Nota Fiscal Ga&amp;uacute;cha&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:60px">
+                                <h5 class="heading"><p>Sorteio&nbsp;Nota Fiscal Ga&uacute;cha</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 30/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/DESENVOLVIMENTO ECON&#212;MICO">
+                                    <span class="btn btn-primary btn-sm">DESENVOLVIMENTO ECON&#212;MICO</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-6 no-padding pb-5 mt-5">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/saude/915696-pdiga-natildeo-agrave-denguep');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/940/Noticias/2197699/rjofkbufz4fco6p5onw5_DENGUE_min.jpg" alt="&lt;p&gt;Diga N&amp;Atilde;O &amp;agrave; dengue!&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:60px">
+                                <h5 class="heading"><p>Diga N&Atilde;O &agrave; dengue!</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 26/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/SA&#218;DE">
+                                    <span class="btn btn-primary btn-sm">SA&#218;DE</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-6 no-padding pb-5 mt-5">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/esporte/915678-ptaccedila-comunidades-interioranas-teraacute-finais-neste-saacutebadop');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/940/Noticias/2197513/a0kas040bz73c212bngu_FUTEBOL_DE_CAMPO_min.jpg" alt="&lt;p&gt;Ta&amp;ccedil;a Comunidades Interioranas ter&amp;aacute; finais neste s&amp;aacute;bado&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:60px">
+                                <h5 class="heading"><p>Ta&ccedil;a Comunidades Interioranas ter&aacute; finais neste s&aacute;bado</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 26/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/ESPORTE">
+                                    <span class="btn btn-primary btn-sm">ESPORTE</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-6 no-padding pb-5 mt-5">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/educacao/915614-pfoacuterum-municipal-de-alfabetizaccedilatildeo-na-feica-2026p');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/940/Noticias/2196787/qkubdsqz1y4sv8ybjyw8_EDUCACAO_min.jpg" alt="&lt;p&gt;F&amp;oacute;rum Municipal de Alfabetiza&amp;ccedil;&amp;atilde;o na FEICA 2026&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:60px">
+                                <h5 class="heading"><p>F&oacute;rum Municipal de Alfabetiza&ccedil;&atilde;o na FEICA 2026</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 24/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/EDUCA&#199;&#195;O">
+                                    <span class="btn btn-primary btn-sm">EDUCA&#199;&#195;O</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-6 no-padding pb-5 mt-5">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/cultura/915579-pa-magia-do-teatro-vai-tomar-conta-da-feica-2026p');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/940/Noticias/2196380/e0ad36w5bdq3hpto78cn_ARTIGO_TEATRO_1_min.jpg" alt="&lt;p&gt;A magia do teatro vai tomar conta da FEICA 2026!&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:60px">
+                                <h5 class="heading"><p>A magia do teatro vai tomar conta da FEICA 2026!</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 23/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/CULTURA">
+                                    <span class="btn btn-primary btn-sm">CULTURA</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-6 no-padding pb-5 mt-5">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/saude/915578-pcafeacute-com-terapia-ndash-cuidar-de-quem-cuidap');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/940/Noticias/2196370/awpmunxy3109yyx5yos4_5cf73155-4e87-4d5b-aa0c-b6b15d8bb5f8_min.jpg" alt="&lt;p&gt;CAF&amp;Eacute; COM TERAPIA &amp;ndash; CUIDAR DE QUEM CUIDA!&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:60px">
+                                <h5 class="heading"><p>CAF&Eacute; COM TERAPIA &ndash; CUIDAR DE QUEM CUIDA!</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 23/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/SA&#218;DE">
+                                    <span class="btn btn-primary btn-sm">SA&#218;DE</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-6 no-padding pb-5 mt-5">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/agricultura-e-meio-ambiente/915577-pdestinaccedilatildeo-correta-de-pneus-inserviacuteveisp');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/940/Noticias/2196367/dh6ed0aazxr39ah6437q_Recolhimento_de_pneus_Foto_Divulgacao_1_min.jpg" alt="&lt;p&gt;Destina&amp;ccedil;&amp;atilde;o Correta de Pneus Inserv&amp;iacute;veis&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:60px">
+                                <h5 class="heading"><p>Destina&ccedil;&atilde;o Correta de Pneus Inserv&iacute;veis</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 23/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/AGRICULTURA E MEIO AMBIENTE">
+                                    <span class="btn btn-primary btn-sm">AGRICULTURA E MEIO AMBIENTE</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="widget widget-tags btnNot1Rodape">
+            <ul class="widget-list">
+                <li><a href="/site/Noticias">Mais Notícias</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+
+    <div class="container mb-20">
+        <div class="row">
+                <div class="col-sm-6 no-padding">
+                                <!-- Slide -->
+                                <div class="row txt">
+                                    <a href="" target="_blank">
+                                        <div class="col-sm-6 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/940/LinksDestaque/2169281/p6sl4hdbuj99vgzqiq7w_digitalbranco.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                         </div>
+                                    </a>
+                                </div>
+                </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+        <div class="col-xs-12 m30">
+<div class="sidebar side-bar right-sidebar">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Boa Vista do Buric&#225;</h2>
+
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a style="position: relative; left: 20px;" class="loadmore-right waves-effect waves-button" href="/site/Videos">+ Vídeos </a> </div>
+            </div>
+            <div class="col-md-12 col-md-12">
+                <div class="cp-sidebar-content">
+                    <!-- YOUTUBE -->
+                    <iframe style="width: 100%; height: 350px; position: relative; top: 10px; border-width: 2px; border-color: black;" src="https://www.youtube.com/embed/-OWtOIDrI4Y"
+                            frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+    <div class="container mb-20">
+        <div class="row">
+            <div class="col-md-12 col-sm-12 no-padding">
+                <div class="col-sm-12">
+                                <!-- Slide -->
+                                <div class="row txt">
+                                    <a href=" " target="_blank">
+                                        <div class="col-sm-12 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/940/LinksDestaque/2069867/ak904wle0dkyaq4l4rar_licitacoe.png" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                         </div>
+                                    </a>
+                                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+    <div class="col-md-12">
+
+                <div class="col-md-4">
+                    <div class="img-box">
+                        <a href="https://boavistadoburica.rs.gov.br/site/leis?pagina=1&amp;tipo=16&amp;ano=Todos&amp;busca=" target="_blank" style="display:inline-table !important">
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/940/LinksDestaque/1846/m2r07uvw5ccwhddbl3wi_LDOPX_279U_2213..png" alt="Destaque">                         </a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="img-box">
+                        <a href="https://sp1-object.adentro.com.br/sites/940/Leis/2039590/4530w45zn23qe5f4fodo_1088-PPA2026_2029.pdf" target="_blank" style="display:inline-table !important">
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/940/LinksDestaque/2102947/x4rl0hqiuypjt1qo0gga_PPA.png" alt="Destaque">                         </a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="img-box">
+                        <a href="https://boavistadoburica.rs.gov.br/site/leis?pagina=1&amp;tipo=8&amp;ano=Todos&amp;busca=loa" target="_self" style="display:inline-table !important">
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/940/LinksDestaque/1848/9u5jrrsj0z8k1iks68t5_LOA_2344..png" alt="Destaque">                         </a>
+                    </div>
+                </div>
+
+
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+
+<div class="pb-20 mt-20 no-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 no-padding">
+                <!-- variavel 1 Naruto -->
+                <ul class="abase-flex-row largura2">
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1">
+                                <img style="height:50px;" src="/site/Layout/2019/images/4.png" class="img-responsive" alt="Licitacon">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://atendimento.receita.rs.gov.br/informativos-pit">
+                                <img style="height:50px;" src="/site/Layout/2019/images/InformativoPitSA.png" class="img-responsive" alt="INFORMATIVO PIT">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="http://boavistadoburica.rs.gov.br/site/sic">
+                                <img style="height:50px;" src="/site/Layout/2019/images/3.png" class="img-responsive" alt="Sic">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://radardatransparencia.atricon.org.br/index.html">
+                                <img style="height:50px;" src="/site/Layout/2019/images/TP.png" class="img-responsive" alt="TP">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://www.devolveicms.rs.gov.br/inicial">
+                                <img style="height:50px;" src="/site/Layout/2019/images/DEVOVEICMS.png" class="img-responsive" alt="DEVOLVE ICMS">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx">
+                                <img style="height:50px;" src="/site/Layout/2019/images/imgReceitaFed.png" class="img-responsive" alt="Receita Certa">
+                            </a>
+                        </div>
+                    </li>
+
+                                            <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://play.google.com/store/apps/details?id=br.com.abase.transparencia">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/APPTransparencia.png" class="img-responsive" alt="Ouvidoria">
+                                </a>
+                            </div>
+                        </li>
+                                        <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="http://boavistadoburica.rs.gov.br/site/faleconosco">
+                                <img style="height:50px;" src="/site/Layout/2019/images/2.png" class="img-responsive" alt="Fale Conosco">
+                            </a>
+                        </div>
+                    </li>
+                        <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa" target="_blank">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/DividaIcone.png" class="img-responsive" alt="News Leader">
+                                </a>
+                            </div>
+                        </li>
+					
+										                        <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="http://boavistadoburica.rs.gov.br/site/ouvidoria" target="_blank">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/1.png" class="img-responsive" alt="Ouvidoria">
+                                </a>
+							</div>
+						</li>	
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+<div class="col-md-6 mt-20 pb-10">
+    <div class="focus-box-1">
+
+        <ul class="contact-list">
+            <li>
+                <strong>Informações</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li>
+                <i class="fa fa-phone"></i>Telefone:<strong>  (55) 9 9711 - 8622</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li>
+                <i class="fa fa-clock-o"></i>Horário de Atendimento:<strong> 07:30 &#224;s 11:30 / 13:30 &#224;s 17:30</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li>
+                <i class="glyphicon glyphicon-map-marker"></i>Endereço: <strong>Av. Tr&#234;s Passos, 271 - Centro - CEP 98918-000.</strong>
+            </li>
+        </ul>
+    </div>
+</div> <div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <div class="col-sm-6 abase-flex-row mt-10 no-padding" id="tempo">
+        </div>
+
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/2019/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+                html +=  "<div class=\"col-sm-4 no-pading-tempo AlturaIgual\">" +
+                    "<div class=\"department-box-2\">"+
+                        "<h5 class=\"heading\">"+ diaDaSemana + " - " + dia +"</h5>"+
+                        "<div href=\"\" style=\"font-size: 70px;\">"+
+                            "<div class=\"clearfix bshadow0 pbs\">"+
+                                "<span class=\"icon-ch\">"+
+                                    "" + imagem + "" +
+									"</span>"+
+                            "</div>"+
+                        "</div>"+
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h6 class=\"heading\">" + tempo + "</h6>" +
+                    "</div>"+
+                "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+        </div>
+    </div>
+    <div class="rowabase r-8">
+        <div class="container">
+
+
+
+    <div class="faq mt-30 pb-10">
+        <div class="col-sm-8">
+                    <a href="../../../../../site/licitacoes/54331-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PREG&#195;O ELETR&#212;NICO 035/2026 = HIGIENE E LIMPEZA
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 09h43min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54332-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PREG&#195;O ELETR&#212;NICO 036/2026 =HORTI FRUTI
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 09h42min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54206-preg">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PREG&#195;O ELETR&#212;NICO 034/2026 =&gt; G&#202;NEROS ALIMENT&#205;CIOS
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 09h39min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54328-inex">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    INEXIGIBILIDADE N&#186; 013/2026= APRESENTA&#199;&#195;O ART&#205;STICA MUSICAL DO GRUPO XIXANDO
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 08h54min</div>
+                            </div>
+                        </div>
+                    </a>
+        </div>
+
+    </div>
+
+
+
+    <div class="container mb-20">
+        <div class="row">
+            <div class="col-md-4">
+                                <!-- Slide -->
+                                <div class="row txt">
+                                    <a href="" target="_blank">
+                                        <div class="col-md-10 mt-20 flex-centralizado-verticalmente">
+<img src="https://sp1-object.adentro.com.br/sites/940/LinksDestaque/2026408/lygxzodyf0zk4kd4n2yi_crimecontraamulher.jpg" class="img-responsive flex-centralizado-verticalmente" alt="Destaque">                                         </div>
+                                    </a>
+                                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-9">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-27.6688','-54.1087'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+        </section>		
+    </div>
+    <!-- Fim  Layout -->
+	
+	<!-- Primary Footer -->	
+
+	<div class="container">
+        <div class="row">
+			<form>
+				<button formaction="../site/mapasite" allign="center">Mapa Do Site</button>
+			</form>	
+		</div>	
+	</div>	
+		<!--------------------- Rodap  ----------------------->
+		
+    <footer id="footer" class="footer-1">
+        <!-- Footer Style 1 -->
+            <div class="footer-pri pt-20 pb-40">
+                <!-- Primary Footer -->
+                <div class="container">
+                    <div class="row">
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Secretarias</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/3359-carta-de-servicos-ao-usuario">Carta aos Usuários </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2428-pcompras-e-licitaccedilotildeesp">Compras e Licitações</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2427-conselho-tutelar">
+                                                            Conselho Tutelar
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2429-psecretaria-da-educaccedilatildeop">Secretaria da Educação</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/3490-psecretaria-da-sauacutedep">Secretaria da Saúde</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2430-psecretari">Secretaria de Administração/Gabinete</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2431-psecretaria-de-agricultura-e-meio-ambientep">Secretaria de Agricultura e Meio Ambiente</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2432-secretaria-de-assistencia-social">
+                                                            Secretaria de Assistência Social
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2433-psecretaria-de-comunicaccedilotildeesp">Secretaria de Comunicações</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/2434-psecretaria-de-cultura-desporto-lazer-e-turismop">Secretaria de Cultura, Desporto, Lazer e Turismo</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/3937-secretaria-de-financas">
+                                                            SECRETARIA DE FINANÇAS
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/3492-secretaria-de-obras">Secretaria de Obras</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://boavistadoburica.rs.gov.br/site/conteudos/3493-secretaria-planejamento">Secretaria de Planejamento</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/3491-psecretaria-desenvolvimento-econocircmicop">Secretaria Desenvolvimento Econômico</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Localidades</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="/site/conteudos/2483-bairro-palmeiras">
+                                                            Bairro Palmeiras
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2484-beato-roque">
+                                                            Beato Roque
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2485-bom-principio">
+                                                            Bom Princípio
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2486-ivagaci">
+                                                            Ivagaci
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2487-linha-almeida">
+                                                            Linha Almeida
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2488-linha-alpargatas">
+                                                            Linha Alpargatas
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2489-linha-cacador">
+                                                            Linha Caçador
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2490-linha-coqueiro">
+                                                            Linha Coqueiro
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2491-linha-pardo">
+                                                            Linha Pardo
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2492-vista-alta">
+                                                            Vista Alta
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Munic&#237;pio</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://boavistadoburica.rs.gov.br/Arquivos/940/Atas/4315/atadeposse2017_206M.pdf">Ata de Posse</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2435-bandeira-e-brasao">
+                                                            Bandeira e Brasão
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.boavistadoburica.rs.gov.br/site/conteudos/3359-pcarta-de-serviccedilos-ao-usuaacuterionbspp">CARTA DE SERVIÇOS AO USUÁRIO</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://boavistadoburica.rs.gov.br/site/prefeitos">Histórico de Prefeitos</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2482-historicos-de-boa-vista-do-burica">
+                                                            Históricos de Boa Vista do Buricá
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2481-lei-de-criacao">
+                                                            Lei de Criação
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://boavistadoburica.rs.gov.br/Arquivos/940/Leis/46424/leiorgnicaboavistadoburic_286A.pdf">Lei Orgânica </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/2480-regimento-interno">
+                                                            Regimento Interno 
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+
+                        <div class="col-sm-3">
+                            <div class="widget widget-flickr">
+                                <h4 class="heading">Links &Uacute;teis</h4>
+                                <ul>
+                                </ul>
+                            </div>
+                            <div class="widget widget-about">
+                                <ul class="social social-2x">
+                                        <li><a href="https://www.facebook.com/prefeituramunicipaldeboavistadoburica?locale=pt_BR"><i class="fa fa-facebook"></i></a></li>
+                                                                                                                                                                                    <li><a href=" "><i class="fa fa-envelope"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+		
+		        <div class="footer-sec">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+				
+                    <div class="col-sm-12">
+
+                            <a style="float: left;" class="left" href="http://boavistadoburica.rs.gov.br/site">
+                                <img src="/site/Brasoes/940/rodape.png" class="left tamanhoB" alt="Boa Vista do Buric&#225;">  <!-- Logo Municipio  -->
+                            </a>
+						
+
+                        <span>Boa Vista do Buric&#225;</span><br> <!-- Titulo Site  -->									
+                        <span>Av. Tr&#234;s Passos, 271 - Centro - CEP 98918-000</span><br> <!-- Endere o  -->
+                        <span> (55) 9 9711 - 8622 /  </span><br> <!-- Contato  -->
+						
+						<br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>
+                        <div id="modal-feed" class="modal fade" role="dialog">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <form action="/site/Home/Feed" method="post">
+                                        <div class="modal-header">
+                                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                            <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                        </div>
+                                        <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                            <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                            <button type="submit" class="btn btn-primary">Confirmar</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		        <div class="box-cookies hide">
+            <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.<a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank"> Nossa Política de Privacidade</a></p>
+            <button class="btn-cookies">Aceitar!</button>
+        </div>
+        <div class="footer-sec footer-sec-abase">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <a style="float: left;" class="left" href="http://www.abase.com.br" target="_blank">
+                            <img src="/site/Layout/images/logo-abase512.png" alt="Logo da Abase" style="height: 80px;">         <!-- Logo Abase -->
+                        </a>
+                        <span>Todos direitos reservados 2026 - Abase Sistemas e Solu&ccedil;&otilde;es LTDA</span><br>
+							<span>Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Solu&ccedil;&otilde;es Ltda</a></span>                        
+						<br />
+                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Nossa Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-------------- Fim Rodapé --------------->
+    <div id="back" ><i class="fa fa-angle-up"></i></div>
+
+    <!-- Modal -->
+    
+
+    
+
+
+    <!-- Bootstrap Version 3.3.7 -->
+    <script src="/site/Layout/2019/js/bootstrap.min.js" type="text/javascript"></script>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>
+
+    <!-- Bootstrap Select (Dropdown Styling) -->
+    <script src="/site/Layout/2019/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+    <!-- Appear JS -->
+    <script src="/site/Layout/2019/js/jquery.appear.js" type="text/javascript"></script>
+
+    <!-- Count To JS -->
+    <script src="/site/Layout/2019/js/jquery.countTo.js" type="text/javascript"></script>
+
+    <!-- jQuery UI (Date Picker) -->
+    <script src="/site/Layout/2019/js/jquery-ui.min.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/jquery.prettyPhoto.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/site/Layout/2019/js/script.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/acessibilidade.js"></script>
+
+    <!-- Padrao JS -->
+    <script src="/site/Layout/2019/js/padrao.js"></script>
+
+
+    <script>
+        (() => {
+            if (!localStorage.pureJavaScriptCookies) {
+                document.querySelector(".box-cookies").classList.remove('hide');
+            }
+
+            const acceptCookies = () => {
+                document.querySelector(".box-cookies").classList.add('hide');
+                localStorage.setItem("pureJavaScriptCookies", "accept");
+            };
+
+            const btnCookies = document.querySelector(".btn-cookies");
+
+            btnCookies.addEventListener('click', acceptCookies);
+        })();
+
+        /* AJUSTE DE IMAGENS */
+        resize();
+        window.onresize = resize;
+        window.setTimeout('resize()', 2000);
+        function resize() {
+
+            $('.cp-thumb img').replaceWith(function (i, v) {
+                if (this.src.indexOf('plus.png') == -1) {
+                    return $('<div />', {
+                        style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                    })
+                }
+            })
+        }
+
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+
+        function imprimir(idElemento) {
+            document.getElementById(idElemento).addEventListener("click", function () {
+                var printContents = document.getElementById('impressao').innerHTML;
+                var originalContents = document.body.innerHTML;
+                document.body.innerHTML = printContents;
+                window.print();
+                document.body.innerHTML = originalContents;
+            });
+        }
+		
+		var owl = $('.owl-carousel');
+		owl.owlCarousel({
+				items: 1,
+				loop:true,
+				margin:100,
+				autoplay:true,
+				autoplayTimeout:10000,
+				autoplayHoverPause:true
+		});        
+    </script>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+  </script>
+</body>
+</html>

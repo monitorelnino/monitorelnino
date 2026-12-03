@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	<link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>
+
+
+	<!-- InÃ­cio do script do widget do Zendesk -->
+	<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=web_widget/quatigua.zendesk.com"></script>
+	<!-- Fim do script do widget do Zendesk -->
+
+	<title>Prefeitura do Munic&iacute;pio de Quatigu&aacute;</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+	<link rel="stylesheet" type="text/css" href="https://www.controlemunicipal.com.br/site/prefeitura/css/azul_vermelho.css" />
+	<link rel="stylesheet" type="text/css" href="https://quatigua.pr.gov.br/styles.css" />
+	<link rel="stylesheet" type="text/css" href="https://quatigua.pr.gov.br/cookie/style.css">
+	<link id="page_favicon" href="https://quatigua.pr.gov.br/images/favicon.png" rel="icon" type="image/x-icon" />
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+	<!-- CONFIGURAÃ‡Ã”ES ADD 05/12/2023 OBS: SITE NÃƒO ENCONTRADO NO GOOGLE -->
+
+		<!-- CONFIG META DO SITE -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+	<meta http-equiv="Content-Language" content="PT-BR" />
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="keywords" content="Prefeitura, Prefeitura municipal de QUATIGUA, QUATIGUA" />
+	<meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+	<meta name="URL" content="https://www.pminaja.pr.gov.br/" />
+	<meta name="language" content="portuguese" />
+	<meta name="revisit-after" content="2 days" />
+	<meta name="document-state" content="Dynamic" />
+	<meta name="document-distribution" content="Global" />
+	<!-- CONFIG META DO SITE -->
+
+	<!-- ACESSIBILIDADE -->
+	<link rel="alternate stylesheet" href="https://quatigua.pr.gov.br/css/escuro.css" title="2">
+	<link rel="alternate stylesheet" href="https://quatigua.pr.gov.br/css/claro.css" title="1">
+	<!-- ACESSIBILIDADE -->
+
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+	<script type="text/javascript" src="https://quatigua.pr.gov.br/js/main.js"></script>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+
+</head>
+
+<body>
+
+	<div class="div-botoes-laterais" id="div-botoes-laterais">
+  <div class="acessibilidade-topo acessibilidade">
+
+    <div class="acc-header" style="gap: 1rem;">
+      <span class="fa fa-wheelchair acc-header-icon" aria-hidden="true" style="color: #3bbb50; margin-left: 1rem;"></span>
+      <span class="acc-header-label">Acessibilidade</span>
+    </div>
+
+    <div class="acc-items">
+
+      <button class="acc-item" onClick="fonte('a');" title="Aumentar texto">
+        <span class="acc-item-icon">A+</span>
+        <span class="acc-item-label">Aumentar texto</span>
+      </button>
+
+      <div class="acc-divider"></div>
+
+      <button class="acc-item" onClick="fonte('d');" title="Diminuir texto">
+        <span class="acc-item-icon">A-</span>
+        <span class="acc-item-label">Diminuir texto</span>
+      </button>
+
+      <div class="acc-divider"></div>
+
+      <button class="acc-item" id="item_altocontraste"
+        onClick="alto_contraste('https://quatigua.pr.gov.br/css/contraste.css')"
+        title="Ativar/desativar o alto contraste no site">
+        <span class="acc-item-icon"><i class="fa fa-adjust" aria-hidden="true"></i></span>
+        <span class="acc-item-label">Alto contraste</span>
+      </button>
+
+      <div class="acc-divider"></div>
+
+      <div class="top-libras">
+        <span class="dropVlibras">
+          <a class="acc-item" href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank">
+            <span class="acc-item-icon"><i class="fa fa-sign-language" aria-hidden="true"></i></span>
+            <span class="acc-item-label">Libras</span>
+          </a>
+          <div class="dropVlibras-content">
+            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+              <img src="https://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+            </a>
+            <p class="infoVlibras">
+              <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+            </p>
+          </div>
+        </span>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<style>
+  .div-botoes-laterais {
+    position: fixed;
+    left: 0;
+    top: 140px;
+    z-index: 999;
+  }
+
+  .acessibilidade-topo {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    background: #ffffff;
+    border: 0.5px solid rgba(0, 0, 0, 0.13);
+    border-left: 3px solid #3bbb50;
+    border-radius: 0 10px 10px 0;
+    box-shadow: 2px 4px 14px rgba(0, 0, 0, 0.09);
+    overflow: hidden;
+    width: 48px;
+    transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .acessibilidade-topo:hover {
+    width: 190px;
+  }
+
+  /* CabeÃ§alho */
+  .acc-header {
+    display: flex;
+    align-items: center;
+    padding: 10px 8px 8px;
+    border-bottom: 0.5px solid rgba(0, 0, 0, 0.08);
+    min-height: 40px;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .acc-header-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #3bbb50;
+    opacity: 0;
+    transition: opacity 0.18s 0.08s;
+    white-space: nowrap;
+  }
+
+  .acessibilidade-topo:hover .acc-header-label {
+    opacity: 1;
+  }
+
+  /* Lista de itens */
+  .acc-items {
+    display: flex;
+    flex-direction: column;
+    padding: 4px 0;
+  }
+
+  /* Item genÃ©rico (botÃ£o ou link) */
+  .acc-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 8px;
+    height: 42px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    text-align: left;
+    text-decoration: none;
+    color: inherit;
+    white-space: nowrap;
+    overflow: hidden;
+    transition: background 0.13s;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .acc-item:hover {
+    background: #E6EEF8;
+  }
+
+  /* Ãcone do item */
+  .acc-item-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    background: #f4f4f4;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #444;
+    transition: background 0.13s, color 0.13s;
+  }
+
+  .acc-item-icon .fa {
+    font-size: 15px;
+  }
+
+  .acc-item:hover .acc-item-icon {
+    background: #dce8f7;
+    color: #3bbb50;
+  }
+
+  /* Label do item */
+  .acc-item-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #333;
+    opacity: 0;
+    transition: opacity 0.18s 0.06s;
+  }
+
+  .acessibilidade-topo:hover .acc-item-label {
+    opacity: 1;
+  }
+
+  /* Separador */
+  .acc-divider {
+    height: 0.5px;
+    background: rgba(0, 0, 0, 0.08);
+    margin: 2px 8px;
+  }
+
+  /* Libras â€” o span precisa ocupar 100% para o acc-item funcionar */
+  .top-libras {
+    display: flex;
+  }
+
+  .dropVlibras {
+    position: relative;
+    width: 100%;
+  }
+
+  .dropVlibras > .acc-item {
+    width: 100%;
+  }
+
+  /* Dropdown VLibras */
+  .dropVlibras-content {
+    display: none;
+    position: absolute;
+    left: 195px;
+    top: 0;
+    background: #ffffff;
+    border: 0.5px solid rgba(0, 0, 0, 0.13);
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    z-index: 99;
+    width: 200px;
+  }
+
+  .acessibilidade-topo:hover .dropVlibras:hover .dropVlibras-content {
+    display: block;
+  }
+
+  .dropVlibras-content img {
+    width: 100%;
+  }
+
+  .dropVlibras-content a {
+    color: #3bbb50;
+    text-decoration: none;
+  }
+
+  .infoVlibras {
+    font-size: 12px;
+    text-align: center;
+    margin: 6px 0 0;
+    color: #444;
+    line-height: 1.5;
+  }
+
+</style>
+
+<script>
+  function botaoLateral() {
+    document.getElementById("div-botoes-laterais").style.display = "block";
+  }
+</script><div class="cookie-container">
+    <p class="cookie-txt">
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a <a href="https://quatigua.pr.gov.br/index.php?sessao=p0" style="line-height: 2; text-decoration:underline">politica de privacidade</a>?
+    </p>
+    <button class="cookie-btn">Sim</button>
+    <button onclick="parentNode.remove()" class="cookie-btn">N&atilde;o</button>
+</div>
+
+<script src="main.js"></script>
+
+	<div id="topo">
+
+		<a href="https://quatigua.pr.gov.br" id="logo"></a>
+
+		<div id="menu_principal">
+			<a href="https://quatigua.pr.gov.br"><img src="https://quatigua.pr.gov.br/images/ico_home.png" />&nbsp;P&aacute;gina Inicial</a>
+			<a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368uvb0" target="_self"><img src="https://quatigua.pr.gov.br/images/ico_ouvidoria.png" />&nbsp;Ouvidoria Geral</a>
+			<a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1163&sessao=4607e04e65uv46&ouvidoria_saude" target="_blank"><img src="https://quatigua.pr.gov.br/images/ouvi_saude.png" />&nbsp;Ouvidoria Sa&uacute;de</a>
+			<a href="https://webmail.quatigua.pr.gov.br/" target="_blank"><img src="https://quatigua.pr.gov.br/images/ico_webmail.png" />&nbsp;Webmail</a>
+			<a href="https://wa.me/554335641381" target="_blank">
+				<img style="width: 15%;" src="https://quatigua.pr.gov.br/images/whats.png" alt="WhatsApp" /> WhatsApp
+			</a>
+		</div>
+
+		<div id="nav">
+			<a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368gab0" style="border-left: 0;">GEST&Atilde;O <em>ATUAL</em></a>
+			<a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368obb0">GALERIA <em>DE OBRAS</em></a>
+			<a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368csb0" target="_self">CONCURSOS <em>P&Uacute;BLICOS</em></a>
+			<a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368gub0">GUIA <em>COMERCIAL</em></a>
+			<a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368elb0">ESCOLAS <em>MUNICIPAIS</em></a>
+			<a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368ctb0" target="_self" style="border-right: 0;">FALE <em>CONOSCO</em></a>
+		</div>
+
+		<div id="busca_inicio">
+			<script>
+	function validaBusca() {
+		if (document.buscanews.busca.value.length < 3 || document.buscanews.busca.value == "PESQUISAR ") {
+			alert("Desculpe, seja mais especifico em sua busca!");
+			document.buscanews.busca.focus()
+			return false;
+		} else {
+			return true;
+		}
+	}
+</script>
+
+
+<form name="buscanews" action="index.php?sessao=b054603368bxb0" method="post"
+	onSubmit="return validaBusca();">
+	<input type="text" name="busca" value="PESQUISAR " onblur="escrever(this);"
+		onfocus="limpar(this);" />
+	<input type="submit" />
+</form>		</div>
+
+		<div id="bannerMain">
+			<div id="slide_news">
+									<a href="#" target="_self" title="Fotos a&eacute;reas de Quaitgua">
+						<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1163/100417092458_1449_jpg.jpg" alt="Fotos a&eacute;reas de Quaitgua" />
+					</a>
+									<a href="#" target="_self" title="Fotos a&eacute;reas de Quaitgua">
+						<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1163/100417092336_1443_jpg.jpg" alt="Fotos a&eacute;reas de Quaitgua" />
+					</a>
+									<a href="#" target="_self" title="Fotos a&eacute;reas de Quaitgua">
+						<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1163/100417092240_1454_jpg.jpg" alt="Fotos a&eacute;reas de Quaitgua" />
+					</a>
+							</div>
+			<a href="#" class="snext"></a>
+			<a href="#" class="sprev"></a>
+		</div>
+
+		<div id="links_inicio">
+			<a href="https://www.ingadigital.com.br/transparencia/?id_cliente=1163" target="Portal"><img src="https://quatigua.pr.gov.br/images/portal_transparencia.png" /></a>
+			<!-- <a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368d1b0" target="_self"><img src="https://quatigua.pr.gov.br/images/diario.png" /></a> -->
+			<a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=1163&sessao=6b56c6c631d16b"><img src="https://quatigua.pr.gov.br/images/diario.png" /></a>
+			<a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368ljb0" target="_self"><img src="https://quatigua.pr.gov.br/images/legislacao.png" /></a>
+			<a href="https://quatigua.pr.gov.br/index.php?sessao=b0546033683mb0" target="_self"><img src="https://quatigua.pr.gov.br/images/licitacao.png" /></a>
+		</div>
+
+	</div>
+
+	<div id="geral">
+
+		<div id="esquerda">
+
+
+			<ul>
+
+	
+	<script>
+		$(".li-link").children('ul').forEach(element => {
+			console.log(element);
+		});
+	</script>
+
+					<li naoclique class="acessibilidade"><a href="https://quatigua.pr.gov.br/index.php?sessao=b05460336813b0">Página Inicial</a>
+
+							<li naoclique class="acessibilidade"><a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368xwb0">Secretarias</a>
+
+			
+				<ul class="acessibilidade">
+
+					
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=1343">AGRICULTURA, MEIO AMBIENTE E TURISMO</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=1341">ASSIST&Ecirc;NCIA SOCIAL, TRABALHO E HABITA&Ccedil;&Atilde;O</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=4189">CULTURA</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=1338">EDUCA&Ccedil;&Atilde;O</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=4049">GABINETE VICE PREFEITO</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=4188">GEST&Atilde;O ADMINISTRATIVA</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=1334">OBRAS E SERVI&Ccedil;OS</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=1342">PLANEJAMENTO</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=4048">PREFEITA MUNICIPAL</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=1340">SA&Uacute;DE E SANEAMENTO</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=3277">SECRETARIA COMUNICA&Ccedil;&Atilde;O SOCIAL</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=3692">SECRETARIA DE ENGENHARIA E ARQUITETURA</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=3575">SECRETARIA DE RELA&Ccedil;&Otilde;ES INSTITUCIONAIS</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=3278">SECRETARIA ESPORTE</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=4257">SECRETARIA MUNICIPAL DE TECNOLOGIA, CI&Ecirc;NCIA E INOVA&Ccedil;&Atilde;O</a></li>
+
+							
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368svb0&id=4256">SECRETARIA MUNICIPAL DE VIA&Ccedil;&Atilde;O</a></li>
+
+							
+				</ul>
+
+			
+				<li class="li-link acessibilidade"><a href="#">Serviços</a>
+
+					
+				<ul class="acessibilidade">
+
+					
+									<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368xab0" alt="1">Telefones Úteis</a>
+
+									
+									<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368a2b0" alt="1">Links Úteis</a>
+
+									
+									<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368h5b0" alt="1">Eventos Históricos</a>
+
+									
+									<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368dwb0" alt="1">Downloads</a>
+
+									
+									<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368h7b0" alt="1">Avisos Públicos</a>
+
+									
+									<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368ppb0" alt="1">Papéis de Parede</a>
+
+									
+				</ul>
+
+			
+				<li class="acessibilidade"><a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=1163&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">Legislação</a>
+
+								<li naoclique class="acessibilidade"><a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368obb0">Galeria de Obras</a>
+
+							<li naoclique class="acessibilidade"><a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+
+							<li naoclique class="acessibilidade"><a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368hlb0">Hospitais e Postos</a>
+
+			
+				<li class="acessibilidade"><a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=1163&sessao=b054603368uvb0" target="_blank">Ouvidoria</a>
+
+								<li naoclique class="acessibilidade"><a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria</a>
+
+			
+				<li class="acessibilidade"><a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=1163" target="_blank">Portal da Transparência</a>
+
+									<li naoclique class="acessibilidade"><a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b4b0">Formulários</a>
+
+			
+				<ul class="acessibilidade">
+
+					
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=289">CERTIFICA&Ccedil;&Atilde;O DIGITAL</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=348">Cadastro de Agentes Culturais</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=349">Cadastro dos Espa&ccedil;os Culturais</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=367">EDITAL DE CHAMADA P&Uacute;BLICA N&ordm; 01/2020 - LEI ALDIR BLANC - M&Uacute;SICA</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=368">ANEXO I - DECLARACAO DE COMPROMETIMENTO</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=369">ANEXO II - DECLARACAO DE IMPEDIMENTO</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=370">FORMUL&Aacute;RIO DE INSCRIC&Atilde;O - EDITAL  N. 01/2020 - M&Uacute;SICA</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=377">FORMUL&Aacute;RIO DE INSCRI&Ccedil;&Atilde;O - EDITAL N&ordm;. 02/2020-ESPA&Ccedil;O CULTURAL</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=378">FORMUL&Aacute;RIO DE INSCRI&Ccedil;&Atilde;O - EDITAL N&ordm;. 03/2020-CULIN&Aacute;RIA</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=379">FORMUL&Aacute;RIO DE INSCRI&Ccedil;&Atilde;O - EDITAL N&ordm;. 04/2020 - FOTOGRAFIA</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=380">FORMUL&Aacute;RIO DE INSCRI&Ccedil;&Atilde;O - EDITAL N&ordm;. 05/2020-ARTESANATO</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=381">FORMUL&Aacute;RIO DE INSCRI&Ccedil;&Atilde;O - EDITAL N&ordm;. 06/2020-PINTURA EM TELA</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=382">EDITAL DE CHAMADA P&Uacute;BLICA N&ordm; 02/2020 - LEI ALDIR BLANC - ESPA&Ccedil;O CULTURAL</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=383">EDITAL DE CHAMADA P&Uacute;BLICA N&ordm; 03/2020 - LEI ALDIR BLANC - CULIN&Aacute;RIA</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=384">EDITAL DE CHAMADA P&Uacute;BLICA N&ordm; 04/2020 - LEI ALDIR BLANC - FOTOGRAFIA</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=385">EDITAL DE CHAMADA P&Uacute;BLICA N&ordm; 05/2020 - LEI ALDIR BLANC - ARTESANATO</a></li>
+
+						
+								<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368b1b0&id=386">EDITAL DE CHAMADA P&Uacute;BLICA N&ordm; 06/2020 - LEI ALDIR BLANC -  PINTURA EM TELA</a></li>
+
+						
+				</ul>
+
+							<li naoclique class="acessibilidade"><a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368vib0">Carta de Serviços.</a>
+
+			
+				<li class="acessibilidade"><a class="acessibilidade" href="http://quatigua.pr.gov.br/index.php?sessao=b054603368ixb0&id=1498" target="_blank">
+						<p class="acessibilidade">Hor&aacute;rio de atendimento M&eacute;dico e Odontol&oacute;gico </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=1163&sessao=4607e04e65uv46&ouvidoria_saude" target="_blank">
+						<p class="acessibilidade">Ouvidoria Sa&uacute;de </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=79792dbebcgs79" target="_blank">
+						<p class="acessibilidade">Demonstrativos Cont&aacute;beis </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=1163&sessao=b0546033683mb0" target="_blank">
+						<p class="acessibilidade">Licita&ccedil;&otilde;es </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=1163&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">
+						<p class="acessibilidade">Legisla&ccedil;&atilde;o </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1163&sessao=df5b1639e8c8df" target="_blank">
+						<p class="acessibilidade">Processo Seletivo Simplificado - PSS </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1163&sessao=d8c2722a8fcsd8" target="_blank">
+						<p class="acessibilidade">Concursos </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="https://radardatransparencia.atricon.org.br/" target="_blank">
+						<p class="acessibilidade">Radar da Transpar&ecirc;ncia  </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=115499dbbbma11" target="_blank">
+						<p class="acessibilidade">Mapa do Site  </p>
+					</a></li>
+
+		
+				<li class="acessibilidade"><a class="acessibilidade" href="https://quatigua.pr.gov.br/index.php?sessao=b054603368ipb0" target="_self">
+						<p class="acessibilidade">Informativo </p>
+					</a></li>
+
+		
+</ul>
+
+
+
+
+												<a title="Servi&ccedil;os Municipais" href="#">
+
+													<img style="margin: 10px 0 10px 10px; width: 200px;" src="https://www.controlemunicipal.com.br/site/prefeitura/images/link_servicos.png" />
+
+												</a>
+
+				
+
+			
+									<div style="clear:both"></div>
+
+									<a title="Servi&ccedil;os Municipais para Google Play" href="https://play.google.com/store/apps/details?id=br.com.ingainformatica.servicos&hl=pt_BR" target="_blank">
+
+										<img style="margin: 10px 0 10px 0; width: 100px; height: 30px;" src="https://www.controlemunicipal.com.br/site/prefeitura/images/link_servicos_play.png" />
+
+									</a>
+
+									<a title="Servi&ccedil;os Municipais para IOS" href="https://itunes.apple.com/br/app/servicos-municipais/id1083583098" target="_blank">
+
+										<img style="margin: 10px 0 10px 10px; width: 100px; height: 30px; float: left;" src="https://www.controlemunicipal.com.br/site/prefeitura/images/link_servicos_ios.png" />
+
+									</a>
+
+		
+		<div id="ultima_atualizacao" style="width: 100%; text-align: center; padding-bottom: 10px;">
+
+			<p><strong style="color: #000; text-align: center;">&Uacute;ltima Atualiza&ccedil;&atilde;o do site:&nbsp;&nbsp;</strong></p>
+
+			<p>03/12/2026 15:59:02</p>
+
+		</div>
+
+	
+	<!--
+
+<p>&nbsp;</p>
+
+<a href="https://play.google.com/store/apps/details?id=br.com.ingainformatica.servicos" target="_blank"><img src="https://www.controlemunicipal.com.br/site/prefeitura/images/link_servicos_play.png" /></a>
+
+-->
+			<a href="http://quatigua.pr.gov.br/index.php?sessao=b054603368ixb0&id=1152" target="_blank">
+				<img style="margin-top: 25px; width: 225px; height: 85px; border: 2px solid #cecece;" src="/images/bt_at_medico.png" style="margin-left: 10px;" />
+			</a>
+
+			<a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368uvb0" target="_self">
+				<img style="margin-top: 25px; width: 225px; height: 85px; border: 2px solid #cecece;" src="https://quatigua.pr.gov.br/images/ouvidoria_sus.png" alt="Ouvidoria SUS" />
+			</a>
+
+			<a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1163&sessao=f1355a7addodf1" target="_blank">
+				<img style="margin-top: 25px; width: 225px; height: 85px; border: 2px solid #cecece;" src="/images/ministerio.jpg" style="margin-left: 10px;" />
+			</a>
+
+		</div>
+
+
+		<div id="corpo">
+
+			 
+
+<div id="ultimas_noticias">
+
+    <div id="noticiaMain">
+        <div id="slide_noticia"> 
+                            <a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368vfb0&id=1476171" class="post_noticia">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1163/gd_111225075917_prefeitura_carro_png.png" alt="Prefeitura adere ao Programa Integra Paran&aacute; e passar&aacute; a utilizar sistema eprotocolo gratuito" />
+                    <div class="desc_noticia">
+                        <p><strong class="titulo_slide">Prefeitura adere ao Programa Integra Paran&aacute; e passar&aacute; a utilizar sistema eprotocolo gratuito</strong></p>
+                    </div>
+                </a>
+                    </div>
+        <a href="#" class="nnext"></a>
+        <a href="#" class="nprev"></a>
+    </div>
+
+            <div class="noticia_destaque">
+            <a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484087">
+                <p><img src="https://quatigua.pr.gov.br/images/calendario.png" style="vertical-align: middle;" />&nbsp;<strong class="data_noticia">01/12/2026</strong></p>
+                <p><strong class="titulo_noticia">CAMPANHA DE DOA&Ccedil;&Atilde;O DE ROUPAS EM QUATIGU&Aacute; DISPONIBILIZA CERCA DE 15 MIL PE&Ccedil;AS &Agrave; POPULA&Ccedil;&Atilde;O</strong></p>
+                <p>A Prefeitura de Quatigu&aacute; est&aacute; realizando nesta ter&ccedil;a-feira (1&ordm;) e quarta-feira (2) uma Campanha de Doa&ccedil;&atilde;o de...</p>
+            </a>
+        </div>
+            <div class="noticia_destaque">
+            <a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484089">
+                <p><img src="https://quatigua.pr.gov.br/images/calendario.png" style="vertical-align: middle;" />&nbsp;<strong class="data_noticia">01/12/2026</strong></p>
+                <p><strong class="titulo_noticia">QUATIGU&Aacute; RECEBE A CERTIFICA&Ccedil;&Atilde;O DE CIDADE AMIGA DA PESSOA IDOSA</strong></p>
+                <p>A cidade e a Prefeitura de Quatigu&aacute; receberam oficialmente a certifica&ccedil;&atilde;o de Cidade Amiga da Pessoa Idosa, concedida pelo...</p>
+            </a>
+        </div>
+            <div class="noticia_destaque">
+            <a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484090">
+                <p><img src="https://quatigua.pr.gov.br/images/calendario.png" style="vertical-align: middle;" />&nbsp;<strong class="data_noticia">01/12/2026</strong></p>
+                <p><strong class="titulo_noticia">MANUTEN&Ccedil;&Atilde;O DA ESTRADA RURAL DA PEROBA</strong></p>
+                <p>MANUTEN&Ccedil;&Atilde;O DA ESTRADA RURAL DA PEROBA
+
+Nesta semana, a Secretaria Municipal de Obras realizou servi&ccedil;os de...</p>
+            </a>
+        </div>
+        <a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368n5b0" style="float: right;"><img src="https://quatigua.pr.gov.br/images/ver_todas.png" /></a>
+
+</div>
+
+<div>
+
+    <div id="galeria_obras">
+                        <a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368ovb0&id=3605" title="DEFESA CIVIL">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1163/gd_291026094834_defe_png.png" alt="DEFESA CIVIL" />
+                    DEFESA CIVIL                </a>
+                        <a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368ovb0&id=3521" title="REVITALIZA&Ccedil;&Atilde;O DE MONUMENTO EM HOMENAGEM A S&Atilde;O CRIST&Oacute;V&Atilde;O">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1163/gd_190326103340_trup_jpg.jpg" alt="REVITALIZA&Ccedil;&Atilde;O DE MONUMENTO EM HOMENAGEM A S&Atilde;O CRIST&Oacute;V&Atilde;O" />
+                    REVITALIZA&Ccedil;&Atilde;O DE MONUMENTO EM HOMENAGEM A S&Atilde;O CRIST&Oacute;V&Atilde;O                </a>
+            </div>
+
+    <div id="enquete">
+        <iframe src="https://www.controlemunicipal.com.br/site/prefeitura/enquete/enquete.php?id_cliente=1163&url=https://quatigua.pr.gov.br" width="211" height="225" scrolling="no" marginheight="0" marginwidth="0" frameborder="0" vspace="0" hspace="0">
+        </iframe>
+    </div>
+
+    <div id="previsao">
+        <iframe src='http://selos.climatempo.com.br/selos/MostraSelo.php?CODCIDADE=4304&SKIN=padrao' scrolling='no' frameborder='0' width='150' height='170' marginheight='0' marginwidth='0'></iframe>
+    </div>
+
+</div>
+
+<div style=" width: 905px; height: 147px; float: left;">
+
+    <div style="float: left; width: 223px; height: 147px; margin-top: 15px;">
+        <a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368uvb0" target="_self" style="float: left;">
+            <img src="https://quatigua.pr.gov.br/images/OUVIDORIA-quatigua.png" alt="Ouvidoria" />
+        </a>
+        <a href="https://quatigua.eloweb.net/protocolo/consultaProcesso" target="_blank" style="float: left; position: relative; top: 8px;">
+            <img src="https://quatigua.pr.gov.br/images/protocolo.svg" width="227" height="69" alt="Protocolo" />
+        </a>
+    </div>
+
+    <div style="float: left; width: 223px; height: 147px; margin-top: 15px; margin-left: 5px;">
+        <a href="https://quatigua.iss.elotech.com.br/" target="_blank" style="float: left;">
+            <img src="https://quatigua.pr.gov.br/images/SistemaDeNotas.png" alt="Webmail" />
+        </a>
+        <a href="https://quatigua.eloweb.net/portal-contribuinte/inicio" target="_blank" style="float: left; margin-top: 10px;">
+            <img src="https://quatigua.pr.gov.br/images/PortalContribuinte.png" alt="PortalContribuinte" />
+        </a>
+    </div>
+
+    <div style="float: left; width: 223px; height: 147px; margin-top: 15px; margin-left: 5px;">
+        <a href="https://webmail.quatigua.pr.gov.br/" target="_blank" style="float: left;">
+            <img src="https://quatigua.pr.gov.br/images/webmail.png" alt="Webmail" />
+        </a>
+        <a href="http://www.cidadao.pr.gov.br" target="_blank" style="float: left; margin-top: 10px;">
+            <img src="https://quatigua.pr.gov.br/images/link_parana.png" alt="Paran&aacute;" />
+        </a>
+    </div>
+
+    <div style="float: left; width: 220px; height: 147px; margin-top: 15px; margin-left: 5px;">
+        <a href="http://www.brasil.gov.br" target="_blank" style="float: left;">
+            <img src="https://quatigua.pr.gov.br/images/link_brasil.png" alt="Brasil" />
+        </a>
+        <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1163&sessao=4607e04e65uv46&ouvidoria_saude" target="_blank" style="float: left; margin-top: 10px;">
+            <img src="https://quatigua.pr.gov.br/images/saude_botao.png" alt="Ouvidoria Saude" />
+        </a>
+        <a href="https://quatigua.eloweb.net/WebEloPortalRH/app/main?execution=e3s1" target="_blank" style="float: left; margin-top: 10px; position: relative;right: 453px;">
+            <img src="https://quatigua.pr.gov.br/images/Holerite-pm-quatigua.svg" width="227" height="69" alt="Holerite Online" />
+        </a>
+        <a href="https://quatigua.pr.gov.br/index.php?sessao=b054603368ixb0&id=4273" target="_blank" style="float: left; margin-top: -73px; position: relative;right: 226px; border: solid #b3b2b250;">
+            <img src="https://quatigua.pr.gov.br/images/SIM.png" width="227" height="69" alt="ServiÃ§o de InspeÃ§Ã£o Municipal" style="height: 62px; " />
+        </a>
+    </div>
+
+</div>		</div>
+		<div style="height: 30px; clear: both;"></div>
+	</div>
+
+	
+	<div style="background: #ececec; height: 20px; padding: 8px 0 0 0; margin-top: 40px;">
+		<p style="text-align: center; font-size: 12pt; color: #7d7d7d; font-weight: bold;">Hor&aacute;rio de Atendimento: 07h30min &agrave;s 11h30min e das 13h00min &agrave;s 17h00min</p>
+
+	</div>
+	<div class="mapa_site">
+
+		<a class="link_mapa" href="https://quatigua.pr.gov.br/index.php?sessao=115499dbbbma11">Mapa Site
+			<img class="img_mapa" src="https://quatigua.pr.gov.br/images/mapa.png" alt="">
+		</a>
+
+	</div>
+
+
+
+	<style>
+		.mapa_site {
+			background: #ececec;
+			height: auto;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			padding: 1rem;
+		}
+
+		.link_mapa {
+			color: #7d7d7d;
+			font-size: 20px;
+		}
+
+		.img_mapa {
+			width: 20%;
+		}
+	</style>
+
+	
+	<div id="rodape_geral">
+		<div id="rodape">
+
+			<a href="https://quatigua.pr.gov.br" id="logo_rodape"></a>
+
+			<div id="endereco">
+				<p><b>Av. Doutor Jo&atilde;o Pessoa, n&ordm; 1.300</b></p>
+				<p>86450-000</p>
+
+				<p>&nbsp;</p>
+				<p>
+					<a href="https://wa.me/554335641381"><img src="https://quatigua.pr.gov.br/images/whatsapp.svg" style="vertical-align: middle; width: 3%;" />&nbsp;(43) 3564-1381 (WhatsApp) - Fixo: 31531206&nbsp;&nbsp;&nbsp;&nbsp;</a>
+
+					<img src="https://quatigua.pr.gov.br/images/ico_email.png" style="vertical-align: middle;" />&nbsp;&nbsp;prefeitura@quatigua.pr.gov.br				</p>
+			</div>
+
+			<a href="https://www.ingadigital.com.br" target="_blank" id="logo_inga" title="Ing&aacute; Digital Ltda."></a>
+		</div>
+	</div>
+	<script type="text/javascript" src="https://quatigua.pr.gov.br/js/rafaelmln_acessibilidade.js"></script>
+	
+
+
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/maisFoto.js"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/maisEmail.js"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/maisTelefone.js"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/menu.js"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/funcoes.js"></script>
+	<link href="https://www.controlemunicipal.com.br/site/prefeitura/css/lightbox.css" rel="stylesheet" type="text/css" />
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/prototype.js"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/scriptaculous.js?load=effects"></script>
+	<script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/lightbox.js"></script>
+
+	<script src="https://quatigua.pr.gov.br/cookie/main.js"></script>
+
+
+</body>
+
+</html>

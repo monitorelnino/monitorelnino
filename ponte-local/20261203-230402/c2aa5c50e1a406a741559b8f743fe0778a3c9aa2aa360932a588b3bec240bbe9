@@ -1,0 +1,1202 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Floresta</title>
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://floresta.pr.gov.br//js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+
+  <meta charset="utf-8" />
+
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, prefeitura municipal de Floresta;, Floresta;" />
+  <meta name="author" content=" Carlos Pessin - Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.floresta.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+
+  <link rel="shortcut icon" href="https://floresta.pr.gov.br/images/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css?family=Exo:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="https://floresta.pr.gov.br//css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://floresta.pr.gov.br//css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://floresta.pr.gov.br//css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://floresta.pr.gov.br//css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://floresta.pr.gov.br//css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://floresta.pr.gov.br//css/inga_css.css" />
+  <link rel="stylesheet" type="text/css" href="https://floresta.pr.gov.br//css/media.css" />
+  <link rel="stylesheet" type="text/css" href="https://floresta.pr.gov.br//cookie/style.css">
+
+  <link rel="stylesheet" type="text/css" href="https://floresta.pr.gov.br/css/main.css">
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Raleway&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <header>
+    <div class="div-logo-menu acessibilidade">
+  <div class="container logo-menu">
+
+    <div class="div-logo-menu-content">
+      <a class="a-logo" href="https://floresta.pr.gov.br/">
+        <div class="div-logo">
+          <img src="https://floresta.pr.gov.br/images/logo.svg" alt="Logo Pai&ccedil;andu">
+        </div>
+      </a>
+    </div>
+    <div class="box-acessibilidade">
+      <div class="div-acessibilidade">
+        <div class="div-button-acessibilidade">
+          <button class="button-acessibilidade" title="Aumentar fonte dos textos" alt="Aumentar fonte dos textos" onClick="fonte('a');">A+</button>
+          <button class="button-acessibilidade" title="Diminuir fonte dos textos" alt="Aumentar fonte dos textos" onClick="fonte('d');">A-</button>
+          <button class="button-acessibilidade" title="Diminuir fonte dos textos" alt="Aumentar fonte dos textos" onClick="fonte('n');">A</button>
+          <button class="button-acessibilidade" id="item_altocontraste" onClick="alto_contraste('https://floresta.pr.gov.br/css/contraste.css')" title="Ativar/desativar a alto contraste no site"><i class="fa fa-adjust" aria-hidden="true"></i></a>
+        </div>
+        <span class="span-traco-left hidden-sm hidden-xs">|</span>
+        <span class="span-acessibilidade">Acessibilidade</span>
+        <i class="fa fa-wheelchair hidden-sm hidden-xs" aria-hidden="true"></i>
+      </div>
+      <div class="botoes-menu-cima">
+        <a href="https://floresta.eloweb.net/portal-contribuinte/inicio" target="_blank">
+          <img src="https://floresta.pr.gov.br/images/portal_contribuinte1.svg">
+          <p class="acessibilidade">Portal do Contribuinte</p>
+        </a>
+        <a href="https://floresta.eloweb.net/portaltransparencia/" target="_blank">
+          <img src="https://floresta.pr.gov.br/images/transparencia-menu.svg">
+          <p class="acessibilidade">Portal Transpar&ecirc;ncia</p>
+        </a>
+        <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=31&sessao=ac0f70276ad1ac" target="_blank">
+          <img src="https://floresta.pr.gov.br/images/diario-menu.svg">
+          <p class="acessibilidade">Di&aacute;rio Oficial Online</p>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+<div class="box-menu">
+  <div class="container acessibilidade">
+
+    <div class="div-menu">
+
+      <script src="https://floresta.pr.gov.br//partes/2-logo_menu/menu_responsivo/menu.js"></script>
+<script>
+  function FechaJanela() {
+    document.getElementById("fecharJanela").style.left = "-550px";
+    document.getElementById("div-opacity").style.display = "none";
+
+  }
+</script>
+
+<style>
+  .btn-fechar-menu {
+    position: absolute !important;
+    right: 2px !important;
+    top: 2px !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none;
+    font-size: 28px;
+    color: #fff;
+    z-index: 999;
+    width: 50px;
+  }
+</style>
+
+<nav class="nav-menu-responsivo">
+  <ul class="ul-menu">
+
+    <div class="container-fluid no-padding">
+      <div class="navbar-header">
+        <button type="button" onclick="openSearch()" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i class="fa fa-search" aria-hidden="true"></i></button>
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <li>
+      <div class="div-menu-responsivo" id="fecharJanela">
+        <button class="btn hidden-lg hidden-md hidden-sm btn-fechar-menu" onclick="FechaJanela()">x</button>
+
+        <ul class="ul-menu-responsivo" id="navContainer">
+          <li class="li-menu" id="button-menu-home">
+            <a href="https://floresta.pr.gov.br/"><img src="https://floresta.pr.gov.br//images/homepage.svg" class="acessibilidade"></a>
+          </li>
+          <li class="dropdown li-menu-responsivo">
+            <div>
+              <a class="hidden-lg hidden-md hidden-sm col-xs-12" href="https://floresta.pr.gov.br/">
+                <img src="https://floresta.pr.gov.br//images/logo.svg" class="acessibilidade" style="height: 100px; object-fit: contain; width: 100%; margin-bottom: 20px; border-bottom: 3px #ffffff8f solid;">
+              </a>
+            </div>
+
+            <a href="#" class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">MUNIC&Iacute;PIO
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1341">
+                      Demografia                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1342">
+                      Geografia                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1343">
+                      Hino                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1344">
+                      Hist&oacute;ria                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1345">
+                      Localiza&ccedil;&atilde;o                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1346">
+                      Popula&ccedil;&atilde;o                    </a>
+                  </li>
+                                
+                  <li class="menu-padding">
+                    <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1347">
+                      Simbolos                    </a>
+                  </li>
+                            <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368ppb0">Galeria de Fotos</a>
+              </li>
+            </ul>
+          </li>
+          <li class="dropdown li-menu-responsivo">
+            <a href="#" class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">GEST&Atilde;O ATUAL
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368vvb0">Composi&ccedil;&atilde;o da C&acirc;mara</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368d0b0">Nosso Compromisso</a>
+              </li>
+            </ul>
+          </li>
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">SECRETARIAS
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3030">
+                    A&ccedil;&atilde;o Social                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3024">
+                    Administra&ccedil;&atilde;o e Finan&ccedil;as                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3023">
+                    Agricultura e Meio Ambiente                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3032">
+                    Educa&ccedil;&atilde;o e Cultura                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3028">
+                    Esporte                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3027">
+                    Gabinete                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3025">
+                    Ind&uacute;stria e Com&eacute;rcio                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3674">
+                    Jur&iacute;dico                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3029">
+                    Sa&uacute;de                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3127">
+                    Seguran&ccedil;a                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3022">
+                    Servi&ccedil;os P&uacute;blicos                  </a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3026">
+                    Urbanismo e Obras                  </a>
+                </li>
+              
+            </ul>
+
+          </li>
+
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">SERVI&Ccedil;OS
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368hlb0">Hospitais e Postos</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368csb0">Concursos/PSS</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368xab0">Telefones Úteis</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368a2b0">Links Úteis</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368gub0">Guia Comercial</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=80a96902ebod80&id_cliente=31" target="_blank"> Bolsa Fam&iacute;lia</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://floresta.pr.gov.br/index.php?sessao=b054603368vib0" target="_blank"> Carta de Servi&ccedil;os</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="" target="_blank"> CULTURA</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://www.ingadigital.com.br/transparencia/?id_cliente=31&sessao=ac0f70276ad1ac" target="_blank"> Di&aacute;rio Oficial</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://www.floresta.pr.gov.br/index.php?sessao=b054603368ixb0&id=1481" target="_self"> Educa&ccedil;&atilde;o - Atividades EAD</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="" target="_blank"> Escolas</a>
+                </li>
+                              <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="http://192.168.0.201:8089" target="_blank"> Intranet</a>
+                </li>
+              
+              
+                <li class="menu-padding">
+                  <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br//index.php?sessao=b054603368b1b0&id=38">Reserva Casa da Cultura</a>
+                </li>
+
+              
+            </ul>
+
+          </li>
+
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">IMPRENSA
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="dropdown li-menu-responsivo">
+            <a class="acessibilidade dropdown-toggle menu-padding" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+              <div class="acessibilidade tamanho">CONTATO
+                <i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i>
+                <span class="caret hidden-xs"></span>
+              </div>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=729143f1adct72&id_cliente=31" target="_blank">Fale Conosco</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="https://floresta.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="http://www.ingadigital.com.br/transparencia/?id_cliente=31&sessao=b054603368uvb0" target="_blank">Ouvidoria</a>
+              </li>
+              <li class="menu-padding">
+                <a class="acessibilidade dpdown-font" href="http://floresta.pr.gov.br//index.php?sessao=b054603368ixb0&id=4196" target="_blank">Canal de Comunica&ccedil;&atilde;o</a>
+              </li>
+            </ul>
+          </li>
+          <li class="dropdown li-menu-responsivo pesquisa"><a onclick="openSearch()"><i class="fa fa-search" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <div id="div-opacity"></div>
+    </li>
+    <li class="hidden-xs"></li>
+    <li class="li-menu">
+      <button id="button-menu-responsivo"><i class="fa fa-bars icons-ul" aria-hidden="true"></i></button>
+    </li>
+  </ul>
+</nav>
+<div id="conteudo-pesquisa" class="overlay">
+  <span style="display: flex;justify-content: flex-end;font-size: 24px; padding-right: 12px;" class="closebtn" onclick="closeSearch()" title="Close Overlay">x</span>
+  <div class="overlay-content">
+    <form class="form-pesquisa" name="buscanews" action="https://floresta.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+      <div class="col-lg-12 busca" style="display: flex;justify-content: center;">
+        <input type="text" class="acessibilidade  placeholder1" id="ipt-pesquisa" placeholder="Noticias" name="busca" value="" title="Campo de pesquisa">
+        <button type="submit btn-default">BUSCAR</button>
+      </div>
+    </form>
+  </div>
+</div>
+<script>
+  function openSearch() {
+    document.getElementById("conteudo-pesquisa").style.display = "block";
+  }
+
+  function closeSearch() {
+    document.getElementById("conteudo-pesquisa").style.display = "none";
+  }
+</script>
+    </div>
+
+  </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.floresta.pr.gov.br/index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://floresta.pr.gov.br//index.php?sessao=b054603368p0b0&id= -->  </header>
+
+  <section>
+    <!-- Popup -->
+<div class="div-banner acessibilidade">
+  <div class="container no-padding">
+              <div id="myCarousel" class="carousel slide" data-ride="carousel">
+
+          <div class="carousel-inner">
+
+
+                            <div class="item active">
+                              <ol class="carousel-indicators" style="z-index:1;">
+
+                                <li data-target="#myCarousel" data-slide-to="0" class="active carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="1" class=" carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="2" class=" carousel-indicator-banner"></li>
+                            
+            </ol>
+                  <a href="">
+                    <img class="img-banner" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/31/010217153152_whatsapp_image_20170201_at_15_31_08_jpeg.jpeg" alt="Banner 4 - Igreja">
+                  </a>
+                </div>
+                            <div class="item ">
+                              <ol class="carousel-indicators" style="z-index:1;">
+
+                                <li data-target="#myCarousel" data-slide-to="0" class="active carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="1" class=" carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="2" class=" carousel-indicator-banner"></li>
+                            
+            </ol>
+                  <a href="">
+                    <img class="img-banner" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/31/130117110048_whatsapp_image_20170113_at_10_36_17_jpeg.jpeg" alt="Banner 3">
+                  </a>
+                </div>
+                            <div class="item ">
+                              <ol class="carousel-indicators" style="z-index:1;">
+
+                                <li data-target="#myCarousel" data-slide-to="0" class="active carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="1" class=" carousel-indicator-banner"></li>
+                                <li data-target="#myCarousel" data-slide-to="2" class=" carousel-indicator-banner"></li>
+                            
+            </ol>
+                  <a href="">
+                    <img class="img-banner" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/31/130117110031_whatsapp_image_20170113_at_10_42_04_1_jpeg.jpeg" alt="Banner 2">
+                  </a>
+                </div>
+               
+          </div>
+            <!-- Left and right controls -->
+          <a class="left left2 carousel-control" href="#myCarousel" data-slide="prev">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-left" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a class="right right2 carousel-control" href="#myCarousel" data-slide="next">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-right" aria-hidden="true"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+</div><div class="div-icones-centro acessibilidade">
+  <div class="container box-icones-centro">
+
+    <div class="div-icones ico-1">
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3030">
+        <div class="div-icone" style="border-right: 1px solid #ababab;">
+          <img src="https://floresta.pr.gov.br//images/acao_social.svg" alt="A&ccedil;&atilde;o Social">
+          <p class="acessibilidade">A&ccedil;&atilde;o Social</p>
+        </div>
+      </a>
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3032">
+        <div class="div-icone educacao" style="border-right: 1px solid #ababab;">
+          <img src="https://floresta.pr.gov.br//images/educacao_cultura.svg" alt="Icone Educa&ccedil;&atilde;o e Cultura">
+          <p class="acessibilidade">Educa&ccedil;&atilde;o e<br> Cultura</p>
+        </div>
+      </a>
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3024">
+        <div class="div-icone adm-financas" style="border-right: 1px solid #ababab;">
+          <img src="https://floresta.pr.gov.br//images/adminins.svg" alt="Administra&ccedil;&atilde;o e Finan&ccedil;as">
+          <p class="acessibilidade">Administra&ccedil;&atilde;o e<br> Finan&ccedil;as</p>
+        </div>
+      </a>
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3022">
+        <div class="div-icone servicos" style="border-right: 1px solid #ababab;">
+          <img src="https://floresta.pr.gov.br//images/servicos_publicos.svg" alt="Servi&ccedil;os P&uacute;blicos">
+          <p class="acessibilidade">Servi&ccedil;os<br> P&uacute;blicos</p>
+        </div>
+      </a>
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3029">
+        <div class="div-icone" style="border-right: 1px solid #ababab;">
+          <img src="https://floresta.pr.gov.br//images/saude.svg" alt="Icone Sa&uacute;de">
+          <p class="acessibilidade">Sa&uacute;de</strong></p>
+        </div>
+      </a>
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3023">
+        <div class="div-icone">
+          <img src="https://floresta.pr.gov.br//images/agricultura.svg" alt="Icone Agricultura e Meio Ambiente">
+          <p class="acessibilidade">Agricultura e<br> Meio Ambiente</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="div-icones ico-2">
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3025">
+        <div class="div-icone" style="border-right: 1px solid #ababab;">
+          <img src="https://floresta.pr.gov.br//images/industria.svg" alt="Ind&uacute;stria e Com&eacute;rcio">
+          <p class="acessibilidade">Ind&uacute;stria e<br> Com&eacute;rcio</p>
+        </div>
+      </a>
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3127">
+        <div class="div-icone seguranca" style="border-right: 1px solid #ababab;">
+          <img src="https://floresta.pr.gov.br//images/seguranca.svg" alt="Icone Seguran&ccedil;a">
+          <p class="acessibilidade">Seguran&ccedil;a</p>
+        </div>
+      </a>
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3028">
+        <div class="div-icone esporte" style="border-right: 1px solid #ababab;">
+          <img src="https://floresta.pr.gov.br//images/esporte.svg" alt="Esporte">
+          <p class="acessibilidade">Esporte</p>
+        </div>
+      </a>
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3027">
+        <div class="div-icone gabinete" style="border-right: 1px solid #ababab;">
+          <img src="https://floresta.pr.gov.br//images/gabinete.svg" alt="Icone Gabinete">
+          <p class="acessibilidade">Gabinete</p>
+        </div>
+      </a>
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3026">
+        <div class="div-icone" style="border-right: 1px solid #ababab;">
+          <img src="https://floresta.pr.gov.br//images/iptu.svg" alt="Icone Urbanismo e Obras">
+          <p class="acessibilidade">Urbanismo e<br> Obras</strong></p>
+        </div>
+      </a>
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368svb0&id=3674">
+        <div class="div-icone">
+          <img src="https://floresta.pr.gov.br//images/juridico.svg" alt="Icone Jur&iacute;dico">
+          <p class="acessibilidade">Jur&iacute;dico</p>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</div>
+<div class="div-noticias acessibilidade">
+    <div class="container">
+        <div class="div-h1">
+            <h1><span class="acessibilidade tittle-icon">DI&Aacute;RIO DE </span><span class="acessibilidade tittle-icon-2"> NOT&Iacute;CIAS</span></h1>
+            <hr class="tracado">
+        </div>
+
+        <div class="box-noticia">
+            <div class="img-noticia">
+                <img src="" alt="">
+            </div>
+            <div class="">
+
+            </div>
+        </div>
+
+
+
+        <div class="div-bloco-noticias">
+
+            <!--  <div class="div-destaque">
+        <div id="carouselNoticia" class="carousel slide" data-ride="carousel">
+          <div class="carousel-inner">
+
+                    
+          </div>
+
+           Left and right controls 
+          <a class="left carousel-control" href="#carouselNoticia" data-slide="prev">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-left" aria-hidden="true"></i>
+            </div>
+          </a>
+          <a class="right carousel-control" href="#carouselNoticia" data-slide="next">
+            <div class="div-icon-banner">
+              <i class="fa fa-angle-right" aria-hidden="true"></i>
+            </div>
+          </a>
+        </div>
+      </div>-->
+            <div class="div-outras">
+
+                                    <div class="bloco-outras">
+                        <a href="https://floresta.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481085">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/31/gd_300626145034_whatsapp_image_20260630_at_10_09_27_jpeg.jpeg" alt="">
+                            <div class="acessibilidade descricao-outras">
+                                <h1 class="acessibilidade">Carreta do Progresso apresenta mais de R$ 5,5 milh&otilde;es em investimentos para Floresta</h1>
+                                <p class="acessibilidade texto-noticia"><p style=&quot;text-align:justify&quot;>A Prefeitura de Floresta realizou, no &uacute;ltimo s&aacute;bado, a Carreta do Progresso, uma a&ccedil;&atilde;o que percorreu as ruas do munic&iacute;pio para apresentar &agrave; popula&ccedil;&atilde;o os...</p>
+
+                            </div>
+                        </a>
+                    </div>
+
+                                    <div class="bloco-outras">
+                        <a href="https://floresta.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481075">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/31/gd_300626111843_whatsapp_image_20260630_at_11_17_48_jpeg.jpeg" alt="">
+                            <div class="acessibilidade descricao-outras">
+                                <h1 class="acessibilidade">Prefeitura de Floresta realiza 1&ordf; Etapa do Projeto Sa&uacute;de Visual e amplia acesso aos cuidados com a vis&atilde;o</h1>
+                                <p class="acessibilidade texto-noticia"><p style=&quot;text-align:justify&quot;>A Prefeitura de Floresta, por meio da Secretaria Municipal de Sa&uacute;de, realizou nos dias 23 e 24 de junho a 1&ordf; Etapa do Projeto Sa&uacute;de Visual, uma importante iniciativa voltada &agrave; promo...</p>
+
+                            </div>
+                        </a>
+                    </div>
+
+                                    <div class="bloco-outras">
+                        <a href="https://floresta.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481065">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/31/gd_300626105504_whatsapp_image_20260630_at_10_53_45_1_jpeg.jpeg" alt="">
+                            <div class="acessibilidade descricao-outras">
+                                <h1 class="acessibilidade">Prefeitura de Floresta entrega a 5&ordf; e 6&ordf; casa pelo Fundo Municipal de Habita&ccedil;&atilde;o em 2026</h1>
+                                <p class="acessibilidade texto-noticia"><p style=&quot;text-align: justify;&quot;>A Prefeitura de Floresta, por meio do Fundo Municipal de Habita&ccedil;&atilde;o, realizou a entrega da quinta e da sexta moradias de 2026, dando continuidade &agrave;s a&ccedil;&otilde;es que garantem mai...</p>
+
+                            </div>
+                        </a>
+                    </div>
+
+                                    <div class="bloco-outras">
+                        <a href="https://floresta.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481064">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/31/gd_300626104734_whatsapp_image_20260630_at_10_46_38_1_jpeg.jpeg" alt="">
+                            <div class="acessibilidade descricao-outras">
+                                <h1 class="acessibilidade">2&ordm; Pentecostes de Floresta re&uacute;ne f&eacute;, louvor e emo&ccedil;&atilde;o em grande celebra&ccedil;&atilde;o</h1>
+                                <p class="acessibilidade texto-noticia"><p style=&quot;text-align: justify;&quot;>A Prefeitura de Floresta realizou, no &uacute;ltimo dia 24 de maio, o 2&ordm; Pentecostes de Floresta, um evento que reuniu centenas de pessoas em uma noite marcada pela f&eacute;, pela uni&atilde;o e pela...</p>
+
+                            </div>
+                        </a>
+                    </div>
+
+                                    <div class="bloco-outras">
+                        <a href="https://floresta.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481062">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/31/gd_300626104151_whatsapp_image_20260630_at_10_39_59_jpeg.jpeg" alt="">
+                            <div class="acessibilidade descricao-outras">
+                                <h1 class="acessibilidade">Prefeitura de Floresta entrega a quarta casa pelo Fundo Municipal de Habita&ccedil;&atilde;o em 2026</h1>
+                                <p class="acessibilidade texto-noticia"><p style=&quot;text-align: justify;&quot;>A Prefeitura de Floresta, por meio do Fundo Municipal de Habita&ccedil;&atilde;o, realizou a entrega da quarta moradia de 2026, reafirmando o compromisso da gest&atilde;o municipal com o acesso &agrave; mo...</p>
+
+                            </div>
+                        </a>
+                    </div>
+
+                                    <div class="bloco-outras">
+                        <a href="https://floresta.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481058">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/31/gd_300626102418_whatsapp_image_20260630_at_10_21_36_jpeg.jpeg" alt="">
+                            <div class="acessibilidade descricao-outras">
+                                <h1 class="acessibilidade">Prefeitura de Floresta entrega a terceira casa pelo Fundo Municipal de Habita&ccedil;&atilde;o do ano de 2026</h1>
+                                <p class="acessibilidade texto-noticia"><p style=&quot;text-align:justify&quot;>A Prefeitura de Floresta, por meio do Fundo Municipal de Habita&ccedil;&atilde;o, realizou a entrega da terceira moradia de 2026, refor&ccedil;ando o compromisso da gest&atilde;o municipal em promover mais d...</p>
+
+                            </div>
+                        </a>
+                    </div>
+
+                
+            </div>
+        </div>
+        <div class="div-button">
+            <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368n5b0">
+                <span class="acessibilidade">VER TODAS AS NOT&Iacute;CIAS</span>
+            </a>
+        </div>
+    </div>
+</div><div class="div-acesso-rapido acessibilidade">
+  <div class="container">
+  <div class="div-h1">
+      <h1><span class="tittle-icon">ACESSO A </span><span  class="tittle-icon-2"> SERVI&Ccedil;OS</span></h1>
+      <hr class="tracado">
+  </div>
+
+
+  <div class="outros-servicos">
+    <div class="div-links">
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368xab0" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/guia_comercial.svg" alt="&Iacute;cone Guia Comercial">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Guia Comercial</p>
+            <p class="acessibilidade">Telefones e endere&ccedil;os dos com&eacute;rcios</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368hlb0" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/hospitais.svg" alt="&Iacute;cone Hospitais e Postos">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Hospitais e Postos</p>
+            <p class="acessibilidade">Confira o endere&ccedil;o e telefone das nossas unidades de sa&uacute;de</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368ljb0" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/legislacao_municipal.svg" alt="&Iacute;cone Legisla&ccedil;&atilde;o Municipal">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Legisla&ccedil;&atilde;o Municipal</p>
+            <p class="acessibilidade">Legisla&ccedil;&atilde;o Municipal</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://floresta.pr.gov.br/" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/atos_normativos.svg" alt="&Iacute;cone Atos normativos">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Atos normativos</p>
+            <p class="acessibilidade">Confira aqui todos decretos, portarias e resolu&ccedil;&otilde;es</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368izb0" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/oportunidade_trabalho.svg" alt="&Iacute;cone Oportunidade de Trabalho">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Oportunidade de Trabalho</p>
+            <p class="acessibilidade">Informa&ccedil;&otilde;es sobre desenvolvimento profissional e vagas no mercado de trabalho de nosso munic&iacute;pio</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368xab0" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/telefones_uteis.svg" alt="&Iacute;cone Telefones &uacute;teis">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Telefones &uacute;teis</p>
+            <p class="acessibilidade">A agenda de telefone do florestense</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368ipb0" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/informativos.svg" alt="&Iacute;cone Informativos">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Informativos</p>
+            <p class="acessibilidade">Materiais informativos desta municipalidade, bem como das secretarias municipais</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://floresta.eloweb.net/WebEloPortalRH/" target="_blank" style="padding-bottom: 23px;"> <!-- 186.226.249.250 -->
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/holerite_web.svg" alt="&Iacute;cone Holerite Web">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Holerite Web</p>
+            <p class="acessibilidade">Demonstrativo de pagamento dos servidores municipais</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=31&sessao=b054603368uvb0" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/ouvidoria_municipal.svg" alt="&Iacute;cone Ouvidoria Municipal">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Ouvidoria Municipal</p>
+            <p class="acessibilidade">Fa&ccedil;a sua den&uacute;ncia, cr&iacute;tica e sugest&atilde;o</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://floresta.oxy.elotech.com.br/iss/home" target="_blank" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/tributos_web.svg" alt="&Iacute;cone Tributos Web">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Tributos Web</p>
+            <p class="acessibilidade">Emita notas fiscais e consulte a autenticidade dos documentos</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="http://186.226.249.250:8089/WebEloProtocolo/" target="_blank" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/protocolos_obras.svg" alt="&Iacute;cone Protocolos de Obras">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Protocolos de Obras</p>
+            <p class="acessibilidade">Acompanhe o andamento dos protocolos da sua obra</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://openid.oxy.elotech.com.br/auth/realms/OxyElotech/protocol/openid-connect/auth?client_id=itbi-cidadao&redirect_uri=https%3A%2F%2Ffloresta.oxy.elotech.com.br%2Fcidadao%2F&state=9ec938ac-3e8d-4902-8e90-548799d23614&response_mode=fragment&response_type=code&scope=openid" target="_blank" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/portal_contribuinte.svg" alt="&Iacute;cone Portal do Contribuinte">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Atendimento ao Cidad&atilde;o</p>
+            <p class="acessibilidade">Atendimento ao<br> Cidad&atilde;o</p>
+          </div>
+        </div>
+      </a>
+
+      <!-- <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368csb0" style="padding-bottom: 23px;"> -->
+      <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=31&sessao=f73baf0080csf7" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/concursos_web.svg" alt="&Iacute;cone Concursos">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo" style="letter-spacing: -1px;" >Concursos/PSS</p>
+            <p class="acessibilidade">Informa&ccedil;&otilde;es e Editais</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://floresta.pr.gov.br/index.php?sessao=b054603368a2b0" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/links.svg" alt="&Iacute;cone Links &uacute;teis">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Links &uacute;teis</p>
+            <p class="acessibilidade">Sites e portais de utilidade do cidad&atilde;o.</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://app2.pr.sebrae.com.br/sala-digital/consultar-sala" target="_blank" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/sala_empree.svg" alt="&Iacute;cone Sala do Empreendedor">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Sala do Empreendedor</p>
+            <p class="acessibilidade">Atendimento a MEI e ME para abertura de CNPJ e acesso a Cr&eacute;dito junto a Fomento Paran&aacute;.</p>
+          </div>
+        </div>
+      </a>
+
+     <a href="https://radardatransparencia.atricon.org.br/radar-da-transparencia-publica.html" target="_blank" style="padding-bottom: 23px;">
+        <div class="div-icone-baixo">
+          <img src="https://floresta.pr.gov.br//images/radar_floresta.svg" alt="&Iacute;cone Sala do Empreendedor">
+          <div style="height: 100%;">
+            <p class="acessibilidade titulo">Radar da Transpar&ecirc;ncia</p>
+            <p class="acessibilidade">Apresenta dados sobre o n&iacute;vel de atendimento aos crit&eacute;rios de transpar&ecirc;ncia</p>
+          </div>
+        </div>
+      </a>
+
+      
+    </div>
+  </div>
+</div>
+</div><div class="div-redes acessibilidade">
+  <div class="container">
+    <div class="div-h1">
+      <h1><span class="acessibilidade tittle-icon">REDES </span><span class="acessibilidade tittle-icon-2">
+          SOCIAIS</span></h1>
+      <hr class="tracado">
+    </div>
+    <!--<div id="fb-root"></div>
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v11.0" nonce="Gze2iuFi"></script>
+    <div class="fb-page" data-href="https://www.facebook.com/preffloresta/" data-tabs="timeline,events,messages" data-width="" data-height="" data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true"><blockquote cite="https://www.facebook.com/preffloresta/" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/preffloresta/">Prefeitura de Floresta</a></blockquote></div>
+    <iframe width="340" height="495" src="https://www.youtube.com/embed/Z2fEet6hAaM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    -->
+
+
+    <div class="box-botoes-redes-sociais">
+
+      <div class="botao-redes-social" onclick="changeFunc()">
+        <a>
+          <img id="youtube_foto" src="https://floresta.pr.gov.br//images/youtube_ativo.png" style="width: 40px">
+        </a>
+      </div>
+
+      <div class="botao-redes-social" onclick="changeFunc2()">
+        <a>
+          <a href="https://www.facebook.com/preffloresta">
+          <img id="facebook_foto" src="https://floresta.pr.gov.br//images/facebook_inativo.svg">
+          </a>
+        </a>
+      </div>
+
+      <div class="botao-redes-social" onclick="changeFunc3()">
+        <a>
+          <a href="https://www.instagram.com/prefeituraflorestapr/">
+          <img id="instagram_foto" src="https://floresta.pr.gov.br//images/insta_inativo.svg">
+          </a>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="" id="facebook">
+      <script src="https://apps.elfsight.com/p/platform.js" defer></script>
+      <div class="elfsight-app-d4b477cf-2ccb-4023-8a35-253ea0d482ff"></div>
+    </div>
+    <div class="" id="instagram">
+      <script src="https://apps.elfsight.com/p/platform.js" defer></script>
+      <div class="elfsight-app-a838b50b-ff2d-4b0e-8aa5-f509b6e51798"></div>
+    </div>
+    <div class="" id="youtube">
+      <script src="https://apps.elfsight.com/p/platform.js" defer></script>
+      <div class="elfsight-app-d8343932-2331-4eba-85ba-72491a2ff3af"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  setTimeout(function () {
+    document.querySelector('#instagram').style.display = "none";
+    document.querySelector('#youtube').style.display = "none";
+  }, 7000);
+  function changeFunc() {
+    document.querySelector('#facebook').style.display = "none";
+    document.querySelector('#instagram').style.display = "none";
+    document.querySelector('#youtube').style.display = "block";
+
+    document.getElementById("facebook_foto").src = "https://floresta.pr.gov.br//images/facebook_inativo.svg";
+    document.getElementById("instagram_foto").src = "https://floresta.pr.gov.br//images/insta_inativo.svg";
+    document.getElementById("youtube_foto").src = "https://floresta.pr.gov.br//images/youtube_ativo.png";
+  }
+  function changeFunc2() {
+    document.querySelector('#facebook').style.display = "block";
+    document.querySelector('#instagram').style.display = "none";
+    document.querySelector('#youtube').style.display = "none";
+
+    document.getElementById("facebook_foto").src = "https://floresta.pr.gov.br//images/facebook_ativo.svg";
+    document.getElementById("instagram_foto").src = "https://floresta.pr.gov.br//images/insta_inativo.svg";
+    document.getElementById("youtube_foto").src = "https://floresta.pr.gov.br//images/youtube_inativo.svg";
+  }
+  function changeFunc3() {
+    document.querySelector('#facebook').style.display = "none";
+    document.querySelector('#instagram').style.display = "block";
+    document.querySelector('#youtube').style.display = "none";
+
+    document.getElementById("facebook_foto").src = "https://floresta.pr.gov.br//images/facebook_inativo.svg";
+    document.getElementById("instagram_foto").src = "https://floresta.pr.gov.br//images/instagram_ativo.svg";
+    document.getElementById("youtube_foto").src = "https://floresta.pr.gov.br//images/youtube_inativo.svg";
+  }
+</script><div class="div-botoes-baixo acessibilidade">
+  <div class="container botoes-baixo">
+      <div class="botao-baixo botao-um">
+        <a href="https://cmfloresta.pr.gov.br/" target="_blank">
+          <p class="acessibilidade botao-baixo-texto">
+            <img style="padding-right: 10px; object-fit: none;" src="https://floresta.pr.gov.br//images/camara_baixo.png" target="_blank">C&acirc;mara Floresta
+          </p>
+        </a>
+      </div>
+      <div class="botao-baixo botao-dois">
+        <a href="http://saudetransparente.floresta.amhil.com.br:8080/conta/login" target="_blank">
+          <p class="acessibilidade botao-baixo-texto">
+            <img style="padding-right: 10px; object-fit: none;" src="https://floresta.pr.gov.br//images/saude_baixo.svg">Portal da Sa&uacute;de
+          </p>
+        </a>
+      </div>
+      <div class="botao-baixo botao-tres">
+        <a href="https://www.cohapar.pr.gov.br/" target="_blank">
+          <p class="acessibilidade botao-baixo-texto">
+            <img style="padding-right: 10px; object-fit: none;" src="https://floresta.pr.gov.br//images/cohapar.svg"> Acesso Cohapar
+          </p>
+        </a>
+      </div>
+      <div class="botao-baixo botao-quatro">
+        <a href="https://webmail.floresta.pr.gov.br/" target="_blank">
+          <p class="acessibilidade botao-baixo-texto">
+            <img style="padding-right: 10px; object-fit: none;" src="https://floresta.pr.gov.br//images/webmail_acesso.svg">Acesso Webmail
+          </p>
+        </a>
+      </div>
+  </div>
+</div>  </section>
+  <footer>
+    <div class="div-horario-atendimento">
+  <div class="container">
+    <div class="horario-box">
+      <div class="col-sm horario">
+        <p class="acessibilidade texto-horario">Hor&aacute;rio de Atendimento: Segunda a Sexta: das 8hs &agrave;s 11hs e das 13hs &agrave;s 17hs</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="div-endereco-baixo">
+  <div class="container">
+    <div class="endereco-box">
+      <div class="col-sm endereco">
+
+        <div class="div-endereco acessibilidade">
+          <i class="fa fa-map-marker" aria-hidden="true"></i>
+          Avenida Get&uacute;lio Vargas, 2420 - CEP 87120-000          <span class="span-traco-left">|</span>
+          <i class="fa fa-phone" aria-hidden="true"></i> (44) 3236-1222          <span class="span-traco-left">|</span>
+          <i class="fa fa-envelope" aria-hidden="true"></i> prefeitura@floresta.pr.gov.br
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="div-menu-rodape acessibilidade1">
+  <div class="container">
+    <div class="menu-baixo">
+      <div class="municipio">
+        <div class="titulo-municipio">
+          <h5 class="acessibilidade">Munic&iacute;pio</h5>
+        </div>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1341">Demografia</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1342">Geografia</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1343">Hino</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1344">Hist&oacute;ria</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1345">Localiza&ccedil;&atilde;o</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1346">Popula&ccedil;&atilde;o</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368ncb0&id=1347">Simbolos</a>
+                <a class="acessibilidade" href="https://floresta.pr.gov.br/index.php?sessao=b054603368ppb0">Galeria de Fotos</a>
+      </div>
+
+      <div class="gestao">
+        <div class="titulo-gestao">
+          <h5 class="acessibilidade">Gest&atilde;o Atual</h5>
+        </div>
+        <a class="acessibilidade" href="https://floresta.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+        <a class="acessibilidade" href="https://floresta.pr.gov.br/index.php?sessao=b054603368vvb0">Composi&ccedil;&atilde;o da C&acirc;mara</a>
+        <a class="acessibilidade" href="https://floresta.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+        <a class="acessibilidade" href="https://floresta.pr.gov.br/index.php?sessao=b054603368d0b0">Nosso Compromisso</a>
+      </div>
+
+      <div class="secretarias">
+        <div class="titulo-sec">
+          <h5 class="acessibilidade">Secretarias</h5>
+        </div>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3030">A&ccedil;&atilde;o Social</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3024">Administra&ccedil;&atilde;o e Finan&ccedil;as</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3023">Agricultura e Meio Ambiente</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3032">Educa&ccedil;&atilde;o e Cultura</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3028">Esporte</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3027">Gabinete</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3025">Ind&uacute;stria e Com&eacute;rcio</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3674">Jur&iacute;dico</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3029">Sa&uacute;de</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3127">Seguran&ccedil;a</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3022">Servi&ccedil;os P&uacute;blicos</a>
+                  <a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368svb0&id=3026">Urbanismo e Obras</a>
+              </div>
+
+      <div class="servicos">
+        <div class="titulo-ser">
+          <h5 class="acessibilidade">Servi&ccedil;os</h5>
+          <ul>
+                          <li>
+                <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br//index.php?sessao=b054603368hlb0">Hospitais e Postos</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br//index.php?sessao=b054603368csb0">Concursos/PSS</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br//index.php?sessao=b054603368xab0">Telefones Úteis</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br//index.php?sessao=b054603368a2b0">Links Úteis</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br//index.php?sessao=b054603368gub0">Guia Comercial</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br//index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=80a96902ebod80&id_cliente=31" target="_blank"> Bolsa Fam&iacute;lia</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="http://192.168.0.201:8089" target="_blank"> Intranet</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=31&sessao=ac0f70276ad1ac" target="_blank"> Di&aacute;rio Oficial</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="http://www.floresta.pr.gov.br/index.php?sessao=b054603368ixb0&id=1481" target="_blank"> Educa&ccedil;&atilde;o - Atividades EAD</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="" target="_blank"> Escolas</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="http://floresta.pr.gov.br/index.php?sessao=b054603368vib0" target="_blank"> Carta de Servi&ccedil;os</a>
+              </li>
+                          <li>
+                <a class="acessibilidade txt-menu" href="" target="_blank"> CULTURA</a>
+              </li>
+                      </ul>
+        </div>
+      </div>
+
+      <div class="imprensa">
+        <div class="div-menu-dropdown">
+          <div class="titulo-sec"><a class="acessibilidade" href="https://floresta.pr.gov.br//index.php?sessao=b054603368n5b0">
+              <h5 class="acessibilidade">Imprensa</h5>
+            </a>
+          </div>
+          <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br/index.php?sessao=b054603368agb0">Ag&ecirc;ncia Cultural</a>
+          <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br/index.php?sessao=b054603368h5b0">Eventos Hist&oacute;ricos</a>
+          <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+          <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+          <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+          <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+        </div>
+      </div>
+
+      <div class="contato">
+        <div class="div-menu-dropdown">
+          <div class="titulo-sec"><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=17&sessao=b054603368ctb0" target="_blank">
+              <h5 class="acessibilidade">Contato</h5>
+            </a>
+          </div>
+          <a class="acessibilidade txt-menu" href="https://floresta.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+          <a class="acessibilidade txt-menu" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=729143f1adct72&id_cliente=31" target="_blank">Fale Conosco</a>
+          <a class="acessibilidade txt-menu" href="http://www.ingadigital.com.br/transparencia/?id_cliente=31&sessao=b054603368uvb0" target="_blank">Ouvidoria</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div><div class="rodape acessibilidade">
+  <div class="container">
+      <div class="div-rodape">
+
+        <div class="div-atualizacao">
+          <p class="acessibilidade">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 02/03/2020 - 13:15:29</p>
+        </div>
+
+        <div class="div-logo-inga">
+          <a class="acessibilidade" href="http://www.ingadigital.com.br" target="_blank">
+            <img src="https://floresta.pr.gov.br/images/inga_logo.svg" alt="Link do site da Inga Digital">
+          </a>
+        </div>
+
+      </div>
+  </div>
+</div>  </footer>
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.0/dist/jquery.validate.js"></script>
+  <!-- <script src="https://cdnjs.com/libraries/jquery.mask"></script> -->
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.maskedinput-1.1.2.js"></script>
+
+  <script type="text/javascript" src="https://floresta.pr.gov.br//js/bootstrap-dropdownhover.min.js"></script>
+  <script type="text/javascript" src="https://floresta.pr.gov.br//js/owl.carousel.min.js"></script>
+  <script type="text/javascript" src="https://floresta.pr.gov.br//js/main.js"></script>
+  <script type="text/javascript" src="https://floresta.pr.gov.br//js/rafaelmln_acessibilidade.js"></script>
+
+
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    })
+  </script>
+
+  <script src="https://floresta.pr.gov.br//cookie/caixa.js"></script>
+
+  </body>
+
+</html>
