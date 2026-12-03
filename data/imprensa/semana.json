@@ -2,18 +2,18 @@
  "acumulado": [
   {
    "id": "focos_desde_29_06",
-   "valor": 117602,
+   "valor": 118997,
    "unidade": "focos",
    "periodo_inicio": "2026-06-29",
-   "periodo_fim": "2026-12-01",
-   "n": 154,
+   "periodo_fim": "2026-12-02",
+   "n": 155,
    "fonte": "INPE — Programa Queimadas (série diária, satélite de referência)",
    "sem_coleta": false,
    "motivo": null,
    "periodo_molde": "imprensa.numeros.periodo.desde_dias",
    "periodo_vars": {
     "data": "29/06/2026",
-    "n": 154
+    "n": 155
    }
   },
   {
@@ -60,7 +60,7 @@
    "valor": 0,
    "unidade": "cidades",
    "periodo_inicio": null,
-   "periodo_fim": "2026-12-01",
+   "periodo_fim": "2026-12-02",
    "n": 1,
    "fonte": "OpenAQ (monitores de referência das capitais), limite de 24 h da OMS",
    "sem_coleta": false,
@@ -68,7 +68,7 @@
    "denominador": 1,
    "periodo_molde": "imprensa.numeros.periodo.capitais_medidas",
    "periodo_vars": {
-    "data": "01/12/2026",
+    "data": "02/12/2026",
     "n": 1
    }
   },
@@ -544,7 +544,7 @@
    "id": "focos_24h",
    "grupo": "risco_agora",
    "rotulo": "Focos de calor detectados nas últimas 24 horas",
-   "valor": 22260,
+   "valor": 18549,
    "sem_coleta": false,
    "periodo": null,
    "fonte": "Programa Queimadas (INPE)",
@@ -553,36 +553,40 @@
    "primeira_medicao": true,
    "valor_semana_anterior": null,
    "variacao": null,
-   "nota": "Focos do dia — focos_diario_br_20261201.csv",
+   "nota": "Focos do dia — focos_diario_br_20261202.csv",
    "secundaria": null,
    "lista": [
     {
      "uf": "PA",
-     "valor": 11805
+     "valor": 8525
     },
     {
      "uf": "MA",
-     "valor": 4431
+     "valor": 3397
     },
     {
      "uf": "AP",
-     "valor": 2093
+     "valor": 1986
     },
     {
      "uf": "PI",
-     "valor": 1106
-    },
-    {
-     "uf": "BA",
-     "valor": 933
+     "valor": 1055
     },
     {
      "uf": "MT",
-     "valor": 357
+     "valor": 806
+    },
+    {
+     "uf": "BA",
+     "valor": 783
     },
     {
      "uf": "CE",
-     "valor": 329
+     "valor": 481
+    },
+    {
+     "uf": "RR",
+     "valor": 309
     },
     {
      "uf": "TO",
@@ -590,67 +594,59 @@
     },
     {
      "uf": "MG",
-     "valor": 197
+     "valor": 271
     },
     {
      "uf": "PE",
-     "valor": 155
-    },
-    {
-     "uf": "RR",
-     "valor": 135
-    },
-    {
-     "uf": "AL",
-     "valor": 85
-    },
-    {
-     "uf": "PB",
-     "valor": 83
-    },
-    {
-     "uf": "GO",
-     "valor": 64
+     "valor": 151
     },
     {
      "uf": "AM",
-     "valor": 59
+     "valor": 103
     },
     {
-     "uf": "SE",
-     "valor": 30
-    },
-    {
-     "uf": "RN",
-     "valor": 27
-    },
-    {
-     "uf": "MS",
-     "valor": 22
+     "uf": "PB",
+     "valor": 89
     },
     {
      "uf": "RO",
-     "valor": 15
+     "valor": 69
+    },
+    {
+     "uf": "AL",
+     "valor": 67
+    },
+    {
+     "uf": "GO",
+     "valor": 54
+    },
+    {
+     "uf": "SE",
+     "valor": 40
+    },
+    {
+     "uf": "RN",
+     "valor": 18
+    },
+    {
+     "uf": "MS",
+     "valor": 17
     },
     {
      "uf": "ES",
-     "valor": 14
+     "valor": 10
     },
     {
-     "uf": "SC",
-     "valor": 9
-    },
-    {
-     "uf": "PR",
-     "valor": 8
-    },
-    {
-     "uf": "RS",
-     "valor": 2
+     "uf": "RJ",
+     "valor": 10
     },
     {
      "uf": "SP",
-     "valor": 1
+     "valor": 5
+    },
+    {
+     "uf": "AC",
+     "valor": 3
     }
    ],
    "pagina_de_origem": null,
