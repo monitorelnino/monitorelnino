@@ -43,54 +43,19 @@ from coletores_base import gravar_em, data_do_corte  # §229 e o relógio do cor
 import numpy as np
 
 RAIZ = pathlib.Path(__file__).parent
-# 24/09/2026 (§200): plano_antigo passa de 0,7 a 1,0 aqui também. Este dicionário serve a duas
-# coisas: como CONJUNTO de pertinência no motor (`k in PESO_DOC`, onde os valores não entram na
-# conta) e como PESO de verdade em analise_sensibilidade.py, no cálculo de `teto_ativo` — a
-# checagem de quais UFs estourariam o teto de 100%. Deixar 0,7 aqui depois que o §196 levou o
-# crédito real a 1,0 fazia a checagem de teto subestimar, e deixava no código um número que
-# contradizia a regra vigente: a próxima sessão leria 0,7 e concluiria que plano anterior vale
-# menos. Vale igual, e agora está escrito igual nos dois lugares.
+# Mesmos pesos de CRED_POP (§200): pertinência no motor (`k in PESO_DOC`) e peso de `teto_ativo` em analise_sensibilidade.py.
 PESO_DOC = {"plano": 1.0, "plano_antigo": 1.0,
             # §202: a escada municipal. Os pesos aqui acompanham CRED_POP — este dicionário
             # também serve de peso no cálculo de teto_ativo (ver §200).
             "plano_novo": 1.0, "plano_readaptado": 0.65, "plano_recorrente": 0.45}  # Correção B (26/08/2026): "decreto" removido —
-# não é purga pontual de dado, é regra estrutural. Sem isto, um decreto novo achado pela busca
-# automática de segunda-feira (ou por contribuição de leitor) voltaria a pontuar 0,4 por registro,
-# desfazendo a Correção B sozinho a cada atualização. `k in PESO_DOC` nas linhas abaixo já basta
-# para excluir decreto de w, doc_n e do excedente agregado — nenhuma outra mudança necessária.
+# é regra estrutural, não purga de dado: `k in PESO_DOC` tira decreto de w, doc_n e do excedente agregado.
 ESTADO_SCORE = {"NOVO": 100, "READ": 65, "VIG": 45, "ELAB": 35, "LAC": 0}
-# Crédito populacional por categoria (v2.2). Origem: escala do componente capital
-# da v2.1 (÷100), generalizada pelo §12.4.2 — com o desvio documentado de
-# nao_el_nino (0, não 0,1; ver docstring). decreto ausente por regra estrutural
-# (Correção B): `CRED_POP.get(cat, 0.0)` já o exclui sem lista de exceções.
-# 24/09/2026 (§196, decisão editorial que emenda o C6): plano vigente de ciclo anterior passa a
-# contar INTEGRAL. A régua deixa de perguntar QUANDO o plano foi publicado e passa a perguntar se ele
-# EXISTE e se está vigente — plano vigente é plano vigente. O tipo (novo do ciclo, readaptado,
-# vigente-recorrente) continua distinguido no banco e à vista no site, como descrição, e deixa de ser
-# desconto. Efeito medido antes de aplicar, e declarado no CHANGELOG.
-# ESCADA MUNICIPAL (§202, 24/09/2026, decisão da editoria que emenda o C6). Até aqui o município
-# tinha "plano" e pronto: um instrumento feito para o El Niño valia o mesmo que uma operação de verão
-# que roda todo ano. A escada dos ESTADOS já distinguia — NOVO 100 · READ 65 · VIG 45 (§30) —, e esta
-# entrada leva a mesma régua ao município, nas mesmas proporções.
-#
-#   plano_novo        1.00  instrumento criado PARA o ciclo / dedicado ao El Niño
-#   plano_readaptado  0.65  instrumento preexistente reativado ou readaptado para o ciclo, por ato datado
-#   plano_recorrente  0.45  rotina sazonal que roda todo ano com ou sem El Niño (plano de verão, operação chuva)
-#
-# DUAS DECISÕES DE DESENHO, declaradas porque mudam o que o número significa:
-#
-# 1. `plano` continua valendo 1,00 e passa a significar "localizado, TIPO NÃO DETERMINADO". Não se
-#    desconta município porque NÓS ainda não lemos o documento dele: ausência de verificação nunca é
-#    ausência de documento (v2.2.4, §2.1), e lacuna nossa não vira nota deles. O tipo se resolve
-#    lendo, um a um, e cada reclassificação é R7.
-# 2. `plano_antigo` FICA em 1,00. O §196, de hoje, decidiu que plano vigente de ciclo anterior conta
-#    integral; sob a escada ele cairia para 0,45, que é o oposto. Reverter uma decisão da editoria por
-#    reinterpretação seria trocar o juízo dela pelo meu. Ele só se move com o documento na mão
-#    mostrando que é rotina recorrente — e aí vira `plano_recorrente`, com a prova junto.
-#
-# CONSEQUÊNCIA, dita antes de acontecer: aplicar esta escada tende a BAIXAR o índice conforme os
-# documentos forem lidos, não a subir. É o resultado correto — operação de verão anual não é resposta
-# ao El Niño —, e ele chega aos poucos, na velocidade da leitura.
+# Crédito populacional por categoria (v2.2; escala do capital da v2.1 ÷100, §12.4.2; nao_el_nino 0, ver docstring;
+# decreto ausente por regra estrutural). Plano vigente de ciclo anterior conta integral (§196).
+# Escada municipal (§202), nas proporções da estadual: plano_novo 1,00 (feito para o ciclo) · plano_readaptado 0,65
+# (reativado por ato datado) · plano_recorrente 0,45 (rotina sazonal anual). `plano` = localizado, tipo não
+# determinado (1,00: lacuna nossa não desconta, §2.1); `plano_antigo` fica em 1,00 e só vira `plano_recorrente`
+# com o documento que o prove.
 CRED_POP = {"plano": 1.0, "plano_antigo": 1.0,
             "plano_novo": 1.0, "plano_readaptado": 0.65, "plano_recorrente": 0.45, "plano_elaboracao": 0.45,
             # v3.0: estrutura de coordenação nomeada para o ciclo — compromisso formal sem instrumento
@@ -132,38 +97,16 @@ ESTADOS = {
  "SE":("NOVO",30,"Média"),   "SP":("VIG",40,"Baixa"),  "TO":("READ",40,"Média"),
 }
 
-# v3.0 — ESTRUTURA DE COORDENAÇÃO por UF (§30), julgada pela FUNÇÃO do ato, não pelo nome:
-#   NOVO = órgão/instância criado para o ciclo por ato do Executivo (comitê, gabinete, sala de situação),
-#          OU plano do ciclo que institui níveis de mobilização e responsáveis (SC);
-#   READ = estrutura permanente ativada/re-instituída/designada para o ciclo por ato datado;
-#   VIG  = ativação recorrente anual (plano de verão/operação sazonal que mobiliza o sistema todo ano);
-#   LAC  = nenhum ato do ciclo toca a estrutura (estrutura permanente sem ato = 0, como a COMPDEC genérica).
-# 13/11/2026 (editoria): a classificação mora no DADO (`data/estados.json`, campo `estrutura.status`, com o
-# documento, a data e o hash), não numa constante deste arquivo: até aqui um decreto lido no diário oficial
-# não tinha como chegar ao índice (RR, Decreto nº 41.444-E, de 31/08/2026, parado por dois meses).
+# Estrutura de coordenação por UF (v3.0, §30), julgada pela FUNÇÃO do ato: NOVO = instância criada para o ciclo
+# (ou plano do ciclo que institui níveis e responsáveis) · READ = estrutura permanente ativada por ato datado ·
+# VIG = ativação recorrente anual · LAC = nenhum ato do ciclo. Mora no dado (`data/estados.json`, `estrutura.status`,
+# com documento, data e hash), não numa constante deste arquivo.
 ESTRUTURA = {u["uf"]: u["estrutura"]["status"]
              for u in json.load(open(RAIZ / "data" / "estados.json", encoding="utf-8"))["ufs"]}
-# ---------------------------------------------------------------------------------------------
-# v3.1 (30/09/2026, decisão da editoria) — a régua do INSTRUMENTO, sem componente temporal
-# ---------------------------------------------------------------------------------------------
-# O que muda, e por quê (razões aprovadas pela editoria; entram na METODOLOGIA):
-#
-# 1. O TEMPO SAI DA NOTA. A régua de antecipação (§5.2.1) deixa de ser componente e vira indicador
-#    publicado à parte. Publicar cedo não é atributo do arcabouço — a lei exige plano existente e
-#    atualizado, não antecedência; é atributo de conduta, e como tal se reporta, não se pontua. O
-#    corte de 30 dias e a âncora nacional única eram convenções não sustentáveis (a janela real
-#    difere por região, limitação já registrada em E5d), e a correlação 0,56 entre "estadual" e
-#    "antecipação" (E4) mostrava dupla contagem.
-# 2. TRÊS COMPONENTES, um terço cada, sem sobreposição: instrumento operacional estadual (escala
-#    abaixo), estrutura de coordenação (ESTADO_SCORE, como está) e cobertura populacional (como
-#    está). A estrutura sai de dentro do componente estadual, onde desde 04/09 entrava como metade,
-#    e passa a valer por si.
-# 3. ESCALA DO INSTRUMENTO com espaçamento por razão declarada — não é espaçamento igual nem
-#    elicitação; a editoria escolheu entre as três em 30/09/2026 e declarou a razão de cada degrau.
-#
-# O degrau de um recorrente depende de duas coisas que estão no banco, não de opinião:
-#   • CONSIST (data/consist.json), que diz se o instrumento cobre o risco projetado do ciclo;
-#   • "atualizado", definição operacional: revisão, reedição ou ato de ativação com data em 2026.
+# v3.1 (30/09/2026, editoria): régua do INSTRUMENTO sem componente temporal — a antecipação é indicador à parte
+# (§5.2.1); três componentes de 1/3 (instrumento, estrutura, cobertura); escala com razão declarada por degrau.
+# O degrau de um recorrente depende de CONSIST (data/consist.json: cobre o risco do ciclo?) e de "atualizado"
+# (revisão, reedição ou ato de ativação datado em 2026).
 INSTRUMENTO_SCORE_V31 = {
     "NOVO": 100,          # plano feito para o El Niño — referência
     "READ": 70,           # readaptado para o ciclo: atualizar é quase equivalente a fazer novo;
@@ -176,12 +119,7 @@ INSTRUMENTO_SCORE_V31 = {
     "LAC": 0,
 }
 
-# "Atualizado" por UF: o documento e a data que sustentam o julgamento, lidos de data/estados.json
-# em 30/09/2026 e registrados aqui porque a régua tem de ser auditável sem reler o banco inteiro.
-# Só entram UFs VIG — nas outras a pergunta não se coloca.
-#
-# Um recorrente sem ato datado em 2026 NÃO é rebaixado por suspeita: ele cai no degrau 30, que é o
-# degrau do "plano parado", e a razão fica escrita. Quando o ato aparecer, sobe.
+# Documento e data que sustentam "atualizado" (só UFs VIG); sem ato datado em 2026 é degrau 30, nunca rebaixado por suspeita.
 VIG_ATUALIZADO_EM_2026 = {
     "DF": "Decreto nº 48.599/2026, DODF de 15/05/2026 — ativa o PPCIF contra incêndios florestais",
     "PI": "Antecipação de ações (PAA/PAS/Garantia-Safra), instrumento datado de 2026",
@@ -438,12 +376,8 @@ def cobertura_de_uf(uf, c, wpop_uf, mediana, pop_total, dp_tce, da_tce, nacional
     tipo_agr, excedente = excedente_agregado(uf, c)
     if tipo_agr:
         w += excedente * mediana * CRED_POP[tipo_agr]
-    # Decisão D2 (A3-02, 08/10/2026): UM TERMO SÓ, com dois tetos. Os dois contadores do tribunal
-    # de contas somam entre si — plano e plano desatualizado são municípios diferentes —, o
-    # resultado é COMPARADO, nunca somado, com o levantamento nacional (MUNIC/ICM), e o total nunca
-    # passa do número de municípios da UF. Do que sobra, desconta-se tudo o que já tem crédito
-    # próprio em `CRED_POP` — antes a subtração usava só `PESO_DOC` e deixava `estrutura` e
-    # `coberto_estadual` de fora, de modo que o mesmo município era creditado duas vezes.
+    # Decisão D2 (A3-02): um termo só — os contadores do TCE somam entre si e são comparados (nunca somados) com o
+    # MUNIC/ICM; teto = municípios da UF; desconta-se tudo o que já tem crédito próprio em `CRED_POP`.
     teto = n_municipios if n_municipios else float("inf")
     declarado = min(max((dp_tce or 0) + (da_tce or 0), nacional or 0), teto)
     doc_n = sum(v for k, v in c.items() if CRED_POP.get(k, 0.0) > 0)
@@ -511,10 +445,7 @@ def calcular(versao="v3.1"):
     for uf in ufs:
         c = cnt.get(uf, {})
         w = wpop.get(uf, 0.0)
-        # O excedente agregado entra dentro de `cobertura_de_uf`, com o resto da conta.
-        # C5/§3.9: camada declarada nacional (MUNIC/ICM) ativada permanentemente em 21/09/2026,
-        # por decisão editorial explícita. 08/10/2026 (A3-05): a conta mora em
-        # `cobertura_de_uf`, uma só, porque a cópia que alimentava o PDF público divergiu dela.
+        # Excedente agregado e camada declarada (C5/§3.9) moram em `cobertura_de_uf`, conta única (A3-05).
         cobertura, _camadas = cobertura_de_uf(
             uf, c, w, mediana_uf[uf], pop_uf[uf],
             pct[uf].get("declarado_plano", 0) or 0, pct[uf].get("declarado_antigo", 0) or 0,
@@ -545,9 +476,7 @@ def calcular(versao="v3.1"):
         if versao == "v3.1":
             data_ato = datas_dos_atos.get(uf)
             saida[uf] = {
-                # Os três componentes da v3.1, nomeados pelo que são. `estado` sai: na v3.0 ele
-                # era a média de estrutura e instrumento, e manter o nome com outro significado
-                # seria pior do que trocá-lo.
+                # Os três componentes da v3.1, nomeados pelo que são.
                 "instrumento": round(float(X[i, 0]), 1),
                 "estrutura": round(float(X[i, 1]), 1),
                 "cobertura_pop": round(float(X[i, 2]), 1),
@@ -583,13 +512,7 @@ def calcular(versao="v3.1"):
                 "operacional_status": st, "estado_operacional": ESTADO_SCORE[st],
                 "metodo": "v3.0 — 3 componentes, pesos iguais (1/3): instrumento estadual = média (1/2, 1/2) de ESTRUTURA DE COORDENAÇÃO e INSTRUMENTO OPERACIONAL (Metodologia §30, decisão de 04/09/2026), cobertura populacional (Censo 2022; crédito por categoria, inclusive `estrutura` 0,45; agregados e declarada via mediana; §5 e §12.4.2-3), antecipação (régua e teste do objeto: §5.2.1); linear + geométrico piso 5. Sem ranking ordinal público (§13); Monte Carlo 10k Dirichlet(1,1,1) seed 42 em data/robustez_mc.json.",
             }
-        # Decisão de 29/08/2026 (Metodologia §13): o rank ordinal deixa de ser
-        # produto público por UF — a resolução do instrumento não sustenta
-        # comparação ordinal fina (12 pares de UFs a <2 pontos; amplitude
-        # mediana p5–p95 de 7 posições). O Monte Carlo permanece integralmente
-        # computado e selado AQUI, como evidência de robustez, com o intervalo
-        # sempre publicado junto do rank mediano (recomendação da auditoria de
-        # 29/08/2026, §6) — nunca o ordinal isolado.
+        # Sem rank ordinal público (Metodologia §13): o Monte Carlo fica aqui como evidência de robustez, sempre com o intervalo.
         robustez[uf] = {
             "rank_mediano": int(np.median(ranks[i])),
             "rank_p5": int(np.percentile(ranks[i], 5)),
@@ -599,14 +522,7 @@ def calcular(versao="v3.1"):
     robustez["_parametros"] = {"metodo": "Monte Carlo 10.000 sorteios de pesos Dirichlet(1,1,1), semente 42",
                                "uso": "evidência de robustez (anexo metodológico); não é produto público por UF",
                                "decisao": "Metodologia §13, 29/08/2026"}
-    # 21/09/2026 (achado real, Portão 17): a média nacional usava lin.mean() — média dos valores
-    # CRUS, antes do arredondamento de cada UF a 1 casa decimal — enquanto verificar_consistencia.py
-    # (e qualquer leitor somando os 27 números da tabela pública) calcula a média dos valores JÁ
-    # ARREDONDADOS. As duas contas podem divergir por erro de arredondamento acumulado; ficaram
-    # coincidentemente iguais a sessão inteira porque a nota nunca mudou de verdade — a primeira
-    # mudança real (ativação da camada declarada, §137) expôs a divergência (45.1 vs 45.2).
-    # Corrigido para a fonte mais defensável: a média dos números que o site publica por UF, para
-    # que somar a tabela pública e dividir por 27 dê exatamente o número do medidor principal.
+    # Média dos valores PUBLICADOS por UF (já arredondados): somar a tabela e dividir por 27 dá o medidor (Portão 17).
     media_publicada = round(sum(v["total"] for v in saida.values()) / len(saida), 1)
     return saida, media_publicada, pct, robustez
 
@@ -714,11 +630,7 @@ def _resumo_verificacao(out):
         suspensas = sum(1 for e in lg.get("execucoes", []) if e.get("data") == ult and e.get("fonte_suspensa_defeso"))
     except Exception:
         ult, suspensas = None, 0
-    # 08/10/2026 (A3-03, decisão D3): a fila de citação incompleta deixa de ser prazo (a C11 foi
-    # revogada) e passa a ser INFORMAÇÃO DE FICHA, regenerada aqui, na cadeia. Ela estava parada
-    # desde 02/09, escrita por um script de migração que rodou uma vez: 145 registros congelados,
-    # com Rio Branco listado como `plano` quando hoje é `nao_verificado`. Fila que não se regenera
-    # é fila que mente.
+    # A fila de citação incompleta é informação de ficha, regenerada na cadeia (A3-03, decisão D3).
     regravar_versao_no_meta()
     fila = len(regravar_citacao_incompleta())
     try:
@@ -738,37 +650,15 @@ def _resumo_verificacao(out):
         _qd = {c: [f for f in m.get("fontes", []) if f.get("fonte") == _FQD] for c, m in _fc.items()}
         _qd = {c: f for c, f in _qd.items() if f}
         _datas = sorted({f["data"] for fs in _qd.values() for f in fs if f.get("data")})
-        # 20/09/2026 (§121): classificação pelos prefixos REAIS que coletar_diarios_municipais.py
-        # grava. Até aqui a conta procurava resultados começando com "sem edições", string que
-        # nunca existiu: nenhum município caía em sem_mencao, com_mencao igualava consultados, e
-        # a cortina pública afirmava que 3.180 municípios tinham menção a El Niño quando eram 153.
-        #
-        # 28/09/2026 (§280): a classificação passa a ser POSITIVA, e este é o conserto do defeito
-        # que o §121 deixou pela metade. Ele trocou os prefixos errados pelos certos e manteve a
-        # definição por EXCLUSÃO: `com_mencao` era tudo o que não começasse por um de três
-        # prefixos. Definição por exclusão não erra uma vez — erra a cada decisão nova que alguém
-        # criar. Foi o que aconteceu com `sem_edicao_no_periodo`, criada pelo §194: 87 registros de
-        # "diário indexado, nenhuma edição na janela" entraram na conta pública de menções, e o
-        # número publicado caiu de 347 para 260 quando a definição virou positiva. É a terceira
-        # lista de que essa decisão ficou de fora (as duas primeiras estão no comentário do
-        # coletor, linha 108).
-        #
-        # Os cinco estados são distintos e não podem ser colapsados:
-        #   sem_cobertura_qd      — o município NÃO tem diário indexado; nada foi ou pode ser lido
-        #   sem_edicao_no_periodo — indexado, nenhuma edição DENTRO da janela; não houve o que ler
+        # Classificação POSITIVA pelos prefixos reais do coletor (§121, §280): marca desconhecida cai em
+        # `cobertura_indefinida`, nunca em menção. Cinco estados distintos; a ordem dos testes é deliberada:
+        #   com_mencao            — a consulta com os termos devolveu edição (`N decreto(s), M pista(s)`, inclusive
+        #                           zero e zero; no log, `com_excerto` ou `registro`)
         #   coberto_sem_mencao    — indexado e lido; nenhum excerto com os termos
-        #   com_mencao            — a consulta COM OS TERMOS devolveu edição. É a contagem
-        #                           `N decreto(s), M pista(s)`, que o coletor grava só nesse ramo,
-        #                           e vale também com zero e zero: houve excerto com os termos, não
-        #                           houve ato classificado. No log é `com_excerto` ou `registro`.
-        #   cobertura_indefinida  — o teste de cobertura falhou, OU a string é desconhecida por
-        #                           este código. String desconhecida NUNCA vira menção: cair no
-        #                           balde indefinido subdeclara, cair em `com_mencao` afirma.
-        # "Não indexado" não é "sem menção", e "sem edição na janela" também não: nos dois casos
-        # não há o que ler, e tratar isso como leitura negativa afirma ausência onde só há ausência
-        # de fonte (§4.1.2). A ordem dos testes é deliberada — leitura efetiva vence ausência de
-        # edição, porque o município que teve o diário lido numa janela e nenhuma edição em outra
-        # foi, de fato, lido.
+        #   sem_edicao_no_periodo — indexado, nenhuma edição na janela
+        #   sem_cobertura_qd      — sem diário indexado; nada a ler
+        #   cobertura_indefinida  — teste de cobertura falhou ou marca desconhecida
+        # Não indexado e sem edição na janela não são leitura negativa (§4.1.2).
         _RE_CONTAGEM_QD = re.compile(r"^\d+ decreto\(s\), \d+ pista\(s\)$")
 
         def _classificar(fs):
@@ -785,21 +675,12 @@ def _resumo_verificacao(out):
 
         _estado = {c: _classificar(fs) for c, fs in _qd.items()}
 
-        # 29/09/2026: o log não fala de TODOS os municípios. Vinte deles não têm diário indexado no
-        # Querido Diário e, justamente por isso, nunca foram consultados — não há linha de log a
-        # classificar. O estado deles não é indefinido: `data/cobertura_qd.json` diz `false`, e
-        # `false` é `sem_cobertura_qd`. Sem este preenchimento, o resumo contava 5.021 e o arquivo
-        # de cobertura 5.041, e o portão de paridade (§256) reprovava a `main` por comparar
-        # universos diferentes: o dos consultados contra o dos existentes. `consultados` continua
-        # sendo o número de quem tem linha de log, que é outra pergunta e segue respondida.
+        # Sem diário indexado não há linha de log: `cobertura_qd.json` = false é `sem_cobertura_qd` (paridade, §256).
         _cob_qd = {}
         _p_cob = RAIZ / "data" / "cobertura_qd.json"
         if _p_cob.exists():
             _cob_qd = (json.loads(_p_cob.read_text(encoding="utf-8")) or {}).get("municipios") or {}
-        # 30/09/2026: quando o log é ILEGÍVEL (`cobertura_indefinida`) e a cobertura SABE a
-        # resposta, vale a cobertura. Marca de log que ninguém consegue ler não é prova de nada;
-        # a sondagem do acervo é. O caminho inverso não vale: cobertura `true` com log ilegível
-        # significa "indexado e não lido", que não é `sem_cobertura_qd` e segue indefinido.
+        # Log ilegível com cobertura conhecida: vale a cobertura; cobertura true com log ilegível segue indefinido.
         for _v in out:
             _c = str(_v["ibge"]).zfill(7)
             if _estado.get(_c) == "cobertura_indefinida":
@@ -848,9 +729,8 @@ RE_DATA_BR_EXATA = re.compile(r"^\d{2}/\d{2}/\d{4}$")
 
 
 VERSAO_INDICE = "v3.1 (30/09/2026)"   # a régua que o motor aplica HOJE; v3.2 roda em paralelo
-# 16/10/2026 (central, 10:40): a DEFINIÇÃO do índice também tem dono, e é o motor. O texto público
-# sobre o índice se redige daqui; `scripts/verificar_versao_do_indice.py` reprova página que nomeie
-# o que a definição não tem. Mudou componente ou peso aqui, muda a versão (§12).
+# A definição do índice mora no motor; `scripts/verificar_versao_do_indice.py` confere as páginas; mudou
+# componente ou peso, muda a versão (§12).
 DEFINICAO_INDICE = {
     "componentes": [{"nome": "instrumento operacional estadual", "peso": "1/3"},
                     {"nome": "estrutura de coordenação", "peso": "1/3"},
@@ -1017,15 +897,11 @@ def main():
         if _h2 != _h: _p.write_text(_h2, encoding="utf-8", newline="\n"); print(f"index.html: fallback do medidor regravado ({_mbr})")
         vm = regravar_verificacao_municipal()
         print(f"data/verificacao_municipal.json regravado (derivado) · {len(vm)} municípios")
-        # Selos SVG são função pura do índice: quem regrava o índice regrava os selos
-        # (31/08/2026 — sem isto, o portão selo×índice revertia toda mudança legítima
-        # dentro do julgamento automático).
+        # Selos SVG são função pura do índice: quem regrava o índice regrava os selos.
         import gerar_selos
         gerar_selos.gerar()
         print("selos/ regravados a partir do índice")
-        # 08/10/2026 (A3-12): o cálculo paralelo da v3.2 é DERIVADO — nasce aqui, com o resto, e
-        # não vai a página nenhuma. Enquanto ele não existia, a decisão de método de 05/10 estava
-        # publicada no CHANGELOG e em `mudancas.html` sem nada que a sustentasse.
+        # O paralelo da v3.2 é derivado: nasce aqui e não vai a página nenhuma (A3-12).
         _p32 = calcular_paralelo_v32()
         print(f"data/paralelo_v32.json regravado · v3.1 {_p32['media_nacional_v31']:.1f} × "
               f"v3.2 {_p32['media_nacional_v32']:.1f} · "
@@ -1063,9 +939,7 @@ def main():
     if not _mm or abs(float(_mm.group(1)) - round(media, 1)) > 0.05 or not _mn or _mn.group(1) != f"{media:.1f}".replace(".", ","):
         print(f"✗ MEDIDOR DO HERÓI desatualizado no index.html (fallback ≠ média {media:.1f}; rode --write)"); return 1
     atual = json.load(open(alvo, encoding="utf-8"))
-    # v3.1 (30/09/2026): os componentes trocaram de nome. `estado` era a média de estrutura e
-    # instrumento; `antecipacao` era a régua temporal, que saiu da nota. Conferir campo que não
-    # existe mais faria o portão quebrar em vez de reprovar — e quebrar não é reprovar.
+    # Campos da v3.1 (`estado` e `antecipacao` saíram).
     campos = ["instrumento", "estrutura", "cobertura_pop", "total", "total_geo",
               "confianca", "status_estadual", "degrau_instrumento", "dias_apos_boletim_1"]
     rob_atual = json.load(open(alvo_rob, encoding="utf-8")) if alvo_rob.exists() else None
