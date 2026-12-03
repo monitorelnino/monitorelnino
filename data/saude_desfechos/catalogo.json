@@ -36,14 +36,16 @@
    "sistema": "Sinan (surto DTHA)",
    "periodicidade": "semanal",
    "fonte_aberta": "DTHA só por TabNet; busca no portal em 29/09/2026 devolveu zero conjuntos.",
-   "status_coleta": "nao_coletavel_por_maquina",
+   "status_coleta": "coletado",
    "rota": {
-    "sistema": "SINAN surto DTA (.dbc no FTP do DATASUS)",
+    "sistema": "SINAN, ficha de surto de DTA (.dbc no FTP do DATASUS)",
     "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/",
-    "arquivos": "FINAIS/SDTA* (11), PRELIM/SDTA* (6)",
-    "provado_em": null,
-    "prova": "arquivos listados em 17/10/2026; ainda não decodificados"
-   }
+    "arquivos": "FINAIS/SDTA*, PRELIM/SDTA*",
+    "provado_em": "03/12/2026",
+    "prova": "válvula 47198481737: SDTABR26 preliminar, 1.377 surtos (A08 1.217), DT_SIN_PRI até set/2026; cada registro é um surto notificado. Conferência de uma célula com o TabNet: pendente",
+    "coletor": "coletar_datasus_dbc.py --desfecho dtha"
+   },
+   "arquivo": "dtha.json"
   },
   {
    "id": "dengue",
@@ -252,7 +254,15 @@
    "sistema": "SISAB / Sinan (tracoma)",
    "periodicidade": "mensal",
    "fonte_aberta": "SIH/SUS por TabNet ou arquivos .dbc no FTP do DATASUS (formato proprietário comprimido); o Portal de Dados Abertos publica só indicadores agregados da RIPSA. Conferido em 29/09/2026.",
-   "status_coleta": "nao_coletavel_por_maquina"
+   "status_coleta": "coletado",
+   "arquivo": "pele_olhos.json",
+   "rota": {
+    "sistema": "SISAB (relatório público de produção)",
+    "url": "https://sisab.saude.gov.br/paginas/acessoRestrito/relatorio/federal/saude/RelSauProducao.xhtml",
+    "provado_em": "03/12/2026",
+    "prova": "válvula 47203520950: 27 UFs, 2019–2026; códigos do formulário medidos na válvula 47198385588 (CIAP-2 F70, F71, S09, S10, S11, S76, S84; CID-10 H10, L00–L05, L08)",
+    "coletor": "coletar_sisab.py --desfecho pele_olhos"
+   }
   },
   {
    "id": "saude_mental",
@@ -315,7 +325,16 @@
    "sistema": "Sinan-TB",
    "periodicidade": "mensal",
    "fonte_aberta": "SINAN-TB (.dbc no FTP do DATASUS): `TUBEBR12`–`TUBEBR19` finais e `TUBEBR20`–`TUBEBR25` preliminares, um arquivo por ano de notificação, todo o país. Decodificado em 19/10/2026 pelo leitor `coletar_datasus_dbc.py`: TUBEBR25 com 112.482 notificações (110.969 de 2025, 1.513 de 2026) e `SITUA_ENCE` lido (cura, abandono, óbito, transferência; 44.410 sem encerramento). Rota: proporção de abandono entre os casos encerrados, por UF de residência e ano. Conferência de uma célula com o TabNet e coletor ainda não feitos.",
-   "status_coleta": "candidato"
+   "status_coleta": "coletado",
+   "arquivo": "tb_continuidade.json",
+   "rota": {
+    "sistema": "SINAN-TB (.dbc no FTP do DATASUS)",
+    "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/",
+    "arquivos": "FINAIS/TUBE*, PRELIM/TUBE*",
+    "provado_em": "03/12/2026",
+    "prova": "válvula 47198481737: TUBEBR26 preliminar, 57.996 registros, SITUA_ENCE e DT_ENCERRA preenchidos; abandono = SITUA_ENCE 2 ou 10, no mês do encerramento. Conferência de uma célula com o TabNet: pendente",
+    "coletor": "coletar_datasus_dbc.py --desfecho tb_continuidade"
+   }
   },
   {
    "id": "hepatite_a",
