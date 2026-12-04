@@ -1381107,6 +1381107,2370 @@
    "origem": "busca_web",
    "leu_documento": true,
    "hash_evidencia": "62d463094ea88fcfcd8614ed40f6354d51c5fe89eaf62399a5cf515caaf305ac"
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "5436 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Gestão Integrada de Resíduos Sólidos &#8211; Prefeitura de Mafra Skip to content 13 de dezembro de 2024 Últimas Notícias Papai Noel chegou em"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "13/12/2024",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "13/12/2024",
+   "natureza": null,
+   "ibge": "4210100",
+   "municipio": "Mafra",
+   "uf": "SC",
+   "url": "https://mafra.sc.gov.br/estrutura/pagina-6445/plano-municipal-de-gestao-integrada-de-residuos-solidos/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "ea65aaf4c7",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "b47db324d82c81463c0f1d587bed63f49a5627b37d3edd2994ca473fa8344fe5",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "2795 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Educação &#8211; Prefeitura Municipal de Orlândia Skip to content Home Institucional História Dados do Município Governo Municipal Prefeito V"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "a página não é documento e traz 0 sinal(is) de estrutura de plano (mínimo 2)",
+      "estrutura": []
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3534302",
+   "municipio": "Orlândia",
+   "uf": "SP",
+   "url": "https://www.orlandia.sp.gov.br/novo/plano-municipal-de-educacao",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "3e3bf42fb2",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "ee243154438d8b6657d3890a13333c9a67ff5bc5961ecca9069ccde70ba5167f"
+  },
+  {
+   "promove": false,
+   "motivo": "plano_sem_identificacao",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4327 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "nicipal de Gestão Integrada de Resíduos Sólidos &#8211; Prefeitura Municipal de Orlândia Skip to content Home Institucional História Dados do Município Governo"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "o documento não identifica: título de plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3534302",
+   "municipio": "Orlândia",
+   "uf": "SP",
+   "url": "https://www.orlandia.sp.gov.br/novo/plano-municipal-de-gestao-integrada-de-residuos-solidos",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "ae4eec0d6b",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "1f5e1c3f887ffc634b0ad1dcbbafca42da352b26fcf5c127a8e404e8611429a9"
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "2757 caracteres de fonte oficial"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "detalhe": "ato do excerto não localizado na edição com vários atos"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3534302",
+   "municipio": "Orlândia",
+   "uf": "SP",
+   "url": "https://www.orlandia.sp.gov.br/novo/plano-municipal-de-saneamento-basico",
+   "regras_18": [],
+   "pista_id": "556a266c27",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "39dac9df10efaf18374727e7ccae8f7d8a17fdd1542c00c6fb07157a7e89cd86",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "ente_nao_confirmado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "509 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": false,
+     "trecho": "o texto não nomeia \"São João da Barra\""
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305000",
+   "municipio": "São João da Barra",
+   "uf": "RJ",
+   "url": "https://www.sjb.rj.gov.br/site/pagina//12850/1",
+   "regras_18": [],
+   "pista_id": "a007cdaaad",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "444cd6c210b54ed613a62fb4d08794c5dfb3f3c601ce4d294ad868bb40f89dcc"
+  },
+  {
+   "promove": false,
+   "motivo": "ente_nao_confirmado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "509 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": false,
+     "trecho": "o texto não nomeia \"São João da Barra\""
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305000",
+   "municipio": "São João da Barra",
+   "uf": "RJ",
+   "url": "https://www.sjb.rj.gov.br/site/pagina/plano_municipal_de_educacao/31/2",
+   "regras_18": [],
+   "pista_id": "883434565f",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "444cd6c210b54ed613a62fb4d08794c5dfb3f3c601ce4d294ad868bb40f89dcc"
+  },
+  {
+   "promove": false,
+   "motivo": "executivo_pendente",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "196134 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Saúde 2026-2029 São João da Barra Aprovado em reunião ordinária do Conselho Municipal de Saúde (CMS), resolução nº 011/2025 do CMS, em 30 de"
+    },
+    "2_citacao": {
+     "ok": true,
+     "trecho": "ão da Barra Aprovado em reunião ordinária do Conselho Municipal de Saúde (CMS), resolução nº 011/2025 do CMS, em 30 de Dezembro de 2025. 1 ÍNDICE Atenção à Saúd",
+     "dados": {
+      "tipo": "resolução",
+      "numero": "011/2025",
+      "data": "30/12/2025",
+      "trecho": "ão da Barra Aprovado em reunião ordinária do Conselho Municipal de Saúde (CMS), resolução nº 011/2025 do CMS, em 30 de Dezembro de 2025. 1 ÍNDICE Atenção à Saúd"
+     }
+    },
+    "3_autoridade": {
+     "ok": false,
+     "trecho": "Municipal de Saúde 2026-2029 São João da Barra Aprovado em reunião ordinária do Conselho Municipal de Saúde (CMS), resolução nº 011/2025 do CMS, em 30 de Dezemb"
+    }
+   },
+   "categoria": null,
+   "data": "30/12/2025",
+   "natureza": null,
+   "ibge": "3305000",
+   "municipio": "São João da Barra",
+   "uf": "RJ",
+   "url": "https://www.sjb.rj.gov.br/uploads/e69940facc30908fcd5681dae3943cd1ac208776.pdf",
+   "regras_18": [],
+   "data_origem": null,
+   "sem_ato_de_aprovacao": false,
+   "pista_id": "99014963c9",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "c7b7f8efed6c5a2bb00f7ae85db0862254d9874287286991ffe081c9c381cc68"
+  },
+  {
+   "promove": false,
+   "motivo": "ente_nao_confirmado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "509 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": false,
+     "trecho": "o texto não nomeia \"São João da Barra\""
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305000",
+   "municipio": "São João da Barra",
+   "uf": "RJ",
+   "url": "https://www.sjb.rj.gov.br/site/pagina//17152/1",
+   "regras_18": [],
+   "pista_id": "f13e4516af",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "444cd6c210b54ed613a62fb4d08794c5dfb3f3c601ce4d294ad868bb40f89dcc"
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "98 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4206900",
+   "municipio": "Ibirama",
+   "uf": "SC",
+   "url": "https://ibirama.atende.net/cidadao/pagina/3-audiencia-publica-do-plano-municipal-de-habitacao",
+   "regras_18": [],
+   "pista_id": "94339d80d7",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "5092 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3546009",
+   "municipio": "Santa Branca",
+   "uf": "SP",
+   "url": "https://santabranca.sp.gov.br/noticias_individual/222",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "6c46f98196",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "372dc23d34a3530860c373ac0f9378954e994e3be896678cce9f6a1d9d20c451"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "8115 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Portal do Cidadão - MUNICÍPIO DE SEBERI MUNICÍPIO DE SEBERI A CIDADE Hino Localização Livro: Seberi e sua História SECRETARIAS GABINETE DO PREFEITO E DO VICE-PR"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "a página não é documento e traz 0 sinal(is) de estrutura de plano (mínimo 2)",
+      "estrutura": []
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4320206",
+   "municipio": "Seberi",
+   "uf": "RS",
+   "url": "https://seberi.atende.net/cidadao/pagina/plano-municipal-de-saneamento-basico",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "d5abb718e3",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "45cf674b7284aaa0746d7695c9f908d4da910ab941cdab108581cda6cc10fa64"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3130200",
+   "municipio": "Igaratinga",
+   "uf": "MG",
+   "url": "https://igaratinga.mg.gov.br/arquivo/plano-municipal-de-saneamento",
+   "regras_18": [],
+   "pista_id": "fb5c358f8a",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "9540 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Prefeitura Municipal de Prefeitura Municipal de Roncador --> Este site ultiliza cookies e outras tecnologias semelhantes para melhorar a sua experi&ecirc;ncia e"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "05/09/2025",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "05/09/2025",
+   "natureza": null,
+   "ibge": "4122503",
+   "municipio": "Roncador",
+   "uf": "PR",
+   "url": "https://roncador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1473560",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "6cd75e7839",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "30771d4cac5c4374a7c0756e017889761336a8158d67ea551108b36411a42a0f",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "7340 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "PLANO MUNICIPAL DE EDUCAÇÃO – PME - Prefeitura de Rio dos Cedros Skip to content 30 de maio de 2024 Últimas Notícias 𝐏𝐨𝐧𝐭𝐨 𝐝𝐞 𝐀𝐭𝐞𝐧𝐝𝐢𝐦𝐞𝐧𝐭𝐨 𝐕𝐢𝐫𝐭𝐮𝐚𝐥 𝐝𝐚 𝐑𝐞𝐜𝐞𝐢𝐭𝐚 𝐅𝐞𝐝"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "26/05/2022",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "26/05/2022",
+   "natureza": null,
+   "ibge": "4214706",
+   "municipio": "Rio dos Cedros",
+   "uf": "SC",
+   "url": "https://riodoscedros.sc.gov.br/plano-municipal-de-educacao-pme/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "ca5a03c54a",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "552940d53d87a25b6a6e7953ace132cdbec186b5f875cdaaeca1434e9e1b4ec2",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "5303 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Cultura - PREFEITURA DE PONTE SERRADA Skip to content 29 de outubro de 2025 Últimas Notícias Ponte Serrada recebe novo trator de esteira para"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "11/04/2024",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "11/04/2024",
+   "natureza": null,
+   "ibge": "4213401",
+   "municipio": "Ponte Serrada",
+   "uf": "SC",
+   "url": "https://ponteserrada.sc.gov.br/galeria/pagina-33537/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "3931ea3582",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "0a9f37f6991b47ec94b7bad01620f1540ccb856da39075ec7ba33d8669b68abb",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4971 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Prefeitura Municipal Jesuitas Rua Padre Leonel Fran&ccedil;a, 369 Jesu&iacute;tas - Pr contato@jesuitas.pr.gov.br (44) 3199-9158 O MUNIC&Iacute;PIO &nbsp;Demogr"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "14/07/2025",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "14/07/2025",
+   "natureza": null,
+   "ibge": "4112751",
+   "municipio": "Jesuítas",
+   "uf": "PR",
+   "url": "http://jesuitas.pr.gov.br/index.php?sessao=b054603368ixb0&id=3484",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "b72abf638e",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "4d2fab8b0eccaa2ee6d09471d5d570a76d25b024442c8ee9a11396018aa747c2",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4217303",
+   "municipio": "Saudades",
+   "uf": "SC",
+   "url": "https://saudades.sc.gov.br/portal-da-educacao-pme/",
+   "regras_18": [],
+   "pista_id": "1a0f3ed447",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "3877 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Saúde - Prefeitura de Ipumirim Skip to content Prefeitura de Ipumirim Seja bem-vindo ao site oficial da Prefeitura do Município de Ipumirim F"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "a página não é documento e traz 0 sinal(is) de estrutura de plano (mínimo 2)",
+      "estrutura": []
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4207700",
+   "municipio": "Ipumirim",
+   "uf": "SC",
+   "url": "https://ipumirim.sc.gov.br/plano-municipal-de-saude/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "71d1a8a8a3",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "1aeeef3ae29a4feed571f28b70bf30f7961f653f5623e462a2825ca39c4d59b6"
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "3091 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Educação - Prefeitura de Monte Castelo Skip to content 8 de novembro de 2025 Últimas Notícias EDITAL DE CONVOCAÇÃO PARA SESSÃO DE ESCOLHA DE"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "16/06/2015",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "16/06/2015",
+   "natureza": null,
+   "ibge": "4211108",
+   "municipio": "Monte Castelo",
+   "uf": "SC",
+   "url": "https://montecastelo.sc.gov.br/galeria/pagina-37067/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "11f64c201d",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "9cea70cf2563e23c77c735b999f360c7f2a83da856975b544d272ab52f2ebb9e",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "15447 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "QUESTIONÁRIO PLANO MUNICIPAL DE CULTURA - Rodeio Bonito Aumentar Fonte Diminuir Fonte Fonte Normal Contraste Atalhos Alt + Z - Abrir Caixa de Pesquisa Alt + C -"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "prova": "e afins Compra livros Vai a shows musicais Acessa Facebook, Instagram ou outras redes sociais Vai a clubes Sai para beber com amigos, namorado(a) VOCÊ PRODUZ AR",
+      "detalhe": "página de notícia no domínio do ente: a notícia diz que o plano existe, mas não é o plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4315909",
+   "municipio": "Rodeio Bonito",
+   "uf": "RS",
+   "url": "https://www.rodeiobonito.rs.gov.br/pagina/24/questionario-plano-municipal-de-cultura",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "fd47116a82",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "93e1a5fe270eb16787ee9dc1cd2f86950f5a1f92ddebf820b06f32b4010be686"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "16132 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano de Vacinação - Rodeio Bonito Aumentar Fonte Diminuir Fonte Fonte Normal Contraste Atalhos Alt + Z - Abrir Caixa de Pesquisa Alt + C - Foco no Menu Alt + R"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "a página não é documento e traz 0 sinal(is) de estrutura de plano (mínimo 2)",
+      "estrutura": []
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4315909",
+   "municipio": "Rodeio Bonito",
+   "uf": "RS",
+   "url": "https://www.rodeiobonito.rs.gov.br/pagina/2/plano-de-vacinacao",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "3bc61ec54c",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "a4506b19b1a79c7203f56be736d5c9f459e1ead9e9dd30f89e1c6e4abb745b42"
+  },
+  {
+   "promove": false,
+   "motivo": "ente_nao_confirmado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "207615 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": false,
+     "trecho": "o texto não nomeia \"Itagimirim\""
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2915304",
+   "municipio": "Itagimirim",
+   "uf": "BA",
+   "url": "https://www.ba.gov.br/trabalho/sites/site-setre/files/2026-11/CONTRATO%20AAPDS%20N%C2%B0039.2025.pdf",
+   "regras_18": [],
+   "pista_id": "dca4131d23",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "9ef0fff981b3f46bf4911dfcd9b594445d897ff8308373650df5c9f7b21cf586",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://www.ba.gov.br/trabalho/sites/site-setre/files/2026-11/CONTRATO%20AAPDS%20N%C2%B0039.2025.pdf",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4122651",
+   "municipio": "Rosário do Ivaí",
+   "uf": "PR",
+   "url": "https://www.rosariodoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1473069",
+   "regras_18": [],
+   "pista_id": "ccbc80708f",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4122651",
+   "municipio": "Rosário do Ivaí",
+   "uf": "PR",
+   "url": "https://www.rosariodoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1478921",
+   "regras_18": [],
+   "pista_id": "15484e0fc8",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "136 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3150539",
+   "municipio": "Pingo-d'Água",
+   "uf": "MG",
+   "url": "https://www.pingodagua.mg.gov.br/downloads/categoria/plano-municipal-de-sanemanto/10007",
+   "regras_18": [],
+   "pista_id": "719f1da751",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "3329 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "s --> X 44 3272-8000 pmfenix@fenix.pr.gov.br Rua Jangada, n&ordm; 25 - Centro - FENIX - Paran&aacute; fenexense.fenix In&iacute;cio Informativos Plano Municipal"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "07/08/2025",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "07/08/2025",
+   "natureza": null,
+   "ibge": "4107702",
+   "municipio": "Fênix",
+   "uf": "PR",
+   "url": "http://fenix.pr.gov.br/index.php?sessao=b054603368ixb0&id=1963",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "c6c952a0be",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "0be380eb51016958cee40a1e4a9c55e040a7d3f2386246bd4f9d84442b31a65e",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "plano_sem_identificacao",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "12238 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "PLANO DE VACINAÇÃO CONTRA COVID-19 NO MUNICÍPIO DE NOVO BARREIRO JUNHO-2021 1 PLANO DE VACINAÇÃO CONTRA COVID-19 NO MUNICÍPIO DE NOVO BARREIRO MÁRCIA RAQUEL ROD"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "o documento não identifica: título de plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4313490",
+   "municipio": "Novo Barreiro",
+   "uf": "RS",
+   "url": "http://novobarreiro.rs.gov.br/arquivos/Plano-Municipal-Vacina-COVID-19-NB.pdf",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "5a994f3cee",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "5b04a3d7a198819d9192a1e10903e1bd96a5d2880dfb09f7f6588474a236ef83"
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "136 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3102209",
+   "municipio": "Alvarenga",
+   "uf": "MG",
+   "url": "https://www.alvarenga.mg.gov.br/downloads/categoria/plano-de-saude/10016",
+   "regras_18": [],
+   "pista_id": "1d820bccd4",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "ente_nao_confirmado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4737 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": false,
+     "trecho": "o texto não nomeia \"Itaúna do Sul\""
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4111308",
+   "municipio": "Itaúna do Sul",
+   "uf": "PR",
+   "url": "http://itaunadosul.pr.gov.br/index.php?sessao=b054603368vfb0&id=1466936",
+   "regras_18": [],
+   "pista_id": "22aec7f11f",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "6551d93dd3dc9b23616caffe92641ccf5e9ad44dbd368ad37650350113247fa9"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "8115 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "stitui e aprova o Plano Municipal pela Primeira Infância – PMPI do Município de Albertina/MG, ... - Prefeitura de Albertina Aumentar Fonte Diminuir Fonte Fonte"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "prova": "ídeos Revista Institucional Documentários de Albertina Canal do WhatsApp Nossas Redes Sociais Instagram Facebook YouTube Turismo Visite Albertina Parque do Lago",
+      "detalhe": "página de notícia no domínio do ente: a notícia diz que o plano existe, mas não é o plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3101409",
+   "municipio": "Albertina",
+   "uf": "MG",
+   "url": "https://www.albertina.mg.gov.br/legislacao/detalhe/7555/pinstitui-e-aprova-o-plano-municipal-pela-primeira-infancia-pmpi-do-municipio-de-albertinamg-para-o-periodo-de-2026-a-2036-e-da-outras-providenciasp",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "80b5a10a76",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "abd8954b5540a7db1d23d45e70f034232342f45f6478aaeb3c7c97cfda0078b7"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "7404 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Monte Belo do Sul/RS - Plano Municipal de Operacionalização da Vacinação contra a COVID-19 Utilize o teclado para navegar, com Ctrl + nº da tecla &nbsp;&nbsp;Ct"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "a página não é documento e traz 1 sinal(is) de estrutura de plano (mínimo 2)",
+      "estrutura": [
+       "o presente plano"
+      ]
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4312385",
+   "municipio": "Monte Belo do Sul",
+   "uf": "RS",
+   "url": "https://montebelodosul.rs.gov.br/pagina/view/8/plano-de-acao-municipal-covid",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "e5a87dcf6b",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "bb000f5d9e4a282ed6d4c2113d79557217b5bec298b1319fd3bca66c83d407eb"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "1733 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Saúde - Prefeitura de Pilar de Goiás - GO Habilite o JavaScript para utilizar o NúcleoGov. Menu Início Atos Norm. Portarias Decretos Leis Ata"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "a página não é documento e traz 0 sinal(is) de estrutura de plano (mínimo 2)",
+      "estrutura": []
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5216908",
+   "municipio": "Pilar de Goiás",
+   "uf": "GO",
+   "url": "https://acessoainformacao.pilar.go.gov.br/cidadao/outras_informacoes/plano_municipal_saude",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "2fc3b9a9c5",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "7551153c61d7b3ece6ea0f7f13a233fdd4a6b4a36005de09e4caf9e60662c2bb"
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4818 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Saneamento Básico - Prefeitura de Marema Skip to content 27 de setembro de 2022 Últimas Notícias ALUNOS DA OFICINA DE DESENHO PARTICIPAM DA F"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "22/09/2022",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "22/09/2022",
+   "natureza": null,
+   "ibge": "4210555",
+   "municipio": "Marema",
+   "uf": "SC",
+   "url": "https://marema.sc.gov.br/plano-municipal-de-saneamento-basico-2/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "76c66d5670",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "9ffa0903db17d611aa0f74395f87c4bd72415884cf67c85288480a40cd7b4f11",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4210555",
+   "municipio": "Marema",
+   "uf": "SC",
+   "url": "https://marema.sc.gov.br/plano-de-contingencia-de-protecao-edefesa-civil/",
+   "regras_18": [],
+   "pista_id": "9c8941e777",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4210555",
+   "municipio": "Marema",
+   "uf": "SC",
+   "url": "https://marema.sc.gov.br/galeria/pagina-42949/",
+   "regras_18": [],
+   "pista_id": "292533dba0",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "2623 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Saude - Prefeitura de Marema Skip to content 10 de junho de 2024 Últimas Notícias SETOR DE TRIBUTAÇÃO/ FISCALIZAÇÃO SECRETARIA MUNICIPAL DE S"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "07/07/2022",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "07/07/2022",
+   "natureza": null,
+   "ibge": "4210555",
+   "municipio": "Marema",
+   "uf": "SC",
+   "url": "https://marema.sc.gov.br/pagina-47602/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "b8be876d6d",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "9f91f54d66a01707cb1e1e64cb24a21b5c80b7d892af92a9f1bc043b8c06b7a7",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4678 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "PLANO MUNICIPAL DE SANEAMENTO BÁSICO - Prefeitura de Marema Skip to content 27 de setembro de 2022 Últimas Notícias ALUNOS DA OFICINA DE DESENHO PARTICIPAM DA F"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "22/09/2022",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "22/09/2022",
+   "natureza": null,
+   "ibge": "4210555",
+   "municipio": "Marema",
+   "uf": "SC",
+   "url": "https://marema.sc.gov.br/plano-municipal-de-saneamento-basico/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "cbf30378e9",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "292f8f55f1bcaada474dd0f219ff967af03783edc9b7c7d5a301333428ee2a1b",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "3231 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Saneamento - MUNICÍPIO de Jardinópolis Skip to content 10 de junho de 2024 Últimas Notícias Jardinópolis será representado em fase estadual p"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "22/03/2017",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "22/03/2017",
+   "natureza": null,
+   "ibge": "4208955",
+   "municipio": "Jardinópolis",
+   "uf": "SC",
+   "url": "https://jardinopolis.sc.gov.br/galeria/pagina-21168/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "f6dee3263a",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "f831ac0223408f0c005db8354065bd91ba1a0ac50ed1674c15b8037c7bad8fe9",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4208955",
+   "municipio": "Jardinópolis",
+   "uf": "SC",
+   "url": "https://jardinopolis.sc.gov.br/pagina-143235/",
+   "regras_18": [],
+   "pista_id": "1b478cfd21",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4213906",
+   "municipio": "Presidente Castello Branco",
+   "uf": "SC",
+   "url": "https://castellobranco.sc.gov.br/galeria/plano-municipal-de-medidas-socioeducativas/",
+   "regras_18": [],
+   "pista_id": "73118d1e41",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4213906",
+   "municipio": "Presidente Castello Branco",
+   "uf": "SC",
+   "url": "https://castellobranco.sc.gov.br/galeria/plano-municipal-de-assistencia-social/",
+   "regras_18": [],
+   "pista_id": "a97e75d330",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4213906",
+   "municipio": "Presidente Castello Branco",
+   "uf": "SC",
+   "url": "https://castellobranco.sc.gov.br/galeria/plano-municipal-de-saude/",
+   "regras_18": [],
+   "pista_id": "589cca19f4",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "5300 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "ta-Feira 7:30 &agrave;s 11:30 13:00 &agrave;s 17:00 Contato Munic&iacute;pio de Presidente Castello Branco Rua Alberto Ernesto Lang, 29 - Centro CEP: 89745-000"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "26/04/2022",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "26/04/2022",
+   "natureza": null,
+   "ibge": "4213906",
+   "municipio": "Presidente Castello Branco",
+   "uf": "SC",
+   "url": "https://castellobranco.sc.gov.br/galeria/plano-municipal-de-residuos-solidos/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "866dad73e0",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "be36b2d97e88734043eca8993862dca03e2543f22e7d0e12d27452dccb8d82b7",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4959 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "ta-Feira 7:30 &agrave;s 11:30 13:00 &agrave;s 17:00 Contato Munic&iacute;pio de Presidente Castello Branco Rua Alberto Ernesto Lang, 29 - Centro CEP: 89745-000"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "23/06/2021",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "23/06/2021",
+   "natureza": null,
+   "ibge": "4213906",
+   "municipio": "Presidente Castello Branco",
+   "uf": "SC",
+   "url": "https://castellobranco.sc.gov.br/galeria/plano-municipal-dos-direitos-da-crianca-e-do-adolescente/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "07577fdd7f",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "26baad4c775ca32996b3675cd2e23e28a17ffad68ba460088b6fbfa27c9eedd8",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "187 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300407",
+   "municipio": "Barra Mansa",
+   "uf": "RJ",
+   "url": "https://portal.barramansa.rj.gov.br/todas-as-noticias/02005b0c-cc30-4c48-a0dc-a4300793484f",
+   "regras_18": [],
+   "pista_id": "2b43384117",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "5229 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Defesa Civil de Barra Mansa alerta para riscos de deslizamentos no período de chuvas &#8211; Barra Mansa Skip to content Telefone: 2106-3400 | &#111;&#117;v&#10"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "prova": "trazê-lo à normalidade”, conclui João Vitor. noticias 2023-01-03T18:06:29-03:00 Compartilhe! Facebook X Reddit LinkedIn WhatsApp Pinterest E-mail Município de B",
+      "detalhe": "página de notícia no domínio do ente: a notícia diz que o plano existe, mas não é o plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300407",
+   "municipio": "Barra Mansa",
+   "uf": "RJ",
+   "url": "https://barramansa.rj.gov.br/defesa-civil-de-barra-mansa-alerta-para-riscos-de-deslizamentos-no-periodo-de-chuvas/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "0685d89c16",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "ba9bb8dc65f19b9e6d366fb2a60cfe6ea387d62c1b6fe5b7b445374c779888e6"
+  },
+  {
+   "promove": true,
+   "motivo": null,
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "80114 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Estado do Rio de Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓP"
+    },
+    "2_citacao": {
+     "ok": true,
+     "trecho": "Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓPOLIS - RJ 1.3.2.",
+     "dados": {
+      "tipo": "plano publicado sem ato de aprovação localizado",
+      "numero": null,
+      "data": "02/02/2026",
+      "data_origem": "atualizacao",
+      "data_trecho": "VERSÃO: 2.0 ÚLTIMA ATUALIZAÇÃO: 02/02/2026",
+      "sem_ato_de_aprovacao": true,
+      "orgao": "Estado do Rio",
+      "titulo": "PLANO DE CONTINGÊNCIA",
+      "trecho": "Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓPOLIS - RJ 1.3.2.",
+      "prova_de_que_e_o_plano": "a URL é o documento publicado pelo ente"
+     }
+    },
+    "3_autoridade": {
+     "ok": true,
+     "trecho": "Estado do Rio de Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓP"
+    },
+    "4_natureza": {
+     "ok": true,
+     "trecho": "o documento é plano pelo cabeçalho (J1)"
+    },
+    "5_familia_de_risco": {
+     "ok": true,
+     "familia": "chuvas_inundacao_deslizamento",
+     "trecho": "1.3.2.1.4"
+    },
+    "6_categoria": {
+     "ok": true,
+     "trecho": "plano publicado de 2026; ato de aprovação não localizado"
+    }
+   },
+   "categoria": "plano",
+   "data": "02/02/2026",
+   "natureza": "EX_ANTE",
+   "ibge": "3303203",
+   "municipio": "Nilópolis",
+   "uf": "RJ",
+   "url": "https://nilopolis.rj.gov.br/wp-content/uploads/2026/02/PLANCON-PLANO-DE-CONTINGENCIA-DE-PROTECAO-E-DEFESA-CIVIL-NILOPOLIS.pdf",
+   "regras_18": [
+    "J1",
+    "J10"
+   ],
+   "data_origem": "atualizacao",
+   "sem_ato_de_aprovacao": true,
+   "vigencia_declarada_encerrada": null,
+   "familia_de_risco": "chuvas_inundacao_deslizamento",
+   "pista_id": "6a2bbc0a8b",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "cee67e4a4d1960eea39a752443c9e2a2cde08f8bef2395d0c255bfdfc5c55f15",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://nilopolis.rj.gov.br/wp-content/uploads/2026/02/PLANCON-PLANO-DE-CONTINGENCIA-DE-PROTECAO-E-DEFESA-CIVIL-NILOPOLIS.pdf",
+    "recusa_original": "citacao_incompleta"
+   },
+   "data_da_edicao": "2026-02-02",
+   "indicado_ao_cadastro_art3A": true,
+   "atualizacao_anual_localizada": true,
+   "nao_aplicado": {
+    "em": "2026-12-03",
+    "motivo": "já consta no banco — mesmo documento, ou registro igual ou mais forte"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3303203",
+   "municipio": "Nilópolis",
+   "uf": "RJ",
+   "url": "http://www.rj.gov.br/agenersa/node/2028",
+   "regras_18": [],
+   "pista_id": "4aedd36fd2",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": true,
+   "motivo": null,
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "80114 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Estado do Rio de Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓP"
+    },
+    "2_citacao": {
+     "ok": true,
+     "trecho": "Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓPOLIS - RJ 1.3.2.",
+     "dados": {
+      "tipo": "plano publicado sem ato de aprovação localizado",
+      "numero": null,
+      "data": "02/02/2026",
+      "data_origem": "atualizacao",
+      "data_trecho": "VERSÃO: 2.0 ÚLTIMA ATUALIZAÇÃO: 02/02/2026",
+      "sem_ato_de_aprovacao": true,
+      "orgao": "Estado do Rio",
+      "titulo": "PLANO DE CONTINGÊNCIA",
+      "trecho": "Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓPOLIS - RJ 1.3.2.",
+      "prova_de_que_e_o_plano": "a URL é o documento publicado pelo ente"
+     }
+    },
+    "3_autoridade": {
+     "ok": true,
+     "trecho": "Estado do Rio de Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓP"
+    },
+    "4_natureza": {
+     "ok": true,
+     "trecho": "o documento é plano pelo cabeçalho (J1)"
+    },
+    "5_familia_de_risco": {
+     "ok": true,
+     "familia": "chuvas_inundacao_deslizamento",
+     "trecho": "1.3.2.1.4"
+    },
+    "6_categoria": {
+     "ok": true,
+     "trecho": "plano publicado de 2026; ato de aprovação não localizado"
+    }
+   },
+   "categoria": "plano",
+   "data": "02/02/2026",
+   "natureza": "EX_ANTE",
+   "ibge": "3303203",
+   "municipio": "Nilópolis",
+   "uf": "RJ",
+   "url": "https://nilopolis.rj.gov.br/wp-content/uploads/2026/02/PLANCON-PLANO-DE-CONTINGENCIA-DE-PROTECAO-E-DEFESA-CIVIL-NILOPOLIS.pdf",
+   "regras_18": [
+    "J1",
+    "J10"
+   ],
+   "data_origem": "atualizacao",
+   "sem_ato_de_aprovacao": true,
+   "vigencia_declarada_encerrada": null,
+   "familia_de_risco": "chuvas_inundacao_deslizamento",
+   "pista_id": "accdd8a8ed",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "cee67e4a4d1960eea39a752443c9e2a2cde08f8bef2395d0c255bfdfc5c55f15",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://nilopolis.rj.gov.br/wp-content/uploads/2026/02/PLANCON-PLANO-DE-CONTINGENCIA-DE-PROTECAO-E-DEFESA-CIVIL-NILOPOLIS.pdf",
+    "recusa_original": "citacao_incompleta"
+   },
+   "data_da_edicao": "2026-02-02",
+   "indicado_ao_cadastro_art3A": true,
+   "atualizacao_anual_localizada": true,
+   "nao_aplicado": {
+    "em": "2026-12-03",
+    "motivo": "já consta no banco — mesmo documento, ou registro igual ou mais forte"
+   }
+  },
+  {
+   "promove": true,
+   "motivo": null,
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "80114 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Estado do Rio de Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓP"
+    },
+    "2_citacao": {
+     "ok": true,
+     "trecho": "Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓPOLIS - RJ 1.3.2.",
+     "dados": {
+      "tipo": "plano publicado sem ato de aprovação localizado",
+      "numero": null,
+      "data": "02/02/2026",
+      "data_origem": "atualizacao",
+      "data_trecho": "VERSÃO: 2.0 ÚLTIMA ATUALIZAÇÃO: 02/02/2026",
+      "sem_ato_de_aprovacao": true,
+      "orgao": "Estado do Rio",
+      "titulo": "PLANO DE CONTINGÊNCIA",
+      "trecho": "Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓPOLIS - RJ 1.3.2.",
+      "prova_de_que_e_o_plano": "a URL é o documento publicado pelo ente"
+     }
+    },
+    "3_autoridade": {
+     "ok": true,
+     "trecho": "Estado do Rio de Janeiro Prefeitura Municipal de Nilópolis Secretaria Municipal de Defesa Civil PLANO DE CONTINGÊNCIA DE PROTEÇÃO E DEFESA CIVIL – PLANCON NILÓP"
+    },
+    "4_natureza": {
+     "ok": true,
+     "trecho": "o documento é plano pelo cabeçalho (J1)"
+    },
+    "5_familia_de_risco": {
+     "ok": true,
+     "familia": "chuvas_inundacao_deslizamento",
+     "trecho": "1.3.2.1.4"
+    },
+    "6_categoria": {
+     "ok": true,
+     "trecho": "plano publicado de 2026; ato de aprovação não localizado"
+    }
+   },
+   "categoria": "plano",
+   "data": "02/02/2026",
+   "natureza": "EX_ANTE",
+   "ibge": "3303203",
+   "municipio": "Nilópolis",
+   "uf": "RJ",
+   "url": "https://nilopolis.rj.gov.br/wp-content/uploads/2026/02/PLANCON-PLANO-DE-CONTINGENCIA-DE-PROTECAO-E-DEFESA-CIVIL-NILOPOLIS.pdf",
+   "regras_18": [
+    "J1",
+    "J10"
+   ],
+   "data_origem": "atualizacao",
+   "sem_ato_de_aprovacao": true,
+   "vigencia_declarada_encerrada": null,
+   "familia_de_risco": "chuvas_inundacao_deslizamento",
+   "pista_id": "936c3cc891",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "cee67e4a4d1960eea39a752443c9e2a2cde08f8bef2395d0c255bfdfc5c55f15",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://nilopolis.rj.gov.br/wp-content/uploads/2026/02/PLANCON-PLANO-DE-CONTINGENCIA-DE-PROTECAO-E-DEFESA-CIVIL-NILOPOLIS.pdf",
+    "recusa_original": "citacao_incompleta"
+   },
+   "data_da_edicao": "2026-02-02",
+   "indicado_ao_cadastro_art3A": true,
+   "atualizacao_anual_localizada": true,
+   "nao_aplicado": {
+    "em": "2026-12-03",
+    "motivo": "já consta no banco — mesmo documento, ou registro igual ou mais forte"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4107 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "plano &#8211; Prefeitura Municipal de Queimados Acessar o conteúdo Pular para o conteúdo Prefeitura Municipal de Queimados Site oficial do Município de Queimado"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "prova": "tões e definir as prioridades do município. Continuar lendo Pesquisar Pesquisar Últimas Notícias CONCURSO PÚBLICO DE QUEIMADOS DIVULGA GABARITOS OFICIAIS PRELIM",
+      "detalhe": "página de notícia no domínio do ente: a notícia diz que o plano existe, mas não é o plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304144",
+   "municipio": "Queimados",
+   "uf": "RJ",
+   "url": "https://queimados.rj.gov.br/document-tag/plano/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "4e3c5165ee",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "cca8cef2cd9c00edab4ce3f9653f4c75d9d5f5fe1c754eb3eeb004f9cbfec0a5"
+  },
+  {
+   "promove": false,
+   "motivo": "resposta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "62854 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "ESTADO DO RIO DE JANEIRO PREFEITURA MUNICIPAL DE QUEIMADOS SECRETARIA MUNICIPAL DE DEFESA CIVIL PLANCON QUEIMADOS PLANO DE CONTINGÊNCIA FRENTE A EVENTOS ADVERSO"
+    },
+    "2_citacao": {
+     "ok": true,
+     "trecho": "JANEIRO PREFEITURA MUNICIPAL DE QUEIMADOS SECRETARIA MUNICIPAL DE DEFESA CIVIL PLANCON QUEIMADOS PLANO DE CONTINGÊNCIA FRENTE A EVENTOS ADVERSOS DE GRANDE IMPA",
+     "dados": {
+      "tipo": "plano publicado sem ato de aprovação localizado",
+      "numero": null,
+      "data": "2026",
+      "data_origem": "capa",
+      "data_trecho": "PLANO DE CONTINGÊNCIA FRENTE A EVENTOS ADVERSOS DE GRANDE IMPACTO NA CIDADE DE QUEIMADOS VIGÊNCIA: 2026",
+      "sem_ato_de_aprovacao": true,
+      "orgao": "ESTADO DO RIO",
+      "titulo": "PLANCON",
+      "trecho": "JANEIRO PREFEITURA MUNICIPAL DE QUEIMADOS SECRETARIA MUNICIPAL DE DEFESA CIVIL PLANCON QUEIMADOS PLANO DE CONTINGÊNCIA FRENTE A EVENTOS ADVERSOS DE GRANDE IMPA",
+      "prova_de_que_e_o_plano": "a URL é o documento publicado pelo ente"
+     }
+    },
+    "3_autoridade": {
+     "ok": true,
+     "trecho": "ESTADO DO RIO DE JANEIRO PREFEITURA MUNICIPAL DE QUEIMADOS SECRETARIA MUNICIPAL DE DEFESA CIVIL PLANCON QUEIMADOS PLANO DE CONTINGÊNCIA FRENTE A EVENTOS ADVERSO"
+    },
+    "4_natureza": {
+     "ok": false,
+     "trecho": "sinalizador 'situação de emergência' + recital de dano ocorrido"
+    }
+   },
+   "categoria": null,
+   "data": "2026",
+   "natureza": "RESPOSTA",
+   "ibge": "3304144",
+   "municipio": "Queimados",
+   "uf": "RJ",
+   "url": "https://transparencia.queimados.rj.gov.br/webrun/tmp/lai_lei_projetos/925CCC34-1A81-467F-BA14-A400158869DD_Plancon-2026-ED.pdf",
+   "regras_18": [],
+   "data_origem": "capa",
+   "sem_ato_de_aprovacao": true,
+   "vigencia_declarada_encerrada": null,
+   "encaminhar": "atos_resposta",
+   "pista_id": "2c4564da7e",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "28c1ecbd935f89e194fa096d22c700a661b11090e254456457124f95fe8877fe"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4556 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "nomeia \"Queimados\" (UF não citada no texto; identidade pelo nome)"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "prova": "ano de contingência que já está em &hellip; Continuar lendo Pesquisar Pesquisar Últimas Notícias CONCURSO PÚBLICO DE QUEIMADOS DIVULGA GABARITOS OFICIAIS PRELIM",
+      "detalhe": "página de notícia no domínio do ente: a notícia diz que o plano existe, mas não é o plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304144",
+   "municipio": "Queimados",
+   "uf": "RJ",
+   "url": "https://queimados.rj.gov.br/category/defesa-civil/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "c6d5ee0606",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "c54019f173f9d6d28299ccb16f69b00c814f1489ebe450c82c092aade564facb"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4455 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "nomeia \"Queimados\" (UF não citada no texto; identidade pelo nome)"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "prova": "reram com os impactos das chuvas na região. Continuar lendo Pesquisar Pesquisar Últimas Notícias CONCURSO PÚBLICO DE QUEIMADOS DIVULGA GABARITOS OFICIAIS PRELIM",
+      "detalhe": "página de notícia no domínio do ente: a notícia diz que o plano existe, mas não é o plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304144",
+   "municipio": "Queimados",
+   "uf": "RJ",
+   "url": "https://queimados.rj.gov.br/tag/chuvas/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "2dbe90fa85",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "7c9226852b2dd96ee5badd0ef7d6e775ab98284830a95319c57b65018ed86135"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4005 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Defesa Civil &#8211; Prefeitura Municipal de Queimados Acessar o conteúdo Pular para o conteúdo Prefeitura Municipal de Queimados Site oficial do Município de Q"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "prova": "r as principais ações que devem ser tomadas Continuar lendo Pesquisar Pesquisar Últimas Notícias CONCURSO PÚBLICO DE QUEIMADOS DIVULGA GABARITOS OFICIAIS PRELIM",
+      "detalhe": "página de notícia no domínio do ente: a notícia diz que o plano existe, mas não é o plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304144",
+   "municipio": "Queimados",
+   "uf": "RJ",
+   "url": "https://queimados.rj.gov.br/download-category/defesa-civil/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "ee31426779",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "510a7b1b04770a20903f99c9d24b293e227ba399d47f8dfa56e49614201fb7f8"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "7536 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300209",
+   "municipio": "Araruama",
+   "uf": "RJ",
+   "url": "https://www.araruama.rj.gov.br/noticia/defesa-civil-de-araruama-participa-da-entrega-de-plano-de-contingencia-para-protecao-de-animais-em-situacoes-de-emergencia",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "936af8eb39",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "9db11c489b37dc887e8ccf52ba9069a693b9bb98d465da032887268173e02851"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "8003 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300209",
+   "municipio": "Araruama",
+   "uf": "RJ",
+   "url": "https://www.araruama.rj.gov.br/noticia/prefeitura-de-araruama-disponibiliza-ao-publico-mapa-de-areas-de-alagamento-inundacao-e-abrigos-temporarios",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "b4a6e5c58e",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "f5166717c647aad79ef32b70deb9a36ad5af495df17eda7d4c1692b594ee0ce1"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "9324 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300209",
+   "municipio": "Araruama",
+   "uf": "RJ",
+   "url": "https://www.araruama.rj.gov.br/noticia/prefeitura-de-araruama-prepara-rede-municipal-de-saude-para-possiveis-impactos-do-el-nino",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "88e3443c54",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "2157eb93216b6d6877b2c8087ccd19ddfb28ec082a20a5ebfdeaeb150231d71e"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "7531 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300209",
+   "municipio": "Araruama",
+   "uf": "RJ",
+   "url": "https://www.araruama.rj.gov.br/noticia/defesa-civil-de-araruama-realiza-2a-reuniao-do-conselho-municipal-para-discutir-acoes-preventivas-plano-de-contingencia-e-possiveis-efeitos-do-el-nin",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "bbfcd2328d",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "2faa4b6892c0b109bbdbed34876fd596a9b8c70b7de624adc7d4a964b069d106"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "7863 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300209",
+   "municipio": "Araruama",
+   "uf": "RJ",
+   "url": "https://www.araruama.rj.gov.br/noticia/prefeitura-de-araruama-reforca-estrutura-de-saude-para-a-fla-araru-com-posto-fixo-e-duas-utis-moveis",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "c9880dcff8",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "838d9dd7fcbd1feca951b4ddbe2182c85b6ec036cc5f175219b7e54a49e2b407"
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "118 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3205309",
+   "municipio": "Vitória",
+   "uf": "ES",
+   "url": "https://m.vitoria.es.gov.br/cidadao/defesa-civil-plano-de-contingencia-para-desastre-e-emergencia",
+   "regras_18": [],
+   "pista_id": "7168e66e84",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304201",
+   "municipio": "Resende",
+   "uf": "RJ",
+   "url": "https://resende.rj.gov.br/conteudo/boletim_oficial/2026/Boletim_6ab6f3b7d8c7c.pdf",
+   "regras_18": [],
+   "pista_id": "92180b807e",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4311130",
+   "municipio": "Jari",
+   "uf": "RS",
+   "url": "https://www.jari.rs.gov.br/arqs/33109.pdf",
+   "regras_18": [],
+   "pista_id": "4e3688352e",
+   "origem": "seguimento",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107206",
+   "municipio": "Rio Branco",
+   "uf": "MT",
+   "url": "https://riobranco.mt.gov.br/imprimir.php?id=4015&formato=pdf",
+   "regras_18": [],
+   "pista_id": "312db79540",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107206",
+   "municipio": "Rio Branco",
+   "uf": "MT",
+   "url": "https://riobranco.mt.gov.br/download-anexo.php?id=4061",
+   "regras_18": [],
+   "pista_id": "2592e74d06",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5005251",
+   "municipio": "Laguna Carapã",
+   "uf": "MS",
+   "url": "https://lagunacarapa.ms.gov.br/arquivo/1586/download",
+   "regras_18": [],
+   "pista_id": "f5631df225",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1508001",
+   "municipio": "Tomé-Açu",
+   "uf": "PA",
+   "url": "https://www.pm.pa.gov.br/images/PM1/catagola%C3%A7%C3%A3o_06_12_2023.pdf",
+   "regras_18": [],
+   "pista_id": "346efb04e1",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1503309",
+   "municipio": "Igarapé-Miri",
+   "uf": "PA",
+   "url": "https://www.pm.pa.gov.br/images/PM1/CATALOGA%C3%87%C3%83O_31_AGO_2023.pdf",
+   "regras_18": [],
+   "pista_id": "e94eb545ee",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3556206",
+   "municipio": "Valinhos",
+   "uf": "SP",
+   "url": "https://www.valinhos.sp.gov.br/portal/leis_decretos/20365/",
+   "regras_18": [],
+   "pista_id": "b35cabe16d",
+   "origem": "descoberta",
+   "leu_documento": false
   }
  ]
 }
