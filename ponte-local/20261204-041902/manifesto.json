@@ -1,0 +1,67 @@
+{
+ "ponte_local": "4",
+ "cliente": "MonitorElNinoBrasil/2.2.4 (+https://monitorelnino.com.br; ponte no Brasil, programa local v4)",
+ "gerado_em": "2026-12-04T04:21:32+00:00",
+ "itens": [
+  {
+   "url": "https://diariooficial.to.gov.br/busca?por=texto&texto=situa%C3%A7%C3%A3o+de+emerg%C3%AAncia&data-inicial=2026-06-29&data-final=2026-12-04",
+   "em": "2026-12-04T04:19:02+00:00",
+   "status": 200,
+   "tipo": "text/html; charset=UTF-8",
+   "final": "https://diariooficial.to.gov.br/busca?por=texto&texto=situa%C3%A7%C3%A3o+de+emerg%C3%AAncia&data-inicial=2026-06-29&data-final=2026-12-04",
+   "bytes": 16906,
+   "sha256": "ab7385753340638d9f6260d5f8f4dda4e69a348a60bfdc71caaa394aa3f4dbae"
+  },
+  {
+   "url": "https://auniao.pb.gov.br/servicos/doe/2026/dezembro/diario-oficial-04-12-2026-portal.pdf",
+   "em": "2026-12-04T04:19:05+00:00",
+   "status": 404
+  },
+  {
+   "url": "https://iose.se.gov.br/busca/busca/buscar/query/0/di:2026-06-29/df:2026-12-04/?1=1&q=%22situa%C3%A7%C3%A3o%20de%20emerg%C3%AAncia%22",
+   "em": "2026-12-04T04:19:05+00:00",
+   "status": 200,
+   "tipo": "application/json; charset=UTF-8",
+   "final": "https://iose.se.gov.br/busca/busca/buscar/query/0/di:2026-06-29/df:2026-12-04/?1=1&q=%22situa%C3%A7%C3%A3o%20de%20emerg%C3%AAncia%22",
+   "bytes": 106009,
+   "sha256": "362b6550b36e355d52cde9ae0bb3f811556fddfbda8eda2ec292dafff6fcce39"
+  },
+  {
+   "url": "https://doe-backend.pro.rs.gov.br/public/diarios/lista?data=2026-12-04",
+   "em": "2026-12-04T04:19:06+00:00",
+   "status": 200,
+   "tipo": "application/json",
+   "final": "https://doe-backend.pro.rs.gov.br/public/diarios/lista?data=2026-12-04",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "url": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=a4969467-f6a0-3198-a01e-d0ee71c3b023",
+   "em": "2026-12-04T04:19:08+00:00",
+   "erro": "TimeoutError: The read operation timed out"
+  },
+  {
+   "url": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=2523b5f5-b962-3a74-9d1e-40308189e7a5",
+   "em": "2026-12-04T04:20:24+00:00",
+   "erro": "TimeoutError: The read operation timed out"
+  },
+  {
+   "url": "https://www.pmsg.rj.gov.br/wp-content/uploads/2024/12/PLAMCON-2024-2025.pdf",
+   "em": "2026-12-04T04:21:27+00:00",
+   "status": 200,
+   "tipo": "application/pdf",
+   "final": "https://www.pmsg.rj.gov.br/wp-content/uploads/2024/12/PLAMCON-2024-2025.pdf",
+   "bytes": 20465374,
+   "sha256": "f0a599d6c8e0f2a974af5be7222791411aa984003eba5d0696c880ebb7c159c4"
+  },
+  {
+   "url": "https://www.pmsg.rj.gov.br/defesa-civil-de-sao-goncalo-reforca-plano-municipal-de-contingencia-para-secretarias-com-acao-imediata-em-casos-de-desastres/",
+   "em": "2026-12-04T04:21:28+00:00",
+   "status": 200,
+   "tipo": "text/html; charset=UTF-8",
+   "final": "https://www.pmsg.rj.gov.br/defesa-civil-de-sao-goncalo-reforca-plano-municipal-de-contingencia-para-secretarias-com-acao-imediata-em-casos-de-desastres/",
+   "bytes": 87608,
+   "sha256": "c71115ac57fa62f04e856085d7dc6d8c459eb340afb6b10a338cbcb88fa9bda8"
+  }
+ ]
+}
