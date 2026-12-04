@@ -2,9 +2,9 @@
  "_governanca": "Canal 2 desta unidade. Rota de edição não achada é `rota_nao_descoberta` (palpite de endereço errado, a descobrir); só recusa real da fonte (401, 403, 429, 451, muro de robô) é `sem_acesso_automatico`. As duas são lacuna declarada, que não conta como consultado (A5-08, 10/10/2026; 17/10/2026).",
  "canal2": {
   "modo": "padrao_por_data",
-  "em": "01/12/2026",
+  "em": "03/12/2026",
   "conta_como_consultado": true,
-  "ultima_edicao_lida": "2026-11-27"
+  "ultima_edicao_lida": "2026-12-02"
  },
  "edicoes": {
   "2026-06-29": {
@@ -1541,16 +1541,56 @@
    ]
   },
   "2026-12-01": {
-   "decisao": "sem_edicao_na_data",
-   "em": "01/12/2026",
-   "motivo": "HTTPError: HTTP Error 404: Not Found"
+   "decisao": "lida",
+   "em": "03/12/2026",
+   "bytes": 7620431,
+   "paginas": 115,
+   "paginas_com_texto": 115,
+   "url": "https://www.imprensaoficial.rr.gov.br/_edicoes/2026/12/doe-20261201.pdf",
+   "impressao": "ae7749756da1e9ad914208a6fdd8666ed638680b010d7dddd1d440a23c4da80e",
+   "termos_versao": "2026-10-17",
+   "leitor": "2026-10-20",
+   "legal_versao": "2026-10-30",
+   "hash_evidencia": "ae7749756da1e9ad914208a6fdd8666ed638680b010d7dddd1d440a23c4da80e",
+   "emergencia_versao": "2026-11-15",
+   "termos_achados": [
+    "El Niño"
+   ]
   },
   "2026-11-30": {
+   "decisao": "lida",
+   "em": "03/12/2026",
+   "bytes": 6348151,
+   "paginas": 165,
+   "paginas_com_texto": 165,
+   "url": "https://www.imprensaoficial.rr.gov.br/_edicoes/2026/11/doe-20261130.pdf",
+   "impressao": "d9385fcabfb0d6a8a55d87fe42031ed3ad062f99634876926b473a3325dac2f3",
+   "termos_versao": "2026-10-17",
+   "leitor": "2026-10-20",
+   "legal_versao": "2026-10-30",
+   "emergencia_versao": "2026-11-15",
+   "termos_achados": []
+  },
+  "2026-12-03": {
    "decisao": "sem_edicao_na_data",
-   "em": "01/12/2026",
+   "em": "03/12/2026",
    "motivo": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "2026-12-02": {
+   "decisao": "lida",
+   "em": "03/12/2026",
+   "bytes": 4406345,
+   "paginas": 197,
+   "paginas_com_texto": 197,
+   "url": "https://www.imprensaoficial.rr.gov.br/_edicoes/2026/12/doe-20261202.pdf",
+   "impressao": "9ceca40224acefe726bd9ea92af875ce3981d636284b873c41de5bbb1dfdc793",
+   "termos_versao": "2026-10-17",
+   "leitor": "2026-10-20",
+   "legal_versao": "2026-10-30",
+   "emergencia_versao": "2026-11-15",
+   "termos_achados": []
   }
  },
- "atualizado_em": "01/12/2026",
+ "atualizado_em": "03/12/2026",
  "declaracoes_estaduais": {}
 }

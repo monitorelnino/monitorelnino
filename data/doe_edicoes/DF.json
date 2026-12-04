@@ -2542,18 +2542,9 @@
       "termos_achados": []
     },
     "2026-11-24": {
-      "decisao": "lida",
-      "em": "01/12/2026",
-      "bytes": 905320,
-      "paginas": 122,
-      "paginas_com_texto": 122,
-      "url": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=a4969467-f6a0-3198-a01e-d0ee71c3b023",
-      "impressao": "043ad0cd69f3e51d5ecae12676b09d77bee4246e1d789235363f5e542015e986",
-      "termos_versao": "2026-10-17",
-      "leitor": "2026-10-20",
-      "legal_versao": "2026-10-30",
-      "emergencia_versao": "2026-11-15",
-      "termos_achados": []
+      "decisao": "recusa",
+      "em": "03/12/2026",
+      "motivo": "HTTPError: HTTP Error 504: Gateway Time-out"
     },
     "2026-11-23": {
       "decisao": "lida",
@@ -2603,7 +2594,7 @@
     },
     "2026-11-30": {
       "decisao": "sem_edicao_na_data",
-      "em": "01/12/2026"
+      "em": "03/12/2026"
     },
     "2026-11-27#2": {
       "decisao": "lida",
@@ -2637,16 +2628,9 @@
       "termos_achados": []
     },
     "2026-11-24#2": {
-      "decisao": "nao_e_edicao",
-      "em": "01/12/2026",
-      "bytes": 71846,
-      "paginas": 1,
-      "paginas_com_texto": 1,
-      "url": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=2523b5f5-b962-3a74-9d1e-40308189e7a5",
-      "impressao": "8a4f0abd9720b74aa8c0a99e47319c926e02c38183cf4b6316b1a085d56b29df",
-      "termos_versao": "2026-10-17",
-      "leitor": "2026-10-20",
-      "motivo": "71846 bytes e 1 página(s) — não é uma edição"
+      "decisao": "recusa",
+      "em": "03/12/2026",
+      "motivo": "HTTPError: HTTP Error 504: Gateway Time-out"
     },
     "2026-11-23#2": {
       "decisao": "lida",
@@ -2675,15 +2659,23 @@
       "legal_versao": "2026-10-30",
       "emergencia_versao": "2026-11-15",
       "termos_achados": []
+    },
+    "2026-12-03": {
+      "decisao": "sem_edicao_na_data",
+      "em": "03/12/2026"
+    },
+    "2026-12-02": {
+      "decisao": "sem_edicao_na_data",
+      "em": "03/12/2026"
     }
   },
   "canal2": {
     "modo": "padrao_por_data",
-    "em": "01/12/2026",
+    "em": "03/12/2026",
     "conta_como_consultado": true,
     "adaptador": "edicao_df",
     "ultima_edicao_lida": "2026-12-01"
   },
-  "atualizado_em": "01/12/2026",
+  "atualizado_em": "03/12/2026",
   "declaracoes_estaduais": {}
 }
