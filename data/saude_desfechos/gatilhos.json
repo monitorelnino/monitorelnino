@@ -1,6 +1,6 @@
 {
  "_governanca": "Indicadores dos estágios dos planos de contingência de saúde, como o plano os escreve (handover da central de 03/12/2026, robo-registro notas/HANDOVER_SAUDE_GATILHOS_ALERTAS_03-12-2026.md). `gerar_gatilhos.py` lê este arquivo e o dado que o Monitor já tem e grava data/saude_desfechos/gatilhos.json: para cada indicador, se a condição escrita aparece no dado público, desde quando, com que valor, arquivo e data. O Monitor não declara estágio (D2), não soma nem compara indicadores (D3), e nenhuma página lê o resultado (D1, portão `prioridade` em scripts/verificar_regras_de_dado.py). `regra` diz como o gerador lê o dado; `ausente` diz por que não há leitura (D4: nao_publicado, sem_coleta, recusa).",
- "gerado_em": "2026-12-03",
+ "gerado_em": "2026-12-04",
  "inicio_do_ciclo": "2026-06-29",
  "planos": {
   "ms_plano_seca_2026": {
@@ -30,10 +30,10 @@
      "motivo": "o histórico guarda a cor do aviso do Inmet por UF, sem o tipo (seca ou estiagem) e sem Cenad e SGB; a correspondência de níveis está no Anexo A, Quadro 4",
      "situacao": "indeterminada",
      "desde": null,
-     "data_do_dado": "2026-12-02",
+     "data_do_dado": "2026-12-03",
      "valor": {
-      "dias_consultados": 75,
-      "dias_com_aviso_laranja_em_1_ou_mais_ufs": 55,
+      "dias_consultados": 76,
+      "dias_com_aviso_laranja_em_1_ou_mais_ufs": 56,
       "primeiro_dia": "2026-09-15"
      }
     },
@@ -69,20 +69,21 @@
      "texto": "Aumento da incidência de agravos associados à escassez de água",
      "arquivo": "data/saude_desfechos/sisab_por_municipio.json",
      "motivo": "atendimentos individuais na atenção primária por diarreias (SISAB: CIAP-2 D11, D70, D73 ou CID-10 A00–A09) nos municípios com seca reconhecida, meses inteiros e consolidados do ciclo contra os mesmos meses do ano anterior; a série semanal do Sivep-DDA (depósito de 18/06/2026) para antes do ciclo",
-     "situacao": "indeterminada",
-     "data_do_dado": "2026-12-03",
+     "situacao": "nao_observada",
+     "data_do_dado": "2026-12-04",
+     "desde": null,
      "valor": {
       "municipios_com_seca_reconhecida": 701,
-      "com_serie_sisab": 13,
+      "com_serie_sisab": 701,
       "no_painel_amostral_sinan_sivep": 46,
       "atendimentos_no_ciclo_e_no_ano_anterior_por_mes": {
        "2026-07": [
-        3997,
-        4358
+        17691,
+        20445
        ],
        "2026-08": [
-        4418,
-        4377
+        18663,
+        20182
        ]
       }
      }
@@ -101,20 +102,21 @@
      "texto": "Aumento de atendimentos da atenção primária por doenças relacionadas, contra o ano anterior ou a série histórica",
      "arquivo": "data/saude_desfechos/sisab_por_municipio.json",
      "motivo": "a mesma leitura de m6, que cobre as doenças diarreicas; desidratação e infecção respiratória não têm série municipal da atenção primária no Monitor",
-     "situacao": "indeterminada",
-     "data_do_dado": "2026-12-03",
+     "situacao": "nao_observada",
+     "data_do_dado": "2026-12-04",
+     "desde": null,
      "valor": {
       "municipios_com_seca_reconhecida": 701,
-      "com_serie_sisab": 13,
+      "com_serie_sisab": 701,
       "no_painel_amostral_sinan_sivep": 46,
       "atendimentos_no_ciclo_e_no_ano_anterior_por_mes": {
        "2026-07": [
-        3997,
-        4358
+        17691,
+        20445
        ],
        "2026-08": [
-        4418,
-        4377
+        18663,
+        20182
        ]
       }
      }
@@ -125,9 +127,9 @@
      "motivo": "o histórico guarda a cor do aviso do Inmet por UF, sem o tipo (seca ou estiagem) e sem Cenad e SGB",
      "situacao": "indeterminada",
      "desde": null,
-     "data_do_dado": "2026-12-02",
+     "data_do_dado": "2026-12-03",
      "valor": {
-      "dias_consultados": 75,
+      "dias_consultados": 76,
       "dias_com_aviso_vermelho_em_1_ou_mais_ufs": 10,
       "primeiro_dia": "2026-09-21"
      }
@@ -156,9 +158,9 @@
      "motivo": "o histórico guarda a cor do aviso do Inmet por UF, sem o tipo (seca ou estiagem) e sem Cenad e SGB",
      "situacao": "indeterminada",
      "desde": null,
-     "data_do_dado": "2026-12-02",
+     "data_do_dado": "2026-12-03",
      "valor": {
-      "dias_consultados": 75,
+      "dias_consultados": 76,
       "dias_com_aviso_vermelho_em_6_ou_mais_ufs": 2,
       "primeiro_dia": "2026-09-26"
      }
@@ -181,7 +183,7 @@
       "percentual": 12.6,
       "limiar_municipios": 446
      },
-     "data_do_dado": "03/12/2026"
+     "data_do_dado": "04/12/2026"
     },
     "e5": {
      "estagio": "Situação de emergência",
@@ -218,7 +220,7 @@
        "Sul": 0.2
       }
      },
-     "data_do_dado": "03/12/2026",
+     "data_do_dado": "04/12/2026",
      "motivo": "conta municípios; decreto estadual por seca reconhecido não tem série no Monitor"
     },
     "c2": {
@@ -239,23 +241,23 @@
        [
         "2026-11",
         "AM",
-        2115,
+        2135,
         1551.4
        ]
       ]
      },
-     "data_do_dado": "2026-12-03"
+     "data_do_dado": "2026-12-04"
     },
     "c3": {
      "estagio": "Crise",
      "texto": "SISAB e Sinan sem atualização por mais de 15 dias",
      "arquivo": "data/saude_desfechos/completude.json",
      "situacao": "nao_observada",
-     "data_do_dado": "03/12/2026",
+     "data_do_dado": "04/12/2026",
      "valor": {
       "ultima_semana_sinan": "2026-47",
       "fim_da_semana": "2026-11-28",
-      "dias_ate_a_consulta": 5,
+      "dias_ate_a_consulta": 6,
       "ultima_competencia_sisab": "2026-10"
      },
      "motivo": "os dois sistemas têm de estar parados; o Sinan basta para dizer que não estão"
