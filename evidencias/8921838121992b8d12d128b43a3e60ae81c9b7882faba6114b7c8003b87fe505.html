@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Diário Oficial</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <script type="text/javascript"
+            src="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.js"></script>
+    <link rel="stylesheet" type="text/css"
+          href="https://cdn.datatables.net/v/bs/jq-2.2.4/jszip-2.5.0/pdfmake-0.1.18/dt-1.10.13/af-2.1.3/b-1.2.3/b-colvis-1.2.3/b-flash-1.2.3/b-html5-1.2.3/b-print-1.2.3/cr-1.3.2/fc-3.2.2/fh-3.1.2/kt-2.2.0/r-2.1.0/rr-1.2.0/sc-1.4.2/se-1.2.0/datatables.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.15/jquery.mask.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/date-time/moment.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrap.min.js"></script>
+    <!--<script src=""></script>-->
+
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/js/bootstrap-datepicker.min.js"></script>
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/datepicker/locales/bootstrap-datepicker.pt-BR.min.js"></script>
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/bootstrap.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/style.css" rel="stylesheet"/>
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/custom.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/build.css" rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/css/dataTables.bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
+          integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/datepicker/css/bootstrap-datepicker.min.css"
+          rel="stylesheet">
+    <link href="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/css/bootstrapValidator.min.css" rel="stylesheet">
+    <script src="https://diariooficial.famem.org.br/assets/000000/js/bootstrapvalidator/js/bootstrapValidator.min.js"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700" rel="stylesheet">
+    <link rel="shortcut icon" href="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-azul.png"
+          type="image/png">
+</head>
+<body>
+<section id="head">
+    <div class="barra-topo"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 col-md-offset-2">
+                <div class="col-md-3 logo">
+                                            <img src="https://painel.siganet.net.br/upload/0000000002/cms/images/thumbs/500x153_logo.jpg"
+                             alt="logo">
+                                    </div>
+
+                <div class="col-md-9 logo">
+                                            <p>Federação dos Municípios do Estado do Maranhão</p>
+                                    </div>
+            </div>
+        </div>
+        <div class="row">
+
+
+            <!--div class="col-md-3 vlibras">
+              <span id="brasil-vlibras">
+                <img class="img-responsive" src="img/libras.png" alt="Prefeitura de Araucária" />
+                <a href="http://www.vlibras.gov.br"><span class="link-vlibras">
+                  <img src="http://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras
+                </span></a>
+              </span>
+              <div class="header-accessibility">
+                <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
+                <a href="#altocontraste" id="altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+            </div>
+            </div-->
+
+        </div>
+    </div>
+</section>
+<section class="menu_flutuante" style="position: absolute; top: 160px;">
+    <nav>
+
+        <ul>
+            <a href="https://diariooficial.famem.org.br/acessibilidade/acessibilidade/">
+                <li class="flutuante_libras" data-href="#home">
+                    <div class="barra-vlibras">
+                        <img src="https://diariooficial.famem.org.br/assets/000000/images/libras.png" alt="">
+                        <span>VLibras</span>
+                        <span id="barra-brasil-vlibras">
+                                <span class="barra-link-vlibras">
+                                    <img src="https://barra.brasil.gov.br/imagens/vlibras.gif">&nbsp;<br>O conteúdo desse portal pode ser acessível em Libras usando o VLibras.
+                                </span>
+                            </span>
+                    </div>
+                </li>
+            </a>
+
+            <!-- <li  class="flutuante_servicos iconflutfw-sistema">
+                 <i class="fas fa-adjust"></i>
+                 <span><a href="#altocontraste" accesskey="3" onclick="window.toggleContrast()" onkeydown="window.toggleContrast()">Alto contraste [Alt + 3]</a>
+                     </span>
+             </li>-->
+            <a href="https://diariooficial.famem.org.br/">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </li>
+            </a>
+            <a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">
+                <li class="flutuante_servicos iconflutfw" data-href="#home">
+                    <i class="fa fa-book" aria-hidden="true"></i>
+                    <span>Todas as edições</span>
+                </li>
+            </a>
+
+                            <a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                        <span>Publicações</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/calendario">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-calendar" aria-hidden="true"></i>
+                        <span>Calendário</span>
+                    </li>
+                </a>
+            
+                            <a href="https://diariooficial.famem.org.br/dom/dom/adesao">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-user" aria-hidden="true"></i>
+                        <span>Adesão municipal</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/normas">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fa fa-upload" aria-hidden="true"></i>
+                        <span>Normas de envio</span>
+                    </li>
+                </a>
+                <a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">
+                    <li class="flutuante_servicos iconflutfw" data-href="#home">
+                        <i class="fas fa-pencil-alt"></i>
+                        <span>O que e onde publicar</span>
+                    </li>
+                </a>
+                        <a target="_blank" href="https://painel.siganet.net.br">
+                <li class="flutuante_servicos iconflutfw-sistema" data-href="#home">
+                    <i class="fa fa-lock" aria-hidden="true"></i>
+                    <span>Sistema</span>
+                </li>
+            </a>
+        </ul>
+    </nav>
+</section>
+<section id="internas-baixar-bg">
+</section>
+<section id="interna-baixar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--<div class="col-md-4">
+                <ol class="breadcrumb">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Library</a></li>
+                    <li class="active">Data</li>
+                </ol>
+            </div>-->
+            <div class="col-md-4 col-md-offset-2 btn-baixar">
+    <div>
+        <img src="https://diariooficial.famem.org.br/assets/000000/images/ico-livro-branco.png" alt="">
+        <h2 style="font-size: small" ><b>Vol. 20, Nº. 3991/2026</b><br>03 de dezembro de 2026</h2>
+        <a target="_blank" href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3991-assinado.pdf">
+            <button type="button" class="btn btn-default btn-lg">Baixar<span class="glyphicon glyphicon-download-alt" aria-hidden="true"></span>
+            </button>
+        </a>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section id="sidebar">
+    <div class="container-fluid">
+        <div class="container">
+            <!--menu lateral-->
+                        <div class="col-md-offset-2 col-md-9 row tabela-resultados">
+                <div class="alert alert-info">
+                    <p>
+                        <span class="glyphicon glyphicon-map-marker"></span> Prefeitura Municipal de Bacurituba                    </p>
+                    <p><span class="glyphicon glyphicon-info-sign"></span>
+                        <strong>ANO XX Nº 3989                            :</strong>
+                                                <a target="_blank"
+                           href="https://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-xx-edicao-3989-assinado.pdf">(Download) </a>
+                    <p><span class="glyphicon glyphicon-calendar"></span> <strong>Data de publicação:</strong>
+                        <time datetime="00:00">01 de dezembro de 2026</time>
+                    </p>
+                    <p><span class="glyphicon glyphicon-barcode"></span> <strong>Código Identificador:</strong>
+                        f1777d03738de504a30e950d8e754fa2                    </p>
+                </div>
+                                <h4>DECRETO DE Nº 132</h4>
+                <p><p><strong><em>DECRETO DE N&ordm; 132</em></strong></p><p><strong>DECLARA SITUA&Ccedil;&Atilde;O DE EMEMERG&Ecirc;NCIA NAS &Aacute;REAS DO MUNICIPIO DE BACURITUBA - MA AFETADAS POR ESTIAGEM PELO PRAZO DE 180 DIAS, COBRADE: 1.4.1.1.0 CONFORME PORTARIA/MDR N&ordm; 260/2022 E PORTARIA 3.646 DE 20 DE DEZEMBRO DE 2022</strong></p><p>&nbsp;</p><p>&nbsp;<strong>PREFEITA MUNICIPAL DE BACURITUBA LET&Iacute;CIA LIBIA BARROS COSTA, ESTADO DO MARANH&Atilde;O</strong>, no uso das atribui&ccedil;&otilde;es legais que lhe confere a Constitui&ccedil;&atilde;o Federal e Lei Org&acirc;nica do Munic&iacute;pio, no uso de suas atribui&ccedil;&otilde;es legais, conferidas pelo Art. 66, VI da Lei Org&acirc;nica Municipal e pelo Inciso VI do artigo 8&ordm; da Lei Federal no 12.608, de 10 de abril de 2012.</p><p>&nbsp;</p><p><strong>CONSIDERANDO</strong> os danos que veem sendo causados pelo <strong><em>&ldquo;DESASTRE NATURAL DE ESTIAGEM INTENSA&rdquo;</em></strong>, preju&iacute;zos e possibilidade e exaurimento do fornecimento de &aacute;gua pot&aacute;vel para as &aacute;reas rurais e urbanas do munic&iacute;pio de <strong>BACURITUBA - MA</strong>, afetando diretamente todas fam&iacute;lias;</p><p>&nbsp;</p><p><strong>CONSIDERANDO</strong> a portaria 260 de 02 de fevereiro de 2022 e portaria 3646 de 20 de dezembro 2022, do MDR;</p><p>&nbsp;</p><p><strong>CONSIDERANDO</strong> o rigoroso per&iacute;odo de estiagem neste ano de 2026, que tem reduzido drasticamente o n&iacute;vel dos recursos hidricos, rios, igarap&eacute;s, po&ccedil;os e seus afluentes, por conta do per&iacute;odo prolongado de baixo registro de chuvas que est&aacute; afetando a maioria dos munic&iacute;pios do Estado de do Maranh&atilde;o, principalmente a &aacute;rea rural do nosso munic&iacute;pio;</p><p>&nbsp;</p><p><strong>CONSIDERANDO</strong>: Que estamos na emin&ecirc;ncia de falta de abastecimento de &aacute;gua para popula&ccedil;&atilde;o em virtude da diminui&ccedil;&atilde;o do n&iacute;vel dos po&ccedil;os artesianos comunit&aacute;rios aonde h&aacute; a capta&ccedil;&atilde;o da &aacute;gua para comunidades e abastecimento do munic&iacute;pio;</p><p>&nbsp;</p><p><strong>CONSIDERANDO</strong>: Que o munic&iacute;pio n&atilde;o possui recursos suficientes para dar assist&ecirc;ncia a todas as fam&iacute;lias que se encontram atingidas pelo processo de estiagem;</p><p>&nbsp;</p><p><strong>DECRETA</strong>:</p><p>&nbsp;</p><p>&nbsp;<strong>Art. 1&ordm;</strong> - Fica declarada a situa&ccedil;&atilde;o de emerg&ecirc;ncia no munic&iacute;pio de Bacurituba &ndash; MA, pelo prazo de 90 (noventa dias), nas &aacute;reas do munic&iacute;pio em virtude do desastre classificado e codificado como <strong>ESTIAGEM &ndash; COBRADE &ndash; 1.4.1.1.0</strong>, conforme portaria n&ordm; 260 de 02 de fevereiro de 2022 e portaria n&ordm; 3646 de 20 de dezembro 2022, do MDR.</p><p>&nbsp;</p><p><strong>Art. 2&ordm;</strong> - Fica autorizado a mobiliza&ccedil;&atilde;o de todos os &oacute;rg&atilde;os municipais para atuarem sob a coordena&ccedil;&atilde;o da Coordenadoria Municipal de Defesa Civil, nas a&ccedil;&otilde;es de reabilita&ccedil;&atilde;o das &aacute;reas afetadas e outras a&ccedil;&otilde;es que forem necess&aacute;rias.</p><p>&nbsp;</p><p><strong>Art. 3&ordm;</strong> - Fica Autorizado a convoca&ccedil;&atilde;o de volunt&aacute;rios se necess&aacute;rio, para refor&ccedil;ar as a&ccedil;&otilde;es de resposta ao desastre e realiza&ccedil;&atilde;o de campanhas de arrecada&ccedil;&atilde;o de recursos junto &agrave; comunidade, com o objetivo de facilitar a&ccedil;&otilde;es de assist&ecirc;ncia a popula&ccedil;&atilde;o afetada pelo desastre, sob a coordena&ccedil;&atilde;o Municipal da Defesa Civil.</p><p>&nbsp;</p><p><strong>Art. 4&ordm;</strong> - De acordo com o estabelecido nos incisos XI e XXV Constitui&ccedil;&atilde;o Federal, autoriza-se as autoridades administrativas e agentes da Defesa Civil respons&aacute;veis pelas a&ccedil;&otilde;es de ajuda nas comunidades afetadas em risco eminente, a:</p><p>&nbsp;</p><p>I - Penetrar nas casas, para entrar nas resid&ecirc;ncias nas fam&iacute;lias afetadas pela estiagem afim de prestar socorro ou outras decis&otilde;es necess&aacute;rias para determinar a pronta evacua&ccedil;&atilde;o;</p><p>&nbsp;</p><p>II - Se precisar, conforme a gravidade usar propriedade particular, para servir de apoio caso haja perigo iminente ao propriet&aacute;rio valor indenizat&oacute;rio, se houver dano perigo.</p><p>&nbsp;</p><p><strong>Par&aacute;grafo &uacute;nico</strong>: Ser&aacute; responsabilizado o agente de Defesa Civil ou autoridade administrativa que se omitir de suas obriga&ccedil;&otilde;es, relacionadas com a seguran&ccedil;a concernente ao setor as &aacute;reas atingidas.</p><p>&nbsp;</p><p><strong>Art. 5&deg;</strong> - Conforme as previs&otilde;es contidas na Lei 14.133/2021, sem preju&iacute;zo das restri&ccedil;&otilde;es da Lei de Responsabilidade Fiscal (LC 101/200), ficam dispensados de licita&ccedil;&atilde;o os contratos de aquisi&ccedil;&atilde;o de bens necess&aacute;rios as atividades com a finalidade de beneficiar os moradores das &aacute;reas afetadas pela estiagem, al&eacute;m de presta&ccedil;&atilde;o de servi&ccedil;os e de obras em benef&iacute;cios dos locais afetados pela estiagem desde que possam ser conclu&iacute;das no prazo m&aacute;ximo de 90 (noventa) dias consecutivos e ininterruptos, contados a partir da Publica&ccedil;&atilde;o desde decreto, vedados a prorroga&ccedil;&atilde;o dos contratos.</p><p>&nbsp;</p><p><strong>Art. 6&ordm;</strong> - Este Decreto entra em vigor na data de sua publica&ccedil;&atilde;o.</p><p>&nbsp;</p><p><strong>PUBLIQUE-SE, REGISTRE-SE E CUMPRE-SE.</strong></p><p>&nbsp;</p><p><strong>GABINETE DA PREFEITA MUNICIPAL DE BACURITUBA, ESTADO DO MARANH&Atilde;O, AOS TRINTA DIAS DO M&Ecirc;S DE NOVEMBRO DE DOIS MIL E VINTE E SEIS.</strong></p><p>&nbsp;</p><p><strong>LET&Iacute;CIA LIBIA BARROS COSTA</strong></p><p>Prefeita Municipal</p></p>
+
+            </div>
+        </div>
+    </div>
+</section>
+<section id="rodape">
+    <div class="container-fluid barra-rodape">
+        <div class="container copyright">
+            <div class="row">
+                <div class="col-md-12">
+                    	<!--<span class="icon">
+							<img src="" alt="">
+						</span>-->
+                    <span class="glyphicon glyphicon-lock" aria-hidden="true"></span>
+                                            <span>Certificado Digitalmente e com Carimbo de Tempo</span>
+                                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid" style="background: #f2f2f2">
+                <div class="container menu-rodape">
+            <div class="row">
+                <!--<div class="col-md-4">
+                    <ul>
+                        <span>Busca por categoria</span>
+                        <li><a href="#">Portaria de Nomeação de Servidor</a></li>
+                        <li><a href="#">Concurso Público</a></li>
+                        <li><a href="#">Circular</a></li>
+                        <li><a href="#">Relatórios de Gestão Fiscal</a></li>
+                        <li><a href="#">Errata</a></li>
+                    </ul>
+                </div>-->
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Diário Oficial</span>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/adesao">Adesão Municipal</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/calendario">Calendário de Publicações</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasEdicoes">Edições</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/normas">Normas de Publicação</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/oquepublicar">O que e onde publicar?</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/perguntasfrequentes">Perguntas Frequentes</a></li>
+                        <li><a href="https://diariooficial.famem.org.br/dom/dom/todasPublicacoes">Publicações</a></li>
+
+
+                    </ul>
+                </div>
+                                <div class="col-md-4">
+                    <ul>
+                        <span>Links Úteis</span>
+                        <!--<li><a target="_blank" href="#">Atualize seu navegador</a></li>-->
+                        <li><a target="_blank" href="https://www.certisign.com.br/">ICP-BRASIL - Website</a></li>
+                        <li><a target="_blank" href="https://acrobat.adobe.com/br/pt/acrobat/pdf-reader.html">Leitor de PDF</a></li>
+                        <li><a target="_blank" href="http://www.ma.gov.br">Governo do Maranhão</a></li>
+
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <ul>
+                        <span>Endereço</span>
+                        <p>Avenida dos Holandeses, Nº 6, Quadra 08, Calhau<br> SÃO LUÍS - MA<br> CEP: 65071380<br>Fone: 9821095400</p>
+                    </ul>
+
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="logo-rodape">
+                    <a target="_blank" href="http://www.siganet.net.br">
+                        <img src='https://www.siganet.net.br/assets/images/logo.png' alt="Logo" class="img-responsive">
+                    </a>
+                </div>
+            </div>
+        </div>
+            </div>
+
+</section>
+<script>(function(d){var s = d.createElement("script");s.setAttribute("data-account", "FQxOaHJ4IP");s.setAttribute("src", "https://cdn.userway.org/widget.js");(d.body || d.head).appendChild(s);})(document)</script><noscript>Please ensure Javascript is enabled for purposes of <a href="https://userway.org">website accessibility</a></noscript>
+</body>
+</html>

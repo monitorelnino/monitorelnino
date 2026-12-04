@@ -5764,9 +5764,17 @@
      "data": "30/11/2026",
      "decreto": "Decreto nº 11.402/2026",
      "hash": "05c8db8f8a2fdef34d806b357cfe7f1765468a34e3e18cf43ba5fd183339a9fa"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118238_2026-12-02_v1p1.pdf",
+     "data": "03/12/2026",
+     "decreto": "Decreto nº 11.402",
+     "hash": "51ae993725cdb81eadbd1b2c6e3395c6ce0568c71b409ca3e1f9aeeadbc78928"
     }
    ],
-   "n_eventos": 3,
+   "n_eventos": 4,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -18549,9 +18557,17 @@
      "data": "29/07/2026",
      "decreto": "Decreto municipal nº 124-2026",
      "hash": "3796c5e25a52124cb932162bad8724f07cd4a18ba9b8bbdb02cdfd8e8af788d4"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios Alagoanos (AMA))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=9878&i=publicado_115444_2026-12-02_v1p1.pdf",
+     "data": "03/12/2026",
+     "decreto": "Decreto nº 144/2026",
+     "hash": "22d86d0ed2fba3165fd8990bed7f08543ac56037085c2221352c86951b805cec"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 128
@@ -39514,9 +39530,17 @@
      "data": "14/09/2026",
      "decreto": "Decreto municipal nº 23.807",
      "hash": "47bf32f8493ed2e74a99a73224dcc07400fa57cee8debbde775f78da768bbae4"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_129397_2026-12-03_v1p1.pdf",
+     "data": "03/12/2026",
+     "decreto": "Decreto nº 23986",
+     "hash": "ef28946471ac7c51768e3c5f9ba848c0c894660e2f792716eaec48206b168a25"
     }
    ],
-   "n_eventos": 2,
+   "n_eventos": 3,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": "II",
    "dias_sem_reconhecimento": null
@@ -41381,9 +41405,17 @@
      "data": "01/12/2026",
      "decreto": "Decreto nº 2350",
      "hash": "e7dd8cab2879d67c78a8ae4a05076637354a3ea2347e7b1c6fcc3282d68b4395"
+    },
+    {
+     "canal": "repositorio_estadual",
+     "fonte": "Diário Oficial do Estado (PR)",
+     "url": "https://www.dioe.pr.gov.br/portal/edicoes/download/17527",
+     "data": "02/12/2026",
+     "decreto": "Decreto municipal nº 2.350",
+     "hash": "cf44ef1466136bd074ca9a0a6be98101861f806f8c14bba6141cbac0b0a5f0a5"
     }
    ],
-   "n_eventos": 1,
+   "n_eventos": 2,
    "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 3
@@ -41485,21 +41517,34 @@
    "ibge": "3301801",
    "nome": "Engenheiro Paulo de Frontin",
    "uf": "RJ",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "03/12/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Rio de Janeiro (AEMERJ))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=265&i=publicado_117476_2026-12-02_v1p1.pdf",
+     "data": "03/12/2026",
+     "decreto": "Decreto nº 904",
+     "hash": "af39d98007e4f2393ad3ab59833a25859c3ee7f341acb56580ae21c7fa7364fe"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 1
   },
   "4306924": {
    "ibge": "4306924",
@@ -94223,21 +94268,34 @@
    "ibge": "4119251",
    "nome": "Pinhal de São Bento",
    "uf": "PR",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "03/12/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118238_2026-12-02_v1p1.pdf",
+     "data": "03/12/2026",
+     "decreto": "Decreto nº 1.313/2026",
+     "hash": "51ae993725cdb81eadbd1b2c6e3395c6ce0568c71b409ca3e1f9aeeadbc78928"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 1
   },
   "4314472": {
    "ibge": "4314472",
@@ -98956,21 +99014,34 @@
    "ibge": "3152600",
    "nome": "Pouso Alto",
    "uf": "MG",
-   "decreto": false,
-   "primeiro_decreto": null,
+   "decreto": true,
+   "primeiro_decreto": "03/12/2026",
    "primeiro_reconhecimento": null,
-   "tipos": [],
+   "tipos": [
+    "SE"
+   ],
    "reconhecido": false,
-   "decretado": false,
+   "decretado": true,
    "decreto_anterior_ao_ciclo": false,
    "evento_observado": "em_classificacao",
-   "evento_declarado": [],
+   "evento_declarado": [
+    "sem_tipo_informado"
+   ],
    "dias_ate_reconhecimento": null,
-   "fontes": [],
-   "n_eventos": 0,
-   "declaracao": null,
+   "fontes": [
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios Mineiros (AMM-MG))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=182&i=publicado_118492_2026-12-02_v1p1.pdf",
+     "data": "03/12/2026",
+     "decreto": "Decreto nº 181",
+     "hash": "69ade8ee6a57acbe1182501e83c2a0b2dbfbdd4a4d63e88b45022e8990e4b03e"
+    }
+   ],
+   "n_eventos": 1,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
-   "dias_sem_reconhecimento": null
+   "dias_sem_reconhecimento": 1
   },
   "4315131": {
    "ibge": "4315131",
@@ -107131,10 +107202,18 @@
      "data": "30/11/2026",
      "decreto": "Decreto municipal nº 135",
      "hash": "5f0aa4706c095e077332dcf36069ae94a19eaeff148e35a020d87819f2b5a35b"
+    },
+    {
+     "canal": "DOM-consorciado",
+     "fonte": "Diário consorciado (via Diário Oficial dos Municípios do Paraná (AMP))",
+     "url": "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=4410&i=publicado_118238_2026-12-02_v1p1.pdf",
+     "data": "03/12/2026",
+     "decreto": "Decreto nº 135",
+     "hash": "51ae993725cdb81eadbd1b2c6e3395c6ce0568c71b409ca3e1f9aeeadbc78928"
     }
    ],
-   "n_eventos": 1,
-   "declaracao": null,
+   "n_eventos": 2,
+   "declaracao": "situacao_de_emergencia",
    "nivel_intensidade": null,
    "dias_sem_reconhecimento": 4
   },

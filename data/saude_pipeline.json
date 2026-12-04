@@ -8381,7 +8381,20 @@
   {"data": "2026-12-03", "script": "coletar_edicoes_doe.py", "inicio": "2026-12-04T02:05:26", "duracao_s": 2977.2, "itens": null, "status": "ok", "erro": ""},
   {"data": "2026-12-03", "script": "coletar_espin.py", "inicio": "2026-12-04T02:55:03", "duracao_s": 5.4, "itens": null, "status": "ok", "erro": ""},
   {"data": "2026-12-03", "script": "scripts/proveniencia_estadual.py", "inicio": "2026-12-04T02:55:08", "duracao_s": 0.8, "itens": null, "status": "ok", "erro": ""},
-  {"data": "2026-12-03", "script": "recalcular_mare.py", "inicio": "2026-12-04T02:52:05", "duracao_s": 5.6, "itens": null, "status": "ok", "erro": ""}
+  {"data": "2026-12-03", "script": "recalcular_mare.py", "inicio": "2026-12-04T02:52:05", "duracao_s": 5.6, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-12-03", "script": "consultar_querido_diario.py", "inicio": "2026-12-04T01:23:31", "duracao_s": 728.3, "itens": null, "status": "erro", "erro": "portas tentadas: api.queridodiario.org.br: HTTPError HTTP Error 520: <none> | queridodiario.ok.org.br: TimeoutError The read operation timed out | api.queridodiario.ok.org.br: URLError <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail"},
+  {"data": "2026-12-03", "script": "coletar_diarios_municipais.py", "inicio": "2026-12-04T01:35:39", "duracao_s": 2.4, "itens": 0, "status": "ok", "erro": ""},
+  {"data": "2026-12-04", "script": "coletar_diarios_consorciados.py", "inicio": "2026-12-04T01:35:41", "duracao_s": 5103.2, "itens": 280, "status": "ok", "erro": ""},
+  {"data": "2026-12-04", "script": "coletar_diarios_dosp.py", "inicio": "2026-12-04T03:00:44", "duracao_s": 279.6, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-12-04", "script": "coletar_diarios_amunes.py", "inicio": "2026-12-04T03:05:23", "duracao_s": 19.7, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-12-04", "script": "coletar_diarios_io.py", "inicio": "2026-12-04T03:05:42", "duracao_s": 71.7, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-12-04", "script": "coletar_diarios_agape.py", "inicio": "2026-12-04T03:06:53", "duracao_s": 44.4, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-12-04", "script": "coletar_diarios_famem.py", "inicio": "2026-12-04T03:07:37", "duracao_s": 8.5, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-12-04", "script": "coletar_diarios_dioenet.py", "inicio": "2026-12-04T03:07:45", "duracao_s": 232.5, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-12-04", "script": "coletar_diarios_piaui.py", "inicio": "2026-12-04T03:11:37", "duracao_s": 1200.7, "itens": null, "status": "erro", "erro": "interrompido pelo prazo do elo"},
+  {"data": "2026-12-04", "script": "coletar_doe.py", "inicio": "2026-12-04T03:31:38", "duracao_s": 2463.1, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-12-04", "script": "coletar_s2id.py", "inicio": "2026-12-04T04:12:41", "duracao_s": 25.2, "itens": null, "status": "ok", "erro": ""},
+  {"data": "2026-12-04", "script": "coletar_recursos_resposta.py", "inicio": "2026-12-04T04:13:06", "duracao_s": 8.2, "itens": null, "status": "ok", "erro": ""}
  ],
- "atualizado_em": "2026-12-04T02:55:08"
+ "atualizado_em": "2026-12-04T04:13:06"
 }
