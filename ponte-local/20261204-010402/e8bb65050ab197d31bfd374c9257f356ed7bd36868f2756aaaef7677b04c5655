@@ -1,0 +1,1344 @@
+<html lang="pt-BR">
+    <head>
+        <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>
+    <title>Prefeitura Municipal Florida</title>
+<meta name="author" content="Adonis N. Santos" />
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<meta http-equiv="Content-Language" content="PT-BR" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="msapplication-navbutton-color" content="" />
+<meta name="apple-mobile-web-app-status-bar-style" content="" />
+<meta name="keywords" content="Prefeitura Municipal de Florida" />
+<meta name="URL" content="https://florida.pr.gov.br/" />
+<meta name="language" content="portuguese" />
+<meta name="revisit-after" content="2 days" />
+<meta name="document-state" content="Dynamic" />
+<meta name="document-distribution" content="Global" />
+
+<link rel="icon" href="https://www.ingabyte.com.br/sistema/imagens/1/261018180426_brasao_png.png" type="image/x-icon" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:300,400">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+<link rel="stylesheet" href="css/lightbox.css">
+<link rel="stylesheet" href="css/animate.min.css">
+<link rel="stylesheet" href="css/bootstrap-dropdownhover.min.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/inga_css.css">
+<link rel="stylesheet" href="css/owl.carousel.min.css">
+<link rel="stylesheet" href="css/owl.theme.default.min.css">
+<link rel="stylesheet" href="css/style.css">
+<!-- ACESSIBILIDADE -->
+<link rel="alternate stylesheet" href="https://florida.pr.gov.br//css/escuro.css" title="2">
+<link rel="alternate stylesheet" href="https://florida.pr.gov.br//css/claro.css" title="1">
+<!-- ACESSIBILIDADE -->        <link rel="stylesheet" type="text/css" href="https://florida.pr.gov.br//cookie/style.css">
+        <link href="https://fonts.cdnfonts.com/css/helvetica-neue-55" rel="stylesheet">
+    </head>
+
+    <body class="no-padding" onscroll="botaoLateral()">
+        <header>
+    <div class="teste-back hidden-sm hidden-xs"></div>
+    <div class="row ajusta-topo">
+
+        <div class="container contTopo" style="background:#E7E7E7; z-index: 999;">
+            
+            <div class="col-lg-8 col-md-8 col-sm-6 col-xs-12 redes_sociais acessibilidade buttons-acessibilidade">
+                <span style="margin-left: 10px" class="hidden-320">  Acessibilidade &nbsp;&nbsp;<img src="https://florida.pr.gov.br//images/acessibilidade.svg"></span>
+                <span style="padding-left: 15px;padding-right:10px;" class="hidden-320">|</span>
+                <span><button class="acess_btn" onClick="fonte('a');">A+</button></span>
+                <span><button class="acess_btn" onClick="fonte('d');">A-</button></span>
+                <span><button class="acess_btn" id="contrast"><img src="images/ico_contraste.svg"></button></span>
+                <span style="padding-left: 15px;padding-right:10px;">|</span>
+                <span style="padding-left: 10px;padding-right:5px;">Libras</span>
+                <span class="dropVlibras">
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ixb0&id=793">
+                        <img src="https://florida.pr.gov.br//images/vlibras.svg" alt="Vlibras" style="width: 22px;margin-left: 10px;">
+                    </a>
+                    <div class="dropVlibras-content"><a href="https://florida.pr.gov.br//index.php?sessao=b054603368ixb0&amp;id=793">
+                        <img src="https://florida.pr.gov.br//images/vlibras.gif">
+                        </a><p class="infoVlibras"><a href="https://florida.pr.gov.br//index.php?sessao=b054603368ixb0&amp;id=793">O conte&uacute;do desse portal pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a></p>
+                    </div>
+                </span>
+                <span style="padding-left: 15px;padding-right:10px;" class="hidden-xs">|</span>
+                <span class="hidden-xs">
+                    <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12038&sessao=25b61f1dce0325" target="_blank">
+                        Perguntas Frequentes &nbsp;<i class="fa fa-question-circle" style="font-size: 20px;"></i> 
+                    </a>
+                </span>
+                   
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 redes_sociais acessibilidade buttons-acessibilidade media-social">
+                <div class="alinha-icon-topo">
+                    <div class="back-icon alinha-center">
+                        <a href="https://www.facebook.com/PrefeituradeFloridaPR/" target="_blank">
+                            <img src="images/ico_face.svg">
+                        </a>
+                    </div>
+                </div>
+                <div class="alinha-icon-topo">
+                    <div class="back-icon alinha-center">
+                        <a href="https://twitter.com/login?lang=pt" target="_blank">
+                            <img src="images/ico_twitter.svg">
+                        </a>
+                    </div>
+                </div>
+                <div class="alinha-icon-topo">
+                    <div class="back-icon alinha-center">
+                        <a href="http://webmail.florida.pr.gov.br/" target="_blank">
+                            <img src="images/ico_email.svg">
+                        </a>
+                    </div>
+                </div>
+                <div class="alinha-icon-topo">    
+                    <div class="back-icon alinha-center">
+                        <a href="https://www.instagram.com/prefeituradefloridapr/" target="_blank">
+                            <img src="images/ico_instagram.svg">
+                        </a>
+                    </div>
+                </div>
+                <div class="alinha-icon-topo">
+                    <div class="back-icon alinha-center">
+                        <a href="https://www.youtube.com/" target="_blank">
+                            <img src="images/ico_youtube.svg">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+
+    </div>
+
+    <div class="row busca_logo">
+
+    <div class="container height-busca no-padding" style="background:#000066; z-index: 999;">
+        <div class="no-padding logo_nome col-lg-4 col-md-4 col-sm-12 col-xs-12">
+            <a href="https://florida.pr.gov.br/">
+                <div class="no-padding-sm logo col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img src="https://florida.pr.gov.br//images/logo_florida2.png" alt="Logo Prefeitura" class="img-responsive alinha-img alinha-logo-768">
+                </div>
+            </a>
+
+        </div>
+        <div class="busca col-lg-8 col-md-8 col-sm-12 col-xs-12 no-padding">
+            <nav class="no-padding navbar navbar-default col-lg-offset-0 col-lg-12 col-md-offset-0 col-md-12 col-sm-12 col-xs-12 pull-right-md" role="navigation" id="nav-principal" style="z-index:999;">
+                <div class="navbar-header col-xs-12">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbarCollapse">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+                <div class="no-padding collapse navbar-collapse navbarCollapse col-lg-12 col-md-12 col-sm-12 col-xs-12" id="menu-principal">
+                    <ul class="nav navbar-nav" id="navbar-top">
+
+                        <li class="dropdown col-lg-menu col-md-menu col-sm-2 col-xs-2">
+                            <a href="#" class="acessibilidade dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                                MUNIC&Iacute;PIO
+                            </a>
+                            <ul class="acessibilidade dropdown-menu">
+                                
+                                        <li>
+                                            <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ncb0&id=1784">
+                                                Bandeira / Bras&atilde;o / Hino</a>
+                                        </li>
+                                
+
+                                        
+                                        <li>
+                                            <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ncb0&id=1938">
+                                                Demografria</a>
+                                        </li>
+                                
+
+                                        
+                                        <li>
+                                            <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ncb0&id=1783">
+                                                Hist&oacute;ria</a>
+                                        </li>
+                                
+
+                                        
+                                        <li>
+                                            <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ncb0&id=1787">
+                                                O papel do executivo</a>
+                                        </li>
+                                
+
+                                        
+                                        <li>
+                                            <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ncb0&id=1788">
+                                                Vereadores</a>
+                                        </li>
+                                
+
+
+                                <li><a href="https://florida.pr.gov.br//index.php?sessao=b054603368gpb0"> Galeria de Prefeitos</a></li>
+
+                            </ul>
+
+                        </li>
+
+                        <li class="dropdown col-lg-menu col-md-menu col-sm-2 col-xs-2">
+
+                            <a href="#" class="acessibilidade dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                                GEST&Atilde;O ATUAL
+                            </a>
+                            <ul class="acessibilidade dropdown-menu">
+                                <li>
+                                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+                                </li>
+
+                                <li> <!-- https://florida.pr.gov.br//index.php?sessao=b054603368vvb0 -->
+                                    <a href="https://www.cmflorida.pr.gov.br/vereadores/">Composi&ccedil;&atilde;o da C&acirc;mara</a>
+                                </li>
+
+                                <li>
+                                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="dropdown col-lg-menu col-md-menu col-sm-2 col-xs-2">
+
+                            <a class="acessibilidade dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                                SECRETARIAS
+
+                            </a>
+
+                            <ul id="dropdown-secretarias" class="acessibilidade dropdown-menu">
+                                                                    <li>
+                                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2558" target="_blank">Administra&ccedil;&atilde;o</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2560" target="_blank">Agropecu&aacute;ria e Meio Ambiente</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2562" target="_blank">Assist&ecirc;ncia Social</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=3624" target="_blank">Controle Interno</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2561" target="_blank">Educa&ccedil;&atilde;o, Cultura e Esportes</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=3732" target="_blank">Gabinete</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2566" target="_blank">Ind&uacute;stria Com&eacute;rcio e Turismo</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2563" target="_blank">Obras, Via&ccedil;&atilde;o e Servi&ccedil;os Urbanos</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=3733" target="_blank">Procuradoria Jur&iacute;dica</a>
+                                    </li>
+                                                                    <li>
+                                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2559" target="_blank">Sa&uacute;de</a>
+                                    </li>
+                                                            </ul>
+                        </li>
+
+
+                        <li class="dropdown col-lg-menu col-md-menu col-sm-2 col-xs-2">
+
+                            <a class="acessibilidade dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                                IMPRENSA
+                            </a>
+
+                            <ul class="acessibilidade dropdown-menu">
+                                <li>
+                                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368agb0">Agenda Cultural</a>
+                                </li>
+
+                                <li>
+                                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368h5b0">Eventos Hist&oacute;ricos</a>
+                                </li>
+
+                                <li>
+                                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ipb0">Informativos</a>
+                                </li>
+
+                                <li>
+                                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+
+                                <li>
+                                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+                                </li>
+
+                                <li>
+                                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="acessibilidade dropdown col-lg-menu col-md-menu col-sm-2 col-xs-2">
+
+                            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12038&sessao=b742865d79csb7" target="_blank">
+                                CURSOS/CONCURSOS
+                            </a>
+
+                            <!-- <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=85c258032e0285&id_cliente=12038" target="_blank">Lei de Acesso &agrave; Informa&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ctb0">Fale Conosco</a>
+                                        </li>
+                                        <li>
+                                            <a href="https://florida.pr.gov.br//index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+                                        </li>
+                                        <li>
+                                            <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12038&sessao=6d4e437c9euv6d" target="_blank">Ouvidoria</a>
+                                        </li>
+                                        <li>
+                                            <a href="http://zmail.candidodeabreu.pr.gov.br/" target="_blank">Webmail</a>
+                                        </li>
+                                    </ul> -->
+                        </li>
+
+
+                    </ul>
+                </div>
+        </div>
+        </nav>
+    </div>
+</div>
+
+</div>    <div class="row menu">
+        <div class="container no-padding" style="background:#B91611;">
+            <div id="conteudo-pesquisa">
+        
+                <form class="form-pesq" name="buscanews" action="https://florida.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+
+                    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 alinha-center">
+
+                        <input type="text"  class="acessibilidade form-control placeholder1 input-pesq" id="ipt-pesquisa" name="busca" value="" placeholder="Busca" title="Campo pesquisar">
+                        <img src="https://florida.pr.gov.br//images/selo.png" alt="" class="selo">
+                    </div>
+
+                    <div class="col-lg-offset-0 col-lg-1 col-md-offset-0 col-md-1 col-sm-offset-0 col-sm-1 col-xs-offset-0 col-xs-1">
+
+                        <button type="submit" class="btn-pesquisa alinha-lupa-425" id="btn-pesquisa" title="Botão Pesquisar"><i class="fa fa-search" style="font-size: 85%;" aria-hidden="true"></i></button>
+
+                    </div>
+
+                </form>
+                
+
+            </div>
+        </div>
+    </div>
+
+    <div class="row hidden-xs height-row">
+        <div class="container">
+            <!-- <div class="alinha-center ajusta-img-bg">
+                <img src="images/img-bg.png" class="img-responsive">
+            </div> -->
+        </div>
+    </div>
+   
+</header>    <!-- Conteudo interno  sequencia-->
+    <!-- Popup -->
+	<div id="popup-modal_1" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    	<div class="modal-dialog">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+          			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+            			<a href="https://florida.pr.gov.br/?sessao=b054603368ixb0&id=4383" target="_blank">
+              				<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/251126103220_plano_defesa_civil_jpg.jpg" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+            			</a>
+          			</div>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<div class="row banner">
+    <div class="no-padding container-fluid banner">
+        <div id="banner_principal" class="carousel slide hidden-xs" data-ride="carousel">
+
+                    
+            
+            <div class="carousel-inner"> 
+                      
+                
+                
+            </div>
+        </div>
+    </div>
+</div><script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<div class="row icones">
+    <div class="container icones no-padding">
+        <div class="titulo col-xs-12">
+            <div class="alinhamento">
+                <span class="acessibilidade titulo-cabeca1 titulo-sublinhado" alt="Acesso R&Aacute;PIDO">ACESSO <b>R&Aacute;PIDO</b></span>
+                <div class="titulo-cabeca1-border"></div>
+            </div>
+        </div>
+        <div class="icones-centro">
+            <a href="https://florida.eloweb.net/portaltransparencia/" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/portal_transp.svg">
+                    </div>
+                    <figcaption class="acessibilidade text-center"><span class="font-icon2 acessibilidade" alt="Transpar&ecirc;ncia">PORTAL DA <br>TRANSPAR&Ecirc;NCIA</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="http://www.diariomunicipal.com.br/amp/pesquisar" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/diario_oficial.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Di&aacute;rio Oficial">DI&Aacute;RIO<br> OFICIAL</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12038&sessao=a10b1ee8c0lja1" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/legis.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Legislação">LEIS/ <br>DECRETOS MUNICIPAIS</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            
+                <a data-toggle="modal" data-target="#processo" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/proc_lic.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Licita&ccedil;&otilde;es">PROCESSOS<br>LICITAT&Oacute;RIOS</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="https://florida.iss.elotech.com.br/home" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/nota_fiscal.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Legisla&ccedil;&atilde;o">NOTA FISCAL<br>ELETR&Ocirc;NICA</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <!-- <a data-toggle="modal" data-target="#irrf" target="_blank"> -->
+            <a href="https://florida.eloweb.net/WebEloPortalRH/" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/holerite.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Concursos">HOLERITE<br>IRRF</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="#" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/cursos.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Nota Eletr&ocirc;nica">CURSOS</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="https://florida.eloweb.net/portal-contribuinte/" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/ouvidoria_mun.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Portal do Contribuinte">PORTAL DO<br>CONTRIBUINTE</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12038&sessao=b742865d79csb7" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/concurso_publico.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Den&uacute;ncia de Fura-filas">CONCURSOS<br>P&Uacute;BLICOS</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12038&sessao=8b0b083232rp8b" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/fundo_prev.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Boletim Covid">FUNDO DE<br>PREVID&Ecirc;NCIA</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="https://florida.eloweb.net/portal-contribuinte/inicio" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/tributo_web.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Boletim Vacina">TRIBUTOS<br>WEB</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="icones-centro">
+            <a href="#" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/contrato1.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Nota Eletr&ocirc;nica">CONTRATOS</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=1675583496fa16&id_cliente=12038" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/down.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Portal do Contribuinte">DOWNLOAD<br>FORMUL&Aacute;RIOS</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=e97b8b768216e9&id_cliente=12038" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/endereco_ofc.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Den&uacute;ncia de Fura-filas">ENDERE&Ccedil;OS<br>OFICIAS</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+
+
+        <div class="icones-centro">
+            <a href="https://www.gov.br/saude/pt-br/canais-de-atendimento/ouvidoria-do-sus" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/ouvidoria_saude.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Boletim Vacina">OUVIDORIA<br>SA&Uacute;DE<br>GOVERNO FEDERAL</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="icones-centro">
+            <a href="https://florida.eloweb.net/portaltransparencia/1/publicacoes/2194" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/ouvidoria_saude.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Boletim Vacina">OUVIDORIA SA&Uacute;DE<br>MUNICIPAL</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        <div class="icones-centro">
+            <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=55a6cb3b3dei55&id_cliente=12038" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/acesso.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Boletim Covid">ACESSO &Agrave;S<br>INFORMA&Ccedil;&Otilde;ES</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="https://radardatransparencia.atricon.org.br/" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/radar.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Radar">RADAR DA <br>TRANSPAR&Ecirc;NCIA</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="http://florida.pr.gov.br//index.php?sessao=b054603368b1b0&id=436" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/furafila.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Fula Fila">FURA<br>FILA</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a data-toggle="modal" data-target="#salaEmpreendedor" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/salaempre.svg">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Sala do Empreendedor">SALA DO <br>EMPREENDEDOR</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ixb0&id=3780" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/vtn_icon.svg " style="width: 73%;">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Sala do Empreendedor">VALOR DA <br>TERRA NUA</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro">
+            <a href="https://leis.org/prefeitura/pr/florida" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/leis_municipais.svg " style="width: 58%;">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Sala do Empreendedor">LINK:PORTAL <br>LEIS MUNICIPAIS</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        
+        <div class="icones-centro">
+            <a href="https://florida.1doc.com.br/atendimento" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/protocolo_eletronico.svg " style="width: 50%;">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Sala do Empreendedor">PROTOCOLO <br>ELETR&Ocirc;NICO</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        
+        <div class="icones-centro">
+            <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ipb0" target="_blank">
+                <figure class="alinhamento">
+                    <div class="alinhamento btn-centro">
+                        <img src="https://florida.pr.gov.br//images/tes.svg " style="width: 50%;">
+                    </div>
+                    <figcaption class="acessibilidade"><span class="font-icon2 acessibilidade" alt="Sala do Empreendedor">INFORMATIVOS</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<!-- Modal -->
+<div id="irrf" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">IRRF</h4>
+            </div>
+            <div class="modal-body">
+                <a href="http://192.168.0.15:3395/WebEloPortalRH" target="_blank">
+                    <h3>Acesso Interno</h3>
+                </a>
+                <a href="http://177.185.208.85:3395/WebEloPortalRH" target="_blank">
+                    <h3>Acesso Externo</h3>
+                </a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div id="processo" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Licita&ccedil;&otilde;es / Interesse</h4>
+            </div>
+            <div class="modal-body">
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=b67e3964753mb6&id_cliente=12038" target="_blank">
+                    <h3>Processos Licitat&oacute;rios</h3>
+                </a>
+                <a href="https://florida.pr.gov.br//index.php?sessao=b054603368mib0" target="_blank">
+                    <h3>Manifesta&ccedil;&otilde;es de Interesse</h3>
+                </a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="salaEmpreendedor" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Sala do Empreendedor</h4>
+            </div>
+            <div class="modal-body">
+                <a href="http://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/pgmei.app/Identificacao" target="_blank">
+                    <h3>Imprimir Boleto Mensal (DAS)</h3>
+                </a>
+                <a href="http://www8.receita.fazenda.gov.br/SimplesNacional/Aplicacoes/ATSPO/dasnsimei.app/Identificacao" target="_blank">
+                    <h3>Fa&ccedil;a sua declara&ccedil;&atilde;o anual (DASN)</h3>
+                </a>
+                <a href="https://www8.receita.fazenda.gov.br/SimplesNacional/controleAcesso/Autentica.aspx?id=48" target="_blank">
+                    <h3>Parcelamento de D&iacute;vidas</h3>
+                </a>
+                <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/emissao-de-comprovante-ccmei" target="_blank">
+                    <h3>Emiss&atilde;o de comprovante MEI (CCMEI)</h3>
+                </a>
+                <a href="http://servicos.receita.fazenda.gov.br/Servicos/cnpjreva/Cnpjreva_Solicitacao.asp" target="_blank">
+                    <h3>Imprima o cart&atilde;o do CNPJ</h3>
+                </a>
+                <a href="https://www8.receita.fazenda.gov.br/SimplesNacional/Servicos/Grupo.aspx?grp=16" target="_blank">
+                    <h3>D&eacute;bito Autom&aacute;tico DAS - BOLETO MEI</h3>
+                </a>
+                <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/atualizacao-cadastral-de-mei" target="_blank">
+                    <h3>Altere seus dados</h3>
+                </a>
+                <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/quero-ser-mei" target="_blank">
+                    <h3>Abra seu CNPJ MEI</h3>
+                </a>
+                <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/baixa-de-mei" target="_blank">
+                    <h3>Feche sua Empresa</h3>
+                </a>
+                <a href="http://www.fazenda.pr.gov.br/Pagina/Torne-se-usuario-do-ReceitaPR" target="_blank">
+                    <h3>Nota fiscal com&eacute;rcio / Ind&uacute;stria</h3>
+                </a>
+                <a href="https://angulo.oxy.elotech.com.br/iss/home" target="_blank">
+                    <h3>Nota Fiscal de Servi&ccedil;o</h3>
+                </a>
+                <a href="https://angulo.oxy.elotech.com.br/portal-contribuinte/emissao-certidoes" target="_blank">
+                    <h3>Certid&atilde;o municipal de d&eacute;bitos</h3>
+                </a>
+                <a href="http://www.cdw.fazenda.pr.gov.br/cdw/emissao/certidaoAutomatica" target="_blank">
+                    <h3>Certid&atilde;o Estadual</h3>
+                </a>
+                <a href="https://solucoes.receita.fazenda.gov.br/Servicos/certidaointernet/PJ/Emitir" target="_blank">
+                    <h3>Certid&atilde;o Federal</h3>
+                </a>
+                <a href="https://www.tst.jus.br/certidao1" target="_blank">
+                    <h3>Certid&atilde;o Trabalhista</h3>
+                </a>
+                <a href="https://consulta-crf.caixa.gov.br/consultacrf/pages/consultaEmpregador.jsf" target="_blank">
+                    <h3>Certid&atilde;o FGTS</h3>
+                </a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+
+    </div>
+</div><div class="container noticias">
+  <div class="row">
+    <div class="titulo col-xs-12">
+        <div class="alinhamento">
+            <span class="acessibilidade titulo-cabeca1 titulo-sublinhado">Di&aacute;rio de <b>NOT&Iacute;CIAS</b></span>
+            <div class="titulo-cabeca1-border"></div>
+        </div>
+    </div>
+    <div class="noticias-lista col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+      
+      <div class="noticias-destaque col-xs-12 col-sm-12 col-md-8 col-lg-8">
+        <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                      <div class="item" >
+              <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484126">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/gd_021226154339_reuniao_da_defesa_civil_em_florida_png.png" alt="Defesa Civil de Fl&oacute;rida re&uacute;ne secretarias municipais para fortalecer o atendimento &agrave; popula&ccedil;&atilde;o">
+                  <figcaption class="acessibilidade">Defesa Civil de Fl&oacute;rida re&uacute;ne secretarias municipais para fortalecer o atendimento &agrave; popula&ccedil;&atilde;o</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483816">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/gd_171126105259_gerador_reforca_saude_de_florida_png.png" alt="MAIS SEGURAN&Ccedil;A PARA OS SERVI&Ccedil;OS ESSENCIAIS DE SA&Uacute;DE">
+                  <figcaption class="acessibilidade">MAIS SEGURAN&Ccedil;A PARA OS SERVI&Ccedil;OS ESSENCIAIS DE SA&Uacute;DE</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483732">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/gd_121126102858_florida_em_obras_cidade_em_transformacao_3_png.png" alt="Prefeitura de Fl&oacute;rida lan&ccedil;a s&eacute;rie especial para apresentar obras e investimentos no munic&iacute;pio">
+                  <figcaption class="acessibilidade">Prefeitura de Fl&oacute;rida lan&ccedil;a s&eacute;rie especial para apresentar obras e investimentos no munic&iacute;pio</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483176">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/gd_191026114829_whatsapp_image_20261016_at_09_51_12_jpeg.jpeg" alt="Prefeitura de Fl&oacute;rida homenageia profissionais da educa&ccedil;&atilde;o com jantar especial pelo Dia dos Professores">
+                  <figcaption class="acessibilidade">Prefeitura de Fl&oacute;rida homenageia profissionais da educa&ccedil;&atilde;o com jantar especial pelo Dia dos Professores</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483052">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/gd_091026161146_whatsapp_image_20261008_at_16_26_55_jpeg.jpeg" alt="Semana das Crian&ccedil;as &eacute; marcada por alegria, divers&atilde;o e visitas do prefeito &agrave;s unidades de ensino de Fl&oacute;rida">
+                  <figcaption class="acessibilidade">Semana das Crian&ccedil;as &eacute; marcada por alegria, divers&atilde;o e visitas do prefeito &agrave;s unidades de ensino de Fl&oacute;rida</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481834">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/gd_060826085226_chatgpt_image_6_de_ago__de_2026_085211_png.png" alt="Fl&oacute;rida celebra nota 8,4 no IDEB e homenageia profissionais da Educa&ccedil;&atilde;o pelo resultado hist&oacute;rico">
+                  <figcaption class="acessibilidade">Fl&oacute;rida celebra nota 8,4 no IDEB e homenageia profissionais da Educa&ccedil;&atilde;o pelo resultado hist&oacute;rico</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481664">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/gd_290726101102_74893118010262156566629444105173246037182001n_jpg.jpg" alt="XVII Fest Fish encerra edi&ccedil;&atilde;o hist&oacute;rica e re&uacute;ne cerca de 13 mil pessoas durante as comemora&ccedil;&otilde;es dos 66 anos de Fl&oacute;rida">
+                  <figcaption class="acessibilidade">XVII Fest Fish encerra edi&ccedil;&atilde;o hist&oacute;rica e re&uacute;ne cerca de 13 mil pessoas durante as comemora&ccedil;&otilde;es dos 66 anos de Fl&oacute;rida</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481242">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/gd_060726133316_img4776_jpg.jpg" alt="1&ordf; Fest Fish Run re&uacute;ne atletas e fam&iacute;lias em manh&atilde; de esporte e integra&ccedil;&atilde;o em Fl&oacute;rida">
+                  <figcaption class="acessibilidade">1&ordf; Fest Fish Run re&uacute;ne atletas e fam&iacute;lias em manh&atilde; de esporte e integra&ccedil;&atilde;o em Fl&oacute;rida</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1480802">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/gd_180626110459_festfish_png.png" alt="XVII Fest Fish promete movimentar Fl&oacute;rida com tr&ecirc;s dias de shows, lazer e tradi&ccedil;&atilde;o">
+                  <figcaption class="acessibilidade">XVII Fest Fish promete movimentar Fl&oacute;rida com tr&ecirc;s dias de shows, lazer e tradi&ccedil;&atilde;o</figcaption>
+                </figure>
+              </a>
+            </div>
+                      <div class="item" >
+              <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1480800">
+                <figure>
+                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/gd_180626104428_fest_fish_run_png.png" alt="Fl&oacute;rida se prepara para entrar no mapa das corridas de rua com a 1&ordf; Fest Fish Run">
+                  <figcaption class="acessibilidade">Fl&oacute;rida se prepara para entrar no mapa das corridas de rua com a 1&ordf; Fest Fish Run</figcaption>
+                </figure>
+              </a>
+            </div>
+                    </div> 
+      </div>
+      
+      <div class="ultimas-noticias hidden-xs col-sm-12 col-md-4 col-lg-4">
+                <div class="item-ultimas col-xs-6 col-sm-6 col-md-12 col-lg-12 no-padding ajusta-ultimas-lateral0">
+          <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484144">
+            <figure>
+              <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/031226103432_frota_renovada_para_a_saude_municipal_png.png" alt="Fl&oacute;rida recebe nova van para fortalecer o transporte de pacientes">
+              <figcaption class="acessibilidade">Fl&oacute;rida recebe nova van para fortalecer o transporte de pacientes</figcaption>
+            </figure>
+          </a>
+        </div>
+                <div class="item-ultimas col-xs-6 col-sm-6 col-md-12 col-lg-12 no-padding ajusta-ultimas-lateral1">
+          <a href="https://florida.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482873">
+            <figure>
+              <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/011026152150_tc00207_jpg.JPG" alt="Prefeitura de Fl&oacute;rida apresenta contas do 2&ordm; quadrimestre de 2026 em Audi&ecirc;ncia P&uacute;blica">
+              <figcaption class="acessibilidade">Prefeitura de Fl&oacute;rida apresenta contas do 2&ordm; quadrimestre de 2026 em Audi&ecirc;ncia P&uacute;blica</figcaption>
+            </figure>
+          </a>
+        </div>
+              </div>
+      
+    </div>
+  </div>
+</div>
+
+
+<div class="row ultimas">
+    <div class="container">
+        <div class="titulo col-lg-12 col-md-12 hidden-sm hidden-xs" style="margin-bottom: 25px;">
+            <span class="acessibilidade">&Uacute;ltimas <strong class="acessibilidade">Not&iacute;cias</strong></span>
+        </div>
+
+        <div class="col-lg-3 ultimas-noticias2 hidden-sm hidden-xs">
+            
+                        <div class="col-xs-12 item-ultimas2 hidden0">
+                <a href="https://florida.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484144">
+                    <figure class="fig-ultimas">
+                        <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/031226103432_frota_renovada_para_a_saude_municipal_png.png" alt="Fl&oacute;rida recebe nova van para fortalecer o transporte de pacientes">
+                        <figcaption class="acessibilidade item-ultimas2">Fl&oacute;rida recebe nova van para fortalecer o transporte de pacientes</figcaption>
+                    </figure>
+                </a>
+            </div>
+                        <div class="col-xs-12 item-ultimas2 hidden1">
+                <a href="https://florida.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482873">
+                    <figure class="fig-ultimas">
+                        <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/011026152150_tc00207_jpg.JPG" alt="Prefeitura de Fl&oacute;rida apresenta contas do 2&ordm; quadrimestre de 2026 em Audi&ecirc;ncia P&uacute;blica">
+                        <figcaption class="acessibilidade item-ultimas2">Prefeitura de Fl&oacute;rida apresenta contas do 2&ordm; quadrimestre de 2026 em Audi&ecirc;ncia P&uacute;blica</figcaption>
+                    </figure>
+                </a>
+            </div>
+                        <div class="col-xs-12 item-ultimas2 hidden2">
+                <a href="https://florida.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482253">
+                    <figure class="fig-ultimas">
+                        <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/270826160652_whatsapp_image_20260827_at_12_16_04_2_jpeg.jpeg" alt="Capacita&ccedil;&atilde;o em Atendimento Pr&eacute;-Hospitalar aprimora prepara&ccedil;&atilde;o dos profissionais de sa&uacute;de de Fl&oacute;rida">
+                        <figcaption class="acessibilidade item-ultimas2">Capacita&ccedil;&atilde;o em Atendimento Pr&eacute;-Hospitalar aprimora prepara&ccedil;&atilde;o dos profissionais de sa&uacute;de de Fl&oacute;rida</figcaption>
+                    </figure>
+                </a>
+            </div>
+                        <div class="col-xs-12 item-ultimas2 hidden3">
+                <a href="https://florida.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482125">
+                    <figure class="fig-ultimas">
+                        <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12038/200826174340_jantar_dos_pais_2026_2_jpeg.jpeg" alt="Jantar especial re&uacute;ne pais em noite de confraterniza&ccedil;&atilde;o em Fl&oacute;rida">
+                        <figcaption class="acessibilidade item-ultimas2">Jantar especial re&uacute;ne pais em noite de confraterniza&ccedil;&atilde;o em Fl&oacute;rida</figcaption>
+                    </figure>
+                </a>
+            </div>
+            
+        </div>
+      <div class="botao-ver-todas col-xs-12 alinha-center">
+          <a href="https://florida.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOT&Iacute;CIAS</a>
+      </div>
+    </div>
+
+</div>
+
+<div class="row icones icones2 icones-margin" style="background-color: #F2F2F2 !important; margin-top: 50px;">
+    <div class="container icones icones2">
+
+        <div class="icones-centro2 alinhamento padding-icon-centro">
+            <a href="https://florida.eloweb.net/portaltransparencia/publicacoes/2179" target="_blank">
+                <div class="alinha-center" style="background: #FFF;">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">CONSELHOS MUNICIPAIS</span></figcaption>
+                </div>
+                <figure class="figure-height alinha-center" style="background:#3F689F;">
+                    <img class="img-icones" src="images/c_municipal.svg" alt="CONSELHOS MUNICIPAIS" title="CONSELHOS MUNICIPAIS">
+                </figure>
+            </a>
+        </div>
+        
+        <div class="icones-centro2 alinhamento padding-icon-centro">
+            <a href="https://florida.eloweb.net/portaltransparencia/1/publicacoes/1062">
+                <div style="background: #FFF;">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">MEDICAMENTOS</span></figcaption>
+                </div>
+                <figure class="figure-height alinha-center" style="background:#FF0000;">
+                    <img class="img-icones" src="images/ico_saude_1.svg" alt="CONSELHOS MUNICIPAIS" title="CONSELHOS MUNICIPAIS">
+                    <figcaption class="acessibilidade text-center"><span class="font-icon1-1-2">SA&Uacute;DE</span></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon-centro">
+            <a href="https://florida.eloweb.net/portaltransparencia/1/publicacoes/2203">
+                <div class="alinha-center" style="background: #FFF;">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">SECRETARIA DA SA&Uacute;DE INFORMA</span></figcaption>
+                </div>
+                <figure class="figure-height alinha-center" style="background:#C41E7C;">
+                    <img class="img-icones" src="images/ico_saude.svg" alt="CONSELHOS MUNICIPAIS" title="CONSELHOS MUNICIPAIS">
+                    <figcaption class="acessibilidade text-center"><span class="font-icon1-1-2">Hor&aacute;rio de<br> Atendimento das<br> Unidades de Sa&uacute;de</span></figcaption>
+                </figure>
+            </a>
+        </div>
+        
+        <div class="icones-centro2 alinhamento padding-icon-centro">
+            <a href="http://www.avsanegraph.com.br/av/flo/index.php" target="_blank">
+                <div class="alinha-center" style="background: #FFF;">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">DEPARTAMENTO DE &Aacute;GUA</span></figcaption>
+                </div>
+                <figure class="figure-height" style="background:#27ABD5;">
+                    <div class="alinha-center" style="margin-bottom: 5px;">
+                        <img class="img-icones" style="padding-top: 23px;" src="images/ico_agua_1.svg" alt="CONSELHOS MUNICIPAIS" title="CONSELHOS MUNICIPAIS">
+                        <figcaption class="acessibilidade text-center" style="padding-top: 10px;"><span class="font-icon1-1-2">Ag&ecirc;ncia Virtual</span></figcaption>
+                    </div>
+                    <p class="font-icon1-1-2">Imprima a sua segunda via aqui</p>
+                </figure>
+                
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon-centro">
+            <a href="http://177.185.208.85:34080/portal-contribuinte/inicio" target="_blank">
+                <div class="alinha-center" style="background: #FFF;">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">IPTU</span></figcaption>
+                </div>
+                <figure class="figure-height" style="background:#ccc;">
+                    <img class="img-icones" style="width: 88px; padding-top: 25px;" src="images/IPTU.png" alt="IPTU" title="IPTU">
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento padding-icon-centro">
+            <a href="https://florida.eloweb.net/portaltransparencia/publicacoes/2179" target="_blank">
+                <div class="alinha-center" style="background: #FFF;">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">CONSELHO TUTELAR</span></figcaption>
+                </div>
+                <figure class="figure-height alinha-center" style="background:#434753;">
+                    <img class="img-icones" src="images/ico_agua.svg" alt="CONSELHOS MUNICIPAIS" title="CONSELHOS MUNICIPAIS">
+                </figure>
+            </a>
+        </div>
+        
+        <div class="icones-centro2 alinhamento padding-icon-centro">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12038&sessao=0cbbab1fdfod0c">
+                <div class="alinha-center" style="background: #FFF;">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">PROGRAMA DE HABITA&Ccedil;&Atilde;O</span></figcaption>
+                </div>
+                <figure class="figure-height alinha-center" style="background:#007A25;">
+                    <img class="img-icones" src="images/ico_cohapar.svg" alt="CONSELHOS MUNICIPAIS" title="CONSELHOS MUNICIPAIS">
+                </figure>
+            </a>
+        </div>
+        <div class="icones-centro2 alinhamento padding-icon-centro">
+            <a href="http://177.185.208.85:34080/portaltransparencia/publicacoes/21">
+                <div class="alinha-center" style="background: #FFF;">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">COVID-19</span></figcaption>
+                </div>
+                <figure class="figure-height alinha-center" style="background:#1EC4B3;">
+                    <img class="img-icones" src="images/covid-19_2.svg" alt="CONSELHOS MUNICIPAIS" title="CONSELHOS MUNICIPAIS">
+                </figure>
+            </a>
+        </div>
+        
+        <div class="icones-centro2 alinhamento padding-icon-centro">
+            <a href="https://florida.pr.gov.br//index.php?sessao=b054603368hlb0">
+                <div class="alinha-center" style="background: #FFF;">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">PREVIS&Atilde;O DO TEMPO</span></figcaption>
+                </div>
+                <figure class="figure-height" style="background:#FFF;">
+                    <div id="cont_09f6b89b69b81b4e22255b42918dd750"><script type="text/javascript" async src="https://www.tempo.com/wid_loader/09f6b89b69b81b4e22255b42918dd750"></script></div>
+                </figure>
+            </a>
+        </div>
+        
+        <div class="icones-centro2 alinhamento padding-icon-centro">
+            <a href="http://webmail.florida.pr.gov.br/">
+                <div class="alinha-center" style="background: #FFF;">
+                    <figcaption class="icones-bottom acessibilidade text-center"><span class="font-icon1-1">ACESSO AO WEBMAIL</span></figcaption>
+                </div>
+                <figure class="figure-height alinha-center" style="background:#FF9100;">
+                    <img class="img-icones" src="images/ico_web.svg" alt="CONSELHOS MUNICIPAIS" title="CONSELHOS MUNICIPAIS">
+                </figure>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<!-- Modal -->
+<div id="medicamentos" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h4 class="modal-title">IRRF</h4>
+      </div>
+      <div class="modal-body">
+        <a href="https://florida.eloweb.net/portaltransparencia/1/publicacoes/1062">
+            <h3>MEDICAMENTOS - SA&Uacute;DE</h3>
+        </a>
+
+        <a href="http://www.controlemunicipal.com.br/inga/sistema/arquivos/12038/remume_florida.pdf" target="_blank">  
+            <h3>REMUME FL&Oacute;RIDA</h3>
+        </a>
+        <a href="http://www.controlemunicipal.com.br/inga/sistema/arquivos/12038/listagem_medicamentos_remume.pdf" target="_blank"> 
+            <h3>LISTAGEM MEDICAMENTOS REMUME</h3>
+        </a>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+<div class="row horario">
+
+    <div class="container">
+        <span class="acessibilidade">Hor&aacute;rio De Atendimento: De Segunda &agrave; Sexta - Das 07:30 &agrave;s 11:30 e das 13:00 &agrave;s 17:00 - Telefone: (44) 3136-0200 </span>
+    </div>
+
+</div><div class="row menu-rodape hidden-xs" style="padding-bottom: 25px;">
+
+    <div class="container">
+    
+        <div class="menurodape col-lg-2 col-md-2 col-sm-2 col-xs-2">
+            <span class="acessibilidade">Munic&iacute;pio</span>
+            <ul  class="acessibilidade">
+                
+                    <li>
+                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ncb0&id=1783">
+                            Hist&oacute;ria</a>
+                    </li>
+                                        
+                    <li>
+                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ncb0&id=1784">
+                            Bandeira / Bras&atilde;o / Hino</a>
+                    </li>
+                    
+            </ul>
+        </div>
+        <div class="menurodape col-lg-2 col-md-2 col-sm-2 col-xs-2">
+            <span class="acessibilidade">&nbsp;</span>
+            <ul  class="acessibilidade">
+                
+                    <li>
+                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ncb0&id=1787">
+                            O papel do executivo</a>
+                    </li>
+                                        
+                    <li>
+                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ncb0&id=1788">
+                            Vereadores</a>
+                    </li>
+                    
+            </ul>
+        </div>
+        
+        <div class="menurodape col-lg-2 col-md-2 col-sm-2 col-xs-2">
+            <span class="acessibilidade">Gest&atilde;o Atual</span>
+            <ul>
+                <li >
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368gab0" class="acessibilidade">Conhe&ccedil;a o Prefeito</a>
+                </li>
+
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368vvb0" class="acessibilidade">Composi&ccedil;&atilde;o da C&acirc;mara</a>
+                </li>
+                
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368gpb0" class="acessibilidade">Galeria de Prefeitos</a>
+                </li>
+            </ul>
+        </div>
+        
+        <div class="menurodape col-lg-2 col-md-2 col-sm-2 col-xs-2">
+            <span class="acessibilidade">Secretarias</span>
+            <ul>
+                                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2558" class="acessibilidade" target="_blank">Administra&ccedil;&atilde;o</a>
+                </li>
+                                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2560" class="acessibilidade" target="_blank">Agropecu&aacute;ria e Meio Ambiente</a>
+                </li>
+                                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2562" class="acessibilidade" target="_blank">Assist&ecirc;ncia Social</a>
+                </li>
+                                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=3624" class="acessibilidade" target="_blank">Controle Interno</a>
+                </li>
+                                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2561" class="acessibilidade" target="_blank">Educa&ccedil;&atilde;o, Cultura e Esportes</a>
+                </li>
+                                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=3732" class="acessibilidade" target="_blank">Gabinete</a>
+                </li>
+                                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2566" class="acessibilidade" target="_blank">Ind&uacute;stria Com&eacute;rcio e Turismo</a>
+                </li>
+                                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2563" class="acessibilidade" target="_blank">Obras, Via&ccedil;&atilde;o e Servi&ccedil;os Urbanos</a>
+                </li>
+                                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=3733" class="acessibilidade" target="_blank">Procuradoria Jur&iacute;dica</a>
+                </li>
+                                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368svb0&id=2559" class="acessibilidade" target="_blank">Sa&uacute;de</a>
+                </li>
+                            </ul>
+        </div>
+        <!-- SERVIÇOS MENU -->
+                <!-- SERVIÇOS MENU -->
+        <!-- <div class="menurodape col-lg-2 col-md-2 col-sm-2 col-xs-2">
+            <span class="acessibilidade">Servi&ccedil;os</span>
+            <ul>
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368elb0" class="acessibilidade">Institui&ccedil;&otilde;es de Ensino</a>
+                </li>
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368hlb0" class="acessibilidade">Hospitais e Postos</a>
+                </li> -->
+                                    <!-- <li>
+                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368b0" class="acessibilidade"></a>
+                    </li> -->
+                                    <!-- <li>
+                        <a href="https://florida.pr.gov.br//index.php?sessao=b054603368b0" class="acessibilidade"></a>
+                    </li> -->
+                            <!-- </ul>
+        </div>      -->
+
+        <div class="menurodape col-lg-2 col-md-2 col-sm-2 col-xs-2">
+            <span class="acessibilidade">Imprensa</span>
+            <ul>
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368zyb0" class="acessibilidade">Eventos</a>
+                </li>
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ipb0" class="acessibilidade">Informativos</a>
+                </li>
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368ppb0" class="acessibilidade">Galeria de Fotos</a>
+                </li>
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade">Not&iacute;cias</a>
+                </li>
+                
+                
+               
+                </ul>
+        </div>
+
+        <div class="menurodape col-lg-2 col-md-2 col-sm-2 col-xs-2">
+            <span class="acessibilidade">Contato</span>
+            <ul>
+                <li>
+                    <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12038&sessao=b054603368ctb0" class="acessibilidade">Fale Conosco</a>
+                </li>
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368fpb0" class="acessibilidade">Fale com o Prefeito</a>
+                </li>
+                <li>
+                    <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12038&sessao=c4b6de4c50uvc4" class="acessibilidade">Ouvidoria</a>
+                </li>
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368gfb0" class="acessibilidade">Controladoria Interna</a>
+                </li>
+                <li>
+                    <a href="https://florida.pr.gov.br//index.php?sessao=b054603368xab0" class="acessibilidade">Telefones da Prefeitura</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="alinha-center ouvidoria-btn">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12038&sessao=c4b6de4c50uvc4" target="_blank">
+                <img class="img-icones" style="width: 170px; height:36px;" src="https://florida.pr.gov.br//images/ico_ouvidoria.svg">
+            </a>
+        </div>
+
+    </div>
+
+</div><div class="row" style="background-color: #000066;">
+    <div class="container" style="border-top: 1px solid #707070;">
+        <div style="padding-top: 25px; padding-bottom: 25px;">
+            <figure class="logo-rodape alinhamento">
+                <img src="https://florida.pr.gov.br//images/logo_florida2.png">
+                <figcaption class="text-center titulo-info-rodape">Prefeitura do Munic&iacute;pio de Fl&oacute;rida - Rua S&atilde;o Pedro, 443 - Centro - CEP 86780-000<br> CNPJ: 75.772400/0001-14 - Fl&oacute;rida - Paran&aacute; - Brasil</figcaption>
+            </figure>
+        </div>
+    </div>
+    <div class="row horario2">
+
+        <div class="container">
+            <span class="acessibilidade texto-horario2">Hor&aacute;rio De Atendimento: De Segunda &agrave; Sexta - Das 07:30 &agrave;s 11:30 e das 13:00 &agrave;s 17:00 - Telefone: (44) 3136-0200 </span>
+        </div>
+
+    </div>
+</div>
+<div class="row downloadLogo">
+
+    <div class="container" style="border-top:1px solid #707070;padding-left: 0px;padding-top: 5px;padding-bottom: 5px;padding-right: 0px;">
+
+        <div class="downlogoatu col-md-12 col-sm-12 col-xs-12">
+
+            <div class="col-lg-8 col-md-8 col-sm-8 col-xs-8 no-padding">
+
+                <span class="acessibilidade">&Uacute;ltima atualiza&ccedil;&atilde;o do site:03/12/2026 10:56:32</span>
+
+            </div>
+            <div class="btn-mapa">
+               <a class="LinkMapa" href="http://florida.pr.gov.br/index.php?sessao=115499dbbbma11" style="text-decoration: none;" class="linkMapa">
+                <img class="imgMapa" src="https://florida.pr.gov.br//images/mapaflorida.svg" alt="Mapa">
+                <span class="mapaSite ">MAPA</span> 
+            </div>
+
+            <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4 no-padding">
+
+                <a href="http://ingadigital.com.br/" class="pull-right" target="_blank">
+
+                    <img class="img-responsive ajuste-logo-inga" src="https://florida.pr.gov.br//images/ico_inga_branca.svg">
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<style>
+    .titulo-info-rodape {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+        color: #fff !important;
+    }
+</style><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.florida.pr.gov.br/index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://florida.pr.gov.br//index.php?sessao=b054603368p0b0&id= -->
+        <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+        <script type="text/javascript" src="https://florida.pr.gov.br//js/jquery.min.js"></script>
+        <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+        <script type="text/javascript" src="https://florida.pr.gov.br//js/owl.carousel.min.js"></script>
+        <script type="text/javascript" src="https://florida.pr.gov.br//js/bootstrap.min.js"></script>
+        <script type="text/javascript" src="https://florida.pr.gov.br//js/bootstrap-dropdownhover.min.js"></script>
+        <script type="text/javascript" src="https://florida.pr.gov.br//js/inga_lightbox.js"></script>
+        <script type="text/javascript" src="https://florida.pr.gov.br//js/lightbox.js"></script>
+        <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+        <script type="text/javascript" src="https://florida.pr.gov.br//js/main.js"></script>
+        <script type="text/javascript" src="https://florida.pr.gov.br//js/alterar-contraste.js"></script>
+        <script src="https://florida.pr.gov.br//js/fonte.js"></script>
+        <script src="https://florida.pr.gov.br//cookie/caixa.js"></script>
+        <script type="text/javascript">
+            $(document).ready(function() {
+                $('#popup-modal_2').modal('show');
+                $('#popup-modal_1').modal('show');
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Pitangueiras</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="PITANGUEIRAS, PITANGUEIRAS" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pitangueiras.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://pitangueiras.pr.gov.br//assets/images/brasao.svg" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+
+
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/css/inga_css.css" />
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/css/uikit.min.css" />
+  <link href="https://pitangueiras.pr.gov.br//assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://pitangueiras.pr.gov.br//assets/css/animate.min.css" rel="stylesheet">
+  <link href="https://pitangueiras.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css" rel="stylesheet">
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&family=Roboto:wght@900&display=swap" rel="stylesheet">
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/css/conteudo-interno.css" />
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://pitangueiras.pr.gov.br//cookie/style.css">  
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://pitangueiras.pr.gov.br/assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://pitangueiras.pr.gov.br/assets/css/claro.css" title="1">
+  <style>
+    
+  </style>
+  <!-- ACESSIBILIDADE -->
+</head>
+
+<body onscroll="botaoLateral()">
+  <header>
+    <div class="div-botoes-laterais" id="div-botoes-laterais">
+  <a href="http://coronavirus.pitangueiras.pr.gov.br/" target="_blank">
+    <div class="div-botao-lateral">
+      <img class="img-botao-lateral" src="https://pitangueiras.pr.gov.br//assets/images/covid-19.png" alt="Covid-19">
+      <p class="p-botao-lateral">COVID-19</p>
+    </div>
+  </a>
+  <a href="http://dengue.pitangueiras.pr.gov.br/" target="_blank">
+    <div class="div-botao-lateral2">
+      <img class="img-botao-lateral" src="https://pitangueiras.pr.gov.br//assets/images/dengue.svg" alt="Dengue">
+      <p class="p-botao-lateral">PORTAL DA <br>DENGUE</p>
+    </div>
+  </a>
+  <a href="https://radardatransparencia.atricon.org.br/radar-da-transparencia-publica.html" target="_blank">
+    <div class="div-botao-lateral2">
+      <img class="img-botao-lateral" src="https://pitangueiras.pr.gov.br//assets/images/radar.svg" alt="Radar">
+      <p class="p-botao-lateral">RADAR DA <br>TRANSPAR&Ecirc;NCIA</p>
+    </div>
+  </a>
+</div>
+
+<style>
+.div-botoes-laterais {
+  position: fixed;
+  right: -40px;
+  top: 160px;
+  display: none;
+  z-index: 99;
+}
+.div-botao-lateral {
+  background-color: #f1f1f1;
+  width: 145px;
+  margin-top: 15px;
+  border-radius: 10px 0 0 10px;
+  height: 100px;
+}
+.div-botao-lateral2 {
+  background-color: #f1f1f1;
+  width: 145px;
+  margin-top: 40px;
+  border-radius: 10px 0 0 10px;
+  height: 100px;
+}
+
+.img-botao-lateral {
+  width: 45px;
+  margin: 9px 0 0 34px;
+}
+
+
+.p-botao-lateral{
+  width: 110px;
+  text-align: center;
+  margin: 6px 0 0 0;
+  font-size: 12px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+@media (max-width: 768px){
+  .div-botoes-laterais {
+    right: -60px;
+  }
+
+  .p-botao-lateral {
+    width: 85px !important;
+  }
+
+  .img-botao-lateral {
+    width: 40px !important;
+    margin: 9px 0 0 24px !important;
+  }
+
+  .div-botao-lateral {
+    width: 120px !important;
+    height: 90px !important;
+  }
+}
+
+</style>
+
+<script>
+  function botaoLateral() {
+    document.getElementById("div-botoes-laterais").style.display = "block";
+  }
+</script><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://pitangueiras.pr.gov.br//index.php?sessao=b054603368p0b0&id= -->
+<div class="cor-topo">
+    <div class="container topo">
+        <div class="row icones-topo">
+            <div class="location no-padding acessibilidade hidden-xs">
+                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                Av. Central, 408 - Centro - CEP:86613-000            </div>
+            <div class="telefone-email-topo no-padding hidden-xs">
+                <div class="telefone-topo acessibilidade ">
+                    <i class="fa fa-phone" aria-hidden="true"></i>
+                    <span>&nbsp;<strong>(43) 3257-1147</strong></span>
+                    <ul id="hidden">
+                    </ul>
+
+                </div>
+            </div>
+            <div class="email-topo acessibilidade hidden-sm hidden-xs">
+                <i class="fa fa-envelope" aria-hidden="true"></i>
+                ouvidoriageral@pitangueiras.pr.gov.br            </div>
+            <div class="acessibilidade-topo no-padding">
+                <div class="space"></div>
+                <div class="libras-topo  location-acessibilidade hidden-xs">
+                    <span class="dropVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                            <img src="https://pitangueiras.pr.gov.br//assets/images/libras.svg" alt="">
+                        </a>
+                        <div class="dropVlibras-content">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                            </a>
+                            <p class="infoVlibras">
+                                <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                            </p>
+                        </div>
+                </div>
+                </span>
+                <div class="font-topo location-AB">
+                    <button onClick="fonte('a');">A+</button>
+                    <button onClick="fonte('d');">A-</button>
+                </div>
+                <div class="contraste-topo">
+                    <button id="contrast"><i class="fa fa-adjust" aria-hidden="true"></i></button>
+                </div>
+                <div class="acessibilidade-icon hidden-sm">
+                    <i class="fa fa-wheelchair" aria-hidden="true"></i> Acessibilidade
+                </div>
+            </div>
+        </div>
+    </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    <div class="cor-fundo">
+  <div class="container topo-bandeira">
+    <div class="topo-pref">
+      <div class="logo-pref" uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+        <a href="https://pitangueiras.pr.gov.br/">
+          <img data-anima="bandeira" src="https://pitangueiras.pr.gov.br//assets/images/logo-pref.png" class="responsive-img" />
+        </a>
+      </div>
+      <div class="busca-redes">
+
+        <div id="conteudo-pesquisa" class="col-lg-10 col-md-10  hidden-sm hidden-xs" uk-scrollspy="cls: uk-animation-slide-left; delay: 800; repeat: false">
+
+          <form name="buscanews" action="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+            <div class="input-group">
+              <input type="text" class="acessibilidade form-control placeholder1" placeholder="Busca" id="ipt-pesquisa" name="busca" value="" title="Campo pesquisar">
+              <span class="input-group-addon">
+                <button class="fa fa-search" style="background:transparent;border:none;color: #c3b6b6;" aria-label="Pesquisar"></button>
+              </span>
+            </div>
+          </form>
+        </div>
+        <div class="pesquisa hidden-lg hidden-md hidden-xs">
+          <a href="#openModal">
+            <img src="https://pitangueiras.pr.gov.br//assets/images/procurar.svg">
+          </a>
+        </div>
+
+        <div class="rede-social col-lg-2" uk-scrollspy="cls: uk-animation-slide-left; delay: 1300; repeat: false">
+          <a href="https://www.facebook.com/prefpitangueiraspr" target="blank">
+          <img class="face" src="https://pitangueiras.pr.gov.br//assets/images/facebook.svg" alt="">
+          </a>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="openModal" class="modalDialog">
+    <div> <a href="#close" title="Close" class="close">X</a>
+
+      <div class="overlay-content">
+        <form name="buscanews" class="" action="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+          <div class="col-lg-12 busca">
+            <input type="text" class="input-text" placeholder="O que voc&ecirc; est&aacute; procurando?" name="search">
+            <button type="submit btn-default"><i class="fa fa-search" aria-hidden="true"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- <div class="modal fade" id="whats" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">TELEFONES PARA CONTATO</h5>
+        </div>
+        <div class="modal-body">
+          <li>(42) 3459-1109</li>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div> --><div class="fundo-container">
+    <div class="container">
+        <nav class="navbar navbar-default">
+            <div class="responsivo navbar-header hidden-lg hidden-md">
+                <a href="#openModal" class="btn hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i class="fa fa-search" aria-hidden="true" style="color: #000;"></i></a>
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+            <div class="dropdown collapse navbar-collapse no-padding" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav menu-topo-nav">
+                    <li class="dropdown home hidden-xs hidden-sm ">
+                        <a href=" https://pitangueiras.pr.gov.br/"><img src="https://pitangueiras.pr.gov.br//assets/images/home-page.svg"></img></a>
+                    </li>
+                    <li class="acessbilidade dropdown">
+                        <a href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">O Munic&iacute;pio <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessbilidade dropdown-menu" acessbilidade>
+                            
+                                    <li>
+                                        <a class="acessibilidade" href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ncb0&id=1371">
+                                            Hinos e Simbolos                                        </a>
+                                    </li>
+                            
+                                    
+                                    <li>
+                                        <a class="acessibilidade" href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ncb0&id=1885">
+                                            Hist&oacute;ria                                         </a>
+                                    </li>
+                            
+                                    
+                                    <li>
+                                        <a class="acessibilidade" href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ncb0&id=1373">
+                                            IDH                                        </a>
+                                    </li>
+                            
+                                    
+                                    <li>
+                                        <a class="acessibilidade" href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ncb0&id=1907">
+                                            Mapa do Munic&iacute;pio                                        </a>
+                                    </li>
+                                                        <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368ncb0">
+                                    Nossa cidade
+                                </a>
+                            </li>
+                            <li><a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Gest&atilde;o Atual <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessbilidade dropdown-menu">
+                            <li><a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+
+                            <li><a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li>
+                            <li>
+                                <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=1b17ee9f4ew81b&id_cliente=11973" target="_blank">Organograma</a>
+                            </li>
+                        </ul>
+                    </li>
+
+
+                    <li class="acessbilidade dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Secretarias <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessbilidade dropdown-menu">
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3594">Administra&ccedil;&atilde;o e Finan&ccedil;as</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3592">Agricultura</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3591">Assist&ecirc;ncia Social</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3669">Cultura e Turismo</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3670">Desenvolvimento Econ&ocirc;mico </a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3589">Educa&ccedil;&atilde;o</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3590">Esporte e Lazer</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3642">Fundo de Previd&ecirc;ncia</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3595">Jur&iacute;dica</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3593">Obras</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3672">Planejamento de Urbanismo </a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3588">Sa&uacute;de</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3976">Seguran&ccedil;a P&uacute;blica e Tr&acirc;nsito</a>
+
+                                </li>
+
+                                                            <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3596">SIC</a>
+
+                                </li>
+
+                                                    </ul>
+                    </li>
+
+
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Servi&ccedil;os<i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                                                            <li><a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368xab0">Telefones �teis</a></li>
+                                                            <li><a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368gub0">Guia Comercial</a></li>
+                                                            <li><a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a></li>
+                                                            <li><a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ptb0">Pontos Tur�sticos</a></li>
+                                                            <li><a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368cmb0">Conselhos Municipais</a></li>
+                                                            <li><a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=147454d93cod14&id_cliente=11973" target="_blank">Escala da Sa&uacute;de</a></li>
+                                                            <li><a href="http://pitangueiras.pr.gov.br/index.php?sessao=b054603368vib0" target="_blank">Carta de Servi&ccedil;os</a></li>
+                                                            <li><a href="https://pitangueiras.1doc.com.br/atendimento" target="_self">Protocolo Online</a></li>
+                                                            <li><a href="https://csg-portal-colaborador.app-csg.com.br/login" target="_blank">Portal do Consignado</a></li>
+                                                            <li><a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=3f038e760d3m3f&id_cliente=11973" target="_blank">Licita&ccedil;&otilde;es</a></li>
+                                                            <li><a href="http://pitangueiras.pr.gov.br/index.php?sessao=b054603368izb0" target="_blank">Oportunidade de Trabalho</a></li>
+                                                        <li>
+                                <a href="http://www.pitangueiras.pr.gov.br/index.php?sessao=b054603368b4b0"></i>Formul&aacute;rios</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Imprensa <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="acessibilidade dropdown-menu">
+                            <li>
+                                <a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368agb0"></i>&nbsp;Agenda Cultural</a>
+                            </li>
+
+                            <li>
+                                <a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368h5b0"></i>&nbsp;Eventos Hist&oacute;ricos</a>
+                            </li>
+
+                            <li>
+                                <a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ipb0"></i>&nbsp;Informativos</a>
+                            </li>
+
+                            <li>
+                                <a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368z5b0"></i></img>&nbsp;Galeria de Eventos</a>
+                            </li>
+
+                            <li>
+                                <a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368l0b0"></i>&nbsp;Galeria de V&iacute;deos</a>
+                            </li>
+
+                            <li>
+                                <a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368n5b0"></i>&nbsp;Not&iacute;cias</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" href="#" class="acessbilidade dropdown-toggle" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Contato <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="https://transparencia.betha.cloud/#/wXyFJvbQIsQayzjXlhTq6w==/acesso-informacao"></i>&nbsp;Lei de Acesso &agrave; Informa&ccedil;&atilde;o</a>
+                            </li>
+                            <li>
+                                <a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ctb0"></i>&nbsp;Fale Conosco</a>
+                            </li>
+                            <li>
+                                <a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368fpb0"></i>&nbsp;Fale com o Prefeito</a>
+                            </li>
+                            <li>
+                                <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=11973&sessao=6d4e437c9euv6d" target="_blank"></i>&nbsp;Ouvidoria</a>
+                            </li>
+                            <li>
+                                <a href="http://webmail.pitangueiras.pr.gov.br/"></i>&nbsp;Webmail</a>
+                            </li>
+                        </ul>
+
+                    </li>
+                    <div class="pesquisa hidden-xs hidden-lg">
+                        <a href="#openModal hidden-xs">
+                            <img src="https://pitangueiras.pr.gov.br//assets/images/procurar.svg">
+                        </a>
+                    </div>
+                </ul>
+
+            </div>
+
+
+
+
+
+            <div id="openModal" class="modalDialog">
+                <div> <a href="#close" title="Close" class="close">X</a>
+
+                    <div class="overlay-content">
+                        <form name="buscanews" class="" action="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+                            <div class="col-lg-12 busca">
+                                <input type="text" class="input-text" placeholder="O que voc&ecirc; est&aacute; procurando?" name="search">
+                                <button type="submit btn-default"><i class="fa fa-search" aria-hidden="true"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </div>
+</div><!-- Popup -->
+<style>
+.padding-teste1{
+    padding-right: 50% !important;
+}
+.padding-teste2{
+    padding-left: 50% !important;
+}
+
+@media screen and (min-width: 450px){
+	#modal-popup{
+		width: 100%;
+		object-fit: contain;
+		height: 680px;
+	}
+}
+
+</style>
+    
+
+    <div class="fundo-baner" uk-scrollspy="cls: uk-animation-slide-bottom; delay: 500; repeat: false">
+    <div class="container hidden-xs">
+                    <div id="banner-carousel" class="carousel slide" data-ride="carousel" data-anima="esquerda">
+                                <ol class="carousel-indicators">
+                                            <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                                            <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                                    </ol>
+
+                <div class="carousel-inner">
+                    
+                        <div class="item active" id="banner">
+                            <a href="">
+
+                                <!-- EXCLUIR ESSE DEPOIS QUE TERMINAR O SITE -->
+                                <!-- <img src="https://pitangueiras.pr.gov.br//assets/images/banner.png"> -->
+
+                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11973/010721163903_salas_de_vacinacao_png.png" title="Salas de Vacina&ccedil;ao" class="img-responsive" alt="Salas de Vacina&ccedil;ao">
+                            </a>
+                        </div>
+
+                    
+                        <div class="item " id="banner">
+                            <a href="">
+
+                                <!-- EXCLUIR ESSE DEPOIS QUE TERMINAR O SITE -->
+                                <!-- <img src="https://pitangueiras.pr.gov.br//assets/images/banner.png"> -->
+
+                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11973/010721151158_furafila_jpg_png.png" title="Fura-Filas" class="img-responsive" alt="Fura-Filas">
+                            </a>
+                        </div>
+
+                    
+                </div>
+            </div>
+            </div>
+</div>
+
+<div class="carousel-button-slider hidden-xs">
+    <a class="left-slider" href="#banner-carousel" data-slide="prev">
+        <img src="https://pitangueiras.pr.gov.br//assets/images/seta-esquerda.svg">
+    </a>
+    <a class="right-slider" href="#banner-carousel" data-slide="next">
+        <img src="https://pitangueiras.pr.gov.br//assets/images/seta-direita.svg">
+    </a>
+</div><div class="container div-icones-centro acessibilidade">
+  <div class="icones-centros">
+    <div class="div-icones ico-1">
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11973" target="__blank">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/transparencia.svg" alt="Transpar&ecirc;cia">
+          <p class="acessibilidade">Transpar&ecirc;cia</p>
+        </div>
+      </a>
+      <a href="https://transparencia.betha.cloud/#/wXyFJvbQIsQayzjXlhTq6w==/consulta/76779" target="__blank">
+        <div class="div-icone educacao">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/salario.svg" alt="Sal&aacute;rios">
+          <p class="acessibilidade">Sal&aacute;rios</p>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=3f038e760d3m3f&id_cliente=11973" target="__blank">
+        <div class="div-icone adm-financas">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/licitacoes.svg" alt="Licita&ccedil;&otilde;es">
+          <p class="acessibilidade">Licita&ccedil;&otilde;es</p>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11973&sessao=90167afbcclj90" target="__blank">
+        <div class="div-icone servicos">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/legislacao.svg" alt="Legisla&ccedil;&otilde;es">
+          <p class="acessibilidade">Legisla&ccedil;&otilde;es</p>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11973&sessao=b054603368csb0" target="__blank">
+        <div class="div-icone seguranca">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/concurso.svg" alt="Concursos">
+          <p class="acessibilidade">Concursos</p>
+        </div>
+      </a>
+      <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11973&sessao=b054603368b2b0" target="__blank">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/ouvidoria.svg" alt="ouvidoria">
+          <p class="acessibilidade">Ouvidoria</strong></p>
+        </div>
+      </a>
+      <a href="http://www.diariomunicipal.com.br/amp/pesquisar?fillgrid=true&municipio=&entidadeUsuaria=pitangueiras&titulo=&nome_orgao=&data_circulacao=" target="__blank">
+        <div class="div-icone esporte">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/diario.svg" alt="Di&aacute;rio Oficial">
+          <p class="acessibilidade">Di&aacute;rio Oficial</p>
+        </div>
+      </a>
+      <a class="acessibilidade" style="text-decoration: none!important; cursor: pointer;" data-toggle="modal" data-target="#Contra-cheque">
+        <div class="div-icone gabinete">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/contra-cheque.svg" alt="contra-cheque">
+          <p class="acessibilidade">Contra-Cheque</p>
+        </div>
+      </a>
+      <!-- <a href="http://18.229.19.79/pronimtb/tacitp/tac.asp"  target="__blank">
+        <div class="div-icone" >
+          <img src="https://pitangueiras.pr.gov.br/assets/images/tac.svg" alt="TAC">
+          <p class="acessibilidade">TAC</p>
+        </div>
+      </a> -->
+      <a href="https://salas-apps.pr.sebrae.com.br/consulta.php?cidade=287" target="__blank">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/sala_empre.svg" alt="Sala Empreendedor">
+          <p class="acessibilidade">Sala do Empreendedor</p>
+        </div>
+      </a>
+      
+
+      <a href="http://18.229.19.79/pronimtb/tacitp/itpc.asp" target="_blank">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/ITP-COVID.svg" alt="ITP-COVID">
+          <p class="acessibilidade">ITP-COVID</p>
+        </div>
+      </a>
+      <a href="http://pitangueiras.pr.gov.br/index.php?sessao=b054603368vib0" target="__blank">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/carta-servico.svg" alt="Carta de Servi&ccedil;os">
+          <p class="acessibilidade">Carta de Servi&ccedil;os</p>
+        </div>
+      </a>
+      
+      <!-- <a href="https://e-gov.betha.com.br/e-nota/login.faces" target="__blank"> -->
+      <a class="acessibilidade" style="text-decoration: none!important; cursor: pointer;" data-toggle="modal" data-target="#nfs-e">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/NFS.svg" alt="NFS-E">
+          <p class="acessibilidade">NFS-E</p>
+        </div>
+      </a>
+
+      <!-- <a href="http://18.229.19.79/nfse.portal/" target="__blank"> -->
+      <a href="https://e-gov.betha.com.br/livroeletronico2/02022-023/login.faces?lastUrl=/selecaodemodulo.faces" class="acessibilidade" style="text-decoration: none!important; cursor: pointer;" target="_blank">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/DESS.svg" alt="Iss">
+          <p class="acessibilidade">ISS Eletr&ocirc;nico</p>
+        </div>
+      </a>
+
+      <!-- <a href="http://18.229.19.79/certidao/index.php" target="__blank"> -->
+      <a class="acessibilidade" style="text-decoration: none!important; cursor: pointer;" data-toggle="modal" data-target="#Certidao">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/certidao.svg" alt="Certid&atilde;o Negativa<">
+          <p class="acessibilidade">Certid&atilde;o Negativa</p>
+        </div>
+      </a>
+
+      <!-- <a href="http://18.229.19.79/iptu/index.php" target="__blank"> -->
+        <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=l9z3LYjxQYFw5tADMReDzoZ4cVks6uI6" target="_blank">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/imposto.svg" alt="Impostos e Taxas">
+          <p class="acessibilidade">Impostos e Taxas</p>
+        </div>
+      </a>
+      <!-- <a href="http://18.229.19.79:8080/cidadao/servlet/br.com.cetil.ar.jvlle.hatendimento" target="__blank"> -->
+      <a class="acessibilidade" style="text-decoration: none!important; cursor: pointer;" data-toggle="modal" data-target="#Atendimento">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/atendimento.svg" alt="Atendimento Cidad&atilde;o">
+          <p class="acessibilidade">Atendimento Cidad&atilde;o</p>
+        </div>
+      </a>
+      <a href="https://e-gov.betha.com.br/cdweb/03114-368/main.faces;jsessionid=39CE07C47EFF6C32BE52AC40D3656501.p1node2" target="__blank">
+        <div class="div-icone">
+          <img src="https://pitangueiras.pr.gov.br/assets/images/cohapar.svg" alt="COHAPAR">
+          <p class="acessibilidade">Valida&ccedil;&atilde;o de<br>Documentos</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="nfs-e" role="dialog">
+  <div class="modal-dialog">
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h1 class="modal-title">
+          <center>Nota Fiscal Eletr&ocirc;nica</center>
+        </h1>
+      </div>
+      <div class="modal-body">
+        <h3><a href="https://www.nfse.gov.br/EmissorNacional/Login?ReturnUrl=%2fEmissorNacional" target="_blank">Emiss&atilde;o de Nota fiscal</a></h3><br>
+        <h3><a href="https://e-gov.betha.com.br/e-nota/login.faces" target="_blank">Emiss&atilde;o de guia de ISS</a></h3><br>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="DESS" role="dialog">
+  <div class="modal-dialog">
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h1 class="modal-title">
+          <center>Aviso</center>
+        </h1>
+      </div>
+      <div class="modal-body">
+        <h3>O sistema ISS Eletr&ocirc;nico se encontra em manutenção.</h3>
+        <br>
+        <h4>Em caso de dúvidas entre em contato no número: (43)3257-1143</h4>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="Certidao" role="dialog">
+  <div class="modal-dialog">
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h1 class="modal-title">
+          <center>Aviso</center>
+        </h1>
+      </div>
+      <div class="modal-body">
+        <h3><a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=l9z3LYjxQYFOD-At9eRP1fwh9ilshHJZ" target="_blank">Certid&atilde;o Negativa do Contribuinte</a></h3><br>
+        <h3><a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=l9z3LYjxQYFFs6Q81zXyTStyHox5HYRD" target="_blank">Certid&atilde;o Negativa da Empresa</a></h3><br>
+        <h3><a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=l9z3LYjxQYEgJbBfIAmnQElfnggmus6k" target="_blank">Certid&atilde;o Negativa de Im&oacute;vel</a></h3>
+        <br>
+        <h4>Em caso de dúvidas entre em contato no número: (43)3257-1143</h4>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="Impostos" role="dialog">
+  <div class="modal-dialog">
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h1 class="modal-title">
+          <center>Aviso</center>
+        </h1>
+      </div>
+      <div class="modal-body">
+        <h3>O sistema de Impostos e Taxas se encontra em manutenção.</h3>
+        <br>
+        <h4>Em caso de dúvidas entre em contato no número: (43)3257-1143</h4>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="Atendimento" role="dialog">
+  <div class="modal-dialog">
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h1 class="modal-title">
+          <center>Aviso</center>
+        </h1>
+      </div>
+      <div class="modal-body">
+        <h3>O sistema de Atendimento Cidad&atilde;o se encontra em manutenção.</h3>
+        <br>
+        <h4>Em caso de dúvidas entre em contato no número: (43)3257-1143</h4>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="Contra-cheque" role="dialog">
+  <div class="modal-dialog">
+    <!-- Modal content-->
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+        <h1 class="modal-title">
+          <center>Contra-Cheque</center>
+        </h1>
+      </div>
+      <div class="modal-body">
+        <h3><a href="https://minhafolha.betha.cloud/" target="_blank">Prefeitura Municipal de Pitangueiras</a></h3><br>
+        <h3><a href="http://minhafolha.betha.cloud/" target="_blank">Fundo de Previd&ecirc;ncia de Pitangueiras</a></h3><br>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="fundo-noticias">
+    <div class="container noticias acessibilidade">
+        <div class="titulo-noticia acessibilidade" uk-scrollspy="cls: uk-animation-slide-top; delay: 600; repeat: false">
+            <h1 class="acessibilidade"> Destaques da Semana </h1>
+        </div>
+        <div class="noticias-lista col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+            <div class="noticias-destaque col-xs-12 col-sm-12 col-md-12 col-lg-8 no-padding"  uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                            <div class="item img-container">
+                            <a href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368vfb0&id=1473660">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11973/gd_260825163108_credenciamento_paa_federal_jpg.jpg" alt="Prefeitura de Pitangueiras abre inscri&ccedil;&otilde;es para o Programa de Aquisi&ccedil;&atilde;o de Alimentos da Agricultura Familiar">
+                                    <figcaption class="acessibilidade">Prefeitura de Pitangueiras abre inscri&ccedil;&otilde;es para o Programa de Aquisi&ccedil;&atilde;o de Alimentos da Agricultura Familiar</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368vfb0&id=1472202">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11973/gd_020725075813_iguaracu_parana_card_cidadania_plena_editavel_jpg.jpg" alt="Justi&ccedil;a Eleitoral traz Projeto Cidadania Plena a Pitangueiras nos dias 8 e 9 de julho">
+                                    <figcaption class="acessibilidade">Justi&ccedil;a Eleitoral traz Projeto Cidadania Plena a Pitangueiras nos dias 8 e 9 de julho</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368vfb0&id=1471672">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11973/gd_" alt=" 1&ordf; CONFER&Ecirc;NCIA MUNICIPAL DAS CIDADES">
+                                    <figcaption class="acessibilidade"> 1&ordf; CONFER&Ecirc;NCIA MUNICIPAL DAS CIDADES</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368vfb0&id=1469677">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11973/gd_210325135906_concurso_publico_1080x1080_jpg.jpg" alt="Concurso P&uacute;blico">
+                                    <figcaption class="acessibilidade">Concurso P&uacute;blico</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+            <div class="ultimas-noticias col-xs-12 col-sm-12 col-md-12 col-lg-4" uk-scrollspy="cls: uk-animation-slide-right; delay: 300; repeat: false">
+                <div class="item-ultimas hidden-xs hidden-sm col-md-4 col-lg-4 no-padding">
+
+
+                    <div class="grid-ultimas">
+
+                        
+
+                            <div class="grid-img-0 img-container">
+                                <a href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368vfb0&id=1468893"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11973/210225085907_img0534_jpg.jpg" alt="">
+                                    <figcaption class="acessibilidade">Um dia de di&aacute;logo, participa&ccedil;&atilde;o e compromisso com a sa&uacute;de p&uacute;blica</figcaption>
+                                </a>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="ultimas">
+    <div class="container">
+        <div class="noticia-destaque-titulo"  uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+            <h1>&Uacute;ltimas Not&iacute;cias</h1>
+        </div>
+        <div class="noticias-destaques">
+            <div class="ultimas-noticias  no-padding">
+                <div class="item-ultimas-destaque hidden-xs  no-padding">
+
+
+                    <div class="grid-ultimas-destaque">
+
+                        
+
+                            <div class="grid-imagem-0 "  uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                                <a href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368vfb0&id=1471675"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11973/" alt="">
+                                    <figcaption class="acessibilidade">XIV CONFER&Ecirc;NCIA MUNICIPAL DE ASSIST&Ecirc;NCIA SOCIAL</figcaption>
+                                </a>
+                            </div>
+                        
+
+                            <div class="grid-imagem-1 "  uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                                <a href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368vfb0&id=1466179"><img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11973/110724090128_whatsapp_image_20240710_at_09_50_46_jpeg.jpeg" alt="">
+                                    <figcaption class="acessibilidade">Campanha de Inverno - O frio n&atilde;o espera</figcaption>
+                                </a>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="botao-ver-todas" uk-scrollspy="cls: uk-animation-slide-bottom; delay: 300; repeat: false">
+            <div class="custom-btn btn-10">
+                <a id="btn" href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOT&Iacute;CIAS</a>
+            </div>
+        </div>
+</div>
+
+<div class="div-acesso-rapido acessibilidade">
+    <div class="container">
+
+        <div class="outros-servicos">
+            <div class="div-links efeito-hover">
+
+                <a href="https://webmail.pitangueiras.pr.gov.br/" target="_blank">
+                    <div class="div-icone-baixo" uk-scrollspy="cls: uk-animation-slide-left; delay: 300; repeat: false">
+                        <img src="https://pitangueiras.pr.gov.br/assets/images/webmail.svg" alt="webmail">
+                        <p class="acessibilidade">WEBMAIL</p>
+                    </div>
+                </a>
+
+                <a href="https://transparencia.betha.cloud/#/7O3iAk-5T9UxMzojIt5iVg==" target="_blank" style="padding-bottom: 23px;" target="__blank" uk-scrollspy="cls: uk-animation-slide-left; delay: 400; repeat: false">
+                    <div class="div-icone-baixo">
+                        <img src="https://pitangueiras.pr.gov.br/assets/images/portal.svg" alt="PORTAL DA TRANSPARÊNCIA SAAE">
+                        <p class="acessibilidade">PORTAL DA TRANSPAR&Ecirc;NCIA SAAE</p>
+                    </div>
+                </a>
+
+                <a href="https://pitangueiras.1doc.com.br/atendimento" target="_blank" style="padding-bottom: 23px;" target="__blank" uk-scrollspy="cls: uk-animation-slide-left; delay: 500; repeat: false">
+                    <div class="div-icone-baixo">
+                        <img src="https://pitangueiras.pr.gov.br/assets/images/protocolo.svg" alt="PROTOCOLO ONLINE">
+                        <p class="acessibilidade">PROTOCOLO ONLINE</p>
+                    </div>
+                </a>
+
+                <a href="https://transparencia.betha.cloud/#/edX3Zuuum_FIFmxRGn9upg==" style="padding-bottom: 23px;" target="__blank" uk-scrollspy="cls: uk-animation-slide-left; delay: 600; repeat: false">
+                    <div class="div-icone-baixo">
+                        <img src="https://pitangueiras.pr.gov.br/assets/images/previdencia.svg" alt="FUNDO DE PREVIDÊNCIA">
+                        <p class="acessibilidade">PORTAL DA TRANSPAR&Ecirc;NCIA FUNDO DE PREVID&Ecirc;NCIA</p>
+                    </div>
+                </a>
+
+                <a href="https://www.beneficiossociais.caixa.gov.br/consulta/beneficio/04.01.00-00_00.asp" style="padding-bottom: 23px;" target="__blank" uk-scrollspy="cls: uk-animation-slide-right; delay: 900; repeat: false">
+                    <div class="div-icone-baixo">
+                        <img src="https://pitangueiras.pr.gov.br/assets/images/bolsa-familia.svg" alt="BOLSA FAMÍLIA">
+                        <p class="acessibilidade">BOLSA FAM&Iacute;LIA</p>
+                    </div>
+                </a>
+
+                <a href="http://18.229.19.79/pronimtb/index.asp?acao=1&item=1" style="padding-bottom: 23px;" target="__blank" uk-scrollspy="cls: uk-animation-slide-right; delay: 800; repeat: false">
+                    <div class="div-icone-baixo">
+                        <img src="https://pitangueiras.pr.gov.br/assets/images/contrato.svg" alt="CONTRATOS VIGENTES">
+                        <p class="acessibilidade">CONTRATOS VIGENTES</p>
+                    </div>
+                </a>
+                <a href="http://boletosaae.ddns.net:8080/gsan/exibirEmitirSegundaViaContaInternetAcessoGeralAction.do?acessoGeral=sim" style="padding-bottom: 23px;" target="__blank" uk-scrollspy="cls: uk-animation-slide-right; delay: 700; repeat: false">
+                    <div class="div-icone-baixo">
+                        <img src="https://pitangueiras.pr.gov.br/assets/images/agua.png" alt="SAAE<" >
+                        <p class="acessibilidade">2&ordf; VIA FATURA SAAE </p>
+                    </div>
+                </a>
+                <a href="https://pitangueiras.sisamhil.com.br/conta/login" style="padding-bottom: 23px;" target="__blank" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+                    <div class="div-icone-baixo">
+                        <img style="width: 45px;" src="https://pitangueiras.pr.gov.br/assets/images/gmus.svg" alt="GOVBR GOVERNANÇA BRASIL" >
+                        <p class="acessibilidade">GEST&Atilde;O MUNICIPAL DE SA&Uacute;DE</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+  </div>
+  <footer>
+    <div class="container-fluid bg-topo no-padding" data-anima="esquerda">
+    
+    <div class="cor-do-container">
+    <div class="row titulo-roda hidden-xs" style="none">
+    <a name="mapa-topo"></a><p>Hor&aacute;rio de atendimento: Segunda a Sexta-Feira, das 08hs &agrave;s 11:30hs e das 13hs &agrave;s 17hs</p>
+    </div>
+        <div class="topo-rodape container">
+            <div class="menu-rodape hidden-xs col-sm-12 col-md-12 col-lg-12 no-padding">
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                <ul>
+                        <li class="acessibilidade titulo-menu-rodape acessibilidade">Munic&iacute;pio</li>
+                                                        <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ncb0&id=1371">
+                                        Hinos e Simbolos                                    </a>
+                                </li>
+                                                        <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ncb0&id=1885">
+                                        Hist&oacute;ria                                     </a>
+                                </li>
+                                                        <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ncb0&id=1373">
+                                        IDH                                    </a>
+                                </li>
+                                                        <li>
+                                    <a class="acessibilidade" href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ncb0&id=1907">
+                                        Mapa do Munic&iacute;pio                                    </a>
+                                </li>
+                                                <li><a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368gpb0" target="_blank">Galeria de Prefeitos</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="acessibilidade titulo-menu-rodape acessibilidade">Gest&atilde;o Atual</li>
+                        <li><a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+                        <li><a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li>
+                        <li>
+                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=1b17ee9f4ew81b&id_cliente=11973" target="_blank">Organograma</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="secretaria col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="acessibilidade  titulo-menu-rodape acessibilidade">Secretarias</li>
+
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3594">Administra&ccedil;&atilde;o e Finan&ccedil;as</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3592">Agricultura</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3591">Assist&ecirc;ncia Social</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3669">Cultura e Turismo</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3670">Desenvolvimento Econ&ocirc;mico </a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3589">Educa&ccedil;&atilde;o</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3590">Esporte e Lazer</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3642">Fundo de Previd&ecirc;ncia</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3595">Jur&iacute;dica</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3593">Obras</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3672">Planejamento de Urbanismo </a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3588">Sa&uacute;de</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3976">Seguran&ccedil;a P&uacute;blica e Tr&acirc;nsito</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368svb0&id=3596">SIC</a>
+                            </li>
+                                            </ul>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="titulo-menu-rodape acessibilidade">Servi&ccedil;os</a></li>
+                                                    <li>
+                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=147454d93cod14&id_cliente=11973" target="_blank"> Escala da Sa&uacute;de</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="http://pitangueiras.pr.gov.br/index.php?sessao=b054603368vib0" target="_blank"> Carta de Servi&ccedil;os</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://pitangueiras.1doc.com.br/atendimento" target="_blank"> Protocolo Online</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="https://csg-portal-colaborador.app-csg.com.br/login" target="_blank"> Portal do Consignado</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=3f038e760d3m3f&id_cliente=11973" target="_blank"> Licita&ccedil;&otilde;es</a>
+                            </li>
+                                                    <li>
+                                <a class="acessibilidade" href="http://pitangueiras.pr.gov.br/index.php?sessao=b054603368izb0" target="_blank"> Oportunidade de Trabalho</a>
+                            </li>
+                                            </ul>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="titulo-menu-rodape acessibilidade">Imprensa</a></li>
+                        <li><a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368obb0">Galeria de Obras</a></li>
+                        <li><a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a></li>
+                        <li><a class="acessibilidade" href="https://pitangueiras.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-3 no-padding col-menu">
+                    <ul>
+                        <li class="titulo-menu-rodape acessibilidade">Contato</a></li>
+                        <li><a href="https://leideacesso.sistemas4r.com.br/login.aspx">&nbsp;e-SIC</a></li>
+                        <li><a href="https://pitangueiras.pr.gov.br//index.php?sessao=b054603368ctb0">&nbsp;Fale Conosco</a></li>
+                        <li><a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=11973&sessao=6d4e437c9euv6d" target="_blank">&nbsp;Ouvidoria</a></li>
+                        <li><a href="https://webmail.fernandespinheiro.pr.gov.br/">&nbsp;Webmail</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="colorir-container">
+  <div class="rodape-estilo" class="container-fluid att-download no-padding">
+    <div class="container no-padding">
+      <div class="rodape-estilo"  class="row no-padding" style="background-color:#FFFFFF;">
+        
+        <div>
+          <span class="text-center">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 17:04:13</span>
+        </div>
+
+        <div>
+             <span>Av. Central, 408 - Centro - CEP: 86613-000<span>
+        </div>
+
+        <div class="inga-digital ">
+          <div>
+            <a href="http://www.ingadigital.com.br" target="_blank">
+              <img src="https://pitangueiras.pr.gov.br/assets/images/inga-logo.svg" alt="Inga Digital">
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>  </footer>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://pitangueiras.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://pitangueiras.pr.gov.br//assets/js/main.js"></script>
+
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+
+  <!-- JS DE CONFIG CDNS -->
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- GOOGLE ANALITICS -->
+  <script>
+    (function(i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r;
+      i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date();
+      a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0];
+      a.async = 1;
+      a.src = g;
+      m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', '', 'auto');
+    ga('send', 'pageview');
+  </script>
+  <!-- GOOGLE ANALITICS -->
+
+  <!-- scripts-section lightbox-->
+  <!-- <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script> -->
+  <script type="text/javascript" src="https://pitangueiras.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://pitangueiras.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://pitangueiras.pr.gov.br//assets/flash/js/main.js"></script>
+  <!-- <script src="https://pitangueiras.pr.gov.br//assets/js/bootstrap.min.js"></script> -->
+  <script src="https://pitangueiras.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+  <script src="https://pitangueiras.pr.gov.br//assets/js/animacao.js"></script>
+  <script src="https://pitangueiras.pr.gov.br//cookie/caixa.js"></script> 
+  <!-- /end scripts-section lightbox-->
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://pitangueiras.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://pitangueiras.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+</body>
+
+</html>

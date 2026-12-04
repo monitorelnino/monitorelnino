@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Ivatuba</title>
+
+    <!-- JAVASCRIPT DO SITE -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://ivatuba.pr.gov.br//js/jquery.min.js"></script>
+    <!-- <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script> -->
+    <script type="text/javascript" src="https://ivatuba.pr.gov.br//js/jquery.flashy.min.js"></script>
+    <script src="https://ivatuba.pr.gov.br//js/calendario.js"></script>
+    <!-- JAVASCRIPT DO SITE -->
+
+    <!-- CONFIG META DO SITE -->
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Content-Language" content="PT-BR" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="Prefeitura, Prefeitura municipal de IVATUBA, IVATUBA" />
+    <meta name="author" content="Luiz Neto - Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+    <meta name="URL" content="http://www.pmivatuba.pr.gov.br/" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+    <meta name="document-distribution" content="Global" />
+    <!-- CONFIG META DO SITE -->
+
+    <!-- ICONE DA ABA DO NAVEGADOR -->
+    <link rel="icon" href="https://ivatuba.pr.gov.br//css/images/favicon.png" type="image/x-icon" />
+    <!-- ICONE DA ABA DO NAVEGADOR -->
+
+    <!-- CSS DE CONFIG CDNS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <!-- CSS DE CONFIG CDNS -->
+
+    <!-- FONTES DO SITE -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,300i,400,400i,500,500i,600,600i,700,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:300,400,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Oswald:400,500,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- FONTES DO SITE -->
+
+    <!-- CSS PADRAO -->
+    <link rel="stylesheet" type="text/css" href="https://ivatuba.pr.gov.br//css/lightbox.css">
+    <link rel="stylesheet" type="text/css" href="https://ivatuba.pr.gov.br//css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="https://ivatuba.pr.gov.br//css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" type="text/css" href="https://ivatuba.pr.gov.br//css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://ivatuba.pr.gov.br//css/owl.theme.default.min.css">
+    <link rel="stylesheet" type="text/css" href="https://ivatuba.pr.gov.br//css/inga_css.css" />
+    <!-- CSS PADRAO -->
+
+    <!-- UIkit CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.23.10/dist/css/uikit.min.css" />
+
+    <!-- UIkit JS -->
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.23.10/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.23.10/dist/js/uikit-icons.min.js"></script>
+
+    <!-- CSS DO LAYOUT -->
+    <!-- <link rel="stylesheet" type="text/css" media="screen" href="https://ivatuba.pr.gov.br/css/main.css"/> -->
+    <!-- <link rel="stylesheet" type="text/css" media="screen" href="https://ivatuba.pr.gov.br/css/main.css" /> -->
+    <link rel="stylesheet" type="text/css" href="https://ivatuba.pr.gov.br//css/calendario.css">
+
+    <!-- CSS DO LAYOUT -->
+
+    <!-- css lightbox -->
+    <!-- <link rel="stylesheet" type="text/css" href="css/style-light.css"> -->
+    <link rel="stylesheet" type="text/css" href="css/effect.css">
+    <link rel="stylesheet" type="text/css" href="css/flashy.min.css">
+    <link rel="stylesheet" type="text/css" href="https://ivatuba.pr.gov.br//css/7-galeria-video.css">
+    <link rel="stylesheet" type="text/css" href="https://ivatuba.pr.gov.br//cookie/style.css">
+    <!-- /end css lightbox -->
+    <link rel="stylesheet" type="text/css" href="https://ivatuba.pr.gov.br//css/conteudo-interno.css" />
+    <!-- SCRIPT DO MENU FLUTUANTE CONTATO -->
+    <script>
+        $(window).scroll(function(event) {
+            if ($(window).width() > "992") {
+                event.stopPropagation();
+                if ($(window).scrollTop() > '10' && $(window).scrollTop() <= '1910') {
+                    $('#menu-lateral').show('fade');
+                } else {
+                    $('#menu-lateral').hide('fade');
+                }
+            }
+        });
+    </script>
+    <!-- SCRIPT DO MENU FLUTUANTE CONTATO -->
+
+    <!-- ACESSIBILIDADE -->
+    <link rel="alternate stylesheet" href="https://ivatuba.pr.gov.br//css/escuro.css" title="2">
+    <link rel="alternate stylesheet" href="https://ivatuba.pr.gov.br//css/claro.css" title="1">
+    <!-- ACESSIBILIDADE -->
+
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+
+<body>
+
+    <div>
+        <div class="cookies-container" id="cookie">
+  <div class="container">
+    <div class="cookies-content">
+
+      <div>
+        <p class="info-cookie"> Este site ultiliza cookies e outras tecnologias semelhantes para
+          melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+          a politica de privacidade?</p>
+      </div>
+      <div class="cookies-pref">
+        <button class="cookies-save btn btn-warning">Sim</button>
+        <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+      </div>
+      <div class="politica">
+        <a href="https://ivatuba.pr.gov.br//index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+      </div>
+
+    </div>
+  </div>
+</div><div class="fundo_topo">
+    <div class="container container_topo">
+        <div class="controle_topo">
+            <a role="button" data-toggle="collapse" href="#collapseExample" aria-expanded="false" aria-controls="collapseExample" class="link_topo">
+                <img src="https://ivatuba.pr.gov.br//css/images/local.svg" alt="" class="img_topo">
+                <span class="t_topo acessibilidade">Rua Marechal Floriano, 797</span>
+            </a>
+
+            <a href="tel:(44) 3273-1161" target="_blank" class="link_topo">
+                <img src="https://ivatuba.pr.gov.br//css/images/phone.svg" alt="" class="img_topo">
+                <span class="t_topo acessibilidade">3940-0575</span>
+            </a>
+            <a href="" target="_blank" class="link_topo">
+                <img src="https://ivatuba.pr.gov.br//css/images/email.svg" alt="" class="img_topo">
+                <span class="t_topo acessibilidade">pmivatuba@ivatuba.pr.gov.br</span>
+            </a>
+            <div class="redes">
+                <button class="btn_redes" id="contrast"><img class="img-contraste acessibilidade" src="https://ivatuba.pr.gov.br//css/images/contraste.svg" alt=""></button>
+                <a uk-toggle href="#offcanvas-flip" class="btn_redes"><img src="https://ivatuba.pr.gov.br//css/images/cadeira.svg" alt=""></a>
+                <a href="https://www.facebook.com/prefeituradeivatuba" target="_blank" class="btn_redes"><img src="https://ivatuba.pr.gov.br//css/images/face.svg" alt=""></a>
+                <a href="https://www.instagram.com/prefdeivatuba/" target="_blank" class="btn_redes"><img src="https://ivatuba.pr.gov.br//css/images/insta.svg" alt=""></a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="collapse" id="collapseExample">
+    <div class="well localizacao">
+        <iframe class="maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7327.54209786136!2d-52.22227292891531!3d-23.619919199426747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ed3c9d74a0592b%3A0xe72851364f9285cf!2sIvatuba%2C%20PR%2C%2087130-000!5e1!3m2!1spt-BR!2sbr!4v1750172920795!5m2!1spt-BR!2sbr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</div>
+
+
+<div id="offcanvas-flip" uk-offcanvas="flip: true; overlay: true">
+    <div class="uk-offcanvas-bar">
+        <button class="uk-offcanvas-close" type="button" uk-close></button>
+        <hr style="margin-top: 10px;">
+        <h3>Acessibilidade</h3>
+        <div class="font-topo location-AB">
+            <button class="btnFonte" onClick="fonte('a');" title="Aumentar fonte dos textos" alt="Aumentar fonte dos textos"><strong>A+</strong></button>
+            <button class="btnFonte" onClick="fonte('d');" title="Diminuir fonte dos textos" alt="Diminuir fonte dos textos"><strong>A-</strong></button>
+            <button class="btnFonte" onClick="fonte('n');" title="Resetar fonte dos textos" alt="Resetar fonte dos textos"><strong>A</strong></button>
+            <span class="dropVlibras">
+                <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                    <img class="img-libras" src="https://ivatuba.pr.gov.br//css/images/libras.svg" alt="Libras">
+                </a>
+                <div class="dropVlibras-content">
+                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                        <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                    </a>
+                    <p class="infoVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                    </p>
+                </div>
+            </span>
+        </div>
+        <br>
+        <hr>
+        <div class="informa">
+            <ul class="uk-list">
+                <h3>Visualiza&ccedil;&atilde;o</h3>
+                <li>
+                    <p>Os seguintes recursos melhoram a visualiza&ccedil;&atilde;o das informa&ccedil;&otilde;es:</p>
+                </li>
+                <li>
+                    <p>Tamanho do texto</p>
+                </li>
+                <li>
+                    <p>Para recursos relacionados ao tamanho do texto, utilize os bot&otilde;es localizados na parte superior esquerda.</p>
+                </li>
+            </ul>
+            <ul class="uk-list">
+
+                <li>
+                    <p><strong>A+</strong> : Aumentar o tamanho do texto </p>
+                </li>
+                <li>
+                    <p><strong>A-</strong> : Diminuir o tamanho do texto </p>
+                </li>
+                <li>
+                    <p><strong>A</strong> : Reseta o tamanho do texto </p>
+                </li>
+                <hr>
+                <li>
+                    <h3>Alto-Contraste</h3>
+                    <p>Para o recurso de alto-contraste, utilize o bot&atilde;o localizado na parte superior direita.</p>
+                    <p><img class="img-contraste acessibilidade" src="https://ivatuba.pr.gov.br//css/images/noturno.png" alt=""> : Altera para tema escuro </p>
+
+                </li>
+                <hr>
+                <li>
+                    <h3>Libras</h3>
+                    <p>O conte&uacute;do do Portal da Transpar&ecirc;ncia est&aacute; acess&iacute;vel em Libras atrav&eacute;s do VLibras , o tradutor autom&aacute;tico da L&iacute;ngua Portuguesa para a L&iacute;ngua Brasileira de Sinais. Utilize o bot&atilde;o localizado na parte superior direita.</p>
+                    <p><img class="img-libras" src="https://ivatuba.pr.gov.br//css/images/libras.svg" alt="Libras"> : Traduzir o texto para Libras </p>
+
+                </li>
+                <hr>
+                <li>
+                    <h3>Navega&ccedil;&atilde;o</h3>
+                    <p>Para conhecer a estrutura de do site, utilize o mapa do site.</p>
+                    <a href="http://ivatuba.pr.gov.br//index.php?sessao=115499dbbbma11">
+                        <img class="img-libras" src="https://ivatuba.pr.gov.br//css/images/mapa_site.svg" alt="Libras">
+                        <span>Mapa Site</span>
+                    </a>
+
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<style>
+    .dropVlibras-content {
+        display: none;
+        position: absolute;
+        background-color: #f1f1f1;
+        padding: 10px;
+        box-shadow: 0px 1px 1px 0px rgb(0 0 0 / 20%);
+        z-index: 99;
+        width: 150px;
+    }
+
+    .dropVlibras-content a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .infoVlibras {
+        text-align: center;
+        margin: 3px 0 0 0;
+    }
+
+    .dropVlibras-content a {
+        color: black;
+        text-decoration: none;
+    }
+
+    a:focus,
+    a:hover {
+        color: #23527c;
+        text-decoration: underline;
+    }
+
+    a:active,
+    a:hover {
+        outline: 0;
+        text-decoration: auto;
+    }
+
+    .dropVlibras {
+        position: relative;
+        display: inline-block;
+    }
+
+    .dropVlibras:hover .dropVlibras-content {
+        display: block;
+    }
+
+    .dropVlibras-content {
+        display: none;
+        position: absolute;
+        background-color: #f1f1f1;
+        padding: 10px;
+        box-shadow: 0px 1px 1px 0px rgb(0 0 0 / 20%);
+        z-index: 99;
+    }
+
+    .dropVlibras-content a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .infoVlibras {
+        text-align: center;
+        margin: 3px 0 0 0;
+    }
+
+    .uk-offcanvas-close {
+        right: auto;
+        background: red;
+        border-radius: 50%;
+        bottom: auto;
+        padding: 5px;
+    }
+</style><div class="fundo_logo">
+    <div class="container container_logo">
+        <div class="controle_logo">
+            <a href="https://ivatuba.pr.gov.br/" class="linklogo">
+                <img src="https://ivatuba.pr.gov.br//css/images/logo_header.png" alt="logo site" class="img_logo">
+            </a>
+            <form class="form-pesquisa" name="buscanews" action="https://ivatuba.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                <div class="barra_pesquisa">
+                    <button class="btn-lupa">
+                        <img class="img_lupa" src="https://ivatuba.pr.gov.br//css/images/pesquisa.svg" alt="Lupa">
+                    </button>
+                    <input type="text" class="acessibilidade  placeholder1" id="ipt-pesquisa" placeholder="Noticias" name="busca" value="" title="Campo de pesquisa">
+                </div>
+            </form>
+        </div>
+    </div>
+</div><div class="fundo_menu">
+    <div class="container container_menu">
+        <nav class="navbar navbar-default fundoMenu">
+            <div class="container-fluid containerFluid">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <div class="navbar-header menuResponsivo">
+                    <button type="button" class="navbar-toggle collapsed bnt_responsivo" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <i class="fa fa-list-alt" aria-hidden="true"></i><span class="t_menu">MENU SITE</span>
+                    </button>
+                </div>
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse menuDrop" id="bs-example-navbar-collapse-1">
+                    <div class="controleMenu">
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="https://ivatuba.pr.gov.br/" id="t_menu">In&iacute;cio</a>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" id="t_menu" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">O Munic&iacute;pio<i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                                <ul class="dropdown-menu dropMenu">
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368ncb0&id=1452">Bandeira</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368ncb0&id=1451">Bras&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368ncb0&id=1446">Dados Gerais</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368ncb0&id=1445">Forma&ccedil;&atilde;o Administrativa</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368ncb0&id=1444">Hino</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368ncb0&id=1443">Hist&oacute;ria</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368ncb0&id=1447">Uma cidade especial</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                    </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" id="t_menu" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Gest&atilde;o Atual<i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                                <ul class="dropdown-menu dropMenu">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" id="t_menu" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Secretarias<i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                                <ul class="dropdown-menu dropMenu">
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1576">Administra&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1939">Agropecu&aacute;ria</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1582">Assist&ecirc;ncia Social</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1579">Educa&ccedil;&atilde;o e Cultura</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1580">Esporte e Lazer</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1577">Fazenda</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1575">Gabinete do Prefeito</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1584">Ind&uacute;stria e Com&eacute;rcio</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1585">Meio Ambiente e Turismo</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1578">Obras e Servi&ccedil;os</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                            <li class="li-submenu">
+                                            <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368svb0&id=1581">Sa&uacute;de</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+                                                                    </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" id="t_menu" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Servi&ccedil;os<i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                                <ul class="dropdown-menu dropMenu">
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368gfb0">Controladoria</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368avb0">Aniversariantes</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368gub0">Guia Comercial</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368a2b0">Links Úteis</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368xab0">Telefones Úteis</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=30&sessao=e2506cb56bode2" target="_blank"> Anexos de Leis</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://play.google.com/store/apps/details?id=com.oxycidadao&hl=pt_BR" target="_blank"> APP CIDAD&Atilde;O - ANDROID</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://apps.apple.com/br/app/oxy-cidad%C3%A3o/id1423609978" target="_blank"> APP CIDAD&Atilde;O - IOS</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://ivatuba.pr.gov.br/index.php?sessao=80b1f87b06ct80" target="_blank"> Assessoria de Imprensa</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=30&sessao=3b5881e5f3ph3b" target="_blank"> COHAPAR</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://ivatuba.sisamhil.com.br:8081/consultapaciente" target="_blank"> Estoque da Farm&aacute;ca Municipal</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://ivatuba.sisamhil.com.br:8081/consultapaciente" target="_blank"> Fila de Espera</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.ivatuba.pr.gov.br/intranet.html" target="_blank"> Intranet</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://192.168.0.3:8088/portaltransparencia" target="_blank"> Intranet Fundo de Previd&ecirc;ncia</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=3b847f6096lj3b&ntipo=3,4,5,18,19,20,22,23,32&id_cliente=1005" target="_blank"> Legisla&ccedil;&atilde;o</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://186.209.176.200:8080/WebEloProtocolo/" target="_blank"> protocolo web</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://saudetransparente.amhil.com.br:8082" target="_blank"> Sa&uacute;de Transparente</a>
+                                        </li>
+                                        <li role="separator" class="divider"></li>
+
+                                    
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav">
+                            <li class="dropdown">
+                                <a href="#" id="t_menu" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Imprensa<i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                                <ul class="dropdown-menu dropMenu">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368agb0">Agenda Cultural</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <ul class="nav navbar-nav navbar-right">
+                            <li class="dropdown">
+                                <a href="#" id="t_menu" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Contato<i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                                <ul class="dropdown-menu dropMenu">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368ctb0">Fale Conosco</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div><!-- /.navbar-collapse -->
+            </div><!-- /.container-fluid -->
+        </nav>
+    </div>
+</div>    </div>
+
+    <div class="conteudo-interno">
+        <!-- Popup -->
+<div class="fundo_acesso">
+    <div class="container container_acesso">
+        <div class="controle_acesso ">
+            <div class="tituloAcesso hidden-xs">
+                <p class="t_acess">ACESSO</p>
+                <p class="t_acess2">R&Aacute;PIDO</p>
+                <div class="barra"></div>
+            </div>
+            <!-- <img src="https://ivatuba.pr.gov.br//css/images/logo_acesso.png" alt="imagem acesso" class="img_acesso">  -->
+            <img src="https://ivatuba.pr.gov.br//css/images/ivatuba.png" alt="imagem acesso" class="img_acesso" style="width: 620px; ">
+        </div>
+
+        <!-- ACESSO RAPIDO -->
+        <div class="controle_icones hidden-xs">
+            <a href="https://conectagestao360-amber.vercel.app/conecta-gestao-ivatuba-protegida.html" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/dfsss.svg" style="width: 40px;" alt="radar" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Defesa<br>Civil Ivatuba</p>
+            </a>
+            <a href="https://ivatuba.pr.gov.br//index.php?sessao=96cd86205ad196" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/diario.svg" alt="diario" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Di&aacute;rio Oficial</p>
+            </a>
+            <a data-toggle="modal" data-target="#Transparencia" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/transparencia.svg" alt="Transparencia" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Portal da<br>Transpar&ecirc;ncia</p>
+            </a>
+            <a data-toggle="modal" data-target="#Licitacao" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/licitacoes.svg" alt="Licitacao" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Licita&ccedil;&otilde;es<br>Municipais</p>
+            </a>
+            <a data-toggle="modal" data-target="#leis" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/leis.svg" alt="leis" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Leis Municipais</p>
+            </a>
+            <a href="https://ivatuba.oxy.elotech.com.br/portal-contribuinte/inicio" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/tributos.svg" alt="tributos" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Tributos Municipais</p>
+            </a>
+            <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368dwb0" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/concurso.svg" alt="concurso" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Corcursos e PSS</p>
+            </a>
+            <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368ctb0" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/ouvidoria1.svg" alt="ouvidoria" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Ouvidoria<br>Municipal</p>
+            </a>
+            <a href="https://ivatuba.pr.gov.br//index.php?sessao=a8555a2955pda8" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/diretor.svg" alt="planoDiretor" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Plano Diretor</p>
+            </a>
+            <a href="https://ivatuba.oxy.elotech.com.br/iss/home" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/nfe.svg" alt="nfe" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">NFE</p>
+            </a>
+            <a href="https://openid.oxy.elotech.com.br/auth/realms/OxyElotech/protocol/openid-connect/auth?client_id=itbi-cidadao&redirect_uri=https%3A%2F%2Fivatuba.oxy.elotech.com.br%2Fcidadao%2F&state=bc2589d0-81b8-41e9-857e-573965b5002f&response_mode=fragment&response_type=code&scope=openid" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/nfe.svg" alt="Itbi" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">ITBI WEB</p>
+            </a>
+            <a data-toggle="modal" data-target="#saude" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/saude.svg" alt="saude" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Portal Sa&uacute;de</p>
+            </a>
+            <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368elb0" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/ensino.svg" alt="educacao" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Institui&ccedil;&otilde;es de Ensino</p>
+            </a>
+            <!-- <a href="http://ivatuba.educaplus.com.br:8082/" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/educacao.svg" alt="educacao" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Portal Educa&ccedil;&atilde;o</p>
+            </a> -->
+            <a href="https://radardatransparencia.atricon.org.br/" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/radar.svg" alt="radar" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Radar da<br>Transpar&ecirc;ncia</p>
+            </a>
+            <a href="https://ivatuba.actuary.com.br/portal/login.php" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/previdencia.svg" alt="radar" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Fundo de <br>Previd&ecirc;ncia</p>
+            </a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScnH1KDHyRff8g9hu3uTd975mw2bMMT3mUVB2ruHLtsjNL2lQ/viewform?usp=header" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/formulario.png" style="width: 40px;" alt="radar" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Cadastro de Fornecedores Locais</p>
+            </a>
+            <a data-toggle="modal" data-target="#Holerite" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/holerite.svg" style="width: 40px;" alt="radar" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Holerite Online</p>
+            </a>
+            <a data-toggle="modal" data-target="#controleInterno" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/controle_interno.svg" style="width: 40px;" alt="radar" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Controladoria<br>Interna</p>
+            </a>
+            <a href="https://ivatuba.pr.gov.br/index.php?sessao=b054603368agb0" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/cultura.svg" style="width: 40px;" alt="radar" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Agenda<br>Cultural</p>
+            </a>
+        </div>
+        <div class="controle_responsivo">
+    <button class="uk-button uk-button-default uk-margin-small-right hidden-lg hidden-md hidden-sm btn_acesso" type="button" uk-toggle="target: #offcanvas-usage">
+        <div class="tituloAcesso">
+            <p class="t_acess">ACESSO</p>
+            <p class="t_acess2">R&Aacute;PIDO</p>
+            <div class="barra"></div>
+        </div>
+    </button>
+</div>
+
+<div id="offcanvas-usage" uk-offcanvas>
+    <div class="uk-offcanvas-bar">
+        <button class="uk-offcanvas-close" type="button" uk-close></button>
+        <h3>ACESSO R&Aacute;PIDO</h3>
+        <div class="controle_icones">
+            <a href="https://ivatuba.pr.gov.br//index.php?sessao=96cd86205ad196" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/diario.svg" alt="diario" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Di&aacute;rio Oficial</p>
+            </a>
+            <a data-toggle="modal" data-target="#Transparencia" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/transparencia.svg" alt="Transparencia" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Portal da<br>Transpa&ecirc;ncia</p>
+            </a>
+            <a data-toggle="modal" data-target="#Licitacao" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/licitacoes.svg" alt="Licitacao" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Licita&ccedil;&otilde;es<br>Municipais</p>
+            </a>
+            <a data-toggle="modal" data-target="#leis" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/leis.svg" alt="leis" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Leis Municipais</p>
+            </a>
+            <a href="https://ivatuba.eloweb.net/portal-contribuinte/inicio" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/tributos.svg" alt="tributos" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Tributos Municipais</p>
+            </a>
+            <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368dwb0" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/concurso.svg" alt="concurso" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Corcursos e PSS</p>
+            </a>
+            <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368ctb0" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/ouvidoria1.svg" alt="ouvidoria" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Ouvidoria<br>Municipal</p>
+            </a>
+            <a href="https://ivatuba.pr.gov.br//index.php?sessao=a8555a2955pda8" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/diretor.svg" alt="planoDiretor" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Plano Diretor</p>
+            </a>
+            <a href="https://ivatuba.oxy.elotech.com.br/iss/home" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/nfe.svg" alt="nfe" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">NFE</p>
+            </a>
+            <a href="https://openid.oxy.elotech.com.br/auth/realms/OxyElotech/protocol/openid-connect/auth?client_id=itbi-cidadao&redirect_uri=https%3A%2F%2Fivatuba.oxy.elotech.com.br%2Fcidadao%2F&state=bc2589d0-81b8-41e9-857e-573965b5002f&response_mode=fragment&response_type=code&scope=openid" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/nfe.svg" alt="Itbi" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">ITBI WEB</p>
+            </a>
+            <a data-toggle="modal" data-target="#saude" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/saude.svg" alt="saude" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Portal Sa&uacute;de</p>
+            </a>
+            <a href="http://ivatuba.educaplus.com.br:8082/" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/educacao.svg" alt="educacao" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Portal Educa&ccedil;&atilde;o</p>
+            </a>
+            <a href="https://radardatransparencia.atricon.org.br/" target="_blank" class="linkAcesso">
+                <img src="https://ivatuba.pr.gov.br//css/images/radar.svg" alt="radar" class="imgAcesso">
+                <p class="t_iconeAcesso acessibilidade">Radar da<br>Transpar&ecirc;ncia</p>
+            </a>
+        </div>
+    </div>
+</div>
+<style>
+    .btn_acesso {
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        border: solid 2px #083470;
+    }
+
+    .controle_responsivo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .uk-button {
+        padding: 1rem;
+        border-radius: 8px;
+    }
+</style>    </div>
+</div>
+
+<div class="modal fade" id="Transparencia" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">Portal da Transpar&ecirc;ncia</h4>
+            </div>
+            <div class="modal-body">
+                <a href="https://ivatuba.oxy.elotech.com.br/portaltransparencia/1/" target="_blank">
+                    <h3>Portal da Prefeitura</h3>
+                </a>
+                <a href="https://ivatuba.eloweb.net/portaltransparencia/2/" target="_blank">
+                    <h3>Portal do Fundo de Previd&ecirc;ncia</h3>
+                </a>
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="Licitacao" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">Licita&ccedil;&otilde;es</h4>
+            </div>
+            <div class="modal-body">
+                <a href="https://ivatuba.oxy.elotech.com.br/portaltransparencia/1/licitacoes/?entidade=1" target="_blank">
+                    <h3>Licita&ccedil;&otilde;es Municipais</h3>
+                </a>
+                <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368ipb0" target="_blank">
+                    <h3>Manifesta&ccedil;&otilde;es de interesse</h3>
+                </a>
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="leis" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">Leis</h4>
+            </div>
+            <div class="modal-body">
+                <a href="https://leismunicipais.com.br/legislacao-municipal/3315/leis-de-ivatuba/" target="_blank">
+                    <h3>Leis Municipais</h3>
+                </a>
+                <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=3b847f6096lj3b&ntipo=3,4,5,18,19,20,22,23,32&id_cliente=1005" target="_blank">
+                    <h3>Legisla&ccedil;&atilde;o</h3>
+                </a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="saude" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">Sa&uacute;de</h4>
+            </div>
+            <div class="modal-body">
+                <a href="http://ivatuba.sisamhil.com.br:8082/" target="_blank">
+                    <h3>Sa&uacute;de</h3>
+                </a>
+                <a href="http://ivatuba.sisamhil.com.br:8081/consultalistadeespera" target="_blank">
+                    <h3>Fila de Espera</h3>
+                </a>
+                <a href="http://ivatuba.sisamhil.com.br:8081/consultapaciente" target="_blank">
+                    <h3>Consulta de Estoque da Farm&aacute;cia</h3>
+                </a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="controleInterno" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">Controladoria Interna</h4>
+            </div>
+            <div class="modal-body">
+
+                <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368ixb0&id=4109" target="_blank">
+                    <h3>Plano de auditorias</h3>
+
+                </a>
+                <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368ixb0&id=4110" target="_blank">
+                    <h3>Relat&oacute;rio de auditorias</h3>
+
+                </a>
+                <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368ixb0&id=4111" target="_blank">
+                    <h3>Manual de auditoria interna</h3>
+
+                </a>
+                <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368ixb0&id=4112" target="_blank">
+                    <h3>Realiza&ccedil;&atilde;o de Autorias Internas</h3>
+
+                </a>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo_noticias">
+    <div class="container container_noticias">
+        <div class="t_noticias">
+            <h1 class="tituloNoticias">NOT&Iacute;CIAS</h1>
+            <div class="barra"></div>
+        </div>
+        <div class="controle_noticias">
+            <div class="controle_destaque">
+                <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag destaque">
+                                            <div class="item item_container">
+                            <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484071">
+                                <div class="controleDestaque">
+                                                                        <div class="titulosDestaque">
+                                        <p class="acessibilidade tituloData">Ter&ccedil;a-feira, 01 de dezembro de 2026</p>
+                                        <p class="acessibilidade tituloDestaque"> IVATUBA VIVEU UMA GRANDE FESTA DO ESPORTE! </p>
+                                    </div>
+                                    <img class="item-destaque imgDestaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/gd_011226091552_1_png.png" alt=" IVATUBA VIVEU UMA GRANDE FESTA DO ESPORTE! ">
+                                </div>
+                            </a>
+                        </div>
+                                            <div class="item item_container">
+                            <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483250">
+                                <div class="controleDestaque">
+                                                                        <div class="titulosDestaque">
+                                        <p class="acessibilidade tituloData">Quarta-feira, 21 de outubro de 2026</p>
+                                        <p class="acessibilidade tituloDestaque"> Homenagem especial ao Dia dos Professores! </p>
+                                    </div>
+                                    <img class="item-destaque imgDestaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/gd_211026111550_site_5_png.png" alt=" Homenagem especial ao Dia dos Professores! ">
+                                </div>
+                            </a>
+                        </div>
+                                            <div class="item item_container">
+                            <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483237">
+                                <div class="controleDestaque">
+                                                                        <div class="titulosDestaque">
+                                        <p class="acessibilidade tituloData">Quarta-feira, 21 de outubro de 2026</p>
+                                        <p class="acessibilidade tituloDestaque">Conscientiza&ccedil;&atilde;o sobre o Dia da &Aacute;rvore!</p>
+                                    </div>
+                                    <img class="item-destaque imgDestaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/gd_211026102224_site_4_png.png" alt="Conscientiza&ccedil;&atilde;o sobre o Dia da &Aacute;rvore!">
+                                </div>
+                            </a>
+                        </div>
+                                            <div class="item item_container">
+                            <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483234">
+                                <div class="controleDestaque">
+                                                                        <div class="titulosDestaque">
+                                        <p class="acessibilidade tituloData">Quarta-feira, 21 de outubro de 2026</p>
+                                        <p class="acessibilidade tituloDestaque">Fanfarra Municipal celebra a Independ&ecirc;ncia do Brasil!</p>
+                                    </div>
+                                    <img class="item-destaque imgDestaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/gd_211026101146_site_3_png.png" alt="Fanfarra Municipal celebra a Independ&ecirc;ncia do Brasil!">
+                                </div>
+                            </a>
+                        </div>
+                                            <div class="item item_container">
+                            <a href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483231">
+                                <div class="controleDestaque">
+                                                                        <div class="titulosDestaque">
+                                        <p class="acessibilidade tituloData">Quarta-feira, 21 de outubro de 2026</p>
+                                        <p class="acessibilidade tituloDestaque">Assinatura do Termo de Execu&ccedil;&atilde;o Cultural!</p>
+                                    </div>
+                                    <img class="item-destaque imgDestaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/gd_211026095556_site_2_png.png" alt="Assinatura do Termo de Execu&ccedil;&atilde;o Cultural!">
+                                </div>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+            <div class="controle_especiais">
+                                    <a class="link_especiais t-0" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482683">
+                                                <img class="imgUltimas t-0 " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/210926105744_convite_especial_7_png.png" alt="QUANDO TODO MUNDO FAZ A SUA PARTE, A CIDADE FICA AINDA MELHOR!">
+                        <div class="titulosUltimas">
+                            <p class="acessibilidade ultimasData t-0 ">Segunda-feira, 21 de setembro de 2026</p>
+                            <p class="acessibilidade tituloUltimas t-0 ">QUANDO TODO MUNDO FAZ A SUA PARTE, A CIDADE FICA AINDA MELHOR!</p>
+                            <p class="acessibilidade ultimasArtigo t-0 ">&nbsp;
+
+Na sexta-feira, 18 de setembro, Ivatuba se uniu em uma grande a&ccedil;&atilde;o em comemora&ccedil;&atilde;o ao Dia Mundial da Limpeza!&nbsp;
+
+Servidores p&uacute;blicos,...</p>
+                        </div>
+                    </a>
+                                    <a class="link_especiais t-1" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482137">
+                                                <img class="imgUltimas t-1 " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/210826111211_whatsapp_image_20260821_at_11_10_17_jpeg.jpeg" alt="UM DIA HIST&Oacute;RICO PARA IVATUBA!">
+                        <div class="titulosUltimas">
+                            <p class="acessibilidade ultimasData t-1 ">Sexta-feira, 21 de agosto de 2026</p>
+                            <p class="acessibilidade tituloUltimas t-1 ">UM DIA HIST&Oacute;RICO PARA IVATUBA!</p>
+                            <p class="acessibilidade ultimasArtigo t-1 ">Dando in&iacute;cio a uma obra que representa um marco para a infraestrutura rural do nosso munic&iacute;pio: a pavimenta&ccedil;&atilde;o da Estrada Col&ocirc;nia Mineira, a primeira estrada rural...</p>
+                        </div>
+                    </a>
+                                    <a class="link_especiais t-2" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482005">
+                                                <img class="imgUltimas t-2 " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/140826155202_1_png.png" alt="Secretaria de Educa&ccedil;&atilde;o e Cultura inicia a instala&ccedil;&atilde;o das Salas Interativas">
+                        <div class="titulosUltimas">
+                            <p class="acessibilidade ultimasData t-2 ">Sexta-feira, 14 de agosto de 2026</p>
+                            <p class="acessibilidade tituloUltimas t-2 ">Secretaria de Educa&ccedil;&atilde;o e Cultura inicia a instala&ccedil;&atilde;o das Salas Interativas</p>
+                            <p class="acessibilidade ultimasArtigo t-2 ">A Secretaria de Educa&ccedil;&atilde;o e Cultura d&aacute; in&iacute;cio as instala&ccedil;&otilde;es das salas de aulas interativas na rede municipal de educa&ccedil;&atilde;o, elas contam com telas...</p>
+                        </div>
+                    </a>
+                                    <a class="link_especiais t-3" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481102">
+                                                <img class="imgUltimas t-3 " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/010726082934_site_4_png.png" alt="Secretaria de Educa&ccedil;&atilde;o e Cultura realizou entrevista com o primeiro prefeito da cidade">
+                        <div class="titulosUltimas">
+                            <p class="acessibilidade ultimasData t-3 ">Quarta-feira, 01 de julho de 2026</p>
+                            <p class="acessibilidade tituloUltimas t-3 ">Secretaria de Educa&ccedil;&atilde;o e Cultura realizou entrevista com o primeiro prefeito da cidade</p>
+                            <p class="acessibilidade ultimasArtigo t-3 ">Secretaria de Educa&ccedil;&atilde;o e Cultura de Ivatuba iniciou no dia 23 de junho um projeto de valoriza&ccedil;&atilde;o de personalidades que moldaram a hist&oacute;ria do munic&iacute;pio, omde...</p>
+                        </div>
+                    </a>
+                            </div>
+        </div>
+    </div>
+</div>
+<script>
+    // Verifica a largura da tela e ajusta o conteúdo se necessário
+    function adjustResumoArtigo() {
+        document.querySelectorAll('.ultimasArtigo').forEach(function(el) {
+            var fullText = el.getAttribute('data-full-text') || el.textContent;
+            el.setAttribute('data-full-text', fullText);
+
+            if (window.innerWidth <= 992) {
+                el.textContent = fullText.substring(0, 10) + (fullText.length > 10 ? '...' : '');
+            } else if (window.innerWidth <= 1400) {
+                el.textContent = fullText.substring(0, 80) + (fullText.length > 80 ? '...' : '');
+            } else {
+                el.textContent = fullText.substring(0, 200) + (fullText.length > 200 ? '...' : '');
+            }
+        });
+    }
+
+    // Executa quando a página carrega e quando redimensiona
+    window.addEventListener('load', adjustResumoArtigo);
+    window.addEventListener('resize', adjustResumoArtigo);
+
+    function adjustResumoTitulo() {
+        document.querySelectorAll('.tituloUltimas').forEach(function(el) {
+            var fullText = el.getAttribute('data-full-text') || el.textContent;
+            el.setAttribute('data-full-text', fullText);
+
+            if (window.innerWidth <= 992) {
+                el.textContent = fullText.substring(0, 40) + (fullText.length > 40 ? '...' : '');
+            } else if (window.innerWidth <= 1400) {
+                el.textContent = fullText.substring(0, 80) + (fullText.length > 80 ? '...' : '');
+            } else {
+                el.textContent = fullText.substring(0, 200) + (fullText.length > 200 ? '...' : '');
+            }
+
+        });
+    }
+    window.addEventListener('load', adjustResumoTitulo);
+    window.addEventListener('resize', adjustResumoTitulo);
+</script>
+
+<div class="fundo_servicos">
+    <div class="container container_servicos">
+        <div class="t_servicos hidden-xs">
+            <p class="t_servicos1">OUTROS</p>
+            <p class="t_servicos2">SERVI&Ccedil;OS</p>
+            <div class="barra"></div>
+        </div>
+        <div class="control_servicos hidden-xs">
+            <a target="_blank" href="https://webmail.ivatuba.pr.gov.br" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/web_mail.svg" alt="webmail" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Webmail</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=700e7fb19aod70" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/anexos_lei.svg" alt="Anexos" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Anexos de Leis</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368gsb0" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/demonstrativos.svg" alt="demonstrativos" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Demonstrativos<br>Cont&aacute;beis</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=dca04f1030phdc" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/cohapar.svg" alt="cohapar" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">COHAPAR</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=80b1f87b06ct80" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/imprensa.svg" alt="imprensa" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Assessoria de<br>Imprensa</p>
+            </a>
+            <a  onclick="clicou()" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/intranet.svg" alt="intranet" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Intranet</p>
+            </a>
+            <a data-toggle="modal" data-target="#Holerite" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/holerite.svg" alt="holerite" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Holerite Online</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368hlb0" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/hospital.svg" alt="hospital" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Hospitais e Postos</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.actuary.com.br/portal/login.php" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/previdencia.svg" alt="previdencia" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Fundo de<br> Previd&ecirc;ncia</p>
+            </a>
+        </div>
+        <div class="servico_responsivo">
+    <button class="uk-button uk-button-default hidden-lg hidden-md hidden-sm btn_servicos" type="button" uk-toggle="target: #offcanvas-flip1">
+        <div class="t_servicos_responsivo ">
+            <p class="t_servicos1">OUTROS</p>
+            <p class="t_servicos2">SERVI&Ccedil;OS</p>
+            <div class="barra"></div>
+        </div>
+    </button>
+</div>
+
+
+<div id="offcanvas-flip1" uk-offcanvas="flip: true; overlay: true">
+    <div class="uk-offcanvas-bar">
+
+        <button class="uk-offcanvas-close" type="button" uk-close></button>
+
+        <h3>SERVI&Ccedil;OS</h3>
+
+        <div class="control_servicos_responsivo">
+            <a target="_blank" href="https://webmail.ivatuba.pr.gov.br" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/web_mail.svg" alt="webmail" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Webmail</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=700e7fb19aod70" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/anexos_lei.svg" alt="Anexos" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Anexos de Leis</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368gsb0" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/demonstrativos.svg" alt="demonstrativos" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Demonstrativos<br>Cont&aacute;beis</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=dca04f1030phdc" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/cohapar.svg" alt="cohapar" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">COHAPAR</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=80b1f87b06ct80" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/imprensa.svg" alt="imprensa" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Assessoria de<br>Imprensa</p>
+            </a>
+            <a onclick="clicou()" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/intranet.svg" alt="intranet" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Intranet</p>
+            </a>
+            <a data-toggle="modal" data-target="#Holerite" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/holerite.svg" alt="holerite" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Holerite Online</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368hlb0" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/hospital.svg" alt="hospital" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Hospitais e Postos</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.pr.gov.br//index.php?sessao=b054603368elb0" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/ensino.svg" alt="ensino" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Institui&ccedil;&otilde;es de<br>Ensino</p>
+            </a>
+            <a target="_blank" href="https://ivatuba.actuary.com.br/portal/login.php" class="link_servicos">
+                <img src="https://ivatuba.pr.gov.br//css/images/previdencia.svg" alt="previdencia" class="img_servicos">
+                <p class="t_iconServicos acessibilidade">Fundo de<br> Previd&ecirc;ncia</p>
+            </a>
+        </div>
+
+    </div>
+</div>
+<style>
+    .btn_servicos {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: solid 2px #083470;
+    }
+
+    .control_servicos_responsivo {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2rem;
+        justify-content: center;
+    }
+
+    .servico_responsivo {
+        display: flex;
+        justify-content: center;
+    }
+</style>    </div>
+</div>
+
+<div class="modal fade" id="Holerite" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel">Holerite</h4>
+            </div>
+            <div class="modal-body">
+                <a href="https://ivatuba.oxy.elotech.com.br/governo-digital/servicos/emissao-do-holerite" target="_blank">
+                    <h3>Munic&iacute;pio de Ivatuba</h3>
+                </a>
+                <a href="https://ivatuba.eloweb.net/WebEloPortalRH/app/login?execution=e2s1" target="_blank">
+                    <h3> Fundo de Previd&ecirc;ncia</h3>
+                </a>
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function clicou() {
+        swal("EM MANUTEN\u00c7\u00c3O !", "", "info");
+    }
+</script><div class="fundo_banner">
+  <div class="container container_banner">
+    <div class="controle_banner">
+      <div id="carousel-example-banner" class="carousel slide corousel_geral" data-ride="carousel">
+        
+        <!-- Controle Slides Banner -->
+        <div class="carousel-inner banner_slide" role="listbox">
+                      <div class="item item_banner active" id="banner-0">
+              <a class="link_banner" href="">
+                <img
+                  loading="lazy"
+                  src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/080425155713_design_sem_nome_6_png.png"
+                  title="Parque"
+                  alt="Parque"
+                  class="img_banner">
+              </a>
+            </div>
+                      <div class="item item_banner " id="banner-1">
+              <a class="link_banner" href="">
+                <img
+                  loading="lazy"
+                  src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/070425101448_1fc83fed96a54dd7a575ed90fd07c94e_jpeg.jpeg"
+                  title="Letreiro"
+                  alt="Letreiro"
+                  class="img_banner">
+              </a>
+            </div>
+                  </div>
+
+        <!-- Controle Setas  -->
+        <div class="controle_setas">
+          <a class="left carousel-control seta1" href="#carousel-example-banner" role="button" data-slide="next">
+            <span class="setas" aria-hidden="true"><img src="https://ivatuba.pr.gov.br//css/images/seta_esquerda.svg" alt="seta direita" class="img_seta"></span>
+          </a>
+          <a class="right carousel-control seta2" href="#carousel-example-banner" role="button" data-slide="prev">
+            <span class="setas" aria-hidden="true"><img src="https://ivatuba.pr.gov.br//css/images/seta_direita.svg" alt="seta direita" class="img_seta"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><div class="fundo_eventos">
+    <div class="container container_eventos">
+        <div class="controle_eventos">
+            <div class="galeria_eventos">
+                <div class="titulo_eventos">
+                    <p class="t_evento1">GALERIA DE</p>
+                    <p class="t_evento2">EVENTOS</p>
+                    <div class="barra"></div>
+                </div>
+                                    <div class="item eventos">
+                        <a class="linkEventos" data-toggle="tooltip" data-placement="top" title="1&ordf; Confer&ecirc;ncia Municipal do Esporte de Ivatuba!!" href="https://ivatuba.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122499">
+                                                        <img class="imgEvento" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/tb_120826150413_whatsapp_image_20260812_at_11_03_52_jpeg.jpeg" alt="1&ordf; Confer&ecirc;ncia Municipal do Esporte de Ivatuba!" />
+                        </a>
+                    </div>
+                            </div>
+            <div class="agendaControle">
+
+
+
+                <div class="agenda">
+                    <p class="t_agenda">AGENDA</p>
+                    <div class="barra"></div>
+                </div>
+                <div class="outrosEventos">
+
+                                                                    <a class="link_outros_evenos link-0" href="https://ivatuba.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122499">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/gd_120826150413_whatsapp_image_20260812_at_11_03_52_jpeg.jpeg" class="img_outros_eventos" />
+                            <div class="controll">
+                                <p class="titulo_agenda">1&ordf; Confer&ecirc;ncia Municipal do Esporte de Ivatuba!</p>
+                                <p class="artigo_agenda">&nbsp;
+
+O esporte &eacute; ferramenta de transforma&ccedil;&atilde;o, inclus&atilde;o, sa&uacute;de e qualidade de vida.&nbsp;
+
+Por isso, a Prefeitura de Ivatuba, por meio da Secretaria Municipal de Esporte e Lazer, convida toda a comunidade para participar deste importante momento de di&aacute;logo e constru&ccedil;&atilde;o coletiva sobre o...</p>
+                            </div>
+                        </a>
+
+                                                                    <a class="link_outros_evenos link-1" href="https://ivatuba.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122477">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/gd_150626083049_whatsapp_image_20260615_at_08_29_29_jpeg.jpeg" class="img_outros_eventos" />
+                            <div class="controll">
+                                <p class="titulo_agenda">AUDI&Ecirc;NCIA P&Uacute;BLICA - POL&Iacute;TICA MUNICIPAL DE ESPORTES</p>
+                                <p class="artigo_agenda">
+A Prefeitura de Ivatuba, por meio da Secretaria Municipal de Esporte e Lazer, convida toda a popula&ccedil;&atilde;o para participar da Audi&ecirc;ncia P&uacute;blica para a constru&ccedil;&atilde;o da Pol&iacute;tica Municipal de Esportes.
+
+Este &eacute; um importante espa&ccedil;o de di&aacute;logo e participa&ccedil;&atilde;o cidad&atilde;,...</p>
+                            </div>
+                        </a>
+
+                                                                    <a class="link_outros_evenos link-2" href="https://ivatuba.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122480">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/gd_230626124730_story_do_instagram_festa_junina_moderno_azul_escuro_post_para_instagram_45_10_png.png" class="img_outros_eventos" />
+                            <div class="controll">
+                                <p class="titulo_agenda">A Festa Junina mais esperada da regi&atilde;o j&aacute; tem data marcada!</p>
+                                <p class="artigo_agenda">
+Prepare o chap&eacute;u de palha, a camisa xadrez e venha viver momentos inesquec&iacute;veis na nossa tradicional Festa Junina de Ivatuba!&nbsp;
+
+Shows e atra&ccedil;&otilde;es culturais
+Comidas t&iacute;picas deliciosas
+Apresenta&ccedil;&otilde;es culturais
+Divers&atilde;o para toda a fam&iacute;lia
+
+26 e 27 de junho
+Av. Jo&atilde;o...</p>
+                            </div>
+                        </a>
+
+                                                                    <a class="link_outros_evenos link-3" href="https://ivatuba.pr.gov.br//index.php?sessao=b0546033689fb0&id=1122478">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/30/gd_150626083315_whatsapp_image_20260611_at_11_09_14_jpeg.jpeg" class="img_outros_eventos" />
+                            <div class="controll">
+                                <p class="titulo_agenda"> PREVINA-SE CONTRA A GRIPE E A COVID-19!</p>
+                                <p class="artigo_agenda">
+A Prefeitura Municipal de Ivatuba, por meio da Secretaria Municipal de Sa&uacute;de, convida toda a popula&ccedil;&atilde;o para participar da Campanha de Vacina&ccedil;&atilde;o contra a Gripe Influenza e a Covid-19.
+
+Data: 20 de junho de 2026
+Hor&aacute;rio: das 08h00 &agrave;s 16h30
+Local: UBS Dr. Nelson Gomes
+
+A vacina&ccedil;&atilde;o...</p>
+                            </div>
+                        </a>
+
+                                    </div>
+            </div>
+        </div><!-- Controle -->
+    </div><!-- Container -->
+</div><!-- FUNDO -->
+
+<script>
+    function adjustResumoAgenda() {
+        document.querySelectorAll('.artigo_agenda').forEach(function(el) {
+            var fullText = el.getAttribute('data-full-text') || el.textContent;
+            el.setAttribute('data-full-text', fullText);
+
+            if (window.innerWidth <= 992) {
+                el.textContent = fullText.substring(0, 40) + (fullText.length > 40 ? '...' : '');
+            } else if (window.innerWidth <= 1400) {
+                el.textContent = fullText.substring(0, 80) + (fullText.length > 80 ? '...' : '');
+            } else {
+                el.textContent = fullText.substring(0, 200) + (fullText.length > 200 ? '...' : '');
+            }
+
+        });
+    }
+    window.addEventListener('load', adjustResumoAgenda);
+    window.addEventListener('resize', adjustResumoAgenda);
+</script>    </div>
+    <div class="footer">
+        <div class="collapse" id="collapseExample2">
+    <div class="well localizacao">
+        <iframe class="maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7327.54209786136!2d-52.22227292891531!3d-23.619919199426747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ed3c9d74a0592b%3A0xe72851364f9285cf!2sIvatuba%2C%20PR%2C%2087130-000!5e1!3m2!1spt-BR!2sbr!4v1750172920795!5m2!1spt-BR!2sbr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</div>
+<div class="fundo_rodape">
+    <div class="container container_rodape">
+        <div class="controle_rodape">
+            <a href="https://ivatuba.pr.gov.br/" class="linkLogo">
+                <img src="https://ivatuba.pr.gov.br//css/images/logofooter.svg" alt="Logo Rodape" class="imgLogo">
+            </a>
+            <div class="redes_rodape">
+                <a target="_blank" href="https://www.instagram.com/prefdeivatuba/" class="link_redes">
+                    <img src="https://ivatuba.pr.gov.br//css/images/insta_rodape.svg" alt="Instagram" class="imgRedes">
+                </a>
+                <a target="_blank" href="https://www.facebook.com/prefeituradeivatuba" class="link_redes">
+                    <img src="https://ivatuba.pr.gov.br//css/images/face_raodape.svg" alt="Facebook" class="imgRedes">
+                </a>
+            </div>
+
+            <div class="horario">
+                <div class="triangulo"></div>
+                <p class="horario_rodape acessibilidade">Hor&aacute;rio de Atendimento: segunda a sexta,<br>das  7h30h &agrave;s 11h30 e das 13h &agrave;s 17h</p>
+            </div>
+
+            <div class="info_rodape">
+                <a role="button" data-toggle="collapse" href="#collapseExample2" aria-expanded="false" aria-controls="collapseExample" class="linkInfo">
+                    <img src="https://ivatuba.pr.gov.br//css/images/local_radape.svg" alt="" class="imgInfo">
+                    <p class="t_infoRodape acessibilidade">Rua Marechal Floriano, 797</p>
+                </a>
+                <a  href="tel:(44) 3273-1161" class="linkInfo">
+                    <img src="https://ivatuba.pr.gov.br//css/images/tele_rodape.svg" alt="" class="imgInfo">
+                    <p class="t_infoRodape acessibilidade">3940-0575</p>
+                </a>
+                <a target="_blank" href="" class="linkInfo">
+                    <img src="https://ivatuba.pr.gov.br//css/images/email_rodape.svg" alt="" class="imgInfo">
+                    <p class="t_infoRodape acessibilidade">pmivatuba@ivatuba.pr.gov.br</p>
+                </a>
+            </div>
+            <div class="logos">
+                <a target="_blank" href="http://ivatuba.pr.gov.br//index.php?sessao=115499dbbbma11" class="linkLogos">
+                    <img src="https://ivatuba.pr.gov.br//css/images/mapa_ropdape.svg" alt="Mapa" class="img_logos">
+                </a>
+                <a target="_blank" href="https://www.gov.br/cgu/pt-br/anticorrupcao" class="linkLogos">
+                    <img src="https://ivatuba.pr.gov.br//css/images/selo.svg" alt="Selo" class="img_logos">
+                </a>
+                <a target="_blank" href="https://ingadigital.com.br/" class="linkLogos">
+                    <img src="https://ivatuba.pr.gov.br//css/images/inga_rodape.svg" alt="Inga" class="img_logos">
+                </a>
+
+                   <a target="_blank" href="https://acesso.ivatuba.eloweb.net/" class="linkLogos" id="elowebs">
+                    <img src="https://ivatuba.pr.gov.br//css/images/eloweb.png" alt="Eloweb" class="img_logos">
+                </a>
+            </div>
+        </div>
+          <div class="eloweb">
+            <div id="img">
+                <a target="_blank" href="https://acesso.ivatuba.eloweb.net/" class="linksLogos">
+                    <img src="https://ivatuba.pr.gov.br//css/images/eloweb.png" alt="Mapa" class="imgs_logos">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>    </div>
+
+    <!-- JS DE CONFIG CDNS -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+    <!-- <script src="https://ivatuba.pr.gov.br//cookie/main.js"></script> -->
+    <script src="https://ivatuba.pr.gov.br//cookie/caixa.js"></script>
+    <!-- JS DE CONFIG CDNS -->
+
+    <!-- JS PADRAO INGA -->
+    <script type="text/javascript" src="https://ivatuba.pr.gov.br//js/bootstrap-dropdownhover.min.js"></script>
+    <script type="text/javascript" src="https://ivatuba.pr.gov.br//js/owl.carousel.min.js"></script>
+    <script type="text/javascript" src="https://ivatuba.pr.gov.br//js/main.js"></script>
+
+
+    <!-- ACESSIBILIDADE -->
+    <script type="text/javascript" src="https://ivatuba.pr.gov.br//js/alterar-contraste.js"></script>
+    <script src="https://ivatuba.pr.gov.br//js/fonte.js"></script>
+    <!-- ACESSIBILIDADE -->
+
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $('#popup-modal_').modal('show');
+            $('#popup-modal_1').modal('show');
+            $('#popup-modal_2').modal('show');
+        });
+
+        function openNav() {
+            document.getElementById("pesquisa").style.height = "100%";
+        }
+
+        function closeNav() {
+            document.getElementById("pesquisa").style.height = "0%";
+        }
+
+        function playerSessao() {
+            var width = 360;
+            var height = 80;
+            var left = (screen.width - width) / 2;
+            var top = ((screen.height - height) / 2) - 30;
+            window.open('https://ivatuba.pr.gov.br//player_sessao.php', 'at', 'height=' + height + ', width=' + width + ',status=no, toolbar=no, resizable=no, scrollbars=no, minimizable=no, left=' + left + ', top=' + top);
+        }
+        (function(i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r;
+            i[r] = i[r] || function() {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date();
+            a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0];
+            a.async = 1;
+            a.src = g;
+            m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', '', 'auto');
+        ga('send', 'pageview');
+    </script>
+    <script type="text/javascript">
+        $(document).ready(function() {
+
+            function showAnimateLateral(element) {
+                var descriptionElement = element.getElementsByClassName("description")[0];
+                var prevWidth = "50px"
+                descriptionElement.style.visibility = "hidden";
+                descriptionElement.style.display = "block";
+                element.style.width = 'auto'
+                var endWidth = getComputedStyle(element).width
+                element.style.width = prevWidth
+                element.offsetWidth // force repaint
+                element.style.transition = 'width .1s ease-in-out'
+                element.style.width = endWidth
+                element.addEventListener('transitionend', function transitionEnd(event) {
+                    if (event.propertyName == 'width') {
+                        element.style.transition = ''
+                        element.style.width = 'auto'
+                        descriptionElement.style.visibility = "visible";
+                        element.removeEventListener('transitionend', transitionEnd, false)
+                    }
+                }, false)
+            }
+
+            function hideAnimateLateral(element) {
+                var descriptionElement = element.getElementsByClassName("description")[0];
+                element.style.width = getComputedStyle(element).width
+                element.style.transition = 'width .1s ease-in-out'
+                element.offsetWidth // force repaint
+                element.style.width = '50px'
+                descriptionElement.style.display = "none";
+            }
+
+            $('#menu-lateral li').mouseenter(function() {
+                var element = document.getElementById('menu-lateral').children[0].children[$(this).index()];
+                showAnimateLateral(element);
+            }).mouseleave(function() {
+                var element = document.getElementById('menu-lateral').children[0].children[$(this).index()];
+                hideAnimateLateral(element);
+            });
+            $("#menu-lateral").mouseleave(function() {
+                $(this).find('li').each(function(index) {
+                    hideAnimateLateral(document.getElementById('menu-lateral').children[0].children[$(this).index()]);
+                });
+            });
+        });
+    </script>
+    <!-- JS PADRAO INGA -->
+
+    <script type="application/javascript">
+        $(document).ready(function() {
+
+            $("#my-calendar").zabuto_calendar({
+                language: "en"
+            });
+
+        });
+    </script>
+    <!-- LIBRAS -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+    <!-- LIBRAS -->
+</body>
+
+</html>

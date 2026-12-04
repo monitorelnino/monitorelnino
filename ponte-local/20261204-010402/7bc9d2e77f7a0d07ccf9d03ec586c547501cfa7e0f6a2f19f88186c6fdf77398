@@ -1,0 +1,1307 @@
+<html style="overflow-x: hidden">
+<head>
+
+<link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Rancho Alegre D`Oeste</title>
+
+    <meta name="author" content="Felipe Menezes Cortez"/>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="Content-Language" content="PT-BR" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <meta name="msapplication-navbutton-color" content=""/>
+
+    <meta name="apple-mobile-web-app-status-bar-style" content=""/>
+
+    <meta name="keywords" content="Prefeitura Municipal de Assis Chateaubriand,Assis Chateaubriand pr, Prefeitura de Assis Chateaubriand, Prefeitura do Município de Assis Chateaubriand, Prefeitura Assis Chateaubriand" />
+
+    <meta name="URL" content="http://www.assischateaubriand.pr.gov.br/" />
+
+    <meta name="language" content="portuguese" />
+
+    <meta name="revisit-after" content="0 days" />
+
+    <meta name="document-state" content="Dynamic" />
+
+    <meta name="document-distribution" content="Global" />
+
+
+
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css?family=Lobster:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link rel="icon"  href="http://www.ranchoalegredoeste.pr.gov.br/images/favicon.fw.png" type="image/x-icon" />
+
+
+
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css"> -->
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/lightbox.css">
+
+    <link rel="stylesheet" href="css/animate.min.css">
+
+    <link rel="stylesheet" href="css/bootstrap-dropdownhover.min.css">
+
+    <link rel="stylesheet" href="css/owl.carousel.css">
+
+    <link rel="stylesheet" href="css/owl.theme.default.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" type="text/css" href="http://www.ranchoalegredoeste.pr.gov.br/cookie/style.css">
+
+
+
+    <link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet">
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.17.0/jquery.validate.js"></script>
+
+    <script type="text/javascript">
+
+     var $ =  jQuery.noConflict();
+
+    </script>
+
+</head>
+
+
+
+<body >
+
+<div class="row" id="rowTopo">
+    <div class="container no-padding">
+        <div class="col-lg-5 col-md-12 col-sm-12 col-xs-12 alinhamento no-padding" id="logo">
+            <a href="http://www.ranchoalegredoeste.pr.gov.br">
+                <img class="img-responsive" title="Logo Prefeitura de Rancho Alegre D'Oeste" src="http://www.ranchoalegredoeste.pr.gov.br/images/logo.png">
+                <div id="textoLogo" style="display: flex;flex-direction: column;">
+                    <p id="textoPrefeitura">PREFEITURA MUNICIPAL DE</p>
+                    <p id="nomePrefeitura">RANCHO ALEGRE D&#39;OESTE</p>
+                </div>
+            </a>
+        </div>
+        <nav class="col-lg-7  col-md-12 col-sm-12 col-xs-12 alinhamento no-padding" id="navMenu">
+            <div id="nav-principal" class="navbar col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding" role="navigation">
+                <div class="navbar-header hidden-lg hidden-md hidden-sm col-xs-12">
+                    <button type="button" onclick="exibirFormulario(true)" style="margin-left: 15px; float: left;"  class="btn-pesquisa hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa">
+                        <span class="glyphicon glyphicon-search" style="color: #000; font-size: 20px; line-height: 37px;"></span>
+                    </button>
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#menu-principal" style="border-color: #000 !important;">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse col-lg-12 col-md-12 col-sm-12 col-xs-12" id="menu-principal" style="padding: 0;width: 100%">
+                    <ul class="nav navbar-nav alinhamentoMenu" id="navbar-top" style="margin: 0;">
+                        <li class="dropdown hidden-sm hidden-xs">
+                            <a href="http://www.ranchoalegredoeste.pr.gov.br" class="dropdown-toggle" style="padding: 0px" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeDown">
+                                <i id="bt_home" class="fa fa-home" aria-hidden="true" style="font-size: 25px;"></i>
+                            </a>
+                        </li>
+                        <li class="dropdown">
+                            <a href="" class="dropdown-toggle menu" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeDown">
+                                O MUNIC&Iacute;PIO<i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                        <li>
+                                    <a class="" href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1824">
+                                        Bandeira                                    </a>
+                                </li>
+                                                        <li>
+                                    <a class="" href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1819">
+                                        Bras&atilde;o                                    </a>
+                                </li>
+                                                        <li>
+                                    <a class="" href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1823">
+                                        Hino                                    </a>
+                                </li>
+                                                        <li>
+                                    <a class="" href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1825">
+                                        Hist&oacute;ria do Munic&iacute;pio                                    </a>
+                                </li>
+                                                    </ul>
+                        </li>
+                        <li class="dropdown">
+                           <a href="" class="dropdown-toggle menu" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"  data-hover="dropdown" data-animations="fadeDown">
+                                GEST&Atilde;O ATUAL<i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdownhover-bottom">
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368vvb0">Composi&ccedil;&atilde;o da C&acirc;mara</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="" class="dropdown-toggle menu" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeDown">
+                                SECRETARIAS
+                                <i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdownhover-bottom">
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3650">
+                                        Assessor de Governo -Gabinete Municipal                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3405">
+                                        Centro de Referencia de Assist&ecirc;ncia Social - CRAS                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3540">
+                                        Chefe de Gabinete                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3406">
+                                        Controle Interno                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3409">
+                                        Depto Mun. de Administra&ccedil;&atilde;o                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3410">
+                                        Depto Mun. de Compras                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3411">
+                                        Depto Mun. de Contabilidade                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3421">
+                                        Depto Mun. de Contratos e Conv&ecirc;nios                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3412">
+                                        Depto Mun. de Cultura                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3413">
+                                        Depto Mun. de Educa&ccedil;&atilde;o                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3423">
+                                        Depto Mun. de Esporte e Turismo                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3414">
+                                        Depto Mun. de Fazenda                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3415">
+                                        Depto Mun. de Licita&ccedil;&atilde;o                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3417">
+                                        Depto Mun. de Planejamento, Obras e Servi&ccedil;os                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3424">
+                                        Depto Mun. de Recursos Humanos                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3408">
+                                        Depto Mun. de Sa&uacute;de                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3404">
+                                        Divis&atilde;o de  Tributa&ccedil;&atilde;o                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3420">
+                                        Ouvidoria Sa&uacute;de                                    </a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3541">
+                                        Secretaria Geral                                    </a>
+                                </li>
+                                                    </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="" class="dropdown-toggle menu" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeDown">
+                                SERVI&Ccedil;OS
+                                <i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368xab0">Telefones �teis</a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368a2b0">Links �teis</a>
+                                </li>
+                                                        <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                                </li>
+                                                                             <li>
+                                <a href="https://ranchoalegre.govbr.cloud/certidao/?fbclid=IwY2xjawG270VleHRuA2FlbQIxMAABHW9vqJaLByGfU2ypyK6_DHbkRSC6hH1MR3C-I4ECEFyV8B77FqSLJoZ8og_aem_UhfkkghyHGDU_5L1BPs5WA">CERTID&Atilde;O ONLINE</a>
+                            </li>
+                                                        <li>
+                                <a href="https://ranchoalegre.govbr.cloud/iptu/?fbclid=IwY2xjawG2715leHRuA2FlbQIxMAABHW9vqJaLByGfU2ypyK6_DHbkRSC6hH1MR3C-I4ECEFyV8B77FqSLJoZ8og_aem_UhfkkghyHGDU_5L1BPs5WA">IPTU E TAXAS ONLINE</a>
+                            </li>
+                                                        </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="" class="dropdown-toggle menu" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeDown">
+                                IMPRENSA
+                                <i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de  V&iacute;deos</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="" class="dropdown-toggle menu menu-sem-borda" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeDown">
+                                FALE CONOSCO
+                                <i class="fa fa-chevron-down hidden-lg hidden-md hidden-sm pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12181&sessao=b054603368ctb0" target="_blank">Contato</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com a Prefeita</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12181&sessao=b054603368uvb0" target="_blank">Ouvidoria</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="hidden-xs">
+                            <a href="#" class="link-menu dropdown-toggle home" style="padding: 0px" onclick="exibirFormulario(true)" id="li_pesquisa">
+                                <i id="bt_pesquisa" class="fa fa-search" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>  
+            </div>
+        </nav>
+        <div id="conteudo-pesquisa" class="row" style="padding:10px;">
+            <div class="container">
+                <form name="buscanews" 
+                      class="" 
+                      action="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368bxb0" 
+                      method="post" 
+                      onSubmit="return validaBusca();"
+                      id="form-pesquisa">
+                    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding">
+                        <input type="text" class="form-control" id="ipt-pesquisa" name="busca" placeholder="O que voc&ecirc; procura?" title="Campo pesquisar">
+                    </div>
+                    <div class="col-lg-offset-0 col-lg-1 col-md-offset-0 col-md-1 col-sm-offset-0 col-sm-1 col-xs-offset-0 col-xs-10">
+                        <button type="submit" class="btn-pesquisa" id="btn-pesquisa" title="Botão Pesquisar"><span class="glyphicon glyphicon-search"></span></button>
+                    </div>
+                </form>
+                 <button  type="button" onclick="exibirFormulario(false)" class="btn-pesquisa pull-right"  title="Botão Cancelar"><span class="glyphicon glyphicon-remove"></span></button>
+            </div>
+        </div>
+    </div>    
+</div>
+<div class="row" id="rowAcessoNoticia">
+    <div class="hidden-xs" id="banner-menu" >
+        <div id="banner_principal" class="carousel slide hidden-sm hidden-xs" data-ride="carousel">
+        
+            <a class="banprev" href="#banner_principal" role="button" data-slide="prev">
+              <i class="fa fa-angle-left botao-banner" aria-hidden="true"></i>
+            </a>
+            <a class="bannext" href="#banner_principal" role="button" data-slide="next">
+              <i class="fa fa-angle-right botao-banner" aria-hidden="true"></i>
+            </a>
+        
+        <div class="carousel-inner"  style="height: 390px;">
+            
+                <div class="item active">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/160124102208_siteprefeitura3_jpg.jpg"
+                        title="Rancho Alegre D′ Oeste - Prefeitura 3"
+                        class="img-responsive"
+                        style="width: 100%; height: 390px"
+                        alt="Rancho Alegre D′ Oeste - Prefeitura 3">
+                </div>
+
+                    
+                <div class="item ">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/160124102150_siteprefeitura2_jpg.jpg"
+                        title="Rancho Alegre D′ Oeste - Prefeitura 2"
+                        class="img-responsive"
+                        style="width: 100%; height: 390px"
+                        alt="Rancho Alegre D′ Oeste - Prefeitura 2">
+                </div>
+
+                    
+                <div class="item ">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/160124102033_siteprefeitura1_jpg.jpg"
+                        title="Rancho Alegre D&prime; Oeste - Prefeitura 1"
+                        class="img-responsive"
+                        style="width: 100%; height: 390px"
+                        alt="Rancho Alegre D&prime; Oeste - Prefeitura 1">
+                </div>
+
+                    
+        </div>
+    </div>
+    </div>
+    <div class="container no-padding" style="background: #fff;padding-bottom: 30px;">
+    <div class="col-lg-12" id="box-icones" style="background: #eee;">
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" href="https://www.ingadigital.com.br/transparencia/?id_cliente=12181" target="_blank">
+                <div class="btnIcones btn1 alinhamento">
+                    <?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="36.604px" height="37.62px" viewBox="0 0 36.604 37.62" style="enable-background:new 0 0 36.604 37.62;" xml:space="preserve">
+<path class="mudaCor" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" d="M8.644,29.37v6.78h-4.54v-6.78c0.07-0.07,0.22-0.22,0.38-0.29h1.81
+	C7.054,29.08,8.344,29.01,8.644,29.37z M20.694,23.26v12.89h-4.62V23.26c0.07-0.14,0.3-0.29,0.45-0.36h1.82
+	C18.574,22.9,20.694,22.75,20.694,23.26z M5.464,22.23c0,0.59-0.61,0.81-0.83,0.81c-0.53,0-0.69-0.36-0.69-0.73
+	c0-0.44,0.16-0.74,0.69-0.74C5.084,21.57,5.464,21.87,5.464,22.23z M32.664,12.59v23.56h-4.54V12.59c0-0.22,0.15-0.22,0.3-0.29h1.97
+	C30.544,12.3,32.134,12,32.664,12.59z M32.364,10.75c0.53-0.07,1.9,0.81,1.9,1.47v24h2.04c0.3,0.07,0.3,0.59,0.3,0.66
+	c0,0.3,0,0.44-0.3,0.74H0.384c-0.45-0.3-0.38-0.44-0.38-0.74c0-0.29-0.07-0.44,0.38-0.66h2.12v-7.21c0.16-0.67,1.07-1.48,1.82-1.48
+	h4.02c0.53-0.07,1.89,0.81,1.89,1.48v7.21h4.25V23.04c0.15-1.98,2.73-1.69,3.86-1.69c0.23,0,1.67-0.07,2.5,0.07
+	c0.46,0.08,1.44,1.03,1.44,1.62v13.18h4.25v-24c0-0.59,1.06-1.62,1.81-1.47H32.364z M33.654,0c0.23,0,0.45,0.15,0.61,0.37V5.3
+	c-0.38,0.37-0.54,0.37-0.76,0.37c-0.53,0-0.61-0.14-0.76-0.73l-0.08-2.29c-0.45,0.45-1.06,0.96-1.44,1.4
+	c-0.98,0.89-6.29,6.48-7.04,6.48c-0.61,0-3.19-2.8-3.34-2.94c-4.32,4.19-8.71,8.46-13.11,12.66c-0.15,0.14-0.38,0.22-0.53,0.22
+	c-0.45,0-0.75-0.37-0.75-0.74c0-0.59,1.59-1.91,2.12-2.35c0.6-0.67,1.36-1.4,2.04-1.99c0.46-0.52,1.14-1.18,1.75-1.69
+	c0.37-0.45,0.98-1.03,1.44-1.4c2.19-2.14,4.39-4.42,6.66-6.48c0-0.07,0.16-0.07,0.38-0.07c0.61,0,2.88,2.5,3.34,2.87l7.42-7.22h-3.1
+	c-0.46-0.36-0.38-0.51-0.38-0.73c0-0.37,0.07-0.59,0.6-0.67H33.654z"/>
+</svg>
+                </div>
+                <p class="textIcon">TRANSPAR&Ecirc;NCIA</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=3fd2833b2ac13f&id_cliente=12181" target="_blank">
+                <div class="btnIcones btncovid alinhamento" style="background:  #0841a1;">
+                    <?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="36.604px" height="37.62px" viewBox="0 0 36.604 37.62" style="enable-background:new 0 0 36.604 37.62;" xml:space="preserve">
+<path class="mudaCor3" fill-rule="evenodd" clip-rule="evenodd" fill="#fff" d="M8.644,29.37v6.78h-4.54v-6.78c0.07-0.07,0.22-0.22,0.38-0.29h1.81
+	C7.054,29.08,8.344,29.01,8.644,29.37z M20.694,23.26v12.89h-4.62V23.26c0.07-0.14,0.3-0.29,0.45-0.36h1.82
+	C18.574,22.9,20.694,22.75,20.694,23.26z M5.464,22.23c0,0.59-0.61,0.81-0.83,0.81c-0.53,0-0.69-0.36-0.69-0.73
+	c0-0.44,0.16-0.74,0.69-0.74C5.084,21.57,5.464,21.87,5.464,22.23z M32.664,12.59v23.56h-4.54V12.59c0-0.22,0.15-0.22,0.3-0.29h1.97
+	C30.544,12.3,32.134,12,32.664,12.59z M32.364,10.75c0.53-0.07,1.9,0.81,1.9,1.47v24h2.04c0.3,0.07,0.3,0.59,0.3,0.66
+	c0,0.3,0,0.44-0.3,0.74H0.384c-0.45-0.3-0.38-0.44-0.38-0.74c0-0.29-0.07-0.44,0.38-0.66h2.12v-7.21c0.16-0.67,1.07-1.48,1.82-1.48
+	h4.02c0.53-0.07,1.89,0.81,1.89,1.48v7.21h4.25V23.04c0.15-1.98,2.73-1.69,3.86-1.69c0.23,0,1.67-0.07,2.5,0.07
+	c0.46,0.08,1.44,1.03,1.44,1.62v13.18h4.25v-24c0-0.59,1.06-1.62,1.81-1.47H32.364z M33.654,0c0.23,0,0.45,0.15,0.61,0.37V5.3
+	c-0.38,0.37-0.54,0.37-0.76,0.37c-0.53,0-0.61-0.14-0.76-0.73l-0.08-2.29c-0.45,0.45-1.06,0.96-1.44,1.4
+	c-0.98,0.89-6.29,6.48-7.04,6.48c-0.61,0-3.19-2.8-3.34-2.94c-4.32,4.19-8.71,8.46-13.11,12.66c-0.15,0.14-0.38,0.22-0.53,0.22
+	c-0.45,0-0.75-0.37-0.75-0.74c0-0.59,1.59-1.91,2.12-2.35c0.6-0.67,1.36-1.4,2.04-1.99c0.46-0.52,1.14-1.18,1.75-1.69
+	c0.37-0.45,0.98-1.03,1.44-1.4c2.19-2.14,4.39-4.42,6.66-6.48c0-0.07,0.16-0.07,0.38-0.07c0.61,0,2.88,2.5,3.34,2.87l7.42-7.22h-3.1
+	c-0.46-0.36-0.38-0.51-0.38-0.73c0-0.37,0.07-0.59,0.6-0.67H33.654z"/>
+</svg>
+                </div>
+                <p class="textIcon">TRANSPAR&Ecirc;NCIA COVID-19</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12181&sessao=b054603368d1b0" target="_blank">
+                <div class="btnIcones btn2 alinhamento">
+                    <?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="33.017px" height="42.58px" viewBox="0 0 33.017 42.58" style="enable-background:new 0 0 33.017 42.58;" xml:space="preserve">
+<g>
+	<g>
+		<g>
+			<path class="mudaCor" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" d="M31.637,37.45c-7.71,1.58-18.09-0.19-25.9-0.24h-0.03h-0.18
+				c-0.16-2.28-0.27-4.55-0.33-6.83c0.58-0.14,1.17-0.2,1.63-0.25c1.28-0.11,1.29-2.1,0-1.98c-0.53,0.05-1.1,0.12-1.67,0.24
+				c-0.03-1.76-0.05-3.51-0.04-5.27c0.55-0.01,1.06,0.03,1.46,0.07c1.29,0.12,1.27-1.86,0-1.98c-0.46-0.05-0.95-0.07-1.44-0.05
+				c0.02-2.06,0.05-4.11,0.09-6.17c0.7-0.05,1.41-0.02,1.98,0.01c1.29,0.09,1.28-1.9,0-1.98c-0.61-0.04-1.27-0.05-1.94,0
+				c0.05-2.14,0.1-4.29,0.13-6.43c0.62-0.02,1.22,0.04,1.68,0.1c1.28,0.17,1.26-1.82,0-1.98c-0.54-0.07-1.1-0.1-1.65-0.09l0.02-2.51
+				c7.79,0.09,18.01-1.03,25.8-1.05c1.27,11.47,0.44,23.95,0.39,35.46V37.45z M6.037,40.64c-0.15-0.48-0.28-0.96-0.37-1.45
+				c7.94,0.05,17.3,0.86,25.23-0.69c0.02,0.41,0.03,0.83,0.04,1.24C22.657,40.5,14.347,40.63,6.037,40.64z M3.337,10.25
+				c-0.67-0.75-1.17-1.67-0.6-2.61c0.17-0.26,0.39-0.45,0.66-0.61L3.337,10.25z M2.947,31.78c0.08-0.15,0.17-0.29,0.28-0.41
+				c0.02,0.7,0.05,1.4,0.08,2.09C2.897,32.96,2.657,32.37,2.947,31.78z M2.837,15.88c0.12-0.11,0.24-0.21,0.38-0.3l-0.05,2.85
+				C2.567,17.65,2.077,16.67,2.837,15.88z M2.167,24.32c0.2-0.39,0.54-0.65,0.95-0.84c0,1,0,2,0.01,3
+				C2.377,25.91,1.727,25.15,2.167,24.32z M32.197,0.99c-0.07-0.6-0.57-0.92-1.05-0.94c-0.1-0.03-0.2-0.05-0.32-0.05
+				c-8.08,0.01-17.67,0.23-25.75,0.12c-0.14,0-0.26,0.02-0.37,0.06c-0.57-0.12-1.25,0.18-1.25,0.93c-0.01,1.28-0.02,2.57-0.03,3.85
+				c-0.94,0.3-1.77,0.84-2.41,1.68c-1.46,1.94,0.13,4.39,1.61,5.72c0.2,0.18,0.43,0.26,0.66,0.26l-0.02,0.79
+				c-0.82,0.27-1.56,0.7-2.11,1.37c-1.54,1.86-0.28,4.12,1.09,5.64c0.17,0.18,0.35,0.27,0.54,0.3c0.11,0.12,0.22,0.24,0.35,0.34
+				v0.38c-1.17,0.32-2.21,0.94-2.79,2.05c-1.21,2.27,0.99,4.34,2.81,5.37l0.01,0.18c-0.87,0.43-1.6,1.04-2.04,1.94
+				c-1.05,2.12,0.72,4.06,2.34,5.26l0.08,1.25c-0.03,0.11-0.05,0.23-0.03,0.37c0.13,1.38,0.38,2.71,0.88,4.01
+				c0.18,0.45,0.57,0.64,0.97,0.65c0.1,0.03,0.21,0.06,0.34,0.06c8.66-0.01,17.33-0.14,25.96-0.97c0.07-0.01,0.13-0.02,0.19-0.04
+				c0.5,0.03,1.03-0.28,1.03-0.93c0-1.13-0.01-2.26-0.12-3.39c-0.01-0.09-0.04-0.17-0.07-0.26
+				C32.727,24.99,33.657,12.95,32.197,0.99z"/>
+		</g>
+	</g>
+	<path class="mudaCor" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" d="M20.287,22.11c-0.14,1.19-0.75,1.58-1.91,1.54
+		c-0.05,0-0.09,0-0.14,0.01l-0.05-0.01c-2.52-0.28-3.4-3.66-0.34-3.88c1.42,0.07,2.35,0.72,2.44,2.25l0.01,0.04L20.287,22.11z
+		 M13.167,15.37c-0.09,0.06-0.16,0.13-0.22,0.2c-0.03,0.02-0.07,0.04-0.1,0.06c-5.26,4.35-3,13.12,3.72,14.22
+		c2.36,0.39,5.64,0.4,7.94-0.26c1.35-0.39,0.78-2.49-0.58-2.1c-3.36,0.97-6.73,0.87-9.77-0.94c-0.04-0.04-0.08-0.09-0.12-0.14
+		c-2.86-2.74-2.67-6.73,0.36-9.24l0.01-0.01c3.79-2.46,10.77-1.8,11.09,3.68l0.01,0.05l-0.01,0.13c0.04,0.99-0.38,1.67-1.3,1.97
+		c-0.95-0.22-1.5-0.79-1.76-1.81c-0.02-0.11-0.07-0.2-0.12-0.29c-0.19-0.79-0.54-1.52-1.15-2.11c-0.76-0.74-1.8-1.06-2.83-1.16
+		c-0.1-0.03-0.21-0.04-0.33-0.04l-0.12,0.01l-0.24-0.01c-0.18,0-0.33,0.03-0.47,0.08c-1.61,0.29-2.84,1.3-3.53,2.81
+		c-1.27,2.76,2.22,5.11,4.54,5.35c0.05,0.01,0.1,0,0.15,0h0.04c1.06,0.04,2.01-0.22,2.85-0.88c0.26-0.2,0.46-0.45,0.62-0.72
+		c0.57,0.48,1.27,0.81,2.08,0.93l0.15,0.01c0.16,0.04,0.33,0.04,0.52-0.01c1.96-0.5,3.16-2.13,3.09-4.13l-0.01-0.04l0.01-0.14
+		C27.277,13.71,18.427,11.77,13.167,15.37z"/>
+</g>
+</svg>
+                </div>
+                <p class="textIcon">DI&Aacute;RIO MUNICIPAL</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12181&sessao=12181fe81eacs10" target="_blank">
+                <div class="btnIcones btn3 alinhamento">
+                    <?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="41.22px" height="38.911px" viewBox="0 0 41.22 38.911" style="enable-background:new 0 0 41.22 38.911;" xml:space="preserve">
+<path class="mudaCor" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" d="M33.8,30.841v2.28H17.9v-2.28H33.8z M9.11,30.081
+	c0,0.6-0.64,0.68-0.81,0.68c-0.56,0-0.72-0.46-0.72-0.68c0-0.54,0.32-0.54,0.72-0.54C8.87,29.541,9.11,29.701,9.11,30.081z
+	 M5.64,30.151c0,0.53-0.64,0.61-0.8,0.61c-0.57,0-0.73-0.46-0.73-0.68c0-0.54,0.32-0.54,0.73-0.54
+	C5.32,29.541,5.64,29.701,5.64,30.151z M16.37,32.061c-1.05-0.39-2.26-0.61-3.22-1.15c-0.65-0.3-0.49-0.45-0.49-0.83
+	c0-0.31-0.16-0.54,0.49-0.84c0.88-0.53,2.17-0.69,3.22-0.99V32.061z M36.94,27.111c2.1,0.38,2.91,1.67,2.91,2.97
+	c0,1.37-1.21,3.04-2.91,3.04h-1.69v-6.01H36.94z M33.8,27.111v2.36H17.82c0-2.13,0.08-2.29,0-2.36H33.8z M37.02,25.811
+	c3.15,0.46,4.2,2.29,4.2,4.27c0,0.22-0.08,0.83-0.16,1.21c-0.17,1.22-2.34,3.12-3.71,3.12H17.58c-0.32-0.15-0.97-0.91-1.13-0.99
+	c-1.69-0.91-5.16-0.53-5.16-3.34c0-2.44,2.5-2.29,4.36-3.05c0.16-0.07,0.56-0.15,0.8-0.3c0.41-0.31,0.81-0.92,1.37-0.92H37.02z
+	 M11.94,23.381c0.32-0.08,0.64,0.23,0.64,0.61c0,0.15-0.32,0.61-0.56,0.61H4.76c-0.25-0.08-0.49-0.46-0.49-0.61
+	c0-0.16,0.24-0.54,0.57-0.61H11.94z M20.57,17.591c0.4,0.08,0.72,0.46,0.72,0.61c0,0.23-0.16,0.46-0.4,0.61H4.68
+	c-0.25-0.15-0.41-0.38-0.41-0.61c0-0.38,0.32-0.68,0.73-0.61H20.57z M28.23,16.601c0,0.16-0.48,2.29-1.05,3.43
+	c-0.24,0.46-0.64,0.46-0.97,0.46c-0.24,0-0.56-0.08-0.72-0.23c-0.24-0.15-1.21-1.91-1.21-2.06c0-0.45,0.4-0.61,0.64-0.61
+	c0.89,0,0.57,0.92,1.37,1.37c0-0.15,0.33-2.97,1.21-2.97C27.99,15.991,28.23,16.151,28.23,16.601z M20.65,11.881
+	c0.24-0.07,0.64,0.31,0.64,0.61c0,0.16-0.32,0.61-0.56,0.61H4.76c-0.33-0.23-0.49-0.61-0.49-0.68c0-0.23,0.32-0.61,0.57-0.54H20.65z
+	 M20.49,6.101c0.56-0.15,0.8,0.46,0.8,0.61c0,0.38-0.48,0.68-0.72,0.68H4.92c-0.41-0.22-0.65-0.38-0.65-0.68
+	c0-0.38,0.32-0.69,0.73-0.61H20.49z M28.23,5.111c0,0.15-0.48,2.28-1.05,3.43c-0.24,0.45-0.64,0.45-0.97,0.45
+	c-0.24,0-0.56-0.07-0.72-0.23c-0.24-0.15-1.21-1.9-1.21-2.05c0-0.46,0.4-0.61,0.64-0.61c0.73,0,0.89,0.99,1.21,1.45
+	c0.33-0.92,0.49-1.91,0.81-2.74c0.08-0.38,0.4-0.31,0.56-0.31C27.99,4.501,28.23,4.651,28.23,5.111z M30.57,0.011
+	c0.97-0.15,2.02,1.3,2.02,1.98v22.45c-0.17,0.46-0.41,0.54-0.73,0.54c-0.16,0-0.32-0.08-0.56-0.31V2.141
+	c-0.17-0.15-0.49-0.91-0.89-0.91H2.01c-0.24,0.15-0.72,0.46-0.72,0.68v35.02c0.16,0.3,0.48,0.76,0.72,0.76h28.4
+	c0.97-0.54,0.89-1.22,0.89-1.75c-0.33-0.61,0.4-0.69,0.56-0.69c0.89,0,0.73,0.84,0.73,1.07c0,0.61,0.08,0.76-0.49,1.67
+	c0,0.08-0.97,0.92-1.37,0.92H1.77c-0.64,0-1.77-1.15-1.77-1.68V1.691c0-0.61,1.05-1.75,1.85-1.68H30.57z"/>
+</svg>
+                </div>
+                <p class="textIcon">CONCURSOS</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12181&sessao=be31f4780b3mbe" target="_blank">
+                <div class="btnIcones btn4 alinhamento">
+                    <?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="38.75px" height="39.029px" viewBox="0 0 38.75 39.029" style="enable-background:new 0 0 38.75 39.029;" xml:space="preserve">
+<path class="mudaCor" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" d="M15.35,21.116h7.9l0.15-1.31h-8.05V21.116z M14.47,16.846
+	c0,0.15-0.14,0.71-0.14,1.16c0,0.3,0.14,0.3,0.29,0.45h9.66c0-0.15,0.14-0.15,0.14-0.45c0-0.45-0.14-1.01-0.29-1.16H14.47z
+	 M31.73,17.106v2.89c1.9-0.6,3.38-1.54,5.28-1.09v-1.05c-0.14-0.15-0.29-0.45-0.58-0.75H31.73z M14.47,3.746
+	c-0.14,0.15-0.14,0-0.14,0.45c0,0.3,1.17,1.65,1.17,1.95c0,0.45-0.44,0.75-0.59,1.2c-0.29,0.6-0.58,1.81-0.58,2.26
+	c0,3.15,2.63,5.1,5.12,5.1c2.78,0,4.97-2.4,4.97-5.1c0-3.31-2.48-5.11-4.97-5.11c-0.59,0-1.46-0.15-2.2,0.45v0.6
+	c0.15,0,0,0.15,0.44,0.15c0.3,0,1.32-0.45,1.76-0.45c2.78,0,4.1,2.4,4.1,4.36c0,2.55-2.05,4.35-4.1,4.35
+	c-2.49,0-4.25-2.25-4.25-4.35c0-0.91,0.15-1.36,0.74-2.41c0.58,0.45,2.78,4.66,3.51,4.66c0.29,0,1.61-1.8,2.49-2.86v-0.45
+	c-0.15-0.15,0-0.15-0.3-0.15c-0.43,0-1.61,1.51-2.19,2.26l-4.54-6.91H14.47z M8.62,1.796c-0.15,0-1.76,0.3-1.76,1.35v17.11
+	l30.15,12.91v-12.5h-0.88l-13.77,5.3c0,0-0.58-1.01-0.58-1.46c0-0.76,6.01-2.45,8.06-3.35V2.996c0.15-0.3,0.29-0.75,0.59-1.2H8.62z
+	 M8.76,0.036c-1.46-0.3-3.64,1.35-3.64,2.55v17.37c-1.61-0.75-1.77-1.2-3.53-0.9v-1.35c0.88-1.5,1.91-0.6,3.08-0.75
+	c0-0.15,0.14-0.15,0.14-0.45c0-0.6-1.31-1.16-1.31-1.16c-0.88,0-3.5,0-3.5,1.8v19.92c0.14,2.25,3.2,1.95,4.52,1.95
+	c0.29,0,1.46,0,2.2-0.15v-1.46h-4.1c-0.44-0.15-0.88-0.6-1.03-0.9v-15.69c0.15-0.15,0.3-0.3,0.73-0.3c1.61,0,26.5,10.81,34.84,14.56
+	v1.28c-0.15,0.45-0.44,1.05-0.88,1.05H8.33c-0.15,0.15-0.15,0.71-0.15,1.01c0,0.45,0.29,0.45,0.44,0.6h27.66
+	c1.02-0.45,2.47-1.2,2.47-1.8v-20.07c-0.29-0.6-1.45-1.8-2.32-1.8h-4.85V2.996c0.44-0.45,0.46-1.35,1.04-1.35
+	c0.29,0,1.61,0.3,1.61,1.2v8.11h-2.05v0.9h2.2c0.29-0.15,1.45-0.45,1.45-0.75v-8.26c-0.15-1.5-2.479-2.81-3.36-2.81H8.76z"/>
+</svg>
+                </div>
+                <p class="textIcon">LICITA&Ccedil;&Otilde;ES</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12181&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">
+                <div class="btnIcones btn5 alinhamento">
+                    <?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="40.29px" height="39.834px" viewBox="0 0 40.29 39.834" style="enable-background:new 0 0 40.29 39.834;" xml:space="preserve">
+<g>
+	<path class="mudaCor" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" d="M24.93,38.464h-9.47c-0.22-1.62,3.29-3.11,4.63-3.11
+		C21.43,35.354,25.41,36.574,24.93,38.464z M37.98,23.314c1.1,3.65-3.05,5.76-5.01,5.76s-5.63-1.3-4.94-5.71L37.98,23.314z
+		 M13.2,23.364c-0.62,2.71-1.72,5.32-5.48,5.59c-4.48,0.32-5.56-2.98-6.18-5.59H13.2z M12.68,21.895H2.05l5.27-10.1L12.68,21.895z
+		 M38.34,21.895H27.71l5.26-10.2L38.34,21.895z M22.26,7.924c0,1.46-1.24,2.19-2.17,2.19c-1.23,0-2.06-1.25-2.06-2.19
+		c0-1.14,1.14-2.08,2.06-2.08C21.53,5.844,22.26,6.995,22.26,7.924z M21.33,0.734v2.82c0.62,0.31,1.85,0.73,2.47,1.87
+		c0.31,0.52,0.62,1.04,0.72,1.57c2.18,1.38,7,2.28,7.31,2.28c1.55,0,2.07-1.76,2.89-1.76c0.93,0,1.14,0.41,1.14,1.04
+		c0,0.94-0.62,0.94-1.34,1.67c1.85,4.06,3.81,8.02,5.66,12.19c0.11,0.21,0.11,0.83,0.11,1.04c0,4.38-3.92,7.09-7.32,7.09
+		c-3.91,0-7.42-3.23-7.42-7.19c0-1.15,4.64-10.53,5.46-12.09v-0.31c-2.16-0.42-4.43-0.94-6.59-1.46c-0.31,1.14-2.06,2.6-3.09,2.91
+		v21.48c0.2,0.1,0.51,0.2,0.82,0.2c2.37,0.21,6.08,3.65,6.08,5.53c0,0.1,0,0.13-0.01,0.14c-0.02,0-0.11-0.32-0.5,0.08H12.67
+		c-0.2-0.21-0.61-0.12-0.61-0.22c0-1.25,2.34-3.6,3.36-4.31c1.83-1.27,3.45-1.11,4.58-1.42v-21.48c-2.29,0.59-3.82-1.77-4.13-2.91
+		c-2.17,0.52-4.33,1.04-6.6,1.56l5.57,12.19c-0.21,4.59-4.02,7.3-7.52,7.3c-3.82,0-7.32-3.13-7.32-7.09c0-1.66,1.75-4.69,2.37-5.94
+		c1.13-2.4,2.37-4.79,3.5-7.19c-0.92-0.94-1.44-1.15-1.44-1.77c0-0.94,0.62-1.04,1.14-1.04c0.82,0,1.88,2.04,3.43,2.04
+		c0.21,0,5.32-1.18,6.76-2.56c0-1.15,1.96-3.24,3.3-3.44v-2.92c0.52-0.73,0.62-0.63,1.03-0.63C20.61,0.004,21.33,0.114,21.33,0.734z
+		"/>
+</g>
+</svg>
+                </div>
+                <p class="textIcon">LEGISLA&Ccedil;&Atilde;O</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <!-- <a class="alinhamentoAcessoRapido" href="http://45.224.19.254:8088/nfse.portal/" target="_blank"> -->
+            <a class="alinhamentoAcessoRapido" href="https://webapp1-ranchoalegre.cidade360.cloud/nfse.portal/" target="_blank">
+                <div class="btnIcones btn6 alinhamento">
+                    <?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="30px" height="41.003px" viewBox="0 0 30 41.003" style="enable-background:new 0 0 30 41.003;" xml:space="preserve">
+<g>
+	<path class="mudaCor" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" d="M0,1.934v37.14c0,0.49,1.15,1.85,1.83,1.93h26.26
+		c0.54,0,1.83-1.28,1.91-2.01v-20.45v-3.21v-4.42L19.62,0.003H1.98C1.15-0.077,0.08,1.213,0,1.934z M1.15,33.863v-3.69V2.253
+		c0-0.4,0.68-0.96,0.99-1.04h16.72v8.82c0,0.64,0.83,1.61,1.6,1.69h8.39v3.45v3.61v19.97c-0.07,0.24-0.76,0.81-1.06,1.05H2.14
+		c-0.38,0-0.92-0.89-0.99-1.13V33.863z"/>
+	<path class="mudaCor" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" d="M25.65,35.463c0.46-0.08,0.53,0.33,0.53,0.57
+		c0,0.16-0.07,0.32-0.3,0.64H4.12c-0.3-0.32-0.3-0.48-0.3-0.64c0-0.24,0-0.65,0.45-0.57H25.65z M25.95,28.733
+		c0.16,0.16,0.23,0.48,0.23,0.56c0,0.16-0.07,0.64-0.45,0.64h-9.24c-0.31-0.16-0.46-0.48-0.46-0.64c0-0.24,0.15-0.4,0.31-0.56H25.95
+		z M12.9,24.153c0,0.24,0.08,0.56,0.08,0.8c0,1.69-1.22,3.21-2.6,3.21c-0.23,0-0.61-0.16-0.61-0.48v-5.77
+		c0.08-0.49,0.38-0.49,0.61-0.49C11.22,21.423,12.98,23.113,12.9,24.153z M25.57,21.184c0.54-0.08,0.61,0.32,0.61,0.57
+		c0,0.16,0,0.56-0.3,0.64h-9.54c-0.16-0.16-0.31-0.4-0.31-0.56c0-0.41,0.31-0.73,0.61-0.65H25.57z M25.65,13.724
+		c0.46-0.08,0.53,0.32,0.53,0.56c0,0.16-0.07,0.65-0.45,0.65h-9.32c-0.23-0.08-0.38-0.49-0.38-0.65c0-0.24,0.08-0.64,0.53-0.56
+		H25.65z M8.93,13.563v5.24c-0.23,0.32-2.36-1.15-2.52-1.31c-0.23-0.24-0.3-0.56-0.38-0.8c-0.08-0.32-0.08-0.72-0.08-0.96
+		c0-1.21,0.84-2.65,2.37-2.65C8.47,13.083,8.93,13.083,8.93,13.563z M9.51,8.894c0.31,0.32-0.2,2.27,0.57,2.67
+		c0,0,3.81,0.32,3.81,1.36c0,0.24-0.38,0.88-0.45,0.88c-0.23,0-0.69-0.4-1.07-0.56c-0.61-0.24-1.84-0.48-1.99-0.48
+		s-0.69,0.24-0.69,0.56v5.7c0.08,0.24,0.16,0.4,0.39,0.48c3.2,1.36,4.27,2.73,4.27,5.13c0,0.24-0.08,0.81-0.15,1.21
+		c-0.08,0.88-0.76,2.4-1.99,2.97c-0.38,0.16-0.76,0.4-1.14,0.48c-0.31,0.08-1-0.05-0.99,0.24c0.03,1.2-0.16,3.11-0.36,3.22
+		c-0.78,0.46-0.71-2.5-0.87-2.82c-0.07-0.24-0.3-0.4-0.45-0.4c-0.54-0.08-1.07-0.16-1.61-0.32c-0.38-0.08-2.67-1.13-2.67-2.17
+		c0-0.24,0.31-0.8,0.54-0.8s0.84,0.72,1.37,1.04c0.54,0.4,1.45,0.96,2.21,0.96c0.229,0,0.69-0.08,0.77-0.64v-6.58
+		c-0.16-0.64-0.77-0.72-1.22-0.88c-2.29-0.72-3.21-2.41-3.21-4.09c0-0.64,0.15-1.45,0.46-2.09c0.38-0.96,1.37-1.6,2.14-1.84
+		c0.38-0.16,0.99-0.16,1.52-0.48c0.46-0.32,0.13-2.35,0.36-2.75H9.51z"/>
+</g>
+</svg>
+                </div>
+                <p class="textIcon">N.F. ELETR&Ocirc;NICA</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" href="https://webapp1-ranchoalegre.cidade360.cloud:8443/deiss" target="_blank">
+                <div class="btnIcones btn7 alinhamento">
+                    <?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="41px" height="27px" viewBox="0 0 41 27" style="enable-background:new 0 0 41 27;" xml:space="preserve">
+<g>
+	<g>
+		<g>
+			
+				<path class="mudaCor2" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="
+				M1,2.66C1,1.26,1.28,1,2.75,1h35.5C39.72,1,40,1.26,40,2.66v21.68c0,1.4-0.28,1.66-1.75,1.66H2.75C1.28,26,1,25.74,1,24.34V2.66z
+				"/>
+		</g>
+		
+			<line class="mudaCor2" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" x1="1.05" y1="5.68" x2="32.77" y2="5.68"/>
+		
+			<line class="mudaCor2" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" x1="39.91" y1="11.27" x2="7.18" y2="11.27"/>
+		
+			<line class="mudaCor2" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" x1="36.09" y1="5.73" x2="38.64" y2="5.73"/>
+		
+			<line class="mudaCor2" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" x1="5.09" y1="16.98" x2="17.82" y2="16.98"/>
+		
+			<line class="mudaCor2" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" x1="15.68" y1="20.85" x2="12.14" y2="20.85"/>
+		
+			<line class="mudaCor2" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" x1="9.73" y1="20.85" x2="5.18" y2="20.85"/>
+	</g>
+	<rect class="mudaCor" x="29" y="16" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" width="8" height="6"/>
+</g>
+</svg>
+                </div>
+                <p class="textIcon">DEISS</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" href="http://www.ingadigital.com.br/transparencia/?id_cliente=12181&sessao=b054603368uvb0" target="_blank">
+                <div class="btnIcones btn8 alinhamento">
+                    <?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="46px" height="49px" viewBox="0 0 46 49" style="enable-background:new 0 0 46 49;" xml:space="preserve">
+<g>
+	<g>
+		<path class="mudaCor2" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="
+			M45,42.7l-5.17-10.77l-10.17-3.52l-6.63,7.03l-6.51-7.03L6.13,31.93c0,0-4.92,11.23-5.13,11.02"/>
+		<path class="mudaCor2" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="
+			M26.35,40.88l0.47,1.25l-0.47,1.14l-1.61,2.85L23.04,48c0,0-1.13-0.92-1.8-1.88c-0.4-0.57-1.24-2.11-1.55-2.53
+			c-0.26-0.36-0.45-0.95-0.47-0.95c-0.04,0,0.15-0.58,0.45-1.43l0.01-0.05c0.16-0.27,0.21-0.36,0.21-0.36s-0.21,0.37-0.21,0.36
+			c0.46-0.82,1.79-3.8,2.32-4.71c0.42-0.73,1.02-1.27,1.02-1.27l1.05,1.27L26.35,40.88z"/>
+		
+			<polygon class="mudaCor2" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+			22.73,28.41 29.87,24.94 32.76,11.39 32.76,4.36 29.66,1 16.52,1 13.48,4.64 13.48,11.46 15.7,21.56 16.45,24.94 		"/>
+		
+			<polyline class="mudaCor2" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+			29.44,1 29.44,4.28 15.03,14.05 		"/>
+		
+			<polyline class="mudaCor2" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+			26.05,21.37 26.05,18.21 19.91,18.5 19.91,20.94 32.76,24.94 36.37,14.7 33.12,11.11 		"/>
+		
+			<polyline class="mudaCor2" fill="none" stroke="#2E4D94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+			12.57,22.51 9.52,16.39 10.94,14.05 		"/>
+	</g>
+</g>
+</svg>
+                </div>
+                <p class="textIcon">OUVIDORIA</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" data-toggle="modal" data-target="#myModal">
+                <div class="btnIcones btn8 alinhamento">
+                    <?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="30px" height="41.003px" viewBox="0 0 30 41.003" style="enable-background:new 0 0 30 41.003;" xml:space="preserve">
+<g>
+	<path class="mudaCor" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" d="M0,1.934v37.14c0,0.49,1.15,1.85,1.83,1.93h26.26
+		c0.54,0,1.83-1.28,1.91-2.01v-20.45v-3.21v-4.42L19.62,0.003H1.98C1.15-0.077,0.08,1.213,0,1.934z M1.15,33.863v-3.69V2.253
+		c0-0.4,0.68-0.96,0.99-1.04h16.72v8.82c0,0.64,0.83,1.61,1.6,1.69h8.39v3.45v3.61v19.97c-0.07,0.24-0.76,0.81-1.06,1.05H2.14
+		c-0.38,0-0.92-0.89-0.99-1.13V33.863z"/>
+	<path class="mudaCor" fill-rule="evenodd" clip-rule="evenodd" fill="#2E4D94" d="M25.65,35.463c0.46-0.08,0.53,0.33,0.53,0.57
+		c0,0.16-0.07,0.32-0.3,0.64H4.12c-0.3-0.32-0.3-0.48-0.3-0.64c0-0.24,0-0.65,0.45-0.57H25.65z M25.95,28.733
+		c0.16,0.16,0.23,0.48,0.23,0.56c0,0.16-0.07,0.64-0.45,0.64h-9.24c-0.31-0.16-0.46-0.48-0.46-0.64c0-0.24,0.15-0.4,0.31-0.56H25.95
+		z M12.9,24.153c0,0.24,0.08,0.56,0.08,0.8c0,1.69-1.22,3.21-2.6,3.21c-0.23,0-0.61-0.16-0.61-0.48v-5.77
+		c0.08-0.49,0.38-0.49,0.61-0.49C11.22,21.423,12.98,23.113,12.9,24.153z M25.57,21.184c0.54-0.08,0.61,0.32,0.61,0.57
+		c0,0.16,0,0.56-0.3,0.64h-9.54c-0.16-0.16-0.31-0.4-0.31-0.56c0-0.41,0.31-0.73,0.61-0.65H25.57z M25.65,13.724
+		c0.46-0.08,0.53,0.32,0.53,0.56c0,0.16-0.07,0.65-0.45,0.65h-9.32c-0.23-0.08-0.38-0.49-0.38-0.65c0-0.24,0.08-0.64,0.53-0.56
+		H25.65z M8.93,13.563v5.24c-0.23,0.32-2.36-1.15-2.52-1.31c-0.23-0.24-0.3-0.56-0.38-0.8c-0.08-0.32-0.08-0.72-0.08-0.96
+		c0-1.21,0.84-2.65,2.37-2.65C8.47,13.083,8.93,13.083,8.93,13.563z M9.51,8.894c0.31,0.32-0.2,2.27,0.57,2.67
+		c0,0,3.81,0.32,3.81,1.36c0,0.24-0.38,0.88-0.45,0.88c-0.23,0-0.69-0.4-1.07-0.56c-0.61-0.24-1.84-0.48-1.99-0.48
+		s-0.69,0.24-0.69,0.56v5.7c0.08,0.24,0.16,0.4,0.39,0.48c3.2,1.36,4.27,2.73,4.27,5.13c0,0.24-0.08,0.81-0.15,1.21
+		c-0.08,0.88-0.76,2.4-1.99,2.97c-0.38,0.16-0.76,0.4-1.14,0.48c-0.31,0.08-1-0.05-0.99,0.24c0.03,1.2-0.16,3.11-0.36,3.22
+		c-0.78,0.46-0.71-2.5-0.87-2.82c-0.07-0.24-0.3-0.4-0.45-0.4c-0.54-0.08-1.07-0.16-1.61-0.32c-0.38-0.08-2.67-1.13-2.67-2.17
+		c0-0.24,0.31-0.8,0.54-0.8s0.84,0.72,1.37,1.04c0.54,0.4,1.45,0.96,2.21,0.96c0.229,0,0.69-0.08,0.77-0.64v-6.58
+		c-0.16-0.64-0.77-0.72-1.22-0.88c-2.29-0.72-3.21-2.41-3.21-4.09c0-0.64,0.15-1.45,0.46-2.09c0.38-0.96,1.37-1.6,2.14-1.84
+		c0.38-0.16,0.99-0.16,1.52-0.48c0.46-0.32,0.13-2.35,0.36-2.75H9.51z"/>
+</g>
+</svg>
+                </div>
+                <p class="textIcon">IPTU e CERTID&Atilde;O</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ixb0&id=3858">
+                <div class="btnIcones btn8 alinhamento">
+                    <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Transformed by: SVG Repo Mixer Tools -->
+<svg fill="#000000" width="64px" height="64px" viewBox="-94 -94 388.00 388.00" data-name="Layer 1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" stroke="#000000" stroke-width="0.002">
+<g id="SVGRepo_bgCarrier" stroke-width="0"/>
+<g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="4.4"/>
+<g id="SVGRepo_iconCarrier">
+<title/>
+<path d="M100,15a85,85,0,1,0,85,85A84.93,84.93,0,0,0,100,15Zm0,150a65,65,0,1,1,65-65A64.87,64.87,0,0,1,100,165Zm25-91.5-29,35L76,94c-4.5-3.5-10.5-2.5-14,2s-2.5,10.5,2,14c6,4.5,12.5,9,18.5,13.5,4.5,3,8.5,7.5,14,8,1.5,0,3.5,0,5-1l3-3,22.5-27c4-5,8-9.5,12-14.5,3-4,4-9,.5-13L138,71.5c-3.5-2.5-9.5-2-13,2Z"/>
+</g>
+</svg>                </div>
+                <p class="textIcon">Lei Paulo Gustavo</p>
+            </a>
+        </div>
+        <div class="" style="padding: 10px;">
+            <a class="alinhamentoAcessoRapido" data-toggle="modal" data-target="#myModal2" >
+                <div class="btnIcones btn8 alinhamento">
+                    <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Transformed by: SVG Repo Mixer Tools -->
+<svg width="64px" height="64px" viewBox="-9.92 -9.92 51.84 51.84" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000">
+<g id="SVGRepo_bgCarrier" stroke-width="0"/>
+<g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="SVGRepo_iconCarrier"> <g id="icomoon-ignore"> </g> <path d="M26.995 12.046h4.258l-15.457-9.152-15.049 9.152h3.857v15.994h-2.132v1.066h26.656v-1.066h-2.133v-15.994zM4.553 10.98l11.25-6.842 11.556 6.842h-22.807zM5.67 28.040v-15.994h3.199v15.994h-3.199zM9.935 28.040v-15.994h3.199v15.994h-3.199zM14.2 28.040v-15.994h3.199v15.994h-3.199zM18.465 28.040v-15.994h3.199v15.994h-3.199zM22.73 28.040v-15.994h3.199v15.994h-3.199z" fill="#000000"> </path> </g>
+</svg>                </div>
+                <p class="textIcon">Plano Nacional Aldir Blanc</p>
+            </a>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" tabindex="-1" role="dialog" id="myModal">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        <h4 class="modal-title">IPTU e CERTID&Atilde;O</h4>
+      </div>
+      <div class="modal-body">
+      <a href="https://webapp1-ranchoalegre.cidade360.cloud/iptu/" target="blank">
+        <p>IPTU E TAXAS ONLINE</p>
+      </a>
+      <hr>
+      <a href="https://webapp1-ranchoalegre.cidade360.cloud:8443/cidadao" target="blank">
+        <p>CERTID&Atilde;O ONLINE</p>
+      </a>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="myModal2">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        <h4 class="modal-title">LANO NACIONAL ALDIR BLANC</h4>
+      </div>
+      <div class="modal-body">
+      <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ixb0&id=4335" target="blank">
+        <p>PLANO NACIONAL ALDIR BLANC 2026 - CICLO 02</p>
+      </a>
+      <hr>
+      <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ixb0&id=3859" target="blank">
+        <p>PLANO NACIONAL ALDIR BLANC</p>
+      </a>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="container" style="background: #fff;">
+	<div class="col-xs-12 no-padding" style="border-bottom: 1px solid #ccc;padding-bottom: 30px;">
+	    <div class="col-lg-7 col-md-12 col-sm-12 col-xs-12" style="margin-bottom: 10px; padding: 0;">
+	        <div class="col-md-12 no-padding" style="padding-bottom: 15px;">
+	                <p id="tituloDestaque">Not&iacute;cias em Destaque</p>
+	        </div>
+	        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 destaqueNot no-padding" style="border-right: 1px solid #ccc;">
+	            <div id="noticias_dest">
+	                <a href="#carousel_destaque_especial" data-slide="prev"  style="text-decoration: none;" id="prevNot">
+	                   <i class="fa fa-chevron-left btn-noticias"></i>
+	                </a> 
+	                <a href="#carousel_destaque_especial" data-slide="next" style="text-decoration: none;" id="nextNot">
+	                   <i class="fa fa-chevron-right btn-noticias"></i>
+	                </a> 
+	                	                <div id="carousel_destaque_especial" class="carousel slide carousel-fade" data-ride="carousel">
+	                    <div class="carousel-inner" role="listbox">
+
+	                	                        <div id="bannerNoticiafundo" class="active item col-md-12 col-sm-12 no-padding">
+	                            <div class="col-md-12 col-sm-12 bannerNoticiaGrande hoverable-noticia">
+	                                <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483491">
+	                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/291026153750_whatsapp_image_20261026_at_11_58_42_1_jpeg.jpeg"
+	                                         alt="Audi&ecirc;ncia LOA - Lei Or&ccedil;ament&aacute;ria Anual 2027." class="img-responsive img-grande-banner">
+	                                    <div class="carousel-caption">
+	                                        <p style="font-weight:bold;margin-bottom:25px;padding:3px;font-size:28px;text-align:center;color:#fff;">Audi&ecirc;ncia LOA - Lei Or&ccedil;ament&aacute;ria Anual 2027.</p>
+	                                    </div>
+	                                </a>
+	                            </div>
+	                        </div>
+	                        
+	                	                        <div id="bannerNoticiafundo" class=" item col-md-12 col-sm-12 no-padding">
+	                            <div class="col-md-12 col-sm-12 bannerNoticiaGrande hoverable-noticia">
+	                                <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481498">
+	                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/220726071040_logo_1_jpeg.jpeg"
+	                                         alt="Concurso P&uacute;blico " class="img-responsive img-grande-banner">
+	                                    <div class="carousel-caption">
+	                                        <p style="font-weight:bold;margin-bottom:25px;padding:3px;font-size:28px;text-align:center;color:#fff;">Concurso P&uacute;blico </p>
+	                                    </div>
+	                                </a>
+	                            </div>
+	                        </div>
+	                        
+	                	                        <div id="bannerNoticiafundo" class=" item col-md-12 col-sm-12 no-padding">
+	                            <div class="col-md-12 col-sm-12 bannerNoticiaGrande hoverable-noticia">
+	                                <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368vfb0&id=1480720">
+	                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/150626090310_whatsapp_image_20260610_at_16_17_34_jpeg.jpeg"
+	                                         alt="IPTU 2026 DISPONIVEL" class="img-responsive img-grande-banner">
+	                                    <div class="carousel-caption">
+	                                        <p style="font-weight:bold;margin-bottom:25px;padding:3px;font-size:28px;text-align:center;color:#fff;">IPTU 2026 DISPONIVEL</p>
+	                                    </div>
+	                                </a>
+	                            </div>
+	                        </div>
+	                        
+	                	                        <div id="bannerNoticiafundo" class=" item col-md-12 col-sm-12 no-padding">
+	                            <div class="col-md-12 col-sm-12 bannerNoticiaGrande hoverable-noticia">
+	                                <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368vfb0&id=1480721">
+	                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/150626090353_whatsapp_image_20260610_at_16_17_35_jpeg.jpeg"
+	                                         alt="IPTU 2026 DISPONIVEL" class="img-responsive img-grande-banner">
+	                                    <div class="carousel-caption">
+	                                        <p style="font-weight:bold;margin-bottom:25px;padding:3px;font-size:28px;text-align:center;color:#fff;">IPTU 2026 DISPONIVEL</p>
+	                                    </div>
+	                                </a>
+	                            </div>
+	                        </div>
+	                        
+	                	                        <div id="bannerNoticiafundo" class=" item col-md-12 col-sm-12 no-padding">
+	                            <div class="col-md-12 col-sm-12 bannerNoticiaGrande hoverable-noticia">
+	                                <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368vfb0&id=1471214">
+	                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/220525133736_whatsapp_image_20250522_at_11_02_50_jpeg.jpeg"
+	                                         alt="Informativo" class="img-responsive img-grande-banner">
+	                                    <div class="carousel-caption">
+	                                        <p style="font-weight:bold;margin-bottom:25px;padding:3px;font-size:28px;text-align:center;color:#fff;">Informativo</p>
+	                                    </div>
+	                                </a>
+	                            </div>
+	                        </div>
+	                        
+	                	                        <div id="bannerNoticiafundo" class=" item col-md-12 col-sm-12 no-padding">
+	                            <div class="col-md-12 col-sm-12 bannerNoticiaGrande hoverable-noticia">
+	                                <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368vfb0&id=1471215">
+	                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/220525133936_whatsapp_image_20250522_at_11_02_50_1_jpeg.jpeg"
+	                                         alt="Sinais e Sintomas" class="img-responsive img-grande-banner">
+	                                    <div class="carousel-caption">
+	                                        <p style="font-weight:bold;margin-bottom:25px;padding:3px;font-size:28px;text-align:center;color:#fff;">Sinais e Sintomas</p>
+	                                    </div>
+	                                </a>
+	                            </div>
+	                        </div>
+	                        
+	                	                        <div id="bannerNoticiafundo" class=" item col-md-12 col-sm-12 no-padding">
+	                            <div class="col-md-12 col-sm-12 bannerNoticiaGrande hoverable-noticia">
+	                                <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368vfb0&id=1463164">
+	                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/290224191305_retificacao_jpg.jpg"
+	                                         alt="Acesse Aqui Edital de Abertura N°001-2024 Processo Seletivo Simplificado N°001-2024 Retifica&ccedil;&atilde;o" class="img-responsive img-grande-banner">
+	                                    <div class="carousel-caption">
+	                                        <p style="font-weight:bold;margin-bottom:25px;padding:3px;font-size:28px;text-align:center;color:#fff;">Acesse Aqui Edital de Abertura N°001-2024 Processo Seletivo Simplificado N°001-2024 Retifica&ccedil;&atilde;o</p>
+	                                    </div>
+	                                </a>
+	                            </div>
+	                        </div>
+	                        
+	                	                        <div id="bannerNoticiafundo" class=" item col-md-12 col-sm-12 no-padding">
+	                            <div class="col-md-12 col-sm-12 bannerNoticiaGrande hoverable-noticia">
+	                                <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368vfb0&id=1462684">
+	                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/080224124819_processo_seletivo_simplificado_n_0012024_jpg.jpg"
+	                                         alt="Processo Seletivo Simplificado  N&ordm; 001/2024 - Edital N°004-01-2024 Altera&ccedil;&atilde;o de Cronograma - Cadernos de Provas Dispon&iacute;veis " class="img-responsive img-grande-banner">
+	                                    <div class="carousel-caption">
+	                                        <p style="font-weight:bold;margin-bottom:25px;padding:3px;font-size:28px;text-align:center;color:#fff;">Processo Seletivo Simplificado  N&ordm; 001/2024 - Edital N°004-01-2024 Altera&ccedil;&atilde;o de Cronograma - Cadernos de Provas Dispon&iacute;veis </p>
+	                                    </div>
+	                                </a>
+	                            </div>
+	                        </div>
+	                        
+	                	                        <div id="bannerNoticiafundo" class=" item col-md-12 col-sm-12 no-padding">
+	                            <div class="col-md-12 col-sm-12 bannerNoticiaGrande hoverable-noticia">
+	                                <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368vfb0&id=1423163">
+	                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/090421082202_denuncia_jpg.jpg"
+	                                         alt="Denuncie" class="img-responsive img-grande-banner">
+	                                    <div class="carousel-caption">
+	                                        <p style="font-weight:bold;margin-bottom:25px;padding:3px;font-size:28px;text-align:center;color:#fff;">Denuncie</p>
+	                                    </div>
+	                                </a>
+	                            </div>
+	                        </div>
+	                        
+	                	                    </div>
+	                </div>    
+	                      
+	                  
+	            </div>
+	        </div>
+	    </div>
+
+	    <div class="col-lg-5 col-md-12 col-sm-12 col-xs-12 ultNot">
+
+	        <div class="col-xs-12 no-padding" style="padding-bottom: 15px;">
+	            <p id="tituloDestaque">&Uacute;ltimas Not&iacute;cias</p>
+	        </div>
+                            <div class="col-xs-12 noticiasRecentes">
+                   	<a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao= b054603368vfb0&id=1480715">
+	                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/150626085911_whatsapp_image_20260610_at_16_17_34_jpeg.jpeg" class="img-responsive">
+	                    <p>IPTU 2026 DISPONIVEL</p>
+                	</a>
+                </div>
+                            <div class="col-xs-12 noticiasRecentes">
+                   	<a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao= b054603368vfb0&id=1471216">
+	                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/220525134730_05_05_25_jpeg.jpeg" class="img-responsive">
+	                    <p>Boletim da Dengue</p>
+                	</a>
+                </div>
+                            <div class="col-xs-12 noticiasRecentes">
+                   	<a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao= b054603368vfb0&id=1463163">
+	                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12181/290224191154_retificacao_jpg.jpg" class="img-responsive">
+	                    <p>Acesse Aqui Edital de Abertura N°001-2024 Processo Seletivo Simplificado N°001-2024 Retifica&ccedil;&atilde;o</p>
+                	</a>
+                </div>
+                        <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368n5b0">
+	            <div class="col-xs-12" style="border: 1px solid #ccc; padding: 0;">
+	                <p style="padding: 10px;text-align: center; font-weight: 700;color: #777;font-size: 18px;">Ver todas as not&iacute;cias</p>
+	            </div>
+            </a>
+	    </div>
+	</div>
+	
+</div>
+
+    <div class="row" style="background: #111111;">
+	</div>    <div class="container" style="background: #fff;">
+	<div class="alinhamento informativo" style="margin: 15px 0px;">
+
+		<div style="padding: 15px 0px;">
+			<a href="https://webmail.ranchoalegredoeste.pr.gov.br/" target="_blank">
+				<img src="http://www.ranchoalegredoeste.pr.gov.br/images/webmail.png" class="img-responsive">
+			</a>
+		</div>
+		<div style="padding: 15px 0px;">
+			<a href="http://www.cmrancho.pr.gov.br/" target="_blank">
+				<img src="http://www.ranchoalegredoeste.pr.gov.br/images/camara.png" class="img-responsive">
+			</a>
+		</div>
+		<div style="padding: 15px 0px;">
+			<a href="http://www.transparencia.pr.gov.br/pte/" target="_blank">
+				<img src="http://www.ranchoalegredoeste.pr.gov.br/images/parana.png" class="img-responsive">
+			</a>
+		</div>
+		<div style="padding: 15px 0px;">
+			<a href="https://radardatransparencia.atricon.org.br/" target="_blank">
+				<img style="width: 160px;" src="http://www.ranchoalegredoeste.pr.gov.br/images/radar_rancho.png" class="img-responsive">
+			</a>
+		</div>
+		<div style="padding: 15px 0px;">
+			<a href="http://www.sistemas.cohapar.pr.gov.br/pretendentesOnline/#B" target="_blank">
+				<img src="http://www.ranchoalegredoeste.pr.gov.br/images/cohapar.png" class="img-responsive">
+			</a>
+		</div>
+	</div>
+
+</div></div><div class="row no-padding" style="background-color: #EEEEEE">
+    <div class="container no-padding" id="rodape">
+        <div class="col-lg-12 text-center">
+            <p style="font-size:14px;font-weight: 700 ;color: #333; padding-top: 15px; padding-bottom: 15px;">HOR&Aacute;RIO DE ATENDIMENTO: 08:00 as 11:30 - 13:00 as 17:30 hrs</p>
+        </div>
+    </div>
+</div>
+
+
+<div class="row rodapeFundo alinhamento" style="min-height: 370px;">
+    <div class="container no-padding alinhamento" style="align-items: flex-start;">
+        <div class="col-lg-5 col-md-12 col-sm-12 col-xs-12 no-padding alinhamento">
+            <div id="bordaRodape" style="min-height: 350px;flex-direction: column;align-items: flex-start;padding-right: 25px" class="alinhamento">
+                <div class="" id="logo2">
+                    <a href="http://www.ranchoalegredoeste.pr.gov.br">
+                        <img src="http://www.ranchoalegredoeste.pr.gov.br/images/logo.png" />
+                        <div style="display: flex;flex-direction: column;margin-left: 15px;">
+                            <p id="textoPrefeitura">PREFEITURA MUNICIPAL DE</p>
+                            <p id="nomePrefeituraRodape">RANCHO ALEGRE D&#39;OESTE</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-sm-offset-1 col-xs-offset-1" id="dados_rodape_geral">
+                    <div id="dados_rodape ALINHAMENTO" style="padding-top: 17px;">
+                        <div class="rodapeDados">
+                            <p><i class="fa fa-map-marker" aria-hidden="true" title="Localização"></i>&nbsp;&nbsp;AVENIDA PARAN&Aacute;, 530</p>
+                        </div>
+                        <div class="rodapeDados">
+                            <p><i class="fa fa-envelope"></i>&nbsp;&nbsp;prefeitura@ranchoalegredoeste.pr.gov.br</p>
+                        </div>
+                        <div class="rodapeDados">
+                            <p> <i class="fa fa-phone" aria-hidden="true"></i>&nbsp;&nbsp;(44) 3556-1186</p>
+                        </div>
+                        <div class="rodapeDados">
+                            <p > <i class="fa fa-instagram" aria-hidden="true"></i>&nbsp;&nbsp;<a style="color: #fff" href="https://www.instagram.com/prefranchoalegre?igsh=MWdsODU0bTA5cm5qaw%3D%3D&utm_source=qr" target="_blank">Instagram</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-7 col-md-12 hidden-sm hidden-xs no-padding">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding" id="rodape">
+                <div id="links_rodape no-padding" style="margin-top: 30px;">
+                    <div class="col-lg-12 no-padding" style="display: flex;align-items: flex-start;justify-content: space-between;flex-wrap: wrap;">
+                        <div class="col-xs-2" style="vertical-align: text-top; padding: 0;">
+                            <ul class="titulo_links justificado" style="padding-bottom: 10px">
+                                <p class="tituloRodape">O MUNIC&Iacute;PIO</p>
+                                                                    <li><a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1824">Bandeira</a></li>
+                                                                    <li><a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1819">Bras&atilde;o</a></li>
+                                                                    <li><a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1823">Hino</a></li>
+                                                                    <li><a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ncb0&id=1825">Hist&oacute;ria do Munic&iacute;pio</a></li>
+                                                            </ul>
+                        </div>
+
+                        <div class="col-xs-2" style="vertical-align: text-top; padding: 0;">
+                            <ul class="titulo_links  justificado" style="padding-bottom: 10px;">
+                                <p class="tituloRodape">GEST&Atilde;O ATUAL</p>
+                                <li><a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368gab0">Conhe&ccedil;a o Prefeito</a></li>
+                                <li><a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-xs-2" style="vertical-align: text-top; padding: 0;">
+                            <ul class="titulo_links justificado" colspan="2" style="padding-bottom: 10px">
+                                <p class="tituloRodape">SECRETARIAS</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <li>
+                                            <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3406" target="_self">Controle Interno</a>
+                                        </li>
+                                                                            <li>
+                                            <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3540" target="_self">Chefe de Gabinete</a>
+                                        </li>
+                                                                            <li>
+                                            <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3405" target="_self">Centro de Referencia de Assist&ecirc;ncia Social - CRAS</a>
+                                        </li>
+                                                                            <li>
+                                            <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3650" target="_self">Assessor de Governo -Gabinete Municipal</a>
+                                        </li>
+                                                                            <li>
+                                            <a href="" data-toggle="modal" data-target="#modal_secretarias">Mais...</a>
+                                        </li>
+                                                            </ul>
+                        </div>
+
+                        <div class="col-xs-2" style="vertical-align: text-top; padding: 0;">
+                            <ul class="titulo_links  justificado" colspan="2" style="padding-bottom: 10px;">
+                                <p class="tituloRodape">SERVI&Ccedil;OS</p>
+                                
+                                        <li>
+                                            <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368xab0">Telefones �teis</a>
+                                        </li>
+                                
+                                        <li>
+                                            <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368a2b0">Links �teis</a>
+                                        </li>
+                                
+                                        <li>
+                                            <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                                        </li>
+                                                            </ul>
+                        </div>
+
+                        <div class="col-xs-2" style="vertical-align: text-top; padding: 0;">
+                            <ul class="titulo_links justificado" colspan="2" style="padding-bottom: 10px;">
+                                <p class="tituloRodape">IMPRENSA</p>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria V&iacute;deos</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="col-xs-2" style="vertical-align: text-top; padding: 0;">
+                            <ul class="titulo_links justificado" colspan="2" style="padding-bottom: 10px;">
+                                <p class="tituloRodape">CONTATO</p>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368ctb0">Fale Conosco</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=c536c4060cuvc5" target="_blank">Ouvidoria</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row alinhamento" style="min-height: 60px;background: #000">
+    <div class="container alinhamento" id="rodape-inferior">
+        <div>
+            <p class="no-margin" id="textoAtualizacao">&Uacute;ltima Atualiza&ccedil;&atilde;o do site:&nbsp03/12/2026 17:19:14</p>
+        </div>
+        <div style="display: flex;align-items: center;justify-content: space-between;flex-wrap: wrap;">
+            <div class="hidden-sm hidden-xs" style="border-right: 1px solid #ffffff33;">
+                <p class="" style="color: #fff;font-size: 13px; letter-spacing: 1px;padding: 8px;font-family: 'open-sans', sans-serif;">DOWNLOADS</p>
+            </div>
+            <div style="display: flex;align-items: center;justify-content: space-between;flex-wrap: wrap;">
+                <div class="paddingResponse" id="logo_google-play" style="padding: 0px 10px;">
+                    <a href="https://play.google.com/store/apps/details?id=br.com.ingainformatica.servicos&hl=pt_BR" target="_blank"><img class="img-responsive" src="http://www.ranchoalegredoeste.pr.gov.br/images/google-play.png" /></a>
+                </div>
+                <div class="paddingResponse" id="logo_app-store" style="padding-right: 0;">
+                    <a href="https://itunes.apple.com/br/app/servicos-municipais/id1083583098" target="_blank"><img class="img-responsive" src="http://www.ranchoalegredoeste.pr.gov.br/images/app-store.png" /></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="" id="logo_inga" style="padding: 0;">
+            <a href="http://ingadigital.com.br" target="_blank"><img class="img-responsive ingaIMG" src="http://www.ranchoalegredoeste.pr.gov.br/images/logo_inga.png" /></a>
+        </div>
+    </div>
+</div><!-- Modal -->
+<div id="modal_secretarias" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+        <div class="modal-header">
+
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Secretarias</h4>
+
+        </div>
+        
+        <div class="modal-body">
+
+          <ul class="list-group">
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3650"><i class="fa fa-globe" aria-hidden="true"></i> Assessor de Governo -Gabinete Municipal</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3405"><i class="fa fa-globe" aria-hidden="true"></i> Centro de Referencia de Assist&ecirc;ncia Social - CRAS</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3540"><i class="fa fa-globe" aria-hidden="true"></i> Chefe de Gabinete</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3406"><i class="fa fa-globe" aria-hidden="true"></i> Controle Interno</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3409"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Administra&ccedil;&atilde;o</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3410"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Compras</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3411"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Contabilidade</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3421"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Contratos e Conv&ecirc;nios</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3412"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Cultura</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3413"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Educa&ccedil;&atilde;o</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3423"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Esporte e Turismo</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3414"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Fazenda</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3415"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Licita&ccedil;&atilde;o</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3417"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Planejamento, Obras e Servi&ccedil;os</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3424"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Recursos Humanos</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3408"><i class="fa fa-globe" aria-hidden="true"></i> Depto Mun. de Sa&uacute;de</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3404"><i class="fa fa-globe" aria-hidden="true"></i> Divis&atilde;o de  Tributa&ccedil;&atilde;o</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3420"><i class="fa fa-globe" aria-hidden="true"></i> Ouvidoria Sa&uacute;de</a>
+              </li>
+                            <li class="list-group-item">
+                  <a href="http://www.ranchoalegredoeste.pr.gov.br/index.php?sessao=b054603368svb0&id=3541"><i class="fa fa-globe" aria-hidden="true"></i> Secretaria Geral</a>
+              </li>
+                        </ul>
+
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+        </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- Modal -->
+<div id="servicos" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+
+    <!-- Modal content-->
+    <div class="modal-content">
+        <div class="modal-header">
+
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Servi&ccedil;os</h4>
+
+        </div>
+        
+        <div class="modal-body">
+
+          <ul class="list-group">
+                    </ul>
+
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+        </div>
+
+    </div>
+
+  </div>
+</div>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+<script type="text/javascript" src="js/bootstrap-dropdownhover.min.js"></script>
+
+<script type="text/javascript" src="js/inga_lightbox.js"></script>
+
+<script type="text/javascript" src="js/lightbox.js"></script>
+
+<script type="text/javascript" src="js/owl.carousel.min.js"></script>
+
+<script type="text/javascript" src="js/main.js"></script>
+
+<script src="http://www.ranchoalegredoeste.pr.gov.br/cookie/main.js"></script>
+
+<script>
+
+    $(document).ready(function () {
+
+        $('#popup-modal_1').modal('show');
+
+        $('#popup-modal_2').modal('show');
+
+        $('#popup-modal_3').modal('show');
+
+        $('#popup-modal_4').modal('show');
+
+    });
+
+</script>
+</body>
+
+</html>
+
