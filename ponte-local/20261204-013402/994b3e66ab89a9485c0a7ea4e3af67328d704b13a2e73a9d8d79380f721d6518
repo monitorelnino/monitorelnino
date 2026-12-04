@@ -1,0 +1,2254 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+    <link href="/site/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Prefeitura Municipal de Mato Queimado - RS</title>
+		<meta name="description" content="Prefeitura Municipal de Mato Queimado - RS" />
+		<meta name="keywords" content="Prefeitura Municipal de Mato Queimado - RS, Prefeitura, rs.gov.br, abase, camara">
+    <meta name="robots" content="index,follow">
+
+    <link rel="shortcut icon" href="../../../Arquivos/270/brasao.png" type="image/png" />
+
+    <!-- Custom CSS -->
+    <link href="/site/Layout/css/custom.css" rel="stylesheet">
+    <!-- Color CSS -->
+    <link href="../../../Arquivos/270/custom.css" rel="stylesheet">
+    <!-- Mega Menu -->
+    <link href="/site/Layout/css/mega-menu.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap-theme.min.css" rel="stylesheet">
+    <!-- Materialize CSS -->
+    <link href="/site/Layout/css/materialize.css" rel="stylesheet">
+    
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Owl Slider -->
+    <link href="/site/Layout/css/owl.slider.css" rel="stylesheet">
+    <!-- Abase -->
+    <link href="/site/Layout/css/abase.css" rel="stylesheet">
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/mapsOpen/leaflet.css" rel="stylesheet">
+
+    <script src="/site/Layout/js/jquery-1.11.2.min.js"></script>
+    <script src="/site/Layout/js/jquery.prettyPhoto.js"></script>
+    <script src="/site/Layout/mapsOpen/leaflet.js"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-98880668-16", "auto");
+  ga("send", "pageview");
+
+</script>    <style>
+        #salvaContraste {
+            color: black;
+            height: 40px !important;
+            margin-left: 20px !important;
+        }
+
+        .searchBox {
+            padding: 0.05cm;
+        }
+    </style>
+</head>
+<body>
+
+    <!--  .searchBox { width: 50%; } -->
+    <!-- Main Wrapper Start -->
+    <div id="wrapper" class="wrapper">
+
+        <!-- Header Start -->
+        <div id="cp-header" class="cp-header">
+            <!-- BARRA DE ACESSIBILIDADE -->
+            <div class="cp-topbar" id="topo">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12 col-md-6 col-lg-5" style="padding-right:0px !important; padding-left: 0px !important">
+                            <ul class="toplinks">
+                                <li st class="waves-button" onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="fa fa-folder-o"></i> Ir para conteúdo</a></li>
+                                <li class="waves-button" onclick="rolar('menu');"><a href="javascript:void(0);"><i class="fa fa-bars "></i> Ir para menu</a></li>
+                                <li class="waves-button" onclick="rolar('footer');"><a href="javascript:void(0);"><i class="fa fa-angle-double-down"></i> Ir para rodapé</a></li>
+                                <li class="waves-button"><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-hand-paper-o"></i> Libras</a></li>
+								<li class="waves-button" id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-xs-3 col-sm-2 col-md-1" style="padding-right:0px !important; padding-left: 20px !important">
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="aumenta_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-plus"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="reduz_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-minus"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!--    <div class="col-xs-6 col-sm-6 col-md-5" style="padding-right:0px !important; padding-left: 0px !important">-->
+                        <div class="col-xs-9 col-sm-7 col-md-4" style="padding-right:0px !important; padding-left: 20px !important">
+                            <ul class="toplinks">
+                                <li class="waves-button" id="altocontraste"><a href="javascript:void(0);">ALTO CONTRASTE</a></li>
+                                    <li class="waves-button"><a href="/painel" target="_blank">ACESSO RESTRITO</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-2 col-md-1 col-lg-2 right" style="padding-right:0px !important; padding-left: 0px !important">
+                            <div class="searchBox">
+                                <form action="/site/Busca/Index" id="cse-search-box2">
+                                    <input type="hidden" name="cx" value="002068025997486153223:p0voflzrg-c">
+                                    <input type="hidden" name="ie" value="UTF-8">
+
+                                    <!-- Pesquisa Google -->
+                                    <table>
+                                        <tr>
+                                            <td style="color: #000;">
+                                                <input class="input_pesquisa_google" type="text" placeholder="Buscar com Google" name="q" size="15" style="border-style: double;font-family: sans-serif;border-radius: 2px;border-width: 1px;border-color: #E8E8E8;padding: 0px;">
+                                            </td>
+                                            <td>
+                                                <input type="submit" name="sa" value="Ir" style="border: 1px double; padding-top: 2px; padding-bottom: 2px; padding-left: 15px; padding-right: 15px; margin-left: 5px; border-radius: 2px;">
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                </form>
+                            </div>
+                        </div>
+                        <!--   </div>-->
+
+
+                    </div>
+                </div>
+            </div>
+            <!-- FIM BARRA DE ACESSIBILIDADE -->
+            <!-- CABEÇALHO PREFITURA -->
+            <div class="cp-logo-row" style="padding:15px 0;">
+                <div class="container">
+                    <div class="row">
+                                <div class="col-md-2">
+                        <div class="logo">
+                            <a href="http://www.matoqueimado-rs.com.br/site">
+                                <img class="brasao" src="/site/Brasoes/270/cabecalho.png" alt="Prefeitura Municipal de Mato Queimado - RS">
+                            </a>
+                        </div>
+                    </div>					
+                            <div class="col-md-10">
+                    <div class="col-md-12 no-padding">
+                        <h1 class="pull-right">Prefeitura Municipal de Mato Queimado - RS</h1>
+                    </div>
+
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+                                 Endereço: Rua Monsenhor Wolski, 1300 Bairro Centro CEP: 97935-000
+                        </h4>
+
+                    </div>
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+
+
+
+
+                                 Horário de Atendimento: 08h00min &#224;s 11h30min/13h30min &#224;s 17h00min
+
+                                 Telefone: (55) 3190-0108
+                        </h4>
+							
+
+                    </div>
+
+				
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <ul class="pull-right margin-off no-padding">
+							
+							<!-- covid mauricio 
+-->
+							                                                                                                                                                                                                                                                                                            <!-- <li class="">
+                                    <a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank"><img id="DevolveIcms" src="~/Layout/images/DEVOVEICMS.png" style="height:40px !important; margin-left:20px !important" /></a>
+                                </li> -->
+                                    <li class="">
+                                        <a href="/site/sic" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/acesso a informação.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+                                    <li class="">
+                                        <a href="/site/faleconosco" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/faleConosco.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+
+                                                            <li class="">
+                                    <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:4:::NO::F50500_CD_ORGAO:88035&amp;cs=1ScahycT0N2TMbDUsWyyP8eOXoBg" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Licitacon.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                </li>
+														                                                                <li class="">
+                                        <a href="/site/ouvidoria" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Ouvidoria75.png" style="height:40px !important; margin-left:5px !important;" /></a>
+                                    </li>
+
+                                <li class=""><a href=" https://www.facebook.com/PrefeituraMunicipalDeMatoQueimado" target="_blank"><i id="salvaContraste" class="fa fa-facebook" style="height:40px !important; margin-left:5px !important;"></i></a></li>
+                                                                                                                    <li class=""><a href="https://www.instagram.com/mato.queimadors/?igshid=MzRlODBiNWFlZA%3D%3D" target="_blank"><i id="salvaContraste" class="fa fa-instagram" style="height:40px !important; margin-left:5px !important;"></i></a></li>
+                                                    </ul>
+
+                    </div>
+                </div>
+                <!-- FIM col-md-10 -->
+            </div>
+        </div>
+    </div>
+    <!-- FIM CABEÇALHO PREFITURA -->
+    <!-- Mega Menu Start -->
+    <div class="cp-megamenu" id="menu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="cp-mega-menu">
+                        <label for="mobile-button"><i class="fa fa-bars"></i></label>
+                        <!-- mobile click button to show menu -->
+                        <input id="mobile-button" type="checkbox">
+                        <ul class="collapse main-menu">
+                            <!-- Brasão menor quando rola a pag
+                            <li class="slogo">
+                                <a href="javascript:void(0);" onclick="rolar('topo');">
+                                    <img src="~/Brasoes/270/menu.png" alt="">
+                                </a>
+                            </li>
+                                -->
+
+                            <li>
+                                <a href="http://www.matoqueimado-rs.com.br/site">
+                                    Início
+                                </a>
+                            </li>
+
+							
+                                <li>
+                                    <a href="javascript:void(0);">Munic&#237;pio</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="/site/conteudos/1048-conselho-tutelar">
+                                                            Conselho Tutelar
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/267-contatos">
+                                                            Contatos
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/268-hino-do-municipio">
+                                                            Hino do Município
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/765-historico-do-municipio">
+                                                            Histórico do Município
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.matoqueimado-rs.com.br/site/conteudos/768-ppoder-legislativop" target="_blank">
+                                                            Poder Legislativo
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Secretarias</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.matoqueimado-rs.com.br/site/conteudos/1325-pcrasp" target="_blank">
+                                                            CRAS
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.matoqueimado-rs.com.br/site/conteudos/1810-pgabinete-do-prefeitop" target="_blank">
+                                                            Gabinete do Prefeito
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/767-inspetoria-veterinaria-e-projetos-ambientais">
+                                                            Inspetoria Veterinária e Projetos Ambientais
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/270/Conteudos/4743/i4aqfcwg0owlqeikfi6a_ORGANOGRAMAMATOQUEIMADO.pdf" target="_blank">
+                                                            Organograma 
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.matoqueimado-rs.com.br/site/conteudos/683-psecretaria-da-sauacutedep" target="_blank">
+                                                            Secretaria da Saúde
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.matoqueimado-rs.com.br/site/conteudos/684-psecretaria-de-administraccedilatildeo-financcedilas-e-planejamentop" target="_blank">
+                                                            Secretaria de Administração, Finanças e Planejamento
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.matoqueimado-rs.com.br/site/conteudos/686-psecretaria-de-agriculturap" target="_blank">
+                                                            Secretaria de Agricultura
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/766-secretaria-de-cultura-turismo-esporte-e-lazer">
+                                                            Secretaria de Cultura, Turismo, Esporte e Lazer
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                   <a href="https://www.matoqueimado-rs.com.br/site/conteudos/682-psecretaria-de-educaccedilatildeop" target="_blank">
+														Secretaria de Educação
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/conteudos/6302-edital-de-chamamento-puacuteblico">
+                                                                    Edital de Chamamento P&uacute;blico
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.matoqueimado-rs.com.br/site/conteudos/685-psecretaria-de-infraestruturap" target="_blank">
+                                                            Secretaria de Infraestrutura
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Perguntas e Respostas</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.matoqueimado-rs.com.br/site/conteudos/687-perguntas-e-respostas" target="_self">
+                                                            Perguntas e Respostas
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Lista Telef&#244;nica</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="/site/conteudos/1383-lista-telefonica">
+                                                            Lista Telefônica
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Legisla&#231;&#227;o Municipal</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="http://www.cespro.com.br/visualizarIndicePorAssunto.php?cdMunicipio=7655&amp;cdTipoDiploma=2215" target="_blank">
+                                                            Legislação Municipal
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">PLANO MUNICIPAL </a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="/site/conteudos/2696-plano-municipal-ambiental">
+                                                            Plano Municipal Ambiental 
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2697-plano-municipal-de-atendimento-socioeducativo">
+                                                            Plano Municipal de Atendimento Socioeducativo 
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2575-plano-municipal-de-educacao">
+                                                            PLANO MUNICIPAL DE EDUCAÇÃO 
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2698-plano-municipal-de-gestao-integrada-de-residuos-solidos">
+                                                            Plano Municipal de Gestão Integrada de Resíduos Sólidos
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2695-plano-municipal-de-saneamento-basico">
+                                                            Plano Municipal de Saneamento Básico 
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														PLANO MUNICIPAL DE SANEAMENTO BÁSICO INTEGRADO
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/conteudos/3419-plano-municipal-de-saneamento-basico-integrado-2020--pmsb">
+                                                                    PLANO MUNICIPAL DE SANEAMENTO BÁSICO INTEGRADO 2020- PMSB
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														Plano Municipal de Saúde
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/conteudos/4791-plano-municipal-de-saude-2022-2025">
+                                                                    Plano Municipal de Saúde 2022-2025
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.matoqueimado-rs.com.br/site/conteudos/4791-plano-muni" target="_blank">
+                                                            Plano Municipal de Saúde
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/2699-plano-municipal-direito-crianca-e-adolescente-ddhca-mato-queimado">
+                                                            Plano Municipal Direito Criança e Adolescente DDHCA Mato Queimado
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/270/VacinasCovid/228/v4wo3a8fuc2fpms950mk_PLANO%20MUNICIPAL%20DE%20OPERACIONALIZA%C3%87%C3%83O%20DA%20VACINA%C3%87%C3%83O%20CONTRA%20A%20COVID-19.pdf" target="_blank">
+                                                              PLANO MUNICIPAL VACINAÇÂO COVID-19
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                            <li class="search-bar">
+                                <i class="fa fa-search"></i>
+                                <ul class="" style="margin-top: 20px;">
+                                    <li>
+                                        <form method="get" action="/site/Pesquisa/Index">
+                                            <table>
+                                                <tr>
+                                                    <td>
+                                                        <input type="text" name="q" placeholder="Faça sua pesquisa aqui" required="required">
+                                                    </td>
+                                                    <td>
+                                                        <input type="submit" value="Pesquisar">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </form>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Mega Menu End -->
+</div>
+<!-- Header End -->
+<!-- Main Featured Slider -->
+    <div class="cp-banner-container">
+        <div class="owl-carousel owl-theme full-news-slider">
+
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/270/Concursos/1957912/mcqhmc6yhk9osw0au62p_WhatsAppImage2025-01-22at10.16.10.jpeg" alt="Prefeitura Municipal de Mato Queimado - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/270/Concursos/1992410/kd8dbcev77ijjfm3u69y_492520125_1107308814772852_2229677074668608967_n.jpg" alt="Prefeitura Municipal de Mato Queimado - RS"></a>
+                        </div>
+
+        </div>
+    </div>
+
+<!-- Main Featured End -->
+<!-- Main Content Start -->
+<div class="main-content" id="conteudo">
+
+    
+    <section>
+        
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+<div id="acesso-rapido-custom-btn">
+
+    <center>
+
+            <style>
+            .margin-acesso-rapido {
+                margin-left: 3px !important;
+                margin-right: 3px !important;
+            }
+            </style>
+                                        <div class="col-xs-12 inner-title">
+                                            <div class="col-xs-12 no-padding">
+                                            <div class="col-xs-12 no-padding">
+                                                <div class="section-title-center blue-border">
+                                                    <h2>Acesso Rápido</h2>
+                                                </div>
+                                            </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://matoqueimado.gespamweb.com.br" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-globe"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Gespam
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.cmmatoqueimado.rs.gov.br/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                C&#226;mara de Vereadores
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="http://transparencia.abase.com.br/home/fYLtgDl1Yrc=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-search"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portal da Transpar&#234;ncia
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/precos" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-envelope-square"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Registro de Pre&#231;os
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://portaldoservidor.gespamweb.com.br/matoqueimado" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portal do Servidor
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://portalcidadaomatoqueimado.gespamweb.com.br" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-user"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portal do Cidad&#227;o
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.matoqueimado-rs.com.br/site/audios" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-bullhorn"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                &#193;udios
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.matoqueimado-rs.com.br/site/concursos" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Concursos e Sele&#231;&#245;es
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/cartasservico" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-info-circle"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Carta de Servi&#231;os
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/contaspublicas" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Contas P&#250;blicas
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.matoqueimado-rs.com.br/site/editais" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Editais 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.matoqueimado-rs.com.br/site/leis" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Legisla&#231;&#227;o Municipal 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://leismunicipais.com.br/leis/rs/matoqueimado/?o=tcers" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Legisla&#231;&#227;o Municipal BLM
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.matoqueimado-rs.com.br/site/licitacoes" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-legal"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Licita&#231;&#245;es
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/audiencias" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Audi&#234;ncias P&#250;blicas
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/eventos" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-cubes"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Eventos
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/conteudosdiversos" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                COVID-19
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="http://mq.gespamweb.com.br:8000/gestores" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Gestores
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/vacinas-covid/228-vacinacao-covid-19" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Vacina&#231;&#227;o COVID
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/obras?pagina=1&amp;tipo=26&amp;busca=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Programas, A&#231;&#245;es, Projetos e Obras
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/contratos?pagina=1&amp;tipo=5&amp;modalidade=0&amp;busca=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Parcerias 13.019/14
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://receita.fazenda.rs.gov.br/lista/4296/informativo-pit" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-ambulance"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Informativo PIT
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="http://webmail.matoqueimado-rs.com.br/?0.15166900%201673607932" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-envelope"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Webmail
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/leis?pagina=1&amp;tipo=4&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portarias
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/julgamentos" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-money"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Julgamento de Contas
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/obras?pagina=1&amp;tipo=24&amp;busca=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Programas A&#231;&#245;es e Projetos
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/obras?pagina=1&amp;tipo=26&amp;busca=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Obras
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/conteudos/4750-loa-ldo-e-ppa" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                LOA, LDO e PPA
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/conteudos/4783-educacao" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Educa&#231;&#227;o
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/conteudos/4796-saude" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-ambulance"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Sa&#250;de
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://iss.abase.com.br/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Nota Fiscal de Servi&#231;os 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://fornecedor.gespamweb.com.br" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portal do Fornecedor
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/conteudos/5172-ppac---anop" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                PAC
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.matoqueimado-rs.com.br/site/conteudos/5841-pculturanbspp" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa far fa-file-alt"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                PNAB CICLO 2 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://famurs.com.br/remume" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-ambulance"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Rela&#231;&#227;o de Medicamentos
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="https://transparencia.abase.com.br/emendas-por-parlamentar/fYLtgDl1Yrc=?" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-handshake"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Emenda Parlamentar
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-4 inner-title">
+                                                        <a class="loadmore-rapido" href="/site/conteudos/7251-planomunicipal2026a2029" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa far fa-file-alt"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Plano Municipal 2026 a 2029
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                    </div>
+                                </div>
+
+    </center>
+</div>
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+                                            <div style="margin: 10px 0;" class="col-xs-12 inner-title">
+                                                <div class="col-xs-12 no-padding">
+                                        </div>
+                                    </div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+<!-- _NoticiasOK -->
+
+        <div class="col-xs-12 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                    <h2>Notícias</h2>
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Noticias">+ Notícias </a> </div>
+            </div>
+            <ul class="grid">
+
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/cultura/915883-pedital-de-audiecircncia-puacuteblica-nordm-012026-ndash-pnab-ndash-ciclo-02p');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/270/Noticias/2199685/omxdcu3gjttduxube2jx_WhatsApp_Image_2026-12-03_at_09.54.39.jpeg" alt="&lt;p&gt;EDITAL DE AUDI&amp;Ecirc;NCIA P&amp;Uacute;BLICA N&amp;ordm; 01/2026 &amp;ndash; PNAB &amp;ndash; CICLO 02&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/cultura">Cultura</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/cultura/915883-pedital-de-audiecircncia-puacuteblica-nordm-012026-ndash-pnab-ndash-ciclo-02p">
+                                                      <p>EDITAL DE AUDI&Ecirc;NCIA P&Uacute;BLICA N&ordm; 01/2026 &ndash; PNAB &ndash; CICLO 02</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 03/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915874-patenccedilatildeo-produtores-ruraisp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/270/Noticias/2199588/g9srdvbsqsoxmwf76524_Design_sem_nome_8.jpg" alt="&lt;p&gt;ATEN&amp;Ccedil;&amp;Atilde;O, PRODUTORES RURAIS!&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915874-patenccedilatildeo-produtores-ruraisp">
+                                                      <p>ATEN&Ccedil;&Atilde;O, PRODUTORES RURAIS!</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 03/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915724-pnatal-feliz-2026p');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/270/Noticias/2198001/re9pg8cinfij58frf9ex_download.png" alt="&lt;p&gt;NATAL FELIZ 2026&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915724-pnatal-feliz-2026p">
+                                                      <p>NATAL FELIZ 2026</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 27/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/cultura/914994-pcarreta-recrearte-em-mato-queimadop');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/270/Noticias/2188314/0y00qaje2u0lc7czef3k_MUVI_1.jpg" alt="&lt;p&gt;CARRETA RECREARTE EM MATO QUEIMADO&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/cultura">Cultura</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/cultura/914994-pcarreta-recrearte-em-mato-queimadop">
+                                                      <p>CARRETA RECREARTE EM MATO QUEIMADO</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 03/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/educacao/914077-span-style&quot;font-size-8pt&quot;strongauxiacutelio-aos-acadecircmicosstrongspan');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/270/Noticias/2177474/2rx8xaet7shq05zd1k6g_WhatsApp_Image_2026-09-24_at_08.39.14.jpeg" alt="&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;strong&gt;AUX&amp;Iacute;LIO AOS ACAD&amp;Ecirc;MICOS&lt;/strong&gt;&lt;/span&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/educacao">Educa&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/educacao/914077-span-style&quot;font-size-8pt&quot;strongauxiacutelio-aos-acadecircmicosstrongspan">
+                                                      <span style="font-size: 8pt;"><strong>AUX&Iacute;LIO AOS ACAD&Ecirc;MICOS</strong></span>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 30/09/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/agricultura/914076-strongspan-style&quot;font-size-8pt&quot;estatildeo-abertas-as-encomendas-de-alevinos-junto-agrave-ematerspanstrong');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/270/Noticias/2177473/39nzw7t04g02q7n950u2_WhatsApp_Image_2026-09-22_at_11.23.12.jpeg" alt="&lt;strong&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;EST&amp;Atilde;O ABERTAS AS ENCOMENDAS DE ALEVINOS JUNTO &amp;Agrave; EMATER&lt;/span&gt;&lt;/strong&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/agricultura">Agricultura</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/agricultura/914076-strongspan-style&quot;font-size-8pt&quot;estatildeo-abertas-as-encomendas-de-alevinos-junto-agrave-ematerspanstrong">
+                                                      <strong><span style="font-size: 8pt;">EST&Atilde;O ABERTAS AS ENCOMENDAS DE ALEVINOS JUNTO &Agrave; EMATER</span></strong>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 30/09/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/914075-span-style&quot;font-size-8pt&quot;strongnota-da-precircmio-2026--prazo-para-troca-de-cartelasstrongspan');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/270/Noticias/2177471/pnvoqqj737sgl82xmwqj_WhatsApp_Image_2026-09-15_at_10.44.24.jpeg" alt="&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;strong&gt;NOTA DA PR&amp;Ecirc;MIO 2026 | PRAZO PARA TROCA DE CARTELAS&lt;/strong&gt;&lt;/span&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/914075-span-style&quot;font-size-8pt&quot;strongnota-da-precircmio-2026--prazo-para-troca-de-cartelasstrongspan">
+                                                      <span style="font-size: 8pt;"><strong>NOTA DA PR&Ecirc;MIO 2026 | PRAZO PARA TROCA DE CARTELAS</strong></span>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 30/09/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-3">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/914074-span-style&quot;font-size-10pt&quot;strongspan-style&quot;font-family-terminal-monaco-monospace&quot;formatura-marca-encerramento-do-curso-de-gastronomia-alematildenbspspanstrongspan');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/270/Noticias/2177470/ac1rzfp0q6pmyzd385q8_WhatsApp_Image_2026-09-22_at_21.30.07.jpeg" alt="&lt;span style=&quot;font-size: 10pt;&quot;&gt;&lt;strong&gt;&lt;span style=&quot;font-family: terminal, monaco, monospace;&quot;&gt;FORMATURA MARCA ENCERRAMENTO DO CURSO DE GASTRONOMIA ALEM&amp;Atilde;&amp;nbsp;&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/914074-span-style&quot;font-size-10pt&quot;strongspan-style&quot;font-family-terminal-monaco-monospace&quot;formatura-marca-encerramento-do-curso-de-gastronomia-alematildenbspspanstrongspan">
+                                                      <span style="font-size: 10pt;"><strong><span style="font-family: terminal, monaco, monospace;">FORMATURA MARCA ENCERRAMENTO DO CURSO DE GASTRONOMIA ALEM&Atilde;&nbsp;</span></strong></span>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 30/09/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+                                            <div style="margin: 10px 0;" class="col-xs-12 inner-title no-padding">
+                                                <div class="col-xs-12 no-padding">
+                                                        <a href="https://www.matoqueimado-rs.com.br/site/concursos/4957-concurso-publico-2022" target="_blank" class="col-xs-6 col-sm-6 m10" style="display:inline-table !important">
+
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/270/LinksDestaque/3676/an8xg34x99epl81y4hr8_CONCURSO.jpg" alt="Destaque">                                                         </a>
+                                        </div>
+                                    </div>
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+<div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3 ; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+
+                  html += "<div class=\"col-md-4 col-sm-12 AlturaIgual\">" +
+                    "<div class=\"social-box PrevColor\">" +
+                    "<h5 class=\"heading\">" + diaDaSemana + " - " + dia + "</h5>" +
+                    "<div style=\"font-size: 70px;\">" +
+                    "<div class=\"clearfix bshadow0 pbs\">" +
+                    "<span class=\"icon-ch\">" +
+                  ""+ imagem + "" +
+                    "</span>" +
+                    "</div>" +
+                    "</div>" +
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h5 class=\"heading\">" + tempo + "</h5>" +
+                    "</div>" +
+                    "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+
+
+
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Últimas Atualizações</h2>
+                </div>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="no-padding">
+
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/concursos/7723-proc" style="font-size: 15px">PROCESSO SELETIVO SIMPLIFICADO N&#176; 09/2026 - PSIC&#211;LOGO</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 01/12/2026 13h55min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/concursos/7722-proc" style="font-size: 15px">PROCESSO SELETIVO SIMPLIFICADO N&#176; 08/2026 - PROFESSOR DE PORTUGU&#202;S</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 01/12/2026 13h55min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/concursos/7721-proc" style="font-size: 15px">PROCESSO SELETIVO SIMPLIFICADO N&#176; 07/2026 - MONITOR DE EDUCA&#199;&#195;O INFANTIL E ENSINO FUNDAMENTAL</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 01/12/2026 13h54min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/editais/16402-edital-de-abertura-do-processo-de-escolha-suplemen" style="font-size: 15px">EDITAL DE ABERTURA DO PROCESSO DE ESCOLHA SUPLEMENTAR PARA FORMA&#199;&#195;O DE CADASTRO DE RESERVA DE CONSELHEIROS TUTELARES SUPLENTES MUNIC&#205;PIO DE MATO QUEIMADO/RS</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 30/11/2026 15h18min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/contaspublicas/30747-rreo" style="font-size: 15px">RREO 5&#186; Bimestre 2026</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 24/11/2026 13h29min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                </ul>
+
+            </div>
+        </div>
+
+        
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+        <div style="margin: 10px 0;" class="col-xs-12 inner-title">
+            <div class="col-xs-12 no-padding lnkDesq1">
+            <a href="http://www.cnm.org.br/" target="_blank" class="col-sm-6 col-md-6 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/270/LinksDestaque/108/s4rz5ksvr1fnl3feqgur_Cam_294A..png" alt="Destaque">         </a>
+            <a href="http://www.famurs.com.br/" target="_blank" class="col-sm-6 col-md-6 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/270/LinksDestaque/1305/umkfy6f0c5to46txvaq2_famursRS_3217..png" alt="Destaque">         </a>
+    </div>
+    </div>
+<br />
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+
+<!-- _Albuns -->
+
+        <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Álbuns</h2>
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Albuns">+ Álbuns </a> </div>
+            </div>
+            <ul class="grid">
+
+                        <li class="col-xs-6 col-sm-4">
+                        <div class="cp-news-post-excerpt" style="cursor: pointer;">
+                            <ul class="cp-gallery-grid gallery">
+
+
+
+                                        <li>
+                                            <div class="cp-thumb">
+
+
+                                                        <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5720/pt8g48rar21dspzwibxt_3_270I..JPG" alt="M&#234;s de Anivers&#225;rio - 18 Anos">
+                                                        <div class="gallery-hover">
+                                                            <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5720/pt8g48rar21dspzwibxt_3_270I..JPG" data-rel="prettyPhoto" title="" rel="album[584]">
+                                                                <a id="abrirAlbum-584" href="javascript:void();" onclick="carregarImagens('584', 'https://sp1-object.adentro.com.br/sites/270/Albuns/5720/pt8g48rar21dspzwibxt_3_270I..JPG3_270I.JPG')">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </a>
+                                                        </div>
+
+
+                                            </div>
+                                        </li>
+                                        <noscript class="alb-584">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5720/pt8g48rar21dspzwibxt_3_270I..JPG" alt="M&#234;s de Anivers&#225;rio - 18 Anos">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5720/pt8g48rar21dspzwibxt_3_270I..JPG" data-rel="prettyPhoto" title="" rel="album[584]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-584">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5721/13es1sm4l4lhkrpagqlz_18_anos_295K..jpg" alt="M&#234;s de Anivers&#225;rio - 18 Anos">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5721/13es1sm4l4lhkrpagqlz_18_anos_295K..jpg" data-rel="prettyPhoto" title="" rel="album[584]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+
+                            </ul>
+                            <div class="cp-post-content">
+                                <div class="catname"></div>
+                                <div style="overflow: hidden;height:50px;">
+                                    <h3>
+                                        <a href="javascript:void(0);" onclick="$('#abrirAlbum-584').click()">
+                                                    M&#234;s de Anivers&#225;rio - 18 Anos
+                                        </a>
+                                    </h3>
+                                </div>
+                                    <ul class="cp-post-tools">
+                                        <li><i class="icon-1"></i> 04/04/2018</li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </li>
+                        <li class="col-xs-6 col-sm-4">
+                        <div class="cp-news-post-excerpt" style="cursor: pointer;">
+                            <ul class="cp-gallery-grid gallery">
+
+
+
+                                        <li>
+                                            <div class="cp-thumb">
+
+
+                                                        <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5735/ghehqcgkp2l3i1y9lo5m_23843206_934779186675973_3021796160112220945_n_2940..jpg" alt="Novemberfest - 2017">
+                                                        <div class="gallery-hover">
+                                                            <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5735/ghehqcgkp2l3i1y9lo5m_23843206_934779186675973_3021796160112220945_n_2940..jpg" data-rel="prettyPhoto" title="&lt;p&gt;
+	Novemberfest 2017&lt;/p&gt;
+" rel="album[586]">
+                                                                <a id="abrirAlbum-586" href="javascript:void();" onclick="carregarImagens('586', 'https://sp1-object.adentro.com.br/sites/270/Albuns/5735/ghehqcgkp2l3i1y9lo5m_23843206_934779186675973_3021796160112220945_n_2940..jpg23843206_934779186675973_3021796160112220945_n_2940.jpg')">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </a>
+                                                        </div>
+
+
+                                            </div>
+                                        </li>
+                                        <noscript class="alb-586">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5734/dy4k5tfoy6wm6r1elyxp_22448658_1495061680574600_8458969423512567430_n_331N..jpg" alt="Novemberfest - 2017">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5734/dy4k5tfoy6wm6r1elyxp_22448658_1495061680574600_8458969423512567430_n_331N..jpg" data-rel="prettyPhoto" title="&lt;p&gt;
+	Novemberfest 2017&lt;/p&gt;
+" rel="album[586]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-586">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5735/ghehqcgkp2l3i1y9lo5m_23843206_934779186675973_3021796160112220945_n_2940..jpg" alt="Novemberfest - 2017">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5735/ghehqcgkp2l3i1y9lo5m_23843206_934779186675973_3021796160112220945_n_2940..jpg" data-rel="prettyPhoto" title="&lt;p&gt;
+	Novemberfest 2017&lt;/p&gt;
+" rel="album[586]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-586">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5736/7msxj08mcvcp2xqp86d0_DSC_7879_2286..JPG" alt="Novemberfest - 2017">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5736/7msxj08mcvcp2xqp86d0_DSC_7879_2286..JPG" data-rel="prettyPhoto" title="&lt;p&gt;
+	Novemberfest 2017&lt;/p&gt;
+" rel="album[586]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-586">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5737/t9ilcmnr38ap5pwau9po_DSC_6990_330C..jpg" alt="Novemberfest - 2017">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5737/t9ilcmnr38ap5pwau9po_DSC_6990_330C..jpg" data-rel="prettyPhoto" title="&lt;p&gt;
+	Novemberfest 2017&lt;/p&gt;
+" rel="album[586]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-586">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5738/d9rzhywdhu4uga42ahi3_DSC_6995_309Z..jpg" alt="Novemberfest - 2017">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5738/d9rzhywdhu4uga42ahi3_DSC_6995_309Z..jpg" data-rel="prettyPhoto" title="&lt;p&gt;
+	Novemberfest 2017&lt;/p&gt;
+" rel="album[586]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-586">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5739/ln5j6saozo9v1t6yltl2_DSC_7005_328K..jpg" alt="Novemberfest - 2017">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5739/ln5j6saozo9v1t6yltl2_DSC_7005_328K..jpg" data-rel="prettyPhoto" title="&lt;p&gt;
+	Novemberfest 2017&lt;/p&gt;
+" rel="album[586]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-586">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/5740/5ny5b2ivhynyl4uuu2e3_DSC_7003_321B..jpg" alt="Novemberfest - 2017">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/5740/5ny5b2ivhynyl4uuu2e3_DSC_7003_321B..jpg" data-rel="prettyPhoto" title="&lt;p&gt;
+	Novemberfest 2017&lt;/p&gt;
+" rel="album[586]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+
+                            </ul>
+                            <div class="cp-post-content">
+                                <div class="catname"></div>
+                                <div style="overflow: hidden;height:50px;">
+                                    <h3>
+                                        <a href="javascript:void(0);" onclick="$('#abrirAlbum-586').click()">
+                                                    Novemberfest - 2017
+                                        </a>
+                                    </h3>
+                                </div>
+                                    <ul class="cp-post-tools">
+                                        <li><i class="icon-1"></i> 30/11/2017</li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </li>
+                        <li class="col-xs-6 col-sm-4">
+                        <div class="cp-news-post-excerpt" style="cursor: pointer;">
+                            <ul class="cp-gallery-grid gallery">
+
+
+
+                                        <li>
+                                            <div class="cp-thumb">
+
+
+                                                        <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/706/q02uc9o0to5i75nnro9j_saude_254I..jpg" alt="SECRETARIA DE SA&#218;DE">
+                                                        <div class="gallery-hover">
+                                                            <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/706/q02uc9o0to5i75nnro9j_saude_254I..jpg" data-rel="prettyPhoto" title="" rel="album[148]">
+                                                                <a id="abrirAlbum-148" href="javascript:void();" onclick="carregarImagens('148', 'https://sp1-object.adentro.com.br/sites/270/Albuns/706/q02uc9o0to5i75nnro9j_saude_254I..jpgsaude_254I.jpg')">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </a>
+                                                        </div>
+
+
+                                            </div>
+                                        </li>
+                                        <noscript class="alb-148">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/703/7f3g7j7x9nyitx9nc4jv_9abde07a-e745-4bda-a412-3932bf79f8cd..JPG" alt="SECRETARIA DE SA&#218;DE">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/703/7f3g7j7x9nyitx9nc4jv_9abde07a-e745-4bda-a412-3932bf79f8cd..JPG" data-rel="prettyPhoto" title="" rel="album[148]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-148">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/704/xfo4vlowcthv1vbb0czj_c63907ab-0d16-4f2b-a967-6c5b0d1dd671..JPG" alt="SECRETARIA DE SA&#218;DE">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/704/xfo4vlowcthv1vbb0czj_c63907ab-0d16-4f2b-a967-6c5b0d1dd671..JPG" data-rel="prettyPhoto" title="" rel="album[148]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-148">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/705/2m6lpn6bf646ill4ih30_saude_276B..jpg" alt="SECRETARIA DE SA&#218;DE">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/705/2m6lpn6bf646ill4ih30_saude_276B..jpg" data-rel="prettyPhoto" title="" rel="album[148]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-148">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/270/Albuns/706/q02uc9o0to5i75nnro9j_saude_254I..jpg" alt="SECRETARIA DE SA&#218;DE">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/270/Albuns/706/q02uc9o0to5i75nnro9j_saude_254I..jpg" data-rel="prettyPhoto" title="" rel="album[148]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+
+                            </ul>
+                            <div class="cp-post-content">
+                                <div class="catname"></div>
+                                <div style="overflow: hidden;height:50px;">
+                                    <h3>
+                                        <a href="javascript:void(0);" onclick="$('#abrirAlbum-148').click()">
+                                                    SECRETARIA DE SA&#218;DE
+                                        </a>
+                                    </h3>
+                                </div>
+                                    <ul class="cp-post-tools">
+                                        <li><i class="icon-1"></i> 04/02/2014</li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </li>
+            </ul>
+        </div>
+    </div>
+
+<script>
+    function carregarImagens(codigo, arquivo) {
+        $('.alb-' + codigo).each(function (index) {
+            $(this).replaceWith(function () {
+                return this.textContent || this.innerText;
+            });
+        });
+        $("a[rel^='album[" + codigo + "']").prettyPhoto({
+            inline_markup: '<div class="pp_inline">{content}</div></br><a href="../../' + arquivo + '">Download</a>',
+        });
+        $("a[rel^='album[" + codigo + "']")[0].click();
+    }
+</script>
+
+
+    <div class="col-sm-12 col-md-6 m30">
+<div class="sidebar side-bar right-sidebar">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Passeio Cicl&#237;stico Ecol&#243;gico</h2>
+
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a style="position: relative; left: 20px;" class="loadmore-right waves-effect waves-button" href="/site/Videos">+ Vídeos </a> </div>
+            </div>
+            <div class="col-md-12 col-md-12">
+                <div class="cp-sidebar-content">
+                    <!-- YOUTUBE -->
+                    <iframe style="width: 100%; height: 350px; position: relative; top: 10px; border-width: 2px; border-color: black;" src="https://youtu.be/raj1S2JeZ2o"
+                            frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-28.2547','-54.6144'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+    </section>
+
+</div>
+<!-- Main Content End -->
+	<div class="container">
+		<div class="col-xs-12 cp-topsocial no-padding">
+			<ul class="margin-off" style="text-align:center;">
+					<li class="" style="height:fit-content">
+						<a href="http://www.educacaofiscal.rs.gov.br/media/yfvjptly/informativo-35.pdf" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/InformativoPitSA.png" style="height:89px; width:250px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/imgReceitaFed.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://www.devolveicms.rs.gov.br/inicial" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/DEVOVEICMS.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://radardatransparencia.atricon.org.br/index.html" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/TP.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://receita.fazenda.rs.gov.br/conteudo/16753/informativo-pit-n%C2%BA-9---fevereiro-2022" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/receita-estadual.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+									<li class="" style="height:fit-content">
+						<a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa" style="height:fit-content" target="_blank"><img id="salvaContraste" src="/site/Layout/images/DividaIcone.png" style="height:89px !important; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+																							</ul>
+		</div>
+	</div>
+<!-- Footer Start -->
+<footer id="footer" class="footer">
+        <div class="footer-three">
+            <div class="container">
+                <div class="row">
+                    <form>
+                        <button formaction="../site/mapasite" allign="left">Mapa Do Site</button>
+                    </form>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>PLANO MUNICIPAL </span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="/site/conteudos/2696-plano-municipal-ambiental">
+                                                Plano Municipal Ambiental 
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2697-plano-municipal-de-atendimento-socioeducativo">
+                                                Plano Municipal de Atendimento Socioeducativo 
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2575-plano-municipal-de-educacao">
+                                                PLANO MUNICIPAL DE EDUCAÇÃO 
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2698-plano-municipal-de-gestao-integrada-de-residuos-solidos">
+                                                Plano Municipal de Gestão Integrada de Resíduos Sólidos
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2695-plano-municipal-de-saneamento-basico">
+                                                Plano Municipal de Saneamento Básico 
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2695-plano-municipal-de-saneamento-basico-integrado">
+                                                PLANO MUNICIPAL DE SANEAMENTO BÁSICO INTEGRADO
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2337-plano-municipal-de-saude">
+                                                Plano Municipal de Saúde
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.matoqueimado-rs.com.br/site/conteudos/4791-plano-muni" target="_blank">
+                                                Plano Municipal de Saúde
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/2699-plano-municipal-direito-crianca-e-adolescente-ddhca-mato-queimado">
+                                                Plano Municipal Direito Criança e Adolescente DDHCA Mato Queimado
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/270/VacinasCovid/228/v4wo3a8fuc2fpms950mk_PLANO%20MUNICIPAL%20DE%20OPERACIONALIZA%C3%87%C3%83O%20DA%20VACINA%C3%87%C3%83O%20CONTRA%20A%20COVID-19.pdf" target="_blank">
+                                                  PLANO MUNICIPAL VACINAÇÂO COVID-19
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Secretarias</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="https://www.matoqueimado-rs.com.br/site/conteudos/1325-pcrasp" target="_blank">
+                                                CRAS
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.matoqueimado-rs.com.br/site/conteudos/1810-pgabinete-do-prefeitop" target="_blank">
+                                                Gabinete do Prefeito
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/767-inspetoria-veterinaria-e-projetos-ambientais">
+                                                Inspetoria Veterinária e Projetos Ambientais
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/270/Conteudos/4743/i4aqfcwg0owlqeikfi6a_ORGANOGRAMAMATOQUEIMADO.pdf" target="_blank">
+                                                Organograma 
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.matoqueimado-rs.com.br/site/conteudos/683-psecretaria-da-sauacutedep" target="_blank">
+                                                Secretaria da Saúde
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.matoqueimado-rs.com.br/site/conteudos/684-psecretaria-de-administraccedilatildeo-financcedilas-e-planejamentop" target="_blank">
+                                                Secretaria de Administração, Finanças e Planejamento
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.matoqueimado-rs.com.br/site/conteudos/686-psecretaria-de-agriculturap" target="_blank">
+                                                Secretaria de Agricultura
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/766-secretaria-de-cultura-turismo-esporte-e-lazer">
+                                                Secretaria de Cultura, Turismo, Esporte e Lazer
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.matoqueimado-rs.com.br/site/conteudos/682-psecretaria-de-educaccedilatildeop" target="_blank">
+                                                Secretaria de Educação
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.matoqueimado-rs.com.br/site/conteudos/685-psecretaria-de-infraestruturap" target="_blank">
+                                                Secretaria de Infraestrutura
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Munic&#237;pio</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="/site/conteudos/1048-conselho-tutelar">
+                                                Conselho Tutelar
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/267-contatos">
+                                                Contatos
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/268-hino-do-municipio">
+                                                Hino do Município
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/765-historico-do-municipio">
+                                                Histórico do Município
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.matoqueimado-rs.com.br/site/conteudos/768-ppoder-legislativop" target="_blank">
+                                                Poder Legislativo
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+
+                    <div class="col-xs-12 col-sm-6 col-md-2">
+                        <div class="col-xs-12 no-padding">
+                            <div class="titulo-rodape">
+                                <span>Link Úteis</span>
+                            </div>
+                        </div>
+                        <ul class="cp-post-content">
+
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+<div class="footer-one footer-widgets">
+    <div class="box-cookies hide">
+        <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.</p>
+        <button class="btn-cookies">Aceitar!</button>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-2">
+                <a href="javascript:void(0);" onclick="rolar('topo');">
+                    <img src="/site/Brasoes/270/rodape.png" class="brasao-rp" alt="LOGO PREFEITURA">
+                </a>
+            </div>
+            <div class="col-md-8 marTB-Rodape texto-info-rodape">
+                <span>
+                    Prefeitura Municipal de Mato Queimado - RS
+                    <br />
+Rua Monsenhor Wolski, 1300 Bairro Centro CEP: 97935-000                    <br />
+(55) 3190-0108                                             / prefmqm@matoqueimado-rs.com.br
+                    <br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>				
+                    <div id="modal-feed" class="modal fade" role="dialog">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <form action="/site/Home/Feed" method="post">
+                                    <div class="modal-header">
+                                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                        <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                    </div>
+                                    <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                        <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                        <button type="submit" class="btn btn-primary">Confirmar</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+                                                                                    </div>
+    </div>
+</div>
+    <div class="footer-four">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2">
+                    <a href="http://www.abase.com.br" target="_blank">
+						<img src="/site/Layout/images/logo-abase512.png" alt="Abase Sistemas" style="height: 80px;">
+                    </a>
+                </div>
+                <div class="col-md-8">
+                    <p>
+                        Todos direitos reservados 2026 © Abase Sistemas e Soluções LTDA
+                        <br />
+                        Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Soluções Ltda</a>                        
+						<br />
+                        Nossa <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Política de Privacidade</a>
+                    </p>
+                </div>
+                <div class="col-md-2">
+                        <a href="/painel" style="float:right;">
+                            <img src="/site/Layout/images/cadeado.png" style="height: 32px; " alt="Acesso Administrativo" />
+                        </a>
+                                                        </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer End -->
+
+</div>
+<!-- Main Wrapper End -->
+<!-- Js Files-->
+<script src="/site/Layout/js/jquery-migrate-1.2.1.min.js"></script>
+<script src="/site/Layout/js/bootstrap.min.js"></script>
+<script src="/site/Layout/js/materialize.min.js"></script>
+<script src="/site/Layout/js/owl.carousel.min.js"></script>
+<script src="/site/Layout/js/custom.js"></script>
+<script src="/site/Layout/js/acessibilidade.js"></script>
+<script src="/site/Scripts/jquery.jqprint-0.3.js"></script>
+
+
+<script>
+    (() => {
+        if (!localStorage.pureJavaScriptCookies) {
+            document.querySelector(".box-cookies").classList.remove('hide');
+        }
+
+        const acceptCookies = () => {
+            document.querySelector(".box-cookies").classList.add('hide');
+            localStorage.setItem("pureJavaScriptCookies", "accept");
+        };
+
+        const btnCookies = document.querySelector(".btn-cookies");
+
+        btnCookies.addEventListener('click', acceptCookies);
+    })();
+
+    /* AJUSTE DE IMAGENS */
+    resize();
+    window.onresize = resize;
+    window.setTimeout('resize()', 2000);
+    function resize() {
+
+        $('.cp-thumb img').replaceWith(function (i, v) {
+            if (this.src.indexOf('plus.png') == -1) {
+                return $('<div />', {
+                    style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                })
+            }
+        })
+    }
+</script>
+
+
+<script>
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+        function imprimir(idElemento) {
+            $("#" + idElemento).jqprint();
+            return (false);
+        }
+
+            
+        if ($(".full-news-slider").length) {
+            $(".full-news-slider").owlCarousel({
+                autoPlay: 10000,
+                autoplayHoverPause: true,
+                navigation: true,
+                slideSpeed: 2000,
+                paginationSpeed: 2000,
+                pagination: false,
+                singleItem: true
+            });
+        }
+        
+</script>
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+	  $('.search-bar > i').on('click', function (e) {
+		e.stopPropagation();
+	
+		let menu = $(this).siblings('ul');
+	
+		$('.search-bar ul').not(menu).hide();
+	
+		menu.stop(true, true).slideToggle(150);
+	});
+	
+	$(document).on('click', function () {
+		$('.search-bar ul').hide();
+	});
+	
+	$('.search-bar ul').on('click', function (e) {
+		e.stopPropagation();
+	});
+  </script>
+  
+</body>
+
+</html>

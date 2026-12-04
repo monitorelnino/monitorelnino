@@ -1,0 +1,1743 @@
+
+
+
+<!DOCTYPE html>
+<html translate="no">
+
+<head>
+
+    <meta charset="ISO-8859-1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+		<title>Novo Tiradentes</title>
+		<meta name="description" content="Novo Tiradentes">
+		<meta name="author" content="Novo Tiradentes">
+		<meta name="keywords" content="Novo Tiradentes, Prefeitura, rs.gov.br, abase">
+	<meta name="robots" content="index, follow">
+	
+	
+	
+	<link rel="canonical" href="https://www.novotiradentesrs.com.br/site"/>
+	 <!-- <meta name="google-site-verification" content="rYZ_VUKgKg_Na5V3EgGbPh6DxAWL29pgWD-QtzicGmo" /> -->
+
+
+    <!-- Favicon -->
+    <link rel="icon" href="../../../Arquivos/1410/brasao.png" type="image/png" />
+
+    <!--Bootstrap Framework Version 3.3.7-->
+    <link href="/site/Layout/2019/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="/site/Layout/2019/css/owl.slider.css" rel="stylesheet">
+
+    <!-- Medical Icons -->
+    <link href="/site/Layout/2019/css/medical-icons.css" type="text/css" rel="stylesheet">
+
+
+    <!-- Stylesheets -->
+    <link href="/site/Layout/2019/css/style.css" type="text/css" rel="stylesheet" id="style">
+    <link href="/site/Layout/2019/css/components.css" type="text/css" rel="stylesheet" id="components">
+
+    <!--- Custom CSS Padrao -->
+    <link href="/site/Layout/2019/css/abase.css" type="text/css" rel="stylesheet" id="components">
+
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/2019/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/2019/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/1410/custon.css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <!-- JQuery Version 3.1.0 -->
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+    <!--Google Fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Volkhov:400,400i" rel="stylesheet">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZ4WE0H2ZK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LZ4WE0H2ZK');
+</script>
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+	
+    <header class="header-1">
+			<!-- Header Style 1 -->
+			<div class="topbar">
+			<!-- Topbar -->
+			<div class="container">
+				<div class="row">
+				
+						<div class="col-md-9">
+							<ul class="social">
+									<li><a href="https://www.facebook.com/novotiradentesrs/"><i class="fa fa-facebook"></i></a></li>
+																									<li><a href="https://www.instagram.com/novotiradentes/"><i class="fa fa-instagram"></i></a></li>
+																	<li><a href="https://www.youtube.com/channel/UCg4dd1iED7faKKG0ricsJQQ"><i class="fa fa-youtube"></i></a></li>
+								<li onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+								<li onclick="rolar('menu');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+								<li onclick="rolar('footer');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+								<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+								<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>	
+								<li id="aumenta_fonte"><a href="javascript:void(0);"> A+</a></li>
+								<li id="reduz_fonte"><a href="javascript:void(0);"> A-</a></li>
+								<li id="altocontraste"><a href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+									<li><a href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+							</ul>
+						</div>
+				</div>		
+			</div>
+		</div> 
+		<nav class="navbar navbar-default">	
+            <!-- Navigation Bar -->	
+            <div class="container">
+                <div class="navbar-header">	
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+								
+					
+						<a class="navbar-brand" href="http://www.novotiradentesrs.com.br/site">
+							<img class="brasao" src="/site/Brasoes/1410/cabecalho.png" alt="Novo Tiradentes"> <!-- Logo -->
+						</a>
+					
+																		
+                    <div class="titpref">
+					
+                        <span class="left sub-text">Prefeitura Municipal de</span>
+						
+							<h1 class="number left">Novo Tiradentes</h1>
+                    </div>
+                </div>			
+                <div class="collapse navbar-collapse" id="main-navigation">
+					
+                    <!-- Main Menu -->
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="mega-sub-menu">
+                            <a href="http://www.novotiradentesrs.com.br/site"><h2>Início</h2></a>
+                        </li>
+                        
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Prefeitura</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/4627-bandeira">
+												<h3>
+													BANDEIRA
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/4629-brasao">
+												<h3>
+													BRASÃO
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://novotiradentesrs.com.br/site/audios/3972-hino" target="_self">
+												<h3>
+													HINO
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/4625-historico">
+												<h3>
+													HISTÓRICO
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/4626-secretarias">
+												<h3>
+													SECRETARIAS
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Secretarias</h2></a>
+							<ul id="menu-base1" class="mega-dropdown">
+
+										<li class="verdelaft">
+											<a href="https://www.novotiradentesrs.com.br/site/conteudos/4655-psecretaacuteria-da-educaccedilatildeo-cultura-desporto-e-turismop" target="_self">
+												<h3>
+													Secretária da Educação, Cultura, Desporto e Turismo
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.novotiradentesrs.com.br/site/conteudos/4654-psecretaacuteria-da-sauacutede-e-assistecircncia-socialp" target="_self">
+												<h3>
+													Secretária da Saúde
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="https://www.novotiradentesrs.com.br/site/conteudos/4659-psecretaacuterio-do-desenvolvimento-econocircmico-e-habitaccedilatildeop" target="_self">
+														<h3>
+															Secretaria de Assistência Social e Habitação
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/7535-resoluccedilatildeo-01-de-2026-do-conselho-municipal-de-assistecircncia-social---cmas">
+																<h3>
+																	Resolu&ccedil;&atilde;o 01 de 2026 do Conselho Municipal de Assist&ecirc;ncia Social - CMAS
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="verdelaft">
+											<a href="https://www.novotiradentesrs.com.br/site/conteudos/4657-psecretaacuterio-da-administraccedilatildeop" target="_self">
+												<h3>
+													Secretário da Administração
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.novotiradentesrs.com.br/site/conteudos/4658-psecretaacuterio-da-agricultura-e-meio-ambientep" target="_self">
+												<h3>
+													Secretário da Agricultura e Meio Ambiente
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.novotiradentesrs.com.br/site/conteudos/4660-psecretaacuterio-da-fazendap" target="_self">
+												<h3>
+													Secretário da Fazenda
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.novotiradentesrs.com.br/site/conteudos/4656-psecretaacuterio-de-obras-puacuteblicas-e-saneamentop" target="_self">
+												<h3>
+													Secretário de Obras Públicas e Saneamento
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>COVID-19</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://novotiradentesrs.com.br/site/covid" target="_self">
+												<h3>
+													BOLETIM COVID-19
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://novotiradentesrs.com.br/site/leis?pagina=1&amp;tipo=31&amp;ano=Todos&amp;busca=" target="_self">
+												<h3>
+													Decretos COVID-19
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://e-gov.betha.com.br/transparencia/01037-146/con_despesasempenhadascovid.faces?mun=sNEqNhOEJ3M=" target="_blank">
+												<h3>
+													DESPESAS
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://novotiradentesrs.com.br/site/publicacoesdiversas?pagina=1&amp;tipo=132&amp;busca=" target="_self">
+												<h3>
+													DIVULGAÇÃO 
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://novotiradentesrs.com.br/site/Noticias/CORONAV%C3%8DRUS?pagina=1" target="_self">
+												<h3>
+													NOTÍCIAS
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://e-gov.betha.com.br/transparencia/01037-146/con_receitascovid.faces?mun=sNEqNhOEJ3M=" target="_blank">
+												<h3>
+													RECEITAS 
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://novotiradentesrs.com.br/site/vacinas-covid/313-313" target="_self">
+												<h3>
+													VACINAÇÃO COVID-19
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Editais e Licita&#231;&#245;es </h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://novotiradentesrs.com.br/site/concursos" target="_self">
+												<h3>
+													CONCURSOS PÚBLICOS
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://novotiradentesrs.com.br/site/contratos" target="_self">
+												<h3>
+													CONTRATOS
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/editais" target="_blank">
+												<h3>
+													EDITAIS 
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/licitacoes" target="_blank">
+												<h3>
+													LICITAÇÕES
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Legisla&#231;&#227;o</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://leismunicipais.com.br/leis/rs/novotiradentes/?o=tcers" target="_blank">
+												<h3>
+													BLM
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.cespro.com.br/visualizarLegislacao.php?cdMunicipio=7711" target="_blank">
+												<h3>
+													CESPRO
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://novotiradentesrs.com.br/site/leis" target="_self">
+												<h3>
+													Leis e Decretos 
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://novotiradentesrs.com.br/site/ConteudosDiversos?pagina=1&amp;tipo=240&amp;busca=" target="_self">
+												<h3>
+													SIAFIC
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+                                                <li>
+                            <a href="#"><i class="glyphicon glyphicon-search"></i></a>
+                            <ul class="sub-menu sub-menu2">
+                                <!-- Sub Menu -->
+                                <li class="mega-sub-menu">
+                                    <div class="widget">
+                                        <form class="search" method="get" action="/site/Pesquisa/Index">
+                                            <!-- Search Form -->
+                                            <div class="input-group">
+                                                <input type="text" name="q" class="form-control2" placeholder="Pesquisar">
+                                                <span class="input-group-btn">
+                                                    <button class="btnpesquisa" value="Pesquisar" type="submit"><i class="fa fa-paper-plane"></i></button>
+                                                </span>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <!--
+                        <li>
+                            <div class="mt-10">
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-time"></i>&nbsp8h  s 12h e 13:30h  s 16:30h</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-map-marker"></i>&nbspRua Helmuth Smidt,854</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-phone-alt"></i>&nbspFone:55 3535 4900</span>
+                            </div>
+                        </li>
+                        -->
+                    </ul>
+                </div>
+            </div>		
+        </nav>
+	</header>
+	
+    <!-- Banner --->
+	
+                            <img src="https://sp1-object.adentro.com.br/sites/1410/Cabecalhos/1410/c9fcmipwezon87489fa5_Sem-titulo-2.png" class="img-responsive banner" alt="Novo Tiradentes">
+	 <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+
+    <div class="col-md-15 col-sm-16 no-padding acesso3 department-single pb-10 mt-30">
+        <!-- Variavel 1 te vira magrão -->
+        <aside class="sidebar acesso3">
+            <div class="widget widget-departments">
+                <ul class="largura col-md-12">
+                            <li class="col-md-12">
+                                <a href="https://novotiradentesrs.com.br/site/contratos" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-pencil-square-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Contratos</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://novotiradentesrs.com.br/site/editais" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-book"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Editais </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://novotiradentesrs.com.br/site/licitacoes" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Licita&#231;&#245;es</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://novotiradentesrs.com.br/site/fundeb" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-cubes"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>FUNDEB</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://novotiradentesrs.com.br/site/concursos" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-graduation-cap"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Concursos </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.novotiradentesrs.com.br/site/conteudos/6114-pportal-da" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-search"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Transpar&#234;ncia </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://leismunicipais.com.br/leis/rs/novotiradentes/?o=tcers" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-legal"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>BLM</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.cespro.com.br/visualizarLegislacao.php?cdMunicipio=7711" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-balance-scale"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>CESPRO</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://novotiradentesrs.com.br/site/conteudos/4644-telefones-uteis" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-commenting-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Telefones &#218;teis </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://e-gov.betha.com.br/e-nota/login.faces" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-money"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Fly e-Nota</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://e-gov.betha.com.br/e-nota/solicitacaoacesso/pesquisa_entidade.faces" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-arrow-circle-left"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Solicitar Acesso NF-e</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://e-gov.betha.com.br/centraldousuario/processrequest?action=newUser" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-pencil-square-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Cadastro de usu&#225;rio NF-e</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://minhafolha.betha.cloud/" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Servidor</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://novotiradentesrs.com.br/site/audios" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-music"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>&#193;udios e Informativos</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://novotiradentesrs.com.br/site/contaspublicas" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-money"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Contas P&#250;blicas </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.novotiradentesrs.com.br/site/fundoaposentadoria" target="_self">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-archive"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>RPPS</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.novotiradentesrs.com.br/site/campeonatos" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-bullhorn"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Campeonatos</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="/site/conteudos/6106-plista-de-" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-list"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Lista de Espera</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.novotiradentesrs.com.br/site/contaspublicas?pagina=1&amp;tipo=1595&amp;busca=" target="_blank">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-pencil-square-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Demonstrativos Cont&#225;beis</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+    <div class="col-md-12">
+
+            <div class="col-md-12">
+                <div class="img-box">
+                    <a href=" https://www.novotiradentesrs.com.br/site/ConteudosDiversos?pagina=1&amp;tipo=350&amp;busca=" target="_blank" style="display:inline-table !important">
+                        
+						<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/1410/LinksDestaque/0/decd8crq62wku8r89thi_BannerPauloGustavo.jpg" alt="Destaque"> 
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="img-box">
+                    <a href="https://www.novotiradentesrs.com.br/site/ConteudosDiversos?pagina=1&amp;tipo=345&amp;busca=" target="_blank" style="display:inline-table !important">
+                        
+						<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/1410/LinksDestaque/0/1qdwa6jmm5wpux4hrz4j_BannerAldirBlanc.jpg" alt="Destaque"> 
+                    </a>
+                </div>
+            </div>
+
+
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+<!-- _Noticias2019_1Girua -->
+
+    <div class="col-sm-12 col-md-12 no-padding mt-40 pb-10">
+
+        <div class="col-sm-12">
+            <div class="heading-block">
+                <h2 class="heading">NOSSAS NOTÍCIAS </h2>
+            </div>
+        </div>
+
+            <div class="col-sm-12 col-md-4 no-padding pb-10">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+                            <a href="/site/noticias/obras/915774-padministraccedilatildeo-de-novo-tiradentes-inaugura-quadra-coberta-na-linha-satildeo-franciscop
+pnbspp">
+
+                                            <img src="/site/Layout/images/SEM IMAGEM1.png" alt="&lt;p&gt;Administra&amp;ccedil;&amp;atilde;o de Novo Tiradentes inaugura quadra coberta na Linha S&amp;atilde;o Francisco&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;">
+
+
+                                <br />
+                                <div style="overflow: hidden; height:120px">
+                                    <h5 class="heading"><p>Administra&ccedil;&atilde;o de Novo Tiradentes inaugura quadra coberta na Linha S&atilde;o Francisco</p>
+<p>&nbsp;</p></h5>
+                                </div>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on">
+                                            <i class="glyphicon glyphicon-calendar"></i> 30/11/2026
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/obras">
+                                    <span class="btn btn-primary btn-sm">OBRAS</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+                            <a href="/site/noticias/agricultura/915573-pnovo-tiradentes-assina-contrato-para-implantaccedilatildeo-da-rede-de-abastecimento-de-aacutegua-na-linha-sanga-feiap">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1410/Noticias/2196350/5mrzv4kimk4yrswlu2x9_6ad11845-a39b-42e2-a204-419460e99ba8_min.jpg" alt="&lt;p&gt;Novo Tiradentes assina contrato para implanta&amp;ccedil;&amp;atilde;o da rede de abastecimento de &amp;aacute;gua na Linha Sanga Feia&lt;/p&gt;">
+
+
+                                <br />
+                                <div style="overflow: hidden; height:120px">
+                                    <h5 class="heading"><p>Novo Tiradentes assina contrato para implanta&ccedil;&atilde;o da rede de abastecimento de &aacute;gua na Linha Sanga Feia</p></h5>
+                                </div>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on">
+                                            <i class="glyphicon glyphicon-calendar"></i> 23/11/2026
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/agricultura">
+                                    <span class="btn btn-primary btn-sm">AGRICULTURA</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+                            <a href="/site/noticias/educacao/915368-p4ordf-conferecircncia-municipal-de-educaccedilatildeo-reuacutene-delegados-para-discutir-e-votar-propostas-do-plano-municipal-de-educaccedilatildeop">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1410/Noticias/2194538/d3rm4esf2l3bi7km50v1_3dac2b3d-2139-4040-bc0c-f7c7b5abbf70_min.jpg" alt="&lt;p&gt;4&amp;ordf; Confer&amp;ecirc;ncia Municipal de Educa&amp;ccedil;&amp;atilde;o re&amp;uacute;ne delegados para discutir e votar propostas do Plano Municipal de Educa&amp;ccedil;&amp;atilde;o&lt;/p&gt;">
+
+
+                                <br />
+                                <div style="overflow: hidden; height:120px">
+                                    <h5 class="heading"><p>4&ordf; Confer&ecirc;ncia Municipal de Educa&ccedil;&atilde;o re&uacute;ne delegados para discutir e votar propostas do Plano Municipal de Educa&ccedil;&atilde;o</p></h5>
+                                </div>
+                                <div class="blog-meta">
+                                    <ul class="meta-list">
+                                        <li class="posted-on">
+                                            <i class="glyphicon glyphicon-calendar"></i> 16/11/2026
+                                        </li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/educacao">
+                                    <span class="btn btn-primary btn-sm">EDUCA&#199;&#195;O</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="widget widget-tags btnNot1Rodape">
+            <ul class="widget-list">
+                <li><a href="/site/Noticias">Mais Notícias</a></li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+	
+        <div class="col-md-12 col-sm-12 no-padding acesso3 department-single pb-10 mt-10">
+            <aside class="sidebar acesso3">
+                <div class="widget widget-departments">
+                    <ul class="largura col-md-12">
+                                <li class="col-md-12">
+                                    <a href="https://www.novotiradentesrs.com.br/webmail/">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-envelope-square"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Webmail</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://novotiradentesrs.com.br/site/leis">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-search"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Leis e Decretos</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://novotiradentesrs.com.br/site/conteudos/4648-dados-geograficos">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-globe"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Dados Geogr&#225;ficos </span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://novotiradentesrs.com.br/site/albuns">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-cube"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>&#193;lbuns </span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://novotiradentesrs.com.br/site/publicacoesdiversas">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-cubes"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Publica&#231;&#245;es Diversas </span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://novotiradentesrs.com.br/site/conteudos/4649-lista-de-d">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-tasks"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Devedores ICMS e IPVA</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://novotiradentesrs.com.br/site/vacinas-covid/313-313">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-stethoscope"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Vacina&#231;&#227;o Covid-19</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://novotiradentesrs.com.br/site/covid">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-user-md"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Boletim Covid-19</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="col-md-12">
+                                    <a href="https://www.novotiradentesrs.com.br/site/conteudos/4772-ouvidoria-municipal">
+                                        <div class="elevado">
+                                            <span class="list-icon">
+                                                <i class="fa fa-commenting-o"></i><!-- Icone -->
+                                            </span>
+                                            <span class="list-text">
+                                                <span>Ouvidoria</span> <!-- Titulo -->
+                                            </span>
+                                        </div>
+                                    </a>
+                                </li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+<div class="pb-20 mt-20">
+    <div class="container mt-40">
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="logo-slider">
+                    <div class="slider-items">  
+                        <div>
+                            <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1">
+                                <img src="/site/Layout/2019/images/4.png" alt="Licitacon">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="http://www.novotiradentesrs.com.br/site/sic">
+                                <img src="/site/Layout/2019/images/3.png" alt="TP">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://radardatransparencia.atricon.org.br/">
+                                <img src="/site/Layout/2019/images/TP.png" alt="TP">
+                            </a>
+                        </div>
+						
+                        <div>
+                            <a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa">
+                                <img src="/site/Layout/images/DividaIcone.png" alt="DividaIcone">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://falabr.cgu.gov.br/publico/RS/NovoTiradentes/Manifestacao/RegistrarManifestacao">
+                                <img src="/site/Layout/2019/images/6.png" alt="E-Ouv">
+                            </a>
+                        </div>
+						<div>														    
+								<a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed" alt="Cadastro">                  
+									 <img style="height:50px;" src="/site/Layout/2019/images/5.png" alt="Cadastro" class="img-responsive">
+								</a>
+						</div>	
+                        <div>
+                            <a href="https://receita.fazenda.rs.gov.br/lista/4296/informativo-pit">
+                                <img src="/site/Layout/2019/images/InformativoPitSA.png" alt="INFORMATIVO PIT">
+                            </a>
+                        </div>	
+						<div>
+                            <a href="https://www.devolveicms.rs.gov.br/inicial">
+                                <img src="/site/Layout/2019/images/DEVOVEICMS.png" alt="DEVOLVE ICMS">
+                            </a>
+                        </div>	
+						<div>
+                            <a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx">
+                                <img src="/site/Layout/2019/images/imgReceitaFed.png" alt="Receita Certa">
+                            </a>
+                        </div>
+								<li class="AlturaIgual">
+									<aside class="AlturaIgual">
+										<div class="largOuvi">                   
+											<a href="http://www.novotiradentesrs.com.br/site/faleconosco">      
+											<img style="height:50px;" src="/site/Layout/2019/images/2.png" alt="Fale Conosco" class="img-responsive">
+											</a>
+										</div>
+									</aside>
+								</li>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+<div class="col-sm-12 col-md-6">
+    <div class="department-box-1">
+        <h4 class="heading"> <span class="color1">Informações</span></h4>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="fa fa-phone"></i>Telefone:<strong> +55 (55)3797-1100</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="fa fa-clock-o"></i>Horário de Atendimento:<strong>Seg a Sex, das 7:30 &#224; 11:30h, das 13:00 &#224;s 17:00h</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="glyphicon glyphicon-map-marker"></i>Endereço: <strong>Rua Lucio Cavalli 246, Centro - CEP 98370-000</strong>
+            </li>
+        </ul>
+			<ul class="contact-list">
+				<li class="color1">
+					<i class="glyphicon glyphicon-map-marker"></i>Email: <strong>gabinete@novotiradentesrs.com.br</strong>
+				</li>
+			</ul>
+    </div>
+</div>   <div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <div class="col-sm-6 abase-flex-row mt-10 no-padding" id="tempo">
+        </div>
+
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/2019/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+                html +=  "<div class=\"col-sm-4 no-pading-tempo AlturaIgual\">" +
+                    "<div class=\"department-box-2\">"+
+                        "<h5 class=\"heading\">"+ diaDaSemana + " - " + dia +"</h5>"+
+                        "<div href=\"\" style=\"font-size: 70px;\">"+
+                            "<div class=\"clearfix bshadow0 pbs\">"+
+                                "<span class=\"icon-ch\">"+
+                                    "" + imagem + "" +
+									"</span>"+
+                            "</div>"+
+                        "</div>"+
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h6 class=\"heading\">" + tempo + "</h6>" +
+                    "</div>"+
+                "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+
+    <div class="faq mt-30 pb-10">
+        <div class="col-sm-12">
+                    <a href="../../../../../site/licitacoes/54298-disp">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Dispensa de Licita&#231;&#227;o n&#186;044/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>03/12/2026 09h13min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54316-edit">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Edital de Preg&#227;o Eletr&#244;nico n&#186;018/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>01/12/2026 16h48min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/editais/18917-edital-n01---chamada-de-matricula-e-rematricula">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Edital n&#186;01 - Chamada de matr&#237;cula e rematr&#237;cula 
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>30/11/2026 10h20min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/licitacoes/54219-edit">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Edital de Preg&#227;o Presencial n&#186;022/2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>25/11/2026 16h22min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/contaspublicas/30726-rreo">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    RREO - Anexo 14 - Demonstrativo Simplificado do Relat&#243;rio Resumido da Execu&#231;&#227;o Or&#231;ament&#225;ria
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>13/11/2026 10h12min</div>
+                            </div>
+                        </div>
+                    </a>
+        </div>
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-27.5628','-53.1826'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+    <div class="rowabase r-8">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+
+        </section>		
+    </div>
+    <!-- Fim  Layout -->
+	
+	<!-- Primary Footer -->	
+
+	<div class="container">
+        <div class="row">
+			<form>
+				<button formaction="../site/mapasite" allign="center">Mapa Do Site</button>
+			</form>	
+		</div>	
+	</div>	
+		<!--------------------- Rodap  ----------------------->
+		
+    <footer id="footer" class="footer-1">
+        <!-- Footer Style 1 -->
+            <div class="footer-pri pt-20 pb-40">
+                <!-- Primary Footer -->
+                <div class="container">
+                    <div class="row">
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Secretarias</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.novotiradentesrs.com.br/site/conteudos/4655-psecretaacuteria-da-educaccedilatildeo-cultura-desporto-e-turismop">Secretária da Educação, Cultura, Desporto e Turismo</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.novotiradentesrs.com.br/site/conteudos/4654-psecretaacuteria-da-sauacutede-e-assistecircncia-socialp">Secretária da Saúde</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.novotiradentesrs.com.br/site/conteudos/4659-psecretaacuterio-do-desenvolvimento-econocircmico-e-habitaccedilatildeop">Secretaria de Assistência Social e Habitação</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.novotiradentesrs.com.br/site/conteudos/4657-psecretaacuterio-da-administraccedilatildeop">Secretário da Administração</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.novotiradentesrs.com.br/site/conteudos/4658-psecretaacuterio-da-agricultura-e-meio-ambientep">Secretário da Agricultura e Meio Ambiente</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.novotiradentesrs.com.br/site/conteudos/4660-psecretaacuterio-da-fazendap">Secretário da Fazenda</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.novotiradentesrs.com.br/site/conteudos/4656-psecretaacuterio-de-obras-puacuteblicas-e-saneamentop">Secretário de Obras Públicas e Saneamento</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">COVID-19</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://novotiradentesrs.com.br/site/covid">BOLETIM COVID-19</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://novotiradentesrs.com.br/site/leis?pagina=1&amp;tipo=31&amp;ano=Todos&amp;busca=">Decretos COVID-19</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://e-gov.betha.com.br/transparencia/01037-146/con_despesasempenhadascovid.faces?mun=sNEqNhOEJ3M=">DESPESAS</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://novotiradentesrs.com.br/site/publicacoesdiversas?pagina=1&amp;tipo=132&amp;busca=">DIVULGAÇÃO </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://novotiradentesrs.com.br/site/Noticias/CORONAV%C3%8DRUS?pagina=1">NOTÍCIAS</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://e-gov.betha.com.br/transparencia/01037-146/con_receitascovid.faces?mun=sNEqNhOEJ3M=">RECEITAS </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://novotiradentesrs.com.br/site/vacinas-covid/313-313">VACINAÇÃO COVID-19</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Prefeitura</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="/site/conteudos/4627-bandeira">
+                                                            BANDEIRA
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/4629-brasao">
+                                                            BRASÃO
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://novotiradentesrs.com.br/site/audios/3972-hino">HINO</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/4625-historico">
+                                                            HISTÓRICO
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/4626-secretarias">
+                                                            SECRETARIAS
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+
+                        <div class="col-sm-3">
+                            <div class="widget widget-flickr">
+                                <h4 class="heading">Links &Uacute;teis</h4>
+                                <ul>
+                                </ul>
+                            </div>
+                            <div class="widget widget-about">
+                                <ul class="social social-2x">
+                                        <li><a href="https://www.facebook.com/novotiradentesrs/"><i class="fa fa-facebook"></i></a></li>
+                                                                                                                <li><a href="https://www.instagram.com/novotiradentes/"><i class="fa fa-instagram"></i></a></li>
+                                                                            <li><a href="https://www.youtube.com/channel/UCg4dd1iED7faKKG0ricsJQQ"><i class="fa fa-youtube"></i></a></li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+		
+		        <div class="footer-sec">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+				
+                    <div class="col-sm-12">
+
+                            <a style="float: left;" class="left" href="http://www.novotiradentesrs.com.br/site">
+                                <img src="/site/Brasoes/1410/rodape.png" class="left tamanhoB" alt="Novo Tiradentes">  <!-- Logo Municipio  -->
+                            </a>
+						
+
+                        <span>Novo Tiradentes</span><br> <!-- Titulo Site  -->									
+                        <span>Rua Lucio Cavalli 246, Centro - CEP 98370-000</span><br> <!-- Endere o  -->
+                        <span>+55 (55)3797-1100 / gabinete@novotiradentesrs.com.br </span><br> <!-- Contato  -->
+						
+						<br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>
+                        <div id="modal-feed" class="modal fade" role="dialog">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <form action="/site/Home/Feed" method="post">
+                                        <div class="modal-header">
+                                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                            <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                        </div>
+                                        <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                            <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                            <button type="submit" class="btn btn-primary">Confirmar</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		        <div class="box-cookies hide">
+            <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.<a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank"> Nossa Política de Privacidade</a></p>
+            <button class="btn-cookies">Aceitar!</button>
+        </div>
+        <div class="footer-sec footer-sec-abase">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <a style="float: left;" class="left" href="http://www.abase.com.br" target="_blank">
+                            <img src="/site/Layout/images/logo-abase512.png" alt="Logo da Abase" style="height: 80px;">         <!-- Logo Abase -->
+                        </a>
+                        <span>Todos direitos reservados 2026 - Abase Sistemas e Solu&ccedil;&otilde;es LTDA</span><br>
+							<span>Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Solu&ccedil;&otilde;es Ltda</a></span>                        
+						<br />
+                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Nossa Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-------------- Fim Rodapé --------------->
+    <div id="back" ><i class="fa fa-angle-up"></i></div>
+
+    <!-- Modal -->
+    
+
+    
+
+
+    <!-- Bootstrap Version 3.3.7 -->
+    <script src="/site/Layout/2019/js/bootstrap.min.js" type="text/javascript"></script>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>
+
+    <!-- Bootstrap Select (Dropdown Styling) -->
+    <script src="/site/Layout/2019/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+    <!-- Appear JS -->
+    <script src="/site/Layout/2019/js/jquery.appear.js" type="text/javascript"></script>
+
+    <!-- Count To JS -->
+    <script src="/site/Layout/2019/js/jquery.countTo.js" type="text/javascript"></script>
+
+    <!-- jQuery UI (Date Picker) -->
+    <script src="/site/Layout/2019/js/jquery-ui.min.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/jquery.prettyPhoto.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/site/Layout/2019/js/script.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/acessibilidade.js"></script>
+
+    <!-- Padrao JS -->
+    <script src="/site/Layout/2019/js/padrao.js"></script>
+
+
+    <script>
+        (() => {
+            if (!localStorage.pureJavaScriptCookies) {
+                document.querySelector(".box-cookies").classList.remove('hide');
+            }
+
+            const acceptCookies = () => {
+                document.querySelector(".box-cookies").classList.add('hide');
+                localStorage.setItem("pureJavaScriptCookies", "accept");
+            };
+
+            const btnCookies = document.querySelector(".btn-cookies");
+
+            btnCookies.addEventListener('click', acceptCookies);
+        })();
+
+        /* AJUSTE DE IMAGENS */
+        resize();
+        window.onresize = resize;
+        window.setTimeout('resize()', 2000);
+        function resize() {
+
+            $('.cp-thumb img').replaceWith(function (i, v) {
+                if (this.src.indexOf('plus.png') == -1) {
+                    return $('<div />', {
+                        style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                    })
+                }
+            })
+        }
+
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+
+        function imprimir(idElemento) {
+            document.getElementById(idElemento).addEventListener("click", function () {
+                var printContents = document.getElementById('impressao').innerHTML;
+                var originalContents = document.body.innerHTML;
+                document.body.innerHTML = printContents;
+                window.print();
+                document.body.innerHTML = originalContents;
+            });
+        }
+		
+		var owl = $('.owl-carousel');
+		owl.owlCarousel({
+				items: 1,
+				loop:true,
+				margin:100,
+				autoplay:true,
+				autoplayTimeout:10000,
+				autoplayHoverPause:true
+		});        
+    </script>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+  </script>
+</body>
+</html>

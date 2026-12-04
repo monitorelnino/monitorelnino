@@ -1,0 +1,1202 @@
+<html>
+
+<head>
+
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Mirador</title>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.mirador.pr.gov.br/js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+
+    <meta name="author" content="Eliza Santos Gotardi - Ingá Digital Ltda. - www.ingadigital.com.br" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Language" content="PT-BR" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="msapplication-navbutton-color" content="" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="" />
+    <meta name="keywords" content="Prefeitura Municipal de Mirador, Mirador pr, Prefeitura de Mirador, Prefeitura do Município de Mirador, Prefeitura Mirador" />
+    <meta name="URL" content="http://www.mirador.pr.gov.br/" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+    <meta name="document-distribution" content="Global" />
+
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Lobster:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Oswald&display=swap:200,300,400,500,600" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:300,400,500,600,700" rel="stylesheet">
+    <link rel="icon" href="http://www.mirador.pr.gov.br/images/favicon.png" type="image/x-icon" />
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/lightbox.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.css">
+    <link rel="stylesheet" href="css/owl.theme.default.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="https://www.mirador.pr.gov.br//cookie/style.css">
+</head>
+
+<body>
+
+    
+<div class="row acessibilidade-topo">
+    <div class="container">
+        <div class="col-lg-9 col-md-9 col-sm-12 hidden-xs no-padding topo">
+            <i class="fa fa-map-marker" aria-hidden="true"> </i>
+            <span class="font-contato acessibilidade">Av. Gua&iacute;ra, 153 - Centro - CEP 87840-025 - Mirador - Paran&aacute;</span>
+            <i class="fa fa-phone" aria-hidden="true"></i>
+            <span class="font-contato acessibilidade">(44) 3112-4360</span>
+            <i class="fa fa-envelope" aria-hidden="true"></i>
+            <span class="font-contato acessibilidade">sic@mirador.pr.gov.br</span>
+        </div>
+        <div class="col-lg-3 col-md-3 hidden-sm hidden-xs no-padding padding-acess">
+            <!--  <header style="top: -3px;"></header> -->
+            <div id="menu_acessibilidade">
+                <div class="hidden-xs alinha-center alinha-acess clearfix">
+                    <ul>
+                        <li>
+                            <a id="item_altocontraste" title="Ativar/desativar a alto contraste no site" onclick="contraste();">
+                                <i class="fa fa-adjust" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <button title="Aumentar fonte dos textos" alt="Aumentar fonte dos textos" onclick="fonte('a');" style="color: #393939; padding-right: 60px;">A+</button>
+                        </li>
+                        <li>
+                            <button title="Diminuir fonte dos textos" alt="Aumentar fonte dos textos" onclick="fonte('d');" style="color: #393939;">A-</button>
+                        </li>
+                        <li class="acessibilidade-li">
+                            <a id="atalhos" class="borda-acess" title="Atalhos de Acessibilidade">
+                                <img src="http://ingainformatica.com.br/mirador/www/images/vector-05.svg" aria-hidden="true">
+                                <span style="font-family:'Roboto Condensed', sans-serif; font-weight: 700;margin-left: 10px;font-size: 13px;color: #393939;">Acessibilidade</span>
+                            </a>
+                        </li>
+                        <a href="http://www.mirador.pr.gov.br/index.php?sessao=115499dbbbma11" target="_blank" title="mapa do site">
+                            <img src="https://www.mirador.pr.gov.br//images/mapa.svg" alt="mapa do site">
+                        </a>
+                    </ul>
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="menu-topo" class="row">
+    <div class="no-padding container">
+        <div class="no-padding col-lg-4 col-md-4 col-sm-12 col-xs-12">
+            <div id="logo" class="col-lg-4 col-md-4 col-sm-12 col-xs-12 align-logo">
+                <a href="https://www.mirador.pr.gov.br/">
+                    <img title="logo" src="https://www.mirador.pr.gov.br//images/brasao.png">
+                </a>
+            </div>
+            <div>
+                <a href="https://www.mirador.pr.gov.br/">
+                    <h3 id="text-municipio">PREFEITURA MUNICIPAL</h3>
+                    <h3 id="descricao-municipio">MIRADOR</h3>
+                </a>
+            </div>
+        </div>
+        <div id="conteudo-pesquisa" class="row" style="padding:10px;">
+            <div class="container">
+                <form name="buscanews" class="" action="https://www.mirador.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();" id="form-pesquisa">
+                    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding">
+                        <input type="text" class="form-control" id="ipt-pesquisa" name="busca" placeholder="O que voc&ecirc; procura?" title="Campo pesquisar">
+                    </div>
+                    <div class="col-lg-offset-0 col-lg-1 col-md-offset-0 col-md-1 col-sm-offset-0 col-sm-1 col-xs-offset-0 col-xs-10">
+                        <button type="submit" class="btn-pesquisa" id="btn-pesquisa" title="Bot&atilde;o Pesquisar"><span class="glyphicon glyphicon-search"></span></button>
+                    </div>
+                </form>
+                <button type="button" onclick="exibirFormulario(false)" class="btn-pesquisa pull-right" title="Bot&atilde;o Cancelar"><span class="glyphicon glyphicon-remove"></span></button>
+            </div>
+        </div>
+
+        <div id="nav-principal" class="navbar navbar-default col-lg-8 col-md-8 col-sm-12 col-xs-12 no-padding" role="navigation">
+            <div class="navbar-header hidden-lg hidden-md hidden-sm col-xs-12">
+                <button type="button" onclick="exibirFormulario(true)" class="lupa btn-pesquisa hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa">
+                    <span class="glyphicon glyphicon-search" style="font-size: 20px; line-height: 37px;"></span>
+                </button>
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#menu-principal">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+            <div class="navbar navbar-default pull-left alinha-menu">
+                <div class="collapse navbar-collapse col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding" id="menu-principal" style="width: 100%;">
+                    <ul class="nav navbar-nav">
+                        <li class="dropdown visible-md visible-lg visible-sm">
+                            <a id="home" href="https://www.mirador.pr.gov.br/">
+                                <img title="home" src="https://www.mirador.pr.gov.br//images/vector-06.svg" style="margin-top: -4px;">
+                            </a>
+                        </li>
+
+                        <li class="dropdown">
+                            <a class="text-menu-topo dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                                O Munic&iacute;pio <i class="fa fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.mirador.pr.gov.br/index.php?sessao=b054603368ncb0&id=1870">
+                                            Hino                                        </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.mirador.pr.gov.br/index.php?sessao=b054603368ncb0&id=1871">
+                                            Hist&oacute;ria                                        </a>
+                                    </li>
+                                                                <li>
+                                    <a class="acessibilidade" href="https://www.mirador.pr.gov.br/index.php?sessao=b054603368ppb0">Fotos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="dropdown">
+                            <a class="text-menu-topo dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                                Gest&atilde;o Atual <i class="fa fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a>
+                                </li>
+                                <li>
+                                    <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vvb0">Composi&ccedil;&atilde;o da C&acirc;mara</a>
+                                </li>
+                                <li>
+                                    <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="dropdown">
+                            <a class="text-menu-topo dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                                Secretarias <i class="fa fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+
+                                
+                                    <li>
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368svb0&id=2014">
+                                            Administra&ccedil;&atilde;o                                        </a>
+                                    </li>
+
+                                
+                                    <li>
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368svb0&id=2022">
+                                            Educa&ccedil;&atilde;o                                        </a>
+                                    </li>
+
+                                
+                                    <li>
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368svb0&id=2024">
+                                            Saude                                        </a>
+                                    </li>
+
+                                
+                                    <li>
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368svb0&id=2025">
+                                            Assist&ecirc;ncia Social                                        </a>
+                                    </li>
+
+                                
+                                    <li>
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368svb0&id=2026">
+                                            Fazenda                                        </a>
+                                    </li>
+
+                                
+                                    <li>
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368svb0&id=2033">
+                                            Desenvolvimento Economico                                        </a>
+                                    </li>
+
+                                
+                                    <li>
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368svb0&id=2035">
+                                            Obras, Via&ccedil;&atilde;o e Servi&ccedil;os Urbanos                                        </a>
+                                    </li>
+
+                                
+                                    <li>
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368svb0&id=3466">
+                                            Agricultura, Pecu&aacute;ria e Meio Ambiente                                        </a>
+                                    </li>
+
+                                                            </ul>
+                        </li>
+
+                        <li class="dropdown">
+                            <a class="text-menu-topo dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                                Servi&ccedil;os <i class="fa fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=19803199e84319&origem=atos_normativos&redir=link" target="_blank">Atos Normativo</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/index.php?sessao=b054603368sib0" target="_blank">Carta de Servi&ccedil;os </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.ingadigital.com.br/transparencia/?id_cliente=11945&sessao=73fddf72dacs73" target="_blank">Concursos/PSS</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=a5cd7e2a14c1a5&id_cliente=11945" target="_blank">COVID19 - Medias de Combate</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=351729b109d135" target="_blank">Di&aacute;rio Oficial Eletr&ocirc;nico</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=19497cac0cdw19" target="_blank">Downloads</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://mirador.pr.gov.br/index.php?sessao=b054603368a4b0" target="_blank">E-mails da Prefeitura</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/index.php?sessao=a874e1d688b1a8&id=271" target="_blank">Ilumina&ccedil;&atilde;o P&uacute;blica </a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/index.php?sessao=b054603368ipb0" target="_blank">Informativos</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=aefdc2ed36ljae&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">Leis Municipais</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=191458d8614319&origem=lista_creche&redir=link" target="_blank">Lista de Espera para CMEIS</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=11945&sessao=7ae3c96b91ms7a&id_cliente=11945" target="_blank">Mapa do Site</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=b054603368uvb0&ouvidoria_saude" target="_blank">Ouvidoria Municipal da Sa&uacute;de</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=44476a5cb3uv44" target="_blank">Ouvidoria Municipal Geral</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=4cb05c6627434c&origem=plano_diretor&redir=link" target="_blank">Plano Diretor</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/transparencia/?id_cliente=11945" target="_blank">Portal da Transpar&ecirc;ncia</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=b0546033683mb0" target="_blank">Processos Licitat&oacute;rios</a>
+                                    </li>
+                                
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368uvb0" target="">Ouvidoria</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368cmb0" target="">Conselhos Municipais</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368hlb0" target="">Unidades de Sa�de</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368ptb0" target="">Turismo</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368b4b0" target="">Formul�rios</a>
+                                    </li>
+                                                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368xab0">Telefones �teis</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                    </li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368h7b0">Avisos P�blicos</a>
+                                    </li>
+                                                            </ul>
+                        </li>
+
+                        <li class="dropdown">
+                            <a class="text-menu-topo dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                                Imprensa <i class="fa fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+                                <li>
+                                    <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+                                </li>
+                                <li>
+                                    <a class="acessibilidade" href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="dropdown">
+                            <a class="text-menu-topo dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                                Contato <i class="fa fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="acessibilidade" href="http://mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=95438407f70295" target="_blank">Acesso &agrave; Informa&ccedil;&atilde;o</a>
+                                </li>
+                                <li>
+                                    <a class="acessibilidade" href="http://mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=b054603368ctb0" target="_blank">Fale Conosco</a>
+                                </li>
+                                <li>
+                                    <a class="acessibilidade" href="http://mirador.pr.gov.br/transparencia/?id_cliente=11945&sessao=b054603368uvb0" target="_blank">Ouvidoria</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="hidden-xs">
+                            <a href="#" class="link-menu dropdown-toggle home" style="padding: 0px" onclick="exibirFormulario(true)" id="li_pesquisa">
+                                <img id="bt_pesquisa" title="search" src="https://www.mirador.pr.gov.br//images/vector-08.svg">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<script>
+    function openSearch() {
+        document.getElementById("myOverlay").style.display = "block";
+    }
+
+    function closeSearch() {
+        document.getElementById("myOverlay").style.display = "none";
+    }
+</script><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.mirador.pr.gov.br/index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://www.mirador.pr.gov.br//index.php?sessao=b054603368p0b0&id= -->
+
+    
+        <!-- Popup -->
+
+  <div id="popup-modal" class="modal fade" tabindex="-1" role="dialog"  aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+        <span id="timer_popup" style="font-size: 20px; color: #fff">00:08</span>
+        <div id="progresso_popup">
+          <div id="porcetagem_popup"></div>
+        </div>
+        <div class="modal-body" style="padding: 0">
+
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+            <a href="#">
+              <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/031226081445_flyer1_png.png" class="img-responsive" style="width: 100%; padding-top: 30px;">
+            </a>
+          </div>
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+            <a href="#">
+              <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/031226080925_whatsapp_image_20261128_at_13_03_53_jpeg.jpeg" class="img-responsive" style="width: 100%; padding-top: 30px;">
+            </a>
+          </div>
+                  
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="row banner">
+	<div id="banner_principal" class="carousel slide hidden-sm hidden-xs" data-ride="carousel">
+		
+					<a class="left-slider" href="#banner_principal" role="button" data-slide="prev">
+					<i class="glyphicon glyphicon-chevron-left botao-banner" aria-hidden="true"></i>
+					</a>
+					<a class="right-slider" href="#banner_principal" role="button" data-slide="next">
+					<i class="glyphicon glyphicon-chevron-right botao-banner" aria-hidden="true"></i>
+					</a>
+				<div class="carousel-inner">
+									<div class="item active">
+						<a href="" target="_blank">
+					    	<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/100425134234_euamomirador_png.png"
+					       	 title="EU AMO MIRADOR"
+	                         class="img-responsive"
+					       	 alt="EU AMO MIRADOR">
+						</a>
+                	</div>
+
+			    					<div class="item ">
+						<a href="" target="_blank">
+					    	<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/220824131419_capasitemirador_png.png"
+					       	 title="Banner 01 Mirador"
+	                         class="img-responsive"
+					       	 alt="Banner 01 Mirador">
+						</a>
+                	</div>
+
+			    					<div class="item ">
+						<a href="" target="_blank">
+					    	<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/241125145548_capasite4marcos_png.png"
+					       	 title="Banner 02 Quatro Marcos"
+	                         class="img-responsive"
+					       	 alt="Banner 02 Quatro Marcos">
+						</a>
+                	</div>
+
+			    
+		</div>			
+	</div>
+</div>
+
+<!-- ICONES DESTAQUE -->
+<div class="row alinha-itens icones-centro">
+    <div class="container">
+
+        <div class="icones">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11945&sessao=351729b109d135" target="_blank">
+                <figure>
+                    <div class="zoom"><img class="height-icone" src="https://www.mirador.pr.gov.br//images/vector-12.svg" alt="Botão Diário Oficial"></div>
+                    <figcaption class="acessibilidade">Di&aacute;rio Oficial<p>Eletr&ocirc;nico</p></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones">
+            <a href="https://transparencia.agilicloud.com.br/prefmiradorpr" target="_blank">
+                <figure>
+                    <div class="zoom"><img class="height-icone" src="https://www.mirador.pr.gov.br//images/vector-13.svg" alt="Botão Portal da Transparência"></div>
+                    <figcaption class="acessibilidade">Portal<p>Transpar&ecirc;ncia</p></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones">
+            <a href="#" role="button" data-toggle="modal" data-target="#ModalLegislacao">
+                <figure>
+                    <div class="zoom"><img class="height-icone" src="https://www.mirador.pr.gov.br//images/vector-14.svg" alt="Botão Leis Municipais"></div>
+                    <figcaption class="acessibilidade">Leis<p>Municipais</p></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11945&sessao=b0546033683mb0" target="_blank">
+                <figure>
+                    <div class="zoom"><img class="height-icone" src="https://www.mirador.pr.gov.br//images/vector-15.svg" alt="Botão Processos Licitatórios"></div>
+                    <figcaption class="acessibilidade">Processos<p>Licitat&oacute;rios</p></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones">
+            <a href="http://agiliblue.agilicloud.com.br/portal/prefmiradorpr/#/" target="_blank">
+                <figure>
+                    <div class="zoom"><img class="height-icone" src="https://www.mirador.pr.gov.br//images/vector-16.svg" alt="Tributos Web"></div>
+                    <figcaption class="acessibilidade">Tributos<p>Web</p></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones">
+            <a href="https://meuacesso.agilicloud.com.br/" target="_blank">
+                <figure>
+                    <div class="zoom"><img class="height-icone" src="https://www.mirador.pr.gov.br//images/vector-17.svg" alt="Holerite Web"></div>
+                    <figcaption class="acessibilidade">Holerite<p>Web</p></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones">
+            <a href="https://radar.tce.mt.gov.br/" target="_blank">
+                <figure>
+                    <div class="zoom"><img class="height-icone" src="https://www.mirador.pr.gov.br//images/radar.svg" alt="Radar da Transparência"></div>
+                    <figcaption class="acessibilidade">Radar da<p>Transpar&ecirc;ncia</p></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones">
+            <a href="https://agiliblue.agilicloud.com.br/NFSE" target="_blank">
+                <figure>
+                    <div class="zoom"><img class="height-icone" src="https://www.mirador.pr.gov.br//images/nfe.png" alt="Nota Fiscal Eletrônica"></div>
+                    <figcaption class="acessibilidade">Nota Fiscal<p>Eletr&ocirc;nica</p></figcaption>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones">
+            <a href="https://transparencia.agilicloud.com.br/prefmiradorpr/publicacoes/667" target="_blank">
+                <figure>
+                    <div class="zoom"><img class="height-icone" src="https://www.mirador.pr.gov.br//images/dfsss.svg" alt="Defesa Civil"></div>
+                    <figcaption class="acessibilidade">Defesa<p>Civil</p></figcaption>
+                </figure>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- MODAL LEGISLACAO -->
+<div id="ModalLegislacao" class="modal fade" role="dialog">
+    <div class="modal-dialog mobile-width">
+
+        <!-- Modal content-->
+        <div class="modal-content" style="border: 2px solid #3F3E3E;">
+            <div class="modal-header" style="border-left: 1px solid #3F3E3E; background-color: #3F3E3E; text-align: center; color: #fff;">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title" style="text-align: center;font-size: 30px; font-weight: 200;display: flex; align-items: center; justify-content: center;">LEIS E&nbsp;<p style="font-size: 30px; text-align: center;font-weight: 500">ATOS NORMATIVOS</p>
+                </h4>
+            </div>
+            <div class="modal-body">
+                <h4>
+                    <span style="color: #3F3E3E; font-size: 18px; text-align: center;font-weight: 500; text-transform: uppercase;"><i class="glyphicon glyphicon-globe"><a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=0c38d579fb430c&origem=legislacao&redir=link" target="_blank"></i> Leis </a></span><br /><br />
+                    <span style="color: #3F3E3E; font-size: 18px; text-align: center;font-weight: 500; text-transform: uppercase;"><i class="glyphicon glyphicon-globe"><a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11945&sessao=19803199e84319&origem=atos_normativos&redir=link" target="_blank"></i> Atos Normativos </a></span>
+                </h4>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</div>
+
+</div>
+</div>
+
+<!-- MODAL HOLERITE WEB -->
+<div id="ModalHoleriteWeb" class="modal fade" role="dialog">
+    <div class="modal-dialog mobile-width">
+
+        <!-- Modal content-->
+        <div class="modal-content" style="border: 2px solid #3F3E3E;">
+            <div class="modal-header" style="border-left: 1px solid #3F3E3E; background-color: #3F3E3E; text-align: center; color: #fff;">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title" style="text-align: center;font-size: 30px; font-weight: 200;display: flex; align-items: center; justify-content: center;">HOLERITE&nbsp;<p style="font-size: 30px; text-align: center;font-weight: 500">WEB</p>
+                </h4>
+            </div>
+            <div class="modal-body">
+
+                <h4 style="color: #CC4542; text-align: center;font-size: 27px; font-weight: 500;display: flex; align-items: center; justify-content: center;">Este Servi&ccedil;o Ser&aacute; Implantado em Breve!</h4>
+
+                <!-- <style>
+        .panel-default {
+            border-color: transparent;
+            height: auto;
+        }
+        .panel {
+            margin-bottom: 20px;
+            background-color: #fff;
+            border: 1px solid transparent;
+            border-radius: 4px;
+            -webkit-box-shadow: 0 1px 1px rgba(0,0,0,.05);
+            box-shadow: 0 1px 1px transparent;
+        }
+
+        </style>
+            
+
+            
+            <div class="acessibilidade panel panel-default">
+              <div class="acessibilidade panel-body">
+                
+                                    <div class="acessibilidade col-lg-4 col-md-4 col-sm-4 col-xs-6 no-padding">
+                          <a class="acessibilidade" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/11945/301019141809_teste33_pdf.pdf" target="_blank" title="M1" class="img-thumbnail" style="display: flex;align-items: center; justify-content: center; flex-direction: column; margin: 3px; width:  100%; height: auto; overflow: hidden;">
+                            <h4 style="color: #3F3E3E; text-align: center;font-size: 27px; font-weight: 200;display: flex; align-items: center; justify-content: center;">NF&nbsp;<p style="color: #3F3E3E; font-size: 27px; text-align: center;font-weight: 500">M1</p></h4>
+                            <img src="https://www.mirador.pr.gov.br//images/vector-20.svg" style="max-height: 50px; margin:5px;" alt="NF" />
+                          </a>
+                        </div>
+                        
+                                            <div class="acessibilidade col-lg-4 col-md-4 col-sm-4 col-xs-6 no-padding">
+                          <a class="acessibilidade" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/11945/301019141809_teste33_pdf.pdf" target="_blank" title="FAT" class="img-thumbnail" style="display: flex;align-items: center; justify-content: center; flex-direction: column; margin: 3px; width:  100%; height: auto; overflow: hidden;">
+                            <h4 style="color: #3F3E3E; text-align: center;font-size: 27px; font-weight: 200;display: flex; align-items: center; justify-content: center;">NF&nbsp;<p style="color: #3F3E3E; font-size: 27px; text-align: center;font-weight: 500">FAT</p></h4>
+                            <img src="https://www.mirador.pr.gov.br//images/vector-20.svg" style="max-height: 50px; margin:5px;" alt="NF" />
+                          </a>
+                        </div>
+                        
+                                            <div class="acessibilidade col-lg-4 col-md-4 col-sm-4 col-xs-6 no-padding">
+                          <a class="acessibilidade" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/11945/301019141810_teste33_pdf.pdf" target="_blank" title="XX" class="img-thumbnail" style="display: flex;align-items: center; justify-content: center; flex-direction: column; margin: 3px; width:  100%; height: auto; overflow: hidden;">
+                            <h4 style="color: #3F3E3E; text-align: center;font-size: 27px; font-weight: 200;display: flex; align-items: center; justify-content: center;">NF&nbsp;<p style="color: #3F3E3E; font-size: 27px; text-align: center;font-weight: 500">XX</p></h4>
+                            <img src="https://www.mirador.pr.gov.br//images/vector-20.svg" style="max-height: 50px; margin:5px;" alt="NF" />
+                          </a>
+                        </div>
+                        
+                                            <div class="acessibilidade col-lg-4 col-md-4 col-sm-4 col-xs-6 no-padding">
+                          <a class="acessibilidade" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/11945/301019141810_teste33_pdf.pdf" target="_blank" title="5" class="img-thumbnail" style="display: flex;align-items: center; justify-content: center; flex-direction: column; margin: 3px; width:  100%; height: auto; overflow: hidden;">
+                            <h4 style="color: #3F3E3E; text-align: center;font-size: 27px; font-weight: 200;display: flex; align-items: center; justify-content: center;">NF&nbsp;<p style="color: #3F3E3E; font-size: 27px; text-align: center;font-weight: 500">5</p></h4>
+                            <img src="https://www.mirador.pr.gov.br//images/vector-20.svg" style="max-height: 50px; margin:5px;" alt="NF" />
+                          </a>
+                        </div>
+                        
+                                            <div class="acessibilidade col-lg-4 col-md-4 col-sm-4 col-xs-6 no-padding">
+                          <a class="acessibilidade" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/11945/301019141810_teste33_pdf.pdf" target="_blank" title="6" class="img-thumbnail" style="display: flex;align-items: center; justify-content: center; flex-direction: column; margin: 3px; width:  100%; height: auto; overflow: hidden;">
+                            <h4 style="color: #3F3E3E; text-align: center;font-size: 27px; font-weight: 200;display: flex; align-items: center; justify-content: center;">NF&nbsp;<p style="color: #3F3E3E; font-size: 27px; text-align: center;font-weight: 500">6</p></h4>
+                            <img src="https://www.mirador.pr.gov.br//images/vector-20.svg" style="max-height: 50px; margin:5px;" alt="NF" />
+                          </a>
+                        </div>
+                        
+                                            <div class="acessibilidade col-lg-4 col-md-4 col-sm-4 col-xs-6 no-padding">
+                          <a class="acessibilidade" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/11945/301019141810_teste33_pdf.pdf" target="_blank" title="7" class="img-thumbnail" style="display: flex;align-items: center; justify-content: center; flex-direction: column; margin: 3px; width:  100%; height: auto; overflow: hidden;">
+                            <h4 style="color: #3F3E3E; text-align: center;font-size: 27px; font-weight: 200;display: flex; align-items: center; justify-content: center;">NF&nbsp;<p style="color: #3F3E3E; font-size: 27px; text-align: center;font-weight: 500">7</p></h4>
+                            <img src="https://www.mirador.pr.gov.br//images/vector-20.svg" style="max-height: 50px; margin:5px;" alt="NF" />
+                          </a>
+                        </div>
+                        
+                    
+                      </div>
+                    </div>
+
+                     -->
+
+            </div>
+        </div>
+
+    </div>
+</div><!-- BANNER COVID-19 -->
+<!-- <div class="row">
+    <div class="container">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+            <div class="col-lg-7 col-md-7 col-sm-7 col-xs-12">
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=a5cd7e2a14c1a5&id_cliente=11945" target="_blank">
+                    <figure>
+                        <div class="zoom">
+                            <img src="https://www.mirador.pr.gov.br//images/banner_covid-19.svg" alt="COVID 19" style="margin-top: 30px; width: 100%; object-fit: contain;">
+                        </div>
+                    </figure>
+                </a>
+            </div>
+            <div class="col-lg-5 col-md-5 col-sm-5 col-xs-12">
+                <a href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/panel.html" target="_blank">
+                    <figure>
+                        <div class="zoom" style="align-items: center; display: flex; justify-content: center;">
+                            <img src="https://www.mirador.pr.gov.br//images/radar_mirador.svg" alt="Atividades Escolares" style="margin-top: 30px; width: 87%; object-fit: contain;">
+                        </div>
+                    </figure>
+                </a>
+            </div>
+        </div>
+    </div>
+</div> -->
+
+<!-- NOTICIAS DESTAQUE -->
+
+    <div class="row destaque">
+        <div class="container">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding border-top">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <p class="text-destaque acessibilidade">Ag&ecirc;ncia de <br />
+                    <p class="sub-text-destaque acessibilidade">Not&iacute;cias</p>
+                    </p>
+                </div>
+                <div id="myCarousel" class="col-lg-8 col-md-8 col-sm-12 col-xs-12 carousel slide" data-ride="carousel">
+                    <div class="carousel-inner carousel-destaques" role="listbox">
+                                                    <div id="bannerNoticiafundoDestaque" class="active item row">
+                                <div class="zoom col-md-12 col-sm-12 col-xs-12 no-padding">
+                                    <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482466">
+                                        
+                                        <img class="img-responsive bannerNoticiaGrande" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/080926102057_site_foto_capa_png.png" alt="noticia destaque">
+                                        <div class="carousel-caption ">
+                                            <p class="acessibilidade">Desfile C&iacute;vico re&uacute;ne comunidade e celebra a Independ&ecirc;ncia do Brasil em Mirador</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                                                    <div id="bannerNoticiafundoDestaque" class=" item row">
+                                <div class="zoom col-md-12 col-sm-12 col-xs-12 no-padding">
+                                    <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482375">
+                                        
+                                        <img class="img-responsive bannerNoticiaGrande" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/020926133410_whatsapp_image_20260902_at_11_16_38_jpeg.jpeg" alt="noticia destaque">
+                                        <div class="carousel-caption ">
+                                            <p class="acessibilidade">Mirador se prepara para o Desfile C&iacute;vico no dia 6 de setembro</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                                                    <div id="bannerNoticiafundoDestaque" class=" item row">
+                                <div class="zoom col-md-12 col-sm-12 col-xs-12 no-padding">
+                                    <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482376">
+                                        
+                                        <img class="img-responsive bannerNoticiaGrande" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/020926134212_dia4e89prancheta1_png.png" alt="noticia destaque">
+                                        <div class="carousel-caption ">
+                                            <p class="acessibilidade">2&ordf; Copa Dalt&atilde;o de Futebol Society come&ccedil;a nesta sexta-feira com tr&ecirc;s grandes confrontos</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                                                    <div id="bannerNoticiafundoDestaque" class=" item row">
+                                <div class="zoom col-md-12 col-sm-12 col-xs-12 no-padding">
+                                    <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481059">
+                                        
+                                        <img class="img-responsive bannerNoticiaGrande" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/300626102925_whatsapp_image_20260630_at_08_58_46_jpeg.jpeg" alt="noticia destaque">
+                                        <div class="carousel-caption ">
+                                            <p class="acessibilidade">Festa do Padroeiro de Mirador 2026 re&uacute;ne milhares de pessoas e entra para a hist&oacute;ria com tr&ecirc;s dias de f&eacute;, cultura e tradi&ccedil;&atilde;o</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                                                    <div id="bannerNoticiafundoDestaque" class=" item row">
+                                <div class="zoom col-md-12 col-sm-12 col-xs-12 no-padding">
+                                    <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1480914">
+                                        
+                                        <img class="img-responsive bannerNoticiaGrande" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/230626144703_whatsapp_image_20260623_at_13_43_33_jpeg.jpeg" alt="noticia destaque">
+                                        <div class="carousel-caption ">
+                                            <p class="acessibilidade">Fam&iacute;lia Acolhedora</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                                            </div>
+                    <a class="bprev icone-destaque-circular" href="#myCarousel" role="button" data-slide="prev">
+                        <i class="fa fa-angle-left botao-destaque" aria-hidden="true"></i>
+                    </a>
+                    <a class="bnext icone-destaque-circular " href="#myCarousel" role="button" data-slide="next">
+                        <i class="fa fa-angle-right botao-destaque" aria-hidden="true"></i>
+                    </a>
+                </div>
+            
+            <!-- NOTICIAS ESPECIAIS -->
+            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                <div id="noticias_dest">
+                                        <div id="carousel_destaque_especial" class="carousel slide carousel-fade" data-ride="carousel">
+                        <div class="carousel-inner" role="listbox">
+                            
+                                <div id="bannerNoticiafundo" class="active item col-lg-12 col-md-12 col-sm-12 col-xs-12 bannerNoticia no-padding">
+                                    <div class="col-sm-12 col-xs-12 bannerNoticiaGrande hoverable-noticia">
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1472116">
+                                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/300625112433_geral_png.png"
+                                                alt="." class="img-responsive">
+                                            <div class="carousel-caption">
+                                                <p class="acessibilidade pNoticiaPequena" style="">.</p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                                                                <div id="bannerNoticiafundo" class="active item col-lg-12 col-md-12 col-sm-12 col-xs-12 bannerNoticia no-padding">
+                                    <div class="col-sm-12 col-xs-12 bannerNoticiaGrande hoverable-noticia">
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1472115">
+                                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/270625160335_saude_png.png"
+                                                alt="." class="img-responsive">
+                                            <div class="carousel-caption">
+                                                <p class="acessibilidade pNoticiaPequena" style="">.</p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            
+                                <div id="bannerNoticiafundo" class=" item col-lg-12 col-md-12 col-sm-12 col-xs-12 bannerNoticia no-padding">
+                                    <div class="col-sm-12 col-xs-12 bannerNoticiaGrande hoverable-noticia">
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1422197">
+                                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/261022133859_ouvidoria_municipal_22_png.png"
+                                                alt="." class="img-responsive">
+                                            <div class="carousel-caption">
+                                                <p class="acessibilidade pNoticiaPequena" style="">.</p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                                                                <div id="bannerNoticiafundo" class=" item col-lg-12 col-md-12 col-sm-12 col-xs-12 bannerNoticia no-padding">
+                                    <div class="col-sm-12 col-xs-12 bannerNoticiaGrande hoverable-noticia">
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1416186">
+                                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/291020182104_1596052176610455_jpg.jpg"
+                                                alt="TURMA DA M&Ocirc;NICA" class="img-responsive">
+                                            <div class="carousel-caption">
+                                                <p class="acessibilidade pNoticiaPequena" style="">TURMA DA M&Ocirc;NICA</p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            
+                                <div id="bannerNoticiafundo" class=" item col-lg-12 col-md-12 col-sm-12 col-xs-12 bannerNoticia no-padding">
+                                    <div class="col-sm-12 col-xs-12 bannerNoticiaGrande hoverable-noticia">
+                                        <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368vfb0&id=1412515">
+                                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/180720121647_conhecaplataformaocaemktexterno3_png.png"
+                                                alt="Plataforma Or&ccedil;amento Crian&ccedil;a e Adolescente (OCA)" class="img-responsive">
+                                            <div class="carousel-caption">
+                                                <p class="acessibilidade pNoticiaPequena" style="">Plataforma Or&ccedil;amento Crian&ccedil;a e Adolescente (OCA)</p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                                                                <div id="bannerNoticiafundo" class=" item col-lg-12 col-md-12 col-sm-12 col-xs-12 bannerNoticia no-padding">
+                                    <div class="col-sm-12 col-xs-12 bannerNoticiaGrande hoverable-noticia">
+                                        <a href="">
+                                            <img src=""
+                                                alt="" class="img-responsive">
+                                            <div class="carousel-caption">
+                                                <p class="acessibilidade pNoticiaPequena" style=""></p>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+
+            <div class="no-padding col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="vertodas no-padding col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368n5b0">
+                        <button class="acessibilidade btn btn-default">Ver todas as not&iacute;cias</button>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+	<div id="obras" class="row no-margin-left-right">
+		<a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368obb0">
+			<h3 class="text-destaque acessibilidade" style="color: #FFFFFF;">Galeria de <p class="sub-text-destaque acessibilidade" style="color: #FFFFFF;">Obras</p>
+			</h3>
+		</a>
+					<div class="owl-carousel container no-padding-left-right">
+								<div class="no-padding-left-right obra">
+						<a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368ovb0&id=3511 ">
+							<div class="card-obra">
+
+								<figure>
+									<div class="no-padding-left-right">
+										<img class="col-xs-12 no-padding-left-right" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/tb_290126130828_whatsapp_image_20260129_at_09_35_15_1_jpeg.jpeg" alt="">
+									</div>
+								</figure>
+								<h4>CONSTRU&Ccedil;&Atilde;O DO PARQUE URBANO </h4>
+							</div>
+						</a>
+					</div>
+									<div class="no-padding-left-right obra">
+						<a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368ovb0&id=3418 ">
+							<div class="card-obra">
+
+								<figure>
+									<div class="no-padding-left-right">
+										<img class="col-xs-12 no-padding-left-right" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/tb_310325162848_whatsapp_image_20250331_at_15_24_54_jpeg.jpeg" alt="">
+									</div>
+								</figure>
+								<h4>1&ordf; Etapa da pavimenta&ccedil;&atilde;o em Bloco Sextavado.</h4>
+							</div>
+						</a>
+					</div>
+									<div class="no-padding-left-right obra">
+						<a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368ovb0&id=3416 ">
+							<div class="card-obra">
+
+								<figure>
+									<div class="no-padding-left-right">
+										<img class="col-xs-12 no-padding-left-right" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/tb_310325134655_whatsapp_image_20250331_at_11_53_54_1_jpeg.jpeg" alt="">
+									</div>
+								</figure>
+								<h4>ASFALTO NO DISTRITO</h4>
+							</div>
+						</a>
+					</div>
+									<div class="no-padding-left-right obra">
+						<a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368ovb0&id=3303 ">
+							<div class="card-obra">
+
+								<figure>
+									<div class="no-padding-left-right">
+										<img class="col-xs-12 no-padding-left-right" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/tb_200524091322_dji0024_jpg.JPG" alt="">
+									</div>
+								</figure>
+								<h4>PAVIMENTA&Ccedil;&Atilde;O ASFALTICA EM ANDAMENTO</h4>
+							</div>
+						</a>
+					</div>
+									<div class="no-padding-left-right obra">
+						<a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368ovb0&id=3302 ">
+							<div class="card-obra">
+
+								<figure>
+									<div class="no-padding-left-right">
+										<img class="col-xs-12 no-padding-left-right" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/11945/tb_200524090801_dji0002_jpg.JPG" alt="">
+									</div>
+								</figure>
+								<h4>ARENA MEU CAMPINHO</h4>
+							</div>
+						</a>
+					</div>
+								</div>
+			</div>
+		<!-- LINKS UTEIS -->
+<div class="row linksUteis">
+    <div class="container linksUteisRapido">
+
+        <div class="link-util">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11945&sessao=44476a5cb3uv44" target="_blank" rel="noopener">
+                <img class="height-icone-link" src="https://www.mirador.pr.gov.br//images/vector-21.svg" alt="">
+                <p>OUVIDORIA GERAL</p>
+            </a>
+        </div>
+
+        <div class="link-util">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11945&sessao=b054603368uvb0&ouvidoria_saude" target="_blank" rel="noopener">
+                <img class="height-icone-link" src="https://www.mirador.pr.gov.br//images/vector-22.svg" alt="">
+                <p>OUVIDORIA SA&Uacute;DE</p>
+            </a>
+        </div>
+
+        <div class="link-util">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11945&sessao=191458d8614319&origem=lista_creche&redir=link" target="_blank" rel="noopener">
+                <img class="height-icone-link" src="https://www.mirador.pr.gov.br//images/vector-23.svg" alt="">
+                <p>LISTA ESPERA CMEIs</p>
+            </a>
+        </div>
+
+        <div class="link-util">
+            <a href="https://www.mirador.pr.gov.br//index.php?sessao=a874e1d688b1a8&id=271">
+                <img class="height-icone-link" src="https://www.mirador.pr.gov.br//images/vector-24.svg" alt="">
+                <p>ILUMINA&Ccedil;&Atilde;O P&Uacute;BLICA</p>
+            </a>
+        </div>
+
+        <div class="link-util">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11945&sessao=19803199e84319&origem=atos_normativos&redir=link" target="_blank" rel="noopener">
+                <img class="height-icone-link" src="https://www.mirador.pr.gov.br//images/vector-25.svg" alt="">
+                <p>ATOS NORMATIVOS</p>
+            </a>
+        </div>
+
+        <div class="link-util">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=11945&sessao=73fddf72dacs73" target="_blank" rel="noopener">
+                <img class="height-icone-link" src="https://www.mirador.pr.gov.br//images/vector-26.svg" alt="">
+                <p>CONCURSOS</p>
+            </a>
+        </div>
+
+        <div class="link-util">
+            <a href="https://www.mirador.pr.gov.br//index.php?sessao=b054603368ptb0" target="_blank" rel="noopener">
+                <img class="height-icone-link" src="https://www.mirador.pr.gov.br//images/turismo.svg" alt="">
+                <p>TURISMO</p>
+            </a>
+        </div>
+
+    </div>
+</div><div class="localizacao">
+    <div class="container">
+        <div class="comochegar">
+            <div class="titulo-mapa">
+                <h1>COMO CHEGAR <i class="fa fa-map-o" aria-hidden="true"></i></h1>
+            </div>
+        </div>
+        <div class="mapa">
+            <iframe id="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7331.318896950076!2d-52.77436305!3d-23.25547645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x948d5e8f9ed21755%3A0xdbbccd80765ff28d!2sMirador%2C%20PR%2C%2087840-000!5e0!3m2!1spt-BR!2sbr!4v1688569724219!5m2!1spt-BR!2sbr" width="100%" height="350px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</div>
+<style>
+    .localizacao {
+        background: #3F3E3E;
+        padding: 3rem;
+    }
+
+    #map {
+        width: 100%;
+        height: 300px;
+    }
+
+    .mapa {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .titulo-mapa {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        color: #fff;
+    }
+</style>    
+
+
+    
+    
+<!-- FAIXA HORARIO ATENDIMENTO -->
+<div class="row horario-atendimento">
+    <div class="container alinhamento">
+        <p class="acessibilidade">Hor&aacute;rio de Atendimento:</p>
+        <span class="acessibilidade">&nbsp;Segunda a Sexta-Feira, das 07:30 &agrave;s 11:30 - 13 horas &agrave;s 17 horas.</span>
+    </div>
+</div>
+</div>
+
+<!-- FAIXA CONTATO -->
+<div id="contato_rodape" class="row">
+    <div class="container" style="padding-left: 0px;">
+        <div class="hidden-lg hidden-md hidden-sm col-xs-12 alinha-brasao-rodape" style="margin-right: -20px;">
+            <img title="logo" src="https://www.mirador.pr.gov.br//images/brasao.png">
+        </div>
+        <div id="brasao-rodape" class="hidden-lg hidden-md hidden-sm col-xs-12"
+            style="padding-left: 0px; padding-top: 15px;">
+            <a href="https://www.mirador.pr.gov.br/">
+                <p class="acessibilidade" id="textoPrefLogoRodape">PREFEITURA MUNICIPAL</p>
+                <p class="acessibilidade" id="textoNomeLogoRodape">MIRADOR</p>
+            </a>
+        </div>
+        <div class="zoom hidden-lg hidden-md hidden-sm col-xs-12 contato-alinha">
+            <div id="endereco_rodape">
+                <img src="https://www.mirador.pr.gov.br//images/vector-39.svg" />
+                <span class="acessibilidade">Av. Gua&iacute;ra, 153 - Centro - Cep 87840-025 - Mirador - Paran&aacute;</span>
+            </div>
+            <div id="telefone_rodape">
+                <img src="https://www.mirador.pr.gov.br//images/vector-40.svg" /><span class="acessibilidade">Fone:
+                    (44) 3112-4360</span>
+            </div>
+            <div id="email_rodape">
+                <img src="https://www.mirador.pr.gov.br//images/vector-41.svg" />
+                <span class="acessibilidade">sic@mirador.pr.gov.br</span>
+            </div>
+        </div>
+        <div class="xs-redes-sociais hidden-lg hidden-md hidden-sm col-xs-12">
+            <a class="xs-rede-social" href="https://www.facebook.com/prefeitura.mirador1525" target="_blank">
+                <i class="fa fa-facebook-square"></i>
+            </a>
+            <!-- <a class="xs-rede-social" href="https://instagram.com/pref.mirador?igshid=MzRlODBiNWFlZA==" target="_blank"> -->
+            <a class="xs-rede-social" href="https://instagram.com/pref.miradorpr" target="_blank" rel="noopener">
+                <i class="fa fa-instagram"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- FAIXA MENU RODAPE -->
+<div class="row menu-rodape hidden-sm hidden-xs">
+    <div class="container no-padding">
+        <div class="controle-info-rodape">
+
+            <img src="https://www.mirador.pr.gov.br//images/SeloPrata.png" alt="" class="selo">
+
+            <div class="menu-itens">
+                <h3 class="text-cont-visitas">Contador de Visitas</h3>
+                                <style>
+                    .texto-contador {
+                        line-height: 40px;
+                        display: flex;
+                        width: 145px;
+                        margin: 0 auto;
+                        background: #CC4542;
+                        align-items: center;
+                        justify-content: center;
+                        color: #FFF;
+                        font-size: 135%;
+                    }
+                </style>
+                <div class="texto-contador">
+                    <span>3082513</span>
+                </div>
+                
+            </div>
+
+            <div class="">
+
+                <div class="no-padding ">
+                    <div style="display: flex; justify-content: center;">
+                        <div class="zoom">
+                            <a href="http://webmail.mirador.pr.gov.br/" target="_blank">
+                                <img id="webmail" src="https://www.mirador.pr.gov.br/images/vector-38.svg" class="img-responsive" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="redes-sociais ">
+                    <a class="conteudo-rede-social" href="https://www.facebook.com/prefeitura.mirador1525"
+                        target="_blank">
+                        <i class="fa fa-facebook-square"></i>
+                    </a>
+                    <a class="conteudo-rede-social" href="https://www.instagram.com/pref.miradorpr/"
+                        target="_blank">
+                        <i class="fa fa-instagram"></i>
+                    </a>
+                    <a class="conteudo-rede-social" href="https://www.youtube.com/@pref.miradorpr" target="_blank">
+                        <i class="fa fa-youtube-play"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FAIXA DE DOWNLOAD -->
+
+
+<div class="fundo-ultima-att">
+    <div class="container no-padding">
+        <div class="controle-ultima-att">
+            <a href="https://www.mirador.pr.gov.br//index.php?sessao=115499dbbbma11" class="mapa-site">
+                <img src="https://www.mirador.pr.gov.br//images/mapa-site.svg" alt="" class="img-mapa">
+                <p class="txt-ultima-att acessibilidade">Mapa do Site</p>
+            </a>
+
+            <span class="txt-ultima-att acessibilidade">&Uacute;ltima atualiza&ccedil;&atilde;o do site:
+                03/12/2026 17:24:00</span>
+
+            <a href="http://ingadigital.com.br/" class="" target="_blank">
+                <img src="https://www.mirador.pr.gov.br//images/inga.png" style="height: 40px;">
+            </a>
+        </div>
+    </div>
+</div>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="https://www.mirador.pr.gov.br//js/bootstrap-dropdownhover.min.js"></script>
+    <script type="text/javascript" src="https://www.mirador.pr.gov.br//js/inga_lightbox.js"></script>
+    <script type="text/javascript" src="https://www.mirador.pr.gov.br//js/lightbox.js"></script>
+    <script type="text/javascript" src="https://www.mirador.pr.gov.br//js/owl.carousel.min.js"></script>
+    <script type="text/javascript" src="https://www.mirador.pr.gov.br//js/main.js"></script>
+    <script type="text/javascript" src="https://www.mirador.pr.gov.br//js/acessibilidade.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('#pop-modal_1').modal('show');
+            $('#pop-modal_1').modal('show');
+        });
+    </script>
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $(".owl-carousel").owlCarousel({
+                navigation: true,
+                nav: true,
+                navText: ["<i class='fa fa-angle-left fa-obras-left hidden-xs' aria-hidden='true'></i>", "<i class='fa fa-angle-right fa-obras-right hidden-xs' aria-hidden='true'></i>"],
+                autoplay: true,
+                autoWidth: false,
+                slideBy: 1,
+                dots: false,
+                margin: 0,
+                loop: true,
+                responsive: {
+
+                    0: {
+                        items: 1
+                    },
+                    700: {
+                        items: 2
+                    },
+                    1100: {
+                        items: 3
+                    }
+                }
+            });
+        });
+    </script>
+    <script src="https://www.mirador.pr.gov.br//cookie/caixa.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1558 @@
+
+
+
+<!DOCTYPE html>
+<html translate="no">
+
+<head>
+
+    <meta charset="ISO-8859-1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+		<title>UBIRETAMA</title>
+		<meta name="description" content="UBIRETAMA">
+		<meta name="author" content="UBIRETAMA">
+		<meta name="keywords" content="UBIRETAMA, Prefeitura, rs.gov.br, abase">
+	<meta name="robots" content="index, follow">
+	
+	
+	
+	<link rel="canonical" href="https://www.ubiretama.rs.gov.br/site"/>
+	 <!-- <meta name="google-site-verification" content="rYZ_VUKgKg_Na5V3EgGbPh6DxAWL29pgWD-QtzicGmo" /> -->
+
+
+    <!-- Favicon -->
+    <link rel="icon" href="../../../Arquivos/1180/brasao.png" type="image/png" />
+
+    <!--Bootstrap Framework Version 3.3.7-->
+    <link href="/site/Layout/2019/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="/site/Layout/2019/css/owl.slider.css" rel="stylesheet">
+
+    <!-- Medical Icons -->
+    <link href="/site/Layout/2019/css/medical-icons.css" type="text/css" rel="stylesheet">
+
+
+    <!-- Stylesheets -->
+    <link href="/site/Layout/2019/css/style.css" type="text/css" rel="stylesheet" id="style">
+    <link href="/site/Layout/2019/css/components.css" type="text/css" rel="stylesheet" id="components">
+
+    <!--- Custom CSS Padrao -->
+    <link href="/site/Layout/2019/css/abase.css" type="text/css" rel="stylesheet" id="components">
+
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/2019/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/2019/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/1180/custon.css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <!-- JQuery Version 3.1.0 -->
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+    <!--Google Fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Volkhov:400,400i" rel="stylesheet">
+
+
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+	
+    <header class="header-1">
+			<!-- Header Style 1 -->
+			<div class="topbar">
+			<!-- Topbar -->
+			<div class="container">
+				<div class="row">
+				
+						<div class="col-md-9">
+							<ul class="social">
+									<li><a href="https://www.facebook.com/pmubiretama"><i class="fa fa-facebook"></i></a></li>
+																									<li><a href="https://www.instagram.com/prefeitura_ubiretama_rs/?hl=pt-br"><i class="fa fa-instagram"></i></a></li>
+																<li onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+								<li onclick="rolar('menu');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+								<li onclick="rolar('footer');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+								<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+								<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>	
+								<li id="aumenta_fonte"><a href="javascript:void(0);"> A+</a></li>
+								<li id="reduz_fonte"><a href="javascript:void(0);"> A-</a></li>
+								<li id="altocontraste"><a href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+									<li><a href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+							</ul>
+						</div>
+				</div>		
+			</div>
+		</div> 
+		<nav class="navbar navbar-default">	
+            <!-- Navigation Bar -->	
+            <div class="container">
+                <div class="navbar-header">	
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+								
+					
+						<a class="navbar-brand" href="http://www.ubiretama.rs.gov.br/site">
+							<img class="brasao" src="/site/Brasoes/1180/cabecalho.png" alt="UBIRETAMA"> <!-- Logo -->
+						</a>
+					
+																		
+                    <div class="titpref">
+					
+                        <span class="left sub-text">Prefeitura Municipal de</span>
+						
+							<h1 class="number left">UBIRETAMA</h1>
+                    </div>
+                </div>			
+                <div class="collapse navbar-collapse" id="main-navigation">
+					
+                    <!-- Main Menu -->
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="mega-sub-menu">
+                            <a href="http://www.ubiretama.rs.gov.br/site"><h2>Início</h2></a>
+                        </li>
+                        
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Munic&#237;pio</h2></a>
+							<ul id="menu-base1" class="mega-dropdown">
+
+										<li class="verdelaft">
+											<a href="https://www.ubiretama.rs.gov.br/site/conteudos/3200-e-mails-uteis" target="_blank">
+												<h3>
+													E-mails Úteis
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/3193-hino">
+												<h3>
+													Hino 
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="" target="_blank">
+														<h3>
+															Município
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/3200-e-mails-uteis">
+																<h3>
+																	E-MAILS ÚTEIS
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="verdelaft">
+											<a href="" target="_blank">
+												<h3>
+													Prefeito
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Secretarias </h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.ubiretama.rs.gov.br/site/conteudos/3179-psecretaria-de-administracao-e-fazendap" target="_self">
+												<h3>
+													SECRETARIA DE ADMINISTRAÇÃO E FAZENDA
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.ubiretama.rs.gov.br/site/conteudos/3184-psecretaria-de-agricultura-e-expansao-economicap" target="_self">
+												<h3>
+													SECRETARIA DE AGRICULTURA E EXPANSÃO ECONÔMICA
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.ubiretama.rs.gov.br/site/conteudos/3183-psecretaria-de-assistencia-socialp" target="_self">
+												<h3>
+													SECRETARIA DE ASSISTÊNCIA SOCIAL
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="" target="_blank">
+												<h3>
+													SECRETARIA DE EDUCAÇÃO, CULTURA, ESPORTE, LAZER E TURISMO
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.ubiretama.rs.gov.br/site/conteudos/3181-psecretaria-de-obras-e-transportep" target="_self">
+												<h3>
+													SECRETARIA DE OBRAS E TRANSPORTES
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.ubiretama.rs.gov.br/site/conteudos/3180-psecretaria-de-saudep" target="_self">
+												<h3>
+													SECRETARIA DE SAÚDE
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+                                                <li>
+                            <a href="#"><i class="glyphicon glyphicon-search"></i></a>
+                            <ul class="sub-menu sub-menu2">
+                                <!-- Sub Menu -->
+                                <li class="mega-sub-menu">
+                                    <div class="widget">
+                                        <form class="search" method="get" action="/site/Pesquisa/Index">
+                                            <!-- Search Form -->
+                                            <div class="input-group">
+                                                <input type="text" name="q" class="form-control2" placeholder="Pesquisar">
+                                                <span class="input-group-btn">
+                                                    <button class="btnpesquisa" value="Pesquisar" type="submit"><i class="fa fa-paper-plane"></i></button>
+                                                </span>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <!--
+                        <li>
+                            <div class="mt-10">
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-time"></i>&nbsp8h  s 12h e 13:30h  s 16:30h</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-map-marker"></i>&nbspRua Helmuth Smidt,854</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-phone-alt"></i>&nbspFone:55 3535 4900</span>
+                            </div>
+                        </li>
+                        -->
+                    </ul>
+                </div>
+            </div>		
+        </nav>
+	</header>
+	
+    <!-- Banner --->
+	
+                            <img src="https://sp1-object.adentro.com.br/sites/1180/Cabecalhos/1180/lueqmhcv24jlkl9zmq4b_WhatsAppImage2024-06-26at12.03.53.jpeg" class="img-responsive banner" alt="UBIRETAMA">
+	 <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+            
+    <ul class="abase-flex-row largura pb-30 mt-10 no-padding">
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://webapp1-ubiretama.cidade360.cloud/PronimTb/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fas fa-arrow-right"></i>
+								<span class="count">Portal da Transpar&#234;ncia</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://webapp1-ubiretama.cidade360.cloud/PortalServidor/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fas fa-infinity"></i>
+								<span class="count">Portal do Servidor</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/contaspublicas" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-money"></i>
+								<span class="count">Contas P&#250;blicas</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/editais" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-pencil-square-o"></i>
+								<span class="count">Editais</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/leis?pagina=1&amp;tipo=1&amp;busca=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-balance-scale"></i>
+								<span class="count">Legisla&#231;&#227;o</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/leis?pagina=1&amp;tipo=3&amp;busca=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-balance-scale"></i>
+								<span class="count">DECRETOS</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/leis?pagina=1&amp;tipo=4&amp;busca=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-file-text-o"></i>
+								<span class="count">Portarias</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/licitacoes" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-legal"></i>
+								<span class="count">Licita&#231;&#245;es</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://leismunicipais.com.br/leis/rs/ubiretama/?o=tcers" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-balance-scale"></i>
+								<span class="count">Legisla&#231;&#227;o Municipal - BLM</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://leismunicipais.com.br/prefeitura/rs/ubiretama" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-legal"></i>
+								<span class="count">Leis Municipais</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/eventos" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-users"></i>
+								<span class="count">Calend&#225;rio de Eventos</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=159&amp;busca=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-globe"></i>
+								<span class="count">Calend&#225;rio Esportivo</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://webapp1-ubiretama.cidade360.cloud/nfse.portal/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fas fa-globe-americas"></i>
+								<span class="count">NFS-e </span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://ubiretama.cidade360.cloud/portal-servicos/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fas fa-user"></i>
+								<span class="count">Servi&#231;os ao Cidad&#227;o </span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://wa.me/5555984653142" target="_blank">
+							<div class="caixa2">
+								<i class="fa "></i>
+								<span class="count">Coordenadoria Municipal da Mulher</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://webapp1-ubiretama.cidade360.cloud:8443/cidadao/servlet/br.com.cetil.ar.jvlle.hatendimento" target="_blank">
+							<div class="caixa2">
+								<i class="fa fas fa-edit"></i>
+								<span class="count">Emiss&#227;o de Certid&#227;o de D&#233;bitos</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/conteudos/4917-decreto-abril" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-briefcase"></i>
+								<span class="count">Prefeitura Parceria</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/conteudos/6468-plegislacc" target="_blank">
+							<div class="caixa2">
+								<i class="fa far fa-file-alt"></i>
+								<span class="count">Legisla&#231;&#227;o -(SIM)</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-book"></i>
+								<span class="count">Pol&#237;tica Nacional Aldir Blanc - PNAB</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.ubiretama.rs.gov.br/site/conteudos/7450-plistadeesperadevagasescolaresp" target="_self">
+							<div class="caixa2">
+								<i class="fa "></i>
+								<span class="count">Lista de Espera Alunos EMEI</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+    </ul>
+    
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+                                            <div style="margin: 10px 0;" class="col-xs-12 inner-title no-padding">
+                                                <div class="col-xs-12 no-padding">
+                                        </div>
+                                    </div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+<!-- _Noticias2019_1 -->
+
+    <div class="col-sm-12 col-md-12 no-padding pb-10">
+		<div class="col-sm-12 mt-20">
+            <div class="heading-block">
+                <h2 class="heading">NOTÍCIAS </h2>
+            </div>
+        </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-educacao-cultura-desporto-e-lazer/914472-municiacutepio-eacute-destaque-no-festival-de-paroacutedias-do-missotildees-pela-vida');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1180/Noticias/2181064/i86h9ss8svp0sjue5055_WhatsApp_Image_2026-10-09_at_10.10.50_min.jpeg" alt="Munic&amp;iacute;pio &amp;eacute; destaque no Festival de Par&amp;oacute;dias do Miss&amp;otilde;es pela Vida.">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">Munic&iacute;pio &eacute; destaque no Festival de Par&oacute;dias do Miss&otilde;es pela Vida.</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 13/10/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/SECRETARIA DE EDUCA&#199;&#195;O, CULTURA, DESPORTO E LAZER">
+                                    <span class="btn btn-primary btn-sm">SECRETARIA DE EDUCA&#199;&#195;O, CULTURA, DESPORTO E LAZER</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-educacao-cultura-desporto-e-lazer/914468-final---liga-missocirces-de-futsal');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1180/Noticias/2181044/ae5riepjnkcw1ck71vqy_WhatsApp_Image_2026-10-06_at_14.52.19_min.jpeg" alt="FINAL - LIGA MISS&amp;Ocirc;ES DE FUTSAL!">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">FINAL - LIGA MISS&Ocirc;ES DE FUTSAL!</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 13/10/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/SECRETARIA DE EDUCA&#199;&#195;O, CULTURA, DESPORTO E LAZER">
+                                    <span class="btn btn-primary btn-sm">SECRETARIA DE EDUCA&#199;&#195;O, CULTURA, DESPORTO E LAZER</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-saude/914467-outubro-rosa');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1180/Noticias/2181041/l7nlfdc6g4mgmjq6vvfc_WhatsApp_Image_2026-10-02_at_11.50.16_min.jpeg" alt="OUTUBRO ROSA!">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">OUTUBRO ROSA!</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 13/10/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/SECRETARIA DE SA&#218;DE">
+                                    <span class="btn btn-primary btn-sm">SECRETARIA DE SA&#218;DE</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-assistencia-social/914471-ubiretama--realizado-curso-de-solda-mig-mag-e-eletrodo-revestido');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1180/Noticias/2181059/qdf8nz7sytz7hwb1kzip_WhatsApp_Image_2026-10-06_at_20.02.44_2_min.jpeg" alt="UBIRETAMA | Realizado curso de solda Mig, Mag e Eletrodo Revestido.">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">UBIRETAMA | Realizado curso de solda Mig, Mag e Eletrodo Revestido.</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 09/10/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/SECRETARIA DE ASSIST&#202;NCIA SOCIAL">
+                                    <span class="btn btn-primary btn-sm">SECRETARIA DE ASSIST&#202;NCIA SOCIAL</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-assistencia-social/914191-curso-de-informaacutetica-profissional-eacute-realizado-em-ubiretama');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1180/Noticias/2178978/7t42x49995w8pyyxyqt3_WhatsApp_Image_2026-10-02_at_08.38.54_1_min.jpeg" alt="CURSO DE INFORM&amp;Aacute;TICA PROFISSIONAL &amp;Eacute; REALIZADO EM UBIRETAMA!">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">CURSO DE INFORM&Aacute;TICA PROFISSIONAL &Eacute; REALIZADO EM UBIRETAMA!</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 05/10/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/SECRETARIA DE ASSIST&#202;NCIA SOCIAL">
+                                    <span class="btn btn-primary btn-sm">SECRETARIA DE ASSIST&#202;NCIA SOCIAL</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-assistencia-social/914190-atenccedilatildeo-comunidade');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1180/Noticias/2178977/c3nsdlijsnpuwc0ghriw_Sem_nome_1500_x_1500_px_27_min.png" alt="ATEN&amp;Ccedil;&amp;Atilde;O, COMUNIDADE!">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">ATEN&Ccedil;&Atilde;O, COMUNIDADE!</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 05/10/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/SECRETARIA DE ASSIST&#202;NCIA SOCIAL">
+                                    <span class="btn btn-primary btn-sm">SECRETARIA DE ASSIST&#202;NCIA SOCIAL</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="widget widget-tags btnNot1Rodape">
+            <ul class="widget-list">
+                <li><a href="/site/noticias">Mais Notícias</a></li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+<div class="pb-20 mt-20 no-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 no-padding">
+                <!-- variavel 1 Naruto -->
+                <ul class="abase-flex-row largura2">
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1">
+                                <img style="height:50px;" src="/site/Layout/2019/images/4.png" class="img-responsive" alt="Licitacon">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://atendimento.receita.rs.gov.br/informativos-pit">
+                                <img style="height:50px;" src="/site/Layout/2019/images/InformativoPitSA.png" class="img-responsive" alt="INFORMATIVO PIT">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="http://www.ubiretama.rs.gov.br/site/sic">
+                                <img style="height:50px;" src="/site/Layout/2019/images/3.png" class="img-responsive" alt="Sic">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://radardatransparencia.atricon.org.br/index.html">
+                                <img style="height:50px;" src="/site/Layout/2019/images/TP.png" class="img-responsive" alt="TP">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://www.devolveicms.rs.gov.br/inicial">
+                                <img style="height:50px;" src="/site/Layout/2019/images/DEVOVEICMS.png" class="img-responsive" alt="DEVOLVE ICMS">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx">
+                                <img style="height:50px;" src="/site/Layout/2019/images/imgReceitaFed.png" class="img-responsive" alt="Receita Certa">
+                            </a>
+                        </div>
+                    </li>
+
+                                            <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://play.google.com/store/apps/details?id=br.com.abase.transparencia">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/APPTransparencia.png" class="img-responsive" alt="Ouvidoria">
+                                </a>
+                            </div>
+                        </li>
+                                        <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="http://www.ubiretama.rs.gov.br/site/faleconosco">
+                                <img style="height:50px;" src="/site/Layout/2019/images/2.png" class="img-responsive" alt="Fale Conosco">
+                            </a>
+                        </div>
+                    </li>
+					
+					    <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://atendimento.receita.rs.gov.br/pessoa-juridica/servicos?servico=1989" target="_blank">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/DividaIcone.png" class="img-responsive" alt="News Leader">
+                                </a>
+                            </div>
+                        </li>
+                        <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1180/Conteudos/4001/t7f99io398t2f4v18no2_img20211019_08093989.pdf" target="_blank">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/Diarias2.png" class="img-responsive" alt="Diarias">
+                                </a>
+                            </div>
+                        </li>
+						<li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/DEVOVEICMS.png" class="img-responsive" alt="Devolve ICMS">
+                                </a>
+                            </div>
+                        </li>
+										                        <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="http://www.ubiretama.rs.gov.br/site/ouvidoria" target="_blank">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/1.png" class="img-responsive" alt="Ouvidoria">
+                                </a>
+							</div>
+						</li>	
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+<div class="col-md-6 mt-20 pb-10">
+    <div class="focus-box-1">
+
+        <ul class="contact-list">
+            <li>
+                <strong>Informações</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li>
+                <i class="fa fa-phone"></i>Telefone:<strong> (55) 2120-0180 e 98140-0210</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li>
+                <i class="fa fa-clock-o"></i>Horário de Atendimento:<strong> Segunda &#225; Sexta, Manh&#227;: 08h &#224;s 12h Tarde: 13h15 &#224;s 16h15 </strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li>
+                <i class="glyphicon glyphicon-map-marker"></i>Endereço: <strong>Rua S&#227;o Luiz, 125  Centro - Ubiretama - RS.</strong>
+            </li>
+        </ul>
+    </div>
+</div> <div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <div class="col-sm-6 abase-flex-row mt-10 no-padding" id="tempo">
+        </div>
+
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/2019/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+                html +=  "<div class=\"col-sm-4 no-pading-tempo AlturaIgual\">" +
+                    "<div class=\"department-box-2\">"+
+                        "<h5 class=\"heading\">"+ diaDaSemana + " - " + dia +"</h5>"+
+                        "<div href=\"\" style=\"font-size: 70px;\">"+
+                            "<div class=\"clearfix bshadow0 pbs\">"+
+                                "<span class=\"icon-ch\">"+
+                                    "" + imagem + "" +
+									"</span>"+
+                            "</div>"+
+                        "</div>"+
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h6 class=\"heading\">" + tempo + "</h6>" +
+                    "</div>"+
+                "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+
+    <div class="faq mt-30 pb-10">
+        <div class="col-sm-6">
+                    <a href="../../../../../site/editais/18778-edital-020-2026---matricula-e-rematricula-da-rede-">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Edital 020-2026 - Matr&#237;cula e Rematr&#237;cula da Rede Municipal de Ensino 
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>01/12/2026 15h40min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/editais/18912-edital--0212026---inscricoes-para-o-programa-melho">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    EDITAL  021/2026 - Inscri&#231;&#245;es para o Programa Melhores Amigos - Castra&#231;&#227;o de Animais
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>27/11/2026 17h42min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/editais/18910-edital-de-leilao-publico-n-0022026">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    EDITAL DE LEIL&#195;O P&#218;BLICO N&#186; 002/2026 
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>27/11/2026 16h55min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/publicacoesdiversas/4084-decr">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Decreto Situa&#231;&#227;o de Emerg&#234;ncia
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>16/10/2026 10h13min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/editais/18506-edital-credenciamento-04-2026-concessao-de-direito">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    EDITAL CREDENCIAMENTO 04 2026 CONCESS&#195;O DE DIREITO REAL USO DE IM&#211;VEL 
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>01/10/2026 16h22min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/editais/18437-edital-019-2026-processo-seletivo-de-professor-par">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Edital 019-2026 Processo Seletivo de Professor para rede municipal para atuar em hor&#225;rio espec&#237;fico
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>30/09/2026 15h55min</div>
+                            </div>
+                        </div>
+                    </a>
+        </div>
+
+
+
+                    <div style="margin: 10px 0;" class="col-sm-12 col-md-6 inner-title m30">
+                        <div class="sidebar side-bar right-sidebar">
+                            <div class="col-xs-12 no-padding">
+                                                            <a href="https://www.ubiretama.rs.gov.br/site/conteudos/3986-ppa-2022-2025" target="_blank" class="col-xs-6 col-md-12 m10" style="display:inline-table !important">
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/1180/LinksDestaque/3029/33l1fjuzjbs0gxgbt43f_PPA2022.png" alt="Destaque">                                                             </a>
+                                                </div>
+                                        </div>
+                                    </div>
+
+    </div>
+
+
+
+    <div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v23.0";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));
+$(window).resize(function() {
+   if(this.resizeTO) clearTimeout(this.resizeTO);
+   this.resizeTO = setTimeout(function() {
+      $(this).trigger('resizeEnd');
+   }, 500);
+});
+$(window).bind('resizeEnd', function() {
+   var url = $('#$WrapperID').data('refresh');
+   $('#$WrapperID').fadeOut("slow", function() {
+      $('#$WrapperID').load(url, { width: $('#$HTMLID').width() },
+      function() {
+         FB.XFBML.parse(document.getElementById('$WrapperID'),
+         function() {
+            $('#$WrapperID').fadeIn("slow");
+         });
+      })
+   });
+});
+</script>
+<div class="col-sm-12 col-md-6 m30">
+	<div class="sidebar side-bar right-sidebar"> 
+		<div class="widget most-commented">
+  		 <div class="col-xs-12 no-padding">
+        <div class="section-title-center blue-border">
+          <h2>Facebook</h2>
+        </div>
+      </div>
+          <div>
+              <div class="fb-page" data-href="https://www.facebook.com/pmubiretama" data-show-posts="true" data-height="650" data-width="650"
+                   data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+                  <div class="fb-xfbml-parse-ignore">
+                      <blockquote cite="https://www.facebook.com/pmubiretama">
+                          <a href="https://www.facebook.com/pmubiretama">UBIRETAMA</a>
+                      </blockquote>
+                  </div>
+              </div>
+		  </div>
+		</div>
+	</div>	
+</div>	
+        </div>
+    </div>
+    <div class="rowabase r-8">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-28.046','-54.680'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+        </section>		
+    </div>
+    <!-- Fim  Layout -->
+	
+	<!-- Primary Footer -->	
+
+	<div class="container">
+        <div class="row">
+			<form>
+				<button formaction="../site/mapasite" allign="center">Mapa Do Site</button>
+			</form>	
+		</div>	
+	</div>	
+		<!--------------------- Rodap  ----------------------->
+		
+    <footer id="footer" class="footer-1">
+        <!-- Footer Style 1 -->
+            <div class="footer-pri pt-20 pb-40">
+                <!-- Primary Footer -->
+                <div class="container">
+                    <div class="row">
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Secretarias </h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.ubiretama.rs.gov.br/site/conteudos/3179-psecretaria-de-administracao-e-fazendap">SECRETARIA DE ADMINISTRAÇÃO E FAZENDA</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.ubiretama.rs.gov.br/site/conteudos/3184-psecretaria-de-agricultura-e-expansao-economicap">SECRETARIA DE AGRICULTURA E EXPANSÃO ECONÔMICA</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.ubiretama.rs.gov.br/site/conteudos/3183-psecretaria-de-assistencia-socialp">SECRETARIA DE ASSISTÊNCIA SOCIAL</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="">SECRETARIA DE EDUCAÇÃO, CULTURA, ESPORTE, LAZER E TURISMO</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.ubiretama.rs.gov.br/site/conteudos/3181-psecretaria-de-obras-e-transportep">SECRETARIA DE OBRAS E TRANSPORTES</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.ubiretama.rs.gov.br/site/conteudos/3180-psecretaria-de-saudep">SECRETARIA DE SAÚDE</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Munic&#237;pio</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.ubiretama.rs.gov.br/site/conteudos/3200-e-mails-uteis">E-mails Úteis</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/3193-hino">
+                                                            Hino 
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="">Município</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="">Prefeito</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+
+                        <div class="col-sm-3">
+                            <div class="widget widget-flickr">
+                                <h4 class="heading">Links &Uacute;teis</h4>
+                                <ul>
+                                </ul>
+                            </div>
+                            <div class="widget widget-about">
+                                <ul class="social social-2x">
+                                        <li><a href="https://www.facebook.com/pmubiretama"><i class="fa fa-facebook"></i></a></li>
+                                                                                                                <li><a href="https://www.instagram.com/prefeitura_ubiretama_rs/?hl=pt-br"><i class="fa fa-instagram"></i></a></li>
+                                                                                                            <li><a href=" "><i class="fa fa-envelope"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+		
+		        <div class="footer-sec">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+				
+                    <div class="col-sm-12">
+
+                            <a style="float: left;" class="left" href="http://www.ubiretama.rs.gov.br/site">
+                                <img src="/site/Brasoes/1180/rodape.png" class="left tamanhoB" alt="UBIRETAMA">  <!-- Logo Municipio  -->
+                            </a>
+						
+
+                        <span>UBIRETAMA</span><br> <!-- Titulo Site  -->									
+                        <span>Rua S&#227;o Luiz, 125  Centro - Ubiretama - RS</span><br> <!-- Endere o  -->
+                        <span>(55) 2120-0180 e 98140-0210 / administracao@ubiretama.rs.gov.br  </span><br> <!-- Contato  -->
+						
+						<br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>
+                        <div id="modal-feed" class="modal fade" role="dialog">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <form action="/site/Home/Feed" method="post">
+                                        <div class="modal-header">
+                                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                            <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                        </div>
+                                        <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                            <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                            <button type="submit" class="btn btn-primary">Confirmar</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		        <div class="box-cookies hide">
+            <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.<a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank"> Nossa Política de Privacidade</a></p>
+            <button class="btn-cookies">Aceitar!</button>
+        </div>
+        <div class="footer-sec footer-sec-abase">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <a style="float: left;" class="left" href="http://www.abase.com.br" target="_blank">
+                            <img src="/site/Layout/images/logo-abase512.png" alt="Logo da Abase" style="height: 80px;">         <!-- Logo Abase -->
+                        </a>
+                        <span>Todos direitos reservados 2026 - Abase Sistemas e Solu&ccedil;&otilde;es LTDA</span><br>
+							<span>Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Solu&ccedil;&otilde;es Ltda</a></span>                        
+						<br />
+                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Nossa Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-------------- Fim Rodapé --------------->
+    <div id="back" ><i class="fa fa-angle-up"></i></div>
+
+    <!-- Modal -->
+    
+
+    
+
+
+    <!-- Bootstrap Version 3.3.7 -->
+    <script src="/site/Layout/2019/js/bootstrap.min.js" type="text/javascript"></script>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>
+
+    <!-- Bootstrap Select (Dropdown Styling) -->
+    <script src="/site/Layout/2019/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+    <!-- Appear JS -->
+    <script src="/site/Layout/2019/js/jquery.appear.js" type="text/javascript"></script>
+
+    <!-- Count To JS -->
+    <script src="/site/Layout/2019/js/jquery.countTo.js" type="text/javascript"></script>
+
+    <!-- jQuery UI (Date Picker) -->
+    <script src="/site/Layout/2019/js/jquery-ui.min.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/jquery.prettyPhoto.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/site/Layout/2019/js/script.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/acessibilidade.js"></script>
+
+    <!-- Padrao JS -->
+    <script src="/site/Layout/2019/js/padrao.js"></script>
+
+
+    <script>
+        (() => {
+            if (!localStorage.pureJavaScriptCookies) {
+                document.querySelector(".box-cookies").classList.remove('hide');
+            }
+
+            const acceptCookies = () => {
+                document.querySelector(".box-cookies").classList.add('hide');
+                localStorage.setItem("pureJavaScriptCookies", "accept");
+            };
+
+            const btnCookies = document.querySelector(".btn-cookies");
+
+            btnCookies.addEventListener('click', acceptCookies);
+        })();
+
+        /* AJUSTE DE IMAGENS */
+        resize();
+        window.onresize = resize;
+        window.setTimeout('resize()', 2000);
+        function resize() {
+
+            $('.cp-thumb img').replaceWith(function (i, v) {
+                if (this.src.indexOf('plus.png') == -1) {
+                    return $('<div />', {
+                        style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                    })
+                }
+            })
+        }
+
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+
+        function imprimir(idElemento) {
+            document.getElementById(idElemento).addEventListener("click", function () {
+                var printContents = document.getElementById('impressao').innerHTML;
+                var originalContents = document.body.innerHTML;
+                document.body.innerHTML = printContents;
+                window.print();
+                document.body.innerHTML = originalContents;
+            });
+        }
+		
+		var owl = $('.owl-carousel');
+		owl.owlCarousel({
+				items: 1,
+				loop:true,
+				margin:100,
+				autoplay:true,
+				autoplayTimeout:10000,
+				autoplayHoverPause:true
+		});        
+    </script>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+  </script>
+</body>
+</html>

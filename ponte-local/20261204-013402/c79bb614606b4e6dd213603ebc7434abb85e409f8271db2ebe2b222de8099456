@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Uniflor</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de UNIFLOR, UNIFLOR" />
+  <meta name="author" content="Ingá Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.uniflor.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.uniflor.pr.gov.br//assets/images/brasao-ico.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://www.uniflor.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/css/uikit.min.css" />
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/css/inga_css.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap" rel="stylesheet">
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+  <!-- /end css lightbox -->
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/css/conteudo-interno.css" />
+
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.uniflor.pr.gov.br//cookie/style.css">
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.uniflor.pr.gov.br//assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.uniflor.pr.gov.br//assets/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KK1KZQL4C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-6KK1KZQL4C');
+  </script>
+
+</head>
+
+<body>
+  <header>
+    <div class="topo-fundo">
+    <div class="container topo-fundo-conteudo">
+        <div class="info_topo_acessibilidade">
+            <div class="info" id="informa">
+                <img src="https://www.uniflor.pr.gov.br//assets/images/endereco.svg" alt="Endereço" class="img_topo"></img>
+                <p class="link_topo acessibilidade">Avenida das Flores, 118 - Centro</p>
+            </div>
+            <span class="espaco_topo topo1"></span>
+            <div class="info" id="informa">
+                <img src="https://www.uniflor.pr.gov.br//assets/images/email.svg" alt="E-mail" class="img_topo"></img>
+                <p class="link_topo acessibilidade">gabinete@uniflor.pr.gov.br</p>
+            </div>
+            <span class="espaco_topo topo1"></span>
+            <div class="info" id="informa">
+                <img src="https://www.uniflor.pr.gov.br//assets/images/telefone.svg" alt="Telefone" class="img_topo"></img>
+                <p class="link_topo acessibilidade"><strong>(44) 92001-5056</strong></p>
+            </div>
+            <span class="espaco_topo topo1"></span>
+            <div class="controle_acessibilidade">
+                <span class="dropVlibras">
+                    <a class="info" href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank">
+                        <img class="img-libras" src="https://www.uniflor.pr.gov.br//assets/images/libras.svg" alt="Libras">
+                    </a>
+                    <div class="dropVlibras-content">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                            <img src="https://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                        </a>
+                        <p class="infoVlibras">
+                            <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                                O conteúdo desse site pode ser acessado em Libras usando o <b>VLibras</b>
+                            </a>
+                        </p>
+                    </div>
+                </span>
+                <span class="espaco_topo"></span>
+                <div class="font-topo location-AB" style="cursor: pointer;">
+                    <a class="acessibilidade-font link_topo acessibilidade" onClick="fonte('a');"><strong>A+</strong></a>
+                    <a class="acessibilidade-font link_topo acessibilidade" onClick="fonte('d');"><strong>A-</strong></a>
+                </div>
+                <span class="espaco_topo"></span>
+                <a class="info" id="contrast"><img src="https://www.uniflor.pr.gov.br//assets/images/contraste.svg" alt="Contraste"></a>
+                <span class="espaco_topo"></span>
+                <p class="link_topo acessibilidade">
+                    <img src="https://www.uniflor.pr.gov.br//assets/images/acessibilidade.svg" alt="Símbolo de acessibilidade" class="img_topo"></img>
+                </p>
+                <span class="espaco_topo"></span>
+                <a class="info" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12102&sessao=7004db54b40270" target="_blank" class="link_topo acessibilidade">
+                    <img src="https://www.uniflor.pr.gov.br//assets/images/acesso.svg" alt="Acesso à informação" class="img_topo"></img>
+                </a>
+            </div>
+        </div>
+    </div>
+</div><div class="logo-fundo" uk-scrollspy="cls: uk-animation-slide-right; delay: 600; repeat: false">
+    <div class="container container_busca">
+        <div class="controle_logo">
+            <a href="https://www.uniflor.pr.gov.br/" class="logo-link">
+                <img src="https://www.uniflor.pr.gov.br/assets/images/LOGO_UNIFLOR.png" alt="Logo da prefeitura de Uniflor">
+            </a>
+            <div class="pesquisa_topo">
+                <div class="busca-noticia">
+                    <div id="conteudo-pesquisa">
+                        <form class="form-pesquisa" name="buscanews" action="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                            <div class="barra_pesquisa">
+                                <input type="text" class="acessibilidade  placeholder1" id="ipt-pesquisa" placeholder="O que você procura?" name="busca" value="" title="Campo de pesquisa">
+                                <button class="btn-lupa">
+                                    <img class="img_lupa" src="https://www.uniflor.pr.gov.br/assets/images/lupa.svg" alt="Lupa">
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="menu-fundo" uk-scrollspy="cls: uk-animation-slide-top; delay: 900; repeat: false">
+    <div class="container menu-conteudo">
+        <nav class="navbar navbar-default controle_menu_topo">
+            <div class="container_fluid_menu">
+                <div class="menu-responsivo navbar-header hidden-lg hidden-md">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#menu-responsivo" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+                <div class="dropdown collapse navbar-collapse no-padding" id="menu-responsivo">
+                    <ul class="controle_menu">
+                        <a href="https://www.uniflor.pr.gov.br/" class="img_home hidden-xs"><img src="https://www.uniflor.pr.gov.br//assets/images/home.svg" alt=""></a>
+                        <ul class="nav navbar-nav controle_drop">
+                            <li class="dropdown drop_menu">
+                                <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Gestão Atual</a>
+                                <ul class="dropdown-menu menu_drop acessibilidade">
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368gab0">Conheça o Prefeito</a>
+                                    </li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368vvb0">Composição da Câmara</a>
+                                    </li>
+                                    <li class="li-submenu">
+                                        <a class="a-submenu" href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav controle_drop">
+                            <li class="dropdown drop_menu">
+                                <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">O Município</a>
+                                <ul class="dropdown-menu menu_drop acessibilidade">
+                                                                                <li class="menu-padding">
+                                                <a class="acessibilidade " href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368ncb0&id=1621">
+                                                    Bandeira Municipal
+                                                </a>
+                                            </li>
+                                                                                <li class="menu-padding">
+                                                <a class="acessibilidade " href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368ncb0&id=1619">
+                                                    Hino Municipal
+                                                </a>
+                                            </li>
+                                                                                <li class="menu-padding">
+                                                <a class="acessibilidade " href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368ncb0&id=1620">
+                                                    Hist&oacute;rico do Munic&iacute;pio
+                                                </a>
+                                            </li>
+                                                                                <li class="menu-padding">
+                                                <a class="acessibilidade " href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368ncb0&id=1922">
+                                                    Informa&ccedil;&otilde;es do Munic&iacute;pio
+                                                </a>
+                                            </li>
+                                                                    </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav controle_drop">
+                            <li class="dropdown drop_menu">
+                                <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Secretarias</a>
+                                <ul class="dropdown-menu menu_drop acessibilidade">
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3748">
+                                                Chefe de Gabinete                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3743">
+                                                Dep. Administrativo                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3741">
+                                                Dep. de Agricultura                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3833">
+                                                Dep. de Assist&ecirc;ncia Social                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3747">
+                                                Dep. de Compras                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3739">
+                                                Dep. de Cultura                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3068">
+                                                Dep. de Educa&ccedil;&atilde;o e Divis&atilde;o Esporte                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3746">
+                                                Dep. de Licita&ccedil;&atilde;o                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3740">
+                                                Dep. de Meio Ambiente                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3070">
+                                                Dep. de Sa&uacute;de                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3744">
+                                                Dep. Financeiro                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3742">
+                                                Dep. Obras                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=4154">
+                                                Dep. Recursos Humanos                                            </a>
+
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade " href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368svb0&id=3745">
+                                                Dep. Tribut&aacute;rio                                            </a>
+
+                                        </li>
+                                                                    </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav controle_drop">
+                            <li class="dropdown drop_menu">
+                                <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Serviços</a>
+                                <ul class="dropdown-menu menu_drop acessibilidade">
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.uniflor.pr.gov.br/index.php?sessao=b054603368sib0" target="_blank"> Carta de Servi&ccedil;os</a>
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://portaluniflor.biofinger.com.br/" target="_blank"> Consultar Ponto </a>
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://uniflorpr.equiplano.com.br:7474/esportal/esportalprincipal.index.logic?l=true" target="_blank"> Holerite WEB - Prefeitura/Fundo </a>
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://www.uniflor.pr.gov.br/index.php?sessao=b054603368ixb0&id=3950" target="_blank"> ITR</a>
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://uniflorpr.equiplano.com.br:7474/transparencia/menuCustomizavel?idAcao=50085" target="_blank"> Pol&iacute;ticas de Investimento - Fundo</a>
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="http://uniflorpr.equiplano.com.br:7474/contribuinte/#/" target="_blank"> Portal do Contribuinte</a>
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368xab0">Telefones Úteis</a>
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368a4b0">E-mails da Prefeitura</a>
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368a1b0">Empreendedor</a>
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368pdb0">Plano Diretor</a>
+                                        </li>
+                                                                            <li>
+                                            <a class="acessibilidade" href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368hlb0">Unidades de Saúde</a>
+                                        </li>
+                                                                    </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav controle_drop">
+                            <li class="dropdown drop_menu">
+                                <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Imprensa</a>
+                                <ul class="dropdown-menu menu_drop acessibilidade">
+                                    <li class="menu-padding">
+                                        <a class="a-submenu" href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368n5b0">Notícias</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <ul class="nav navbar-nav controle_drop navbar-right">
+                            <li class="dropdown drop_menu">
+                                <a href="#" class="dropdown-toggle titulo_menu acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Contato</a>
+                                <ul class="dropdown-menu menu_drop acessibilidade">
+                                    <li class="menu-padding">
+                                        <a class="a-submenu" href="https://www.ingadigital.com.br/transparencia/?id_cliente=12102&sessao=b054603368ctb0" target="_blank">Fale Conosco</a>
+                                    </li>
+                                    <li class="menu-padding">
+                                        <a class="a-submenu" href="https://www.ingadigital.com.br/transparencia/?id_cliente=12102&sessao=b054603368uvb0" target="_blank">Ouvidoria</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+</div>  </header>
+  <div class="conteudo-interno">
+    	<div id="popup-modal_1" 
+        class="modal fade" 
+        tabindex="-1" 
+        role="dialog" 
+        aria-hidden="true" 
+        style="width: 100%; 
+                left: 0%;">
+    	<div class="modal-dialog" style="width: 80%; display: flex; justify-content: space-between;">
+      		<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+			  	<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+        		<div class="modal-body" style="padding: 0;">
+					<a href="#">
+						<img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12102/301126092204_editalpnabpopup600x750_jpg.jpg" class="img-responsive" style="width: 100%; padding-top: 18px; padding-right: 18px;">
+					</a>
+				</div>
+    		</div>
+  		</div>
+	</div>
+  	<div class="acesso-rapido-fundo">
+    <div class="container no-padding">
+        <div class="fundo-abas">
+            <div class="titulo-acesso">
+                <p>ACESSO <strong>RÁPIDO</strong></p>
+            </div>
+            <div class="lista-item-acesso">
+                <ul class="nav nav-tabs menu-acesso-rapido">
+                    <li class="nav-item active"><a data-toggle="tab" href="#cidadao" class=" nav-link acessibilidade  fonte-aba">CIDAD&Atilde;O</a></li>
+                    <li class="nav-item"><a data-toggle="tab" href="#empresa" class=" nav-link acessibilidade  fonte-aba">EMPRESA</a></li>
+                    <li class="nav-item"><a data-toggle="tab" href="#servidor" class=" nav-link acessibilidade  fonte-aba">SERVIDOR</a></li>
+                </ul>
+                <div class="tab-content">
+                    <div id="cidadao" class="tab-pane fade in active ">
+                        <div class="controle">
+                            <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12102&sessao=b054603368d1b0" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/diario.svg" alt="Diário Oficial" class="icon-img">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Diário<br>Oficial</p>
+                            </div>
+                            <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="http://uniflorpr.equiplano.com.br:7474/transparencia/" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/transparencia.svg" alt="Portal da Transparência" class="icon-img">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Portal da<br>Transparência</p>
+                            </div>
+                            <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="https://www.esnfs.com.br/" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/nfe.svg" alt="Nota Fiscal Eletrônica" class="icon-img">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Nota Fiscal<br>Eletrônica</p>
+                            </div>
+                            <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12102&sessao=b054603368uvb0" target="_blank" class="link">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/ouvidoria.svg" alt="Ouvidoria" class="icon-img">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Ouvidoria<br>Municipal</p>
+                            </div>
+                            <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12102&sessao=b054603368ljb0" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/leis.svg" alt="Legislação Municipal" class="icon-img">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Legislação<br>Municipal</p>
+                            </div>
+                            <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="http://uniflorpr.equiplano.com.br:7474/transparencia/licitacoes" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/licitacao.svg" alt="Licitações do Município" class="icon-img">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Licitações</p>
+                            </div>
+                            <!-- <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="http://uniflorpr.equiplano.com.br:7474/transparencia/licitacoes" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/licitacao.svg" alt="Licitações do Município" class="icon-img">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Licitações</p>
+                            </div> -->
+
+                              <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12102&sessao=e884d922bdcse8" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/concurso.svg" alt="Licitações do Município" class="icon-img">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">CONCURSOS</p>
+                            </div>
+
+                              <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="https://radardatransparencia.atricon.org.br/" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/radar.svg" alt="Licitações do Município" class="icon-img">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">RADAR DA TRANSPARÊNCIA</p>
+                            </div>
+
+
+                            <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="http://uniflorpr.equiplano.com.br:7474/contribuinte/#/" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/contribuinte.svg" alt="Portal do Contribuinte" class="icon-img" style="width: 50px;">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Portal do<br>Contribuinte</p>
+                            </div>
+
+                            <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="" data-toggle="modal" data-target="#modalPlanoMunicipais">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/plano-azul.svg" alt="Planos Municipais" class="icon-img" style="width: 50px;">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Planos<br>Municipais</p>
+                            </div>
+
+                            <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="http://www.uniflor.pr.gov.br/index.php?sessao=b0546033l0b0" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/Galeria de video.svg" alt="Sessões Credenciamentos - Licitação" class="icon-img" style="width: 50px;">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Sessões Credenciamentos - Licitação</p>
+                            </div>
+
+                            <div class="btn-icon">
+                                <div class="icon-controle">
+                                    <a href="http://uniflorpr.equiplano.com.br:7474/transparencia/chamamentoPublico/listaChamamentoPublico" class="link" target="_blank">
+                                        <img src="https://www.uniflor.pr.gov.br//assets/images/chamamentopub.svg" alt="Chamamentos Públicos" class="icon-img" style="width: 50px;">
+                                    </a>
+                                </div>
+                                <p class="titulo-icon">Chamamentos Públicos</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="empresa" class="tab-pane fade">
+                        <div class="controle">
+                        </div>
+                    </div>
+                    <div id="servidor" class="tab-pane fade">
+                        <div class="controle">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="modal fade" id="modalPlanoMunicipais" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Planos Municipais</h4>
+                </div>
+                <div class="modal-body">
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="http://www.uniflor.pr.gov.br//index.php?sessao=b054603368ixb0&id=4086" target="_blank">
+                            <span class="download"  style="color: #5b5a5abd;">Plano de Arborização</span>
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="http://www.uniflor.pr.gov.br//index.php?sessao=b054603368ixb0&id=4085" target="_blank">
+                            <span class="download" style="color: #5b5a5abd;">Plano de Saneamento Básico</span>
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368ixb0&id=4216">
+                            <span class="download"  style="color: #5b5a5abd;">Plano de Gestão Integrada de Resíduos Sólidos</span> 
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12102&sessao=a223b658e7pda2" target="_blank">
+                            <span class="download"  style="color: #5b5a5abd;">Plano Diretor</span> 
+                        </a>
+                    </li>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>    <div class="noticias-fundo">
+        <div class="container no-padding">
+            <div class="noticias-titulo">
+                <p> Diário de <strong>Notícias</strong></p>
+            </div>
+            <div class="controleNoticias">
+                                    <div class="noticias_destaque">
+                        <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                                            <div class="item img-container">
+                                    <a href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484044">
+                                        <div class="controleDestaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12102/gd_301126093039_editalpnabpopup600x750_jpg.jpg" alt="EDITAL DE CHAMAMENTO P&Uacute;LICO N&ordm; 05/2026 - PNAB">
+                                            <p class="acessibilidade tituloDestaque">EDITAL DE CHAMAMENTO P&Uacute;LICO N&ordm; 05/2026 - PNAB</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                            <div class="item img-container">
+                                    <a href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481869">
+                                        <div class="controleDestaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12102/gd_070826113011_whatsapp_image_20260807_at_10_03_53_1_jpeg.jpeg" alt="UNIFLOR BATE RECORDE NO IDEB 2025!">
+                                            <p class="acessibilidade tituloDestaque">UNIFLOR BATE RECORDE NO IDEB 2025!</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                            <div class="item img-container">
+                                    <a href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481747">
+                                        <div class="controleDestaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12102/gd_310726140702_whatsapp_image_20260731_at_11_45_11_jpeg.jpeg" alt="Desfile C&iacute;vico Uniflor">
+                                            <p class="acessibilidade tituloDestaque">Desfile C&iacute;vico Uniflor</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                            <div class="item img-container">
+                                    <a href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481746">
+                                        <div class="controleDestaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12102/gd_310726140330_whatsapp_image_20260731_at_11_44_42_jpeg.jpeg" alt="1&ordf; Gincana Municipal da Primavera de Uniflor">
+                                            <p class="acessibilidade tituloDestaque">1&ordf; Gincana Municipal da Primavera de Uniflor</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                            <div class="item img-container">
+                                    <a href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368vfb0&id=1477251">
+                                        <div class="controleDestaque">
+                                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12102/gd_120226130128_selo_jpeg.jpeg" alt="SELO NACIONAL">
+                                            <p class="acessibilidade tituloDestaque">SELO NACIONAL</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                    </div>
+                    </div>
+                
+                                    <div class="noticiaEspecial">
+                        <div class="itemEspecial">
+                                                            <div class="gridEspeciais img-container">
+                                    <a class="grid-img-0" href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368vfb0&id=1477587">
+                                        <div class="controleEspecias">
+                                                                                        <img class="imgEspecial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12102/020326114910_unifllllorrrr_jpeg.jpeg" alt=".">
+                                            <p class="acessibilidade tituloEspecias t-0 ">.</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                            <div class="gridEspeciais img-container">
+                                    <a class="grid-img-1" href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368vfb0&id=1475911">
+                                        <div class="controleEspecias">
+                                                                                        <img class="imgEspecial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12102/271125162508_1_jpg.jpg" alt=" Assitencia Social">
+                                            <p class="acessibilidade tituloEspecias t-1 "> Assitencia Social</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                                    </div>
+                    </div>
+                            </div>
+            <div class="btn_vertodas">
+                <a id="btnVertodas" href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368n5b0" class="acessibilidade btnVEr">Ver todas as notícias</a>
+            </div>
+        </div>
+    </div>
+<div class="icones-fundo">
+    <div class="container no-padding">
+        <div class="icones-conteudo">
+            <a href="https://webmail.uniflor.pr.gov.br/" target="_blank">
+                <div>
+                    <img src="assets/images/webmail.svg" alt="Webmail">
+                </div>
+                <p>Webmail</p>
+            </a>
+            <a href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368hlb0">
+                <div>
+                    <img src="assets/images/hospitais.svg" alt="Hospitais e postos de saúde">
+                </div>
+                <p>Hospitais e postos</p>
+            </a>
+            <a href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368xab0">
+
+                <div>
+                    <img src="assets/images/telefones.svg" alt="Telefones úteis">
+                </div>
+                <p>Telefones úteis</p>
+            </a>
+            <a href="http://uniflorpr.equiplano.com.br:7474/esportal/esportalprincipal.index.logic?l=true" target="_blank">
+                <div>
+                    <img src="assets/images/holerite.svg" alt="Holerite">
+                </div>
+                <p>Holerite Web</p>
+            </a>
+        </div>
+    </div>
+</div>  </div>
+  <footer>
+    <div class="rodape-info">
+    <div class="container">
+        <div class="horario-rodape">
+            <div class="alinha-center text-center">
+                <span class="acessibilidade">Horário de Funcionamento: Das 8:00 &agrave;s 12:00 - 13:00 &agrave;s 17:00</span>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="informacoes-rodape" uk-scrollspy="cls: uk-animation-slide-bottom; delay: 600; repeat: false">
+    <div class="container container-informacoes no-padding">
+        <div class="rodape-informacoes">
+            <div class="logo-rodape">
+                <a href="https://www.uniflor.pr.gov.br/">
+                    <img src="https://www.uniflor.pr.gov.br//assets/images/LOGO_UNIFLOR.png" alt="Logo da Prefeitura" class="img-rodape">
+                </a>
+            </div>
+
+            <div class="endereco-pe">
+                <img class="img-endereco" src="https://www.uniflor.pr.gov.br//assets/images/endereco.svg" alt="Endereço">
+                <p>Avenida das Flores, 118 - Centro</p>
+            </div>
+
+            <span class="rodape-email hidden-md hidden-sm hidden-xs">|</span>
+            <div class="email-pe">
+                <img class="img-email" src="https://www.uniflor.pr.gov.br//assets/images/email.svg" alt="E-mail">
+                <p>gabinete@uniflor.pr.gov.br</p>
+            </div>
+
+            <span class="rodape-telefone hidden-md hidden-sm hidden-xs">|</span>
+            <div class="telefone-pe ">
+                <img class="img-telefone" src="https://www.uniflor.pr.gov.br//assets/images/telefone.svg" alt="Telefone">
+                <p><strong>(44) 92001-5056</strong></p>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="fundo-botao-rodape">
+    <div class="container conatiner-botao-rodape no-padding">
+        <div class="rodape-botoes">
+            <div class="links">
+                <p class="titulo-links">Links</p>
+                <div class="links-btn">
+                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12102&sessao=b054603368uvb0" target="_blank" class="ouvidoria-btn">
+                        <div>
+                            <img src="https://www.uniflor.pr.gov.br//assets/images/ouvidoria2.svg" alt="Ouvidoria" class="img-ouvidoria">
+                            <p>Ouvidoria</p>
+                        </div>
+                    </a>
+                    <a href="https://www.uniflor.pr.gov.br/index.php?sessao=b054603368a4b0" class="email-btn">
+                        <div>
+                            <img src="https://www.uniflor.pr.gov.br//assets/images/email2.svg" alt="E-mails da prefeitura" class="img-emails">
+                            <p>E-mails da Prefeitura</p>
+                        </div>
+                    </a>
+                    <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=acf4914f68eiac" target="blank" class="esic-btn">
+                        <div>
+                            <img src="https://www.uniflor.pr.gov.br//assets/images/esic.svg" alt="e-SIC" class="img-esic">
+                            <p>e-SIC</p>
+                        </div>
+                    </a>
+                    <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12102&sessao=b054603368ctb0" target="_blank" class="fale-btn">
+                        <div>
+                            <img src="https://www.uniflor.pr.gov.br//assets/images/fale.svg" alt="Fale Conosco" class="img-fale">
+                            <p>Fale Conosco</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="canais">
+                <p class="titulo-canais">Canais</p>
+                <div class="canal-btn">
+                    <a href="https://www.facebook.com/profile.php?id=100080333417076" target="balnk" class="face-btn">
+                        <img src="https://www.uniflor.pr.gov.br//assets/images/facebook.svg" alt="Facebook" class="img-face">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cor-fundo-rodape">
+    <div class="container no-padding">
+        <div class="atualiza-rodape">
+            <div class="atualizacao-rodape">
+                <div>
+                    <span>Última atualização do site: 03/12/2026 16:16:27</span>
+                </div>
+            </div>
+            <div class="logo-inga">
+                <a href="https://www.ingadigital.com.br/">
+                    <img class="img-inga-rodape" src="https://www.uniflor.pr.gov.br//assets/images/inga-publica.svg" alt="Logo da Ingá Pública">
+                </a>
+            </div>
+        </div>
+    </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experiência em nossa plataforma. Você aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="https://www.uniflor.pr.gov.br//index.php?sessao=b054603368p0b0&id=" target="blank">Ver nossa política de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+  </footer>
+  <!-- JAVASCRIPT DO SITE -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.uniflor.pr.gov.br//assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.uniflor.pr.gov.br//assets/js/main.js"></script>
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <!-- JS DE CONFIG CDNS -->
+  <script src="https://www.uniflor.pr.gov.br//cookie/caixa.js"></script>
+  <script src="https://www.uniflor.pr.gov.br//assets/js/animacao.js"></script>
+  <script src="https://www.uniflor.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    $(function() {
+      // This will select everything with the class smoothScroll
+      // This should prevent problems with carousel, scrollspy, etc...
+      $('.smoothScroll').click(function() {
+        if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
+          var target = $(this.hash);
+          target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+          if (target.length) {
+            $('html,body').animate({
+              scrollTop: target.offset().top
+            }, 1000); // The number here represents the speed of the scroll in milliseconds
+            return false;
+          }
+        }
+      });
+    });
+  </script>
+  <script>
+    // Remove o padding-right do body após o fechamento de qualquer modal
+    $(document).on('hidden.bs.modal', function() {
+      $('body').css('padding-right', '');
+    });
+  </script>
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.uniflor.pr.gov.br//assets/js/alterar-contraste.js"></script>
+  <script src="https://www.uniflor.pr.gov.br//assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+</body>
+
+</html>

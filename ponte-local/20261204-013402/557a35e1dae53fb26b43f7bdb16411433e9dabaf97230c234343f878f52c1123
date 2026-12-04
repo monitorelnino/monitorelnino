@@ -1,0 +1,2466 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+    <link href="/site/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Munic&#237;pio de Dezesseis de Novembro - RS</title>
+		<meta name="description" content="Munic&#237;pio de Dezesseis de Novembro - RS" />
+		<meta name="keywords" content="Munic&#237;pio de Dezesseis de Novembro - RS, Prefeitura, rs.gov.br, abase, camara">
+    <meta name="robots" content="index,follow">
+
+    <link rel="shortcut icon" href="../../../Arquivos/370/brasao.png" type="image/png" />
+
+    <!-- Custom CSS -->
+    <link href="/site/Layout/css/custom.css" rel="stylesheet">
+    <!-- Color CSS -->
+    <link href="../../../Arquivos/370/custom.css" rel="stylesheet">
+    <!-- Mega Menu -->
+    <link href="/site/Layout/css/mega-menu.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap-theme.min.css" rel="stylesheet">
+    <!-- Materialize CSS -->
+    <link href="/site/Layout/css/materialize.css" rel="stylesheet">
+    
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Owl Slider -->
+    <link href="/site/Layout/css/owl.slider.css" rel="stylesheet">
+    <!-- Abase -->
+    <link href="/site/Layout/css/abase.css" rel="stylesheet">
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/mapsOpen/leaflet.css" rel="stylesheet">
+
+    <script src="/site/Layout/js/jquery-1.11.2.min.js"></script>
+    <script src="/site/Layout/js/jquery.prettyPhoto.js"></script>
+    <script src="/site/Layout/mapsOpen/leaflet.js"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-98880668-26", "auto");
+  ga("send", "pageview");
+
+</script>    <style>
+        #salvaContraste {
+            color: black;
+            height: 40px !important;
+            margin-left: 20px !important;
+        }
+
+        .searchBox {
+            padding: 0.05cm;
+        }
+    </style>
+</head>
+<body>
+
+    <!--  .searchBox { width: 50%; } -->
+    <!-- Main Wrapper Start -->
+    <div id="wrapper" class="wrapper">
+
+        <!-- Header Start -->
+        <div id="cp-header" class="cp-header">
+            <!-- BARRA DE ACESSIBILIDADE -->
+            <div class="cp-topbar" id="topo">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12 col-md-6 col-lg-5" style="padding-right:0px !important; padding-left: 0px !important">
+                            <ul class="toplinks">
+                                <li st class="waves-button" onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="fa fa-folder-o"></i> Ir para conteúdo</a></li>
+                                <li class="waves-button" onclick="rolar('menu');"><a href="javascript:void(0);"><i class="fa fa-bars "></i> Ir para menu</a></li>
+                                <li class="waves-button" onclick="rolar('footer');"><a href="javascript:void(0);"><i class="fa fa-angle-double-down"></i> Ir para rodapé</a></li>
+                                <li class="waves-button"><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-hand-paper-o"></i> Libras</a></li>
+								<li class="waves-button" id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-xs-3 col-sm-2 col-md-1" style="padding-right:0px !important; padding-left: 20px !important">
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="aumenta_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-plus"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="reduz_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-minus"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!--    <div class="col-xs-6 col-sm-6 col-md-5" style="padding-right:0px !important; padding-left: 0px !important">-->
+                        <div class="col-xs-9 col-sm-7 col-md-4" style="padding-right:0px !important; padding-left: 20px !important">
+                            <ul class="toplinks">
+                                <li class="waves-button" id="altocontraste"><a href="javascript:void(0);">ALTO CONTRASTE</a></li>
+                                    <li class="waves-button"><a href="/painel" target="_blank">ACESSO RESTRITO</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-2 col-md-1 col-lg-2 right" style="padding-right:0px !important; padding-left: 0px !important">
+                            <div class="searchBox">
+                                <form action="/site/Busca/Index" id="cse-search-box2">
+                                    <input type="hidden" name="cx" value="002068025997486153223:stxh9zdnasi">
+                                    <input type="hidden" name="ie" value="UTF-8">
+
+                                    <!-- Pesquisa Google -->
+                                    <table>
+                                        <tr>
+                                            <td style="color: #000;">
+                                                <input class="input_pesquisa_google" type="text" placeholder="Buscar com Google" name="q" size="15" style="border-style: double;font-family: sans-serif;border-radius: 2px;border-width: 1px;border-color: #E8E8E8;padding: 0px;">
+                                            </td>
+                                            <td>
+                                                <input type="submit" name="sa" value="Ir" style="border: 1px double; padding-top: 2px; padding-bottom: 2px; padding-left: 15px; padding-right: 15px; margin-left: 5px; border-radius: 2px;">
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                </form>
+                            </div>
+                        </div>
+                        <!--   </div>-->
+
+
+                    </div>
+                </div>
+            </div>
+            <!-- FIM BARRA DE ACESSIBILIDADE -->
+            <!-- CABEÇALHO PREFITURA -->
+            <div class="cp-logo-row" style="padding:15px 0;">
+                <div class="container">
+                    <div class="row">
+                                <div class="col-md-2">
+                        <div class="logo">
+                            <a href="http://dezesseisdenovembro.rs.gov.br/site">
+                                <img class="brasao" src="/site/Brasoes/370/cabecalho.png" alt="Munic&#237;pio de Dezesseis de Novembro - RS">
+                            </a>
+                        </div>
+                    </div>					
+                            <div class="col-md-10">
+                    <div class="col-md-12 no-padding">
+                        <h1 class="pull-right">Munic&#237;pio de Dezesseis de Novembro - RS</h1>
+                    </div>
+
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+                                 Endereço: Rua Santo Ant&#244;nio, 1243
+                        </h4>
+
+                    </div>
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+
+
+
+
+                                 Horário de Atendimento: 8:00 at&#233; 11:30 e 13:30 at&#233; 16:30
+
+                                 Telefone: (55) 3362-1005 (55)3362-1100
+                        </h4>
+							
+
+                    </div>
+
+				
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <ul class="pull-right margin-off no-padding">
+							
+							<!-- covid mauricio 
+-->
+							                                                                                        <li class="">
+                                    <a href="https://www.dezesseisdenovembro.rs.gov.br/site/cartasservico" target="_blank"><img id="salvaContraste" src="/site/Layout/images/CartasDeServico.jpg" style="height:40px !important; margin-left:20px !important" /></a>
+                                </li>
+                                                                                                                                                                                                                                    <!-- <li class="">
+                                    <a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank"><img id="DevolveIcms" src="~/Layout/images/DEVOVEICMS.png" style="height:40px !important; margin-left:20px !important" /></a>
+                                </li> -->
+                                    <li class="">
+                                        <a href="/site/sic" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/acesso a informação.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+                                    <li class="">
+                                        <a href="/site/faleconosco" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/faleConosco.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+
+                                                            <li class="">
+                                    <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Licitacon.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                </li>
+														                                                                <li class="">
+                                        <a href="/site/ouvidoria" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Ouvidoria75.png" style="height:40px !important; margin-left:5px !important;" /></a>
+                                    </li>
+
+                                <li class=""><a href="https://www.facebook.com/prefeituradezesseisdenovembro/" target="_blank"><i id="salvaContraste" class="fa fa-facebook" style="height:40px !important; margin-left:5px !important;"></i></a></li>
+                                                                                                                                        </ul>
+
+                    </div>
+                </div>
+                <!-- FIM col-md-10 -->
+            </div>
+        </div>
+    </div>
+    <!-- FIM CABEÇALHO PREFITURA -->
+    <!-- Mega Menu Start -->
+    <div class="cp-megamenu" id="menu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="cp-mega-menu">
+                        <label for="mobile-button"><i class="fa fa-bars"></i></label>
+                        <!-- mobile click button to show menu -->
+                        <input id="mobile-button" type="checkbox">
+                        <ul class="collapse main-menu">
+                            <!-- Brasão menor quando rola a pag
+                            <li class="slogo">
+                                <a href="javascript:void(0);" onclick="rolar('topo');">
+                                    <img src="~/Brasoes/370/menu.png" alt="">
+                                </a>
+                            </li>
+                                -->
+
+                            <li>
+                                <a href="http://dezesseisdenovembro.rs.gov.br/site">
+                                    Início
+                                </a>
+                            </li>
+
+							
+                                <li>
+                                    <a href="javascript:void(0);">Publica&#231;&#245;es oficiais</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/leis?pagina=1&amp;tipo=3&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_blank">
+                                                            Decretos
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/editais" target="_blank">
+                                                            Editais
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/leis" target="_blank">
+                                                            Leis
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/leis?pagina=1&amp;tipo=4&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_blank">
+                                                            Portarias 
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Munic&#237;pio</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://sitearquivosbr.s3-sa-east-1.amazonaws.com/370/Conteudos/1995272/gijxth0seo65glv5g5dp_png2pdf.pdf" target="_self">
+                                                            ESTRUTURA ORGANIZACIONAL
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/472-pgabinete-do-prefeitop" target="_self">
+                                                            Gabinete do Prefeito
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/473-pgabinete-do-vice-prefeitop" target="_self">
+                                                            Gabinete do Vice-Prefeito
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/482-hino-municipal">
+                                                            Hino Municipal
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/484-phistoacuteriap" target="_self">
+                                                            História
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/483-plocalizaccedilatildeop" target="_self">
+                                                            Localização
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/6504-perguntas-frequentes">
+                                                            Perguntas Frequentes
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Secretarias</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/478-psecretaria-da-fazendap" target="_self">
+                                                            Secretaria da Fazenda
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/474-psecretaria-de-administraccedilatildeop" target="_self">
+                                                            Secretaria de Administração
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/476-psecretaria-de-agricultura-e-meio-ambientep" target="_self">
+                                                            Secretaria de Agricultura e Meio Ambiente
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/475-psecretaria-de-assistecircncia-socialp" target="_self">
+                                                            Secretaria de Assistência Social
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/480-psecretaria-de-desenvolvimento-e-captaccedilatildeo-de-recursosp" target="_self">
+                                                            Secretaria de Desenvolvimento e Captação de Recursos
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/477-psecretaria-de-educaccedilatildeo-e-culturap" target="_blank">
+                                                            Secretaria de Educação e Cultura
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/479-psecretaria-de-obras-e-viaccedilatildeop" target="_self">
+                                                            Secretaria de Obras e Viação
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/481-psecretaria-de-sauacutedep" target="_self">
+                                                            Secretaria de Saúde
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Comunica&#231;&#227;o</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">GALERIA DE PREFEITOS</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/prefeitos" target="_self">
+                                                            GALERIA DE PREFEITOS
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">COVID-19</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudosdiversos" target="_blank">
+                                                            COVID-19
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                            <li class="search-bar">
+                                <i class="fa fa-search"></i>
+                                <ul class="" style="margin-top: 20px;">
+                                    <li>
+                                        <form method="get" action="/site/Pesquisa/Index">
+                                            <table>
+                                                <tr>
+                                                    <td>
+                                                        <input type="text" name="q" placeholder="Faça sua pesquisa aqui" required="required">
+                                                    </td>
+                                                    <td>
+                                                        <input type="submit" value="Pesquisar">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </form>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Mega Menu End -->
+</div>
+<!-- Header End -->
+<!-- Main Featured Slider -->
+    <div class="cp-banner-container">
+        <div class="owl-carousel owl-theme full-news-slider">
+
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/370/Cabecalhos/196969/o3dffngs1jzklm3ixh51_1_Banner_de_Dezesseis_de_Novembro_293L..png" alt="Munic&#237;pio de Dezesseis de Novembro - RS"></a>
+                        </div>
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/370/Cabecalhos/197529/13q74hthar76etrh7d0h_3_Banner_de_Dezesseis_de_Novembro_2548..png" alt="Munic&#237;pio de Dezesseis de Novembro - RS"></a>
+                        </div>
+
+        </div>
+    </div>
+
+<!-- Main Featured End -->
+<!-- Main Content Start -->
+<div class="main-content" id="conteudo">
+
+    
+    <section>
+        
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+        <div style="margin: 10px 0;" class="col-xs-12 inner-title">
+            <div class="col-xs-12 no-padding lnkDesq1">
+    </div>
+    </div>
+<br />
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+<!-- _NoticiasOK -->
+
+        <div class="col-sm-12 col-md-8 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                    <h2>Notícias</h2>
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Noticias">+ Notícias </a> </div>
+            </div>
+            <ul class="grid">
+
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915815-prelaccedilatildeo-de-candidatas-inscritas-para-o-processo-de-escolha-para-suplentes-do-conselho-tutelarp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/370/Noticias/2199057/uyxr2rbgfmvgtm0utpjx_c4de0649-af72-4ed9-9cd7-3ee98be00f83.jpeg" alt="&lt;p&gt;RELA&amp;Ccedil;&amp;Atilde;O DE CANDIDATAS INSCRITAS PARA O PROCESSO DE ESCOLHA PARA SUPLENTES DO CONSELHO TUTELAR&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-spring-green waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915815-prelaccedilatildeo-de-candidatas-inscritas-para-o-processo-de-escolha-para-suplentes-do-conselho-tutelarp">
+                                                      <p>RELA&Ccedil;&Atilde;O DE CANDIDATAS INSCRITAS PARA O PROCESSO DE ESCOLHA PARA SUPLENTES DO CONSELHO TUTELAR</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 01/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/cultura/915785-preuniatildeo-para-alinhamento-do-calendaacuterio-de-eventos-2027p');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/370/Noticias/2198789/q6cioym2tncv8r9l2bwu_Calendario_de_Eventos.jpeg" alt="&lt;p&gt;REUNI&amp;Atilde;O PARA ALINHAMENTO DO CALEND&amp;Aacute;RIO DE EVENTOS 2027&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-green waves-effect waves-button" href="/site/noticias/cultura">Cultura</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/cultura/915785-preuniatildeo-para-alinhamento-do-calendaacuterio-de-eventos-2027p">
+                                                      <p>REUNI&Atilde;O PARA ALINHAMENTO DO CALEND&Aacute;RIO DE EVENTOS 2027</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 01/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/915320-pcronograma-de-feriados-do-mecircs-de-novembronbspp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/370/Noticias/2193867/3rzspul46f9r2wq046po_Cronograma_de_feriados_de_Novembro.jpeg" alt="&lt;p&gt;CRONOGRAMA DE FERIADOS DO M&amp;Ecirc;S DE NOVEMBRO&amp;nbsp;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-spring-green waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/915320-pcronograma-de-feriados-do-mecircs-de-novembronbspp">
+                                                      <p>CRONOGRAMA DE FERIADOS DO M&Ecirc;S DE NOVEMBRO&nbsp;</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 13/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/educacao/915114-peducaccedilatildeo-municipal-abre-periacuteodo-de-matriacuteculas-e-rematriacuteculas-para-2027p');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/370/Noticias/2189787/68e7i1ye5trzs3jog33l_1_35.pdf" alt="&lt;p&gt;EDUCA&amp;Ccedil;&amp;Atilde;O MUNICIPAL ABRE PER&amp;Iacute;ODO DE MATR&amp;Iacute;CULAS E REMATR&amp;Iacute;CULAS PARA 2027&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-DeepPink1 waves-effect waves-button" href="/site/noticias/educacao">Educa&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/educacao/915114-peducaccedilatildeo-municipal-abre-periacuteodo-de-matriacuteculas-e-rematriacuteculas-para-2027p">
+                                                      <p>EDUCA&Ccedil;&Atilde;O MUNICIPAL ABRE PER&Iacute;ODO DE MATR&Iacute;CULAS E REMATR&Iacute;CULAS PARA 2027</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 06/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/914858-peleiccedilatildeo-suplementar-para-o-conselho-tutelar-2026p');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/370/Noticias/2186879/h3kme0ocm35c9at44ki9_ELEICAO_SUPLEMENTAR_PARA_O_CONSELHO_TUTELAR_2026_28129_assinado.pdf_20261_20261027_164238_0000.pdf" alt="&lt;p&gt;ELEI&amp;Ccedil;&amp;Atilde;O SUPLEMENTAR PARA O CONSELHO TUTELAR 2026&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-spring-green waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/914858-peleiccedilatildeo-suplementar-para-o-conselho-tutelar-2026p">
+                                                      <p>ELEI&Ccedil;&Atilde;O SUPLEMENTAR PARA O CONSELHO TUTELAR 2026</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 27/10/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/914721-ponto-facultativo');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/370/Noticias/2185280/h4n48xwve07skpgf9631_Informamos_que_a_Tesouraria_a_partir_do_dia_05012026_ate_o_dia_15012026_permanecera_fechado_para_atendimento_ao_publico.jpeg" alt="PONTO FACULTATIVO"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-spring-green waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/914721-ponto-facultativo">
+                                                      PONTO FACULTATIVO
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 21/10/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/agricultura/913605-emater-promove-seminaacuterio-sobre-cultivo-da-alfafanbsp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/370/Noticias/2170011/kdvz9hufyj28r3pqqa9h_IMG_6359.jpeg" alt="EMATER PROMOVE SEMIN&amp;Aacute;RIO SOBRE CULTIVO DA ALFAFA&amp;nbsp;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-orange waves-effect waves-button" href="/site/noticias/agricultura">Agricultura</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/agricultura/913605-emater-promove-seminaacuterio-sobre-cultivo-da-alfafanbsp">
+                                                      EMATER PROMOVE SEMIN&Aacute;RIO SOBRE CULTIVO DA ALFAFA&nbsp;
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 11/09/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/administracao/913606-decreto-altera-normas-de-estacionamento-durante-a-semana-farroupilhanbsp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/370/Noticias/2170020/m3m0jt3pk39z0rsla9oy_COMUNICADO.jpeg" alt="DECRETO ALTERA NORMAS DE ESTACIONAMENTO DURANTE A SEMANA FARROUPILHA&amp;nbsp;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-spring-green waves-effect waves-button" href="/site/noticias/administracao">Administra&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/administracao/913606-decreto-altera-normas-de-estacionamento-durante-a-semana-farroupilhanbsp">
+                                                      DECRETO ALTERA NORMAS DE ESTACIONAMENTO DURANTE A SEMANA FARROUPILHA&nbsp;
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 10/09/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/educacao/913296-audiecircncia-puacuteblica-do-plano-municipal-de-educaccedilatildeo-2026-2036');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/370/Noticias/2167679/phjwlbpiwoc8wgp5jtxx_IMG_5967.jpeg" alt="AUDI&amp;Ecirc;NCIA P&amp;Uacute;BLICA DO PLANO MUNICIPAL DE EDUCA&amp;Ccedil;&amp;Atilde;O 2026-2036"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-DeepPink1 waves-effect waves-button" href="/site/noticias/educacao">Educa&#231;&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/educacao/913296-audiecircncia-puacuteblica-do-plano-municipal-de-educaccedilatildeo-2026-2036">
+                                                      AUDI&Ecirc;NCIA P&Uacute;BLICA DO PLANO MUNICIPAL DE EDUCA&Ccedil;&Atilde;O 2026-2036
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 03/09/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+
+            </ul>
+        </div>
+
+
+
+                                            <div style="margin: 10px 0;" class="col-xs-12 inner-title no-padding">
+                                                <div class="col-xs-12 no-padding">
+                                                        <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/6339-psala-do-empreendedorp" target="_self" class="col-xs-6 col-sm-12 m10" style="display:inline-table !important">
+
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/370/LinksDestaque/2015589/mxwja5mxmy41rmsg73qs_IMG_0183.png" alt="Destaque">                                                         </a>
+                                        </div>
+                                    </div>
+    </div>
+
+
+<div id="acesso-rapido-custom-btn">
+
+    <center>
+
+            <style>
+            .margin-acesso-rapido {
+                margin-left: 0px !important;
+                margin-right: 0px !important;
+            }
+            </style>
+                <div class="col-sm-12 col-md-4 m30">
+                    <div class="cp-news-grid-style-1">
+                        <div class="col-xs-12 no-padding">
+                                            <div class="col-xs-12 no-padding">
+                                                <div class="section-title-center blue-border">
+                                                    <h2>Acesso Rápido</h2>
+                                                </div>
+                                            </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://iss.abase.com.br/Login" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-list"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                NFS-e/ISS Online
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://transparencia.abase.com.br/home/Bv9IQ9&#199;XVN4=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-search"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Transpar&#234;ncia
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://transparencia.abase.com.br/licitacoes/Bv9IQ9%C3%87XVN4=?modalidade=&amp;status=0&amp;mes=&amp;ano=2022&amp;finalidade=&amp;numero-licitacao=&amp;fundamentos=&amp;dispensa-licitacao=&amp;tipoLicitacao=0&amp;solicitante=0" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-legal"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Licita&#231;&#245;es
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.dezesseisdenovembro.rs.gov.br/site/concursos" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Concurso e Sele&#231;&#245;es
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.dezesseisdenovembro.rs.gov.br/site/editais" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Editais
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.dezesseisdenovembro.rs.gov.br/site/contaspublicas" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Contas P&#250;blicas 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://apps.rcl.com.br:3050/rcl5/indexme.aspx?5362" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Licenciamento Ambiental
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://cespro.com.br/visualizarLegislacao.php?cdMunicipio=7448" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Legisla&#231;&#227;o Municipal
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br//site/audiencias/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Audi&#234;ncias P&#250;blicas
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.dezesseisdenovembro.rs.gov.br/site/fundoaposentadoria" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-line-chart"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Fundo de Aposentadoria
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.rs.gov.br/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-globe"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Governo do Estado
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.famurs.com.br/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                FAMURS
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www2.tce.rs.gov.br/portal/page/portal/tcers/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-legal"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                TCE
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.dezesseisdenovembro.rs.gov.br/site/sic" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-info-circle"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                e-SIC
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.dezesseisdenovembro.rs.gov.br/site/sic/consultasic" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-info-circle"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Consulta e-SIC
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://dezesseisdenovembro.gespamweb.com.br/gestores" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa "></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Gestores 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="http://www.dezesseisdenovembro.rs.gov.br/site/ouvidoria" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-comments"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Ouvidoria
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://portaldoservidor.gespamweb.com.br/dezesseisnovembro" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portal do Servidor
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://dezesseisdenovembro.gespamweb.com.br/" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa "></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Gespam Web
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br/site/leis?pagina=1&amp;tipo=4&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_self">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-file-alt"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portarias 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br/site/julgamentos" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-user"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Julgamento de Contas
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=101&amp;busca=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-globe"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Planos Municipais 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/4961-saude" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-stethoscope"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Lista de Medicamentos
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br/site/publicacoesdiversas?pagina=1&amp;tipo=150&amp;busca=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-heartbeat"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Sa&#250;de
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="  https://fornecedor.gespamweb.com.br" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portal do Fornecedor
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/6307-prelatoacuterio-pacp" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Relat&#243;rio PAC
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br/site/contratos" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-pencil-square-o"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Contratos 
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/7133-peducaccedilatildeop" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-user-graduate"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Educa&#231;&#227;o
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/7143-pchamadapuacuteblicanordm0022026contrataccedilatildeodeleiloeirop" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa far fa-file-alt"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Contrata&#231;&#227;o de Leiloeiro
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://portalcidadaodezesseisdenovembro.gespamweb.com.br" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fas fa-city"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Portal do Cidad&#227;o
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://transparencia.abase.com.br/emendas-por-parlamentar/Bv9IQ9%C3%87XVN4=" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-handshake"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                Emenda Parlamentar
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col-xs-12 col-sm-6 col-md-12 inner-title">
+                                                        <a class="loadmore-rapido" href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/7632-ppnabp" target="_blank">
+                                                            <div class="col-xs-2 inner-title">
+                                                                <i class="loadmore-rapido-icone fa far fa-file-alt"></i>
+                                                            </div>
+                                                            <div class="col-xs-10 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                PNAB
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                            </div>
+                                    </div>
+                                </div>
+
+    </center>
+</div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Últimas Atualizações</h2>
+                </div>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="no-padding">
+
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/audiencias/1374-audiencia-publica-loa" style="font-size: 15px">AUDIENCIA PUBLICA LOA</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 18/11/2026 11h01min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/146213-nome" style="font-size: 15px">Nomeia candidato aprovado em Concurso P&#250;blico, para o cargo de Agente Administrativo </a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 12/11/2026 08h33min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/leis/144875-nome" style="font-size: 15px">Nomeia candidato aprovado em Concurso Publico, para o cargo de Agente Administrativo</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 05/10/2026 16h03min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/conteudosdiversos/2384-plan" style="font-size: 15px">Plano Municipal de Educa&#231;&#227;o 2015-2025</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 23/09/2026 10h50min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/audiencias/1350-conv" style="font-size: 15px">Convoca&#231;&#227;o Audi&#234;ncia Publica Metas Quadrimestrais</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 15/09/2026 15h01min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/audiencias/1346-audi" style="font-size: 15px">Audiencia Publica da Elabora&#231;&#227;o da Lei de Diretrizes Or&#231;amentarias</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 31/08/2026 15h16min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                </ul>
+
+            </div>
+        </div>
+
+        
+    </div>
+
+
+
+    <div id="fb-root"></div>
+    <script>
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = "//connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v23.0";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+        $(window).resize(function () {
+            if (this.resizeTO) clearTimeout(this.resizeTO);
+            this.resizeTO = setTimeout(function () {
+                $(this).trigger('resizeEnd');
+            }, 500);
+        });
+        $(window).bind('resizeEnd', function () {
+            var url = $('#$WrapperID').data('refresh');
+            $('#$WrapperID').fadeOut("slow", function () {
+                $('#$WrapperID').load(url, { width: $('#$HTMLID').width() },
+                    function () {
+                        FB.XFBML.parse(document.getElementById('$WrapperID'),
+                            function () {
+                                $('#$WrapperID').fadeIn("slow");
+                            });
+                    })
+            });
+        });
+    </script>
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="sidebar side-bar right-sidebar">
+            <div class="widget most-commented">
+                <div class="col-xs-12 no-padding">
+                    <div class="section-title-center blue-border">
+                        <h2>Facebook</h2>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="fb-page" data-href="https://www.facebook.com/prefeituradezesseisdenovembro/" data-show-posts="true" data-height="550" data-width="650"
+                         data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true">
+                        <div class="fb-xfbml-parse-ignore">
+                            <blockquote cite="https://www.facebook.com/prefeituradezesseisdenovembro/">
+                                <a href="https://www.facebook.com/prefeituradezesseisdenovembro/">Munic&#237;pio de Dezesseis de Novembro - RS</a>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+<div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3 ; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+
+                  html += "<div class=\"col-md-4 col-sm-12 AlturaIgual\">" +
+                    "<div class=\"social-box PrevColor\">" +
+                    "<h5 class=\"heading\">" + diaDaSemana + " - " + dia + "</h5>" +
+                    "<div style=\"font-size: 70px;\">" +
+                    "<div class=\"clearfix bshadow0 pbs\">" +
+                    "<span class=\"icon-ch\">" +
+                  ""+ imagem + "" +
+                    "</span>" +
+                    "</div>" +
+                    "</div>" +
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h5 class=\"heading\">" + tempo + "</h5>" +
+                    "</div>" +
+                    "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+
+
+
+<!-- _Albuns -->
+
+        <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Álbuns</h2>
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Albuns">+ Álbuns </a> </div>
+            </div>
+            <ul class="grid">
+
+                        <li class="col-xs-6 col-sm-3">
+                        <div class="cp-news-post-excerpt" style="cursor: pointer;">
+                            <ul class="cp-gallery-grid gallery">
+
+
+
+                                        <li>
+                                            <div class="cp-thumb">
+
+
+                                                        <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/386/nsumok1iwwg33axzwplr_9ff4e6dd-b81b-4214-839f-fddddc46d689..jpg" alt="fotos dia do municipio">
+                                                        <div class="gallery-hover">
+                                                            <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/386/nsumok1iwwg33axzwplr_9ff4e6dd-b81b-4214-839f-fddddc46d689..jpg" data-rel="prettyPhoto" title="" rel="album[108]">
+                                                                <a id="abrirAlbum-108" href="javascript:void();" onclick="carregarImagens('108', 'https://sp1-object.adentro.com.br/sites/370/Albuns/386/nsumok1iwwg33axzwplr_9ff4e6dd-b81b-4214-839f-fddddc46d689..jpg9ff4e6dd-b81b-4214-839f-fddddc46d689.jpg')">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </a>
+                                                        </div>
+
+
+                                            </div>
+                                        </li>
+                                        <noscript class="alb-108">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/379/3r1l3972si5fwdl87j38_1b37ffbd-1c0a-42ee-9119-444ddcad3cd5..jpg" alt="fotos dia do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/379/3r1l3972si5fwdl87j38_1b37ffbd-1c0a-42ee-9119-444ddcad3cd5..jpg" data-rel="prettyPhoto" title="" rel="album[108]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-108">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/380/yttlly0o95rxihl8njh9_e11455aa-7631-49bd-b42d-14c241dfa3d6..jpg" alt="fotos dia do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/380/yttlly0o95rxihl8njh9_e11455aa-7631-49bd-b42d-14c241dfa3d6..jpg" data-rel="prettyPhoto" title="" rel="album[108]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-108">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/381/u471w7wx5jzurzm23mgt_bb706dae-6c97-4418-b93a-870d64414967..jpg" alt="fotos dia do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/381/u471w7wx5jzurzm23mgt_bb706dae-6c97-4418-b93a-870d64414967..jpg" data-rel="prettyPhoto" title="" rel="album[108]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-108">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/382/iwadw9lo56k382688ufa_6cfc9793-25de-481f-afe9-638063aa8fdb..jpg" alt="fotos dia do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/382/iwadw9lo56k382688ufa_6cfc9793-25de-481f-afe9-638063aa8fdb..jpg" data-rel="prettyPhoto" title="" rel="album[108]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-108">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/383/hppwrbn765lb2ei2umu2_29e60a11-3116-440b-ac7d-3482a6e751a5..jpg" alt="fotos dia do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/383/hppwrbn765lb2ei2umu2_29e60a11-3116-440b-ac7d-3482a6e751a5..jpg" data-rel="prettyPhoto" title="" rel="album[108]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-108">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/384/x0sxdmzkv2hs4ezloi30_6b9e526c-b735-4e3d-9f03-2ffd891a5d18..jpg" alt="fotos dia do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/384/x0sxdmzkv2hs4ezloi30_6b9e526c-b735-4e3d-9f03-2ffd891a5d18..jpg" data-rel="prettyPhoto" title="" rel="album[108]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-108">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/385/9c1hm4iyb0cpxamnxjah_e1d9faed-a8d5-4afe-99bb-c24d1d77f47d..jpg" alt="fotos dia do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/385/9c1hm4iyb0cpxamnxjah_e1d9faed-a8d5-4afe-99bb-c24d1d77f47d..jpg" data-rel="prettyPhoto" title="" rel="album[108]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-108">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/386/nsumok1iwwg33axzwplr_9ff4e6dd-b81b-4214-839f-fddddc46d689..jpg" alt="fotos dia do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/386/nsumok1iwwg33axzwplr_9ff4e6dd-b81b-4214-839f-fddddc46d689..jpg" data-rel="prettyPhoto" title="" rel="album[108]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+
+                            </ul>
+                            <div class="cp-post-content">
+                                <div class="catname"></div>
+                                <div style="overflow: hidden;height:50px;">
+                                    <h3>
+                                        <a href="javascript:void(0);" onclick="$('#abrirAlbum-108').click()">
+                                                    fotos dia do municipio
+                                        </a>
+                                    </h3>
+                                </div>
+                                    <ul class="cp-post-tools">
+                                        <li><i class="icon-1"></i> 17/04/2013</li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </li>
+                        <li class="col-xs-6 col-sm-3">
+                        <div class="cp-news-post-excerpt" style="cursor: pointer;">
+                            <ul class="cp-gallery-grid gallery">
+
+
+
+                                        <li>
+                                            <div class="cp-thumb">
+
+
+                                                        <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/370/vg68p9gppr541d603tvp_dc6b927e-9fc4-46c2-9243-2e9e381bf6ad..JPG" alt="candidatas a soberanas do municipio">
+                                                        <div class="gallery-hover">
+                                                            <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/370/vg68p9gppr541d603tvp_dc6b927e-9fc4-46c2-9243-2e9e381bf6ad..JPG" data-rel="prettyPhoto" title="" rel="album[107]">
+                                                                <a id="abrirAlbum-107" href="javascript:void();" onclick="carregarImagens('107', 'https://sp1-object.adentro.com.br/sites/370/Albuns/370/vg68p9gppr541d603tvp_dc6b927e-9fc4-46c2-9243-2e9e381bf6ad..JPGdc6b927e-9fc4-46c2-9243-2e9e381bf6ad.JPG')">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </a>
+                                                        </div>
+
+
+                                            </div>
+                                        </li>
+                                        <noscript class="alb-107">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/370/vg68p9gppr541d603tvp_dc6b927e-9fc4-46c2-9243-2e9e381bf6ad..JPG" alt="candidatas a soberanas do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/370/vg68p9gppr541d603tvp_dc6b927e-9fc4-46c2-9243-2e9e381bf6ad..JPG" data-rel="prettyPhoto" title="" rel="album[107]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-107">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/371/2kxuj59s8xncu8gbv3oe_0609954e-f4f8-4466-98c8-c1b8cb6490f1..JPG" alt="candidatas a soberanas do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/371/2kxuj59s8xncu8gbv3oe_0609954e-f4f8-4466-98c8-c1b8cb6490f1..JPG" data-rel="prettyPhoto" title="" rel="album[107]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-107">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/372/f92d06a04hwl1mf9fxrh_92d6ccc8-f376-4317-b6c6-ea08e011bbaa..JPG" alt="candidatas a soberanas do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/372/f92d06a04hwl1mf9fxrh_92d6ccc8-f376-4317-b6c6-ea08e011bbaa..JPG" data-rel="prettyPhoto" title="" rel="album[107]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-107">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/373/mrejsjen8quu6uygiqra_3f7062a9-9421-4863-938a-6deebe212a9c..JPG" alt="candidatas a soberanas do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/373/mrejsjen8quu6uygiqra_3f7062a9-9421-4863-938a-6deebe212a9c..JPG" data-rel="prettyPhoto" title="" rel="album[107]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-107">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/374/v2pwjvwbdqkk2dexs6d9_e7f998ea-148d-407a-8733-bc7d3d498947..JPG" alt="candidatas a soberanas do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/374/v2pwjvwbdqkk2dexs6d9_e7f998ea-148d-407a-8733-bc7d3d498947..JPG" data-rel="prettyPhoto" title="" rel="album[107]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-107">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/375/d294vqw9rhghxuv0bppe_fdc6a8e3-3440-4ad1-aea7-4dc9d9af8fbe..JPG" alt="candidatas a soberanas do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/375/d294vqw9rhghxuv0bppe_fdc6a8e3-3440-4ad1-aea7-4dc9d9af8fbe..JPG" data-rel="prettyPhoto" title="" rel="album[107]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-107">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/376/4qvlvicgn7ojctn1rbco_0114b1b1-7386-4c2b-a84e-1e64ba4b632f..JPG" alt="candidatas a soberanas do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/376/4qvlvicgn7ojctn1rbco_0114b1b1-7386-4c2b-a84e-1e64ba4b632f..JPG" data-rel="prettyPhoto" title="" rel="album[107]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-107">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/377/c4upigxxz3ws5uq70qxq_fbfacbca-1ef7-4be8-b1c4-f4f8f05e02c7..JPG" alt="candidatas a soberanas do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/377/c4upigxxz3ws5uq70qxq_fbfacbca-1ef7-4be8-b1c4-f4f8f05e02c7..JPG" data-rel="prettyPhoto" title="" rel="album[107]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-107">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/378/0xoc75ryuv044qkgewou_5e4d9f16-5feb-4116-8eff-8bc436ac787f..JPG" alt="candidatas a soberanas do municipio">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/378/0xoc75ryuv044qkgewou_5e4d9f16-5feb-4116-8eff-8bc436ac787f..JPG" data-rel="prettyPhoto" title="" rel="album[107]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+
+                            </ul>
+                            <div class="cp-post-content">
+                                <div class="catname"></div>
+                                <div style="overflow: hidden;height:50px;">
+                                    <h3>
+                                        <a href="javascript:void(0);" onclick="$('#abrirAlbum-107').click()">
+                                                    candidatas a soberanas do municipio
+                                        </a>
+                                    </h3>
+                                </div>
+                                    <ul class="cp-post-tools">
+                                        <li><i class="icon-1"></i> 03/04/2013</li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </li>
+                        <li class="col-xs-6 col-sm-3">
+                        <div class="cp-news-post-excerpt" style="cursor: pointer;">
+                            <ul class="cp-gallery-grid gallery">
+
+
+
+                                        <li>
+                                            <div class="cp-thumb">
+
+
+                                                        <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/364/vsvbulen13uke4fbojm0_e94afc00-0c19-43a7-940f-64e7eb698d09..jpg" alt="Encontro Municipal de Mulheres ">
+                                                        <div class="gallery-hover">
+                                                            <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/364/vsvbulen13uke4fbojm0_e94afc00-0c19-43a7-940f-64e7eb698d09..jpg" data-rel="prettyPhoto" title="" rel="album[106]">
+                                                                <a id="abrirAlbum-106" href="javascript:void();" onclick="carregarImagens('106', 'https://sp1-object.adentro.com.br/sites/370/Albuns/364/vsvbulen13uke4fbojm0_e94afc00-0c19-43a7-940f-64e7eb698d09..jpge94afc00-0c19-43a7-940f-64e7eb698d09.jpg')">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </a>
+                                                        </div>
+
+
+                                            </div>
+                                        </li>
+                                        <noscript class="alb-106">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/362/ykbezymbl0kqdws5kvo9_eb0b5a8b-50b9-47d9-af34-8f50b95eeecb..jpg" alt="Encontro Municipal de Mulheres ">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/362/ykbezymbl0kqdws5kvo9_eb0b5a8b-50b9-47d9-af34-8f50b95eeecb..jpg" data-rel="prettyPhoto" title="" rel="album[106]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-106">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/363/hgo8zd4yykmkg95hf5qw_6ce13db2-c915-4c08-98ea-7de229c058a5..jpg" alt="Encontro Municipal de Mulheres ">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/363/hgo8zd4yykmkg95hf5qw_6ce13db2-c915-4c08-98ea-7de229c058a5..jpg" data-rel="prettyPhoto" title="" rel="album[106]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-106">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/364/vsvbulen13uke4fbojm0_e94afc00-0c19-43a7-940f-64e7eb698d09..jpg" alt="Encontro Municipal de Mulheres ">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/364/vsvbulen13uke4fbojm0_e94afc00-0c19-43a7-940f-64e7eb698d09..jpg" data-rel="prettyPhoto" title="" rel="album[106]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-106">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/365/xcsbfg1v4eyl77x70m8t_25048acf-4b5a-4a44-aa88-c21430653bd3..jpg" alt="Encontro Municipal de Mulheres ">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/365/xcsbfg1v4eyl77x70m8t_25048acf-4b5a-4a44-aa88-c21430653bd3..jpg" data-rel="prettyPhoto" title="" rel="album[106]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-106">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/366/rad9kj5ous24yuwlcwjw_12510b84-f2ac-4a70-b66a-61fe55073e7e..jpg" alt="Encontro Municipal de Mulheres ">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/366/rad9kj5ous24yuwlcwjw_12510b84-f2ac-4a70-b66a-61fe55073e7e..jpg" data-rel="prettyPhoto" title="" rel="album[106]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-106">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/367/d2rvng2slmg2kt5o56or_c318094e-174b-4b44-b149-0e33c2a225c1..jpg" alt="Encontro Municipal de Mulheres ">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/367/d2rvng2slmg2kt5o56or_c318094e-174b-4b44-b149-0e33c2a225c1..jpg" data-rel="prettyPhoto" title="" rel="album[106]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-106">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/368/anuxc7gg9aw13eeuv8is_2d8f7094-4921-4ffa-b875-e996d45b93c1..jpg" alt="Encontro Municipal de Mulheres ">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/368/anuxc7gg9aw13eeuv8is_2d8f7094-4921-4ffa-b875-e996d45b93c1..jpg" data-rel="prettyPhoto" title="" rel="album[106]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-106">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/369/tm4t7vkb4f68myk08uoc_8e69aa71-e0a6-4a60-97ad-cb5a19c89639..jpg" alt="Encontro Municipal de Mulheres ">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/369/tm4t7vkb4f68myk08uoc_8e69aa71-e0a6-4a60-97ad-cb5a19c89639..jpg" data-rel="prettyPhoto" title="" rel="album[106]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+
+                            </ul>
+                            <div class="cp-post-content">
+                                <div class="catname"></div>
+                                <div style="overflow: hidden;height:50px;">
+                                    <h3>
+                                        <a href="javascript:void(0);" onclick="$('#abrirAlbum-106').click()">
+                                                    Encontro Municipal de Mulheres 
+                                        </a>
+                                    </h3>
+                                </div>
+                                    <ul class="cp-post-tools">
+                                        <li><i class="icon-1"></i> 21/03/2013</li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </li>
+                        <li class="col-xs-6 col-sm-3">
+                        <div class="cp-news-post-excerpt" style="cursor: pointer;">
+                            <ul class="cp-gallery-grid gallery">
+
+
+
+                                        <li>
+                                            <div class="cp-thumb">
+
+
+                                                        <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/361/mq9nlet02s5azc0dqavb_e241890b-da41-4c48-b165-239d6f7c33ef..jpg" alt="Posse do Prefeito e Vice-Prefeito">
+                                                        <div class="gallery-hover">
+                                                            <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/361/mq9nlet02s5azc0dqavb_e241890b-da41-4c48-b165-239d6f7c33ef..jpg" data-rel="prettyPhoto" title="" rel="album[105]">
+                                                                <a id="abrirAlbum-105" href="javascript:void();" onclick="carregarImagens('105', 'https://sp1-object.adentro.com.br/sites/370/Albuns/361/mq9nlet02s5azc0dqavb_e241890b-da41-4c48-b165-239d6f7c33ef..jpge241890b-da41-4c48-b165-239d6f7c33ef.jpg')">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </a>
+                                                        </div>
+
+
+                                            </div>
+                                        </li>
+                                        <noscript class="alb-105">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/354/5kn07ia6dvgh8eivtln2_2be66a83-e8ae-48a7-8ee7-21ff15a414eb..jpg" alt="Posse do Prefeito e Vice-Prefeito">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/354/5kn07ia6dvgh8eivtln2_2be66a83-e8ae-48a7-8ee7-21ff15a414eb..jpg" data-rel="prettyPhoto" title="" rel="album[105]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-105">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/355/cxwlh16lugwnuu61q648_f2cd9920-adcf-44b5-9a86-68427ba83e2b..jpg" alt="Posse do Prefeito e Vice-Prefeito">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/355/cxwlh16lugwnuu61q648_f2cd9920-adcf-44b5-9a86-68427ba83e2b..jpg" data-rel="prettyPhoto" title="" rel="album[105]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-105">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/356/28scvst7ubtbrs3woqfw_4b1259d4-5bbc-4361-9e75-19c9874c65a1..jpg" alt="Posse do Prefeito e Vice-Prefeito">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/356/28scvst7ubtbrs3woqfw_4b1259d4-5bbc-4361-9e75-19c9874c65a1..jpg" data-rel="prettyPhoto" title="" rel="album[105]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-105">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/357/77juj9z95wp15iqnixdd_d19350d1-a3e1-4dee-b4b7-a5c825e9e2bb..jpg" alt="Posse do Prefeito e Vice-Prefeito">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/357/77juj9z95wp15iqnixdd_d19350d1-a3e1-4dee-b4b7-a5c825e9e2bb..jpg" data-rel="prettyPhoto" title="" rel="album[105]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-105">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/358/idove9hyftl2ozpa7ymc_8b42b4b0-d220-4c59-a526-074d288626c4..jpg" alt="Posse do Prefeito e Vice-Prefeito">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/358/idove9hyftl2ozpa7ymc_8b42b4b0-d220-4c59-a526-074d288626c4..jpg" data-rel="prettyPhoto" title="" rel="album[105]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-105">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/359/r4nrajuk75025t5u6ove_c71a3d1d-f3ba-43e8-818e-25873bf96ff3..jpg" alt="Posse do Prefeito e Vice-Prefeito">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/359/r4nrajuk75025t5u6ove_c71a3d1d-f3ba-43e8-818e-25873bf96ff3..jpg" data-rel="prettyPhoto" title="" rel="album[105]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-105">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/360/qihb1wj5qcwvhkk9n4o1_4b557a62-9053-4682-bed2-29828daa10cf..jpg" alt="Posse do Prefeito e Vice-Prefeito">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/360/qihb1wj5qcwvhkk9n4o1_4b557a62-9053-4682-bed2-29828daa10cf..jpg" data-rel="prettyPhoto" title="" rel="album[105]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+                                        <noscript class="alb-105">
+                                            <li style="display:none;">
+                                                <div class="cp-thumb">
+
+                                                            <img src="https://sp1-object.adentro.com.br/sites/370/Albuns/361/mq9nlet02s5azc0dqavb_e241890b-da41-4c48-b165-239d6f7c33ef..jpg" alt="Posse do Prefeito e Vice-Prefeito">
+                                                            <div class="gallery-hover">
+                                                                <a href="https://sp1-object.adentro.com.br/sites/370/Albuns/361/mq9nlet02s5azc0dqavb_e241890b-da41-4c48-b165-239d6f7c33ef..jpg" data-rel="prettyPhoto" title="" rel="album[105]">
+                                                                    <img src="/site/Layout/images/plus.png">
+                                                                </a>
+                                                            </div>
+
+                                                </div>
+                                            </li>
+                                        </noscript>
+
+                            </ul>
+                            <div class="cp-post-content">
+                                <div class="catname"></div>
+                                <div style="overflow: hidden;height:50px;">
+                                    <h3>
+                                        <a href="javascript:void(0);" onclick="$('#abrirAlbum-105').click()">
+                                                    Posse do Prefeito e Vice-Prefeito
+                                        </a>
+                                    </h3>
+                                </div>
+                                    <ul class="cp-post-tools">
+                                        <li><i class="icon-1"></i> 01/01/2013</li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </li>
+            </ul>
+        </div>
+    </div>
+
+<script>
+    function carregarImagens(codigo, arquivo) {
+        $('.alb-' + codigo).each(function (index) {
+            $(this).replaceWith(function () {
+                return this.textContent || this.innerText;
+            });
+        });
+        $("a[rel^='album[" + codigo + "']").prettyPhoto({
+            inline_markup: '<div class="pp_inline">{content}</div></br><a href="../../' + arquivo + '">Download</a>',
+        });
+        $("a[rel^='album[" + codigo + "']")[0].click();
+    }
+</script>        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-28.2249','-55.0472'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+    </section>
+
+</div>
+<!-- Main Content End -->
+	<div class="container">
+		<div class="col-xs-12 cp-topsocial no-padding">
+			<ul class="margin-off" style="text-align:center;">
+					<li class="" style="height:fit-content">
+						<a href="http://www.educacaofiscal.rs.gov.br/media/yfvjptly/informativo-35.pdf" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/InformativoPitSA.png" style="height:89px; width:250px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/imgReceitaFed.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://www.devolveicms.rs.gov.br/inicial" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/DEVOVEICMS.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://radardatransparencia.atricon.org.br/index.html" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/TP.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://receita.fazenda.rs.gov.br/conteudo/16753/informativo-pit-n%C2%BA-9---fevereiro-2022" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/receita-estadual.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+									<li class="" style="height:fit-content">
+						<a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa" style="height:fit-content" target="_blank"><img id="salvaContraste" src="/site/Layout/images/DividaIcone.png" style="height:89px !important; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+																							</ul>
+		</div>
+	</div>
+<!-- Footer Start -->
+<footer id="footer" class="footer">
+        <div class="footer-three">
+            <div class="container">
+                <div class="row">
+                    <form>
+                        <button formaction="../site/mapasite" allign="left">Mapa Do Site</button>
+                    </form>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Secretarias</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/478-psecretaria-da-fazendap" target="_blank">
+                                                Secretaria da Fazenda
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/474-psecretaria-de-administraccedilatildeop" target="_blank">
+                                                Secretaria de Administração
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/476-psecretaria-de-agricultura-e-meio-ambientep" target="_blank">
+                                                Secretaria de Agricultura e Meio Ambiente
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/475-psecretaria-de-assistecircncia-socialp" target="_blank">
+                                                Secretaria de Assistência Social
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/480-psecretaria-de-desenvolvimento-e-captaccedilatildeo-de-recursosp" target="_blank">
+                                                Secretaria de Desenvolvimento e Captação de Recursos
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/477-psecretaria-de-educaccedilatildeo-e-culturap" target="_blank">
+                                                Secretaria de Educação e Cultura
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/479-psecretaria-de-obras-e-viaccedilatildeop" target="_blank">
+                                                Secretaria de Obras e Viação
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/481-psecretaria-de-sauacutedep" target="_blank">
+                                                Secretaria de Saúde
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Munic&#237;pio</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="https://sitearquivosbr.s3-sa-east-1.amazonaws.com/370/Conteudos/1995272/gijxth0seo65glv5g5dp_png2pdf.pdf" target="_blank">
+                                                ESTRUTURA ORGANIZACIONAL
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/472-pgabinete-do-prefeitop" target="_blank">
+                                                Gabinete do Prefeito
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/473-pgabinete-do-vice-prefeitop" target="_blank">
+                                                Gabinete do Vice-Prefeito
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/482-hino-municipal">
+                                                Hino Municipal
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/484-phistoacuteriap" target="_blank">
+                                                História
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/conteudos/483-plocalizaccedilatildeop" target="_blank">
+                                                Localização
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="/site/conteudos/6504-perguntas-frequentes">
+                                                Perguntas Frequentes
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>Publica&#231;&#245;es oficiais</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/leis?pagina=1&amp;tipo=3&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_blank">
+                                                Decretos
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/editais" target="_blank">
+                                                Editais
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/leis" target="_blank">
+                                                Leis
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.dezesseisdenovembro.rs.gov.br/site/leis?pagina=1&amp;tipo=4&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" target="_blank">
+                                                Portarias 
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+
+                    <div class="col-xs-12 col-sm-6 col-md-2">
+                        <div class="col-xs-12 no-padding">
+                            <div class="titulo-rodape">
+                                <span>Link Úteis</span>
+                            </div>
+                        </div>
+                        <ul class="cp-post-content">
+
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+<div class="footer-one footer-widgets">
+    <div class="box-cookies hide">
+        <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.</p>
+        <button class="btn-cookies">Aceitar!</button>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-2">
+                <a href="javascript:void(0);" onclick="rolar('topo');">
+                    <img src="/site/Brasoes/370/rodape.png" class="brasao-rp" alt="LOGO PREFEITURA">
+                </a>
+            </div>
+            <div class="col-md-8 marTB-Rodape texto-info-rodape">
+                <span>
+                    Munic&#237;pio de Dezesseis de Novembro - RS
+                    <br />
+Rua Santo Ant&#244;nio, 1243                    <br />
+(55) 3362-1005 (55)3362-1100                                             / secadministracao@pm16nov.com.br
+                    <br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>				
+                    <div id="modal-feed" class="modal fade" role="dialog">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <form action="/site/Home/Feed" method="post">
+                                    <div class="modal-header">
+                                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                        <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                    </div>
+                                    <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                        <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                        <button type="submit" class="btn btn-primary">Confirmar</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+                                                                                    </div>
+    </div>
+</div>
+    <div class="footer-four">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2">
+                    <a href="http://www.abase.com.br" target="_blank">
+						<img src="/site/Layout/images/logo-abase512.png" alt="Abase Sistemas" style="height: 80px;">
+                    </a>
+                </div>
+                <div class="col-md-8">
+                    <p>
+                        Todos direitos reservados 2026 © Abase Sistemas e Soluções LTDA
+                        <br />
+                        Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Soluções Ltda</a>                        
+						<br />
+                        Nossa <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Política de Privacidade</a>
+                    </p>
+                </div>
+                <div class="col-md-2">
+                        <a href="/painel" style="float:right;">
+                            <img src="/site/Layout/images/cadeado.png" style="height: 32px; " alt="Acesso Administrativo" />
+                        </a>
+                                                        </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer End -->
+
+</div>
+<!-- Main Wrapper End -->
+<!-- Js Files-->
+<script src="/site/Layout/js/jquery-migrate-1.2.1.min.js"></script>
+<script src="/site/Layout/js/bootstrap.min.js"></script>
+<script src="/site/Layout/js/materialize.min.js"></script>
+<script src="/site/Layout/js/owl.carousel.min.js"></script>
+<script src="/site/Layout/js/custom.js"></script>
+<script src="/site/Layout/js/acessibilidade.js"></script>
+<script src="/site/Scripts/jquery.jqprint-0.3.js"></script>
+
+
+<script>
+    (() => {
+        if (!localStorage.pureJavaScriptCookies) {
+            document.querySelector(".box-cookies").classList.remove('hide');
+        }
+
+        const acceptCookies = () => {
+            document.querySelector(".box-cookies").classList.add('hide');
+            localStorage.setItem("pureJavaScriptCookies", "accept");
+        };
+
+        const btnCookies = document.querySelector(".btn-cookies");
+
+        btnCookies.addEventListener('click', acceptCookies);
+    })();
+
+    /* AJUSTE DE IMAGENS */
+    resize();
+    window.onresize = resize;
+    window.setTimeout('resize()', 2000);
+    function resize() {
+
+        $('.cp-thumb img').replaceWith(function (i, v) {
+            if (this.src.indexOf('plus.png') == -1) {
+                return $('<div />', {
+                    style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                })
+            }
+        })
+    }
+</script>
+
+
+<script>
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+        function imprimir(idElemento) {
+            $("#" + idElemento).jqprint();
+            return (false);
+        }
+
+            
+        if ($(".full-news-slider").length) {
+            $(".full-news-slider").owlCarousel({
+                autoplayHoverPause: true,
+                navigation: true,
+                slideSpeed: 300,
+                paginationSpeed: 400,
+                pagination: false,
+                singleItem: true
+            });
+        }
+        
+</script>
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+	  $('.search-bar > i').on('click', function (e) {
+		e.stopPropagation();
+	
+		let menu = $(this).siblings('ul');
+	
+		$('.search-bar ul').not(menu).hide();
+	
+		menu.stop(true, true).slideToggle(150);
+	});
+	
+	$(document).on('click', function () {
+		$('.search-bar ul').hide();
+	});
+	
+	$('.search-bar ul').on('click', function (e) {
+		e.stopPropagation();
+	});
+  </script>
+  
+</body>
+
+</html>
