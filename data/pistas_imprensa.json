@@ -2443,7 +2443,8 @@
     "motivo": "teto",
     "regra": "C.1 do handover de 03/10/2026"
    },
-   "reaplicada_em": "reaplicacao da noite"
+   "reaplicada_em": "reaplicacao da noite",
+   "repeticoes": 1
   },
   {
    "municipio": "Resende",
@@ -11566,7 +11567,7 @@
     "hash_evidencia": "fab1deda5476f9cf3c901a83e3d6bfe3edec1b93d4602181abd773d898549470"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 57,
+   "repeticoes": 62,
    "preparacao": {
     "data": "03/12/2026",
     "versao": 2,
@@ -39368,7 +39369,7 @@
     "hash_evidencia": "427b7d4f4fc36bea57450e2ef9b2174da87825a1e317a8be52b3887c9435594d"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 52,
+   "repeticoes": 59,
    "triagem": {
     "em": "2026-11-23",
     "desfecho": "sem documento oficial localizado",
@@ -47604,7 +47605,7 @@
    "nivel_confianca": "B",
    "reaplicada_em": "reaplicacao da noite",
    "proxima_tentativa_em": "2026-11-16",
-   "repeticoes": 3,
+   "repeticoes": 4,
    "triagem": {
     "em": "2026-11-22",
     "desfecho": "sem documento oficial localizado",
@@ -47655,7 +47656,7 @@
     "regra": "C.1 do handover de 03/10/2026"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "repeticoes": 1
+   "repeticoes": 2
   },
   {
    "municipio": "Rio das Ostras",
@@ -47680,7 +47681,8 @@
     "hash_evidencia": "596cc842e44206845300b55ed4a604d1c5910338e6702c1bdaf7b0eb5a052bb8"
    },
    "reaplicada_em": "reaplicacao da noite",
-   "tentativas_de_busca_dirigida": 6
+   "tentativas_de_busca_dirigida": 6,
+   "repeticoes": 1
   },
   {
    "municipio": "Bom Jesus do Itabapoana",
@@ -60443,7 +60445,7 @@
    "atribuicao_corrigida_em": "2026-11-16",
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "status_anterior": "pista — recusada pelo juiz: autoridade_nao_confirmada",
-   "repeticoes": 3,
+   "repeticoes": 4,
    "entrada": "municipio",
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
@@ -304057,7 +304059,7 @@
    "id": "8a31655340",
    "nivel_confianca": "C",
    "status_anterior": "pista — atribuição corrigida pelo domínio oficial do documento; volta ao juiz com o ente dono do domínio",
-   "repeticoes": 16,
+   "repeticoes": 18,
    "entrada": "municipio",
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
@@ -371628,7 +371630,7 @@
     "julgado_em": "2026-11-22",
     "hash_evidencia": "4a3fab76de12c9b9e4c9eb0cc51ff1d6369369d7883636d93af55a7255695cb9"
    },
-   "repeticoes": 81
+   "repeticoes": 89
   },
   {
    "municipio": "Rio de Janeiro",
@@ -371761,7 +371763,7 @@
    "tipo": "plano",
    "id": "dd9054e16b",
    "nivel_confianca": "B",
-   "repeticoes": 22,
+   "repeticoes": 25,
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -373871,7 +373873,7 @@
     "julgado_em": "2026-11-22",
     "hash_evidencia": "25b1eb893e04094f2f7c65d11db80726b9be9ae533195adac766c3023fb793d7"
    },
-   "repeticoes": 15
+   "repeticoes": 16
   },
   {
    "municipio": "São João de Meriti",
@@ -374957,7 +374959,7 @@
     }
    ],
    "proxima_tentativa_em": "2026-12-06",
-   "repeticoes": 11
+   "repeticoes": 13
   },
   {
    "municipio": "Magé",
@@ -376657,7 +376659,7 @@
     "julgado_em": "2026-11-05",
     "hash_evidencia": "591549caf67ecb1aa95ce63330a5404c07c2d64957f549cb4cba56a5a15ecf66"
    },
-   "repeticoes": 1
+   "repeticoes": 2
   },
   {
    "municipio": "Barra Mansa",
@@ -376941,7 +376943,7 @@
     "pistas_novas": 0,
     "falhas": []
    },
-   "repeticoes": 3,
+   "repeticoes": 4,
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -377078,7 +377080,7 @@
     }
    ],
    "proxima_tentativa_em": "2026-12-06",
-   "repeticoes": 1
+   "repeticoes": 2
   },
   {
    "municipio": "Angra dos Reis",
@@ -377349,7 +377351,7 @@
     "julgado_em": "2026-11-19",
     "hash_evidencia": "73a5ae76445d804d7d3f4249ed68ad50401d1a74f3085c3eea3611c8bdf22de6"
    },
-   "repeticoes": 1
+   "repeticoes": 2
   },
   {
    "municipio": "Mesquita",
@@ -377389,7 +377391,7 @@
     "julgado_em": "2026-11-05",
     "hash_evidencia": "1bd497c9754387fb5aafb01052af9498c2320d44d11b9e324cc601fa96d34c7f"
    },
-   "repeticoes": 1
+   "repeticoes": 2
   },
   {
    "municipio": "Mesquita",
@@ -377518,7 +377520,7 @@
     "julgado_em": "2026-11-22",
     "hash_evidencia": "45500e3a4d0df00fad468fb2dc7d8e41aada6b0c5727d8cecd7dd39774cdd316"
    },
-   "repeticoes": 3
+   "repeticoes": 4
   },
   {
    "municipio": "Mesquita",
@@ -377715,7 +377717,7 @@
     }
    ],
    "proxima_tentativa_em": "2026-12-06",
-   "repeticoes": 1
+   "repeticoes": 2
   },
   {
    "municipio": "Teresópolis",
@@ -377737,7 +377739,7 @@
    "tipo": "plano",
    "id": "d62faeb57a",
    "nivel_confianca": "B",
-   "repeticoes": 7,
+   "repeticoes": 8,
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": true,
@@ -378024,7 +378026,7 @@
    "tipo": "plano",
    "id": "b2a4571dfd",
    "nivel_confianca": "B",
-   "repeticoes": 1,
+   "repeticoes": 2,
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": true,
@@ -378106,7 +378108,8 @@
     "data": "11/01/2024",
     "julgado_em": "2026-11-22",
     "hash_evidencia": "e3e2548fe21cedf354f9c8d695edcf12200b370f680ef2705e600e42272d4c08"
-   }
+   },
+   "repeticoes": 1
   },
   {
    "municipio": "Rio das Ostras",
@@ -378351,7 +378354,7 @@
    "tipo": "plano",
    "id": "6f250c1e63",
    "nivel_confianca": "B",
-   "repeticoes": 11,
+   "repeticoes": 12,
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": true,
@@ -378402,7 +378405,8 @@
     "hash_evidencia": "dbe5395beea490e9a92fd0fd8fda638c374be2e26ed9080d45d40f233126e080"
    },
    "ultima_busca_em": "2026-11-22",
-   "tentativas_de_busca_dirigida": 2
+   "tentativas_de_busca_dirigida": 2,
+   "repeticoes": 1
   },
   {
    "municipio": "Nilópolis",
@@ -378711,7 +378715,7 @@
     "pistas_novas": 4,
     "falhas": []
    },
-   "repeticoes": 4,
+   "repeticoes": 5,
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -378897,7 +378901,8 @@
     "data": "02/01/2026",
     "julgado_em": "2026-11-22",
     "hash_evidencia": "f1a627ec6553f6d261b36f9eb0700f12ce5900323c5c3fa6c5a62c3ab728856b"
-   }
+   },
+   "repeticoes": 1
   },
   {
    "municipio": "Queimados",
@@ -379081,7 +379086,8 @@
     "data": null,
     "julgado_em": "2026-11-05",
     "hash_evidencia": "1a2f94dc5c6c104de54f9445fd810405d64d3d83ba6ecab2e98900817bc9e11d"
-   }
+   },
+   "repeticoes": 1
   },
   {
    "municipio": "Araruama",
@@ -379301,7 +379307,8 @@
     "data": null,
     "julgado_em": "2026-11-05",
     "hash_evidencia": "b2b20851dce331768cb7ea2be38779d96dd1e0c38e25cb4680dd76784fb91c19"
-   }
+   },
+   "repeticoes": 1
   },
   {
    "municipio": "Araruama",
@@ -381504,7 +381511,7 @@
     }
    ],
    "proxima_tentativa_em": "2026-12-06",
-   "repeticoes": 17
+   "repeticoes": 19
   },
   {
    "municipio": "Barra do Piraí",
@@ -383091,7 +383098,7 @@
     }
    ],
    "proxima_tentativa_em": "2026-12-06",
-   "repeticoes": 13
+   "repeticoes": 14
   },
   {
    "municipio": "Cachoeiras de Macacu",
@@ -384655,7 +384662,7 @@
     "julgado_em": "2026-11-05",
     "hash_evidencia": "252451a09d87c4ae089c747b2ecd2f2655f323d7774081ff95e694b075a74744"
    },
-   "repeticoes": 5
+   "repeticoes": 6
   },
   {
    "municipio": "Paraty",
@@ -767213,7 +767220,7 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf",
-   "repeticoes": 52,
+   "repeticoes": 59,
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -768751,7 +768758,7 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf",
-   "repeticoes": 29,
+   "repeticoes": 30,
    "nivel_confianca": "B",
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
@@ -769256,7 +769263,7 @@
    "tipo": "plano",
    "entrada": "municipio",
    "nivel_confianca": "A",
-   "repeticoes": 3,
+   "repeticoes": 4,
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
     "promove": false,
@@ -770435,7 +770442,7 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf",
-   "repeticoes": 10,
+   "repeticoes": 11,
    "nivel_confianca": "B",
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
@@ -771007,7 +771014,7 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf",
-   "repeticoes": 8,
+   "repeticoes": 11,
    "nivel_confianca": "B",
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
@@ -771081,7 +771088,7 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf",
-   "repeticoes": 1,
+   "repeticoes": 2,
    "nivel_confianca": "A",
    "juiz": {
     "codebook": "1.8 (30/10/2026)",
@@ -775352,7 +775359,8 @@
     "data": null,
     "julgado_em": "2026-11-19",
     "hash_evidencia": "2e9dd3b52a08c886712245152847a88f3a7653a488215a721d1df243a873856d"
-   }
+   },
+   "repeticoes": 1
   },
   {
    "municipio": "Porto Real",
@@ -776703,7 +776711,8 @@
     "data": null,
     "julgado_em": "2026-11-26",
     "hash_evidencia": "1ee10324a21ed1a2eefbc7bde06ebe38117efbb383048c461562d2c09ee86ff7"
-   }
+   },
+   "repeticoes": 1
   },
   {
    "municipio": "Italva",
@@ -807758,7 +807767,8 @@
     "data": "30/06/2025",
     "julgado_em": "2026-12-03",
     "hash_evidencia": "a0e468cbe3757d6922695296b44a6ae1e243d1ca92ec1ab4cbe140ef207bff38"
-   }
+   },
+   "repeticoes": 1
   },
   {
    "municipio": "Nova Friburgo",
@@ -808894,6 +808904,374 @@
    "nivel": "C",
    "tipo": "plano",
    "entrada": "uf"
+  },
+  {
+   "municipio": "Barra Mansa",
+   "uf": "RJ",
+   "ibge": "3300407",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://portal.barramansa.rj.gov.br/todas-as-noticias/02005b0c-cc30-4c48-a0dc-a4300793484f",
+   "trecho": "Nov 3, 2026 ... Barra Mansa ... Segundo o coordenador da Defesa Civil, João Vitor Ramos, a mobilização das equipes ocorreu por meio do plano de contingência ...",
+   "titulo": "Prefeitura de Barra Mansa mobiliza equipes para atendimento em ...",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "el_nino",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "2b43384117",
+   "url_final": "https://portal.barramansa.rj.gov.br/todas-as-noticias/02005b0c-cc30-4c48-a0dc-a4300793484f",
+   "alvo": "3300407",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Barra Mansa",
+   "uf": "RJ",
+   "ibge": "3300407",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://barramansa.rj.gov.br/defesa-civil-de-barra-mansa-alerta-para-riscos-de-deslizamentos-no-periodo-de-chuvas/",
+   "trecho": "Jan 3, 2023 ... Município conta com um plano de contingência para situações de ... Barra Mansa conta atualmente com 10 equipamentos de alerta sonoro ...",
+   "titulo": "Defesa Civil de Barra Mansa alerta para riscos de deslizamentos no ...",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "indefinido",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "0685d89c16",
+   "url_final": "https://barramansa.rj.gov.br/defesa-civil-de-barra-mansa-alerta-para-riscos-de-deslizamentos-no-periodo-de-chuvas/",
+   "alvo": "3300407",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Nilópolis",
+   "uf": "RJ",
+   "ibge": "3303203",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://nilopolis.rj.gov.br/nilopolis-realiza-vistoria-em-unidades-escolares-que-podem-servir-de-abrigos-em-caso-de-emergencia/",
+   "trecho": "5 hours ago ... Plano de Contingência – Defesa Civil. PLANCON – PLANO DE CONTINGÊNCIA ... Nilópolis realiza vistoria em unidades escolares que podem servir de ...",
+   "titulo": "Nilópolis realiza vistoria em unidades escolares que podem servir ...",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "el_nino",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "6a2bbc0a8b",
+   "url_final": "https://nilopolis.rj.gov.br/nilopolis-realiza-vistoria-em-unidades-escolares-que-podem-servir-de-abrigos-em-caso-de-emergencia/",
+   "alvo": "3303203",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Nilópolis",
+   "uf": "RJ",
+   "ibge": "3303203",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "http://www.rj.gov.br/agenersa/node/2028",
+   "trecho": "Hoje (31/07), o município de Nilópolis, localizado na Baixada Fluminense ... plano de contingência. Contudo foram registradas ressalvas indicando ...",
+   "titulo": "Município de Nilópolis recebe fiscalização programada da Câmara ...",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "indefinido",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "4aedd36fd2",
+   "url_final": "http://www.rj.gov.br/agenersa/node/2028",
+   "alvo": "3303203",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "uf"
+  },
+  {
+   "municipio": "Nilópolis",
+   "uf": "RJ",
+   "ibge": "3303203",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://nilopolis.rj.gov.br/prefeitura-de-nilopolis/",
+   "trecho": "Feb 27, 2025 ... Próximo história Nilópolis discute Plano de Contingência de Proteção e Defesa Civil; História anterior Nilópolis terá quatro dias de folia na ...",
+   "titulo": "Prefeitura de Nilópolis",
+   "registrado_em": "2026-12-03",
+   "triagem": "candidato_forte",
+   "autoridade": "indefinido",
+   "objeto": "el_nino",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "accdd8a8ed",
+   "url_final": "https://nilopolis.rj.gov.br/prefeitura-de-nilopolis/",
+   "alvo": "3303203",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Nilópolis",
+   "uf": "RJ",
+   "ibge": "3303203",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://nilopolis.rj.gov.br/",
+   "trecho": "Plano de Contingência – Defesa Civil. PLANCON – PLANO DE CONTINGÊNCIA DE ... Nilópolis · Notícias · Comemoração do Mês da Consciência Negra. By Bernadete ...",
+   "titulo": "Prefeitura Municipal de Nilópolis",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "el_nino",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "936c3cc891",
+   "url_final": "https://nilopolis.rj.gov.br/",
+   "alvo": "3303203",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Queimados",
+   "uf": "RJ",
+   "ibge": "3304144",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://queimados.rj.gov.br/document-tag/plano/",
+   "trecho": "Plano de Contingência. Projetos Especiais e Convênios. Casa da Inovação ... Este documento apresenta as propostas iniciais do 1º Plano Municipal de Segurança ...",
+   "titulo": "plano - Prefeitura Municipal de Queimados",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "indefinido",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "4e3c5165ee",
+   "url_final": "https://queimados.rj.gov.br/document-tag/plano/",
+   "alvo": "3304144",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Queimados",
+   "uf": "RJ",
+   "ibge": "3304144",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://transparencia.queimados.rj.gov.br/webrun/tmp/lai_lei_projetos/925CCC34-1A81-467F-BA14-A400158869DD_Plancon-2026-ED.pdf",
+   "trecho": "A cidade de Queimados está inseria na RH II (Guandu). Sendo assim, as ... O Plano de Contingência de Proteção e Defesa Civil será ativado sempre que ...",
+   "titulo": "PLANCON QUEIMADOS",
+   "registrado_em": "2026-12-03",
+   "triagem": "candidato_forte",
+   "autoridade": "indefinido",
+   "objeto": "el_nino",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "2c4564da7e",
+   "url_final": "https://transparencia.queimados.rj.gov.br/webrun/tmp/lai_lei_projetos/925CCC34-1A81-467F-BA14-A400158869DD_Plancon-2026-ED.pdf",
+   "alvo": "3304144",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Queimados",
+   "uf": "RJ",
+   "ibge": "3304144",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://queimados.rj.gov.br/category/defesa-civil/",
+   "trecho": "... Queimados, por meio da Secretaria Municipal de Defesa Civil, vai promover uma ... O governo municipal preparou o plano de contingência que já está em …",
+   "titulo": "Defesa Civil - Prefeitura Municipal de Queimados",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "el_nino",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "c6d5ee0606",
+   "url_final": "https://queimados.rj.gov.br/category/defesa-civil/",
+   "alvo": "3304144",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Queimados",
+   "uf": "RJ",
+   "ibge": "3304144",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://queimados.rj.gov.br/tag/chuvas/",
+   "trecho": "O governo municipal preparou o plano de contingência que já está em … Continuar lendo · Assistência Social · PREFEITURA DE QUEIMADOS INICIA SEGUNDA ETAPA DE ...",
+   "titulo": "chuvas - Prefeitura Municipal de Queimados",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "el_nino",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "2dbe90fa85",
+   "url_final": "https://queimados.rj.gov.br/tag/chuvas/",
+   "alvo": "3304144",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Queimados",
+   "uf": "RJ",
+   "ibge": "3304144",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://queimados.rj.gov.br/download-category/defesa-civil/",
+   "trecho": "Plano de Contingência 2026 – Defesa Civil – Queimados – RJ. PLANO DE CONTINGÊNCIA FRENTE A EVENTOS ADVERSOS DE GRANDE IMPACTO NA CIDADE DE QUEIMADOS VIGÊNCIA ...",
+   "titulo": "Defesa Civil - Prefeitura Municipal de Queimados",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "el_nino",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "ee31426779",
+   "url_final": "https://queimados.rj.gov.br/download-category/defesa-civil/",
+   "alvo": "3304144",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Araruama",
+   "uf": "RJ",
+   "ibge": "3300209",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://www.araruama.rj.gov.br/noticia/defesa-civil-de-araruama-participa-da-entrega-de-plano-de-contingencia-para-protecao-de-animais-em-situacoes-de-emergencia",
+   "trecho": "Nov 17, 2026 ... A Defesa Civil de Araruama participou, na manhã desta terça-feira (17), da entrega do Plano de Contingência para Proteção, Resgate, ...",
+   "titulo": "Defesa Civil de Araruama participa da entrega de Plano de ...",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "el_nino",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "936af8eb39",
+   "url_final": "https://www.araruama.rj.gov.br/noticia/defesa-civil-de-araruama-participa-da-entrega-de-plano-de-contingencia-para-protecao-de-animais-em-situacoes-de-emergencia",
+   "alvo": "3300209",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Araruama",
+   "uf": "RJ",
+   "ibge": "3300209",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://www.araruama.rj.gov.br/noticia/prefeitura-de-araruama-disponibiliza-ao-publico-mapa-de-areas-de-alagamento-inundacao-e-abrigos-temporarios",
+   "trecho": "Nov 12, 2026 ... Prefeitura de Araruama disponibiliza ao público mapa de áreas de alagamento, inundação e abrigos temporários ... \"O Plano de Contingência define ...",
+   "titulo": "Notícias - Prefeitura de Araruama/RJ",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "el_nino",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "b4a6e5c58e",
+   "url_final": "https://www.araruama.rj.gov.br/noticia/prefeitura-de-araruama-disponibiliza-ao-publico-mapa-de-areas-de-alagamento-inundacao-e-abrigos-temporarios",
+   "alvo": "3300209",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Araruama",
+   "uf": "RJ",
+   "ibge": "3300209",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://www.araruama.rj.gov.br/noticia/prefeitura-de-araruama-prepara-rede-municipal-de-saude-para-possiveis-impactos-do-el-nino",
+   "trecho": "Nov 13, 2026 ... A Prefeitura de Araruama iniciou nesta quinta-feira, 12, a elaboração do Plano de Contingência da Saúde para possíveis impactos do fenômeno ...",
+   "titulo": "Prefeitura de Araruama prepara rede municipal de saúde para ...",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "indefinido",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "88e3443c54",
+   "url_final": "https://www.araruama.rj.gov.br/noticia/prefeitura-de-araruama-prepara-rede-municipal-de-saude-para-possiveis-impactos-do-el-nino",
+   "alvo": "3300209",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Araruama",
+   "uf": "RJ",
+   "ibge": "3300209",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://www.araruama.rj.gov.br/noticia/defesa-civil-de-araruama-realiza-2a-reuniao-do-conselho-municipal-para-discutir-acoes-preventivas-plano-de-contingencia-e-possiveis-efeitos-do-el-nin",
+   "trecho": "Nov 6, 2026 ... Os participantes discutiram o plano de contingência para possíveis ... ouvidoriageral@araruama.rj.gov.br - (22) 3666-0010. Segunda à ...",
+   "titulo": "Defesa Civil de Araruama realiza 2ª reunião do Conselho Municipal ...",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "indefinido",
+   "destino": "indefinido",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "bbfcd2328d",
+   "url_final": "https://www.araruama.rj.gov.br/noticia/defesa-civil-de-araruama-realiza-2a-reuniao-do-conselho-municipal-para-discutir-acoes-preventivas-plano-de-contingencia-e-possiveis-efeitos-do-el-nin",
+   "alvo": "3300209",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
+  },
+  {
+   "municipio": "Araruama",
+   "uf": "RJ",
+   "ibge": "3300209",
+   "origem": "busca_web",
+   "data": "2026-12-03",
+   "url": "https://www.araruama.rj.gov.br/noticia/prefeitura-de-araruama-reforca-estrutura-de-saude-para-a-fla-araru-com-posto-fixo-e-duas-utis-moveis",
+   "trecho": "Aug 13, 2026 ... ... Araruama (FLA Araru). A Secretaria Municipal de Saúde montou um Plano de Contingência específico para o evento, com duas ambulâncias ...",
+   "titulo": "Prefeitura de Araruama reforça estrutura de Saúde para a FLA Araru ...",
+   "registrado_em": "2026-12-03",
+   "triagem": "indefinido",
+   "autoridade": "indefinido",
+   "objeto": "indefinido",
+   "destino": "camada_saude",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
+   "origem_do_coletor": "busca_web",
+   "id": "c9880dcff8",
+   "url_final": "https://www.araruama.rj.gov.br/noticia/prefeitura-de-araruama-reforca-estrutura-de-saude-para-a-fla-araru-com-posto-fixo-e-duas-utis-moveis",
+   "alvo": "3300209",
+   "nivel": "C",
+   "tipo": "plano",
+   "entrada": "municipio"
   }
  ],
  "quarentena": {
