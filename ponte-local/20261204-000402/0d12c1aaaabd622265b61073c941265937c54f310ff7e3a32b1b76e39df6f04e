@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>
+
+
+    <title>Prefeitura Municipal de Le&oacute;polis</title>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+    <meta http-equiv="Content-Language" content="PT-BR" />
+    <meta name="keywords" content="Leopolis, Leopolis pr, Prefeitura de Leopolis, Prefeitura do Municipio de Leopolis, Prefeitura Municipal de Leopolis" />
+    <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+    <meta name="URL" content="https://www.leopolis.pr.gov.br" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+    <meta name="document-distribution" content="Global" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://www.controlemunicipal.com.br/site/prefeitura/css/azul_vermelho.css" />
+    <link id="page_favicon" href="https://www.leopolis.pr.gov.br/images/favicon.png" rel="icon" type="image/x-icon" />
+    <link href='https://fonts.googleapis.com/css?family=Roboto:400,100,300,500,700' rel='stylesheet' type='text/css' />
+    <link rel="stylesheet" type="text/css" href="https://www.controlemunicipal.com.br/site/geral/css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/styles.css" />
+    <link rel="stylesheet" type="text/css" href="https://www.controlemunicipal.com.br/site/prefeitura/css/css_pirobox/style.css" />
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/css/lightbox.css">
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/css/owl.theme.default.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/css/auto_contraste.css">
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/css/style-light.css">
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/css/effect.css">
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/css/flashy.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.leopolis.pr.gov.br/cookie/style.css">
+
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/prototype.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/scriptaculous.js?load=effects"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/pirobox_extended.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.maskedinput-1.1.2.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.cycle.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.tinycarousel.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="https://www.leopolis.pr.gov.br/js/jquery.iframetracker.min.js"></script>
+    <script type="text/javascript" src="https://www.leopolis.pr.gov.br/js/auto_contraste.js"></script>
+    <script type="text/javascript" src="https://www.leopolis.pr.gov.br/js/rafaelmln_acessibilidade.js"></script>
+    <script type="text/javascript" src="https://www.leopolis.pr.gov.br/js/jquery.flashy.min.js"></script>
+
+
+    <script type="text/javascript">
+        jQuery.noConflict();
+
+        function setMask() {
+            jQuery('.telefone').focusout(function() {
+
+                var phone, element;
+
+                element = jQuery(this);
+
+                element.unmask();
+
+                phone = element.val().replace(/\D/g, '');
+
+                if (phone.length > 10) {
+
+                    element.mask("(99) 99999-999?9");
+
+                } else {
+
+                    element.mask("(99) 9999-9999?9");
+
+                }
+
+            }).trigger('focusout');
+
+            jQuery(".cpf").mask("[CPF REDIGIDO]");
+
+            jQuery(".cnpj").mask("99.999.999/9999-99");
+
+            jQuery(".cep").mask("99999-999");
+
+            jQuery(".data").mask("99/99/9999");
+
+            jQuery(".ano").mask("9999");
+
+            jQuery(".hora").mask("99:99");
+
+        }
+
+
+
+        jQuery(setMask);
+
+
+
+        jQuery(document).ready(function() {
+
+
+
+            var largura_tela = jQuery(window).width();
+
+            if (largura_tela < 1960) {
+
+
+
+                valor_left = (1960 - largura_tela) / 2;
+
+                valor_left = "-" + valor_left + "px";
+
+            } else {
+
+
+
+                valor_left = (largura_tela - 1960) / 2;
+
+                valor_left = valor_left + "px";
+
+            }
+
+
+        });
+
+
+
+        jQuery(window).on("resize", function() {
+
+
+
+            largura_tela = jQuery(window).width();
+
+            if (largura_tela < 1960) {
+
+
+
+                valor_left = (1960 - largura_tela) / 2;
+
+                valor_left = "-" + valor_left + "px";
+
+            } else {
+
+
+
+                valor_left = (largura_tela - 1960) / 2;
+
+                valor_left = valor_left + "px";
+
+            }
+
+
+        });
+
+
+
+
+
+        jQuery(document).ready(function() {
+
+
+
+            var altura = jQuery(window).height();
+
+            jQuery('#corpo').css('min-height', (altura - 460) + 'px');
+
+
+
+            jQuery('.navbar .dropdown').hover(function() {
+
+                if (jQuery(".navbar-toggle").css('display') == 'none') {
+
+                    jQuery(this).find('.dropdown-menu').first().stop(true, true).delay(200).slideDown();
+
+                }
+
+            }, function() {
+
+                if (jQuery(".navbar-toggle").css('display') == 'none') {
+
+                    jQuery(this).find('.dropdown-menu').first().stop(true, true).delay(100).slideUp()
+
+                }
+
+            });
+
+
+
+            jQuery('[data-toggle="lightbox"]').addClass("pirobox_gall");
+
+            jQuery('[data-toggle="lightbox"]').attr("rel", "gallery");
+
+
+
+            jQuery.piroBox_ext({
+
+                piro_speed: 700,
+
+                bg_alpha: 0.5,
+
+                piro_scroll: true,
+
+                piro_drag: false,
+
+                piro_nav_pos: 'bottom'
+
+            });
+
+
+
+        });
+
+
+
+        jQuery(function() {
+
+
+
+            jQuery('#slide_news').cycle({
+
+                fx: 'fade',
+
+                timeout: 6000,
+
+                speed: 500,
+
+                next: '.snext',
+
+                prev: '.sprev'
+
+            });
+
+        });
+
+
+
+        var RecaptchaOptions = {
+
+            theme: 'clean'
+
+        };
+    </script>
+
+    <script src='https://www.google.com/recaptcha/api.js'></script>
+
+
+</head>
+
+
+
+<body>
+
+    
+    <header>
+
+
+
+        <div id="topo_geral">
+
+            <div class="containerWidth" id="dados_topo">
+
+                <div class="col-lg-5 col-md-5 col-sm-7 col-xs-8">
+
+                    <a class="navbar-brand" href="https://www.leopolis.pr.gov.br"><img src="https://www.leopolis.pr.gov.br/images/logo_topo.png"></a>
+
+                </div>
+
+
+                <div class="col-lg-7 col-md-7 col-sm-12 col-xs-12 pad-top">
+
+                    <div class="bloco-acessibilidade">
+                        <div id="mapadosite_topo" class="borda_topo1">
+                            <a href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368mab0">
+                                <img src="images/05-mapadosite.svg" alt="mapadosite">
+                            </a>
+                        </div>
+                        <span class="acessibilidade padding-libras">|</span>
+                        <div class="div-button-acessibilidade">
+                            <button class="button-acessibilidade" title="Aumentar fonte dos textos" alt="Aumentar fonte dos textos" onClick="fonte('a');">A+</button>
+                            <button class="button-acessibilidade" title="Diminuir fonte dos textos" alt="Aumentar fonte dos textos" onClick="fonte('d');">A-</button>
+                            <button class="button-acessibilidade" id="item_altocontraste" onClick="window.toggleContrast()" title="Ativar/desativar a alto contraste no site"><i class="fa fa-adjust" aria-hidden="true"></i></a>
+                        </div>
+                        <span class="acessibilidade padding-acess">|</span>
+                        <!-- <p class="acessibilidade hidden-xs">Acessibilidade</p> -->
+                        <i class="fa fa-wheelchair" id="i-cadeirante" aria-hidden="true"></i>
+                        <span class="acessibilidade padding-libras">|</span>
+                        <p class="acessibilidade hidden-xs">Libras</p>
+                        <span class="dropVlibras">
+                            <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=793">
+                                <img id="i-libras" src="https://www.leopolis.pr.gov.br/images/libras.svg" alt="Vlibras">
+                            </a>
+                            <div class="dropVlibras-content"><a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&amp;id=793">
+                                    <img src="https://www.leopolis.pr.gov.br/images/vlibras.gif">
+                                </a>
+                                <p class="infoVlibras"><a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&amp;id=793">O conte&uacute;do desse portal pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a></p>
+                            </div>
+                        </span>
+
+
+                        <a href="https://www.instagram.com/pmleopolis" class="pull-right ico_social" target="_blank" title="Acesse o nosso Instagram">
+
+                            <i class="fa fa-instagram"></i>
+
+                        </a>
+
+                        <a href="https://whatsapp.com/channel/0029Va4WnlIHQbS6pyJ3450t" class="pull-right ico_social" target="_blank" title="Nosso Whatsapp">
+
+                            <i class="fa fa-whatsapp" aria-hidden="true"></i>
+
+                        </a>
+
+
+                        <a href="https://www.facebook.com/pmleopolis" class="pull-right ico_social" target="_blank" title="Acesse o nosso Facebook">
+
+                            <i class="fa fa-facebook"></i>
+
+                        </a>
+
+                        <a href="http://webmail.leopolis.pr.gov.br" target="_blank" title="Acesse o Webmail" class="pull-right">
+
+                            <p class="webmail acessibilidade"><i style="margin-right: 5px;" class="fa fa-envelope"></i>WEBMAIL</p>
+
+                        </a>
+                    </div>
+
+
+
+                    <form name="buscanews" id="busca_inicio" action="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368bxb0" method="post" onSubmit="return validaBusca();">
+
+                        <div class="form-group" id="lupa">
+
+                            <input class="form-control" type="text" name="busca" placeholder="PESQUISA" />
+
+                            <button type="submit"><i class="fa fa-search"></i></button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <div class="fullWidth" id="menu_topo">
+
+                <div class="bloco" id="bg-topo-redir">
+
+                    <nav class="navbar navbar-default ">
+
+                        <div class="container-fluid">
+
+                            <div class="navbar-header">
+
+                                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+
+                                    <span class="sr-only">Toggle navigation</span>
+
+                                    <span class="icon-bar"></span>
+
+                                    <span class="icon-bar"></span>
+
+                                    <span class="icon-bar"></span>
+
+                                </button>
+
+                            </div>
+
+
+
+                            <div class="collapse navbar-collapse acessibilidade" id="bs-example-navbar-collapse-1">
+
+                                <ul class="nav navbar-nav right">
+
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.leopolis.pr.gov.br"><i class="fa fa-home menu_home"></i></a>
+
+                                    </li>
+
+                                    <li class="dropdown">
+
+                                        <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">O MUNIC&Iacute;PIO
+                                            <!--  <i class="fa fa-caret-down"></i> -->
+                                        </a>
+
+                                        <ul class="dropdown-menu">
+
+                                            
+                                                
+                                                    <li><a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ncb0&id=1969">&nbsp;Aspectos da Cidade</a></li>
+
+                                            
+                                                    <li><a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ncb0&id=1863">&nbsp;Bandeira, Bras&atilde;o e Hino</a></li>
+
+                                            
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368gpb0">
+                                                    &nbsp;Galeria de Prefeitos
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368h5b0">
+                                                    &nbsp;Documentos Hist&oacute;ricos
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368cmb0">
+                                                    &nbsp;Conselhos, Comiss&otilde;es e Comit&ecirc;s
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=af72e4d631w8af&id_cliente=43" target="_blank">
+                                                    &nbsp;Organograma Administrativo
+                                                </a>
+                                            </li>
+
+                                            <!-- <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368ncb0&id=1864">
+                                                    &nbsp;Feriados e Pontos Facultativos
+                                                </a>
+                                            </li>
+                                            -->
+
+                                            <li class="dropdown">
+                                                <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Imprensa</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+
+                                                <ul class="dropdown-menu dropdownhover-right" style="left: 100%; right: auto; top:0;">
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368l0b0" target="_blank">
+                                                            &nbsp;Galeria de V&iacute;deos
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368obb0" target="_blank">
+                                                            &nbsp;Galeria de Obras
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368z5b0" target="_blank">
+                                                            &nbsp;Galeria de Eventos
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368yhb0&pagina=1" target="_blank">
+                                                            &nbsp;Galeria de &Aacute;udio
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                        </ul>
+
+                                    </li>
+
+                                    <li class="dropdown">
+
+                                        <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">SECRETARIAS</a>
+
+
+
+                                        <ul class="dropdown-menu">
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2823">
+                                                    &nbsp;Administra&ccedil;&atilde;o
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2827">
+                                                    &nbsp;Agricultura, Pecu&aacute;ria e Ambiente
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2828">
+                                                    &nbsp;Assist&ecirc;ncia Social
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2831">
+                                                    &nbsp;Controlador Geral
+                                                </a>
+                                                <!-- <ul class="dropdown-menu dropdownhover-right" style="left: 100%; right: auto; top:0;">
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.controlemunicipal.com.br/inga/sistema/arquivos/43/080819092631_plano_de_trabalho__controle_interno_pdf.pdf" target="_blank">
+                                                            &nbsp;Plano de Trabalho Controle Interno
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.controlemunicipal.com.br/inga/sistema/arquivos/43/080819092710_atividades_da_controladoria_interna_pdf.pdf" target="_blank">
+                                                            &nbsp;Atividades da Controladoria Interna
+                                                        </a>
+                                                    </li>
+                                                </ul> -->
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2825">
+                                                    &nbsp;Desenvolvimento
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2829">
+                                                    &nbsp;Esporte e Lazer
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2824">
+                                                    &nbsp;Fazenda
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2821">
+                                                    &nbsp;Gabinete do Prefeito
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2830">
+                                                    &nbsp;Planejamento e Infraestrutura
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2832">
+                                                    &nbsp;Procuradoria Geral
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2826">
+                                                    &nbsp;Sa&uacute;de
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2822">
+                                                    &nbsp;Servic&ccedil;o Militar
+                                                </a>
+                                            </li>
+
+                                        </ul>
+
+                                    </li>
+
+                                    <li class="dropdown">
+
+                                        <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">SERVIDOR P&Uacute;BLICO</a>
+
+                                        <ul class="dropdown-menu">
+                                            <!-- <li>
+                                                <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368vfb0&id=1462228" target="_blank">
+                                                    &nbsp;Jornada Suplementar 2024
+                                                </a>
+                                            </li> -->
+                                            <!-- <li>
+                                                <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/arquivos/decreto0012024.pdf" target="_blank">
+                                                    &nbsp;Atualiza&ccedil;&atilde;o cadastral 2024
+                                                </a>
+                                            </li> -->
+
+                                            <!-- <li>
+                                                    <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?index.php&sessao=b054603368uvb0&id_cliente=43" target="_blank">
+                                                        &nbsp;Ouvidoria Geral
+                                                    </a>
+                                                </li> -->
+
+                                            <!-- <li>
+                                                    <a class="acessibilidade" href="http://200.150.69.170:7474/stp/stppesquisaprocessoweb.edit.logic?e=300" target="_blank">
+                                                        &nbsp;Processo Web
+                                                    </a>
+                                                </li> -->
+
+                                            <!-- <li>
+                                                    <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368sib0">
+                                                        &nbsp;Cartas de Servi&ccedil;os
+                                                    </a>
+                                                 </li> -->
+
+                                            <!-- <li>
+                                                    <a class="acessibilidade" href="http://leopolis.pr.gov.br/arquivos/atualizacao-cadastral2021-decreto-001-2021.pdf" target="_blank">
+                                                        &nbsp;Atualiza&ccedil;&atilde;o Cadastral 2021
+                                                    </a>
+                                                </li> -->
+
+                                            <!-- <li>
+                                                    <a class="acessibilidade" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/100122082940_decreto0012022atualizacaocadastral_pdf.pdf" target="_blank">
+                                                        &nbsp;Atualiza&ccedil;&atilde;o Cadastral
+                                                    </a>
+
+                                                <li> -->
+                                            <!-- <li>
+                                                <a class="acessibilidade" href="http://www.ingabyte.com.br/sistema/arquivos/43/130123082743_decreto0032023atualizacaocadastral2023_pdf.pdf" target="_blank">
+                                                    &nbsp;Atualiza&ccedil;&atilde;o Cadastral 2023
+                                                </a>
+                                            </li> -->
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368b1b0&id=475" target="_blank">
+                                                    &nbsp;Atestado m&eacute;dico/declara&ccedil;&atilde;o
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="#" data-toggle="modal" data-target="#modal-holerite">
+                                                    &nbsp;Hollerith Online
+                                                </a>
+                                            </li>
+
+
+
+                                            <li>
+                                                <a class="acessibilidade" href="https://csg-portal-servidor.app-csg.com.br/login" target="_blank">
+                                                    &nbsp;Consigna&ccedil;&otilde;es
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <!-- <a class="acessibilidade" href="http://200.150.69.170:7777/index.php/estatuto-do-servidor" target="_blank"> -->
+                                                <a class="acessibilidade" href="http://200.150.69.172:7777/index.php/estatuto-do-servidor" target="_blank">
+                                                    &nbsp;Estatuto do Servidores P&uacute;blicos
+                                                </a>
+                                            </li>
+
+                                            <!-- <li class="dropdown">
+                                                    <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Estagiarios</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                    <ul class="dropdown-menu dropdownhover-right" style="left: 100%; right: auto; top:0;">      
+                                                        <li>
+                                                            <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?index.php&sessao=db41820916e1db&id_cliente=43" target="_blank">
+                                                                &nbsp;Estagiarios Ativos
+                                                            </a>
+                                                        </li> -->
+                                            <!-- <li>
+                                                            <a class="acessibilidade" href=" http://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=1034">
+                                                                &nbsp;Estagio 001/2019
+                                                            </a>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+
+                                                <li>
+                                                    <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?index.php&sessao=f0ae39ec29bff0&id_cliente=43" target="_blank">
+                                                        &nbsp;Bolsa Familia
+                                                    </a>
+                                                </li> -->
+
+                                            <!-- <li>
+                                                    <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=a874e1d688b1a8&id=81">
+                                                        &nbsp;Iluminacao P&uacute;blica
+                                                    </a>
+                                                </li>
+
+                                                <li>
+                                                    <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=532">
+                                                        &nbsp;Links Ãšteis
+                                                    </a>
+                                                </li>
+                                            
+                                                <li>
+                                                    <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?index.php&sessao=fb750f7ac616fb&id_cliente=43" target="_blank">
+                                                        &nbsp;Endere&ccedil;os e Telefones
+                                                    </a>
+                                                </li> -->
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=477">
+                                                    &nbsp;Portal do Servidor
+                                                </a>
+                                            </li>
+
+                                        </ul>
+
+                                    </li>
+
+                                    <li class="dropdown">
+                                        <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">EDUCA&Ccedil;&Atilde;O E CULTURA</a>
+                                        <ul class="dropdown-menu">
+
+                                            <li class="dropdown">
+                                                <a class="acessibilidade" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;A Secretaria</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                <ul class="dropdown-menu dropdownhover-right" style="left: 100%; right: auto; top:0;">
+
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368svb0&id=2833">
+                                                            &nbsp;Secret&aacute;ria
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <!-- <a class="acessibilidade" href="http://200.150.69.170:7777/index.php/plano-municipal-de-educacao" target="_blank"> -->
+                                                        <a class="acessibilidade" href="http://200.150.69.172:7777/index.php/plano-municipal-de-educacao" target="_blank">
+                                                            &nbsp;Plano Municipal de Educa&ccedil;&atilde;o
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <!-- <a class="acessibilidade" href="http://200.150.69.170:7777/index.php/professores" target="_blank"> -->
+                                                        <a class="acessibilidade" href="http://200.150.69.172:7777/index.php/professores" target="_blank">
+                                                            &nbsp;Plano Municipal de Cargos e Carreira
+                                                        </a>
+                                                    </li>
+                                                    <li class="dropdown">
+                                                        <a class="acessibilidade" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Proposta Curricular da Rede</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                        <ul class="dropdown-menu dropdownhover-right">
+                                                            <li>
+                                                                <a class="acessibilidade" href="../../arquivos/proposta_curricular.pdf" target="_blank">
+                                                                    &nbsp;Proposta Curricula 2024
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="../../arquivos/proposta_curricular2026.pdf" target="_blank">
+                                                                    &nbsp;Proposta Curricular 2026
+                                                                </a>
+                                                            </li>
+
+                                                        </ul>
+
+
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="../../arquivos/protocoloseguranca.pdf" target="_blank">
+                                                            &nbsp;Protocolo de Seguran&ccedil;a
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=3a9f3a14ccw93a&id_cliente=43" target="_blank">
+                                                            &nbsp;Editais e Portarias
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <!-- <a class="acessibilidade" href="http://200.150.69.170:7474/transparencia/receitaDespesaManutencaoDesenvEnsino" target="_blank"> -->
+                                                        <a class="acessibilidade" href="http://200.150.69.172:7474/transparencia/receitaDespesaManutencaoDesenvEnsino" target="_blank">
+                                                            &nbsp;Percentual de Aplica&ccedil;&atilde;o na Educa&ccedil;&atilde;o
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                    <li class="dropdown">
+                                                        <a class="acessibilidade" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Instru&ccedil;&atilde;o Normativa 2023</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                        <ul class="dropdown-menu dropdownhover-right">
+                                                            <li>
+                                                                <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0012023__avaliacao_diagnostica_da_rede_pdf.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 001/2023
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0022023_sistema_de_avaliacao_do_aproveitamento_escolar_pdf.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 002/2023
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0032023_recuperacao_de_estudos_pdf.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 003/2023
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0042023_plano_de_acao_dos_diretores_escolares_pdf.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 004/2023
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0052023_transicao_entre_as_etapas_de_ensino_pdf.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 005/2023
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0062023_matrulas_e_rematriculas_pdf.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 006/2023
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0072023_tempo_integral__ampliacao_da_jornada_escola_pdf.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 007/2023
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0082023_matriculas_na_educacao_infantil__lista_de_espera_pdf.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 008/2023
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/150525144053_instrucao_normativa_nordm_0092023_pdf.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 009/2023
+                                                                </a>
+                                                            </li>
+
+                                                            <li>
+                                                                <a class="acessibilidade" href="../../arquivos/in102023.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 010/2023
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="../../arquivos/Instrucao11-23Identificacaodecriancasapartide4anos.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 011/2023
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li class="dropdown">
+                                                        <a class="acessibilidade" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Instru&ccedil;&atilde;o Normativa 2024</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                        <ul class="dropdown-menu dropdownhover-right">
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/InstrucaoNormativa001-2024.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 001/2024
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/InstrucaoNormativa002-2024.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 002/2024
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao 003-2024.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 003/2024
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="../../arquivos/in042024.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 004/2024
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="../../arquivos/in052024.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 005/2024
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao normativa 006-2024.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 006/2024
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao  normativa 007-2024.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 007/2024
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li class="dropdown">
+                                                        <a class="acessibilidade" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Instru&ccedil;&atilde;o Normativa 2025</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                        <ul class="dropdown-menu dropdownhover-right">
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao Normativa 001-2025 - Suporte Pedagogico.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 001/2025
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/INSTRUCAO001-2025-Avaliacao-Diagnostica-assinado.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 001/2025 - Avalia&ccedil;&atilde;o Diagn&oacute;stica
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao nmormativa 002-2025.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 002/2025
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+
+                                                    <li class="dropdown">
+                                                        <a class="acessibilidade" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Instru&ccedil;&atilde;o Normativa 2026</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                        <ul class="dropdown-menu dropdownhover-right">
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao Normativa - 001-2026.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 001/2026
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao Normativa 002-2026.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 002/2026
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao-normativa-003-2026.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 003/2026
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao-normativa-004-2026.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 004/2026
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao-normativa-005-2026.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 005/2026
+                                                                </a>
+                                                            </li>
+                                                             <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao-normativa-006-2026.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 006/2026
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao-normativa-007-2026.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 007/2026
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/Instrucao-normativa-008-2026.pdf" target="_blank">
+                                                                    &nbsp;Instru&ccedil;&atilde;o Normativa 008/2026
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+
+                                                    <!-- <li>
+                                                        <a class="acessibilidade" href="arquivos/InstrucaoNormativa001-2024.pdf" target="_blank">
+                                                            &nbsp;Instru&ccedil;&atilde;o Normativa 001/2024
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="arquivos/InstrucaoNormativa002-2024.pdf" target="_blank">
+                                                            &nbsp;Instru&ccedil;&atilde;o Normativa 002/2024
+                                                        </a>
+                                                    </li> -->
+
+                                                    <!-- <li>
+                                                        <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_orientacao_0012023_suporte_pedagogico_pdf.pdf" target="_blank">
+                                                            &nbsp;Orienta&ccedil;&otilde;es Gerais 001/2023
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0012023__avaliacao_diagnostica_da_rede_pdf.pdf" target="_blank">
+                                                            &nbsp;Instru&ccedil;&atilde;o Normativa 001/2023
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0022023_sistema_de_avaliacao_do_aproveitamento_escolar_pdf.pdf" target="_blank">
+                                                            &nbsp;Instru&ccedil;&atilde;o Normativa 002/2023
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0032023_recuperacao_de_estudos_pdf.pdf" target="_blank">
+                                                            &nbsp;Instru&ccedil;&atilde;o Normativa 003/2023
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0042023_plano_de_acao_dos_diretores_escolares_pdf.pdf" target="_blank">
+                                                            &nbsp;Instru&ccedil;&atilde;o Normativa 004/2023
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0052023_transicao_entre_as_etapas_de_ensino_pdf.pdf" target="_blank">
+                                                            &nbsp;Instru&ccedil;&atilde;o Normativa 005/2023
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0062023_matrulas_e_rematriculas_pdf.pdf" target="_blank">
+                                                            &nbsp;Instru&ccedil;&atilde;o Normativa 006/2023
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0072023_tempo_integral__ampliacao_da_jornada_escola_pdf.pdf" target="_blank">
+                                                            &nbsp;Instru&ccedil;&atilde;o Normativa 007/2023
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_instrucao_normativa_nordm_0082023_matriculas_na_educacao_infantil__lista_de_espera_pdf.pdf" target="_blank">
+                                                            &nbsp;Instru&ccedil;&atilde;o Normativa 008/2023
+                                                        </a>
+                                                    </li> -->
+                                                    <li>
+                                                        <a class="acessibilidade" href="https://www.ingabyte.com.br/sistema/arquivos/43/230224093122_orientacao_0012023_suporte_pedagogico_pdf.pdf" target="_blank">
+                                                            &nbsp;Orienta&ccedil;&otilde;es Gerais 001/2023
+                                                        </a>
+                                                    </li>
+
+                                                    <li>
+                                                        <a class="acessibilidade" href="arquivos/parecer_tecnico_013-2023.pdf" target="_blank">
+                                                            &nbsp;Parecer tempo integral
+                                                        </a>
+                                                    </li>
+
+                                                    <li class="dropdown">
+                                                        <a class="acessibilidade" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Protocolo Infrequ&ecirc;ncia Escolar</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                        <ul class="dropdown-menu dropdownhover-right">
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/PROTOCOLO_EDUCACAO_INFANTIL.pdf" target="_blank">
+                                                                    &nbsp;Educa&ccedil;&atilde;o Infantil
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a class="acessibilidade" href="arquivos/PROTOCOLO_ENSINO_FUNDAMENTAL.pdf" target="_blank">
+                                                                    &nbsp;Ensino Fundamental
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+
+                                                </ul>
+                                            </li>
+
+                                            <li class="dropdown">
+                                                <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Educa&ccedil;&atilde;o Infantil</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                <ul class="dropdown-menu dropdownhover-right" style="left: 100%; right: auto; top:0;">
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368evb0&id=11114">
+                                                            &nbsp;CMEI Padre Giacomo
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368evb0&id=11118">
+                                                            &nbsp;CMEIC Menino Jesus
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368evb0&id=11116">
+                                                            &nbsp;CMEIC Josue Minotto
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=4dcfb59601el4d&id_cliente=43" target="_blank">
+                                                            &nbsp;Lista de Espera
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="dropdown">
+                                                <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Ensino Fundamental</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                <ul class="dropdown-menu dropdownhover-right" style="left: 100%; right: auto; top:0;">
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368evb0&id=11113">
+                                                            &nbsp;Esc. Mun. Argende Motta Prod&oacute;ssimo
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368evb0&id=11117">
+                                                            &nbsp;Esc. Mun. do Campo Primavera
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368evb0&id=11115">
+                                                            &nbsp;Esc. Mun. do Campo Eurico Pedroso de Almeida
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://leopolis.pr.gov.br/transparencia/?id_cliente=43&sessao=4dcfb59601el4d" target="_blank">
+                                                            &nbsp;Lista de Espera
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="dropdown">
+                                                <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Ensino Especial</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                <ul class="dropdown-menu dropdownhover-right" style="left: 100%; right: auto; top:0;">
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368evb0&id=110228">
+                                                            &nbsp;Esc. Mun. Maria Moratto Mendes
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="dropdown">
+                                                <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Conselhos</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                <ul class="dropdown-menu dropdownhover-right" style="left: 100%; right: auto; top:0;">
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368c1b0&id=295">
+                                                            &nbsp;Conselho Municipal de Educa&ccedil;&atilde;o
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368c1b0&id=463">
+                                                            &nbsp;Comiss&atilde;o Programa Tempo de Aprender
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368c1b0&id=296">
+                                                            &nbsp;Alimenta&ccedil;&atilde;o Escolar - CAE
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368c1b0&id=297">
+                                                            &nbsp;FUNDEB
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="dropdown">
+                                                <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Alimenta&ccedil;&atilde;o Escolar</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                <ul class="dropdown-menu dropdownhover-right" style="left: 100%; right: auto; top:0;">
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=a5796c4650aaa5&id_cliente=43" target="_blank">
+                                                            &nbsp;Card&aacute;pio
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+
+                                            <li class="dropdown">
+                                                <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="pulse">&nbsp;Transporte Escolar</span><i class="fa chevron-right-arrow arrow pull-right hidden-xs"></i><i class="fa fa-chevron-down pull-right hidden-lg hidden-md hidden-sm"></i></a>
+                                                <ul class="dropdown-menu dropdownhover-right" style="left: 100%; right: auto; top:0;">
+                                                    <li>
+                                                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368c1b0&id=474" target="_blank">
+                                                            &nbsp;Comit&ecirc;
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368vfb0&id=1443287">
+                                                    &nbsp;Auxilio Brasil - Frequ&ecirc;ncia Escolar
+                                                </a>
+                                            </li>
+
+                                        </ul>
+                                    </li>
+
+                                    <li class="dropdown">
+                                        <a class="acessibilidade" href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">SA&Uacute;DE</a>
+                                        <ul class="dropdown-menu">
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=43&sessao=b054603368uvb0&ouvidoria_saude" target="_blank">
+                                                    &nbsp;Ouvidoria Sa&uacute;de
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368hlb0">
+                                                    &nbsp;Unidades de Sa&uacute;de
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=43&sessao=96a1173c23ef96" target="_blank">
+                                                    &nbsp;Escala dos Profissionais de Sa&uacute;de
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=eed98ac76bpmee&id_cliente=43" target="_blank">
+                                                    &nbsp;Plano Municipal de Sa&uacute;de
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=eea6f1fd94rsee&id_cliente=43" target="_blank">
+                                                    &nbsp;Relat&oacute;rios de Gest&atilde;o - SA&Uacute;DE
+                                                </a>
+                                            </li>
+
+                                            <!-- <li>
+                                                <a class="acessibilidade" href="http://www.ingabyte.com.br/sistema/arquivos/43/130922130300_programacao_anual_de_saude_pas_2022_pdf.pdf" target="_blank">
+                                                    &nbsp;Programa&ccedil;&atilde;o Anual de Sa&uacute;de
+                                                </a>
+                                            </li> -->
+
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=43&sessao=a16870261ftsa1&id_cliente=43" target="_blank">
+                                                    &nbsp;Farm&aacute;cia Municipal
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=43&sessao=a16870261ftsa1&id_cliente=43" target="_blank">
+                                                    &nbsp;DIGISUS
+                                                </a>
+                                            </li>
+
+                                            <!-- <li>
+                                                <a class="acessibilidade" href="http://www.ingabyte.com.br/sistema/arquivos/43/150922163007_mapa_pdf.pdf" target="_blank">
+                                                    &nbsp;Territ&oacute;rios de atua&ccedil;&atilde;o da Aten&ccedil;&atilde;o B&aacute;sica
+                                                </a>
+                                            </li> -->
+
+                                            <li>
+                                                <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/arquivos/MAPA-INTELIGENTE.pdf" target="_blank">
+                                                    &nbsp;Delimita&ccedil;&atilde;o territorial da Aten&ccedil;&atilde;o Prim&aacute;ria
+                                                </a>
+                                            </li>
+
+                                            <li>
+                                                <!-- <a class="acessibilidade" href="http://200.150.69.170:7474/transparencia/receitaDespesaAcoesSaude" target="_blank"> -->
+                                                <a class="acessibilidade" href="http://200.150.69.172:7474/transparencia/receitaDespesaAcoesSaude" target="_blank">
+                                                    &nbsp;Percentual de Aplica&ccedil;&atilde;o na Sa&uacute;de
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=44a25f007evc44&id_cliente=43" target="_blank">
+                                                    &nbsp;Plano Municipal de Vacina&ccedil;&atilde;o Covid 19
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=2913" target="_blank">
+                                                    &nbsp;Locais de Atividades F&Iacute;sica
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368vfb0&id=1460277" target="_blank">
+                                                    &nbsp;Preven&ccedil;&atilde;o e aten&ccedil;&atilde;o &agrave; obesidade infantil
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+
+                            </div>
+
+                        </div>
+
+                    </nav>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    
+            <div class="fullWidth hidden-sm hidden-xs" style="padding:0;position:relative;">
+
+                <div id="banner_">
+
+                    <a href="#" class="snext"><i class="fa fa-arrow-circle-o-right"></i></a>
+
+                    <a href="#" class="sprev"><i class="fa fa-arrow-circle-o-left"></i></a>
+
+                </div>
+
+                <div id="bannerMain">
+
+                    <div id="slide_news">
+
+                        
+                                <a class="acessibilidade" href="#" class="">
+
+                                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/43/140623101733_20230614_jpg.jpg" title="Cidade - Panoramica" alt="Cidade - Panoramica" />
+
+                                </a>
+
+                        
+                    </div>
+
+
+
+                </div>
+
+            </div>
+
+
+
+        
+        <div class="fixWidth" style="padding: 0;">
+
+            <div class="fullWidth" id="espaco_botoes">
+
+                <div id="botoes_meio">
+
+                    <div id="botoes">
+
+                        <a class="acessibilidade" href="http://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=1675" target="_self">
+
+                            <img alt="Portal da Transpar&ecirc;ncia" src="https://www.leopolis.pr.gov.br/images/portal_transparencia.png" />
+
+                        </a>
+
+                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?index.php&sessao=7fd880bb7c3m7f&id_cliente=43" target="_blank">
+
+                            <img alt="Processos Licitat&oacute;rios" src="https://www.leopolis.pr.gov.br/images/processos_licitatorios.png" />
+
+                        </a>
+
+                        <!-- <a class="acessibilidade" href="http://200.150.69.170:7777/"> -->
+                        <a class="acessibilidade" href="http://200.150.69.172:7777/">
+
+                            <img alt="Legisla&ccedil;&atilde;o" src="https://www.leopolis.pr.gov.br/images/legislacao_municipal.png" />
+
+                        </a>
+
+                        <!--<a class="acessibilidade" href="http://leopolis.pr.gov.br/transparencia/?id_cliente=43&sessao=47bdf19b90cs47" target="_blank">-->
+                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=43&sessao=47bdf19b90cs47&id_cliente=43" target="_blank">
+
+
+                            <img alt="Concursos" src="https://www.leopolis.pr.gov.br/images/concurso_publico.png" />
+
+                        </a>
+
+                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?index.php&sessao=e3b7cc1fc4d1e3&id_cliente=43" target="_blank">
+
+                            <img alt="Boletim Oficial" src="https://www.leopolis.pr.gov.br/images/boletim_oficial.png">
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    
+
+
+    <div class="fixWidth">
+
+        <div id="geral">
+
+
+
+            <div id="corpo">
+
+                <div id="titulo_noticias">
+    <strong class="acessibilidade">AG&Ecirc;NCIA <em class="acessibilidade">DE NOT&Iacute;CIAS</em></strong>
+</div>
+<div id="ultimas_noticias">
+            <div class="item">
+            <a href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484124">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/43/tb_021226153435_whatsapp_image_20261118_at_09_35_15_2_jpeg.jpeg" alt="Prefeitura de Le&oacute;polis promove a&ccedil;&otilde;es de sa&uacute;de bucal nas escolas durante a campanha Novembro Vermelho" style="object-fit: cover; width: 100%; height: 168px;" />
+                <div class="acessibilidade chapeu_noticia">02/12/2026 - Sa&uacute;de</div>
+                <div class="acessibilidade titulo_noticia">Prefeitura de Le&oacute;polis promove a&ccedil;&otilde;es de sa&uacute;de bucal nas escolas durante a campanha Novembro Vermelho</div>
+                <div class="acessibilidade resumo_noticia">Iniciativa do Programa Sa&uacute;de na Escola (PSE) refor&ccedil;a a import&acirc;ncia da preven&ccedil;&atilde;o do c&acirc;ncer de boca e dos cuidados com a higiene bucal entre crian&ccedil;as e adolescentes.
+
+&nbsp;
+
+A Prefeitura Municipal de Le&oacute;polis, por meio da Secretaria Municipal...</div>
+            </a>
+        </div>
+            <div class="item">
+            <a href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368vfb0&id=1484125">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/43/tb_021226154252_0d9b60cf74b14bc0830ec722769e8bc5_jpg.jpg" alt="Projetos educacionais do Programa A Uni&atilde;o Faz a Vida celebram encerramento em Jandin&oacute;polis" style="object-fit: cover; width: 100%; height: 168px;" />
+                <div class="acessibilidade chapeu_noticia">02/12/2026 - Educa&ccedil;&atilde;o e Cultura</div>
+                <div class="acessibilidade titulo_noticia">Projetos educacionais do Programa A Uni&atilde;o Faz a Vida celebram encerramento em Jandin&oacute;polis</div>
+                <div class="acessibilidade resumo_noticia">Na segunda-feira, 30 de novembro de 2026, foram realizadas as atividades de encerramento dos projetos &ldquo;A Fus&atilde;o da Vida: O Campo e a Cidade&rdquo;, desenvolvido pela Escola Eurico Pedroso de Almeida, e &ldquo;Crian&ccedil;a Protegida &eacute; Crian&ccedil;a Prevenida&rdquo;,...</div>
+            </a>
+        </div>
+            <div class="item">
+            <a href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483748">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/43/tb_121126164703_20261110rf39948_jpg.jpg" alt="Secretaria Municipal de Sa&uacute;de realiza a&ccedil;&atilde;o especial do Novembro Azul em Le&oacute;polis" style="object-fit: cover; width: 100%; height: 168px;" />
+                <div class="acessibilidade chapeu_noticia">12/11/2026 - Sa&uacute;de</div>
+                <div class="acessibilidade titulo_noticia">Secretaria Municipal de Sa&uacute;de realiza a&ccedil;&atilde;o especial do Novembro Azul em Le&oacute;polis</div>
+                <div class="acessibilidade resumo_noticia">A Prefeitura Municipal de Le&oacute;polis, por meio da Secretaria Municipal de Sa&uacute;de, realizou na tarde de ter&ccedil;a-feira (10 de novembro), uma a&ccedil;&atilde;o especial em alus&atilde;o ao Novembro Azul, campanha dedicada &agrave; conscientiza&ccedil;&atilde;o sobre a sa&uacute;de do...</div>
+            </a>
+        </div>
+            <div class="item">
+            <a href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483746">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/43/tb_121126163326_20261109rf39972_jpg.jpg" alt="Prefeitura de Le&oacute;polis executa primeira etapa de recapeamento em CBUQ em parceria com o Governo do Estado" style="object-fit: cover; width: 100%; height: 168px;" />
+                <div class="acessibilidade chapeu_noticia">11/11/2026 - Planejamento e Infraestrutura</div>
+                <div class="acessibilidade titulo_noticia">Prefeitura de Le&oacute;polis executa primeira etapa de recapeamento em CBUQ em parceria com o Governo do Estado</div>
+                <div class="acessibilidade resumo_noticia">A Prefeitura Municipal de Le&oacute;polis por meio da Secretaria de Planejamento e Infraestrutura (SEMPI), est&aacute; executando os servi&ccedil;os de recapeamento asf&aacute;ltico em Concreto Betuminoso Usinado a Quente (CBUQ) em vias urbanas do munic&iacute;pio. A obra &eacute; fruto de uma...</div>
+            </a>
+        </div>
+            <div class="item">
+            <a href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483744">
+                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/43/tb_121126161225_20261103rf39968_jpg.jpg" alt="Prefeitura de Le&oacute;polis realiza entrega oficial de tr&ecirc;s novos ve&iacute;culos para as &aacute;reas de Esporte e Sa&uacute;de" style="object-fit: cover; width: 100%; height: 168px;" />
+                <div class="acessibilidade chapeu_noticia">10/11/2026 - Sa&uacute;de</div>
+                <div class="acessibilidade titulo_noticia">Prefeitura de Le&oacute;polis realiza entrega oficial de tr&ecirc;s novos ve&iacute;culos para as &aacute;reas de Esporte e Sa&uacute;de</div>
+                <div class="acessibilidade resumo_noticia">Na &uacute;ltima ter&ccedil;a-feira 10 de novembro, a Prefeitura Municipal de Le&oacute;polis realizou no Centro de Conviv&ecirc;ncia, a entrega oficial de tr&ecirc;s novos ve&iacute;culos destinados ao fortalecimento dos servi&ccedil;os p&uacute;blicos municipais. Na ocasi&atilde;o foi realizada a...</div>
+            </a>
+        </div>
+    </div>
+<a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368n5b0" id="ver_todas_noticias">VER TODAS <em class="acessibilidade">AS NOT&Iacute;CIAS</em></a>
+<div id="titulo_informativos">
+    <strong class="acessibilidade">INFORMATIVOS <em class="acessibilidade">AO CIDAD&Atilde;O</em></strong>
+</div>
+<div id="informativos">
+                        <a class="acessibilidade" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/261126162329_imunizacao_no_parana_pdf.pdf" target="_blank" title="IMUNIZA&Ccedil;&Atilde;O NO PARANA">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="IMUNIZA&Ccedil;&Atilde;O NO PARANA" /><br> -->
+                IMUNIZA&Ccedil;&Atilde;O NO PARANA            </a>
+                        <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=3204" target="_parent" title="ESTAGIÁRIOS">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="ESTAGIÁRIOS" /><br> -->
+                ESTAGIÁRIOS            </a>
+                        <a class="acessibilidade" href="https://prefeitura.pages.dev" target="_parent" title="COMUNICA&Ccedil;&Atilde;O">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="COMUNICA&Ccedil;&Atilde;O" /><br> -->
+                COMUNICA&Ccedil;&Atilde;O            </a>
+                        <a class="acessibilidade" href="https://radardatransparencia.atricon.org.br/" target="_blank" title="RADAR TRANSP. P&Uacute;BLICA">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="RADAR TRANSP. P&Uacute;BLICA" /><br> -->
+                RADAR TRANSP. P&Uacute;BLICA            </a>
+                                        <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=3327" target="_parent" title="IMPOSTO TERRITORIAL RURAL">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="IMPOSTO TERRITORIAL RURAL" /><br> -->
+                IMPOSTO TERRITORIAL RURAL            </a>
+                        <a class="acessibilidade" href="https://form.jotform.com/pmleopolispr/iluminacao-publica" target="_parent" title="ILUMINA&Ccedil;&Atilde;O P&Uacute;BLICA">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="ILUMINA&Ccedil;&Atilde;O P&Uacute;BLICA" /><br> -->
+                ILUMINA&Ccedil;&Atilde;O P&Uacute;BLICA            </a>
+                        <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=4172" target="_parent" title="ELEIÇÃO CONSELHO TUTELAR">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="ELEIÇÃO CONSELHO TUTELAR" /><br> -->
+                ELEIÇÃO CONSELHO TUTELAR            </a>
+                        <a class="acessibilidade" href="http://200.150.69.172:7777/ecadigital/" target="_parent" title="ECA DIGITAL">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="ECA DIGITAL" /><br> -->
+                ECA DIGITAL            </a>
+                        <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=446" target="_parent" title="TRIBUTA&Ccedil;&Atilde;O">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/231120092650_document_png.png" alt="TRIBUTA&Ccedil;&Atilde;O" /><br> -->
+                TRIBUTA&Ccedil;&Atilde;O            </a>
+                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=43&sessao=f024bff05902f0" target="_parent" title="ACESSO A INFORMA&Ccedil;&Atilde;O">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="ACESSO A INFORMA&Ccedil;&Atilde;O" /><br> -->
+                ACESSO A INFORMA&Ccedil;&Atilde;O            </a>
+                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=b054603368uvb0&id_cliente=43" target="_parent" title="OUVIDORIA GERAL">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="OUVIDORIA GERAL" /><br> -->
+                OUVIDORIA GERAL            </a>
+                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?index.php&sessao=f0ae39ec29bff0&id_cliente=43" target="_parent" title="BOLSA FAMILIA">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="BOLSA FAMILIA" /><br> -->
+                BOLSA FAMILIA            </a>
+                        <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=532" target="_parent" title="LINKS UTEIS">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/070617161720_linksuteis_jpg.jpg" alt="LINKS UTEIS" /><br> -->
+                LINKS UTEIS            </a>
+                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?index.php&sessao=fb750f7ac616fb&id_cliente=43" target="_parent" title="ENDERE&Ccedil;OS E TELEFONES">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/" alt="ENDERE&Ccedil;OS E TELEFONES" /><br> -->
+                ENDERE&Ccedil;OS E TELEFONES            </a>
+                        <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ixb0&id=1675" target="_parent" title="TRANSPARÊNCIA">
+                <!-- <img src="https://www.controlemunicipal.com.br/inga/sistema/arquivos/43/231120091253_rent_png.png" alt="TRANSPARÊNCIA" /><br> -->
+                TRANSPARÊNCIA            </a>
+    </div>
+<div class="row">
+    <div class="col-md-6">
+        <div class="titulo_galerias">
+            <strong class="acessibilidade">GALERIA <em class="acessibilidade">DE EVENTOS</em></strong>
+            <a href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368z5b0" class="acessibilidade ver_todas">VER TODOS</a>
+        </div>
+            </div>
+    <div class="col-md-6">
+        <div class="titulo_galerias">
+            <strong class="acessibilidade">GALERIA <em class="acessibilidade">DE OBRAS</em></strong>
+            <a href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368obb0" class="acessibilidade ver_todas">VER TODOS</a>
+        </div>
+                    <a class="galeria_item" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ovb0&id=3528" title="Pavimenta&ccedil;&atilde;o com blocos sextavados de concreto Estrada Jandin&oacute;polis - IJ001">
+                <div id="banner_principal" class="carousel slide col-lg-12 col-md-12 col-sm-12 col-xs-12" data-ride="carousel" style="padding: 0">
+                    <div class="carousel-inner" style="position: relative;width: 100%;overflow: hidden;height: 185px">
+                        <div class="item   no-padding destaqueNoticia" style="height:522px; position: relative; width: 100%;display: block;top: -105px">
+                            <img class="img-responsive" style="width: 100%; height: auto;" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/43/gd_140426094439_tc00000_jpg.JPG" alt="Pavimenta&ccedil;&atilde;o com blocos sextavados de concreto Estrada Jandin&oacute;polis - IJ001" />
+                        </div>
+                    </div>
+                    <a class="acessibilidade galeria_item" href="https://www.leopolis.pr.gov.br/index.php?sessao=b054603368ovb0&id=3528" title="Pavimenta&ccedil;&atilde;o com blocos sextavados de concreto Estrada Jandin&oacute;polis - IJ001">
+                        Pavimenta&ccedil;&atilde;o com blocos sextavados de concreto Estrada Jandin&oacute;polis - IJ001                    </a>
+                </div>
+            </a>
+            </div>
+</div>
+            </div>
+
+
+
+        </div>
+
+    </div>
+
+
+
+    <div style="clear: both;"></div>
+
+
+
+    
+
+
+    <div id="rodape_geral">
+
+        <div id="rodape_horario">
+
+            <p style="text-align: center; color: #FFFFFF;">
+
+                <span class="acessibilidade" style="color: #fcc700; text-transform: uppercase; font-weight: bold;">Hor&aacute;rio de Atendimento:</span>
+
+                <span class="acessibilidade">Segunda &agrave; Sexta-Feira, das 7:30 &agrave;s 11:30 - 13:00 &agrave;s 17:00</span><span class="hidden-xs"> - </span><br class="visible-xs">
+
+                <span class="acessibilidade" style="color: #fcc700; text-transform: uppercase; font-weight: bold;">Data da &uacute;ltima atualiza&ccedil;&atilde;o:</span>
+
+                <span class="acessibilidade">03/12/2026 20:30:09</span>
+
+            </p>
+
+        </div>
+
+
+
+        <div class="row" id="rodape">
+
+            <div class=" acessibilidade col-md-4 col-xs-12">
+
+                <a class="acessibilidade" href="https://www.leopolis.pr.gov.br" id="logo_rodape">
+
+                    <img src="https://www.leopolis.pr.gov.br/images/logo_rodape.png" />
+
+                </a>
+
+            </div>
+
+            <div class="col-md-6 col-xs-12">
+
+                <div id="info_rodape">
+
+                    <p class="acessibilidade"><i class="fa fa-map-marker"></i> Rua Pedro Domingues de Souza, 374 - Centro - CEP: 86330-112 - LE&Oacute;POLIS - Paran&aacute;</p>
+
+                    <p>
+
+                        <i class="fa fa-phone"></i>
+
+                        <span class="acessibilidade">0800 043 0063</span>
+
+                        <i class="fa fa-envelope" style="margin-left: 20px;"></i>
+
+                        <span class="acessibilidade">prefeitura@leopolis.pr.gov.br</span>
+
+                    </p>
+
+                    <p>
+
+                        <bold class="acessibilidade" style="color:#FFFFFF" ;>CNPJ:</bold> <span class="acessibilidade">75.388.850/0001-08</span>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-2 col-xs-12">
+
+                <div id="inga_rodape">
+
+                    <a class="acessibilidade" href="http://ingadigital.com.br" target="_blank">
+
+                        <img src="https://www.leopolis.pr.gov.br/images/logo_inga.png" />
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="modal-holerite" tabindex="-1" role="dialog" aria-labelledby="modal-holeriteLabel" aria-hidden="true" style="z-index: 999999;">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modal-holeriteLabel">Hollerith Online</h5>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        <!-- <a class="acessibilidade" href="http://200.150.69.170:7474/esportal/esportalprincipal.index.logic?l=true" target="_blank"> -->
+                        <a class="acessibilidade" href="https://leopolispr.equiplano.com.br:7300/esportal/esportalprincipal.index.logic?l=true" target="_blank">
+                            <i class="fa fa-external-link"></i>&nbsp;Hollerith Online
+                        </a>
+                    </p>
+                    <p>
+                        <a class="acessibilidade" href="https://www.leopolis.pr.gov.br/arquivos/HollerithOnline-2021.pdf" target="_blank">
+                            <i class="fa fa-external-link"></i>&nbsp;Como acessar
+                        </a>
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.leopolis.pr.gov.br/cookie/caixa.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1798 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Cafezal Do Sul</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de CAFEZAL DO SUL, CAFEZAL DO SUL" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="https://www.pmcafezaldosul.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.cafezaldosul.pr.gov.br//assets/images/favicon.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br//assets/css/inga_css.css" />
+
+  <link href="https://www.cafezaldosul.pr.gov.br//assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://www.cafezaldosul.pr.gov.br//assets/css/animate.min.css" rel="stylesheet">
+  <link href="https://www.cafezaldosul.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css" rel="stylesheet">
+
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href=" https://fonts.cdnfonts.com/css/br-cobane " rel="stylesheet">
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br/assets/css/conteudo-interno.css" />
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.cafezaldosul.pr.gov.br//cookie/style.css">
+
+
+  <!-- UIkit CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.23.11/dist/css/uikit.min.css" />
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.23.11/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.23.11/dist/js/uikit-icons.min.js"></script>
+
+
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.cafezaldosul.pr.gov.br/assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.cafezaldosul.pr.gov.br/assets/css/claro.css" title="1">
+
+  <!-- ACESSIBILIDADE -->
+</head>
+
+<body>
+  <header>
+    <div class="cookies-container" id="cookie">
+  <div class="container">
+    <div class="cookies-content">
+
+      <div>
+        <p class="info-cookie"> Este site ultiliza cookies e outras tecnologias semelhantes para
+          melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+          a politica de privacidade?</p>
+      </div>
+      <div class="cookies-pref">
+        <button class="cookies-save btn btn-warning">Sim</button>
+        <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+      </div>
+      <div class="politica">
+        <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+      </div>
+
+    </div>
+  </div>
+</div><div class="contole-topo">
+    <div class="container container-topo ">
+        <div class="controle-logo-img">
+            <a href="https://www.cafezaldosul.pr.gov.br//index.php">
+                <img src=" https://www.cafezaldosul.pr.gov.br//assets/images/topocafezal.png" style="width:223px; heigh: 87px;"  alt="Logo-cafezal"
+                    class="logo-img-cafezal"> 
+            </a>
+        </div>
+        <div class="fundo-topo">
+            <a href="#offcanvas-flip" style="text-decoration: none;" class="control-link" uk-toggle>
+                <img src="https://www.cafezaldosul.pr.gov.br//assets/images/acessibilidade.svg" class="logo-img">
+                <p class="topo-control acessibilidade">Acessibilidade</p>
+            </a>
+
+            <span class="divisoria">|</span>
+
+            <a href="http://www.cafezaldosul.pr.gov.br//index.php?sessao=115499dbbbma11" class="control-link"
+                target="_blank" style="text-decoration: none;">
+                <img src="https://www.cafezaldosul.pr.gov.br//assets/images/mapa-do-site.svg" class="logo-img">
+                <p class="topo-control acessibilidade">Mapa do Site</p>
+            </a>
+
+            <span class="divisoria">|</span>
+
+            <span class="dropVlibras">
+                <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                    <img class="img-libras" src="https://www.cafezaldosul.pr.gov.br//assets/images/libras.svg" alt="Libras">
+                </a>
+                <div class="dropVlibras-content">
+                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                        <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                    </a>
+                    <p class="infoVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser
+                            acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                    </p>
+                </div>
+            </span>
+            <span class="divisoria">|</span>
+
+            <div class="texto-botao acessibilidade">
+                <button class="btnA" onClick="fonte('a');">A+</button>
+                <button class="btnA" onClick="fonte('d');">A-</button>
+            </div>
+
+            <span class="divisoria">|</span>
+
+            <button class="btnC" id="contrast"><img class="img-contraste acessibilidade"
+                    src="https://www.cafezaldosul.pr.gov.br//assets/images/contraste.svg" alt=""></button>
+        </div>
+    </div>
+</div><div class="controle-img">
+    <div class="container container-topo-img ">
+
+        <div class="controle-images">
+            <a href="https://www.cafezaldosul.pr.gov.br/">
+                <img src=" https://www.cafezaldosul.pr.gov.br//assets/images/topocafezal.png" alt="Logo-cafezal" class="logo-cafezal" loading="lazy">
+            </a>
+
+            <img src=" https://www.cafezaldosul.pr.gov.br//assets/images/img-fundo-topo.png" alt="Logo-cafezal" class="logo-fundo">
+
+            <a href="#offcanvas-flip" class="menu-class" uk-toggle>
+                <img src="https://www.cafezaldosul.pr.gov.br//assets/images/menu.svg" alt="Logo-cafezal" class="logo-menu">
+            </a>
+        </div>
+    </div>
+</div>
+
+<div id="offcanvas-flip" uk-offcanvas="flip: true; overlay: true">
+    <div class="uk-offcanvas-bar">
+        <button class="uk-offcanvas-close" type="button" uk-close></button>
+        <hr style="margin-top: 10px;">
+        <div class="controle-logo-toggle">
+            <img src=" https://www.cafezaldosul.pr.gov.br//assets/images/cafezal-toggle.png " alt="Logo-cafezal" class="logo-toggle">
+        </div>
+        <nav class="navbar-canva navbar-default-offcanva">
+
+            <div class="dropdown no-padding acessibilidade" id="bs-example-navbar-collapse-1">
+
+                <ul class="nav navbar-nav-canva menu-topo">
+
+                    <div class="controle-menu-offcanva">
+                        <!-- Gestão Atual -->
+                        <li class="dropdown">
+                            <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368n5b0" class="menu-link acessibilidade dropdown-toggle"
+                                role="button" aria-haspopup="true" aria-expanded="false" style="text-decoration: none;">
+                                NOTÍCIAS
+                                <img id="seta-noticias" src="https://www.cafezaldosul.pr.gov.br//assets/images/seta-amarelo.svg"
+                                    style="width: 15px;" alt="Seta para baixo">
+                            </a>
+                        </li>
+
+
+                        <li class="dropdown">
+                            <a href="#" class="menu-link acessibilidade dropdown-toggle" data-toggle="dropdown"
+                                role="button" aria-haspopup="true" aria-expanded="false" style="text-decoration: none;">
+                                SECRETARIAS<i class="fa fa-chevron-down pull-right"></i>
+                                <img id="seta-verde" src="https://www.cafezaldosul.pr.gov.br//assets/images/seta-verde.svg"
+                                    style="width: 15px;" alt="Seta para baixo">
+                            </a>
+                            <ul class="dropdown-menu dropdown-canva">
+                                                                    <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4216">
+                                            Administra&ccedil;&atilde;o e Chefe de Gabinete                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=3134">
+                                            Agricultura, Meio Ambiente e Turismo                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=3132">
+                                            Assist&ecirc;ncia Social                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4054">
+                                            Assuntos Estrat&eacute;gicos                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4052">
+                                            Comunica&ccedil;&atilde;o Social                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=3133">
+                                            Educa&ccedil;&atilde;o e Cultura                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4059">
+                                            Esportes e Lazer                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=3130">
+                                            Fazenda                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4191">
+                                            Mulher, Igualdade Racial e Pessoa Idosa                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4029">
+                                            Planejamento                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=3131">
+                                            Sa&uacute;de                                        </a>
+                                  
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade canva_p"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4055">
+                                            Servi&ccedil;os p&uacute;blicos e Rodovi&aacute;rios                                         </a>
+                                  
+                            </li>
+                                            </ul>
+                </li>
+
+                <!-- Município -->
+                <!-- <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button"
+                                aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                data-animations="zoomIn">
+                                O Município<i class="fa fa-chevron-down pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=1674">
+                                                Dados do Munic&iacute;pio                                            </a>
+                                        <li role="separator" class="divider"></li>
+                                </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=1673">
+                                                Hino Municipal                                            </a>
+                                        <li role="separator" class="divider"></li>
+                                </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=1675">
+                                                Sobre o Munic&iacute;pio                                            </a>
+                                        <li role="separator" class="divider"></li>
+                                </li>
+                                                    </ul>
+                    </li> -->
+
+                <!-- Secretarias -->
+
+
+                <!-- Serviços -->
+                <li class="acessbilidade dropdown">
+                    <a href="#" class="menu-link acessibilidade dropdown-toggle" data-toggle="dropdown" role="button"
+                        aria-haspopup="true" aria-expanded="false" style="text-decoration: none;">
+                        SERVIÇOS <i class="fa fa-chevron-down pull-right" aria-hidden="true"></i>
+                        <img id="seta-azul" src="https://www.cafezaldosul.pr.gov.br//assets/images/seta-azul.svg" style="width: 15px;"
+                            alt="Seta para baixo">
+                    </a>
+                    <ul class="dropdown-menu dropdown-canva">
+                                                    <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368d1b0">Boletim Oficial</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368csb0">Concursos</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368csb0">Concursos/PSS</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368eqb0">Enquetes</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368t1b0">Notificações</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368uvb0">Ouvidoria</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ppb0">Papéis de Parede</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368pdb0">Plano Diretor</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368xwb0">Secretarias</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368hlb0">Unidades de Saúde</a>
+                            </li>
+                     
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368h7b0">Avisos Públicos</a>
+                            </li>
+                         
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                            </li>
+                         
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368fyb0">Multimídia</a>
+                            </li>
+                         
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ppb0">Papéis de Parede</a>
+                            </li>
+                         
+
+                                                        <li>
+                                <a class="acessibilidade canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368xab0">Telefones Úteis</a>
+                            </li>
+                         
+
+                                                        <li>
+                                <a class="acessibilidade canva_p" href="https://cafezaldosul.eloweb.net/WebEloAlvaraOnline/" target="_blank">
+                                    Alvar&aacute; OnLine</a>
+                            </li>
+                           
+
+                                                        <li>
+                                <a class="acessibilidade canva_p" href="https://cafezaldosul.eloweb.net/portal-contribuinte/" target="_blank">
+                                    D&eacute;bitos e Certid&otilde;es</a>
+                            </li>
+                           
+
+                                                        <li>
+                                <a class="acessibilidade canva_p" href="https://webmail.cafezaldosul.pr.gov.br/" target="_blank">
+                                    E-mails</a>
+                            </li>
+                           
+
+                                                        <li>
+                                <a class="acessibilidade canva_p" href="https://cafezaldosul.eloweb.net/portaltransparencia/leiseatos-geral/geral" target="_blank">
+                                    Legisla&ccedil;&atilde;o</a>
+                            </li>
+                           
+
+                                                        <li>
+                                <a class="acessibilidade canva_p" href="https://cafezaldosul.eloweb.net/portaltransparencia/licitacoes" target="_blank">
+                                    Licita&ccedil;&otilde;es</a>
+                            </li>
+                           
+
+                                                        <li>
+                                <a class="acessibilidade canva_p" href="https://cafezaldosul.iss.elotech.com.br/home" target="_blank">
+                                    NFS-e</a>
+                            </li>
+                           
+
+                                                </ul>
+                </li>
+
+                <!-- Imprensa -->
+                <li class="acessbilidade dropdown">
+                    <a href="https://cafezaldosul.eloweb.net/portaltransparencia/1/" target="_blank" class="menu-link acessibilidade dropdown-toggle"  role="button"
+                        aria-haspopup="true" aria-expanded="false" style="text-decoration: none;">
+                        TRANSPARÊNCIA <i class="fa fa-chevron-down pull-right" aria-hidden="true"></i>
+                        <img id="seta-vermelho" src="https://www.cafezaldosul.pr.gov.br//assets/images/seta-vermelho.svg"
+                            style="width: 15px;" alt="Seta para baixo">
+                    </a>
+                </li>
+
+                <!-- Contato -->
+                <li class="acessbilidade dropdown">
+                    <a href="#" class="menu-link acessibilidade dropdown-toggle" data-toggle="dropdown" role="button"
+                        aria-haspopup="true" aria-expanded="false" style="text-decoration: none;">
+                        CONTATO <i class="fa fa-chevron-down pull-right" aria-hidden="true"></i>
+                        <img id="seta-azul-escuro" src="https://www.cafezaldosul.pr.gov.br//assets/images/seta-azul-escuro.svg"
+                            style="width: 15px;" alt="Seta para baixo">
+                    </a>
+                    <ul class="dropdown-menu dropdown-canva acessibilidade">
+                            <li>
+                                <a class="canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ctb0">Fale
+                                    Conosco</a>
+                            </li>
+                            
+                            <li><a class="canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368fpb0">Fale
+                                    com o Prefeito</a></li>
+                                    
+                            <li> <a class="canva_p"
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368uvb0">Ouvidoria</a>
+                            </li>
+                      
+                    </ul>
+                </li>
+                </ul>
+            </div> <!-- /.navbar-collapse -->
+        </nav>
+        <!-- /.navbar -->
+    </div>
+</div>
+</div>
+</div>
+
+
+
+<style>
+    .uk-offcanvas-bar {
+        background: #0B4C4E;
+    }
+
+    .logo-toggle {
+        width: 170px;
+        border-radius: 50%;
+        border: 10px solid #ECECD5;
+        background: #ECECD5;
+    }
+
+    .controle-logo-toggle {
+        display: flex;
+        justify-content: center;
+    }
+
+    .uk-offcanvas-close {
+        background: red;
+        border-radius: 20px;
+    }
+
+    .uk-offcanvas-close svg line {
+        stroke: white !important;
+    }
+</style><div class="fundo_logo acessibilidade">
+    <div class="container no-padding">
+        <div class="controle-menu">
+            <nav class="navbar navbar-default">
+
+
+                <div class="responsivo navbar-header hidden-lg hidden-sm hidden-md menuResponsivo">
+                    <button type="button" class="navbar-toggle collapsed bnt_responsivo" data-toggle="collapse"
+                        data-target="#bs-example-navbar-collapse-2" aria-expanded="false">
+                        <i class="fa fa-bars" aria-hidden="true"></i>
+                        <span class="t_menu">MENU SITE</span>
+                    </button>
+                </div>
+
+
+                <div class="dropdown collapse navbar-collapse no-padding acessibilidade"
+                    id="bs-example-navbar-collapse-2">
+                    <ul class="nav navbar-nav menu-topo-nav">
+
+                        <!-- Home -->
+                        <li class="dropdown home hidden-xs">
+                            <a href="https://www.cafezaldosul.pr.gov.br/">
+                                <img src="https://www.cafezaldosul.pr.gov.br//assets/images/home.png" alt="Home">
+                            </a>
+                        </li>
+
+
+                        <!-- Gestão Atual -->
+                        <li class="dropdown">
+                         <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368n5b0" target="_blank"
+                            class="acessibilidade" type="button">
+                            NOTÍCIAS <i class="fa fa-chevron-down pull-right" aria-hidden="true"></i>
+                        </a>
+                
+                        </li>
+
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button"
+                                aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                data-animations="zoomIn">
+                                SECRETARIAS<i class="fa fa-chevron-down pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                    <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4216">
+                                            Administra&ccedil;&atilde;o e Chefe de Gabinete                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=3134">
+                                            Agricultura, Meio Ambiente e Turismo                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=3132">
+                                            Assist&ecirc;ncia Social                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4054">
+                                            Assuntos Estrat&eacute;gicos                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4052">
+                                            Comunica&ccedil;&atilde;o Social                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=3133">
+                                            Educa&ccedil;&atilde;o e Cultura                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4059">
+                                            Esportes e Lazer                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=3130">
+                                            Fazenda                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4191">
+                                            Mulher, Igualdade Racial e Pessoa Idosa                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4029">
+                                            Planejamento                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=3131">
+                                            Sa&uacute;de                                        </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                                <li>
+                                        <a class="acessibilidade"
+                                            href="https://www.cafezaldosul.pr.gov.br/index.php?sessao=b054603368svb0&id=4055">
+                                            Servi&ccedil;os p&uacute;blicos e Rodovi&aacute;rios                                         </a>
+                                    <li role="separator" class="divider"></li>
+                            </li>
+                                                </ul>
+                    </li>
+
+                    <!-- Município -->
+                    <!-- <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button"
+                                aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                data-animations="zoomIn">
+                                O Município<i class="fa fa-chevron-down pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=1674">
+                                                Dados do Munic&iacute;pio                                            </a>
+                                        <li role="separator" class="divider"></li>
+                                </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=1673">
+                                                Hino Municipal                                            </a>
+                                        <li role="separator" class="divider"></li>
+                                </li>
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=1675">
+                                                Sobre o Munic&iacute;pio                                            </a>
+                                        <li role="separator" class="divider"></li>
+                                </li>
+                                                    </ul>
+                    </li> -->
+
+                    <!-- Secretarias -->
+
+
+                    <!-- Serviços -->
+                    <li class="acessbilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">
+                            SERVIÇOS <i class="fa fa-chevron-down pull-right" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                                                            <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368d1b0">Boletim Oficial</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368csb0">Concursos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368csb0">Concursos/PSS</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368dwb0">Downloads</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368eqb0">Enquetes</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368t1b0">Notificações</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368uvb0">Ouvidoria</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ppb0">Papéis de Parede</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368pdb0">Plano Diretor</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368xwb0">Secretarias</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368hlb0">Unidades de Saúde</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368h7b0">Avisos Públicos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368fyb0">Multimídia</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ppb0">Papéis de Parede</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368xab0">Telefones Úteis</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://cafezaldosul.eloweb.net/WebEloAlvaraOnline/" target="_blank">
+                                        Alvar&aacute; OnLine</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://cafezaldosul.eloweb.net/portal-contribuinte/" target="_blank">
+                                        D&eacute;bitos e Certid&otilde;es</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://webmail.cafezaldosul.pr.gov.br/" target="_blank">
+                                        E-mails</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://cafezaldosul.eloweb.net/portaltransparencia/leiseatos-geral/geral" target="_blank">
+                                        Legisla&ccedil;&atilde;o</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://cafezaldosul.eloweb.net/portaltransparencia/licitacoes" target="_blank">
+                                        Licita&ccedil;&otilde;es</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://cafezaldosul.iss.elotech.com.br/home" target="_blank">
+                                        NFS-e</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                        </ul>
+                    </li>
+
+
+                    <li class="acessbilidade dropdown">
+                        <a href="https://cafezaldosul.eloweb.net/portaltransparencia/1/" target="_blank"
+                            class="acessibilidade" type="button">
+                            TRANSPARÊNCIA <i class="fa fa-chevron-down pull-right" aria-hidden="true"></i>
+                        </a>
+                    </li>
+
+                    <!-- Contato -->
+                    <li class="acessbilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">
+                            CONTATO <i class="fa fa-chevron-down pull-right" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu acessibilidade">
+                            <li>
+                                <a
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ctb0">Fale
+                                    Conosco</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+
+
+                            <li><a
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368fpb0">Fale
+                                    com o Prefeito</a></li>
+
+                            <li role="separator" class="divider"></li>
+
+                            <li> <a
+                                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368uvb0">Ouvidoria</a>
+                            </li>
+                        </ul>
+                    </li>
+                    </ul>
+                </div> <!-- /.navbar-collapse -->
+            </nav>
+            <!-- /.navbar -->
+        </div>
+
+
+    </div><!-- /.controle-menu -->
+
+
+</div> <!-- /.container -->
+
+</div> <!-- /.fundo_logo -->  </header>
+  <div class="conteudo-interno">
+    <style>
+	.fundo-popup{
+    padding-right: 0 !important;
+}
+
+.modal-content{
+    border: none; 
+    box-shadow: none;
+    background: transparent; 
+    text-align: center;
+}
+
+.img-responsive{
+    width: 100%; 
+    padding-top: 35px;
+    padding-right: 30px;
+}
+
+.close{
+    font-size: 35px; 
+    color: #fff;
+    opacity: 1;
+    background-color: red !important; 
+    border-radius: 20px; 
+    width: 35px; 
+    height: 35px; 
+    position: absolute; 
+    right: 0; 
+    z-index: 1;
+}
+</style>
+
+	
+    <div class="fundo-popup modal fade" id="popup-modal_1" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="container-modal modal-dialog">
+            <div class="conteudo-modal modal-content">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <a href="#" target="_blank">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/100626113010_copia_de_das_19h_as_22h_1_png.png" class="img-responsive">
+                </a>
+            </div>
+        </div>
+    </div>
+
+  		
+    <div class="fundo-popup modal fade" id="popup-modal_2" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="container-modal modal-dialog">
+            <div class="conteudo-modal modal-content">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <a href="#" target="_blank">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/300726084631_iptu_instagram_png.png" class="img-responsive">
+                </a>
+            </div>
+        </div>
+    </div>
+
+  		
+    <div class="fundo-popup modal fade" id="popup-modal_3" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="container-modal modal-dialog">
+            <div class="conteudo-modal modal-content">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <a href="#" target="_blank">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/280726143332_1_png.png" class="img-responsive">
+                </a>
+            </div>
+        </div>
+    </div>
+
+  	<div class="controle-pesquisa">
+    <div class="container container-pesquisa">
+        <div class="controle-fundo-pesquisa">
+            <div class="buscar-pesquisa">
+                <h1 class="titulo-pesquisa">O QUE VOCÊ <strong>PRECISA?</strong></h1>
+            </div>
+
+
+
+            <div class="controle-lupa">
+                <div class="pesquisa">
+                    <form class="form-pesquisa" name="buscanews"
+                        action="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368bxb0"
+                        method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+
+                        <div class="barra_pesquisa">
+                            <input type="text" class="acessibilidade placeholder1" id="ipt-pesquisa"
+                                placeholder="PESQUISE AQUI" name="busca" value=""
+                                title="Campo de pesquisa">
+                            <button type="submit" class="btn-lupa" aria-label="Buscar">
+                                <img class="img_lupa" src="https://www.cafezaldosul.pr.gov.br//assets/images/pesquisa.svg" alt="Lupa">
+                                <span class="buscar">BUSCAR</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-acesso">
+    <div class="container container-acesso no-padding">
+        <div class="controle-acesso-rapido">
+            <h1 class="acesso_p">ACESSO <strong>RÁPIDO</strong></h1>
+            <div class="divisor"></div>
+        </div>
+    </div>
+</div>
+
+<div class="controle-botoes">
+    <div class="container no-padding">
+        <div class="acesso-rapido">
+
+            <a href="https://cafezaldosul.eloweb.net/portaltransparencia/1/" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/portal-transparencia.svg " alt="Diário" class="img-responsiva">
+                <p class="control-acesso-rapido acessibilidade">PORTAL DA <strong>TRANSPARÊNCIA </strong></p>
+            </a>
+
+            <a href="https://imprensaoficialmunicipal.com.br/cafezal_do_sul" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/atos-oficiais.svg " alt="Diário" class="img-responsiva">
+                <p class="control-acesso-rapido acessibilidade">ATOS <strong>OFICIAIS </strong></p>
+            </a>
+
+            <a href="https://cafezaldosul.eloweb.net/portaltransparencia/1/licitacoes" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/contratos-licitacoes.svg " alt="Diário" class="img-responsiva">
+                <p class="control-acesso-rapido acessibilidade">CONTRATOS E<strong>LICITAÇÕES </strong></p>
+            </a>
+
+            <a href="https://cafezaldosul.eloweb.net/protocolo/1/aberturaProcessoExterno" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/solicitacoes.svg " alt="Diário" class="img-responsiva">
+                <p class="control-acesso-rapido acessibilidade">SOLICITAÇÕES DE<strong>SERVIÇOS </strong></p>
+            </a>
+
+            <a href="https://cafezaldosul.eloweb.net/portal-contribuinte/inicio" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/iptu.svg " alt="Diário" class="img-responsiva">
+                <p class="control-acesso-rapido acessibilidade">2ª VIA<strong>IPTU</strong></p>
+            </a>
+
+            <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368csb0" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/concursos-cafezal.svg " alt="Diário" class="img-responsiva">
+                <p class="control-acesso-rapido acessibilidade">SELEÇÕES E<strong>CONCURSOS </strong></p>
+            </a>
+
+            <a href="https://cafezaldosul.oxy.elotech.com.br/iss/home" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/nota_fiscal.svg " alt="Diário" class="img-responsiva">
+                <p class="control-acesso-rapido acessibilidade">NOTA FISCAL<strong>ELETRÔNICA</strong></p>
+            </a>
+
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12145&sessao=0d19932c2dei0d" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/sala-empreendedor.svg " alt="Diário" class="img-responsiva">
+                <p class="control-acesso-rapido acessibilidade"><strong>E-SIC </strong></p>
+            </a>
+
+            <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368xwb0" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/departamento.svg " alt="Diário" class="img-responsiva">
+                <p class="control-acesso-rapido acessibilidade">DEPARTAMENTOS E<strong>SECRETARIAS </strong></p>
+            </a>
+
+        </div>
+    </div>
+</div><div class="fundo_banner">
+  <div class="container container_banner no-padding">
+    <div class="controle_banner">
+      <div id="carousel-example-banner" class="carousel slide corousel_geral" data-ride="carousel">
+        
+        <!-- Controle Slides Banner -->
+        <div class="carousel-inner banner_slide" role="listbox">
+                      <div class="item item_banner active" id="banner-0">
+              <a class="link_banner" href="">
+                <img
+                  loading="lazy"
+                  src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/080626155102_whatsapp_image_20260608_at_10_06_45_1_jpeg.jpeg"
+                  title="covid"
+                  alt="covid"
+                  class="img_banner">
+              </a>
+            </div>
+                      <div class="item item_banner " id="banner-1">
+              <a class="link_banner" href="">
+                <img
+                  loading="lazy"
+                  src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/080626155051_whatsapp_image_20260608_at_10_06_45_jpeg.jpeg"
+                  title="Dengue "
+                  alt="Dengue "
+                  class="img_banner">
+              </a>
+            </div>
+                      <div class="item item_banner " id="banner-2">
+              <a class="link_banner" href="https://forms.gle/NfAv49Zn3xjc8st98">
+                <img
+                  loading="lazy"
+                  src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/140426154303_city_tour_sao_paulo_empresa_de_transportes_moderno_azul_verde_e_branco_post_para_instagram_1080_x_1350_px_1600_x_400_px_1_png.png"
+                  title="Inscri&amp;ccedil;&amp;otilde;es Casas Populares"
+                  alt="Inscri&amp;ccedil;&amp;otilde;es Casas Populares"
+                  class="img_banner">
+              </a>
+            </div>
+                      <div class="item item_banner " id="banner-3">
+              <a class="link_banner" href="http://instagram.com/p/DR2JE3GkR98/?next=%2Fp%2FDR2JE3GkR98%2F">
+                <img
+                  loading="lazy"
+                  src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/041225155920_cafezalcidadelimpatela1_png.png"
+                  title="Ative o Modo Cidade Limpa!"
+                  alt="Ative o Modo Cidade Limpa!"
+                  class="img_banner">
+              </a>
+            </div>
+                  </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="fundo-acesso">
+    <div class="container container-acesso no-padding">
+        <div class="controle-acesso-rapido">
+            <h1 class="acesso_p">NOTÍCIAS <strong> DESTAQUE </strong></h1>
+            <div class="divisor"></div>
+        </div>
+
+        <div class="controleNoticias">
+            <div class="noticias_destaque">
+
+                                    <div class="item img-container">
+                        <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481647">
+                            <div class="controleDestaque">                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/gd_280726144014_1_png.png" alt="Prefeitura de Cafezal do Sul lan&ccedil;a REFIS 2026 para facilitar a regulariza&ccedil;&atilde;o de d&eacute;bitos municipais">
+                                <p class="acessibilidade tituloDestaque">Prefeitura de Cafezal do Sul lan&ccedil;a REFIS 2026 para facilitar a regulariza&ccedil;&atilde;o de d&eacute;bitos municipais</p>
+                            </div>
+                        </a>
+                    </div>
+                                    <div class="item img-container">
+                        <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481646">
+                            <div class="controleDestaque">                                <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/gd_300726084556_iptu_instagram_png.png" alt="IPTU 2026: aproveite os descontos e mantenha seus tributos em dia">
+                                <p class="acessibilidade tituloDestaque">IPTU 2026: aproveite os descontos e mantenha seus tributos em dia</p>
+                            </div>
+                        </a>
+                    </div>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fundo-ultimas-noticias">
+    <div class="container no-padding">
+        <div class="controle-acesso-rapido">
+            <h1 class="acesso_p">ÚLTIMAS <strong> NOTÍCIAS </strong></h1>
+            <div class="divisor"></div>
+        </div>
+        <div class="controle-ultimas-Noticias">
+            <div class="controle_ultimas">
+
+                                    <div class="item item_container">
+                        <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484025" style=text-decoration:none;>
+                            <div class="controleDestaque-ultimas">
+
+
+                                <p class="acessibilidade tituloData" style="background: #e00000; color:#fff;">
+                                    JUSTI&Ccedil;A E CIDADANIA TAMB&Eacute;M SE APRENDEM NA ESCOLA                                </p>
+
+                                
+                                <img class="item-destaque-ultima imgDestaque" src="https://www.cafezaldosul.pr.gov.br//assets/images/sem-foto.png"
+                                    alt="JUSTI&Ccedil;A E CIDADANIA TAMB&Eacute;M SE APRENDEM NA ESCOLA">
+
+                                <p class="acessibilidade titulo-Data-artigo" style="text-decoration: none;">
+                                    Os alunos do 5&ordm; ano da Escola Municipal Professora Cleuza Campos... </p>
+                            </div>
+                        </a>
+                    </div>
+                                    <div class="item item_container">
+                        <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483704" style=text-decoration:none;>
+                            <div class="controleDestaque-ultimas">
+
+
+                                <p class="acessibilidade tituloData" style="background: #0047AB; color:#fff;">
+                                    EL NINO: PREVEN&Ccedil;&Atilde;O E PREPARA&Ccedil;&Atilde;O PARA EVENTOS CLIM&Aacute;TICOS EXTREMOS!                                </p>
+
+                                
+                                <img class="item-destaque-ultima imgDestaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/gd_111126095252_do_seu_lado_1_png.png"
+                                    alt="EL NINO: PREVEN&Ccedil;&Atilde;O E PREPARA&Ccedil;&Atilde;O PARA EVENTOS CLIM&Aacute;TICOS EXTREMOS!">
+
+                                <p class="acessibilidade titulo-Data-artigo" style="text-decoration: none;">
+                                    EL NI&Ntilde;O: PREVEN&Ccedil;&Atilde;O E PREPARA&Ccedil;&Atilde;O PARA... </p>
+                            </div>
+                        </a>
+                    </div>
+                                    <div class="item item_container">
+                        <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483277" style=text-decoration:none;>
+                            <div class="controleDestaque-ultimas">
+
+
+                                <p class="acessibilidade tituloData" style="background: #00AEEF; color:#fff;">
+                                     Descarte consciente: destino certo para o lixo eletr&ocirc;nico!                                </p>
+
+                                
+                                <img class="item-destaque-ultima imgDestaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/gd_221026101715_reciclado_png.png"
+                                    alt=" Descarte consciente: destino certo para o lixo eletr&ocirc;nico!">
+
+                                <p class="acessibilidade titulo-Data-artigo" style="text-decoration: none;">
+                                    &nbsp;Descarte consciente: destino certo para o lixo... </p>
+                            </div>
+                        </a>
+                    </div>
+                                    <div class="item item_container">
+                        <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483102" style=text-decoration:none;>
+                            <div class="controleDestaque-ultimas">
+
+
+                                <p class="acessibilidade tituloData" style="background: #e00000; color:#fff;">
+                                    Iniciada a Pavimenta&ccedil;&atilde;o da estrada jangada                                </p>
+
+                                
+                                <img class="item-destaque-ultima imgDestaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/gd_151026084135_do_seu_lado_png.png"
+                                    alt="Iniciada a Pavimenta&ccedil;&atilde;o da estrada jangada">
+
+                                <p class="acessibilidade titulo-Data-artigo" style="text-decoration: none;">
+                                    A Prefeitura de Cafezal do Sul iniciou as obras de... </p>
+                            </div>
+                        </a>
+                    </div>
+                                    <div class="item item_container">
+                        <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481644" style=text-decoration:none;>
+                            <div class="controleDestaque-ultimas">
+
+
+                                <p class="acessibilidade tituloData" style="background: #0047AB; color:#fff;">
+                                    Curso gratuito de Panifica&ccedil;&atilde;o est&aacute; com inscri&ccedil;&otilde;es abertas em Cafezal do Sul                                </p>
+
+                                
+                                <img class="item-destaque-ultima imgDestaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/gd_280726143653_whatsapp_image_20260721_at_10_26_22_jpeg.jpeg"
+                                    alt="Curso gratuito de Panifica&ccedil;&atilde;o est&aacute; com inscri&ccedil;&otilde;es abertas em Cafezal do Sul">
+
+                                <p class="acessibilidade titulo-Data-artigo" style="text-decoration: none;">
+                                    Quem deseja aprender uma nova profiss&atilde;o ou ampliar as oportunidades... </p>
+                            </div>
+                        </a>
+                    </div>
+                                    <div class="item item_container">
+                        <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368vfb0&id=1480470" style=text-decoration:none;>
+                            <div class="controleDestaque-ultimas">
+
+
+                                <p class="acessibilidade tituloData" style="background: #00AEEF; color:#fff;">
+                                     Participe da 10&ordf; Confer&ecirc;ncia Municipal dos Direitos da Crian&ccedil;a e do Adolescente!                                </p>
+
+                                
+                                <img class="item-destaque-ultima imgDestaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12145/gd_120626090342_conferencia_post_png.png"
+                                    alt=" Participe da 10&ordf; Confer&ecirc;ncia Municipal dos Direitos da Crian&ccedil;a e do Adolescente!">
+
+                                <p class="acessibilidade titulo-Data-artigo" style="text-decoration: none;">
+                                    Participe da 10&ordf; Confer&ecirc;ncia Municipal dos Direitos da... </p>
+                            </div>
+                        </a>
+                    </div>
+                
+
+            </div>
+
+            <div class="div_vertodas" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+                <a id="btnVertodas"
+                    href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368n5b0"
+                    class="acessibilidade btnVEr" style=" text-decoration:none;">VER MAIS NOTÍCIAS</a>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-eventos">
+    <div class="container container-evento no-padding">
+
+
+                    </div>
+</div><div class="fundo-servicos">
+    <div class="container container-servicos no-padding">
+        <div class="controle-servicos">
+            <h1 class="acessoTitulo">OUTROS <strong>SERVIÇOS</strong></h1>
+            <div class="divisor_Titulo"></div>
+        </div>
+
+        <ul class="controle-dos-servicos">
+
+            <li><a data-toggle="tab" href="#servidor" class="acessibilidade-servicos"
+                    style="text-decoration: none;">SERVIDOR</a></li>
+
+            <li><a data-toggle="tab" href="#empresa" class="acessibilidade-servicos sala_empreendedor"
+                    style="text-decoration: none;">EMPRESAS / SALA DO EMPREENDEDOR</a></li>
+
+            <li class="active"><a data-toggle="tab" href="#cidadao" class="acessibilidade-servicos"
+                    style="text-decoration: none;">CIDADÃO</a></li>
+
+            <li><a data-toggle="tab" href="#agencia" class="acessibilidade-servicos"
+                    style="text-decoration: none;">AGÊNCIA DO TRABALHADOR</a></li>
+        </ul>
+
+        <div class="tab-content">
+
+            <div id="servidor" class="tab-pane fade">
+
+                <div class="controle_servicos">
+
+                    <a href="https://cafezaldosul.eloweb.net/WebEloPortalRH/app/main;jsessionid=37D8BA213E63EA2BB0A698265BFC6C70?execution=e1s1"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/contracheque.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Contracheque</p>
+                        </div>
+                    </a>
+
+                    <a href="https://webmail.cafezaldosul.pr.gov.br/" class="acesso-itens" id="oceano"
+                        style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/webmail.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">E-mail</p>
+                        </div>
+                    </a>
+
+                    <a href="https://cafezaldosul.eloweb.net/protocolo/" class="acesso-itens"
+                        id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/sistema.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Sistema Oxy</p>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+
+            <div id="empresa" class="tab-pane fade ">
+
+                <div class="controle_servicos">
+
+                    <a href="https://cafezaldosul.oxy.elotech.com.br/iss/home" class="acesso-itens" id="oceano"
+                        style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/notaFiscal.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Nota Fiscal Eletrônica</p>
+                        </div>
+                    </a>
+
+                    <a href="https://cafezaldosul.eloweb.net/WebEloAlvaraOnline/app/main?execution=e1s1"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/solic_servicos.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Alvará Online</p>
+                        </div>
+                    </a>
+
+<!-- 
+                    <a href="https://saladoempreendedor94.wixsite.com/sala-do-empreendedor" class="acesso-itens"
+                        id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/sala_empresa.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Sala do Empreendedor</p>
+                        </div>
+                    </a> -->
+
+
+                    <a href="https://wa.me/554484618352" class="acesso-itens" id="oceano" style="text-decoration: none;"
+                        target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/contato.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Contato</p>
+                        </div>
+                    </a>
+
+
+                    <a href="https://www.gov.br/pt-br/servicos/emitir-das-para-pagamento-de-tributos-do-mei"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/emitirSimples.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Emitir DAS MEI</p>
+                        </div>
+                    </a>
+
+
+                    <a href="https://www.gov.br/pt-br/servicos/parcelar-imposto-mei" class="acesso-itens" id="oceano"
+                        style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/documento.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Parcelar Imposto MEI</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.gov.br/pt-br/servicos/emitir-das-para-pagamento-de-tributos-do-simples-nacional"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/protocolar.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Emitir DAS Simples Nacional</p>
+                        </div>
+                    </a>
+
+
+                    <a href="https://www.gov.br/pt-br/servicos/protocolar-documentos-junto-ao-ministerio-do-trabalho-e-emprego"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/protocolarG.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Protocolar Documentos no MTE</p>
+                        </div>
+                    </a>
+
+
+                    <a href="https://maps.app.goo.gl/pgizvBncFuodYhmS9" class="acesso-itens" id="oceano"
+                        style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/localizacao.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Localização</p>
+                        </div>
+                    </a>
+
+
+
+
+                </div>
+            </div>
+
+            <div id="cidadao" class="tab-pane fade in active ">
+                <div class="controle_servicos">
+
+                 
+
+
+                   <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368ncb0&id=1675" target="_blank"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/sobreCafezal.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Sobre Cafezal do Sul</p>
+                        </div>
+                    </a>
+
+                      <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368gab0" target="_blank" class="acesso-itens"
+                        id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/prefeitoVice.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Prefeito e Vice</p>
+                        </div>
+                    </a>
+
+                    <!-- <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12039&sessao=a85bba879802a8"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/Feriado.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Feriados Municipais</p>
+                        </div>
+                    </a> -->
+
+                    <a href="https://imprensaoficialmunicipal.com.br/cafezal_do_sul" class="acesso-itens" id="oceano"
+                        style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/diarioOficial.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Diário Oficial</p>
+                        </div>
+                    </a>
+
+
+                    <a href="https://cafezaldosul.eloweb.net/portaltransparencia/1/" class="acesso-itens" id="oceano"
+                        style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/portal.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Portal da Transparência</p>
+                        </div>
+                    </a>
+
+                    <a href="https://sistemas.paranacidade.org.br/dados_site_paranacidade/index.php"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/iptucafezal.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Obras em Andamento</p>
+                        </div>
+                    </a>
+
+
+                      <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368uvb0" target="_blank" class="acesso-itens"
+                        id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/ouvidoria.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Ouvidoria Geral</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12145&sessao=0d19932c2dei0d" target="_blank"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/limpeza.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">E-SIC</p>
+                        </div>
+                    </a>
+
+                    <!-- <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12039&sessao=a85bba879802a8"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/maquinario.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Maquinário Rural</p>
+                        </div>
+                    </a> -->
+
+                    <!-- <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12039&sessao=a85bba879802a8"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/estrada.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Melhoria de Estrada</p>
+                        </div>
+                    </a> -->
+
+                    <!-- <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12039&sessao=a85bba879802a8"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/creche.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Creche</p>
+                        </div>
+                    </a>  -->
+
+                   <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=b054603368uvb0" target="_blank" class="acesso-itens"
+                    id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/saude.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Ouvidoria Saúde</p>
+                        </div>
+                    </a>
+
+                    <!-- <a href="https://sistemas.paranacidade.org.br/dados_site_paranacidade/index.php"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/terrenos.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Obras em Andamento</p>
+                        </div>
+                    </a> -->
+                    <!-- 
+                    <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12039&sessao=a85bba879802a8"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/animais.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Maus-tratos e Animais</p>
+                        </div>
+                    </a> -->
+
+                    <!-- <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12039&sessao=a85bba879802a8"
+                    class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                    <div class="box-informacao">
+                        <img src="assets/images/ouvidoria_mulher.svg" alt="" class="tamanho-responsivo">
+                        <p class="titulo-informacao acessibilidade">Ouvioria da Mulher</p>
+                    </div>
+                </a> -->
+
+                    <a href="https://cafezaldosul.eloweb.net/portal-contribuinte/inicio" class="acesso-itens"
+                        id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/doc_municipais.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Débitos e Certidões</p>
+                        </div>
+                    </a>
+
+                    <a href="https://cafezaldosul.eloweb.net/protocolo/1/aberturaProcessoExterno"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/solic_servicos.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Solicitação de Serviços</p>
+                        </div>
+                    </a>
+
+
+                        <a href="https://radardatransparencia.atricon.org.br/"
+                        class="acesso-itens" id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/radar-transparencia.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Radar da Transparência</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div id="secretarias" class="tab-pane fade controle_servicos">
+
+            </div>
+
+
+            <div id="agencia" class="tab-pane fade ">
+
+                <div class="controle_servicos">
+
+                    <a href="https://wa.me/554484618352" class="acesso-itens" id="oceano" style="text-decoration: none;"
+                        target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/contato.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Contato</p>
+                        </div>
+                    </a>
+
+                    <a href="https://maps.app.goo.gl/pgizvBncFuodYhmS9" class="acesso-itens" id="oceano"
+                        style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/localizacao.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Localização</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.gov.br/pt-br/temas/carteira-de-trabalho-digital" class="acesso-itens"
+                        id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/carteira.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Carteira de Trabalho</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.meucurriculoperfeito.com.br/criar-curriculo/mobile" class="acesso-itens"
+                        id="oceano" style="text-decoration: none;" target="_blank">
+                        <div class="box-informacao">
+                            <img src="assets/images/curriculo.svg" alt="" class="tamanho-responsivo">
+                            <p class="titulo-informacao acessibilidade">Monte seu Currículo</p>
+                        </div>
+                    </a>
+
+
+
+                </div>
+            </div>
+
+        </div>
+
+
+    </div>
+</div>
+  </div>
+
+  <footer>
+    <div class="container horario no-padding">
+    <div class="triangulo"></div>
+    <p class="horario_rodape acessibilidade">
+        <strong>Horário de atendimento: De Segunda &agrave; Sexta - Das 08:00 &agrave;s 12:00 e das 14:00 &agrave;s 17:00</strong>
+    </p>
+</div>
+<div class="fundo-controle">
+    <div class="container container-rodape no-padding">
+        <div class="controle-img-facebook">
+            <a href="https://www.cafezaldosul.pr.gov.br//index.php" class="logo-rodape">
+                <img src="https://www.cafezaldosul.pr.gov.br//assets/images/rodapecafezal.png" alt="Logo" class="imgTeste"
+                    style="width: 100%; height: 54px;">
+            </a>
+            <div class="redes-sociais redes-img">
+                <a href=""><img src="https://www.cafezaldosul.pr.gov.br//assets/images/facebook.png" class="coluna-inferior"
+                        alt="Facebook"></a>
+            </div>
+            <div class="redes-sociais redes-insta redes-img">
+                <a href="https://www.instagram.com/prefeituradecafezaldosul?igsh=ODRsamVnMmEwYjE5" target="_blank "><img src="https://www.cafezaldosul.pr.gov.br//assets/images/instagram.svg" class="controle-insta"
+                        alt="Facebook"></a>
+            </div>
+        </div>
+        <div class="info_rodape">
+            <a role="button" data-toggle="collapse" href="#collapseExample3" aria-expanded="false"
+                style="text-decoration: none;" aria-controls="collapseExample" class="linkInfo">
+                <img src="https://www.cafezaldosul.pr.gov.br//assets/images/localizacao.png" alt="Endereço" class="imgInfo imgLoc">
+                <p class="t_infoRodape acessibilidade">Avenida &Iacute;talo Orcelli, 604 - Centro - CEP:
+                    87565-000 - Cafezal do Sul - PR
+                </p>
+            </a>
+            <a href="#" class="linkInfo" style="text-decoration: none;">
+                <img src="https://www.cafezaldosul.pr.gov.br//assets/images/telefone.svg" alt="Telefone" class="imgInfo">
+                <p class="t_infoRodapeT acessibilidade">(44) 3655-8000 </p>
+            </a>
+
+            <a href="#" class="linkInfo" style="text-decoration: none;">
+                <img src="https://www.cafezaldosul.pr.gov.br//assets/images/e-mail.svg" alt="Telefone" class="imgInfo">
+                <p class="t_infoRodapeT acessibilidade">comunicacao@cafezaldosul.pr.gov.br</p>
+            </a>
+            <div class="redes-sociais">
+                <a href=""><img src="https://www.cafezaldosul.pr.gov.br//assets/images/facebook.png" class="coluna-inferior"
+                        alt="Facebook"></a>
+            </div>
+            <div class="redes-sociais redes-insta">
+                <a href="https://www.instagram.com/prefeituradecafezaldosul?igsh=ODRsamVnMmEwYjE5" target="_blank"><img src="https://www.cafezaldosul.pr.gov.br//assets/images/instagram.svg" class="controle-insta"
+                        alt="Facebook"></a>
+            </div>
+        </div>
+    </div>
+    <div class="rodape_inferior">
+        <div class="container container_rodape-inferior no-padding">
+            <div class="controle-dos-icones">
+                <a href="https://www.cafezaldosul.pr.gov.br//index.php?sessao=115499dbbbma11" style="text-decoration:none;">
+                    <div class="coluna-inferior coluna-esquerda">
+                        <img src="https://www.cafezaldosul.pr.gov.br//assets/images/mapa-do-site.png" alt="Mapa do site">
+                        <span class="rodape">MAPA DO SITE</span>
+                    </div>
+                </a>
+
+                <div class="coluna-inferior coluna-centro">
+                    Última atualização do site: 02/12/2026 16:47:52                </div>
+
+                <a href="">
+                    <div class="coluna-inferior coluna-direita">
+                        <img src="https://www.cafezaldosul.pr.gov.br//assets/images/inga.png" alt="Inga Digital" class="inga">
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="rodape_inferior-responsivo">
+        <div class="container container_rodape-inferior no-padding">
+            <div class="controle-dos-icones-responsivo">
+                <a href="http://www.cafezaldosul.pr.gov.br//index.php?sessao=115499dbbbma11"
+                    style="text-decoration:none;">
+                    <div class="coluna-inferior-rodape coluna-esquerda">
+                        <img src="https://www.cafezaldosul.pr.gov.br//assets/images/mapa-do-site.png" alt="Mapa do site">
+                        <span class="rodape">MAPA DO SITE</span>
+                    </div>
+                </a>
+                <a href="">
+                    <div class="coluna-inferior-responsivo coluna-direita">
+                        <img src="https://www.cafezaldosul.pr.gov.br//assets/images/inga.png" alt="Inga Digital" class="inga">
+                    </div>
+                </a>
+                <div class="coluna-inferior coluna-centro">
+                    Última atualização do site: 02/12/2026 16:47:52                </div>
+            </div>
+        </div>
+    </div>
+</div>  </footer>
+
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.cafezaldosul.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.cafezaldosul.pr.gov.br//assets/js/main.js"></script>
+
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <script src="https://www.cafezaldosul.pr.gov.br//cookie/caixa.js"></script>
+
+  <!-- JS DE CONFIG CDNS -->
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_1').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- GOOGLE ANALITICS -->
+  <script>
+    (function(i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r;
+      i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date();
+      a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0];
+      a.async = 1;
+      a.src = g;
+      m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', '', 'auto');
+    ga('send', 'pageview');
+  </script>
+  <!-- GOOGLE ANALITICS -->
+
+  <!-- scripts-section lightbox-->
+  <!-- <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script> -->
+  <script type="text/javascript" src="https://www.cafezaldosul.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.cafezaldosul.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.cafezaldosul.pr.gov.br//assets/flash/js/main.js"></script>
+  <!-- <script src="https://www.cafezaldosul.pr.gov.br//assets/js/bootstrap.min.js"></script> -->
+  <script src="https://www.cafezaldosul.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+  <!-- /end scripts-section lightbox-->
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.cafezaldosul.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://www.cafezaldosul.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+</body>
+
+</html>

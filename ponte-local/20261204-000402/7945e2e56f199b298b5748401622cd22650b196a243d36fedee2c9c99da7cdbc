@@ -1,0 +1,2565 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Prefeitura Municipal de Porto Lucena</title>
+        <meta name="description" content="Prefeitura Municipal de Porto Lucena">
+        <meta name="author" content="Prefeitura Municipal de Porto Lucena">
+        <meta name="keywords" content="Prefeitura Municipal de Porto Lucena, Prefeitura, rs.gov.br, abase">
+    <meta name="robots" content="index, follow">
+	
+	
+    <link rel="canonical" href="https://portolucena.rs.gov.br/site" />
+
+    <!-- Favicon -->
+
+	
+    <link rel="icon" href="../../../Arquivos/970/brasao.png" type="image/png" />
+
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/icons.min.css?v=639319300375917953">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/bootstrap.min.css?v=639319300375917953">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/main.css?v=639319300375917953">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/red-color.css?v=639319300375917953">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/yellow-color.css?v=639319300375917953">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/blue-color.css?v=639319300375917953">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/responsive.css?v=639319300375917953">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/abase.css?v=639319300375917953">
+
+
+    <!-- Revolution Style -->
+	
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/revolution/settings.css?v=639319300375917953">
+	<link rel="stylesheet" href="/site/Layout/2025/stylesnovos/revolution/navigation.css?v=639319300375917953">
+	
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/970/custon.css?v=639319300375917953" rel="stylesheet">
+
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	
+	<!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+    <!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+	<!-- Map Open Street View-->
+	<link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+   
+
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+	
+	<script>
+		if (localStorage.getItem("altoContraste") === "ativo") {
+			document.documentElement.classList.add("modo-contraste");
+		}
+	</script>
+
+
+	
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+
+		<!-- MENU MOBILE -->
+		<div class="rspn-hdr">
+			<!-- Cabeçalho do menu mobile (logo + botão hamburguer) -->
+			<div class="gp ls-spc">
+				<div class="navbar-header">
+					
+						<div class="lgo1">
+							<a class="navbar-brand" href="http://portolucena.rs.gov.br/site">
+								<img class="brasao" src="/site/Brasoes/970/cabecalho.png" alt="Prefeitura Municipal de Porto Lucena">
+							</a>
+						</div>
+					
+					<div class="titpreff">
+						<span class="left sub-text">Prefeitura Municipal de</span>
+						<h1 class="number left"> Porto Lucena</h1>
+					</div>
+				</div>
+				<span class="rspn-mnu-btn"><i class="fa fa-list-ul"></i></span>
+			</div>
+		
+			<!-- Menu lateral mobile -->
+			<div class="rsnp-mnu">
+		
+				<div class="rspn-top-bar-mobile">
+					<ul class="social-mobile">
+						<li id="aumentar_mobile"><a href="javascript:void(0);">A+</a></li>
+						<li id="diminuir_mobile"><a href="javascript:void(0);">A-</a></li>
+						<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+						<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>
+						<li id="altocontraste_mobile"><a href="javascript:void(0);"><i class="fa fa-adjust"></i> Alto Contraste</a></li>
+						<li><a href="/painel" target="_blank">Acesso Restrito</a></li>
+					</ul>
+				</div>
+		
+				<div class="rspn-mdbr">
+					<ul class="rspn-scil">
+						<li><a href="" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+						<li><a href="https://www.facebook.com/prefeituraportolucena/" target="_blank"><i class="fa fa-facebook"></i></a></li>
+						<li><a href="" target="_blank"><i class="fa fa-instagram"></i></a></li>
+						<li><a href="" target="_blank"><i class="fa fa-youtube"></i></a></li>
+					</ul>
+		
+					<form class="rspn-srch" method="get" action="/site/Pesquisa/Index">
+						<input type="text" name="q" placeholder="Digite sua busca">
+						<button type="submit"><i class="fa fa-search"></i></button>
+					</form>
+				</div>
+		
+				<ul class="menu-principal">
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								Governo Municipal
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu ">
+											<a href="https://www.portolucena.rs.gov.br/site/conteudos/2611-pgabinete-do-prefeitop">Gabinete do Prefeito</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="site/conteudos/2612-Jur&amp;iacute;dico/AdvogadoP&amp;uacute;blicoMunicipal">Jur&iacute;dico/Advogado P&uacute;blico Municipal</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://www.portolucena.rs.gov.br/site/fundoaposentadoria">RPPS</a>
+		
+										</li>
+								</ul>
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								SECRETARIAS
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu ">
+											<a href="https://www.portolucena.rs.gov.br/site/conteudos/2613-psecretaria-de-administraccedilatildeo-e-fazendap">Secretaria de Administração e Fazenda</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://portolucena.rs.gov.br/site/conteudos/6259-pstrongsecretaria-de-agricultura-obras-transportes-saneamento-e-serviccedilos-urbanosstrongp">Secretaria de Agricultura, Obras, transportes, saneamento e serviços urbanos</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="/site/conteudos/2633-psecretaria-de-educaccedilatildeo-e-culturap">Secretaria de Educação e Cultura</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://www.portolucena.rs.gov.br/site/conteudos/2615-psecretaria-de-planejamento-desenvolvimento-econocircmico-e-turismop">Secretaria de Planejamento, Desenvolvimento Econômico e Turismo</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="site/conteudos/6258-SecretariadeSa&amp;uacute;de">Secretaria de Sa&uacute;de</a>
+		
+										</li>
+								</ul>
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								Sobre Porto Lucena
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu ">
+											<a href="https://www.portolucena.rs.gov.br/site/conteudos/2617-historia">História</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="https://portolucena.rs.gov.br/site/conteudos/2618-ppontos-turiacutesticosp">Pontos Turísticos</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="site/conteudos/2619-Telefonesuteis">Telefones úteis</a>
+		
+										</li>
+								</ul>
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								Perguntas e Respostas
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu ">
+											<a href="site/conteudos/2621-PerguntaseRespostas">Perguntas e Respostas</a>
+		
+										</li>
+								</ul>
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								Bol&#227;o de Pr&#234;mios
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu has-submenu">
+											<a href="Noticias.aspx">3º Bolão de Prêmios " Valorize Porto Lucena"</a>
+		
+												<ul class="mbl-submenu-list">
+														<li><a href="">3º Bolão de Prêmios</a></li>
+												</ul>
+										</li>
+										<li class="mbl-submenu ">
+											<a href="">4º Bolão de Prêmios</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="/site/conteudos/6314-bolaodepremios2025">BOLAO DE PREMIOS 2025</a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="site/conteudos/7204-&lt;p&gt;BOL&amp;Atilde;ODEPREMIOS2026&lt;/p&gt;"><p>BOL&Atilde;O DE PREMIOS 2026</p></a>
+		
+										</li>
+										<li class="mbl-submenu ">
+											<a href="site/conteudos/6526-&lt;strong&gt;BOLAODEPREMIOS1&lt;/strong&gt;"><strong>BOLAO DE PREMIOS 1</strong></a>
+		
+										</li>
+								</ul>
+						</li>
+						<li class="mbl-item-com-submenu mbl-menu-item">
+							<a class="mbl-link" href="#">
+								FUNDO
+							</a>
+		
+								<ul class="mbl-dropdown">
+										<li class="mbl-submenu ">
+											<a href="https://www.portolucena.rs.gov.br/site/fundoaposentadoria">RPPS</a>
+		
+										</li>
+								</ul>
+						</li>
+		
+					<li class="mbl-menu-item">
+						<a class="rd30 botao2 text-center" href="http://portolucena.rs.gov.br/site">Início</a>
+					</li>
+		
+					<li class="mbl-menu-item text-center">
+						<button class="rspn-mnu-cls-x">
+							<i class="fa fa-times"></i>
+						</button>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+    <!-- Menu Principal -->
+    <header class="stck styl2 abs-ps" id="menu">
+		<div class="tpbr1">
+			<div class="container">
+				
+					<div class="col-md-9 topo-acessibilidade"> <!-- ADICIONADO AQUI -->
+						<ul class="social">
+								<li><a class="branco" href="https://www.facebook.com/prefeituraportolucena/"><i class="fa fa-facebook"></i></a></li>
+																												<li onclick="rolar('conteudo');"><a class="branco" href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+							<li onclick="rolar('menu');"><a class="branco" href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+							<li onclick="rolar('footer');"><a class="branco" href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+							<li><a class="branco" href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+							<li id="botaoAlternar"><a class="branco"><i class="fa fa-eye"></i> Leitor</a></li>
+							<li id="diminuir"><a class="branco" href="javascript:void(0);"> A-</a></li>
+							<li id="aumentar"><a class="branco" href="javascript:void(0);"> A+</a></li>
+							<li id="altocontraste"><a class="branco" href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+								<li><a class="branco" href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+						</ul>
+					</div>
+			</div>
+		</div>
+
+
+        <div class="container">
+            <div class="container" style="margin-top: 50px;">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+						<div class="lgo1">
+							<a class="navbar-brand" href="http://portolucena.rs.gov.br/site">
+								<img class="brasao" src="/site/Brasoes/970/cabecalho.png" alt="Prefeitura Municipal de Porto Lucena"> <!-- Logo -->
+							</a>
+						</div> <!-- Brasão  -->
+                    
+                    <div class="titpreff">
+						<span class="left sub-text">Prefeitura Municipal de</span>
+						<h1 class="number left"> Porto Lucena</h1>
+                    </div>
+                </div>
+				
+                <div class="hdr-srch1 padding18">
+					<a href="#" id="abrir-pesquisa" title="Pesquisar"><i class="fa fa-search"></i></a>
+				</div>
+				
+				<!-- 
+                <div class="scl1">
+					
+                        <a href="https://www.facebook.com/prefeituraportolucena/" target="_blank"><i id="salvaContraste" class="fa fa-facebook" style="height:40px !important; margin-left:5px !important;"></i></a>
+                                                                                                </div> -->
+				
+					<div class="cnt-inf-lst2">
+						<div class="cnt-inf1">
+							<i class="mtop fa fa-map-marker blu-clr"></i>
+							<p itemprop="description"><strong>Pra&#231;a Dom Felipe de Nadal, 299</strong></p>
+						</div>
+						<div class="cnt-inf1">
+							<i class="mtop fa fa-clock-o blu-clr"></i>
+							<p itemprop="description"><strong>07h &#224;s 13h</strong></p>
+						</div>
+						<div class="cnt-inf1">
+							<i class="mtop fa mtop fa fa-whatsapp blu-clr"></i>
+							<p itemprop="description">Telefone: <strong>( 55) 2120-1400 (55) 2120-1475 (55) 2120-1452</strong></p>
+						</div>
+					</div>
+				
+				
+				
+				
+				
+                <div class="mnu-br2">
+                    <div class="container">
+                        <nav class="styl8-menu">
+
+                            <ul>
+                                <li class="styl8-menu-item">
+                                    <a href="http://portolucena.rs.gov.br/site"><h2 class="branco paddigt fontt20">Início</h2></a>
+                                </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												Governo Municipal
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://www.portolucena.rs.gov.br/site/conteudos/2611-pgabinete-do-prefeitop" target="_blank" title="" itemprop="url">Gabinete do Prefeito</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="site/conteudos/2612-Jur&amp;iacute;dico/AdvogadoP&amp;uacute;blicoMunicipal" target="_blank" title="" itemprop="url">Jur&iacute;dico/Advogado P&uacute;blico Municipal</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://www.portolucena.rs.gov.br/site/fundoaposentadoria" target="_blank" title="" itemprop="url">RPPS</a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												SECRETARIAS
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://www.portolucena.rs.gov.br/site/conteudos/2613-psecretaria-de-administraccedilatildeo-e-fazendap" target="_blank" title="" itemprop="url">Secretaria de Administração e Fazenda</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://portolucena.rs.gov.br/site/conteudos/6259-pstrongsecretaria-de-agricultura-obras-transportes-saneamento-e-serviccedilos-urbanosstrongp" target="_self" title="" itemprop="url">Secretaria de Agricultura, Obras, transportes, saneamento e serviços urbanos</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="/site/conteudos/2633-psecretaria-de-educaccedilatildeo-e-culturap" target="_blank" title="" itemprop="url">Secretaria de Educação e Cultura</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://www.portolucena.rs.gov.br/site/conteudos/2615-psecretaria-de-planejamento-desenvolvimento-econocircmico-e-turismop" target="_self" title="" itemprop="url">Secretaria de Planejamento, Desenvolvimento Econômico e Turismo</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="site/conteudos/6258-SecretariadeSa&amp;uacute;de" target="_self" title="" itemprop="url">Secretaria de Sa&uacute;de</a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												Sobre Porto Lucena
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://www.portolucena.rs.gov.br/site/conteudos/2617-historia" target="_blank" title="" itemprop="url">História</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://portolucena.rs.gov.br/site/conteudos/2618-ppontos-turiacutesticosp" target="_self" title="" itemprop="url">Pontos Turísticos</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="site/conteudos/2619-Telefonesuteis" target="_blank" title="" itemprop="url">Telefones úteis</a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												Perguntas e Respostas
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu ">
+                                                        <a href="site/conteudos/2621-PerguntaseRespostas" target="_blank" title="" itemprop="url">Perguntas e Respostas</a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												Bol&#227;o de Pr&#234;mios
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu has-submenu">
+                                                        <a href="Noticias.aspx" target="_blank" title="" itemprop="url">3º Bolão de Prêmios " Valorize Porto Lucena"</a>
+
+                                                            <ul class="drpdwn rd2 styl8-submenu-list">
+                                                                     <li><a href="" target="_blank" title="" itemprop="url">3º Bolão de Prêmios</a></li>
+                                                            </ul>
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="" target="_blank" title="" itemprop="url">4º Bolão de Prêmios</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="/site/conteudos/6314-bolaodepremios2025" target="_blank" title="" itemprop="url">BOLAO DE PREMIOS 2025</a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="site/conteudos/7204-&lt;p&gt;BOL&amp;Atilde;ODEPREMIOS2026&lt;/p&gt;" target="_blank" title="" itemprop="url"><p>BOL&Atilde;O DE PREMIOS 2026</p></a>
+
+                                                    </li>
+                                                    <li class="styl8-submenu ">
+                                                        <a href="site/conteudos/6526-&lt;strong&gt;BOLAODEPREMIOS1&lt;/strong&gt;" target="_self" title="" itemprop="url"><strong>BOLAO DE PREMIOS 1</strong></a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+                                    <li class="styl8-menu-item has-submenu">
+                                        <a class="branco styl8-link"
+											href="#"
+											title=""
+											itemprop="url">
+												FUNDO
+										</a>
+
+                                            <ul class="drpdwn rd2 styl8-dropdown">
+                                                    <li class="styl8-submenu ">
+                                                        <a href="https://www.portolucena.rs.gov.br/site/fundoaposentadoria" target="_blank" title="" itemprop="url">RPPS</a>
+
+                                                    </li>
+                                            </ul>
+                                    </li>
+
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+    </header><!-- Header -->
+<div class="hdr-srch-wrp">
+    <span class="hdr-srch-cls"><i class="fa fa-times"></i></span>
+    <form method="get" action="/site/Pesquisa/Index">
+        <input type="text" name="q" placeholder="Faça sua pesquisa">
+        <button type="submit"><i class="fa fa-search"></i></button>
+    </form>
+</div>
+
+    <div class="creative-slider drk-grd-lyr">
+        <div id="rev_slider_4_1_wrapper" class="rev_slider_wrapper fullscreen-container" data-source="gallery" style="background-color:transparent;padding:0px;">
+            <!-- Start Revolution Slider 5.4.1 -->
+            <div id="rev_slider_4_1" class="rev_slider fullscreenbanner" style="display:none;" data-version="5.4.1">
+                <ul>
+                    <!-- Slides  -->
+                    <li data-index="rs-1" data-transition="random" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off" data-easein="Power4.easeInOut" data-easeout="Power4.easeInOut" data-masterspeed="2000" data-rotate="0" data-fstransition="fade" data-fsmasterspeed="1500" data-fsslotamount="7" data-saveperformance="off" data-title="Intro" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
+                        <!-- MAIN IMAGE -->
+                        <img src="/site/Layout/2025/images/resources/sld1.jpg" alt="" data-bgposition="center center" data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="10" class="rev-slidebg" data-no-retina>
+                    </li>
+                </ul>
+            </div><!-- End Revolution Slider -->
+        </div>
+    </div><!-- Creative Slider  -->
+    <!-- Banner --->
+
+
+
+                        <img src="https://sp1-object.adentro.com.br/sites/970/Indefinido/2198421/ce4prumnk1ueaaxxw6hs_Vista_Aerea_de_Porto_Lucena.png" class="img-responsive dark-banner" alt="Prefeitura Municipal de Porto Lucena" />
+
+    <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+
+	<div class="col-md-12 col-sm-12">
+		<div class="">
+			<div class="acx5-titulo-linha">
+					<div class="acx5-titulo-esquerda">
+						<span class="barra-lateral"></span>
+						NOTÍCIAS|<strong>DESTAQUE</strong>
+					</div>
+				
+					<!-- LINHA AUTOMÁTICA -->
+					<div class="acx5-linha-flexivel"></div>
+				
+					<div class="acx5-titulo-direita">
+						<a href="/site/Noticias" class="ver-todos">Todas as notícias</a>
+						<span class="seta-direita">▶</span>
+					</div>
+			</div>
+			<div class="col-md-7 col-sm-12">
+				<div class="linha-noticias">
+						<div class="noticiasbottom">
+							<div class="noticia-boxx">
+								<div class="imagem-noticia">
+									<a href="/site/noticias/nfg/915873-psorteio-novembrop">
+
+										<img src="https://sp1-object.adentro.com.br/sites/970/Noticias/2199595/p41w8whbqkdiy2itlb1c_NFG_NOVEMBRO.png" alt="&lt;p&gt;SORTEIO NOVEMBRO&lt;/p&gt;" />
+									</a>
+								</div>
+								<div class="info-noticia">
+									<div class="meta-noticia">
+										<span class="data-noticia">03/12/2026</span>
+										<span class="categoria-noticia"><i class="fa fa-square"></i> NFG</span>
+									</div>
+									<h3 class="titulo-noticia">
+										<a href="/site/noticias/nfg/915873-psorteio-novembrop">
+											<div class="limitar-linhas">
+												<strong><strong><h5>SORTEIO NOVEMBRO</h4></strong></strong>
+											</div>
+										</a>
+									</h3>
+								</div>
+							</div>
+						</div>
+				</div>
+			</div>
+			<div class="col-md-5 col-sm-12">
+				<div class="linha-noticias">
+						<div class="noticia-card-wrapper">
+							<div class="noticia-card">
+								<div class="noticia-imagem">
+									<a href="/site/noticias/educacao/915871-puacuteltimos-dias-para-matriacuteculas-e-rematriacuteculasp">
+										<img src="https://sp1-object.adentro.com.br/sites/970/Noticias/2199582/lfwv9jiie3fxbjt7h3oy_matriculas_ultimos_dias.png" alt="&lt;p&gt;&amp;Uacute;LTIMOS DIAS PARA MATR&amp;Iacute;CULAS E REMATR&amp;Iacute;CULAS&lt;/p&gt;" />
+									</a>
+								</div>
+								<div class="noticia-conteudo">
+									<strong><strong><h6>&Uacute;LTIMOS DIAS PARA MATR&Iacute;CULAS E REMATR&Iacute;CULAS</h4></strong></strong>
+									<span class="noticia-data">03/12/2026</span>
+								</div>
+							</div>
+						</div>
+						<div class="noticia-card-wrapper">
+							<div class="noticia-card">
+								<div class="noticia-imagem">
+									<a href="/site/noticias/agricultura/915869-pcurso-roccediladeirap">
+										<img src="https://sp1-object.adentro.com.br/sites/970/Noticias/2199576/jjopukpwfsih5zyxgj0s_ROCADEIRA.png" alt="&lt;p&gt;CURSO RO&amp;Ccedil;ADEIRA&lt;/p&gt;" />
+									</a>
+								</div>
+								<div class="noticia-conteudo">
+									<strong><strong><h6>CURSO RO&Ccedil;ADEIRA</h4></strong></strong>
+									<span class="noticia-data">03/12/2026</span>
+								</div>
+							</div>
+						</div>
+						<div class="noticia-card-wrapper">
+							<div class="noticia-card">
+								<div class="noticia-imagem">
+									<a href="/site/noticias/cmd/915844-pfinal-campeonato-de-bochap">
+										<img src="https://sp1-object.adentro.com.br/sites/970/Noticias/2199302/ockdcj3y75wteboz25wl_bochas.jpg" alt="&lt;p&gt;FINAL CAMPEONATO DE BOCHA&lt;/p&gt;" />
+									</a>
+								</div>
+								<div class="noticia-conteudo">
+									<strong><strong><h6>FINAL CAMPEONATO DE BOCHA</h4></strong></strong>
+									<span class="noticia-data">02/12/2026</span>
+								</div>
+							</div>
+						</div>
+				</div>
+            </div>
+		</div>
+	</div>
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+
+    <div class="col-md-12">
+
+
+
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+    <div class="col-md-12 col-sm-12"> 
+        <div class="acx-wrapper tema-azul">
+            <div class="acx-container">
+				<div class="acx5-titulo-linha">
+					<div class="acx5-titulo-esquerda">
+						<span class="barra-lateral"></span>
+						<strong>Serviços Municipais</strong>
+					</div>
+				
+					<!-- LINHA AUTOMÁTICA -->
+					<div class="acx5-linha-flexivel"></div>
+				
+				</div>
+                
+                <ul class="y-fltr-btns text-center1 marginBTN20">
+
+						<li style="display:inline-block; margin:0 5px;">
+							<a href="#"
+							class="y-filter-btn y-active cat-color1"
+							data-filter=".y-fltr-itm88">
+								Acesso a Informa&#231;&#227;o
+							</a>
+						</li>
+						<li style="display:inline-block; margin:0 5px;">
+							<a href="#"
+							class="y-filter-btn  cat-color2"
+							data-filter=".y-fltr-itm87">
+								Acesso R&#225;pido
+							</a>
+						</li>
+				</ul>
+				
+                <ul class="acx-list">
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://portalcidadaopl.gespamweb.com.br/" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="Portal do Cidad&#227;o" 
+                                   itemprop="url">
+                                    <i class="fa fa-user"></i>
+                                    <h3 itemprop="headline">Portal do Cidad&#227;o</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://pl.gespamweb.com.br/" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="GespamWeb" 
+                                   itemprop="url">
+                                    <i class="fa fa-globe"></i>
+                                    <h3 itemprop="headline">GespamWeb</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://ambientalpl.gespamweb.com.br/" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="Portal Ambiental " 
+                                   itemprop="url">
+                                    <i class="fa fa-leaf"></i>
+                                    <h3 itemprop="headline">Portal Ambiental </h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://fornecedor.gespamweb.com.br/" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="Portal do Fornecedor" 
+                                   itemprop="url">
+                                    <i class="fa fas fa-users"></i>
+                                    <h3 itemprop="headline">Portal do Fornecedor</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.nfse.gov.br/EmissorNacional/Login?ReturnUrl=%2fEmissorNacional" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="Emiss&#227;o NFS-e" 
+                                   itemprop="url">
+                                    <i class="fa fa-globe"></i>
+                                    <h3 itemprop="headline">Emiss&#227;o NFS-e</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://mail.portolucena.rs.gov.br/webmail/" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title=" E-mail" 
+                                   itemprop="url">
+                                    <i class="fa fa-envelope-square"></i>
+                                    <h3 itemprop="headline"> E-mail</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://pl.gespamweb.com.br:8000/gestores" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="Gestores" 
+                                   itemprop="url">
+                                    <i class="fa fa-users"></i>
+                                    <h3 itemprop="headline">Gestores</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://192.168.0.100:8000/gestores" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="Gestores - Local" 
+                                   itemprop="url">
+                                    <i class="fa fa-user"></i>
+                                    <h3 itemprop="headline">Gestores - Local</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/site/vacinas-covid" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="Vacina Covid" 
+                                   itemprop="url">
+                                    <i class="fa fa-ambulance"></i>
+                                    <h3 itemprop="headline">Vacina Covid</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/painel/publico/inscricoes-online/inscricoes/39" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="Cadastre seu Curr&#237;culo " 
+                                   itemprop="url">
+                                    <i class="fa fa-pencil-square-o"></i>
+                                    <h3 itemprop="headline">Cadastre seu Curr&#237;culo </h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/site/publicacoesdiversas" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="Publica&#231;&#245;es Diversas" 
+                                   itemprop="url">
+                                    <i class="fa fa-users"></i>
+                                    <h3 itemprop="headline">Publica&#231;&#245;es Diversas</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/site/conteudos/5948-pcalendaac" class="acx-link y-fltr-itm87" 
+                                   target="_blank" 
+                                   title="Calend&#225;rio de Eventos" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-regular fa-calendar-days"></i>
+                                    <h3 itemprop="headline">Calend&#225;rio de Eventos</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://transparencia.abase.com.br/home/nxQOh4NiSm4=" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Portal da Transpar&#234;ncia" 
+                                   itemprop="url">
+                                    <i class="fa fa-search"></i>
+                                    <h3 itemprop="headline">Portal da Transpar&#234;ncia</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://portolucena.rs.gov.br/site/editais" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Editais" 
+                                   itemprop="url">
+                                    <i class="fa fa-file-text-o"></i>
+                                    <h3 itemprop="headline">Editais</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://portolucena.rs.gov.br/site/licitacoes" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Licita&#231;&#245;es" 
+                                   itemprop="url">
+                                    <i class="fa fa-legal"></i>
+                                    <h3 itemprop="headline">Licita&#231;&#245;es</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://portolucena.rs.gov.br/site/contaspublicas" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Presta&#231;&#227;o de Contas" 
+                                   itemprop="url">
+                                    <i class="fa fa-book"></i>
+                                    <h3 itemprop="headline">Presta&#231;&#227;o de Contas</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://leismunicipais.com.br/prefeitura/rs/portolucena" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Legisla&#231;&#227;o" 
+                                   itemprop="url">
+                                    <i class="fa fa-balance-scale"></i>
+                                    <h3 itemprop="headline">Legisla&#231;&#227;o</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/site/leis?pagina=1&amp;tipo=3&amp;ano=Todos&amp;busca=&amp;vigente=&amp;filtro=" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Decretos" 
+                                   itemprop="url">
+                                    <i class="fa fa-legal"></i>
+                                    <h3 itemprop="headline">Decretos</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://portolucena.rs.gov.br/site/concursos" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Concursos e Sele&#231;&#245;es" 
+                                   itemprop="url">
+                                    <i class="fa fa-pencil-square-o"></i>
+                                    <h3 itemprop="headline">Concursos e Sele&#231;&#245;es</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://portolucena.rs.gov.br/site/sic" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Acesso a Informa&#231;&#245;es" 
+                                   itemprop="url">
+                                    <i class="fa fa-info-circle"></i>
+                                    <h3 itemprop="headline">Acesso a Informa&#231;&#245;es</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="http://portolucena.rs.gov.br/site/ouvidoria" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Ouvidoria" 
+                                   itemprop="url">
+                                    <i class="fa fa-commenting-o"></i>
+                                    <h3 itemprop="headline">Ouvidoria</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://leismunicipais.com.br/leis/rs/portolucena/?o=tcers" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Legisla&#231;&#227;o Municipal BLM" 
+                                   itemprop="url">
+                                    <i class="fa fa-balance-scale"></i>
+                                    <h3 itemprop="headline">Legisla&#231;&#227;o Municipal BLM</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/site/conteudos/4283-lei-aldir-blanc" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Lei Aldir Blanc" 
+                                   itemprop="url">
+                                    <i class="fa fa-pencil-square-o"></i>
+                                    <h3 itemprop="headline">Lei Aldir Blanc</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://portolucena.rs.gov.br/site/concursos/3151-edital-para-eleicao-de-conselheiro-tutelar-para-porto--lucena" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="CONSELHEIRO TUTELAR" 
+                                   itemprop="url">
+                                    <i class="fa fa-user"></i>
+                                    <h3 itemprop="headline">CONSELHEIRO TUTELAR</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/site/cartasservico" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Carta de Servi&#231;os " 
+                                   itemprop="url">
+                                    <i class="fa fa-file-text-o"></i>
+                                    <h3 itemprop="headline">Carta de Servi&#231;os </h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/site/conteudos/4353-PMSB" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="PMSB" 
+                                   itemprop="url">
+                                    <i class="fa fa-leaf"></i>
+                                    <h3 itemprop="headline">PMSB</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/site/fundoaposentadoria" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="RPPS" 
+                                   itemprop="url">
+                                    <i class="fa fa-user"></i>
+                                    <h3 itemprop="headline">RPPS</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/site/contaspublicas" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Contas P&#250;blicas " 
+                                   itemprop="url">
+                                    <i class="fa fa-users"></i>
+                                    <h3 itemprop="headline">Contas P&#250;blicas </h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://www.portolucena.rs.gov.br/site/conteudos/6606-plista-de-esperavagasp" class="acx-link y-fltr-itm88" 
+                                   target="_self" 
+                                   title="Lista de Espera/Vagas" 
+                                   itemprop="url">
+                                    <i class="fa fa-file-text-o"></i>
+                                    <h3 itemprop="headline">Lista de Espera/Vagas</h3>
+                                </a>
+                            </li>
+                            <li class="col-md-2 col-sm-3 col-xs-6 acx-item">
+                                <a href="https://transparencia.abase.com.br/emendas-por-parlamentar/nxQOh4NiSm4=?" class="acx-link y-fltr-itm88" 
+                                   target="_blank" 
+                                   title="Emenda Parlamentar" 
+                                   itemprop="url">
+                                    <i class="fa fa-classic fa-solid fa-handshake"></i>
+                                    <h3 itemprop="headline">Emenda Parlamentar</h3>
+                                </a>
+                            </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(function () {
+        // deixa ativa a primeira categoria automaticamente
+        var primeiraCategoria = $(".y-filter-btn.y-active").data("filter");
+        $(".acx-list li").hide();
+        $(".acx-list li").filter(function () {
+            return $(this).find(".acx-link").hasClass(primeiraCategoria.replace('.', ''));
+        }).show();
+
+        $(".y-filter-btn").click(function (e) {
+            e.preventDefault();
+            var filter = $(this).data("filter");
+
+            $(".y-filter-btn").removeClass("y-active");
+            $(this).addClass("y-active");
+
+            $(".acx-list li").hide();
+            $(".acx-list li").filter(function () {
+                return $(this).find(".acx-link").hasClass(filter.replace('.', ''));
+            }).show();
+        });
+    });
+</script>
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+
+
+<div class="custom-carousel-container">
+    <div class="owl-carousel custom-carousel owl-theme">
+                <div class="item">
+                    <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:4:::NO::F50500_CD_ORGAO:57900&amp;cs=1OG-ZbkIAlr0kZXiNKYR-9fDk8fc" target="_blank" itemprop="url">
+                            <img class="" src="https://sp1-object.adentro.com.br/sites/970/LinksDestaque/2198437/nn973nbvmq4c1v3jebzo_licitacon.png" alt="Destaque" itemprop="image" />
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="/site/faleconosco" target="_blank" itemprop="url">
+                            <img class="" src="https://sp1-object.adentro.com.br/sites/970/LinksDestaque/2198438/btg45bh3jcbfn7fiwfor_Faleconosco.png" alt="Destaque" itemprop="image" />
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="/site/ouvidoria" target="_blank" itemprop="url">
+                            <img class="" src="https://sp1-object.adentro.com.br/sites/970/LinksDestaque/2198439/44pbxuskwn7wk24cpc2h_ouvi.png" alt="Destaque" itemprop="image" />
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="https://nfg.sefaz.rs.gov.br/site/index.aspx" target="_blank" itemprop="url">
+                            <img class="" src="https://sp1-object.adentro.com.br/sites/970/LinksDestaque/2198440/lf66ieim9n5h2fpt82c9_GAUCHA.png" alt="Destaque" itemprop="image" />
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa" target="_blank" itemprop="url">
+                            <img class="" src="https://sp1-object.adentro.com.br/sites/970/LinksDestaque/2198441/yslyfmjeeth4f87arzpj_IPVA_1.png" alt="Destaque" itemprop="image" />
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="https://portolucena.net.br/defesacivil/" target="_blank" itemprop="url">
+                            <img class="" src="https://sp1-object.adentro.com.br/sites/970/LinksDestaque/2198442/25qfa43flbd7jhjsbgq6_Banner_Institucional_da_Defesa_Civil.png" alt="Destaque" itemprop="image" />
+                    </a>
+                </div>
+    </div>
+</div>
+
+
+<script>
+    $(document).ready(function () {
+        $(".custom-carousel").owlCarousel({
+            loop: true,
+            margin: 10,
+            nav: true,
+            dots: false,
+            autoplay: true,
+            autoplayTimeout: 3000,
+            responsive: {
+                0: { items: 1 },
+                600: { items: 2 },
+                1000: { items: 4 }
+            },
+            navText: [
+                '<div class="custom-nav custom-prev"><span>&#8249;</span></div>',
+                '<div class="custom-nav custom-next"><span>&#8250;</span></div>'
+            ]
+        });
+    });
+</script>
+
+
+        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+
+    <div class="col-md-12 col-sm-12">
+        <div class="row">
+                    <div class="col-md-12 col-sm-12 destaque-visite">
+                        <div class="row">
+                            <div class="col-md-8">
+								<div class="visiteflex">
+									<h3>Venha Conhecer Porto Lucena</h3>
+									<div class="descricao-destaque">
+										<p>Em <strong>Porto Lucena</strong>, voc&ecirc; pode desfrutar das belas paisagens &agrave;s margens do Rio Uruguai, apreciar o contato com a natureza e conhecer um pouco da hist&oacute;ria e da cultura da regi&atilde;o das Miss&otilde;es. A cidade encanta pela tranquilidade, pela hospitalidade de seu povo e pelas tradi&ccedil;&otilde;es locais, oferecendo momentos de lazer, descanso e contempla&ccedil;&atilde;o. &Eacute; o destino ideal para quem busca conhecer as belezas do interior ga&uacute;cho e aproveitar experi&ecirc;ncias especiais em meio &agrave; natureza.</p>
+									</div>
+									<a href="https://www.portolucena.rs.gov.br/site/albuns/1425-turismo" target="_blank" class="btn-saiba-mais">
+										SAIBA MAIS
+									</a>
+								</div>
+                            </div>
+                            <div class="col-md-4">
+                                    <img src="https://sp1-object.adentro.com.br/sites/970/LinksDestaque/2198434/gfog33l9lucqx9171zsy_qugqb0vr8pt31zujn29h_PORTOLUCENA.jpg" alt="Venha Conhecer Porto Lucena" class="img-responsive" style="border:0px solid black;" />
+                            </div>
+                        </div>
+                    </div>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-8">
+        <div class="container">
+
+
+
+<link href="/site/Layout/fullcalendar/packages/core/main.min.css" rel="stylesheet" />
+<link href="/site/Layout/fullcalendar/packages/daygrid/main.min.css" rel="stylesheet" />
+<link href="/site/Layout/fullcalendar/packages/list/main.min.css" rel="stylesheet" />
+<link href="/site/Layout/fullcalendar/packages/timegrid/main.min.css" rel="stylesheet" />
+
+<style>
+	
+	.fc-today {
+		background-color: rgba(255, 152, 0, 0.15) !important;
+		border: 2px solid #ff9800 !important;
+	}
+	
+	.fc-today .fc-day-number {
+		font-weight: bold;
+		color: #ff9800 !important;
+	}
+
+    .calendar-box {
+        border: 1px solid #ddd;
+        background: #fff;
+		border-radius: 5px;
+    }
+
+    .calendar-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #0077a3;
+        color: #000000;
+        padding: 8px;
+		border-radius: 5px 5px 0px 0px;
+    }
+	
+	.titulocalendario{
+		color: #fff;
+	}
+
+    .year-box {
+        background: #fff;
+        border: 1px solid #ddd;
+		border-radius: 5px;
+    }
+
+    .year-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #0077a3;
+        color: #000000;
+        padding: 8px;
+		font-size: 20px;
+		border-radius: 5px 5px 0px 0px;
+    }
+
+    .months-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .months-grid button {
+        background: #0077a3;
+        color: #fff;
+        border: none;
+        padding: 6px;
+        cursor: pointer;
+        border-radius: 4px;
+		font-size: 20px;
+    }
+
+    .months-grid button:hover {
+        background: #005f7a;
+    }
+	
+	.fc-dayGrid-view .fc-body .fc-row {
+		min-height: 42.60px;
+	}
+	
+    #calendario {
+        padding: 10px;
+    }
+	
+	.fc-day-header,
+	.fc-day-header * {
+		font-size: 13px !important;
+	}
+
+	/* dia sem agenda nao abre nada: tira a aparencia de link */
+	.dia-sem-agenda .fc-day-number {
+		cursor: default;
+		text-decoration: none;
+	}
+
+</style>
+
+
+<div class="row">
+    <!-- Coluna esquerda - Calendário -->
+    <div class="col-md-8">
+        <div class="calendar-box">
+            <div class="calendar-header">
+                <h3 class="titulocalendario" id="tituloMesAno">Agosto / 2025</h3>
+                <div>
+                    <button class="btn btn-sm btn-light" id="btnVoltarCalendario" style="display:none;" onclick="voltarCalendario();">
+                        &#10094; VOLTAR AO CALENDÁRIO
+                    </button>
+                    <button class="btn btn-sm btn-light" onclick="load(ano, mes); window.location.href='/site/agenda';">
+                        VER TODOS
+                    </button>
+                </div>
+            </div>
+
+            <div id="pagina-carregando" class="content text-center" style="margin: 30px 0;">
+                <i class="fa fa-cog fa-spin fa-fw" style="font-size: 60px;"></i><br /><br />
+                <h4>Carregando dados...</h4>
+            </div>
+
+            <div id="calendario" style="display:none;"></div>
+
+            <div class="big-warning" id="table-error" style="display:none; text-align:center; padding:20px;">
+                <i class="material-icons">wifi_off</i>
+                <p>Erro de conexão</p>
+                <button class="btn btn-primary" onclick="load();">Tentar novamente</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Coluna direita - Navegação de ano/mes -->
+    <div class="col-md-4">
+        <div class="year-box">
+            <div class="year-header">
+                <button class="btn btn-sm btn-light" onclick="mudarAno(-1)">&#10094;</button>
+				<span class="titulocalendario" id="anoAtual"></span>
+                <button class="btn btn-sm btn-light" onclick="mudarAno(1)">&#10095;</button>
+            </div>
+            <div class="months-grid">
+                <button onclick="mudarMes(1)" id="mes-1">Janeiro</button>
+                <button onclick="mudarMes(2)" id="mes-2">Fevereiro</button>
+                <button onclick="mudarMes(3)" id="mes-3">Março</button>
+                <button onclick="mudarMes(4)" id="mes-4">Abril</button>
+                <button onclick="mudarMes(5)" id="mes-5">Maio</button>
+                <button onclick="mudarMes(6)" id="mes-6">Junho</button>
+                <button onclick="mudarMes(7)" id="mes-7">Julho</button>
+                <button onclick="mudarMes(8)" id="mes-8">Agosto</button>
+                <button onclick="mudarMes(9)" id="mes-9">Setembro</button>
+                <button onclick="mudarMes(10)" id="mes-10">Outubro</button>
+                <button onclick="mudarMes(11)" id="mes-11">Novembro</button>
+                <button onclick="mudarMes(12)" id="mes-12">Dezembro</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script src="/site/Layout/moment/moment.js"></script>
+<script src="/site/Layout/fullcalendar/packages/core/main.min.js"></script>
+<script src="/site/Layout/fullcalendar/packages/daygrid/main.min.js"></script>
+<script src="/site/Layout/fullcalendar/packages/interaction/main.min.js"></script>
+<script src="/site/Layout/fullcalendar/packages/list/main.min.js"></script>
+<script src="/site/Layout/fullcalendar/packages/timegrid/main.min.js"></script>
+<script src="/site/Layout/fullcalendar/packages/core/locales/pt-br.js"></script>
+
+<script>
+    var primeiroCarregamento;
+    var ano;
+    var mes;
+    var tipo;
+    var calendar;
+
+    // dias do mes que tem evento, no formato YYYY-MM-DD
+    var diasComAgenda = {};
+    // primeiro dia do mes exibido, usado para voltar da visao de um dia
+    var dataMesAtual;
+
+    var opcoesCalendario = {
+        plugins: ['interaction', 'dayGrid', 'timeGrid', 'list'],
+        header: false,
+        navLinks: true,
+        businessHours: true,
+        editable: false,
+        locale: 'pt-BR',
+        // so abre a visao do dia se aquele dia tiver agenda
+        navLinkDayClick: function (date) {
+            let chave = moment(date).format('YYYY-MM-DD');
+            if (!diasComAgenda[chave]) {
+                return;
+            }
+            calendar.changeView('dayGridDay', date);
+            $('#btnVoltarCalendario').show();
+        },
+        dayRender: function (info) {
+            let chave = moment(info.date).format('YYYY-MM-DD');
+            if (!diasComAgenda[chave]) {
+                $(info.el).addClass('dia-sem-agenda');
+            }
+        }
+    };
+
+    function voltarCalendario() {
+        if (!calendar) {
+            return;
+        }
+        calendar.changeView('dayGridMonth');
+        calendar.gotoDate(dataMesAtual);
+        $('#btnVoltarCalendario').hide();
+    }
+
+    $(document).ready(function () {
+        primeiroCarregamento = true;
+
+        mes = parseInt(moment().format('MM'));
+        ano = parseInt(moment().format('YYYY'));
+		
+		document.getElementById("anoAtual").innerText = ano;
+		
+        atualizarTitulo();
+        load(ano, mes);
+    });
+
+	$(document).ready(function () {
+	
+		mes = parseInt(moment().format('MM'));
+		ano = parseInt(moment().format('YYYY'));
+	
+		document.getElementById("anoAtual").innerText = ano;
+	
+		atualizarTitulo();
+	
+		setTimeout(function () {
+	
+			const botaoMesAtual = document.getElementById("mes-" + mes);
+	
+			if (botaoMesAtual) {
+				botaoMesAtual.click();
+			} else {
+				load(ano, mes);
+			}
+	
+		}, 1000);
+	
+	});
+
+    function mudarAno(delta) {
+        ano += delta;
+        document.getElementById("anoAtual").innerText = ano;
+        atualizarTitulo();
+        load(ano, mes);
+    }
+
+    function mudarMes(m) {
+        mes = m;
+        atualizarTitulo();
+        load(ano, mes);
+    }
+
+    function atualizarTitulo() {
+        let nomesMeses = [
+            "Janeiro","Fevereiro","Março","Abril","Maio","Junho",
+            "Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"
+        ];
+        document.getElementById("tituloMesAno").innerText = nomesMeses[mes - 1] + " / " + ano;
+    }
+
+    function load(anoAtual = ano, mesAtual = mes) {
+        $('#pagina-carregando').show();
+        $('#calendario').hide();
+        $('#table-error').hide();
+
+        AgendaLoad(anoAtual, mesAtual, tipo).then(function (eventosData) {
+            var events = [];
+            diasComAgenda = {};
+            for (let i = 0; i < eventosData.length; i++) {
+                let tarefa = eventosData[i];
+                tarefa.DataInicial = convertToDate(tarefa.DataInicial);
+                tarefa.DataFinal = convertToDate(tarefa.DataFinal);
+
+                // marca cada dia do periodo do evento, inclusive o ultimo
+                let dia = moment(tarefa.DataInicial).startOf('day');
+                let ultimoDia = moment(tarefa.DataFinal).startOf('day');
+                if (!ultimoDia.isValid() || ultimoDia.isBefore(dia)) {
+                    ultimoDia = dia.clone();
+                }
+                while (dia.isSameOrBefore(ultimoDia)) {
+                    diasComAgenda[dia.format('YYYY-MM-DD')] = true;
+                    dia.add(1, 'day');
+                }
+
+                let cor = '#00bcd4';
+                if (moment(tarefa.DataInicial).isBefore()) {
+                    cor = '#ef9a9a';
+                }
+                events.push({
+                    id: tarefa.IdAgenda,
+                    title: tarefa.Nome,
+                    start: tarefa.DataInicial,
+                    end: tarefa.DataFinal,
+                    textColor: '#fff',
+                    borderColor: cor,
+                    backgroundColor: cor,
+                    extendedProps: {
+                        id_tipo: tarefa.IdTipo
+                    }
+                });
+            }
+
+            const novaData = moment(`${anoAtual}-${("0" + mesAtual).slice(-2)}-01`).format('YYYY-MM-DD');
+            dataMesAtual = novaData;
+
+            // trocar de mes sempre volta para o calendario completo
+            $('#btnVoltarCalendario').hide();
+
+            if (calendar) {
+                calendar.removeAllEvents();
+                calendar.addEventSource(events);
+                calendar.changeView('dayGridMonth');
+                calendar.gotoDate(novaData);
+                calendar.render();
+            } else {
+                calendar = new FullCalendar.Calendar(document.getElementById('calendario'), {
+                    ...opcoesCalendario,
+                    initialView: 'dayGridMonth',
+                    initialDate: novaData,
+                    events: events,
+                    eventClick: function (info) {
+						const idAgenda = info.event.id;
+						const idTipo = info.event.extendedProps.id_tipo;
+					
+						const url = `/site/agenda/${idTipo}/${idAgenda}`;
+					
+						window.location.href = url; // abre na mesma aba
+					}
+                });
+                calendar.render();
+            }
+
+            $('#pagina-carregando').hide();
+            $('#calendario').show();
+        }, function (err) {
+            $('#table-error').show();
+        });
+    }
+
+    function AgendaLoad(ano, mes, tipo) {
+        return new Promise((resolve, reject) => {
+            $.ajax({
+                url: '/site/Home/getAgenda?ano=' + ano + '&mes=' + mes + '&tipo=',
+                method: "get",
+                type: "json",
+                success: function (response) {
+                    resolve(response);
+                },
+                error: function (response) {
+                    reject(response);
+                }
+            });
+        });
+    }
+
+    function convertToDate(jsonDate) {
+        const timestamp = parseInt(jsonDate.replace(/\/Date\((\d+)\)\//, '$1'), 10);
+        return new Date(timestamp);
+    }
+</script>
+
+        </div>
+    </div>
+    <div class="rowabase r-9">
+        <div class="container">
+
+
+
+
+
+	<div class="col-md-12 col-sm-12">
+		<div class="acx5-titulo-linha">
+			<div class="acx5-titulo-esquerda">
+				<h2 class="titulo-noticias-grande marginbottom14">
+					<i class="fa-regular fa-file-lines margin10px"></i>
+					TRANSPARÊNCIA FISCAL
+				</h2>
+			</div>
+		</div>
+	
+		<div class="acx5-wrapper">
+			<div class="acx5-container">
+				<div class="row">
+	
+					<!-- BLOCO GRANDE -->
+					<div class="col-md-4 col-sm-12 acx5-item-large">
+						<a href="https://radardatransparencia.atricon.org.br/index.html" target="_blank">
+							<img src="/site/Layout/2025/images/Bannersparatransparencia/transparencia-publica.png"
+								alt="Transparência Pública" />
+						</a>
+					</div>
+	
+					<!-- BLOCOS MENORES -->
+					<div class="col-md-8 col-sm-12">
+						<div class="acx5-list-small">
+	
+							<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+								<a href="https://atendimento.receita.rs.gov.br/informativos-pit" target="_blank">
+									<img src="/site/Layout/2025/images/Bannersparatransparencia/PIT.png"
+										alt="Informativo PIT" />
+								</a>
+							</div>
+	
+							<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+								<a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank">
+									<img src="/site/Layout/2025/images/Bannersparatransparencia/ICMS.png"
+										alt="Devolve ICMS" />
+								</a>
+							</div>
+							
+							<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+								<a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa"
+								target="_blank">
+									<img src="/site/Layout/2025/images/Bannersparatransparencia/Fundobrancoinscritos.png"
+										alt="ICMS - Dívida Ativa" />
+								</a>
+							</div>
+								<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+									<a href="./site/sic" target="_blank">
+										<img src="/site/Layout/2025/images/Bannersparatransparencia/sic.png"
+											alt="SIC" />
+									</a>
+								</div>	
+							
+							
+							<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+								<a href="https://atendimento.receita.rs.gov.br/informativos-pit" target="_blank">
+									<img src="/site/Layout/2025/images/Bannersparatransparencia/receita-estadual.png"
+										alt="Receita Certa" />
+								</a>
+							</div>
+	
+							<div class="col-md-6 col-sm-6 col-xs-12 acx5-item-ssmall">
+								<a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx"
+								target="_blank">
+									<img src="/site/Layout/2025/images/Bannersparatransparencia/receita.png"
+										alt="ICMS - Dívida Ativa" />
+								</a>
+							</div>
+	
+						</div>
+					</div>
+	
+				</div>
+			</div>
+		</div>
+	</div>
+
+        </div>
+    </div>
+    <div class="rowabase r-10">
+        <div class="container">
+
+
+
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="title1 titletempo">
+						<h2 class="titulo-noticias-grande marginbottom14"><i class="fa-regular fa-newspaper margin10px"></i>Últimas Atualizações</h2>
+                </div>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+
+                        <div class="small-post">
+                            <div class="cp-post-content-eventos nome-evento">
+                                <a href="../../../../../site/licitacoes/54317-avis" title="" itemprop="url">
+                                    <div class="hstry-pst wdgt sd-wdgtt wdgt_pst">
+                                        <div class="hstry-dtl">
+                                            <h4 itemprop="description">AVISO DE EDITAL DE CREDENCIAMENTO P&#218;BLICO</h4>
+                                            <h6 class="colordata" itemprop="headline">02/12/2026 07h52min</h6>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="small-post">
+                            <div class="cp-post-content-eventos nome-evento">
+                                <a href="../../../../../site/contaspublicas/30772-rela" title="" itemprop="url">
+                                    <div class="hstry-pst wdgt sd-wdgtt wdgt_pst">
+                                        <div class="hstry-dtl">
+                                            <h4 itemprop="description">RELAT&#211;RIO RESUMIDO DA EXECU&#199;&#195;O OR&#199;AMENT&#193;RIA 5&#186; BIMESTRE 2026</h4>
+                                            <h6 class="colordata" itemprop="headline">30/11/2026 11h10min</h6>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="small-post">
+                            <div class="cp-post-content-eventos nome-evento">
+                                <a href="../../../../../site/licitacoes/54221-aviso-de-licitacao" title="" itemprop="url">
+                                    <div class="hstry-pst wdgt sd-wdgtt wdgt_pst">
+                                        <div class="hstry-dtl">
+                                            <h4 itemprop="description">AVISO DE LICITA&#199;&#195;O</h4>
+                                            <h6 class="colordata" itemprop="headline">26/11/2026 07h35min</h6>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="small-post">
+                            <div class="cp-post-content-eventos nome-evento">
+                                <a href="../../../../../site/editais/18829-edital-02-consolida-vagas-matriculas-e-rematricula" title="" itemprop="url">
+                                    <div class="hstry-pst wdgt sd-wdgtt wdgt_pst">
+                                        <div class="hstry-dtl">
+                                            <h4 itemprop="description">Edital 02 CONSOLIDA VAGAS MATR&#205;CULAS E REMATRICULAS COM ANEXOS</h4>
+                                            <h6 class="colordata" itemprop="headline">18/11/2026 11h47min</h6>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+            </div>
+        </div>
+
+        
+    </div>
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no" />
+
+<style>
+    #map-google {
+        width: 100%;
+        height: 400px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+        border: 1px solid #e0e0e0;
+    }
+</style>
+
+        <div class="col-sm-12 col-md-6 m30 padding-40">
+            <div id="map-google"></div>
+
+        </div>
+    <!-- GOOGLE MAPS - Carregamento assíncrono oficial (resolve warning de loading=async) -->
+    <script>
+        (g => { var h, a, k, p = "The Google Maps JavaScript API", c = "google", l = "importLibrary", q = "__ib__", m = document, b = window;
+        b = b[c] || (b[c] = {});
+        var d = b.maps || (b.maps = {}), r = new Set, e = new URLSearchParams,
+        u = () => h || (h = new Promise(async (f, n) => {
+            await (a = m.createElement("script"));
+            e.set("libraries", [...r] + "");
+            for (k in g) e.set(k.replace(/[A-Z]/g, t => "_" + t[0].toLowerCase()), g[k]);
+            e.set("callback", c + ".maps." + q);
+            a.src = `https://maps.${c}apis.com/maps/api/js?` + e;
+            d[q] = f;
+            a.onerror = () => h = n(Error(p + " could not load."));
+            a.nonce = m.querySelector("script[nonce]")?.nonce || "";
+            m.head.append(a);
+        }));
+        d[l] ? console.warn(p + " only loads once. Ignoring:", g) : d[l] = (f, ...n) => r.add(f) && u().then(() => d[l](f, ...n));
+        })({
+            key: "[SEGREDO REDIGIDO]",
+            v: "weekly"
+        });
+
+        // Estilo customizado do mapa - visual mais clean/moderno
+        var estiloMapa = [
+            {
+                featureType: "poi",
+                elementType: "labels",
+                stylers: [{ visibility: "on" }]
+            },
+            {
+                featureType: "poi.business",
+                stylers: [{ visibility: "off" }]
+            },
+            {
+                featureType: "transit",
+                elementType: "labels.icon",
+                stylers: [{ visibility: "off" }]
+            }
+        ];
+
+        async function initGoogleMap() {
+            var coordenadas = '-27.85588487822769, -55.01794340318381'.split(/[,/]/).map(c => c.trim());
+
+            var latitude = parseFloat(coordenadas[0]);
+            var longitude = parseFloat(coordenadas[1]);
+
+            var local = {
+                lat: latitude,
+                lng: longitude
+            };
+
+            const { Map } = await google.maps.importLibrary("maps");
+            const { AdvancedMarkerElement } = await google.maps.importLibrary("marker");
+
+            var map = new Map(document.getElementById("map-google"), {
+                center: local,
+                zoom: 15,
+                mapId: "DEMO_MAP_ID",
+                mapTypeControl: true,
+                mapTypeControlOptions: {
+                    style: google.maps.MapTypeControlStyle.HORIZONTAL_BAR,
+                    position: google.maps.ControlPosition.TOP_LEFT
+                },
+                streetViewControl: true,
+                fullscreenControl: true,
+                zoomControl: true,
+                zoomControlOptions: {
+                    position: google.maps.ControlPosition.RIGHT_CENTER
+                }
+            });
+
+            new AdvancedMarkerElement({
+                map: map,
+                position: local,
+                title: 'Prefeitura Municipal de Porto Lucena'
+            });
+        }
+
+        initGoogleMap();
+    </script>
+        </div>
+    </div>
+
+        </section>
+    </div>
+    <!-- Fim  Layout -->
+    <!-- Primary Footer -->
+
+
+<footer id="footer" class="footer">
+
+		<div class="gp ls-spc drk-bg2 py-3">
+		
+			<div class="rodape-1780-mapasite">
+				<a href="/site/mapasite" class="btn-mapasite">
+					<i class="fa-solid fa-sitemap"></i>
+					Mapa do Site
+				</a>
+			</div>
+		
+			<div class="container">
+				<div class="footer-wrapper">
+					
+					<!-- Logo e nome -->
+					<div class="d-flex align-items-center">
+							<div class="lgo1">
+								<a class="navbar-brand" href="http://portolucena.rs.gov.br/site">
+									<img class="brasao" src="/site/Brasoes/970/rodape.png" alt="Prefeitura Municipal de Porto Lucena">
+								</a>
+							</div>
+						
+						
+						<div class="titpreff">
+							<span class="sub-text">Prefeitura Municipal de</span>
+							<h1> Porto Lucena</h1>
+						</div>
+					</div>
+		
+					<!-- Informações da Prefeitura -->
+					<div class="footer-infos">
+						<p class="fw-bold">Prefeitura Municipal de  Porto Lucena</p>
+						<p>Pra&#231;a Dom Felipe de Nadal, 299</p>
+						<p>( 55) 2120-1400 (55) 2120-1475 (55) 2120-1452 / prefeitura@portolucena.rs.gov.br</p>
+						<a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Receber atualizações por e-mail</a>
+					</div>
+		
+				</div>
+			</div>
+		</div>
+
+
+
+
+
+
+    <!-- Modal de inscrição (comum aos dois) -->
+    <div id="modal-feed" class="modal fade" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <form action="/site/HOME/FEED" method="POST">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                        <h4 class="modal-title">INFORME SEU ENDEREÇO DE E-MAIL</h4>
+                    </div>
+                    <div class="modal-body">
+                        <input name="EMAIL" required="required" type="email" class="form-control" placeholder="E-MAIL">
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-default" data-dismiss="modal">FECHAR</button>
+                        <button type="submit" class="btn btn-primary">CONFIRMAR</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+	<div class="footer-sec footer-sec-abase drk-bg3">
+        <div class="container d-flex align-items-center justify-content-between flex-wrap">
+            <div class="abase-logo">
+                <a href="http://www.abase.com.br" target="_blank">
+                    <img src="/site/Layout/images/logo-abaseb.png" alt="Logo da Abase" />
+                </a>
+            </div>
+            <div class="abase-info text-center1 mx-auto">
+                <p>Todos os direitos reservados 2026 © Abase Sistemas e Soluções LTDA</p>
+                <p>
+                    Desenvolvido por 
+                    <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Soluções Ltda</a>
+                </p>
+                <p>
+                    <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">
+                        Nossa Política de Privacidade
+                    </a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+
+</footer>
+
+
+
+
+
+
+    <!-------------- Fim Rodapé --------------->
+    <!-- Modal -->
+    
+
+    
+	
+	
+	
+	<script src="/site/Layout/2025/js/abase.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/jquery.min.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/bootstrap.min.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/highcharts.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/exporting.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/highcharts-more.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/plugins.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/chrt-int2.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/particle-int.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/main.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="/site/Layout/2025/scripts/calendario.js?v=639319300377168052" type="text/javascript"></script>
+	<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+	<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+	
+	
+	<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+	<script>
+		new window.VLibras.Widget('https://vlibras.gov.br/app');
+	</script>
+	<script>
+		// botão do VLibras fica em shadow DOM, CSS da página não alcança; injeta o estilo dentro dele
+		(function () {
+			var tentativas = 0;
+			var timer = setInterval(function () {
+				var host = document.getElementById('vlibras-access-wrapper');
+				if (host && host.shadowRoot) {
+					var style = document.createElement('style');
+					style.textContent = '#vlibras-access { top: calc(70vh - 20px) !important; }';
+					host.shadowRoot.appendChild(style);
+					clearInterval(timer);
+				} else if (++tentativas > 50) {
+					clearInterval(timer);
+				}
+			}, 200);
+		})();
+	</script>
+	
+
+	<!-- Script do Slick -->
+	<script>
+	$(document).ready(function(){
+		$('.banner-slick').slick({
+			dots: false,
+			arrows: true,
+			infinite: true,
+			autoplay: true,
+			autoplaySpeed: 4000,
+			slidesToShow: 1,
+			slidesToScroll: 1,
+			adaptiveHeight: true,
+			prevArrow: '<button type="button" class="slick-prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white" viewBox="0 0 24 24"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>',
+			nextArrow: '<button type="button" class="slick-next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white" viewBox="0 0 24 24"><path d="M8.59 16.59 13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>'
+		});
+	});
+	</script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const images = document.querySelectorAll(".hstry-feat-pstt img, .hstry-ffeat-pstt img , .prtf-bx4 img");
+            const lightbox = document.getElementById("lightbox");
+            const lightboxImg = document.getElementById("lightbox-img");
+            const prevBtn = document.getElementById("prevBtn");
+            const nextBtn = document.getElementById("nextBtn");
+
+            let scale = 1;
+            let currentIndex = 0;
+            let startX = 0;
+            let endX = 0;
+            let diffX = 0;
+            let isDragging = false;
+
+            let imageList = Array.from(images);
+
+            function showImage(index) {
+                if (!imageList[index]) return;
+                scale = 1;
+                currentIndex = index;
+                lightboxImg.src = imageList[currentIndex].src;
+                lightboxImg.style.transform = `scale(${scale})`;
+                lightbox.style.display = "flex";
+            }
+
+            images.forEach((img, index) => {
+                img.addEventListener("click", function () {
+                    showImage(index);
+                });
+            });
+
+            const lupaBotoes = document.querySelectorAll(".img-open");
+            lupaBotoes.forEach(btn => {
+                btn.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    const img = this.closest(".prtf-bx4").querySelector("img");
+                    const index = imageList.indexOf(img);
+                    if (index !== -1) {
+                        showImage(index);
+                    }
+                });
+            });
+
+            const closeBtn = document.getElementById("closeBtn");
+            closeBtn.addEventListener("click", function () {
+                lightbox.style.display = "none";
+            });
+
+            lightboxImg.addEventListener("click", function () {
+                scale += 0.5;
+                if (scale > 2) scale = 1;
+                this.style.transform = `scale(${scale})`;
+            });
+
+            lightbox.addEventListener("click", function (event) {
+                if (event.target === lightbox) {
+                    lightbox.style.display = "none";
+                }
+            });
+
+            prevBtn.addEventListener("click", function (e) {
+                e.stopPropagation();
+                currentIndex = (currentIndex - 1 + imageList.length) % imageList.length;
+                showImage(currentIndex);
+            });
+
+            nextBtn.addEventListener("click", function (e) {
+                e.stopPropagation();
+                currentIndex = (currentIndex + 1) % imageList.length;
+                showImage(currentIndex);
+            });
+
+            // Funcionalidade de arraste com transição suave
+            lightboxImg.addEventListener("touchstart", function (e) {
+                startX = e.changedTouches[0].pageX;
+                isDragging = true;
+            });
+
+            lightboxImg.addEventListener("touchmove", function (e) {
+                if (!isDragging) return;
+                endX = e.changedTouches[0].pageX;
+                diffX = endX - startX;
+                lightboxImg.style.transition = "none"; // Remove a transição ao arrastar
+                lightboxImg.style.transform = `translateX(${diffX}px)`; // Move a imagem com o arrasto
+            });
+
+            lightboxImg.addEventListener("touchend", function (e) {
+                isDragging = false;
+                if (Math.abs(diffX) > 100) { // Se o arrasto foi longo o suficiente
+                    if (diffX > 0) { // Arrastou para a direita
+                        currentIndex = (currentIndex - 1 + imageList.length) % imageList.length;
+                    } else { // Arrastou para a esquerda
+                        currentIndex = (currentIndex + 1) % imageList.length;
+                    }
+                    showImage(currentIndex);
+                } else {
+                    // Se o arrasto não for longo o suficiente, volta para o lugar original
+                    lightboxImg.style.transition = "transform 0.3s ease-in-out";
+                    lightboxImg.style.transform = `translateX(0)`;
+                }
+            });
+
+            // Para desktop, adicionar o comportamento de arraste com o mouse
+            lightboxImg.addEventListener("mousedown", function (e) {
+                startX = e.pageX;
+                isDragging = true;
+                lightboxImg.style.transition = "none"; // Remove a transição ao arrastar
+            });
+
+            lightboxImg.addEventListener("mousemove", function (e) {
+                if (!isDragging) return;
+                endX = e.pageX;
+                diffX = endX - startX;
+                lightboxImg.style.transform = `translateX(${diffX}px)`; // Move a imagem com o arrasto
+            });
+
+            lightboxImg.addEventListener("mouseup", function () {
+                isDragging = false;
+                if (Math.abs(diffX) > 100) { // Se o arrasto foi longo o suficiente
+                    if (diffX > 0) { // Arrastou para a direita
+                        currentIndex = (currentIndex - 1 + imageList.length) % imageList.length;
+                    } else { // Arrastou para a esquerda
+                        currentIndex = (currentIndex + 1) % imageList.length;
+                    }
+                    showImage(currentIndex);
+                } else {
+                    // Se o arrasto não for longo o suficiente, volta para o lugar original
+                    lightboxImg.style.transition = "transform 0.3s ease-in-out";
+                    lightboxImg.style.transform = `translateX(0)`;
+                }
+            });
+
+            lightboxImg.addEventListener("mouseleave", function () {
+                if (isDragging) {
+                    isDragging = false;
+                    lightboxImg.style.transition = "transform 0.3s ease-in-out";
+                    lightboxImg.style.transform = `translateX(0)`;
+                }
+            });
+        });
+    </script>
+
+
+	<script>
+		document.addEventListener("DOMContentLoaded", function() {
+			// Função para aumentar a fonte
+			function aumentarFonte() {
+				document.querySelectorAll("body *").forEach(function(el) {
+					// Pega o tamanho atual da fonte
+					let style = window.getComputedStyle(el, null).getPropertyValue('font-size');
+					let currentSize = parseFloat(style);
+		
+					// Aumenta 10%
+					el.style.fontSize = (currentSize * 1.1) + "px";
+				});
+			}
+		
+			// Função para diminuir a fonte
+			function diminuirFonte() {
+				document.querySelectorAll("body *").forEach(function(el) {
+					let style = window.getComputedStyle(el, null).getPropertyValue('font-size');
+					let currentSize = parseFloat(style);
+					el.style.fontSize = (currentSize / 1.1) + "px"; // reduz ~10%
+				});
+			}
+		
+			// Exemplo de uso: botões com id="aumentar" e id="diminuir"
+			const btnAumentar = document.getElementById("aumentar");
+			if (btnAumentar) btnAumentar.addEventListener("click", aumentarFonte);
+			
+			const btnDiminuir = document.getElementById("diminuir");
+			if (btnDiminuir) btnDiminuir.addEventListener("click", diminuirFonte);
+			
+			// menu mobile usa ids proprios porque id repetido so liga no primeiro elemento
+			const btnAumentarMobile = document.getElementById("aumentar_mobile");
+			if (btnAumentarMobile) btnAumentarMobile.addEventListener("click", aumentarFonte);
+			
+			const btnDiminuirMobile = document.getElementById("diminuir_mobile");
+			if (btnDiminuirMobile) btnDiminuirMobile.addEventListener("click", diminuirFonte);
+			
+		});
+	</script>
+
+
+
+<script>
+	document.addEventListener("DOMContentLoaded", function () {
+		// Restaurar alto contraste ao carregar
+		if (localStorage.getItem("altoContraste") === "ativo") {
+			document.documentElement.classList.add("modo-contraste");
+		}
+		
+		let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+		let lendoMensagemDeAtivacao = false;
+	
+		const botaoAlternar = document.getElementById('botaoAlternar');
+		const botaoAlternarDesktop = document.querySelector('.tpbr2 #botaoAlternar') 
+								|| document.querySelector('.tpbr2 li:has(.fa-eye)');
+		const icone = botaoAlternar ? botaoAlternar.querySelector('i') : null;
+		const altoContraste = document.getElementById('altocontraste');
+		const altoContrasteMobile = document.getElementById('altocontraste_mobile');
+		
+		// --- Ativar/desativar leitura ---
+		if (botaoAlternar) {
+			botaoAlternar.addEventListener('click', (evento) => {
+				evento.preventDefault();
+				leituraAtivada = !leituraAtivada;
+				localStorage.setItem('leituraAtivada', leituraAtivada);
+				if (icone) icone.className = leituraAtivada ? "fa fa-eye-slash" : "fa fa-eye";
+				lerMensagemDeAtivacao(`Leitor de texto ${leituraAtivada ? "ativado" : "desativado"}`);
+			});
+		}
+		
+		if (botaoAlternarDesktop) {
+			botaoAlternarDesktop.addEventListener('click', (evento) => {
+				evento.preventDefault();
+				leituraAtivada = !leituraAtivada;
+				localStorage.setItem('leituraAtivada', leituraAtivada);
+				const iconeDesktop = botaoAlternarDesktop.querySelector('i');
+				if (iconeDesktop) iconeDesktop.className = leituraAtivada ? "fa fa-eye-slash" : "fa fa-eye";
+				lerMensagemDeAtivacao(`Leitor de texto ${leituraAtivada ? "ativado" : "desativado"}`);
+			});
+		}
+	
+		// --- Alto contraste ---
+		function alternarAltoContraste() {
+			document.documentElement.classList.toggle("modo-contraste");
+		
+			if (document.documentElement.classList.contains("modo-contraste")) {
+				localStorage.setItem("altoContraste", "ativo");
+			} else {
+				localStorage.removeItem("altoContraste");
+			}
+		
+			const modo = document.documentElement.classList.contains("modo-contraste") ? "ativado" : "desativado";
+			if (leituraAtivada) lerMensagemDeAtivacao(`Modo alto contraste ${modo}`);
+		}
+		
+		if (altoContraste) {
+			altoContraste.addEventListener('click', alternarAltoContraste);
+		}
+		
+		// id proprio no mobile porque getElementById so enxerga o primeiro elemento
+		if (altoContrasteMobile) {
+			altoContrasteMobile.addEventListener('click', alternarAltoContraste);
+		}
+
+
+		
+	
+		function lerTexto(texto) {
+			const fala = new SpeechSynthesisUtterance(texto);
+			speechSynthesis.speak(fala);
+		}
+	
+		function lerMensagemDeAtivacao(mensagem) {
+			lendoMensagemDeAtivacao = true;
+			const fala = new SpeechSynthesisUtterance(mensagem);
+			fala.onend = () => lendoMensagemDeAtivacao = false;
+			speechSynthesis.cancel();
+			speechSynthesis.speak(fala);
+		}
+	
+		// --- Leitura por mouseover ---
+		document.addEventListener('mouseover', (evento) => {
+			if (leituraAtivada && !lendoMensagemDeAtivacao) {
+				const texto = evento.target.textContent || evento.target.alt || "";
+				if (texto.trim()) {
+					speechSynthesis.cancel();
+					lerTexto(texto);
+				}
+			}
+		});
+	
+		document.addEventListener('mouseout', () => {
+			if (leituraAtivada && !lendoMensagemDeAtivacao) {
+				speechSynthesis.cancel();
+			}
+		});
+	});
+</script>
+
+	
+<script>
+    $(document).ready(function () {
+        const $pesquisa = $("#pesquisa-wrapper");
+
+        // Abrir pesquisa
+        $("#abrir-pesquisa").on("click", function (e) {
+            e.preventDefault();
+            $pesquisa.fadeIn(200);
+        });
+
+        // Fechar no botão X
+        $("#fechar-pesquisa").on("click", function () {
+            $pesquisa.fadeOut(200);
+        });
+
+        // Fechar ao clicar fora da área
+        $(document).on("mouseup", function (e) {
+            if (!$pesquisa.is(e.target) && $pesquisa.has(e.target).length === 0 && $pesquisa.is(":visible")) {
+                $pesquisa.fadeOut(200);
+            }
+        });
+    });
+</script>
+
+<script>
+    $(document).ready(function () {
+		if ($.isFunction($.fn.enscroll)) {
+			$(".rsnp-mnu > ul").enscroll("destroy");
+		}
+        // Toggle do menu mobile
+        $(".rspn-mnu-btn").on("click", function (e) {
+            e.stopPropagation(); // Impede o clique de propagar pro document
+            var menu = $(".rsnp-mnu");
+            if (menu.is(":visible")) {
+                menu.fadeOut(200);
+                $("body").removeClass("menu-aberto");
+            } else {
+                menu.fadeIn(200);
+                $("body").addClass("menu-aberto");
+            }
+        });
+
+        // Fecha o menu ao clicar no botão de fechar
+        $(".rspn-mnu-cls").on("click", function () {
+            $(".rsnp-mnu").fadeOut(200);
+            $("body").removeClass("menu-aberto");
+        });
+
+        // Fecha o menu ao clicar fora dele
+        $(document).on("click", function (e) {
+            var target = $(e.target);
+            if (
+                !target.closest(".rsnp-mnu").length && // Não clicou dentro do menu
+                !target.closest(".rspn-mnu-btn").length // Nem no botão de abrir
+            ) {
+                $(".rsnp-mnu").fadeOut(200);
+                $("body").removeClass("menu-aberto");
+            }
+        });
+
+        // Evita que cliques dentro do menu fechem ele
+        $(".rsnp-mnu").on("click", function (e) {
+            e.stopPropagation();
+        });
+
+        // Ao clicar no menu principal (sem link), abrir submenu e filhos automaticamente
+        $(".mbl-item-com-submenu > .mbl-link").on("click", function (e) {
+            e.preventDefault();
+
+            var dropdown = $(this).next(".mbl-dropdown");
+
+            // Fecha todos os outros dropdowns e submenus
+            $(".mbl-dropdown").not(dropdown).slideUp();
+            $(".mbl-submenu-list").slideUp();
+
+            // Abre este submenu
+            dropdown.slideToggle();
+
+            // Também abre todos os sub-submenus dentro dele
+            dropdown.find(".mbl-submenu-list").slideDown();
+        });
+
+        // Submenus com filhos - o link navega normalmente, mas também abre/fecha os filhos
+        $(".mbl-submenu.has-submenu > a").on("click", function (e) {
+            var sub = $(this).next(".mbl-submenu-list");
+            $(".mbl-submenu-list").not(sub).slideUp();
+            sub.slideToggle();
+        });
+		
+		// Botão "X" dentro do menu mobile fecha o menu
+		$(".rspn-mnu-cls-x").on("click", function () {
+			$(".rsnp-mnu").fadeOut(200);
+			$("body").removeClass("menu-aberto");
+		});
+
+    });
+	
+</script>
+
+
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+		const submenus = document.querySelectorAll('.styl8-menu ul li ul');
+	
+		submenus.forEach(menu => {
+			const parent = menu.parentElement;
+	
+			parent.addEventListener('mouseenter', () => {
+				const rect = menu.getBoundingClientRect();
+				const windowWidth = window.innerWidth;
+	
+				// Se o submenu passar da borda direita → abre para a esquerda
+				if (rect.right > windowWidth) {
+					menu.classList.add('inverte-lado');
+				} else {
+					menu.classList.remove('inverte-lado');
+				}
+			});
+	
+			// Garante que a posição é recalculada quando o mouse sai e volta
+			parent.addEventListener('mouseleave', () => {
+				menu.classList.remove('inverte-lado');
+			});
+		});
+	});
+	
+	document.addEventListener("DOMContentLoaded", function() {
+    const imgs = document.querySelectorAll('img[data-src]');
+    const obs = new IntersectionObserver((entries, observer) => {
+			entries.forEach(e => {
+				if (e.isIntersecting) {
+					e.target.src = e.target.dataset.src;
+					observer.unobserve(e.target);
+				}
+			});
+		});
+		imgs.forEach(img => obs.observe(img));
+	});
+
+</script>
+
+<script>
+	// Evita repaints desnecessários durante o scroll
+	let ticking = false;
+	window.addEventListener('scroll', function() {
+	if (!ticking) {
+		window.requestAnimationFrame(function() {
+		ticking = false;
+		});
+		ticking = true;
+	}
+	});
+	
+	// Desativa animações enquanto a aba estiver em segundo plano
+	document.addEventListener('visibilitychange', function() {
+	if (document.hidden) {
+		document.body.classList.add('paused');
+	} else {
+		document.body.classList.remove('paused');
+	}
+	});
+	
+	// Habilita aceleração GPU em elementos animados visíveis
+	const animatedEls = document.querySelectorAll('.animated, .banner, .fade-in');
+	const observer = new IntersectionObserver(entries => {
+	entries.forEach(entry => {
+		if (entry.isIntersecting) {
+		entry.target.style.willChange = 'transform, opacity';
+		entry.target.style.transform = 'translateZ(0)';
+		} else {
+		entry.target.style.willChange = 'auto';
+		entry.target.style.transform = '';
+		}
+	});
+	});
+	animatedEls.forEach(el => observer.observe(el));
+	
+	// Ativa lazy-loading em imagens e vídeos antigos
+	document.addEventListener("DOMContentLoaded", function() {
+	document.querySelectorAll('img, iframe, video').forEach(el => {
+		if (!el.hasAttribute('loading')) {
+		el.setAttribute('loading', 'lazy');
+		}
+		el.decoding = 'async';
+	});
+	});
+	
+</script>
+
+<script>
+$(document).ready(function () {
+    $('#carouselNoticiasDestaque').carousel({
+        interval: 7000,
+        pause: 'hover'
+    });
+});
+</script>
+
+<script>
+	$(window).on('load', function () {
+		if ($('#myModal').length) {
+			$('#myModal').modal('show');
+			setTimeout(function () { $('#myModal').modal('hide'); }, 30000);
+		}
+	});
+</script>
+
+<script>
+    function rolar(id) {
+        var elemento = document.getElementById(id);
+        if (elemento) {
+            elemento.scrollIntoView({ behavior: 'smooth' });
+        }
+    }
+</script>
+
+<!-- Aviso de cookies (layouts 2025) - autocontido: markup, estilo e script no proprio bloco -->
+<div id="avisoCookies2025" class="aviso-cookies-2025" role="region" aria-label="Aviso de cookies" hidden>
+    <i class="fa-solid fa-cookie-bite aviso-cookies-2025__icone" aria-hidden="true"></i>
+    <div class="aviso-cookies-2025__texto">
+        <p>Usamos cookies para melhorar sua experiência de navegação neste site.</p>
+        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank" rel="noopener">Política de Privacidade</a>
+    </div>
+    <button type="button" class="aviso-cookies-2025__btn" aria-label="Aceitar e fechar">Aceitar</button>
+</div>
+
+<style>
+    .aviso-cookies-2025 {
+        position: fixed;
+        left: 24px;
+        bottom: 24px;
+        z-index: 9999;
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        max-width: 420px;
+        padding: 20px;
+        border-radius: 14px;
+        background: #1f2430;
+        color: #e8eaee;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, .28);
+        font-size: 14px;
+        line-height: 1.5;
+        opacity: 0;
+        transform: translateY(16px);
+        transition: opacity .25s ease, transform .25s ease;
+    }
+
+        /* o display:flex acima vence o [hidden] do bootstrap, entao a regra abaixo e necessaria */
+        .aviso-cookies-2025[hidden] {
+            display: none;
+        }
+
+        .aviso-cookies-2025.is-visivel {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    .aviso-cookies-2025__icone {
+        flex-shrink: 0;
+        margin-top: 2px;
+        font-size: 22px;
+        color: #f0b429;
+    }
+
+    .aviso-cookies-2025__texto p {
+        margin: 0 0 4px;
+        color: inherit;
+    }
+
+    .aviso-cookies-2025__texto a {
+        color: #9cc4ff;
+        text-decoration: underline;
+    }
+
+        .aviso-cookies-2025__texto a:hover,
+        .aviso-cookies-2025__texto a:focus {
+            color: #c7ddff;
+        }
+
+    .aviso-cookies-2025__btn {
+        flex-shrink: 0;
+        align-self: center;
+        padding: 10px 22px;
+        border: 0;
+        border-radius: 8px;
+        background: #fff;
+        color: #1f2430;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background .2s ease;
+    }
+
+        .aviso-cookies-2025__btn:hover,
+        .aviso-cookies-2025__btn:focus {
+            background: #d8dbe2;
+        }
+
+    @media (max-width: 575px) {
+        .aviso-cookies-2025 {
+            left: 12px;
+            right: 12px;
+            bottom: 12px;
+            max-width: none;
+            flex-wrap: wrap;
+        }
+
+        .aviso-cookies-2025__btn {
+            width: 100%;
+        }
+    }
+
+    /* respeita usuario que pediu menos animacao no sistema */
+    @media (prefers-reduced-motion: reduce) {
+        .aviso-cookies-2025 {
+            transition: none;
+        }
+    }
+</style>
+
+<script>
+    (function () {
+        var CHAVE = "avisoCookies2025";
+        var aviso = document.getElementById("avisoCookies2025");
+
+        if (!aviso) return;
+
+        var botao = aviso.querySelector(".aviso-cookies-2025__btn");
+        var aceito = false;
+
+        // modo anonimo/storage bloqueado lanca excecao na leitura
+        try {
+            aceito = localStorage.getItem(CHAVE) === "1";
+        } catch (e) { }
+
+        if (aceito) return;
+
+        aviso.hidden = false;
+        requestAnimationFrame(function () {
+            aviso.classList.add("is-visivel");
+        });
+
+        botao.addEventListener("click", function () {
+            aviso.classList.remove("is-visivel");
+            setTimeout(function () { aviso.hidden = true; }, 250);
+
+            try {
+                localStorage.setItem(CHAVE, "1");
+            } catch (e) { }
+        });
+    })();
+</script>
+
+
+</body>
+
+</html>
+
+

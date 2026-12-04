@@ -1,0 +1,1676 @@
+
+
+
+<!DOCTYPE html>
+<html translate="no">
+
+<head>
+
+    <meta charset="ISO-8859-1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+		<title>Rondinha</title>
+		<meta name="description" content="Rondinha">
+		<meta name="author" content="Rondinha">
+		<meta name="keywords" content="Rondinha, Prefeitura, rs.gov.br, abase">
+	<meta name="robots" content="index, follow">
+	
+	
+	
+	<link rel="canonical" href="https://www.rondinha.rs.gov.br/site"/>
+	 <!-- <meta name="google-site-verification" content="rYZ_VUKgKg_Na5V3EgGbPh6DxAWL29pgWD-QtzicGmo" /> -->
+
+
+    <!-- Favicon -->
+    <link rel="icon" href="../../../Arquivos/1270/brasao.png" type="image/png" />
+
+    <!--Bootstrap Framework Version 3.3.7-->
+    <link href="/site/Layout/2019/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="/site/Layout/2019/css/owl.slider.css" rel="stylesheet">
+
+    <!-- Medical Icons -->
+    <link href="/site/Layout/2019/css/medical-icons.css" type="text/css" rel="stylesheet">
+
+
+    <!-- Stylesheets -->
+    <link href="/site/Layout/2019/css/style.css" type="text/css" rel="stylesheet" id="style">
+    <link href="/site/Layout/2019/css/components.css" type="text/css" rel="stylesheet" id="components">
+
+    <!--- Custom CSS Padrao -->
+    <link href="/site/Layout/2019/css/abase.css" type="text/css" rel="stylesheet" id="components">
+
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/2019/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/2019/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/1270/custon.css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <!-- JQuery Version 3.1.0 -->
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+    <!--Google Fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Volkhov:400,400i" rel="stylesheet">
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-98880668-9", "auto");
+  ga("send", "pageview");
+
+</script>
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+	
+    <header class="header-1">
+			<!-- Header Style 1 -->
+			<div class="topbar">
+			<!-- Topbar -->
+			<div class="container">
+				<div class="row">
+				
+						<div class="col-md-9">
+							<ul class="social">
+									<li><a href="https://pt-br.facebook.com/rondinhars/"><i class="fa fa-facebook"></i></a></li>
+																									<li><a href="https://www.instagram.com/municipioderondinhars/"><i class="fa fa-instagram"></i></a></li>
+																<li onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+								<li onclick="rolar('menu');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+								<li onclick="rolar('footer');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+								<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+								<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>	
+								<li id="aumenta_fonte"><a href="javascript:void(0);"> A+</a></li>
+								<li id="reduz_fonte"><a href="javascript:void(0);"> A-</a></li>
+								<li id="altocontraste"><a href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+									<li><a href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+							</ul>
+						</div>
+				</div>		
+			</div>
+		</div> 
+		<nav class="navbar navbar-default">	
+            <!-- Navigation Bar -->	
+            <div class="container">
+                <div class="navbar-header">	
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+								
+					
+						<a class="navbar-brand" href="http://www.rondinha.rs.gov.br/site">
+							<img class="brasao" src="/site/Brasoes/1270/cabecalho.png" alt="Rondinha"> <!-- Logo -->
+						</a>
+					
+																		
+                    <div class="titpref">
+					
+                        <span class="left sub-text">Prefeitura Municipal de</span>
+						
+							<h1 class="number left">Rondinha</h1>
+                    </div>
+                </div>			
+                <div class="collapse navbar-collapse" id="main-navigation">
+					
+                    <!-- Main Menu -->
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="mega-sub-menu">
+                            <a href="http://www.rondinha.rs.gov.br/site"><h2>Início</h2></a>
+                        </li>
+                        
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>MUNIC&#205;PIO</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4164-comunidades" target="_self">
+												<h3>
+													Comunidades
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4059-dados-do-ibge" target="_self">
+												<h3>
+													Dados do IBGE
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="" target="_self">
+												<h3>
+													Ex-prefeitos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/audios/5047-hino-municipal" target="_blank">
+												<h3>
+													Hino Municipal
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4058-historico" target="_self">
+												<h3>
+													Histórico
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4060-localizacao" target="_self">
+												<h3>
+													Localização
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>CENTRO TURISTICO MUNICIPAL</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/6207-pstrongaca" target="_self">
+												<h3>
+													Academia da Saúde
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/6208-pstronga-sedestrongp" target="_self">
+												<h3>
+													A Sede
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/6206-pstrongas-trilhasstrongp" target="_self">
+												<h3>
+													As Trilhas
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/6210-pstrongcan" target="_self">
+												<h3>
+													Cancha de Bochas
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/6209-pstrongchu" target="_self">
+												<h3>
+													Churrasqueiras
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/6203-pstronghis" target="_self">
+												<h3>
+													Histórico
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/6204-pstrongo-lagostrongp" target="_self">
+												<h3>
+													O Lago
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/6205-pstrongnbs" target="_self">
+												<h3>
+													Playground
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/6211-pstrongrea" target="_self">
+												<h3>
+													Réplica da Fonte
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>SECRETARIAS</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="" target="_self">
+												<h3>
+													Departamento do Meio Ambiente
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4081-secretaria-municipal-da-fazenda" target="_self">
+												<h3>
+													Secretaria Municipal da Fazenda
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4115-secretaria-municipal-da-saude" target="_self">
+												<h3>
+													Secretaria Municipal da Saúde
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4086-secretaria-municipal-de-administracao" target="_self">
+												<h3>
+													Secretaria Municipal de Administração
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4087-secretaria-municipal-de-agricultura-e-meio-ambiente" target="_self">
+												<h3>
+													Secretaria Municipal de Agricultura e Meio Ambiente
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4088-secretaria-municipal-de-assistencia-social" target="_self">
+												<h3>
+													Secretaria Municipal de Assistência Social
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4089-psecretari" target="_self">
+												<h3>
+													Secretaria Municipal de Educação e Desporto
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4102-psecretari" target="_self">
+												<h3>
+													Secretaria Municipal de Indústria, Comércio, Cultura e Turismo
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4103-secretaria-municipal-de-obras" target="_self">
+												<h3>
+													Secretaria Municipal de Obras
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4107-servico-militar" target="_self">
+												<h3>
+													Serviço Militar
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>SERVI&#199;O DE INFORMA&#199;&#195;O AO CIDAD&#195;O</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="/site/conteudos/4122-servico-de-informacao-ao-cidadao">
+												<h3>
+													Serviço de Informação ao Cidadão
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>GABINETES</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4168-prefeito-a" target="_self">
+												<h3>
+													Gabinete do Prefeito
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4147-junta-do-servico-militar" target="_self">
+												<h3>
+													Junta de Serviço Militar
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/conteudos/4167-vice-prefeito" target="_self">
+												<h3>
+													Vice-Prefeito
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>VACINA&#199;&#195;O</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.rondinha.rs.gov.br/site/vacinas-covid/298-298" target="_self">
+												<h3>
+													Vacinação COVID-19 - Planos de Ação
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+                                                <li>
+                            <a href="#"><i class="glyphicon glyphicon-search"></i></a>
+                            <ul class="sub-menu sub-menu2">
+                                <!-- Sub Menu -->
+                                <li class="mega-sub-menu">
+                                    <div class="widget">
+                                        <form class="search" method="get" action="/site/Pesquisa/Index">
+                                            <!-- Search Form -->
+                                            <div class="input-group">
+                                                <input type="text" name="q" class="form-control2" placeholder="Pesquisar">
+                                                <span class="input-group-btn">
+                                                    <button class="btnpesquisa" value="Pesquisar" type="submit"><i class="fa fa-paper-plane"></i></button>
+                                                </span>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <!--
+                        <li>
+                            <div class="mt-10">
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-time"></i>&nbsp8h  s 12h e 13:30h  s 16:30h</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-map-marker"></i>&nbspRua Helmuth Smidt,854</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-phone-alt"></i>&nbspFone:55 3535 4900</span>
+                            </div>
+                        </li>
+                        -->
+                    </ul>
+                </div>
+            </div>		
+        </nav>
+	</header>
+	
+    <!-- Banner --->
+	
+                            <img src="https://sp1-object.adentro.com.br/sites/1270/Concursos/1956538/72zl27l908se78s2sggm_2.jpg" class="img-responsive banner" alt="Rondinha">
+	 <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+            <!-- Modal -->
+            <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered" role="document">
+                    <div class="modal-content">
+                            <h5 class="modal-title" id="exampleModalCenterTitle"></h5>
+                            <button type="button"
+									data-dismiss="modal"
+									class="popup-close">
+								&times;
+							</button>
+                        <div class="modal-body mx-auto" style="color:black">
+<p><img src="https://sp1-object.adentro.com.br/sites/1270/Conteudos/2105872/hntv8k98hbplef2iwaf4_WhatsAppImage2026-03-12at9.17.14AM.jpeg" width="560" /></p>                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+            
+    <ul class="abase-flex-row largura pb-30 mt-10 no-padding">
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://200.71.123.65:8081/TransparenciaJavaEnvironment/com.tche.transparencia.wlicitacoes" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-legal"></i>
+								<span class="count">LICITA&#199;&#213;ES</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://rondinha.cespro.com.br/" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-balance-scale"></i>
+								<span class="count">LEGISLA&#199;&#195;O MUNICIPAL</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://200.71.123.65:8081/PortalContribuinteJavaEnvironment/com.tche.portalcontribuinte.whome" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-edit"></i>
+								<span class="count">PORTAL DO CONTRIBUINTE</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http:nfse.tcheinfo.com.br/rondinha-rs" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-pencil-square-o"></i>
+								<span class="count">NFS-e</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://200.71.123.65:8081/PortalAlunoWeb/servlet/com.tche.aluno.halunologin" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-graduation-cap"></i>
+								<span class="count">PORTAL DO ALUNO</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://200.71.123.65:8081/CchJavaEnvironment/servlet/com.tche.cch.wcontracheque" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-user"></i>
+								<span class="count">PORTAL DO SERVIDOR</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.rondinha.rs.gov.br/site/contratos?pagina=1&amp;tipo=0&amp;modalidade=2&amp;busca=" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-pencil-square-o"></i>
+								<span class="count">CONV&#202;NIO</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.rondinha.rs.gov.br/site/concursos" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-pencil-square-o"></i>
+								<span class="count">CONCURSOS P&#218;BLICOS</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://200.71.123.65:8081/PortalContribuinteJavaEnvironment/com.tche.portalcontribuinte.apchama?hmenu" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-file-text-o"></i>
+								<span class="count">CERTID&#213;ES E GUIAS DE D&#201;BITOS</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://200.71.123.65:8081/AmbientalJavaEnvironment/servlet/com.tche.ambiental.wambiental" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-pencil-square-o"></i>
+								<span class="count">SOLICITA&#199;&#195;O MEIO AMBIENTE</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://200.71.123.65:8081/TransparenciaJavaEnvironment/servlet/com.tche.transparencia.wtransparencia" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-search"></i>
+								<span class="count">PORTAL DA TRANSPAR&#202;NCIA</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://200.71.123.65:8081/TransparenciaJavaEnvironment/servlet/com.tche.transparencia.wdespacao" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-file-text-o"></i>
+								<span class="count">PROGRAMAS, PROJETOS E A&#199;&#213;ES</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.rondinha.rs.gov.br/site/contaspublicas" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-line-chart"></i>
+								<span class="count">CONTAS P&#218;BLICAS</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://www.rondinha.rs.gov.br/site/projetos" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-file-text-o"></i>
+								<span class="count">PROJETOS</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://200.71.123.65:8083" target="_blank">
+							<div class="caixa2">
+								<i class="fa "></i>
+								<span class="count">PREVID&#202;NCIA DO SERVIDOR</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://pncp.gov.br/app/pca/87712212000180/2025" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-user"></i>
+								<span class="count">PCA 2025</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="http://200.71.123.65:8080/EscolaJavaEnvironment/com.tche.escola.hlogin" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-classic fa-solid fa-user-graduate"></i>
+								<span class="count">PORTAL DO PROFESSOR</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+				<li class="AlturaIgual">
+					<div class="social-box">
+						<a href="https://sistema.55doc.com.br/p/rondinha/servicos/protocolo" target="_blank">
+							<div class="caixa2">
+								<i class="fa fa-classic fa-regular fa-message"></i>
+								<span class="count">PROTOCOLO</span>
+                    </div>
+						</a>
+				</div>
+				</li>
+    </ul>
+    
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+<!-- _Noticias2019_1 -->
+
+    <div class="col-sm-12 col-md-12 no-padding pb-10">
+		<div class="col-sm-12 mt-20">
+            <div class="heading-block">
+                <h2 class="heading">NOTÍCIAS </h2>
+            </div>
+        </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/noticias/915185-pstrongibge-abre-inscriccedilotildees-para-quatro-vagas-de-recenseador-com-salaacuterio--pagamento-por-produtividade-e-benefiacuteciosstrongp');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1270/Noticias/2190616/jl9q660ueh9027dpx6w6_RESCENCIAMENTO.jpg_min.jpeg" alt="&lt;p&gt;&lt;strong&gt;IBGE abre inscri&amp;ccedil;&amp;otilde;es para quatro vagas de recenseador, com sal&amp;aacute;rio + pagamento por produtividade e benef&amp;iacute;cios&lt;/strong&gt;&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p><strong>IBGE abre inscri&ccedil;&otilde;es para quatro vagas de recenseador, com sal&aacute;rio + pagamento por produtividade e benef&iacute;cios</strong></p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 09/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Not&#237;cias">
+                                    <span class="btn btn-primary btn-sm">Not&#237;cias</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/noticias/915180-pnbsplevantamento-atualizado-de-vagas-disponiacuteveis-na-rede-municipal-de-ensino---novembro-2026p');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1270/Noticias/2190532/oyw3tqf6tjfvkaljouzx_WhatsApp_Image_2026-11-09_at_13.19.07_min.jpeg" alt="&lt;p&gt;&amp;nbsp;Levantamento atualizado de vagas dispon&amp;iacute;veis na Rede Municipal de Ensino - Novembro 2026&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>&nbsp;Levantamento atualizado de vagas dispon&iacute;veis na Rede Municipal de Ensino - Novembro 2026</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 09/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Not&#237;cias">
+                                    <span class="btn btn-primary btn-sm">Not&#237;cias</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/noticias/915178-plevantamento-atualizado-de-vagas-disponiacuteveis-na-rede-municipal-de-ensino---outubro-2026p');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1270/Noticias/2190530/k8nkpibvkc0g8djngfgh_WhatsApp_Image_2026-11-09_at_13.13.21_min.jpeg" alt="&lt;p&gt;Levantamento atualizado de vagas dispon&amp;iacute;veis na Rede Municipal de Ensino - Outubro 2026&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>Levantamento atualizado de vagas dispon&iacute;veis na Rede Municipal de Ensino - Outubro 2026</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 09/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Not&#237;cias">
+                                    <span class="btn btn-primary btn-sm">Not&#237;cias</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/noticias/914981-pvice-prefeito-cloacutevis-paulo-michielin-assume-interinamente-a-prefeitura-de-rondinhap');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1270/Noticias/2188104/g77bjh7knbpih7t5rwma_WhatsApp_Image_2026-11-03_at_09.56.39_min.jpeg" alt="&lt;p&gt;Vice-Prefeito Cl&amp;oacute;vis Paulo Michielin assume interinamente a Prefeitura de Rondinha&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>Vice-Prefeito Cl&oacute;vis Paulo Michielin assume interinamente a Prefeitura de Rondinha</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 03/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Not&#237;cias">
+                                    <span class="btn btn-primary btn-sm">Not&#237;cias</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/noticias/914752-pconvitep');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1270/Noticias/2185542/tpv4cbwasu13olcqm5gm_WhatsApp_Image_2026-10-22_at_16.10.20_min.jpeg" alt="&lt;p&gt;Convite&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>Convite</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 22/10/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Not&#237;cias">
+                                    <span class="btn btn-primary btn-sm">Not&#237;cias</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/noticias/914399-atenccedilatildeo-periacuteodo-para-matriacuteculas-e-rematriacuteculas-na-rede-municipal');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1270/Noticias/2180393/muiibgqnzq0xt78an2a9_Matriculas_2027_em_Rondinha_RS_OK_min.png" alt="Aten&amp;ccedil;&amp;atilde;o! Per&amp;iacute;odo para matr&amp;iacute;culas e rematr&amp;iacute;culas na rede municipal">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading">Aten&ccedil;&atilde;o! Per&iacute;odo para matr&iacute;culas e rematr&iacute;culas na rede municipal</h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 08/10/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Not&#237;cias">
+                                    <span class="btn btn-primary btn-sm">Not&#237;cias</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="widget widget-tags btnNot1Rodape">
+            <ul class="widget-list">
+                <li><a href="/site/noticias">Mais Notícias</a></li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+<div class="col-md-12 col-sm-12 pb-20 mt-30 no-padding">
+    <!-- Variavel 1 -->
+
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/vacinas-covid/298-298">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-users fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">VACINAS COVID</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://rondinha.rs.leg.br/">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-balance-scale fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">VISITE O SITE DA C&#194;MARA</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="http://200.71.123.65:8081/TransparenciaJavaEnvironment/servlet/com.tche.transparencia.wempenhos?0,0,,,,,33901400000000,0,E,0,">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-user fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">DI&#193;RIAS</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/audiencias?pagina=1&amp;busca=">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-users fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">AUDI&#202;NCIAS P&#218;BLICAS</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/leis?pagina=1&amp;tipo=8&amp;ano=Todos&amp;busca=">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-file-text-o fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">LOA</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=126&amp;busca=">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-file-text-o fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">PPA</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=128&amp;busca=">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-pencil-square-o fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">TERMOS DE COMPROMISSO</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/editais">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-list fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">EDITAIS</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/contratos?pagina=1&amp;tipo=0&amp;modalidade=1&amp;busca=">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-file-text-o fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">CONTRATOS</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/contratos?pagina=1&amp;tipo=5&amp;modalidade=2&amp;busca=">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-users fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">PARCERIAS LEI 13.019/14 </h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/videos">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-video-camera fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">V&#205;DEOS</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://alistamento.eb.mil.br/">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-user fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">ALISTAMENTO MILITAR</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/conteudos/4691-vacinas-de-rotina">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-user fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">VACINAS DE ROTINA</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://www.rondinha.rs.gov.br/site/conteudos/6636-pincentivos-fiscaisp">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-legal fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">Incentivos Fiscais</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="https://rondinha.rs.gov.br/site/projetos">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-leaf fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">ESTUDOS DOS RIOS - DIAGN&#211;STICO</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-sm-4 blocoacesso">
+                <!-- Variavel 2 -->
+                <a href="http://200.71.123.65:8085/">
+                    <div class="iconbox-2">
+                        <div class="iconbox-icon">
+                            <i class="fa fa-classic fa-solid fa-cloud-showers-heavy fa-fw"></i>
+                        </div>
+                        <div class="iconbox-content">
+                            <h4 class="heading">MONITORAMENTO BARRAGEM RIO LAMBARI</h4>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+</div>
+
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+<div class="pb-20 mt-20">
+    <div class="container mt-40">
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="logo-slider">
+                    <div class="slider-items">  
+                        <div>
+                            <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1">
+                                <img src="/site/Layout/2019/images/4.png" alt="Licitacon">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="http://www.rondinha.rs.gov.br/site/sic">
+                                <img src="/site/Layout/2019/images/3.png" alt="SIC">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://radardatransparencia.atricon.org.br/index.html">
+                                <img src="/site/Layout/2019/images/TP.png" alt="TP">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="http://www.rondinha.rs.gov.br/site/ouvidoria">
+                                <img src="/site/Layout/2019/images/1.png" alt="Ouvidoria">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="http://www.rondinha.rs.gov.br/site/faleconosco">
+                                <img src="/site/Layout/2019/images/2.png" alt="Fale Conosco">
+                            </a>
+                        </div>
+													<div>
+								<a href="https://receita.fazenda.rs.gov.br/lista/4296/informativo-pit">
+									<img src="/site/Layout/2019/images/InformativoPitSA.png" alt="INFORMATIVO PIT">
+								</a>
+							</div>
+												<div>
+							<a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed" alt="Cadastro">                  
+								 <img style="height:50px;" src="/site/Layout/2019/images/5.png" alt="Cadastro" class="img-responsive">
+							</a>
+						</div>	
+						<div>
+                            <a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank">
+                                <img style="height:50px;" src="/site/Layout/2019/images/DEVOVEICMS.png" class="img-responsive" alt="Devolve ICMS">
+                            </a>
+                        </div>
+						<div>
+                            <a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx" target="_blank">
+                                <img style="height:50px;" src="/site/Layout/images/imgReceitaFed.png" class="img-responsive" alt="Receita Certa">
+                            </a>
+                        </div>	
+							<div>
+								<a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa">
+									<img src="/site/Layout/images/DividaIcone.png" alt="Divida Ativa">
+								</a>
+							</div>	
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+<div class="col-md-6 mt-20 pb-10">
+    <div class="focus-box-1">
+
+        <ul class="contact-list">
+            <li>
+                <strong>Informações</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li>
+                <i class="fa fa-phone"></i>Telefone:<strong> (54)3365-1188/(54)9 9667-4037/(54)9 9695-5166</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li>
+                <i class="fa fa-clock-o"></i>Horário de Atendimento:<strong> Segundas &#224;s sextas das 07:45h &#224;s 11:30h e das 13:00h &#224;s 17:15h</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li>
+                <i class="glyphicon glyphicon-map-marker"></i>Endereço: <strong>Av Sarandi 646.</strong>
+            </li>
+        </ul>
+    </div>
+</div>         </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+
+    <div class="faq mt-30 pb-10">
+        <div class="col-sm-12">
+                    <a href="../../../../../site/editais/18918-edital-n-05--homologa-resultado-final-de-pedreiro">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    EDITAL N 05- HOMOLOGA RESULTADO FINAL DE PEDREIRO
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>30/11/2026 10h32min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/editais/18835-edital-03-resultado-final-de-inscricoes---pedreiro">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    EDITAL 03 RESULTADO FINAL DE INSCRI&#199;&#213;ES - PEDREIRO
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>18/11/2026 14h52min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/contaspublicas/30734-lei-">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    Lei Municipal N&#186; 3565 - LDO 2027
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>17/11/2026 09h43min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/editais/18803-edital-n-02--homologa-inscricoes-para-o-cargo-de-p">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    EDITAL N 02- HOMOLOGA INSCRI&#199;&#213;ES PARA O CARGO DE PEDREIRO
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>13/11/2026 13h28min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/fundeb/191-portaria-n-10838--cacs-fundeb">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    PORTARIA N 10.838- CACS FUNDEB
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>09/11/2026 11h13min</div>
+                            </div>
+                        </div>
+                    </a>
+        </div>
+
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-8">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-27.8297','-52.9084'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+        </section>		
+    </div>
+    <!-- Fim  Layout -->
+	
+	<!-- Primary Footer -->	
+
+	<div class="container">
+        <div class="row">
+			<form>
+				<button formaction="../site/mapasite" allign="center">Mapa Do Site</button>
+			</form>	
+		</div>	
+	</div>	
+		<!--------------------- Rodap  ----------------------->
+		
+    <footer id="footer" class="footer-1">
+        <!-- Footer Style 1 -->
+            <div class="footer-pri pt-20 pb-40">
+                <!-- Primary Footer -->
+                <div class="container">
+                    <div class="row">
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">SECRETARIAS</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="">Departamento do Meio Ambiente</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4081-secretaria-municipal-da-fazenda">Secretaria Municipal da Fazenda</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4115-secretaria-municipal-da-saude">Secretaria Municipal da Saúde</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4086-secretaria-municipal-de-administracao">Secretaria Municipal de Administração</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4087-secretaria-municipal-de-agricultura-e-meio-ambiente">Secretaria Municipal de Agricultura e Meio Ambiente</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4088-secretaria-municipal-de-assistencia-social">Secretaria Municipal de Assistência Social</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4089-psecretari">Secretaria Municipal de Educação e Desporto</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4102-psecretari">Secretaria Municipal de Indústria, Comércio, Cultura e Turismo</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4103-secretaria-municipal-de-obras">Secretaria Municipal de Obras</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4107-servico-militar">Serviço Militar</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">CENTRO TURISTICO MUNICIPAL</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/6207-pstrongaca">Academia da Saúde</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/6208-pstronga-sedestrongp">A Sede</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/6206-pstrongas-trilhasstrongp">As Trilhas</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/6210-pstrongcan">Cancha de Bochas</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/6209-pstrongchu">Churrasqueiras</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/6203-pstronghis">Histórico</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/6204-pstrongo-lagostrongp">O Lago</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/6205-pstrongnbs">Playground</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/6211-pstrongrea">Réplica da Fonte</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">MUNIC&#205;PIO</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4164-comunidades">Comunidades</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4059-dados-do-ibge">Dados do IBGE</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="">Ex-prefeitos</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/audios/5047-hino-municipal">Hino Municipal</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4058-historico">Histórico</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.rondinha.rs.gov.br/site/conteudos/4060-localizacao">Localização</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+
+                        <div class="col-sm-3">
+                            <div class="widget widget-flickr">
+                                <h4 class="heading">Links &Uacute;teis</h4>
+                                <ul>
+                                </ul>
+                            </div>
+                            <div class="widget widget-about">
+                                <ul class="social social-2x">
+                                        <li><a href="https://pt-br.facebook.com/rondinhars/"><i class="fa fa-facebook"></i></a></li>
+                                                                                                                <li><a href="https://www.instagram.com/municipioderondinhars/"><i class="fa fa-instagram"></i></a></li>
+                                                                                                            <li><a href=" "><i class="fa fa-envelope"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+		
+		        <div class="footer-sec">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+				
+                    <div class="col-sm-12">
+
+                            <a style="float: left;" class="left" href="http://www.rondinha.rs.gov.br/site">
+                                <img src="/site/Brasoes/1270/rodape.png" class="left tamanhoB" alt="Rondinha">  <!-- Logo Municipio  -->
+                            </a>
+						
+
+                        <span>Rondinha</span><br> <!-- Titulo Site  -->									
+                        <span>Av Sarandi 646</span><br> <!-- Endere o  -->
+                        <span>(54)3365-1188/(54)9 9667-4037/(54)9 9695-5166 / prefeitura@rondinha.rs.gov.br </span><br> <!-- Contato  -->
+						
+						<br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>
+                        <div id="modal-feed" class="modal fade" role="dialog">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <form action="/site/Home/Feed" method="post">
+                                        <div class="modal-header">
+                                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                            <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                        </div>
+                                        <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                            <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                            <button type="submit" class="btn btn-primary">Confirmar</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		        <div class="box-cookies hide">
+            <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.<a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank"> Nossa Política de Privacidade</a></p>
+            <button class="btn-cookies">Aceitar!</button>
+        </div>
+        <div class="footer-sec footer-sec-abase">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <a style="float: left;" class="left" href="http://www.abase.com.br" target="_blank">
+                            <img src="/site/Layout/images/logo-abase512.png" alt="Logo da Abase" style="height: 80px;">         <!-- Logo Abase -->
+                        </a>
+                        <span>Todos direitos reservados 2026 - Abase Sistemas e Solu&ccedil;&otilde;es LTDA</span><br>
+							<span>Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Solu&ccedil;&otilde;es Ltda</a></span>                        
+						<br />
+                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Nossa Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-------------- Fim Rodapé --------------->
+    <div id="back" ><i class="fa fa-angle-up"></i></div>
+
+    <!-- Modal -->
+    
+
+    
+
+
+    <!-- Bootstrap Version 3.3.7 -->
+    <script src="/site/Layout/2019/js/bootstrap.min.js" type="text/javascript"></script>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>
+
+    <!-- Bootstrap Select (Dropdown Styling) -->
+    <script src="/site/Layout/2019/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+    <!-- Appear JS -->
+    <script src="/site/Layout/2019/js/jquery.appear.js" type="text/javascript"></script>
+
+    <!-- Count To JS -->
+    <script src="/site/Layout/2019/js/jquery.countTo.js" type="text/javascript"></script>
+
+    <!-- jQuery UI (Date Picker) -->
+    <script src="/site/Layout/2019/js/jquery-ui.min.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/jquery.prettyPhoto.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/site/Layout/2019/js/script.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/acessibilidade.js"></script>
+
+    <!-- Padrao JS -->
+    <script src="/site/Layout/2019/js/padrao.js"></script>
+
+
+    <script>
+        (() => {
+            if (!localStorage.pureJavaScriptCookies) {
+                document.querySelector(".box-cookies").classList.remove('hide');
+            }
+
+            const acceptCookies = () => {
+                document.querySelector(".box-cookies").classList.add('hide');
+                localStorage.setItem("pureJavaScriptCookies", "accept");
+            };
+
+            const btnCookies = document.querySelector(".btn-cookies");
+
+            btnCookies.addEventListener('click', acceptCookies);
+        })();
+
+        /* AJUSTE DE IMAGENS */
+        resize();
+        window.onresize = resize;
+        window.setTimeout('resize()', 2000);
+        function resize() {
+
+            $('.cp-thumb img').replaceWith(function (i, v) {
+                if (this.src.indexOf('plus.png') == -1) {
+                    return $('<div />', {
+                        style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                    })
+                }
+            })
+        }
+
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+
+        function imprimir(idElemento) {
+            document.getElementById(idElemento).addEventListener("click", function () {
+                var printContents = document.getElementById('impressao').innerHTML;
+                var originalContents = document.body.innerHTML;
+                document.body.innerHTML = printContents;
+                window.print();
+                document.body.innerHTML = originalContents;
+            });
+        }
+		
+		var owl = $('.owl-carousel');
+		owl.owlCarousel({
+				items: 1,
+				loop:true,
+				margin:100,
+				autoplay:true,
+				autoplayTimeout:10000,
+				autoplayHoverPause:true
+		});        
+    </script>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+  </script>
+</body>
+</html>

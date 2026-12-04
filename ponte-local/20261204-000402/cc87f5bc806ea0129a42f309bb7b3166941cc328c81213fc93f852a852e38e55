@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<html lang="pt-br">
+
+<head>
+    <link rel="icon" href="images/favicon.ico">
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Flora&iacute;</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+	<meta http-equiv="Content-Language" content="PT-BR" />
+  <meta name="description" content="Prefeitura Municipal de Florai" />
+  <meta name="author" content="Carlos" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="msapplication-navbutton-color" content=""/>
+  <meta name="apple-mobile-web-app-status-bar-style" content=""/>
+	<meta name="keywords" content="Prefeitura Municipal de Florai"/>
+	<meta name="URL" content="https://www.florai.pr.gov.br/" /> 
+	<meta name="language" content="portuguese" /> 
+	<meta name="revisit-after" content="2 days" /> 
+	<meta name="document-state" content="Dynamic" />
+	<meta name="document-distribution" content="Global" />  
+
+  <link rel="preload" as="font">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+	<link rel="icon" href="https://www.florai.pr.gov.br/images/brasao.png" type="image/x-icon" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:300,400">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:100,300,400,600,700">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap">
+  <link rel="stylesheet" href="css/lightbox.css">
+  <link rel="stylesheet" href="css/animate.min.css">
+  <link rel="stylesheet" href="css/bootstrap-dropdownhover.min.css">
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/inga_css.css">
+	<link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/owl.theme.default.min.css">
+	<link rel="stylesheet" href="css/style.css">
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.florai.pr.gov.br/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.florai.pr.gov.br/css/claro.css" title="1">
+  <!-- ACESSIBILIDADE -->
+  
+    <link rel="stylesheet" type="text/css" href="https://www.florai.pr.gov.br/cookie/style.css">
+</head>
+
+<body onscroll="myFunction()" class="no-padding">
+    <div class="div-botoes-laterais" id="div-botoes-laterais">
+  <a href="https://www.facebook.com/PrefeituraFlorai" target="_blank">
+    <div class="div-botao-lateral">
+      <img class="img-botao-lateral" src="https://www.florai.pr.gov.br/images/facebook.svg" alt="Facebook" title="Facebook" />
+    </div>
+  </a>
+  <a href="https://www.instagram.com/prefeituradeflorai/" target="_blank">
+    <div class="div-botao-lateral">
+      <img class="img-botao-lateral" src="https://www.florai.pr.gov.br/images/instagram.svg" alt="Facebook" title="Facebook" />
+    </div>
+  </a>
+</div>
+
+<style>
+.div-botoes-laterais {
+  position: fixed;
+  top: 210px;
+  display: none;
+  z-index: 99;
+}
+.div-botao-lateral {
+  background-color: #F5F5F5;
+  width: 85px;
+  height: 80px;
+  margin-top: 15px;
+  border-radius: 0 10px 10px 0;
+}
+
+.div-botao-lateral:hover  {
+  background-color: #fff;
+}
+
+.img-botao-lateral {
+  width: 45px;
+  margin: 15px 0 0 22px;
+}
+
+.p-botao-lateral{
+  width: 110px;
+  text-align: center;
+  margin: 6px 0 0 0;
+  font-size: 12px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+</style>
+
+<script>
+  function myFunction() {
+    document.getElementById("div-botoes-laterais").style.display = "block";
+  }
+</script><header>
+    <div class="row topo">
+
+        <div class="container contTopo">
+        
+            <div class="col-lg-4 col-md-5 col-sm-6 col-xs-6 display-xs endereco">
+                <i class="fa fa-map-marker" aria-hidden="true"></i>    
+                  <span class="acessibilidade">Rua Pres. Get&uacute;lio Vargas, 177 - </span>
+                  <span class="acessibilidade">Centro - </span>
+                  <span class="acessibilidade">87185-000</span>
+                  <span class="separador">|</span>
+            </div>
+            
+            <div class="col-lg-5 col-md-6 col-sm-4 col-xs-5 display-xs email-telefone">
+                <i class="fa fa-phone telefone" aria-hidden="true"></i>
+                <span class="acessibilidade telefone">(44) 3112-0643</span>
+                
+                <span class="separador">|</span>
+
+                <i class="fa fa-envelope email" aria-hidden="true"></i>
+                <span class="acessibilidade email">ouvidoria@florai.pr.gov.br</span>
+            </div>
+            
+            <div class="col-lg-3 col-md-1 col-sm-2 col-xs-1 redes_sociais acessibilidade buttons-acessibilidade">
+                <span><button onClick="fonte('a');" aria-label="Aumentar fonte">A+</button></span>
+                <span><button onClick="fonte('d');" aria-label="Diminuir fonte">A-</button></span>
+                <span><button id="contrast" aria-label="Contraste"><i class="fa fa-adjust" aria-hidden="true"></i></button></span>
+                <span class="separador wheelchair">&nbsp;&nbsp;|</span>
+                <span style="margin-left: 10px" class="wheelchair"> Acessibilidade </span>
+                <i class="fa fa-wheelchair wheelchair" aria-hidden="true"></i>
+            </div>
+        
+        </div>
+
+    </div>
+
+    <div class="row busca_logo">
+
+    <div class="container">
+        <div class="no-padding logo_nome col-lg-7 col-md-8 col-sm-8 col-xs-12">
+            <a href="https://www.florai.pr.gov.br">
+                <div class="no-padding-sm logo col-lg-2 col-md-2 col-sm-3 col-xs-12" style="width: 60%">
+                    <img src="../images/topobrasao.png" alt="Logo Prefeitura" class="img-responsive">
+                </div>
+            </a>
+
+        </div>
+        <div class="busca col-lg-5 col-md-4 col-sm-4 col-xs-12 no-padding">
+            <div id="conteudo-pesquisa">
+    
+                <form name="buscanews" action="https://www.florai.pr.gov.br/index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                  <div class="input-group">
+                  <input type="text"  class="acessibilidade form-control placeholder1" id="ipt-pesquisa" name="busca" value="" placeholder="Busca" title="Campo pesquisar">
+                    <span class="input-group-addon">
+                      <button class="fa fa-search" style="background:transparent;border:none" aria-label="Pesquisar"></button>
+                    </span>
+                  </div>
+                </form>
+
+            </div>
+        </div>
+
+        <div class="busca-responsivo input-group">
+          <span class="input-group-addon">
+            <button class="fa fa-search" style="background:transparent;border:none" data-toggle="modal" data-target="#modalBusca"></button>
+          </span>
+        </div>
+        <div class="modal fade" id="modalBusca" tabindex="-1" role="dialog" aria-hidden="true">
+          <div class="modal-dialog" role="document">
+            <div class="modal-content">
+              <div class="modal-body">
+
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+                    <span aria-hidden="true">&times;</span>
+                  </button>
+
+                <div id="conteudo-pesquisa">
+              
+                  <form name="buscanews" action="https://www.florai.pr.gov.br/index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa">
+                    <div class="input-group">
+                    <input type="text"  class="acessibilidade form-control placeholder1" id="ipt-pesquisa2" name="busca" value="" placeholder="Busca" title="Campo pesquisar">
+                      <span class="input-group-addon">
+                        <button class="fa fa-search" style="background:transparent;border:none" aria-label="Pesquisar"></button>
+                      </span>
+                    </div>
+                  </form>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+    </div>
+
+</div><div class="row menu">
+  <div class="container">
+    <div class="no-padding">
+
+      <nav class="no-padding navbar navbar-default sidebarNavigation col-lg-offset-0 col-lg-12 col-md-offset-0 col-md-12 col-sm-12 col-xs-12 pull-right-md" role="navigation" id="nav-principal">
+
+        <div class="navbar-header col-xs-1">
+          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbarCollapse">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+        </div>     
+                                
+        <div class="no-padding collapse navbar-collapse navbarCollapse col-lg-12 col-md-12 hidden-sm hidden-xs" id="menu-principal">
+                <ul class="nav navbar-nav" id="navbar-top">
+                  <li  class="acessibilidade home dropdown col-lg-home col-md-home hidden-xs">
+                    <a href="https://www.florai.pr.gov.br">
+                      <img src="../www/images/home.svg" alt="">
+                    </a>
+                  </li>
+
+                  <li class="dropdown col-lg-menu col-md-menu col-sm-2 col-xs-2">
+                    <a href="#"  class="acessibilidade dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                      MUNIC&Iacute;PIO
+                      <i class="fa fa-chevron-down hidden-sm hidden-xs size-icon"></i>
+                    </a>
+                    <ul class="acessibilidade dropdown-menu">
+                                          <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368ncb0&id=1291" class="acessibilidade">
+                        <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Educa&ccedil;&atilde;o</a>
+                      </li>
+                                                                    <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368ncb0&id=1290" class="acessibilidade">
+                        <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Hino de Florai</a>
+                      </li>
+                                                                    <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368ncb0&id=1275" class="acessibilidade">
+                        <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Hist?ria</a>
+                      </li>
+                                                                    <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368ncb0&id=1288" class="acessibilidade">
+                        <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Realiza?es</a>
+                      </li>
+                                                                    <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368ncb0&id=1289" class="acessibilidade">
+                        <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Sa?de</a>
+                      </li>
+                      
+                      <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368gpb0"class="acessibilidade"> 
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Galeria de Prefeitos
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="dropdown col-lg-menu col-md-menu col-sm-4 col-xs-4">
+                    <a href="#"  class="acessibilidade dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"  data-hover="dropdown" data-animations="fadeIn">
+                      GEST&Atilde;O ATUAL <i class="fa fa-chevron-down hidden-sm hidden-xs size-icon"></i>
+                    </a>
+                      <ul  class="acessibilidade dropdown-menu">
+                        <li >
+                          <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368gab0" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Conhe&ccedil;a o Prefeito</a>
+                        </li>
+
+                        <li>
+                          <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368vvb0" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Composi&ccedil;&atilde;o da C&acirc;mara</a>
+                        </li>
+
+                        <li>
+                          <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368gpb0" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Galeria de Prefeitos</a>
+                        </li>
+                      </ul>
+                  </li>
+
+                  <li class="dropdown col-lg-menu col-md-menu col-sm-2 col-xs-2">
+                    <a  class="acessibilidade dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                      SECRETARIAS
+                      <i class="fa fa-chevron-down hidden-sm hidden-xs size-icon"></i>
+                    </a>
+                    <ul id="dropdown-secretarias"  class="acessibilidade dropdown-menu">
+                                            <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368svb0&id=1373" class="acessibilidade">
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Administra&ccedil;&atilde;o                        </a>
+                      </li>
+                                            <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368svb0&id=1380" class="acessibilidade">
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Assist&ecirc;ncia Social                         </a>
+                      </li>
+                                            <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368svb0&id=1378" class="acessibilidade">
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Educa&ccedil;&atilde;o                        </a>
+                      </li>
+                                            <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368svb0&id=1383" class="acessibilidade">
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Esportes                         </a>
+                      </li>
+                                            <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368svb0&id=3946" class="acessibilidade">
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Fazenda                        </a>
+                      </li>
+                                            <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368svb0&id=3947" class="acessibilidade">
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Ind&uacute;stria, comercio, trabalho e emprego                        </a>
+                      </li>
+                                            <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368svb0&id=1382" class="acessibilidade">
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Meio Ambiente                        </a>
+                      </li>
+                                            <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368svb0&id=1377" class="acessibilidade">
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Obras e Almoxarifado                         </a>
+                      </li>
+                                            <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368svb0&id=1374" class="acessibilidade">
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Sa&uacute;de                        </a>
+                      </li>
+                                            <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368svb0&id=4180" class="acessibilidade">
+                          <i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Secretaria Municipal de Planejamento e Or&ccedil;amento                        </a>
+                      </li>
+                                          </ul>
+                  </li>
+                <!-- MENU SERVIÇOS -->
+                                <!-- MENU SERVIÇOS -->
+                <li class="dropdown col-lg-menu col-md-menu col-sm-2 col-xs-2">
+                  <a href="#"  class="acessibilidade dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">
+                    SERVI&Ccedil;OS
+                    <i class="fa fa-chevron-down hidden-sm hidden-xs size-icon"></i>
+                  </a>
+                  <ul  class="acessibilidade dropdown-menu">
+                    <li>
+                      <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368elb0" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Institui&ccedil;&otilde;es de Ensino</a>
+                    </li>
+                    <li>
+                      <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368hlb0" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Hospitais e Postos</a>
+                    </li>
+                    <li>
+                      <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368ppb0" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Pap&eacute;is de Parede</a>
+                    </li>
+                    <li>
+                      <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368xab0" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Telefones &Uacute;teis</a>
+                    </li>
+                    <li>
+                      <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368a4b0" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;E-mails da Prefeitura</a>
+                    </li>
+                                          <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368agb0" rel="noopener" target="_parent" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Agenda Cultural</a>
+                      </li>
+                                          <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368avb0" rel="noopener" target="_parent" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Aniversariantes</a>
+                      </li>
+                                          <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368a2b0" rel="noopener" target="_parent" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Links ?teis</a>
+                      </li>
+                                          <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368gub0" rel="noopener" target="_parent" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Guia Comercial</a>
+                      </li>
+                                          <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368pdb0" rel="noopener" target="_parent" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Plano Diretor</a>
+                      </li>
+                                          <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368z5b0" rel="noopener" target="_parent" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Galeria de Eventos</a>
+                      </li>
+                                          <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368h5b0" rel="noopener" target="_parent" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Eventos Hist?ricos</a>
+                      </li>
+                                          <li>
+                        <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368dwb0" rel="noopener" target="_parent" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Downloads</a>
+                      </li>
+                                          <li>
+                        <a href="http://florai.pr.gov.br/index.php?sessao=a86886ed09z5a8" target="_blank" rel="noopener" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Galeria de Fotos</a>
+                      </li>
+                                          <li>
+                        <a href="https://e-gov.betha.com.br/e-nota/login.faces?lastUrl=/selecaodemodulo.faces" target="_blank" rel="noopener" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Nota Fiscal Eletronica</a>
+                      </li>
+                                          <li>
+                        <a href="http://www.florai.pr.gov.br/index.php?sessao=b054603368ipb0" target="_blank" rel="noopener" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Informativos</a>
+                      </li>
+                                          <li>
+                        <a href="https://e-gov.betha.com.br/livroeletronico2/02021-008/login.faces" target="_blank" rel="noopener" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Livro Fiscal Eletr&ocirc;nica </a>
+                      </li>
+                                          <li>
+                        <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1199&sessao=73f542c750od73" target="_blank" rel="noopener" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;ITR - valor da terra nua - VTN</a>
+                      </li>
+                                          <li>
+                        <a href="https://www.florai.pr.gov.br/carta_servico/carta_servico.pdf" target="_blank" rel="noopener" class="acessibilidade"><i class="fa fa-chevron-right marcador-menu hidden-xs"></i>&nbsp;Cartas de servi&ccedil;os</a>
+                      </li>
+                                      </ul>
+                </li>
+
+                <li class="dropdown col-lg-menu col-md-menu col-sm-2 col-xs-2 imprensa">
+                  <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368n5b0"class="acessibilidade">
+                      IMPRENSA
+                  </a>
+                </li>
+            
+              <li  class="acessibilidade dropdown col-lg-menu col-md-menu col-sm-2 col-xs-2 contato">
+                <a  href="https://www.florai.pr.gov.br/index.php?sessao=b054603368ctb0" class="acessibilidade">
+                  CONTATO
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+</div>
+
+</header><!-- Conteudo interno  sequencia-->
+        <!-- Popup -->
+<div class="row banner">
+    <div class="no-padding container-fluid banner">
+        <div id="banner_principal" class="carousel slide hidden-xs" data-ride="carousel">
+
+            
+                <ol class="carousel-indicators">
+                    
+                        <li data-target="#banner_principal" data-slide-to="0" class="active">
+
+                        </li>
+
+                    
+                        <li data-target="#banner_principal" data-slide-to="1" class="">
+
+                        </li>
+
+                    
+                </ol>
+            
+            <div class="carousel-inner">
+                                    <a href="">
+                        <div class="item active">                                                                          <!-- style="width: 100%; height: 447px; object-fit: cover; -->
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1199/021226110645_boasfestas1893x391_png.png" title="OR" class="img-responsive" style="width: 100%" alt="OR">
+                    </a>
+            </div>
+
+                            <a href="">
+                        <div class="item ">                                                                          <!-- style="width: 100%; height: 447px; object-fit: cover; -->
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1199/080826145832_site_florai_png.png" title="VTN" class="img-responsive" style="width: 100%" alt="VTN">
+                    </a>
+            </div>
+
+        
+        
+            <a class="left carousel-control" href="#banner_principal" data-slide="prev">
+                <!-- <i class="fa fa-chevron-left" aria-hidden="true"></i> -->
+                <img class="fa" src="images/seta.svg" alt="">
+            </a>
+
+            <a class="right carousel-control" href="#banner_principal" data-slide="next">
+                <!-- <i class="fa fa-chevron-right" aria-hidden="true"></i> -->
+                <img class="fa" src="images/seta.svg" alt="">
+            </a>
+
+        
+        </div>
+    </div>
+</div>
+</div><div id="icones-centro">
+    <div class="row icones">
+
+        <div class="container icones">
+
+            <!-- <div class="icones-centro">
+                <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368d1b0">
+                    <figure>
+                        <div class="bg-icones"><img src="images/diario.svg" alt="Diário Oficial"></div>
+                        <figcaption class="acessibilidade text-center">
+                            <p class="font-icon1 acessibilidade">DI&Aacute;RIO</p>
+                            <p class="font-icon2 acessibilidade">OFICIAL</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div> -->
+
+            <div class="icones-centro">
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1199" rel="noopener" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/transparencia.svg" alt="Portal da Transparência"></div>
+                        <figcaption class="acessibilidade">
+                            <p class="font-icon1 acessibilidade">PORTAL DA</p>
+                            <p class="font-icon2 acessibilidade">TRANSPAR&Ecirc;NCIA</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1199&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32&nc=1186" rel="noopener" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/legislacao.svg" alt="Legislação Municipal"></div>
+                        <figcaption class="acessibilidade">
+                            <p class="font-icon1 acessibilidade">LEGISLA&Ccedil;&Atilde;O</p>
+                            <p class="font-icon2 acessibilidade">MUNICIPAL</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+
+            <div class="icones-centro">
+                <a data-toggle="modal" data-target="#atos">
+                    <figure>
+                        <div class="bg-icones"><img src="images/atos_normativos.svg" alt="" style="width:75px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">ATOS</p>
+                            <p class="font-icon2 acessibilidade">NORMATIVOS</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+                <!-- <a href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1199&sessao=885b6a815b3m88" rel="noopener" target="_blank"> -->
+                <a href="" data-toggle="modal" data-target="#modalProcesso">
+                    <figure>
+                        <div class="bg-icones"><img src="images/licitacao.svg" alt="Processos Licitatórios"></div>
+                        <figcaption class="acessibilidade">
+                            <p class="font-icon1 acessibilidade">PROCESSOS</p>
+                            <p class="font-icon2 acessibilidade">LICITAT&Oacute;RIOS</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+                <a href="https://e-gov.betha.com.br/e-nota/login.faces" data-toggle="modal" data-target="#modalNota">
+                    <figure>
+                        <div class="bg-icones"><img src="images/nota.svg" alt="" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">NOTA FISCAL</p>
+                            <p class="font-icon2 acessibilidade">ELETR&Ocirc;NICA</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+                <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=93e70d1583c193&id_cliente=1199" rel="noopener" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/covid.svg" alt="Informações Covid-19"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">INFORMA&Ccedil;&Otilde;ES</p>
+                            <p class="font-icon2 acessibilidade">COVID-19</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1199&sessao=208ca153790220" rel="noopener" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/ouvidoria.svg" alt="Ouvidoria Municipal"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">OUVIDORIA</p>
+                            <p class="font-icon2 acessibilidade">MUNICIPAL</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+
+                <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1199&sessao=b054603368ctb0" rel="noopener" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/acessoInformacao-florai.png" alt="Fale Conosco" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">FALE</p>
+                            <p class="font-icon2 acessibilidade">CONOSCO</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+                <a href="https://sites.google.com/view/meioambienteflorai/p%C3%A1gina-inicial?authuser=0" rel="noopener" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/meio_ambiente-florai.svg" alt="Meio Ambiente" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">MEIO</p>
+                            <p class="font-icon2 acessibilidade">AMBIENTE</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icones-centro">
+                <a href="https://radardatransparencia.atricon.org.br/" rel="noopener" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/transparencia.svg" alt="plano_diretor" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">RADAR DA</p>
+                            <p class="font-icon2 acessibilidade">TRANSPAR&Ecirc;NCIA</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+                <a href="https://sites.google.com/view/assisstenciasocialflorai/p%C3%A1gina-inicial" rel="noopener" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/assistencia.svg" alt="Meio Ambiente" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">ASSIST&Ecirc;NCIA</p>
+                            <p class="font-icon2 acessibilidade">SOCIAL</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+                <a href="https://sites.google.com/view/planodiretorflorai/p%C3%A1gina-inicial?authuser=0" rel="noopener" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/plano_diretor.svg" alt="plano_diretor" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">PLANO</p>
+                            <p class="font-icon2 acessibilidade">DIRETOR</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+                <a href="" data-toggle="modal" data-target="#modalTibutos">
+                    <figure>
+                        <div class="bg-icones"><img src="images/tributos.png" alt="" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">TRIBUTOS</p>
+                            <p class="font-icon2 acessibilidade">WEB</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+
+            <div class="icones-centro">
+                <a data-toggle="modal" data-target="#beneficios">
+                    <figure>
+                        <div class="bg-icones"><img src="images/beneficios-fiscais.svg" alt="" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">BENEF&Iacute;CIOS</p>
+                            <p class="font-icon2 acessibilidade">FISCAIS</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icones-centro">
+                <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368ixb0&id=3963" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/ambiente.svg" alt="" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">MEIO </p>
+                            <p class="font-icon2 acessibilidade">AMBIENTE</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icones-centro">
+                <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368ixb0&id=4266">
+                    <figure>
+                        <div class="bg-icones"><img src="images/agr-meio-tur-azul.svg" alt="" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">SECRETARIA DE AGRICULTURA</p>
+                            <p class="font-icon2 acessibilidade">MEIO AMBIENTE E TURISMO</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icones-centro">
+                <a href="https://login.betha.cloud/servicelogin/login.faces?app=1c8315b6-1fb9-4a4c-b545-9f585d9fbd10&continue=dUt3pl7deSJcIfYbNgSBvyszrVx7CtLXMQ8SyjaTDIyAxIspOkXzLADGEjv59FmVkDvvSbpRV9h8ufTnTBpXO7RI651ay-4WmGKXeVTIjMkChFiJp09kXAw470h7bbL8oUHjYCAXMXlECtofVqS6JH_AsUaEICqRqBtvHR3H6EaV7xj-zMFKvctuq3OpBd0D2bm7ZGKL5FW87THOHVMFfKa78RGLE1rHG4-C9orarg3P6FWJxPv3ECi_-6l9Bk1p6H2lZLFDkaYqMaknTip-yIqNvEXBB5m_rT9djaI6-xVfpbEl6XvGlmmv0Ys5W3G800KXcdR3de07j3Zd4EffI5RW-_2EfDE5dS7z1UqPjzCG1GR7_U0Qh-_a_IKV5zzIe3RelIaxIAMqGnBWm1QcSGMqD_qvzLN4c0OqZvSoi2TkmEkXaMw5g2AK3hroF5r1lx0Z-q5JR9_pZ5QKRCeLErzjRO7V5iy57tVTQsEmgO7jmOvo4M1PJ03hFP4cj3shMhnfeZnzKu015H9xdnO5nyTcSfXRLopmOjN4NDlrlgeaLRiKqfAU6IHEHZb4iKpxD3eLcr5gXo9HHQafzVhxeYBNSa8I5z1f&mobile=false" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/holerite.svg" alt="" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">HOLERITE DIGITAL</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+            <div class="icones-centro">
+                <a href="https://florai.pr.gov.br/defesacivil" target="_blank">
+                    <figure>
+                        <div class="bg-icones"><img src="images/defesa-civil.svg" alt="" style="width:80px;"></div>
+                        <figcaption>
+                            <p class="font-icon1 acessibilidade">DEFESA CIVIL</p>
+                        </figcaption>
+                    </figure>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL TRIBUTOS -->
+<div class="container">
+    <div class="modal fade" id="modalTibutos" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Tributos Web</h4>
+                </div>
+                <div class="modal-body">
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://e-gov.betha.com.br/cdweb/resource.faces?params=6II_nePAREsktRieXcqXdg==" target="_blank">
+                            <span class="download"></span> Guias de IPTU
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://e-gov.betha.com.br/cdweb/resource.faces?params=6II_nePAREuHOGVf43Hi5A==" target="_blank">
+                            <span class="download"></span> Guias Unificada
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://e-gov.betha.com.br/cdweb/resource.faces?params=6II_nePAREuwSZh5Fw6lCA==" target="_blank">
+                            <span class="download"></span> Certid&atilde;o negativa de econ&ocirc;mico
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://e-gov.betha.com.br/cdweb/resource.faces?params=6II_nePAREveaCJtjZFN2w==" target="_blank">
+                            <span class="download"></span> Certid&atilde;o negativa do im&oacute;vel
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://e-gov.betha.com.br/cdweb/resource.faces?params=6II_nePAREuhvmj_MU3jqA==" target="_blank">
+                            <span class="download"></span> Cr&eacute;ditos Tribut&aacute;rios
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://e-gov.betha.com.br/cdweb/resource.faces?params=6II_nePAREsn9la0GmcvsA==" target="_blank">
+                            <span class="download"></span> Certid&atilde;o negativa de Contribuinte
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://www.florai.pr.gov.br/arquivo/aliquota.pdf" target="_blank">
+                            <span class="download"></span> Al&iacute;quota ISSQN
+                        </a>
+                    </li>
+
+                    
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- MODAL TRIBUTOS -->
+
+<!-- MODAL NOTA FISCAL -->
+<div class="container">
+    <div class="modal fade" id="modalNota" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">Nota Fiscal Eletr&ocirc;nica / Livro Eletr&ocirc;nico</h4>
+                </div>
+                <div class="modal-body">
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://e-gov.betha.com.br/livroeletronico2/02022-010/login.faces" target="_blank">
+                            <span class="download"></span> Livro Eletr&ocirc;nico
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://e-gov.betha.com.br/e-nota/login.faces" target="_blank">
+                            <span class="download"></span> Nota Fiscal Eletr&ocirc;nica
+                        </a>
+                    </li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- MODAL NOTA FISCAL -->
+
+<!-- MODAL PROCESSOS LICITATÓRIOS -->
+<div class="container">
+    <div class="modal fade" id="modalProcesso" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">PROCESSOS LICITAT&Oacute;RIOS</h4>
+                </div>
+                <div class="modal-body">
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=1199&sessao=885b6a815b3m88" target="_blank">
+                            <span class="download"></span> ING&Aacute; - Anterior &aacute; 2024"
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://transparencia.betha.cloud/#/KPp8cJYBmuClHs4U2kJnUA==/consultas/18696" target="_blank">
+                            <span class="download"></span> BETHA - &aacute; partir do ano de 2024
+                        </a>
+                    </li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- MODAL PROCESSOS LICITATÓRIOS -->
+
+
+<!-- MODAL BENEFICIOS -->
+<div class="container">
+    <div class="modal fade" id="beneficios" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">BENEFICIOS</h4>
+                </div>
+                <div class="modal-body">
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="http://www.florai.pr.gov.br/index.php?sessao=b054603368ixb0&id=3477" target="_blank">
+                            <span class="download">BENEF&Iacute;CIOS FISCAIS</span>
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="http://www.florai.pr.gov.br/index.php?sessao=b054603368ixb0&id=3486" target="_blank">
+                            <span class="download"> IPTU</span>
+                        </a>
+                    </li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- MODAL BENEFICIOS -->
+
+<!-- MODAL ATOS -->
+<div class="container">
+    <div class="modal fade" id="atos" role="dialog">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title">ATOS NORMATIVOS</h4>
+                </div>
+                <div class="modal-body">
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://drive.google.com/drive/folders/1swwjhYbv92TMQwIFKhuqDbGAofMbG3Ba?usp=sharing" target="_blank">
+                            <span class="download">Atos normativos - Anterior a 2025</span>
+                        </a>
+                    </li>
+
+                    <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                        <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=1199&sessao=1c55f85e3alj1c&tela=atos&tipo=3,4,5,22,23,32,50" target="_blank">
+                            <span class="download">Atos normativos - A partir de 2025</span>
+                        </a>
+                    </li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><link rel="stylesheet" href="noticias.css">
+
+<div class="div-noticias acessibilidade">
+  <div class="container">
+    <div class="div-titulo">
+      <div>
+        AG&Ecirc;NCIA DE NOT&Iacute;CIAS
+      </div>
+      <div class="barra"></div>
+    </div>
+       <div class="div-bloco-destaque">
+        <div class="div-destaque">
+
+        
+          
+            <a style="text-decoration: none;" class="link-destaque" href="https://www.florai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483434">
+              <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1199/gd_281026105444_design_sem_nome__20261028t105543_752_png.png" alt="">
+                <h1 class="acessibilidade descricao-destaque">Novo Ve&iacute;culo para o Esporte</h1>
+            </a>
+
+
+          
+          
+            <a style="text-decoration: none;" class="link-destaque" href="https://www.florai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483394">
+              <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1199/gd_261026151126_74877690113069978912065719199706058901685290n_png.png" alt="">
+                <h1 class="acessibilidade descricao-destaque">Pavimenta&ccedil;&atilde;o da Estrada Paranhos</h1>
+            </a>
+
+
+          
+          
+            <a style="text-decoration: none;" class="link-destaque" href="https://www.florai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483070">
+              <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1199/gd_131026155153_whatsapp_image_20261013_at_11_03_39_jpeg.jpeg" alt="">
+                <h1 class="acessibilidade descricao-destaque">Audi&ecirc;ncia P&uacute;blica</h1>
+            </a>
+
+
+          
+          
+            <a style="text-decoration: none;" class="link-destaque" href="https://www.florai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482632">
+              <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1199/gd_170926095721_audiencia_publica_7_png.png" alt="">
+                <h1 class="acessibilidade descricao-destaque">Convite Audi&ecirc;ncia P&uacute;blica</h1>
+            </a>
+
+
+          
+          
+            <a style="text-decoration: none;" class="link-destaque" href="https://www.florai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483419">
+              <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1199/gd_271026141540_78944628021418604205422366527555415397465004n_png.png" alt="">
+                <h1 class="acessibilidade descricao-destaque">Pavimenta&ccedil;&atilde;o em blocos sextavados - estrada da usina (matadouro)</h1>
+            </a>
+
+
+          
+          
+            <a style="text-decoration: none;" class="link-destaque" href="https://www.florai.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483401">
+              <img class="img-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/1199/gd_261026152401_78419776322705662703592387448184744855236049n_png.png" alt="">
+                <h1 class="acessibilidade descricao-destaque">Constru&ccedil;&atilde;o do Refeit&oacute;rio Escola Elena Maria Pedroni</h1>
+            </a>
+
+
+                </div>
+
+    </div>
+
+
+    <div class="vernoticia text-center">
+      <a style="text-decoration: none;" href="https://www.florai.pr.gov.br/index.php?sessao=b054603368n5b0">
+        <button class="acessibilidade btn-ver vernoticia btn-default "><b>VER TODAS AS NOT&Iacute;CIAS</b></button>
+      </a>
+    </div>
+    <div class="linha"></div>
+  </div>
+</div>
+
+
+<style>
+  .div-titulo {
+  text-align: center;
+  font-family: "Raleway", sans-serif;
+  font-weight: 900;
+  font-size: 28px;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+  padding: 20px;
+}
+.vernoticia a{
+  text-decoration: none !important;
+}
+
+.barra {
+  width: 77px;
+  text-align: center;
+  border-bottom: 2px solid #28356d;
+}
+
+.vernoticia .btn-default {
+  width: 368px;
+  height: 53px;
+  color: #434753;
+  font-size: 15px;
+  text-decoration: none;
+  letter-spacing: 0.68px;
+  text-align: center;
+  border: none !important;
+  background: #f5f5f5 0% 0% no-repeat padding-box;
+  box-shadow: 0px 2px 2px #00000029;
+  border-radius: 7px;
+  transition: all 0.2s ease;
+  align-items: center;
+  display: inline-flex;
+  justify-content: center;
+}
+
+.vernoticia {
+  padding-top: 2.5em !important;
+  padding-bottom: 2.5em !important;
+}
+
+.btn-default:hover{
+  background: #d1d5d6 0% 0% no-repeat padding-box;
+  transition: all 0.2s ease;
+}
+
+.linha {
+  border-bottom: 3px solid #aaacac;
+  margin-top: 40px;
+  margin-left: 40px;
+}
+
+.link-destaque {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 1px;
+    height: 100%;
+}
+
+.img-destaque {
+    width: 100%;
+    object-fit: fill;
+}
+
+.descricao-destaque {
+  text-align: left;
+  font: normal normal 900 18px/21px Roboto;
+  letter-spacing: 0px;
+  color: #000000;
+  text-decoration: none !important;
+  transition: all 0.5s;
+  cursor: pointer;
+  transform: scale(0.95);
+  box-shadow: none;
+}
+
+.div-destaque {
+  gap: 5.7rem;
+  flex-wrap: wrap;
+  display: flex;
+}
+
+.link-destaque:hover {
+  -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    background-color: #ffff;
+    opacity: 0.8;
+    border: 3px solid green;
+    transform: scale(1.05);
+}
+
+.link-destaque {
+  transition: all 0.5s;
+  cursor: pointer;
+  transform: scale(0.95);
+  box-shadow: none;
+}
+
+.link-destaque:active {
+  transform: scale(0.95);
+  box-shadow: none;
+}
+
+
+</style><div class="container" id="titulo" style="padding-top: 25px; padding-bottom: 40px; background-color: #fff;">
+    <div>
+        SERVI&Ccedil;OS
+    </div>
+    <div class="titulo-sublinhado"></div>
+</div>
+
+<div class="row icones icones2 icones-margin" style="background-color:#F7F7F7;">
+    <div class="container icones icones2" style="background-color:#fff;">
+
+        <!-- <div class="icones-centro2 alinhamento">
+            <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368agb0" style="text-decoration: none;">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/agenda-cultural.svg" alt="Agenda Cultural">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">AGENDA CULTURAL</span></span>
+                </figure>
+            </a>
+        </div> -->
+
+        <div class="icones-centro2 alinhamento">
+            <a href="https://www.florai.pr.gov.br/index.php?id_cliente=1199&sessao=73f542c750od73" style="text-decoration: none;">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/itr.svg" alt="Aniversariantes">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">ITR - VALOR DA TERRA NUA - VTN</span></span>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento">
+            <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368xab0" style="text-decoration: none;">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/telefones-uteis.svg" alt="Telefones &Uacute;teis">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">TELEFONES &Uacute;TEIS</span></span>
+                </figure>
+            </a>
+        </div>
+
+        <!-- <div class="icones-centro2 alinhamento">
+            <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368gub0" style="text-decoration: none;">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/guia-comercial.svg" alt="Guia Comercial">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">GUIA COMERCIAL</span></span>
+                </figure>
+            </a>
+        </div> -->
+
+        <div class="icones-centro2 alinhamento">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1199&sessao=b054603368pdb0" target="_blank" rel="noopener" style="text-decoration: none;">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/plano-diretor.svg" alt="Plano Diretor">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">PLANO DIRETOR</span></span>
+                </figure>
+            </a>
+        </div>
+
+        <!-- <div class="icones-centro2 alinhamento">
+            <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368z5b0" style="text-decoration: none;">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/galeria-de-eventos.svg" alt="Galeria De Eventos">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">GALERIA DE EVENTOS</span></span>
+                </figure>
+            </a>
+        </div> -->
+
+        <!-- <div class="icones-centro2 alinhamento">
+            <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368h5b0" style="text-decoration: none;">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/eventos-historicos.svg" alt="Eventos Hist&oacute;ricos">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">EVENTOS HIST&Oacute;RICOS</span></span>
+                </figure>
+            </a>
+        </div> -->
+    
+        <div class="icones-centro2 alinhamento">
+            <a href="http://www.sistemas.cohapar.pr.gov.br/pretendentesOnline/#B" target="_blank" rel="noopener" style="text-decoration: none;">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/cohapar.svg" alt="COHAPAR - Cadastro de Pretendentes">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">COHAPAR - CADASTRO DE PRETENDENTES</span></span>
+                </figure>
+            </a>
+        </div>
+
+        <div class="icones-centro2 alinhamento">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=1199&sessao=b054603368csb0" target="_blank" rel="noopener" style="text-decoration: none;">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/concursos.svg" alt="Concursos">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">CONCURSOS</span></span>
+                </figure>
+            </a>
+        </div>
+
+        <!-- <div class="icones-centro2 alinhamento">
+            <a href="https://www.florai.pr.gov.br/index.php?sessao=b054603368ixb0&id=3896" target="_blank">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/controle_interno.svg" alt="Controle Interno">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">UNIDADE CENTRAL DE CONTROLE INTERNO</span></span>
+                </figure>
+            </a>
+        </div> -->
+
+        <div class="icones-centro2 alinhamento">
+            <a href="https://webmail.florai.pr.gov.br/" target="_blank" rel="noopener" style="text-decoration: none;">
+                <figure class="figure-height">
+                    <img class="img-icones" src="images/webmail-florai.svg" alt="">
+                    <span class="icones-bottom text-center"><span class="font-icon1-1 acessibilidade">WEBMAIL</span></span>
+                </figure>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalObras" role="dialog">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">OBRAS E SERVI&Ccedil;OS</h4>
+            </div>
+            <div class="modal-body">
+                <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                    <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="http://www.florai.pr.gov.br/index.php?sessao=b054603368ixb0&id=2940" target="_blank">
+                        <span class="download"></span> Documentos por Tipo de Processo
+                    </a>
+                </li>
+
+                <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                    <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="http://www.florai.pr.gov.br/index.php?sessao=b054603368ixb0&id=2943" target="_blank">
+                        <span class="download"></span> Legisla&ccedil;&atilde;o
+                    </a>
+                </li>
+
+                <li style="list-style: none; background: #FCFCFC; margin-bottom: 20px; border: solid 1px #F4F4F4;">
+                    <a style="font-weight: bold; font-size: 12pt; padding-top: 5px;" href="http://www.florai.pr.gov.br/index.php?sessao=b054603368ixb0&id=2944" target="_blank">
+                        <span class="download"></span> Downloads
+                    </a>
+                </li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+     
+    <div class="row horario">
+
+    <div class="container">
+        <span class="acessibilidade"><span>Hor&aacute;rio de Atendimento:</span> De segunda a sexta feira, das 8h-11h e das 13h-17h</span>
+        <!-- <div class="linha-divisoria"></div> -->
+    </div>
+
+</div><div class="row downloadLogo">
+  <div class="container">
+    <div class="controle-rodape">
+      <div class="contorle-rodape-responsivo">
+        <a href="https://www.florai.pr.gov.br/index.php?sessao=115499dbbbma11" class="mapa-site">
+          <img src="https://www.florai.pr.gov.br/images/mapa-site.svg" alt="" class="img-mapa">
+          <span class="txt-mapa">Mapa do site</span>
+        </a>
+
+        <a href="http://www.ingadigital.com.br" class="logo-inga-responsivo" target="_blank">
+          <img src="https://www.florai.pr.gov.br/images/logo-inga.svg" alt="Inga Digital" class="img-inga">
+        </a>
+      </div>
+
+      <div class="acessibilidade ultima-atualizacao no-padding">
+        &Uacute;ltima Atualiza&ccedil;&atilde;o: 03/12/2026 08:58:03      </div>
+      
+      <a href="http://www.ingadigital.com.br" class="logo-inga" target="_blank">
+        <img src="https://www.florai.pr.gov.br/images/logo-inga.svg" alt="Inga Digital" >
+      </a>
+    </div>
+  </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.florai.pr.gov.br/index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://www.florai.pr.gov.br/index.php?sessao=b054603368p0b0&id= -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.florai.pr.gov.br/js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+    <script type="text/javascript" src="https://www.florai.pr.gov.br/js/owl.carousel.min.js"></script>
+    <script type="text/javascript" src="https://www.florai.pr.gov.br/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="https://www.florai.pr.gov.br/js/bootstrap-dropdownhover.min.js"></script>
+    <script type="text/javascript" src="https://www.florai.pr.gov.br/js/inga_lightbox.js"></script>
+    <script type="text/javascript" src="https://www.florai.pr.gov.br/js/lightbox.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+    <script type="text/javascript" src="https://www.florai.pr.gov.br/js/main.js"></script>
+    <script type="text/javascript" src="https://www.florai.pr.gov.br/js/alterar-contraste.js"></script>
+    <script src="https://www.florai.pr.gov.br/js/fonte.js"></script>
+    <script src="https://www.florai.pr.gov.br/js/menu.js"></script>
+    <script type="text/javascript">
+        // $(document).ready(function () {
+        //     $('#popup-modal_2').modal('show'); 
+        //     $('#popup-modal_1').modal('show');
+        // });
+
+        setTimeout(function() {
+            $('#popup-modal_2').modal('show');
+            $('#popup-modal_1').modal('show');
+        }, 2000);
+    </script>
+    <script src="https://www.florai.pr.gov.br/cookie/caixa.js"></script>
+
+</body>
+
+</html>

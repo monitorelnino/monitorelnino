@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="pt-BR">
+<!-- Desenvolvido por Metke Sistemas -->
+<!-- metkesistemas.com.br -->
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Canabrava do Norte</title>
+	<link rel="shortcut icon" href="/img/icone.png" type="image/x-icon">
+	<meta name="description" content=" ">
+	<meta name="author" content=" ">
+
+	<meta name="keywords" content=" ">
+	<meta name="creator" content=" ">
+
+	
+	<link rel="stylesheet" href="/css/bootstrap/css/bootstrap.min.css">
+	<link rel="stylesheet" href="/css/fontawesome/css/all.min.css">
+	<link rel="stylesheet" href="/css/style.css">
+		
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+
+	
+	<script src="/js/bootstrap/js/bootstrap.bundle.min.js"></script>
+	<script src="/js/jquery-3.7.1.min.js"></script>
+	
+	<script src="/js/app.js"></script>
+	<script src="/js/jquery.cookie.js"></script>
+
+	
+	<script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" />
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2-bootstrap-5-theme@1.3.0/dist/select2-bootstrap-5-theme.min.css" />
+
+
+
+
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/cleave.js/1.6.0/cleave.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+
+	<script src="https://code.highcharts.com/highcharts.js"></script>
+	<script src="https://code.highcharts.com/modules/series-label.js"></script>
+	<script src="https://code.highcharts.com/modules/exporting.js"></script>
+	<script src="https://code.highcharts.com/modules/export-data.js"></script>
+	<script src="https://code.highcharts.com/modules/accessibility.js"></script>
+
+
+	<link rel="stylesheet" href="https://cdn.datatables.net/2.1.2/css/dataTables.bootstrap5.css" />
+	<script src="https://cdn.datatables.net/2.1.2/js/dataTables.js"></script>
+	<script src="https://cdn.datatables.net/2.1.2/js/dataTables.bootstrap5.js"></script>
+
+</head>
+
+<body>
+	<section id="topbar" class="topbar">
+
+	<div class="container">
+		<nav class="navbar navbar-expand-lg ">
+			<div class="container-fluid">
+
+				<button class="navbar-toggler btn btn-outline-light btn-sm mx-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbarText">
+					<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+						<li class="nav-item">
+							<button type="button" id="diminuir-fonte" class="btn btn-outline-light btn-sm mx-1"><b>A -</b></button>
+						</li>
+						<li class="nav-item">
+							<button type="button" id="aumentar-fonte" class="btn btn-outline-light btn-sm mx-1"><b>A +</b></button>
+						</li>
+						<li class="nav-item">
+							<a href="/transparencia/institucional/acessibilidade" class="btn btn-outline-light btn-sm mx-1">ACESSIBILIDADE</a>						</li>
+
+						<li class="nav-item">
+							<button type="button" id="contraste" class="btn btn-outline-light btn-sm mx-1">CONTRASTE</button>
+						</li>
+						<li class="nav-item">
+							<a href="https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras" class="btn btn-outline-light btn-sm mx-1" target="_blank">LIBRAS</a>						</li>
+						<li class="nav-item">
+							<a href="/transparencia/institucional/mapa-do-site" class="btn btn-outline-light btn-sm mx-1">MAPA DO SITE</a>						</li>
+						<li class="nav-item">
+							<a href="/transparencia" class="btn btn-outline-light btn-sm mx-1">PORTAL DA TRANSPARÊNCIA</a>						</li>
+						<li class="nav-item">
+							<a href="/transparencia/ouvidoria" class="btn btn-outline-light btn-sm mx-1">OUVIDORIA MUNICIPAL</a>						</li>
+						<li class="nav-item">
+
+						</li>
+						<li class="nav-item">
+
+						</li>
+					</ul>
+					<div class="d-flex">
+						<a href="/admin" class="btn btn-outline-light btn-sm" title="Área Restrita">LOGIN</a>					</div>
+				</div>
+			</div>
+		</nav>
+
+			</div>
+
+</section>	<header class="container-fluid bg-logo bg-light py-2">
+	<div class="container-xxl">
+		<div class="row  align-items-center justify-content-center">
+			<div class="col-lg-3 col-12 ">
+				<a href="/" class="">
+					<img class="my-4 img-fluid on-contrast-force-white" src="/img/logo/8aef2442-63f9-457b-a5c6-cf12e58764ae.png" style="max-height: 150px;" />
+				</a>
+			</div>
+			<div class="col-xl-7 col-12 ps-0 ms-0  ">
+				<div class="row  align-items-center justify-content-center">
+					<div class="col-md-8 pt-2 ">
+						<form method="get" accept-charset="utf-8" role="form" action="/transparencia/pesquisar">						<div class="input-group mb-3">
+
+
+							<input type="text" class="form-control rounded-start-pill " name="pesquisar" id="pesquisar" placeholder="Pesquisar" aria-label="" aria-describedby="button-addon2">
+							<button class="btn btn-cor_principal rounded-end-pill " type="submit" id="button-addon2"><i class="fa-solid fa-magnifying-glass"></i></button>
+
+
+						</div>
+
+						</form>					</div>
+				</div>
+
+
+				<nav class="navbar menu_principal navbar-expand-lg">
+					<div class="container-fluid">
+						<a class="navbar-brand" href="#"><!--Navbar--></a>
+						<button class="navbar-toggler btn-cor_principal btn btn-sm mx-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" style="color: #fff;" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+							<i class="fa-solid fa-bars"></i>
+						</button>
+						<div class="collapse navbar-collapse " id="navbarSupportedContent">
+
+							<ul class="navbar-nav cor-principal mx-auto ">
+
+								<!--<li class="nav-item dropdown ">
+									<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+										A PREFEITURA
+									</a>
+									<ul class="dropdown-menu">
+										<li><a class="dropdown-item" href="#">Action</a></li>
+										<li><a class="dropdown-item" href="#">Another action</a></li>
+									</ul>
+								</li>-->
+																	<li class="nav-item dropdown cor-principal">
+										<a class="nav-link dropdown-toggle cor-principal" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+											A PREFEITURA										</a>
+
+										<ul class="dropdown-menu">
+
+																								<li><a class="dropdown-item py-0" href="/portal/pagina/2/prefeito">PREFEITO</a></li>
+
+																								<li><a class="dropdown-item py-0" href="/portal/pagina/3/vice-prefeito">VICE PREFEITO</a></li>
+
+																								<li><a class="dropdown-item py-0" href="/portal/pagina/4/historico">HISTÓRICO</a></li>
+
+											
+																								<li><a class="dropdown-item py-0" href="/Pages/equipe-de-governo">EQUIPE DE GOVERNO</a></li>
+
+																								<li><a class="dropdown-item py-0" href="https://transparencia.agilicloud.com.br/canabravanorte">Portal da Transparência</a></li>
+
+											
+										</ul>
+									</li>
+
+																	<li class="nav-item dropdown cor-principal">
+										<a class="nav-link dropdown-toggle cor-principal" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+											CIDADÃO										</a>
+
+										<ul class="dropdown-menu">
+
+											
+																								<li><a class="dropdown-item py-0" href="https://agiliblue.agilicloud.com.br/portal/canabravanorte/#/guias">IPTU</a></li>
+
+																								<li><a class="dropdown-item py-0" href="https://agiliblue.agilicloud.com.br/portal/canabravanorte/#/certidao">Certidões</a></li>
+
+																								<li><a class="dropdown-item py-0" href="https://transparencia.agilicloud.com.br/canabravanorte">Portal da Transparência</a></li>
+
+											
+										</ul>
+									</li>
+
+																	<li class="nav-item dropdown cor-principal">
+										<a class="nav-link dropdown-toggle cor-principal" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+											EMPRESA										</a>
+
+										<ul class="dropdown-menu">
+
+											
+																								<li><a class="dropdown-item py-0" href="https://agiliblue.agilicloud.com.br/portal/canabravanorte/#/alvara">EMISSÃO DE ALVARÁ</a></li>
+
+																								<li><a class="dropdown-item py-0" href="https://agiliblue.agilicloud.com.br/">NFS-e</a></li>
+
+																								<li><a class="dropdown-item py-0" href="https://agiliblue.agilicloud.com.br/portal/canabravanorte/#/guias">Extrato de Débitos</a></li>
+
+																								<li><a class="dropdown-item py-0" href="https://agiliblue.agilicloud.com.br/portal/canabravanorte/#/certidao">Certidões</a></li>
+
+																								<li><a class="dropdown-item py-0" href="https://agiliblue.agilicloud.com.br/portal/canabravanorte/#/alvara">Alvará</a></li>
+
+											
+										</ul>
+									</li>
+
+																	<li class="nav-item dropdown cor-principal">
+										<a class="nav-link dropdown-toggle cor-principal" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+											SERVIDOR										</a>
+
+										<ul class="dropdown-menu">
+
+											
+																								<li><a class="dropdown-item py-0" href="http://portal.prefcanabravadonorte-mt.agilicloud.com.br/Usuario/Login.aspx">HOLERITE</a></li>
+
+											
+										</ul>
+									</li>
+
+																	<li class="nav-item dropdown cor-principal">
+										<a class="nav-link dropdown-toggle cor-principal" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+											TURISTA										</a>
+
+										<ul class="dropdown-menu">
+
+											
+											
+										</ul>
+									</li>
+
+								
+
+							</ul>
+
+						</div>
+					</div>
+				</nav>
+
+			</div>
+			<div class="col cor-principal col-icon-contato pt-3 ">
+				<h5 class="d-flex align-items-center"><i class="fa-solid fa-square-phone fs-3 me-2"></i> </h5>
+				<span class="pb-0 mr-0 mb-0">Siga-nos</span>
+				<div class="py-0 my-0 ">
+									</div>
+
+			</div>
+		</div>
+	</div>
+</header>	<section id="conteudo">
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+
+
+	<div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+		<div class="carousel-indicators">
+							<button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+							<button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="1"  aria-label="Slide 2"></button>
+							<button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="2"  aria-label="Slide 3"></button>
+					</div>
+		<div class="carousel-inner">
+							<div class="carousel-item active" data-bs-interval="5000">
+											<img src="/img/banner_principal/5157eb3a-6ab1-41b4-8988-1bcddcefd3e8.jpg" class="d-block w-100" alt="">
+									</div>
+							<div class="carousel-item " data-bs-interval="5000">
+											<img src="/img/banner_principal/d2f9bc4f-839e-4c37-8e74-ee9ba87ed211.JPG" class="d-block w-100" alt="">
+									</div>
+							<div class="carousel-item " data-bs-interval="5000">
+											<img src="/img/banner_principal/23d704fb-e8d8-478b-b1a2-6a58bf3801f0.png" class="d-block w-100" alt="">
+									</div>
+					</div>
+		<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+			<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+			<span class="visually-hidden">Previous</span>
+		</button>
+		<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+			<span class="carousel-control-next-icon" aria-hidden="true"></span>
+			<span class="visually-hidden">Next</span>
+		</button>
+	</div>
+
+	<div class="container-fluid ">
+		<div class="container pt-3">
+
+			<div class="row titulo">
+				<div class="col">
+					<h4 class="cor-principal fw-bold">ÚLTIMAS NOTÍCIAS</h4>
+				</div>
+				<div class="col text-end m-0">
+					<a href="/noticias" class="btn btn-cor_principal btn-sm  m-0" style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">+ clique aqui para acessar mais notícias</a>				</div>
+			</div>
+			<div class="row">
+
+				
+					<div class="col-lg-4 col-12 pt-4">
+						<div class="card border-0 border">
+							<img src="/img/noticias/134f487a-7a0f-440a-8594-538e293f2741.jpeg" class="img-noticia  card-img-top py-0">
+							<div class="card-body px-0 pt-1">
+								<small class="text-body-secondary"><i class="fa-regular fa-calendar-days"></i> 27/11/2026</small>
+								<p class="card-text my-2">
+									<a href="/noticias/detalhe-noticia/505/--atencao--eleitores-e-eleitoras-de-canabrava-do-norte" class=" py-0 link_noticias fs-5">📢 ATENÇÃO, ELEITORES E ELEITORAS DE CANABRAVA DO NORTE</a>								</p>
+							</div>
+						</div>
+					</div>
+				
+					<div class="col-lg-4 col-12 pt-4">
+						<div class="card border-0 border">
+							<img src="/img/noticias/7b464522-b613-47e9-b148-5384f6e6a421.jpeg" class="img-noticia  card-img-top py-0">
+							<div class="card-body px-0 pt-1">
+								<small class="text-body-secondary"><i class="fa-regular fa-calendar-days"></i> 27/11/2026</small>
+								<p class="card-text my-2">
+									<a href="/noticias/detalhe-noticia/504/--dia-e---mutirao-de-atendimento-eleitoral" class=" py-0 link_noticias fs-5">📢 DIA E – MUTIRÃO DE ATENDIMENTO ELEITORAL</a>								</p>
+							</div>
+						</div>
+					</div>
+				
+					<div class="col-lg-4 col-12 pt-4">
+						<div class="card border-0 border">
+							<img src="/img/noticias/88f6f154-b278-4ab6-a307-115fccff35de.jpeg" class="img-noticia  card-img-top py-0">
+							<div class="card-body px-0 pt-1">
+								<small class="text-body-secondary"><i class="fa-regular fa-calendar-days"></i> 27/11/2026</small>
+								<p class="card-text my-2">
+									<a href="/noticias/detalhe-noticia/503/--convite-a-populacao-" class=" py-0 link_noticias fs-5">📢 CONVITE À POPULAÇÃO!</a>								</p>
+							</div>
+						</div>
+					</div>
+				
+					<div class="col-lg-4 col-12 pt-4">
+						<div class="card border-0 border">
+							<img src="/img/noticias/4ab62e68-2c6d-4d0a-af14-c685df13b2ce.jpeg" class="img-noticia  card-img-top py-0">
+							<div class="card-body px-0 pt-1">
+								<small class="text-body-secondary"><i class="fa-regular fa-calendar-days"></i> 12/11/2026</small>
+								<p class="card-text my-2">
+									<a href="/noticias/detalhe-noticia/502/canabrava-do-norte-e-ouro---" class=" py-0 link_noticias fs-5">Canabrava do Norte é Ouro! 🏅</a>								</p>
+							</div>
+						</div>
+					</div>
+				
+					<div class="col-lg-4 col-12 pt-4">
+						<div class="card border-0 border">
+							<img src="/img/noticias/2d8a627f-621b-4c40-a292-7ff86ca508ba.jpeg" class="img-noticia  card-img-top py-0">
+							<div class="card-body px-0 pt-1">
+								<small class="text-body-secondary"><i class="fa-regular fa-calendar-days"></i> 05/11/2026</small>
+								<p class="card-text my-2">
+									<a href="/noticias/detalhe-noticia/501/--atencao--populacao-de-canabrava-do-norte---" class=" py-0 link_noticias fs-5">🚨 ATENÇÃO, POPULAÇÃO DE CANABRAVA DO NORTE! 😷</a>								</p>
+							</div>
+						</div>
+					</div>
+				
+					<div class="col-lg-4 col-12 pt-4">
+						<div class="card border-0 border">
+							<img src="/img/noticias/9d907662-bdcf-4958-ae02-5c51900dc848.jpeg" class="img-noticia  card-img-top py-0">
+							<div class="card-body px-0 pt-1">
+								<small class="text-body-secondary"><i class="fa-regular fa-calendar-days"></i> 31/10/2026</small>
+								<p class="card-text my-2">
+									<a href="/noticias/detalhe-noticia/500/--1--corrida-e-caminhada-outubro-rosa-e-marcada-por-sucesso-e-conscientizacao" class=" py-0 link_noticias fs-5">🩷🎀1ª Corrida e Caminhada Outubro Rosa é marcada por sucesso e conscientização</a>								</p>
+							</div>
+						</div>
+					</div>
+				
+
+			</div>
+		</div>
+	</div>
+
+<div class="container-fluid pt-2 bg-body-tertiary">
+	<div class="container">
+		<dFiv class="row">
+			<div class="col-12 titulo">
+				<h4 class="cor-principal fw-bold">ACESSO RÁPIDO</h4>
+			</div>
+		</dFiv>
+		<div class="row py-2 mx-auto">
+							<a href="https://amm.diariomunicipal.org/" class="card col-md-1 py-2 rounded-4 card-icone border mx-1 my-1">
+					<img src="/img/icone/522ffd0f-8f38-4ad1-8d34-c7afb938d61d.png" class="icone img-fluid">
+					<small class="descricao-icone pt-1">Diário Oficial</small>
+				</a>
+							<a href="https://transparencia.agilicloud.com.br/canabravanorte/licitacoes/licitacao" class="card col-md-1 py-2 rounded-4 card-icone border mx-1 my-1">
+					<img src="/img/icone/c8430e70-44ba-42ff-ae95-55b511d0345b.png" class="icone img-fluid">
+					<small class="descricao-icone pt-1">Licitações</small>
+				</a>
+							<a href="/transparencia/leis" class="card col-md-1 py-2 rounded-4 card-icone border mx-1 my-1">
+					<img src="/img/icone/ae55e725-0e99-4a29-b6b8-1ade39654287.png" class="icone img-fluid">
+					<small class="descricao-icone pt-1">Legislações</small>
+				</a>
+							<a href="/transparencia/concursos" class="card col-md-1 py-2 rounded-4 card-icone border mx-1 my-1">
+					<img src="/img/icone/d7c79970-27ce-4d70-8fb3-5c931d4d1565.png" class="icone img-fluid">
+					<small class="descricao-icone pt-1">Processos Seletivos</small>
+				</a>
+							<a href="https://falabr.cgu.gov.br/web/principal" class="card col-md-1 py-2 rounded-4 card-icone border mx-1 my-1">
+					<img src="/img/icone/ac8a713d-49ba-4e9d-923d-cb3717b9cc96.png" class="icone img-fluid">
+					<small class="descricao-icone pt-1">OUVIDORIA</small>
+				</a>
+							<a href="https://transparencia.agilicloud.com.br/canabravanorte" class="card col-md-1 py-2 rounded-4 card-icone border mx-1 my-1">
+					<img src="/img/icone/12f317b2-dd49-48a9-a489-068c716274f4.png" class="icone img-fluid">
+					<small class="descricao-icone pt-1">Portal da Transparência</small>
+				</a>
+							<a href="https://radardatransparencia.atricon.org.br/" class="card col-md-1 py-2 rounded-4 card-icone border mx-1 my-1">
+					<img src="/img/icone/cee99259-024e-4c6d-8d4b-25a4725e4547.jpeg" class="icone img-fluid">
+					<small class="descricao-icone pt-1">Radar Nacional da Transparência Pública</small>
+				</a>
+							<a href="https://www.instagram.com/prefeituradecanabravadonorte/" class="card col-md-1 py-2 rounded-4 card-icone border mx-1 my-1">
+					<img src="/img/icone/176095b3-2153-4ffc-b1cb-fbe9b8ac8066.jpg" class="icone img-fluid">
+					<small class="descricao-icone pt-1">Instagram</small>
+				</a>
+							<a href="https://canabravadonorte.org/transparencia/perguntas" class="card col-md-1 py-2 rounded-4 card-icone border mx-1 my-1">
+					<img src="/img/icone/43b4aeef-9d79-426c-a485-8eb9447413bf.png" class="icone img-fluid">
+					<small class="descricao-icone pt-1">Perguntas Frequentes - FAQ</small>
+				</a>
+					</div>
+	</div>
+</div>
+
+
+<div class="container-fluid ">
+	<div class="container">
+		<div class="row">
+			<div class="col text-center py-3">
+				<a href="/transparencia/portal" class="">
+					<img src="/img/transparencia.png" class="img-fluid w-100 shadow-sm imagem-transparencia" alt="">
+				</a>
+			</div>
+
+		</div>
+	</div>
+</div>
+
+<div class="container-fluid ">
+	<div class="container">
+		<div class="row justify-content-evenly">
+			<div class="col-md-4 text-center  py-2  ">
+				<a href="https://radardatransparencia.atricon.org.br/radar-da-transparencia-publica.html" class="" target="_blank">
+					<img src="/img/pntp.png" class="img-fluid w-100 border shadow-sm" alt="">
+				</a>
+			</div>
+			<div class="col-md-4 text-center  py-2">
+				<a href="/transparencia/ouvidoria" class="" target="_blank">
+					<img src="/img/ouvidoria.png" class="img-fluid w-100 shadow-sm" alt="">
+				</a>
+			</div>
+
+		</div>
+	</div>
+</div>
+
+<div class="container-fluid py-2 bg-light-subtle">
+	<div class="container">
+		<div class="row">
+			<div class="col-12 titulo mb-3">
+				<h4 class="cor-principal fw-bold">SECRETARIAS</h4>
+			</div>
+		</div>
+		<!-- Swiper -->
+		<div class="swiper secretarias ">
+			<div class="swiper-wrapper">
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									GABINETE DO PREFEITO								</p>
+								<p class="card-text my-1 ">Secretário(a): DAISA AGOSTINHO DOS SANTOS </p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/1/gabinete-do-prefeito">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO, PLANEJAMENTO E FINANÇAS.								</p>
+								<p class="card-text my-1 ">Secretário(a): SIMONE BARBOSA VIEIRA </p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/2/secretaria-municipal-de-administracao--planejamento-e-financas-">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									SECRETARIA MUNICIPAL DE SAÚDE.								</p>
+								<p class="card-text my-1 ">Secretário(a): ADRIANA DA SILVA LIMA BRITO </p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/4/secretaria-municipal-de-saude-">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									SECRETARIA MUNICIPAL DE MEIO AMBIENTE E AGRICULTURA.								</p>
+								<p class="card-text my-1 ">Secretário(a): RIVALDO JOSÉ PEREIRA</p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/5/secretaria-municipal-de-meio-ambiente-e-agricultura-">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									SECRETARIA MUNICIPAL DE INFRAESTRUTURA, SERVIÇOS PÚBLICOS E URBANISMO.								</p>
+								<p class="card-text my-1 ">Secretário(a): JOHNY ALVES MENDES </p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/6/secretaria-municipal-de-infraestrutura--servicos-publicos-e-urbanismo-">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E HABITAÇÃO.								</p>
+								<p class="card-text my-1 ">Secretário(a): VANESSA LUCAS PEREIRA SANTOS </p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/7/secretaria-municipal-de-assistencia-social-e-habitacao-">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									SECRETARIA MUNICIPAL DE EDUCAÇÃO, ESPORTE, LAZER, TURISMO E CULTURA.								</p>
+								<p class="card-text my-1 ">Secretário(a): JOSIMEIRE DE SOUZA RAMOS RESENDE</p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/8/secretaria-municipal-de-educacao--esporte--lazer--turismo-e-cultura-">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO, COMÉRCIO E TRABALHO.								</p>
+								<p class="card-text my-1 ">Secretário(a): HÉLIA RODRIGUES MALTA</p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/10/secretaria-municipal-de-desenvolvimento-economico--comercio-e-trabalho-">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									SECRETARIA MUNICIPAL DE MOBILIDADE URBANA E TRÂNSITO.								</p>
+								<p class="card-text my-1 ">Secretário(a): LUÍS FERREIRA DE SOUZA</p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/12/secretaria-municipal-de-mobilidade-urbana-e-transito-">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									PROCURADORA JURÍDICA								</p>
+								<p class="card-text my-1 ">Secretário(a): JULLIANE ALVES DA SILVA</p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/13/procuradora-juridica">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									UNIDADE MUNICIPAL DE CONTROLE INTERNO – UMCI								</p>
+								<p class="card-text my-1 ">Secretário(a): LUCIENE BATISTA DA CONCEIÇÃO ZAGO </p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/14/unidade-municipal-de-controle-interno---umci">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+									<div class="col-md-3 swiper-slide   pt-2 h-100">
+						<div class="card card_container h-100 border-0 shadow-sm">
+
+							<div class="card-body py-1 align-content-center text-center">
+								<p class="fw-bold cor-principal card-text my-1 ">
+									OUVIDORIA GERAL DO MUNICÍPIO E SIC.								</p>
+								<p class="card-text my-1 ">Secretário(a): VERONICA SALUSTIANA BEZERRA </p>
+								<a style="--bs-btn-padding-y: .20rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .68rem;" class="btn btn-cor_principal my-1 " href="/noticias/secretaria/15/ouvidoria-geral-do-municipio-e-sic-">Saiba mais!</a>
+							</div>
+						</div>
+					</div>
+							</div>
+			<div class="text-start py-2">
+				<button style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;" class="btn btn-cor_principal btn-sm prev" type="button"><i class="fa-solid fa-angles-left"></i></button>
+				<button style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;" class="btn btn-cor_principal btn-sm next" type="button"><i class="fa-solid fa-angles-right"></i></button>
+
+			</div>
+		</div>
+
+	</div>
+</div>
+
+
+
+	<div class="container-fluid py-2 bg-noticia-setor ">
+		<div class="container ">
+			<div class="row">
+				<div class="col-lg-9 py-2 ">
+					<div class="row titulo">
+						<div class="col">
+							<h4 class="cor-principal fw-bold">AGENDA</h4>
+						</div>
+
+						<div class="col text-end m-0">
+							<a href="/agendas" class="btn btn-cor_principal btn-sm  m-0" style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">+ clique aqui para acessar agenda completa</a>						</div>
+					</div>
+					<div id="carousel-agenda" class="carousel slide pt-2" data-bs-ride="carousel">
+
+						<div class="carousel-inner">
+													</div>
+
+					</div>
+
+
+					<!-- Botões de controle do carrossel -->
+					<div class="text-start pb-4">
+						<button class="btn btn-cor_principal btn-sm" type="button" data-bs-target="#carousel-agenda" data-bs-slide="prev"><i class="fa-solid fa-angles-left"></i></button>
+						<button class="btn btn-cor_principal btn-sm" type="button" data-bs-target="#carousel-agenda" data-bs-slide="next"><i class="fa-solid fa-angles-right"></i></button>
+
+					</div>
+				</div>
+
+				<div class="col-lg-3 py-2">
+					<div id="carousel-aviso" class="carousel slide carousel-fade" data-bs-ride="carousel">
+						<div class="carousel-inner">
+
+															<div class="carousel-item  justify-content-end  active" data-bs-interval="5000">
+									<div class="row justify-content-end text-end">
+										<div class="col text-end">
+											<img src="/img/banner_aviso/596d2c1c-5cfd-4ad4-b870-eb8c869a2620.png" class="img-fluid rounded-2 img-aviso" alt="">
+										</div>
+									</div>
+								</div>
+															<div class="carousel-item  justify-content-end  " data-bs-interval="5000">
+									<div class="row justify-content-end text-end">
+										<div class="col text-end">
+											<img src="/img/banner_aviso/0be9f59b-49d7-412a-a6c2-6fb31583fe14.jpeg" class="img-fluid rounded-2 img-aviso" alt="">
+										</div>
+									</div>
+								</div>
+							
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	<div class="container-fluid py-4 ">
+		<div class="container">
+			<div class="row titulo">
+				<div class="col ">
+					<h4 class="cor-principal fw-bold">GALERIA DE FOTOS</h4>
+				</div>
+
+				<div class="col text-end m-0">
+					<a href="/galerias-fotos" class="btn btn-cor_principal btn-sm  m-0" style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">+ clique aqui para acessar galeria completa</a>				</div>
+			</div>
+
+			<div class="row py-2 justify-content-center">
+				<div class="main_galeria pt-4 mb-4">
+											<div class="galeria" style="background-image: url(/img/galeria_fotos/);">
+							<div class="overlay">
+								<span class="fs-5 p-4 text-center"></span>
+							</div>
+							<a href="/galerias-fotos/detalhar/93" class="stretched-link"></a>
+						</div>
+											<div class="galeria" style="background-image: url(/img/galeria_fotos/e87f3181-b8ed-4d39-881c-9d064ece6afd.jpeg);">
+							<div class="overlay">
+								<span class="fs-5 p-4 text-center">Confraternização da Educação</span>
+							</div>
+							<a href="/galerias-fotos/detalhar/92" class="stretched-link"></a>
+						</div>
+											<div class="galeria" style="background-image: url(/img/galeria_fotos/c9d4d7bd-b516-4135-8952-32bf80f09b71.jpeg);">
+							<div class="overlay">
+								<span class="fs-5 p-4 text-center"> 1º Campeonato de Capoeira – Batizado e Troca de Cordas</span>
+							</div>
+							<a href="/galerias-fotos/detalhar/91" class="stretched-link"></a>
+						</div>
+											<div class="galeria" style="background-image: url(/img/galeria_fotos/15d74fa0-525b-4f45-8534-f4cfcda0ab9d.jpeg);">
+							<div class="overlay">
+								<span class="fs-5 p-4 text-center"> Reconhecimento em Transparência Pública – 2025</span>
+							</div>
+							<a href="/galerias-fotos/detalhar/90" class="stretched-link"></a>
+						</div>
+											<div class="galeria" style="background-image: url(/img/galeria_fotos/2543edaa-809e-484e-bac2-4a14b21b80cb.jpg);">
+							<div class="overlay">
+								<span class="fs-5 p-4 text-center">Nova retroescavadeira </span>
+							</div>
+							<a href="/galerias-fotos/detalhar/89" class="stretched-link"></a>
+						</div>
+											<div class="galeria" style="background-image: url(/img/galeria_fotos/2d525c14-a19f-43ec-9734-13d9fba4c8c9.jpg);">
+							<div class="overlay">
+								<span class="fs-5 p-4 text-center">Novembro Azul </span>
+							</div>
+							<a href="/galerias-fotos/detalhar/88" class="stretched-link"></a>
+						</div>
+									</div>
+
+
+
+			</div>
+		</div>
+	</div>
+
+
+
+<script>
+	var swiper = new Swiper(".secretarias", {
+		//	slidesPerView: 4,
+		//	spaceBetween: 20,
+		freeMode: true,
+		// Navigation arrows
+		navigation: {
+			nextEl: '.next',
+			prevEl: '.prev',
+		},
+		autoplay: {
+			delay: 3000,
+			disableOnInteraction: false,
+		},
+		breakpoints: {
+			640: {
+				slidesPerView: 1,
+				spaceBetween: 20,
+			},
+			768: {
+				slidesPerView: 2,
+				spaceBetween: 20,
+			},
+			1024: {
+				slidesPerView: 4,
+				spaceBetween: 20,
+			},
+		},
+
+	});
+</script>	</section>
+	<!-- Modal -->
+<div class="modal fade " id="visualizar" tabindex="-1" aria-labelledby="visualizarLabel" aria-hidden="true">
+	<div class="modal-dialog modal-lg ">
+		<div class="modal-content rounded-0">
+			<div class="modal-header">
+				<h1 class="modal-title fs-5 visualizar_titulo" id="visualizarLabel">[TÍTULO]</h1>
+				<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+			</div>
+			<div class="modal-body visualizar_conteudo">
+
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-outline-secondary btn-sm rounded-0" data-bs-dismiss="modal">Fechar</button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<footer id="footer" class="footer">
+
+	<div class="container-fluid bg-footer">
+		<div class="container container-footer text-white ">
+			<div class="row py-5">
+
+
+				<div class="col-lg-7 text-start ">
+					<img class="img-fluid" src="/img/logo/5fca5023-babc-4092-8ce8-be8b069c5797.png" style="max-height: 120px;" />
+				</div>
+				<div class="col-lg-5 text-start ">
+					<p class="m-0">Fique por dentro das novidades!</p>
+					<span class="text-reset">Cadastre seu e-mail abaixo.</span>
+					<div class="input-group mt-3">
+						<input type="text" class="form-control form-control-sm input-email email" id="email" placeholder="Insira seu e-mail" aria-label="Insira seu e-mail" aria-describedby="email">
+						<button class="btn btn-secondary button_email" type="button" id="btn-email">Salvar</button>
+					</div>
+				</div>
+			</div>
+			<div class="row py-5 border-top">
+				<div class="col-lg-4 col-md-4 col-sm-12">
+					<p>HORÁRIO DE ATENDIMENTO:</p>
+					<span>Segunda-feira a Sexta-feira.<br />
+						Horário de 07:30h às 11:30h e 13:30h às 17:30h.</span>
+				</div>
+				<div class="col-lg-4 col-md-4 col-sm-12">
+					<p>ENDEREÇO:</p>
+					<span>Avenida Áurea Tavares de Amorim, n. 636 <br />
+						Canabrava do Norte – MT - CEP: 78.658-000</span>
+
+				</div>
+				<div class="col-lg-4 col-md-4 col-sm-12">
+					<p>CONTATO:</p>
+					<span>Telefone: <br />
+						E-mail: gabinete@canabravadonorte.org</span>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</footer>
+
+
+
+
+<div class="container-fluid bg-principal py-3 text-white rodape">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-10 col-sm-12">
+				Todos os Direitos Reservados - Prefeitura Municipal de Canabrava do Norte - 2026			</div>
+			<div class="col-lg-2 col-sm-12 text-center text-lg-end">
+				<a href="https://metkesistemas.com.br/" target="_blank" data-bs-toggle="tooltip" data-bs-html="true" data-bs-title="Desenvolvido por: Metke Sistemas"><img class="img-fluid " src="/img/logo_branca.png" style="height: 15px;" /></a>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<div class="container-fluid fluid-cookies" id="barra-cookies-lgpd" style="display: none;">
+	<div class="col-10 col-sm-7 col-md-6 col-lg-5 col-xs-3 container-cookies">
+		<div class="row align-items-center justify-content-center">
+			<div class="col-12 text-center">
+				<h1 class="mb-2">Privacidade</h1>
+			</div>
+			<div class="col-12 col-sm-10">
+				<h2 class="card-info-cookie">
+					Este site utiliza cookies para melhorar a experiência de navegação e disponibilizar funcionalidades adicionais
+					Saiba mais sobre a
+					<a href="/transparencia/institucional/lgpd" target="_blank" rel="noopener noreferrer">
+						Lei Geral de Proteção de Dados Pessoais (LGPD)
+					</a>.
+				</h2>
+			</div>
+			<div class="col-12 col-sm-10">
+				<div class="row">
+
+					<div class="col-12 col-sm-6"><a href="/transparencia/institucional/lgpd" target="_blank" rel="noopener noreferrer" class="w-100 btn btn-secondary">Política de Privacidade</a></div>
+					<div class="col-12 col-sm-6"><a href="javascript: void(0)" id="aceitar-cookies-lgpd" class="btn-cor_principal btn w-100 ">Aceitar</a></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</div>
+
+<script type='text/javascript'>
+	//<![CDATA[
+	$(document).ready(function() {
+		// if no cookie
+		if ($.cookie('cookie-lgpd') != "true") {
+			$("#barra-cookies-lgpd").show();
+			$("#aceitar-cookies-lgpd").click(function() {
+				$("#barra-cookies-lgpd").hide();
+				// set the cookie for 24 hours
+				var date = new Date();
+				date.setDate(date.getDate() + 30);
+				$.cookie('cookie-lgpd', "true", {
+					expires: date
+				});
+			});
+		}
+	}); //]]> 
+</script>
+	<div vw class="enabled">
+		<div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+	<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+	<script>
+		new window.VLibras.Widget('https://vlibras.gov.br/app');
+	</script>
+</body>
+
+</html>
