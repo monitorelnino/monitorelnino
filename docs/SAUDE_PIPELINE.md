@@ -9,11 +9,12 @@ erra, o site publica um estado que não corresponde ao dado — reprova o portã
 fonte fora do ar é rotina, e uma falha isolada não é defeito do pipeline; erro em duas
 rodadas seguidas vira alerta, porque aí não é a fonte, é o coletor.
 
-Janela: 2026-11-27 a 2026-12-04 (1423 execução(ões) registrada(s), 7 dias de histórico).
+Janela: 2026-11-27 a 2026-12-04 (1451 execução(ões) registrada(s), 7 dias de histórico).
 
 ## Alertas
 
 - coletar_diarios_piaui.py: erro em 3 rodadas seguidas — interrompido pelo prazo do elo
+- coletar_prioritarios_mma.py: erro em 2 rodadas seguidas — urllib.error.HTTPError: HTTP Error 404: Not Found
 - coletar_saude_estadual.py: erro em 3 rodadas seguidas — interrompido pelo prazo do elo
 - julgar_saude.py: erro em 2 rodadas seguidas — interrompido pelo prazo do elo
 - monitorar_imprensa_regional.py: erro em 5 rodadas seguidas — interrompido pelo prazo do elo
@@ -35,11 +36,11 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-04 · por canal: we
 | `gerar_painel.py` | essencial | 2026-11-29 07:17 | 0 s | — | ok | — |
 | `gerar_prioritarios.py` | essencial | 2026-11-29 07:19 | 0 s | — | ok | — |
 | `gerar_resposta.py` | essencial | 2026-11-29 07:19 | 1 s | — | ok | — |
-| `gerar_saude_municipio.py` | essencial | 2026-12-03 01:43 | 1 s | — | ok | — |
+| `gerar_saude_municipio.py` | essencial | 2026-12-04 06:47 | 2 s | — | ok | — |
 | `gerar_selos.py` | essencial | 2026-11-29 07:17 | 1 s | — | ok | — |
-| `recalcular_mare.py` | essencial | 2026-12-04 06:32 | 4 s | — | ok | — |
+| `recalcular_mare.py` | essencial | 2026-12-04 07:26 | 6 s | — | ok | — |
 | `analisar_decretos.py` | coletor | 2026-11-29 06:39 | 723 s | — | ok | — |
-| `aplicar_promocoes_do_juiz.py` | coletor | 2026-12-03 02:29 | 2 s | 0 | ok | — |
+| `aplicar_promocoes_do_juiz.py` | coletor | 2026-12-04 07:17 | 50 s | 0 | ok | — |
 | `atualizar.py` | coletor | 2026-11-29 04:42 | 9450 s | 150 | ok | — |
 | `atualizar_boletins.py` | coletor | 2026-11-29 04:42 | 11 s | — | ok | — |
 | `atualizar_instrumentos_estaduais.py` | coletor | 2026-11-29 06:29 | 84 s | — | **erro** | código de saída 1 |
@@ -49,20 +50,20 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-04 · por canal: we
 | `bash scripts/verificar_derivados.sh --idempotencia` | coletor | 2026-11-29 07:18 | 77 s | — | ok | — |
 | `buscar_financiamento_preventivo.py` | coletor | 2026-12-04 05:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `buscar_protocolo_calor.py` | coletor | 2026-12-03 07:35 | 2 s | — | ok | — |
-| `classificar_planos_municipais.py` | coletor | 2026-11-28 01:19 | 1 s | — | ok | — |
-| `classificar_saude_no_plano.py` | coletor | 2026-12-03 01:43 | 1 s | — | ok | — |
-| `coletar_alertas_saude.py` | coletor | 2026-12-03 01:42 | 31 s | — | ok | — |
-| `coletar_arboviroses_sinan.py` | coletor | 2026-12-03 01:41 | 58 s | — | ok | — |
+| `classificar_planos_municipais.py` | coletor | 2026-12-04 05:23 | 1 s | — | ok | — |
+| `classificar_saude_no_plano.py` | coletor | 2026-12-04 06:47 | 2 s | — | ok | — |
+| `coletar_alertas_saude.py` | coletor | 2026-12-04 06:47 | 19 s | — | ok | — |
+| `coletar_arboviroses_sinan.py` | coletor | 2026-12-04 06:45 | 50 s | — | ok | — |
 | `coletar_boletim_df_arboviroses.py` | coletor | 2026-11-30 01:51 | 144 s | — | ok | — |
 | `coletar_boletim_ms_dengue.py` | coletor | 2026-11-30 01:51 | 19 s | — | ok | — |
 | `coletar_boletim_pb_arboviroses.py` | coletor | 2026-11-30 01:54 | 46 s | — | ok | — |
 | `coletar_boletim_pe_arboviroses.py` | coletor | 2026-11-30 01:54 | 9 s | — | ok | — |
-| `coletar_cadastro_prioritarios.py` | coletor | 2026-11-28 01:13 | 70 s | — | **erro** | X nt1_2025: URLError: <urlopen error www.gov.br sem resposta nesta rodada> — nada foi gravado |
-| `coletar_cobertura_qd.py` | coletor | 2026-11-28 01:19 | 3410 s | — | ok | — |
+| `coletar_cadastro_prioritarios.py` | coletor | 2026-12-04 05:19 | 26 s | — | ok | — |
+| `coletar_cobertura_qd.py` | coletor | 2026-12-04 05:23 | 2371 s | — | ok | — |
 | `coletar_datasus_dbc.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `coletar_dda.py` | coletor | 2026-12-03 01:40 | 58 s | — | ok | — |
+| `coletar_dda.py` | coletor | 2026-12-04 06:42 | 205 s | — | ok | — |
 | `coletar_declarado_nacional.py` | coletor | 2026-11-29 04:44 | 73 s | — | ok | — |
-| `coletar_desfechos_saude.py` | coletor | 2026-12-03 01:32 | 492 s | — | ok | — |
+| `coletar_desfechos_saude.py` | coletor | 2026-12-04 06:34 | 454 s | — | ok | — |
 | `coletar_diarios_agape.py` | coletor | 2026-12-04 03:06 | 44 s | — | ok | — |
 | `coletar_diarios_amunes.py` | coletor | 2026-12-04 03:05 | 20 s | — | ok | — |
 | `coletar_diarios_consorciados.py` | coletor | 2026-12-04 01:35 | 5103 s | 280 | ok | — |
@@ -78,36 +79,36 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-04 · por canal: we
 | `coletar_execucao_mps.py` | coletor | 2026-11-29 06:28 | 20 s | — | ok | — |
 | `coletar_financiamento.py` | coletor | 2026-11-29 06:28 | 1 s | — | ok | — |
 | `coletar_mapbiomas.py` | coletor | 2026-11-30 01:14 | 1 s | — | ok | — |
-| `coletar_normais_inmet.py` | coletor | 2026-11-28 01:14 | 14 s | — | ok | — |
+| `coletar_normais_inmet.py` | coletor | 2026-12-04 05:19 | 3 s | — | ok | — |
 | `coletar_obitos.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `coletar_obitos_registro_civil.py` | coletor | 2026-12-03 01:42 | 40 s | — | ok | — |
-| `coletar_pab_brasil.py` | coletor | 2026-11-28 01:14 | 64 s | — | ok | — |
+| `coletar_obitos_registro_civil.py` | coletor | 2026-12-04 06:46 | 42 s | — | ok | — |
+| `coletar_pab_brasil.py` | coletor | 2026-12-04 05:19 | 7 s | — | ok | — |
 | `coletar_planos_arboviroses.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `coletar_prioritarios_mma.py` | coletor | 2026-11-28 01:14 | 5 s | — | **erro** | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| `coletar_prioritarios_mma.py` | coletor | 2026-12-04 05:19 | 3 s | — | **erro** (2 seguidas) | urllib.error.HTTPError: HTTP Error 404: Not Found |
 | `coletar_projecao_cil.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `coletar_recursos_resposta.py` | coletor | 2026-12-04 04:13 | 8 s | — | ok | — |
 | `coletar_s2id.py` | coletor | 2026-12-04 04:12 | 25 s | — | ok | — |
-| `coletar_saude.py` | coletor | 2026-12-03 01:22 | 106 s | — | ok | — |
+| `coletar_saude.py` | coletor | 2026-12-04 06:25 | 108 s | — | ok | — |
 | `coletar_saude_estadual.py` | coletor | 2026-12-03 05:05 | 361 s | — | **erro** (3 seguidas) | interrompido pelo prazo do elo |
-| `coletar_semiarido_sudene.py` | coletor | 2026-11-28 01:14 | 3 s | — | ok | — |
+| `coletar_semiarido_sudene.py` | coletor | 2026-12-04 05:19 | 3 s | — | ok | — |
 | `coletar_sg_esus.py` | coletor | 2026-12-03 02:05 | 9 s | — | ok | — |
 | `coletar_siconfi_182.py` | coletor | 2026-11-29 06:28 | 1 s | — | ok | — |
 | `coletar_sih.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `coletar_sim.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `coletar_sinais_risco.py` | coletor | 2026-12-03 01:21 | 97 s | — | ok | — |
 | `coletar_sisab.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `coletar_srag_gripe.py` | coletor | 2026-11-29 06:26 | 144 s | — | ok | — |
+| `coletar_srag_gripe.py` | coletor | 2026-12-04 05:21 | 149 s | — | ok | — |
 | `coletar_srag_sivep.py` | coletor | 2026-12-03 02:04 | 35 s | — | ok | — |
 | `coletar_transferegov.py` | coletor | 2026-11-29 06:28 | 2 s | — | ok | — |
 | `coletar_transferencias_municipais.py` | coletor | 2026-12-03 01:23 | 61 s | — | ok | — |
 | `conferir_emergencias_estaduais.py` | coletor | 2026-12-03 01:24 | 1 s | — | ok | — |
 | `consultar_querido_diario.py` | coletor | 2026-12-03 01:23 | 728 s | — | **erro** | portas tentadas: api.queridodiario.org.br: HTTPError HTTP Error 520: <none> \| queridodiario.ok.org.br: TimeoutError The |
-| `descobrir_dominios.py` | coletor | 2026-11-29 02:16 | 4109 s | — | **erro** | interrompido pelo prazo do elo |
+| `descobrir_dominios.py` | coletor | 2026-12-04 06:03 | 4744 s | — | ok | — |
 | `descobrir_planos.py` | coletor | 2026-12-04 05:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `desfechos_sus.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `detectar_marcos_federais.py` | coletor | 2026-12-04 05:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `julgar_e_aplicar_descobertas.py` | coletor | 2026-12-03 08:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `julgar_filas.py` | coletor | 2026-12-03 02:05 | 1430 s | — | ok | — |
+| `julgar_e_aplicar_descobertas.py` | coletor | 2026-12-04 07:16 | 8 s | — | ok | — |
+| `julgar_filas.py` | coletor | 2026-12-04 06:45 | 1855 s | — | ok | — |
 | `julgar_saude.py` | coletor | 2026-12-03 04:12 | 1320 s | — | **erro** (2 seguidas) | interrompido pelo prazo do elo |
 | `julgar_saude_municipal.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `ler_planos_arboviroses.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
@@ -127,18 +128,18 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-04 · por canal: we
 | `node scripts/verificar_texto_publico.js` | coletor | 2026-11-29 07:18 | 26 s | — | ok | — |
 | `preencher_fallback_estatico.py` | coletor | 2026-11-29 07:19 | 1 s | — | ok | — |
 | `preservar_evidencias.py` | coletor | 2026-12-04 06:15 | 2 s | — | ok | — |
-| `processar_contribuicoes.py` | coletor | 2026-12-03 08:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
+| `processar_contribuicoes.py` | coletor | 2026-12-04 06:25 | 2 s | — | ok | — |
 | `reconferir_instrumentos_federais.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `revisar_pistas.py` | coletor | 2026-12-03 08:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `scripts/amostra_auditoria_semanal.py` | coletor | 2026-12-03 08:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
+| `revisar_pistas.py` | coletor | 2026-12-04 06:25 | 1242 s | — | ok | — |
+| `scripts/amostra_auditoria_semanal.py` | coletor | 2026-12-04 07:17 | 1 s | — | ok | — |
 | `scripts/busca_dirigida_do_ato.py` | coletor | 2026-12-04 05:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `scripts/corrigir_atribuicao_por_dominio.py` | coletor | 2026-12-03 08:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
+| `scripts/corrigir_atribuicao_por_dominio.py` | coletor | 2026-12-04 06:25 | 2 s | — | ok | — |
 | `scripts/fechar_saude.py` | coletor | 2026-12-03 05:16 | 1 s | — | ok | — |
-| `scripts/ponte_brasil.py` | coletor | 2026-12-03 08:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
+| `scripts/ponte_brasil.py` | coletor | 2026-12-04 06:20 | 275 s | — | ok | — |
 | `scripts/preservar_textos_integrais.py` | coletor | 2026-12-04 06:15 | 3 s | — | ok | — |
 | `scripts/proveniencia_estadual.py` | coletor | 2026-12-03 02:55 | 1 s | — | ok | — |
 | `scripts/reavaliar_fontes_suspensas.py` | coletor | 2026-12-04 06:01 | 885 s | — | ok | — |
-| `scripts/sondar_boletim_infogripe.py` | coletor | 2026-11-28 01:15 | 98 s | — | ok | — |
+| `scripts/sondar_boletim_infogripe.py` | coletor | 2026-12-04 05:19 | 99 s | — | ok | — |
 | `scripts/sondar_credenciais.py` | coletor | 2026-12-03 01:24 | 1 s | — | ok | — |
 | `scripts/triar_fila.py` | coletor | 2026-12-03 02:05 | 2 s | — | ok | — |
 | `scripts/verificar_esquema_de_pista.py` | coletor | 2026-12-03 02:29 | 2 s | — | ok | — |
