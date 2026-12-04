@@ -2,34 +2,46 @@
  "data": "2026-12-04",
  "formato_versao": 1,
  "etapas": {
+  "busca_web": {
+   "brutos_periodo_ou_seca": 0,
+   "brutos_plancon": 340,
+   "brutos_siglas_e_variantes": 0,
+   "coberto_sem_mencao": 0,
+   "com_resultado_bruto": 17,
+   "consultas": 21,
+   "lacunas": 0,
+   "motor_sem_resposta": 4,
+   "nao_localizado_ate_o_momento": 0,
+   "pistas": 19
+  },
   "diario_consorciado": {
-   "fontes": 16,
-   "pistas": 280,
-   "decretos_novos": 7,
    "bloqueadas": 0,
-   "fora_do_ar": 0
+   "decretos_novos": 7,
+   "fontes": 16,
+   "fora_do_ar": 0,
+   "pistas": 280
   },
   "doe": {
-   "ufs_consultadas": 27,
-   "ufs_com_resultado": 27
+   "ufs_com_resultado": 27,
+   "ufs_consultadas": 27
   },
   "funil_recursos_resposta": {
-   "consultas": 2,
    "com_resultado_bruto": 0,
+   "consultas": 2,
    "pistas": 0
   },
-  "busca_web": {
-   "consultas": 21,
-   "com_resultado_bruto": 17,
-   "motor_sem_resposta": 4,
-   "pistas": 19,
-   "coberto_sem_mencao": 0,
-   "nao_localizado_ate_o_momento": 0,
-   "lacunas": 0,
-   "brutos_plancon": 340,
-   "brutos_periodo_ou_seca": 0,
-   "brutos_siglas_e_variantes": 0
+  "juiz": {
+   "com_documento": 31,
+   "pistas_recebidas": 219,
+   "promovidas": 1,
+   "recusa_citacao_incompleta": 9,
+   "recusa_documento_inacessivel": 124,
+   "recusa_ente_nao_confirmado": 3,
+   "recusa_noticia_institucional_nao_e_o_plano": 1,
+   "recusa_plano_sem_identificacao": 2,
+   "recusa_sem_documento_primario": 1,
+   "recusa_texto_nao_extraivel": 63
   }
  },
- "atualizado_em": "2026-12-04T06:29:02"
+ "atualizado_em": "2026-12-04T07:16:50"
 }

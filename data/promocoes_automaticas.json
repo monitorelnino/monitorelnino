@@ -1383471,6 +1383471,5250 @@
    "pista_id": "b35cabe16d",
    "origem": "descoberta",
    "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "599999 caracteres de fonte oficial"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "detalhe": "ato do excerto não localizado na edição com vários atos"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3302007",
+   "municipio": "Itaguaí",
+   "uf": "RJ",
+   "url": "https://www.itaguai.rj.gov.br/jornaloficial/pdfjornal/edicao1.164%20-%20Extra.pdf",
+   "regras_18": [],
+   "pista_id": "033c721e0d",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "d701382969573f724bf299c5ae0e9e45d51f480357b13731e2eb3eb699a1b082",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://www.itaguai.rj.gov.br/jornaloficial/pdfjornal/edicao1.164%20-%20Extra.pdf",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_institucional_nao_e_o_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "16556 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "o de Meio Ambiente de São João de Meriti (2014-2016), Mangaratiba (2019-2023) e Itaguaí, além de ter atuado como subsecretário de Estado do Ambiente do Rio de J"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "prova": "es Climáticas Sistema PGRS Digital Suportal do Meio Ambiente e Bem-Estar Animal Redes Sociais Instagram Perguntas Frequentes Como obter o Licenciamento Ambienta",
+      "detalhe": "página de notícia no domínio do ente: a notícia diz que o plano existe, mas não é o plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3302007",
+   "municipio": "Itaguaí",
+   "uf": "RJ",
+   "url": "https://meriti.rj.gov.br/inicio/secretaria-municipal-de-ambiente-mudancas-do-clima-e-bem-estar-animal-4/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "36af198e81",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "1b022fa5c9dc3b10239434c4a99c6114234ab0bd1860138a56681151d71aa64d"
+  },
+  {
+   "promove": false,
+   "motivo": "ente_nao_confirmado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "3745 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": false,
+     "trecho": "o texto não nomeia \"São Pedro da Aldeia\""
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305208",
+   "municipio": "São Pedro da Aldeia",
+   "uf": "RJ",
+   "url": "https://www.defesacivil.rj.gov.br/index.php/para-municipios/plano-de-contingencias-dc",
+   "regras_18": [],
+   "pista_id": "ac128f7037",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "24b67525e3045b27d87be74f71ba79b2a64a7fb61b8392932066a66d8f2f14af",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://www.defesacivil.rj.gov.br/index.php/para-municipios/plano-de-contingencias-dc",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "ente_nao_confirmado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "3745 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": false,
+     "trecho": "o texto não nomeia \"São Pedro da Aldeia\""
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305208",
+   "municipio": "São Pedro da Aldeia",
+   "uf": "RJ",
+   "url": "https://www.defesacivil.rj.gov.br/index.php/para-municipios/plano-de-contingencias-dc",
+   "regras_18": [],
+   "pista_id": "5eb03dd22e",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "24b67525e3045b27d87be74f71ba79b2a64a7fb61b8392932066a66d8f2f14af",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://www.defesacivil.rj.gov.br/index.php/para-municipios/plano-de-contingencias-dc",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "270625 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305208",
+   "municipio": "São Pedro da Aldeia",
+   "uf": "RJ",
+   "url": "https://www.cbmerj.rj.gov.br/wp-content/uploads/2024/05/anuario_2020.pdf",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "instrumento_estadual",
+   "pista_id": "9654b04534",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "3ed0293597226599d793a4efc21de11a54001076a011bd66c3482edac843e593",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://www.cbmerj.rj.gov.br/wp-content/uploads/2024/05/anuario_2020.pdf",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "24435 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "ipal de Saúde de Iguaba Grande; Sr. Geraldo 21 Lopes Vieira, Suplente da SMS de São Pedro da Aldeia; Srª. Jaqueline Pereira Tinoco, 22 Membro da Câmara Técnica"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "29/09/2026",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "29/09/2026",
+   "natureza": null,
+   "ibge": "3305208",
+   "municipio": "São Pedro da Aldeia",
+   "uf": "RJ",
+   "url": "https://www.saude.rj.gov.br/comum/code/MostrarArquivo.php?C=Nzg0MTY%2C",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "653c56df5f",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "e70e39c6cbd6a1ddc08b1c913b832d9441d797120a96250ad98e91c433b19c22",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial",
+     "busca_web"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305208",
+   "municipio": "São Pedro da Aldeia",
+   "uf": "RJ",
+   "url": "https://transparencia.pmspa.rj.gov.br/webrun/tmp/PortalServices/processo-reconhecimento-federal.pdf",
+   "regras_18": [],
+   "pista_id": "1c985b5b0f",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3302205",
+   "municipio": "Itaperuna",
+   "uf": "RJ",
+   "url": "https://www.rj.gov.br/rioprevidencia/sites/default/files/arquivos_pagina_basica/3T2026%20-%20Relat%C3%B3rio%20de%20Governan%C3%A7a%20Corporativa.pdf",
+   "regras_18": [],
+   "pista_id": "7d952e00a5",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4759 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3302270",
+   "municipio": "Japeri",
+   "uf": "RJ",
+   "url": "https://japeri.rj.gov.br/2024/03/22/equipes-da-prefeitura-de-prontidao-24h-para-atender-em-caso-de-chuvas/",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "464ed2bcf7",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "6e2a6bb13162327dd3e5c7a8d340358bcf8807ffa31a5f3837fdfeea7a245db3"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "7495 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3302270",
+   "municipio": "Japeri",
+   "uf": "RJ",
+   "url": "https://japeri.rj.gov.br/2025/01/26/suporte-organizacao-e-seguranca-representam-a-inauguracao-de-mais-dois-nupdecs-em-japeri/",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "b3d3cb58c6",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "1e0250abcc4c63d24d93ef6f5659a063f5e52fbb0459cbad19448323ec13f1a2"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "4492 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3302270",
+   "municipio": "Japeri",
+   "uf": "RJ",
+   "url": "https://japeri.rj.gov.br/2023/10/02/defesa-civil-de-japeri-se-prepara-para-as-chuvas-de-verao/",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "b5556e6b4e",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "17b39aae08b4a722aae3c8cc87626f7c67c619fcd5d29f8c5496f3b1e4814b84"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "8250 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3302270",
+   "municipio": "Japeri",
+   "uf": "RJ",
+   "url": "https://japeri.rj.gov.br/2024/11/28/prefeitura-de-japeri-inaugura-mais-um-nucleo-de-protecao-e-defesa-civil/",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "abdeb9f126",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "879831b456b96e7cccca83a7e36be5184ef89758e62a204a4747b274d3ac053d"
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "5202 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3302270",
+   "municipio": "Japeri",
+   "uf": "RJ",
+   "url": "https://japeri.rj.gov.br/2025/01/20/japeri-inaugura-mais-dois-nupdecs-nos-bairros-beira-rio-e-nova-belem/",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "e2058c058a",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "6ae3b9ad53a0caf4581abf9f9723da74dbe7563fe24856a0273499fb91a481ad"
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "173 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300308",
+   "municipio": "Barra do Piraí",
+   "uf": "RJ",
+   "url": "https://barradopirai.rj.gov.br/todas-as-noticias/919d77fa-424a-4926-b009-9c23f0dc0b5c",
+   "regras_18": [],
+   "pista_id": "0124cb64c2",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": true,
+   "motivo": null,
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "86470 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "ESTADO DO RIO DE JANEIRO PREFEITURA MUNICIPAL DE MENDES COORDENADORIA MUNICIPAL DE DEFESA CIVIL PLANO MUNICIPAL DE CONTINGÊNCIA INTEGRADO Riscos Hidrológicos, G"
+    },
+    "2_citacao": {
+     "ok": true,
+     "trecho": "JANEIRO PREFEITURA MUNICIPAL DE MENDES COORDENADORIA MUNICIPAL DE DEFESA CIVIL PLANO MUNICIPAL DE CONTINGÊNCIA INTEGRADO Riscos Hidrológicos, Geológicos, Incên",
+     "dados": {
+      "tipo": "plano publicado sem ato de aprovação localizado",
+      "numero": null,
+      "data": "14/10/2026",
+      "data_origem": "fecho",
+      "data_trecho": "Mendes, 14 de outubro de 2026",
+      "sem_ato_de_aprovacao": true,
+      "orgao": "ESTADO DO RIO",
+      "titulo": "PLANO MUNICIPAL DE CONTINGÊNCIA",
+      "trecho": "JANEIRO PREFEITURA MUNICIPAL DE MENDES COORDENADORIA MUNICIPAL DE DEFESA CIVIL PLANO MUNICIPAL DE CONTINGÊNCIA INTEGRADO Riscos Hidrológicos, Geológicos, Incên",
+      "prova_de_que_e_o_plano": "a URL é o documento publicado pelo ente"
+     }
+    },
+    "3_autoridade": {
+     "ok": true,
+     "trecho": "ESTADO DO RIO DE JANEIRO PREFEITURA MUNICIPAL DE MENDES COORDENADORIA MUNICIPAL DE DEFESA CIVIL PLANO MUNICIPAL DE CONTINGÊNCIA INTEGRADO Riscos Hidrológicos, G"
+    },
+    "4_natureza": {
+     "ok": true,
+     "trecho": "nenhum padrão claro bateu — não classificar sozinho",
+     "objeto": "o documento É o instrumento nomeado: JANEIRO PREFEITURA MUNICIPAL DE MENDES COORDENADORIA MUNICIPAL DE DEFESA CIVIL PLANO MUNICIPAL DE CONTINGÊNCIA INTEGRADO Riscos Hidrológicos, Geológicos, Incên",
+     "gatilho": "O Riscos Hidrológicos, Geológicos, Incêndios Florestais, Seca e Estiagem Edição 2026/2027 PREFEITURA MUNICIPAL DE MENDES ESTADO DO RIO DE JANEIRO COORDENADORIA",
+     "rota_do_recurso": "sem dependência de reconhecimento federal no texto"
+    },
+    "5_familia_de_risco": {
+     "ok": true,
+     "familia": "seca_estiagem_fogo",
+     "trecho": "PLANO MUNICIPAL DE CONTINGÊNCIA INTEGRADO Riscos Hidrológicos, Geológicos, Incêndios Florestais, Seca e Estiagem Edição 2026/2027 PREFEITURA MUNICIPAL DE MENDES"
+    },
+    "6_categoria": {
+     "ok": true,
+     "trecho": "plano publicado (14/10/2026) que cita o ciclo; ato de aprovação não localizado"
+    }
+   },
+   "categoria": "plano",
+   "data": "14/10/2026",
+   "natureza": "EX_ANTE",
+   "ibge": "3302809",
+   "municipio": "Mendes",
+   "uf": "RJ",
+   "url": "https://www.mendes.rj.gov.br/uploads/slides_files/doc_6b09281e474c8.pdf",
+   "regras_18": [
+    "J10"
+   ],
+   "data_origem": "fecho",
+   "sem_ato_de_aprovacao": true,
+   "vigencia_declarada_encerrada": null,
+   "familia_de_risco": "seca_estiagem_fogo",
+   "pista_id": "400f8a8b4a",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "5e332e9614dc05d094a6ddccaa9b9531c303f64f204d6cdb922baac3d16d72a3",
+   "data_da_edicao": "2026-10-14",
+   "indicado_ao_cadastro_art3A": true,
+   "atualizacao_anual_localizada": true,
+   "aplicado_em": "2026-12-04"
+  },
+  {
+   "promove": false,
+   "motivo": "plano_sem_identificacao",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "267314 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "PLANO MUNICIPAL DE SANEAMENTO BÁSICO DO MUNICÍPIO DE SAQUAREMA/RJ TOMO III – DIAGNÓSTICO E PROGNÓSTICO GESTÃO INTEGRADA DE RESÍDUOS SÓLIDOS PLANO MUNICIPAL DE S"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "o documento não identifica: título de plano"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305505",
+   "municipio": "Saquarema",
+   "uf": "RJ",
+   "url": "https://saquarema.rj.gov.br/wp-content/uploads/2024/12/PMSB-TOMO-III-GESTAO-INTEGRADA-DE-RESIDUOS-SOLIDOS-DIAGNOSTICO-E-PROGNOSTICO.pdf",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "856ce6a287",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "70a062d30c449c8ef952a942335658dd0c41ea46e363aefb6a776e92622349d0"
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "41164 caracteres de fonte oficial"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "detalhe": "ato do excerto não localizado na edição com vários atos"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305505",
+   "municipio": "Saquarema",
+   "uf": "RJ",
+   "url": "https://data.queridodiario.ok.org.br/3305505/2026-08-21/4bb4af9fbd64cfba2fff73b2c961383f06275768.txt",
+   "regras_18": [],
+   "pista_id": "03c046a49a",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "255a128144943f5a675f3c8239593f4b8000f7514cdedf59c0cc716298290935",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": "https://data.queridodiario.ok.org.br/3305505/2026-08-21/4bb4af9fbd64cfba2fff73b2c961383f06275768.txt",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "plano_sem_identificacao",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "284256 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "E P A C PLANO MUNICIPAL DE SANEAMENTO BÁSICO DO MUNICÍPIO DE SAQUAREMA/RJ TOMO I – DIAGNÓSTICO ABASTECIMENTO DE ÁGUA ESGOTAMENTO SANITÁRIO DRENAGEM E MANEJO DE"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": null,
+      "detalhe": "o documento não identifica: título de plano, ano ou ciclo"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305505",
+   "municipio": "Saquarema",
+   "uf": "RJ",
+   "url": "https://saquarema.rj.gov.br/wp-content/uploads/2024/12/PMSB-TOMO-I-DIAGNOSTICO-ABASTECIMENTO-ESGOTAMENTO-DRENAGEM.pdf",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "927442f764",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "f95e1061db4346b781db9c7cf3973dbf65fd2b7f296cabe4a07b27e97079374a"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305505",
+   "municipio": "Saquarema",
+   "uf": "RJ",
+   "url": "https://transparencia.saquarema.rj.gov.br/wp-content/uploads/2025/06/2024_PAS.pdf",
+   "regras_18": [],
+   "pista_id": "ba9590569f",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "6078 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "tura ganha liminar para que ENEL restabeleça energia em 4 horas | Prefeitura de Saquarema Ir para o conteúdo [1] Ir para o menu [2] Ir para a busca [3] Alternar"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "23/11/2023",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "23/11/2023",
+   "natureza": null,
+   "ibge": "3305505",
+   "municipio": "Saquarema",
+   "uf": "RJ",
+   "url": "https://www.saquarema.rj.gov.br/prefeitura-ganha-liminar-para-que-enel-restabeleca-energia-em-saquarema/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "af9a4af137",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "cba64ff5dddd795018550ac0a69e87ffc9c3c2231895d06b6cb8cce0756a8096",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial",
+     "busca_web"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "8002 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Prefeitura Municipal de Seropédica Prefeitura Municipal de Seropédica Ouvidoria e-Sic Transparência CORONAVÍRUS (COVID-19): Boletins, Ações, Transparência e mat"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "17/06/2026",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "17/06/2026",
+   "natureza": null,
+   "ibge": "3305554",
+   "municipio": "Seropédica",
+   "uf": "RJ",
+   "url": "https://transparencia.seropedica.rj.gov.br/decretos",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "98268fe79b",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "56208d349948a52678dc2b0ac2d66e59add8c86825dad85ef73ef19ca319dbfc",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://transparencia.seropedica.rj.gov.br/decretos",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "8002 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Prefeitura Municipal de Seropédica Prefeitura Municipal de Seropédica Ouvidoria e-Sic Transparência CORONAVÍRUS (COVID-19): Boletins, Ações, Transparência e mat"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "17/06/2026",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "17/06/2026",
+   "natureza": null,
+   "ibge": "3305554",
+   "municipio": "Seropédica",
+   "uf": "RJ",
+   "url": "https://transparencia.seropedica.rj.gov.br/decretos",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "2592b3d516",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "56208d349948a52678dc2b0ac2d66e59add8c86825dad85ef73ef19ca319dbfc",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://transparencia.seropedica.rj.gov.br/decretos",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305554",
+   "municipio": "Seropédica",
+   "uf": "RJ",
+   "url": "https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/RF071-2025.pdf",
+   "regras_18": [],
+   "pista_id": "0afd2551e4",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "27601 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305554",
+   "municipio": "Seropédica",
+   "uf": "RJ",
+   "url": "https://www.saude.rj.gov.br/comum/code/MostrarArquivo.php?C=Njc5MjM%2C",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "instrumento_estadual",
+   "pista_id": "fb80df0b1a",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "1421c1db585fbc128dfc78740d3a1d20c3ed4875f2398d6140f2140e5bd87a17"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "591463 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": null,
+   "municipio": "",
+   "uf": "RR",
+   "url": "https://www.imprensaoficial.rr.gov.br/_edicoes/2026/12/doe-20261201.pdf",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "instrumento_estadual",
+   "pista_id": "0eed3b5027",
+   "origem": "doe",
+   "leu_documento": true,
+   "hash_evidencia": "8cbe8fb30b6f8a4568ca27b787533da86939d72b752d22a159e772ea00494bd8"
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "95 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4202909",
+   "municipio": "Brusque",
+   "uf": "SC",
+   "url": "https://www.brusque.sc.gov.br/cidadao/noticia/operacao-el-nino-organiza-acoes-de-prevencao-e-monitoramento-em-brusque",
+   "regras_18": [],
+   "pista_id": "2385e529b6",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4209854",
+   "municipio": "Lindóia do Sul",
+   "uf": "SC",
+   "url": "https://lindoiadosul.sc.gov.br/uploads/sites/20/2025/12/PLANO-MUNICIPAL-DE-SAUDE-2026-2029.pdf",
+   "regras_18": [],
+   "pista_id": "3f4fdbbfa2",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4109401",
+   "municipio": "Guarapuava",
+   "uf": "PR",
+   "url": "https://guarapuava.pr.gov.br/wp-content/uploads/2025/12/Plano-Municipal-de-Saude-2026-2029.pdf",
+   "regras_18": [],
+   "pista_id": "e8111187e2",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "118 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3205309",
+   "municipio": "Vitória",
+   "uf": "ES",
+   "url": "https://m.vitoria.es.gov.br/cidadao/defesa-civil-plano-de-contingencia-para-desastre-e-emergencia",
+   "regras_18": [],
+   "pista_id": "7168e66e84",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4210050",
+   "municipio": "Macieira",
+   "uf": "SC",
+   "url": "https://macieira.sc.gov.br/uploads/sites/363/2022/09/646836_PLANO_MUNICIPAL_DE_SANEAMENTO.pdf",
+   "regras_18": [],
+   "pista_id": "4059c65aca",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4204152",
+   "municipio": "Celso Ramos",
+   "uf": "SC",
+   "url": "https://celsoramos.sc.gov.br/uploads/sites/408/2024/08/publicacao.pdf",
+   "regras_18": [],
+   "pista_id": "47c7927844",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4217402",
+   "municipio": "Schroeder",
+   "uf": "SC",
+   "url": "https://schroeder.sc.gov.br/uploads/sites/353/2021/12/1277144_PMSB___Schroeder.pdf",
+   "regras_18": [],
+   "pista_id": "d4e10c939e",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4204152",
+   "municipio": "Celso Ramos",
+   "uf": "SC",
+   "url": "https://celsoramos.sc.gov.br/uploads/sites/408/2024/08/publicacao.pdf",
+   "regras_18": [],
+   "pista_id": "52bad71f78",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4204152",
+   "municipio": "Celso Ramos",
+   "uf": "SC",
+   "url": "https://celsoramos.sc.gov.br/uploads/sites/408/2024/08/publicacao.pdf",
+   "regras_18": [],
+   "pista_id": "efd9ef1646",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4217402",
+   "municipio": "Schroeder",
+   "uf": "SC",
+   "url": "https://schroeder.sc.gov.br/uploads/sites/353/2021/12/1277144_PMSB___Schroeder.pdf",
+   "regras_18": [],
+   "pista_id": "9a5a93a8e7",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4209854",
+   "municipio": "Lindóia do Sul",
+   "uf": "SC",
+   "url": "https://lindoiadosul.sc.gov.br/uploads/sites/20/2025/12/PLANO-MUNICIPAL-DE-SAUDE-2026-2029.pdf",
+   "regras_18": [],
+   "pista_id": "ee7f324041",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4202453",
+   "municipio": "Bombinhas",
+   "uf": "SC",
+   "url": "https://bombinhas.sc.gov.br/noticia-748319/",
+   "regras_18": [],
+   "pista_id": "b4416f521a",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4115200",
+   "municipio": "Maringá",
+   "uf": "PR",
+   "url": "http://www3.maringa.pr.gov.br/sistema/arquivos/1fcf2b46578d.pdf",
+   "regras_18": [],
+   "pista_id": "d7dcd86491",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4203154",
+   "municipio": "Calmon",
+   "uf": "SC",
+   "url": "https://calmon.sc.gov.br/uploads/sites/273/2025/05/PMSB-VOLUME-I-CONSOLDACAO-DO-PLANO-MUNICIPAL-DE-SANEAMENTO-BASICO.pdf",
+   "regras_18": [],
+   "pista_id": "202d759caf",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4203154",
+   "municipio": "Calmon",
+   "uf": "SC",
+   "url": "https://calmon.sc.gov.br/uploads/sites/273/2024/05/PLANO-MUNICIPAL-DE-SAUDE-2022-2025.pdf",
+   "regras_18": [],
+   "pista_id": "96d876c78c",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4206751",
+   "municipio": "Ibiam",
+   "uf": "SC",
+   "url": "https://ibiam.sc.gov.br/uploads/sites/321/2025/05/PLANO-DE-CONTINGENCIA-DE-PROTECAO-E-DEFESA-CIVIL-FORMATADO.pdf",
+   "regras_18": [],
+   "pista_id": "8e1838a884",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4213104",
+   "municipio": "Piratuba",
+   "uf": "SC",
+   "url": "https://piratuba.sc.gov.br/uploads/sites/453/2022/04/1968074_Plano_de_Contingencia_para_a_Educacao_Municipal__de_Piratuba.pdf",
+   "regras_18": [],
+   "pista_id": "722d809daa",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/noticia/visualizar/id/6891/?plano-de-contingencia-de-encantado.html",
+   "regras_18": [],
+   "pista_id": "751d0bbd32",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4108304",
+   "municipio": "Foz do Iguaçu",
+   "uf": "PR",
+   "url": "https://www.foz.pr.gov.br/wp-content/uploads/2025/09/Diario%20Oficial%20PSS%20002_2020.pdf",
+   "regras_18": [],
+   "pista_id": "6ec0fcaa20",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304201",
+   "municipio": "Resende",
+   "uf": "RJ",
+   "url": "https://resende.rj.gov.br/conteudo/boletim_oficial/2026/Boletim_6ab6f3b7d8c7c.pdf",
+   "regras_18": [],
+   "pista_id": "92180b807e",
+   "origem": "seguimento_busca_oficial",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4311130",
+   "municipio": "Jari",
+   "uf": "RS",
+   "url": "https://www.jari.rs.gov.br/arqs/33109.pdf",
+   "regras_18": [],
+   "pista_id": "4e3688352e",
+   "origem": "seguimento",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2913606",
+   "municipio": "Ilhéus",
+   "uf": "BA",
+   "url": "https://www.ilheus.ba.gov.br/abrir_arquivo.aspx?cdLocal=12&arquivo=%7BB006AA87-EC33-7B5A-ADCD-2EE8CAB54ECD%7D.pdf",
+   "regras_18": [],
+   "pista_id": "9722c69dea",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2311231",
+   "municipio": "Potiretama",
+   "uf": "CE",
+   "url": "https://www.potiretama.ce.gov.br/relatorio.php?id=21&rel=IEFORCBBLk5UaXBvQXJxIElOICgxNDIsNTYsNTcsMTI4LDEyOSwxMzAsMTMxLDEzNiwxMzIsMTMzLDEzNCwxMzUsMTM3LDExOCwzOSw1Miw1MywzMywxMDIsMTAzLDE0MCw1OCw1MCw0NiwxMjEsMzgsMTI3LDEwLDE0NSwxNDYsMTQzLDEwMCw0OSw0NSw5Nyw0OCw0NywyLDEwMSwxMjUsMTA3LDEwOSwxMTAsNDAsNDEsMzYsNDQsMzIsMTQsNTEsOTksMzUsMzQsMywxMjYsNDMsMzcsNDIsMTEyLDU5LDExMyw1NCwxNDEsMTE1LDEzOSwxMzgsNTUp&sig=bf0ffea3ea26ecc91e0176ac594cfc33492513c1de9f47d06ae07442b5816a6c&exp=pdf",
+   "regras_18": [],
+   "pista_id": "2eeb3273e2",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2931202",
+   "municipio": "Taperoá",
+   "uf": "BA",
+   "url": "http://www.ba.gov.br/saude/noticias/2021/02/13/com-alto-indice-de-aprovacao-policlinica-de-saude-do-baixo-sul-ja-realizou-22-mil-procedimentos",
+   "regras_18": [],
+   "pista_id": "90399b24b2",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2905404",
+   "municipio": "Cairu",
+   "uf": "BA",
+   "url": "http://www.ba.gov.br/saude/noticias/2021/02/13/com-alto-indice-de-aprovacao-policlinica-de-saude-do-baixo-sul-ja-realizou-22-mil-procedimentos",
+   "regras_18": [],
+   "pista_id": "b01758b91a",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2916104",
+   "municipio": "Itaparica",
+   "uf": "BA",
+   "url": "http://www.ba.gov.br/justica/noticias/2026-08/18638/sjdh-discute-proposta-de-plano-para-garantir-direitos-humanos-em-situacoes",
+   "regras_18": [],
+   "pista_id": "b86688d288",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2931608",
+   "municipio": "Teolândia",
+   "uf": "BA",
+   "url": "http://www.ba.gov.br/saude/noticias/2021/02/13/com-alto-indice-de-aprovacao-policlinica-de-saude-do-baixo-sul-ja-realizou-22-mil-procedimentos",
+   "regras_18": [],
+   "pista_id": "a69ce15fa3",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "8261 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3155405",
+   "municipio": "Rio Novo",
+   "uf": "MG",
+   "url": "https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=32015",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "3771885f59",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "9d1e6acb9751798485c90e0ad6259afb730eeffd38791886060c496e0b146330"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/uploads/paginadinamica/45046/Plano_de_contingencia___Encantado___ed_1.pdf",
+   "regras_18": [],
+   "pista_id": "5d72f5caf6",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4304101",
+   "municipio": "Campos Borges",
+   "uf": "RS",
+   "url": "https://www.camposborges.rs.gov.br/defesa-civil-municipio-de-campos-borges-documentos/",
+   "regras_18": [],
+   "pista_id": "17d579eb55",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4313359",
+   "municipio": "Nova Roma do Sul",
+   "uf": "RS",
+   "url": "https://www.novaromadosul.rs.gov.br/noticias",
+   "regras_18": [],
+   "pista_id": "54ec055f21",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/uploads/paginadinamica/45046/Plano_de_contingencia___Encantado___ed_1.pdf",
+   "regras_18": [],
+   "pista_id": "76ee1fc5da",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/uploads/paginadinamica/45046/Plano_de_contingencia___Encantado___ed_1.pdf",
+   "regras_18": [],
+   "pista_id": "c7abea0622",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/noticia/visualizar/id/6891/?plano-de-contingencia-de-encantado.html",
+   "regras_18": [],
+   "pista_id": "f39b741525",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4301636",
+   "municipio": "Balneário Pinhal",
+   "uf": "RS",
+   "url": "https://balneariopinhal.rs.gov.br/noticia/visualizar/id/2107/?defesa-civil-de-balneario-pinhal-fortalece-protecao-municipal-em-reuniao-estrategica.html",
+   "regras_18": [],
+   "pista_id": "687c78a63c",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4301636",
+   "municipio": "Balneário Pinhal",
+   "uf": "RS",
+   "url": "https://balneariopinhal.rs.gov.br/uploads/paginadinamica/26596/PMS_2026_2029.pdf",
+   "regras_18": [],
+   "pista_id": "c24e89e4ac",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/noticia/visualizar/id/6891/?plano-de-contingencia-de-encantado.html",
+   "regras_18": [],
+   "pista_id": "4c1d4463f6",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4312385",
+   "municipio": "Monte Belo do Sul",
+   "uf": "RS",
+   "url": "https://www.montebelodosul.rs.gov.br/documento/impressao?id=1",
+   "regras_18": [],
+   "pista_id": "35a0977024",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/noticia/visualizar/id/6891/?plano-de-contingencia-de-encantado.html",
+   "regras_18": [],
+   "pista_id": "cb362f41a5",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/uploads/paginadinamica/45046/Plano_de_contingencia___Encantado___ed_1.pdf",
+   "regras_18": [],
+   "pista_id": "b88fa650bf",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4302238",
+   "municipio": "Boa Vista do Incra",
+   "uf": "RS",
+   "url": "https://boavistadoincra.rs.gov.br/uploads/licitacao/20341/dQ9Y-ZBmx-6KIFsnqo_cW7lEbcpeKuUF.pdf",
+   "regras_18": [],
+   "pista_id": "19888fc3cc",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4302238",
+   "municipio": "Boa Vista do Incra",
+   "uf": "RS",
+   "url": "https://boavistadoincra.rs.gov.br/uploads/documento/19558/Sq26RI_93UFz7_zO4b6ULPQZKRYNnDbK.pdf",
+   "regras_18": [],
+   "pista_id": "17fa44792f",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306759",
+   "municipio": "Doutor Ricardo",
+   "uf": "RS",
+   "url": "https://doutorricardo.rs.gov.br/site/legislacao/exportar-relatorio/id/1003?pdf",
+   "regras_18": [],
+   "pista_id": "d48d092a7b",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/uploads/paginadinamica/45046/Plano_de_contingencia___Encantado___ed_1.pdf",
+   "regras_18": [],
+   "pista_id": "7477cb024a",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/pagina/id/1026/?mapas-sgb.html",
+   "regras_18": [],
+   "pista_id": "4cc2e8600e",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/uploads/paginadinamica/45046/Plano_de_contingencia___Encantado___ed_1.pdf",
+   "regras_18": [],
+   "pista_id": "0430281557",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/uploads/paginadinamica/45046/Plano_de_contingencia___Encantado___ed_1.pdf",
+   "regras_18": [],
+   "pista_id": "0b9f429f3a",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5100300",
+   "municipio": "Alto Araguaia",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?page=241",
+   "regras_18": [],
+   "pista_id": "145c9d39b4",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5101902",
+   "municipio": "Brasnorte",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "958117005f",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5101902",
+   "municipio": "Brasnorte",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "f551bb3862",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5102603",
+   "municipio": "Campinápolis",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "6137690846",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107305",
+   "municipio": "São José do Rio Claro",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9",
+   "regras_18": [],
+   "pista_id": "0329c2353d",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107859",
+   "municipio": "São Félix do Araguaia",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "e645cb24c1",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5100409",
+   "municipio": "Alto Garças",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?page=241",
+   "regras_18": [],
+   "pista_id": "5003855441",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5108055",
+   "municipio": "Terra Nova do Norte",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "c29bf5c260",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5101308",
+   "municipio": "Arenápolis",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "bca8477bc6",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5105176",
+   "municipio": "Juruena",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "6d1a80548f",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5105176",
+   "municipio": "Juruena",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "5edf67f41d",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5106828",
+   "municipio": "Porto Esperidião",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?page=241",
+   "regras_18": [],
+   "pista_id": "44714e682e",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107180",
+   "municipio": "Ribeirão Cascalheira",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "a6682d07d2",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107941",
+   "municipio": "Tabaporã",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "b78c1d37e5",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5103858",
+   "municipio": "Gaúcha do Norte",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "9f165b87b8",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5103601",
+   "municipio": "Dom Aquino",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?page=241",
+   "regras_18": [],
+   "pista_id": "1a7241b36c",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5102850",
+   "municipio": "Castanheira",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "6696fd58fc",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5101852",
+   "municipio": "Bom Jesus do Araguaia",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "464fdfb33f",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5106653",
+   "municipio": "Pontal do Araguaia",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "9a53012fe2",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5106281",
+   "municipio": "Novo São Joaquim",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "53bfc51717",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5106265",
+   "municipio": "Novo Mundo",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "522aade708",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5103106",
+   "municipio": "Cocalinho",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "98031c1595",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5103908",
+   "municipio": "General Carneiro",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "307cdd5025",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5100359",
+   "municipio": "Alto Boa Vista",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "a8f03d43ae",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5106802",
+   "municipio": "Porto dos Gaúchos",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "9950287445",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107206",
+   "municipio": "Rio Branco",
+   "uf": "MT",
+   "url": "https://riobranco.mt.gov.br/imprimir.php?id=4015&formato=pdf",
+   "regras_18": [],
+   "pista_id": "312db79540",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107206",
+   "municipio": "Rio Branco",
+   "uf": "MT",
+   "url": "https://riobranco.mt.gov.br/download-anexo.php?id=4061",
+   "regras_18": [],
+   "pista_id": "2592e74d06",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5108204",
+   "municipio": "Torixoréu",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "a2cb4b003c",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5108303",
+   "municipio": "União do Sul",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?page=1364",
+   "regras_18": [],
+   "pista_id": "d8be910f9d",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5101001",
+   "municipio": "Araguaiana",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "4691abe785",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5106273",
+   "municipio": "Novo Horizonte do Norte",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "7b5506fe47",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5108105",
+   "municipio": "Tesouro",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?page=241",
+   "regras_18": [],
+   "pista_id": "b22ff075a4",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107297",
+   "municipio": "São José do Povo",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?page=241",
+   "regras_18": [],
+   "pista_id": "f7af360a6f",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107198",
+   "municipio": "Ribeirãozinho",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "646ac765d0",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107198",
+   "municipio": "Ribeirãozinho",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "a13a78a838",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107263",
+   "municipio": "Santo Afonso",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "58f4887ce7",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5105309",
+   "municipio": "Luciara",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "bfc60d938d",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5106315",
+   "municipio": "Novo Santo Antônio",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "673954bb55",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5106703",
+   "municipio": "Ponte Branca",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=8",
+   "regras_18": [],
+   "pista_id": "21c19c7365",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5107883",
+   "municipio": "Serra Nova Dourada",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?type=9&page=9",
+   "regras_18": [],
+   "pista_id": "18aa792748",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5101209",
+   "municipio": "Araguainha",
+   "uf": "MT",
+   "url": "https://www.saude.mt.gov.br/legislacoes?page=241",
+   "regras_18": [],
+   "pista_id": "3621a06157",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5005251",
+   "municipio": "Laguna Carapã",
+   "uf": "MS",
+   "url": "https://lagunacarapa.ms.gov.br/arquivo/1586/download",
+   "regras_18": [],
+   "pista_id": "f5631df225",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3205101",
+   "municipio": "Viana",
+   "uf": "ES",
+   "url": "https://viana.es.gov.br/noticia/ler/8427/viana-apresenta-plano-de-contingencia-para-prevencao-de-desastres-ambientais-em-audiencia-publica",
+   "regras_18": [],
+   "pista_id": "d6420670c2",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3205101",
+   "municipio": "Viana",
+   "uf": "ES",
+   "url": "https://www.camaraviana.es.gov.br/noticia/ler/5627/audiencia-publica-debate-novo-plano-de-contingencia-para-desastres-ambientais-em-viana",
+   "regras_18": [],
+   "pista_id": "01fd76a995",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203320",
+   "municipio": "Marataízes",
+   "uf": "ES",
+   "url": "https://www.marataizes.es.gov.br/noticia/ler/5597/prefeitura-planeja-aes-preventivas-para-reduzir-efeitos-do-super-el-nio-em-maratazes-",
+   "regras_18": [],
+   "pista_id": "510b999973",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203320",
+   "municipio": "Marataízes",
+   "uf": "ES",
+   "url": "https://www.marataizes.es.gov.br/noticia/ler/5598/surto-de-varicela-leva-maratazes-a-estado-de-alerta",
+   "regras_18": [],
+   "pista_id": "79db8a87a2",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203056",
+   "municipio": "Jaguaré",
+   "uf": "ES",
+   "url": "https://www.jaguare.es.gov.br/documento?tipo=92",
+   "regras_18": [],
+   "pista_id": "8dacd3af24",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3202454",
+   "municipio": "Ibatiba",
+   "uf": "ES",
+   "url": "https://www.ibatiba.es.gov.br/noticia/ler/3176/prefeitura-de-ibatiba-orienta-populao-sobre-preveno-aos-possveis-impactos-do-el-nio-em-2026-e-2027",
+   "regras_18": [],
+   "pista_id": "44773254a3",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1508001",
+   "municipio": "Tomé-Açu",
+   "uf": "PA",
+   "url": "https://www.pm.pa.gov.br/images/PM1/catagola%C3%A7%C3%A3o_06_12_2023.pdf",
+   "regras_18": [],
+   "pista_id": "346efb04e1",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1503309",
+   "municipio": "Igarapé-Miri",
+   "uf": "PA",
+   "url": "https://www.pm.pa.gov.br/images/PM1/CATALOGA%C3%87%C3%83O_31_AGO_2023.pdf",
+   "regras_18": [],
+   "pista_id": "e94eb545ee",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4306809",
+   "municipio": "Encantado",
+   "uf": "RS",
+   "url": "https://encantado.rs.gov.br/uploads/paginadinamica/45046/Plano_de_contingencia___Encantado___ed_1.pdf",
+   "regras_18": [],
+   "pista_id": "d588b03eef",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4208450",
+   "municipio": "Itapoá",
+   "uf": "SC",
+   "url": "https://licitacoes.itapoa.sc.gov.br/uploads/sites/322/2022/06/1769291_Contrato_Adm_n_37_20Dispensa_n_06_20___Cestas_Basicas.pdf",
+   "regras_18": [],
+   "pista_id": "7f1f2db01d",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4217402",
+   "municipio": "Schroeder",
+   "uf": "SC",
+   "url": "https://schroeder.sc.gov.br/uploads/sites/353/2021/12/2005315_EEB_Miguel_Couto.pdf",
+   "regras_18": [],
+   "pista_id": "315149b075",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4217402",
+   "municipio": "Schroeder",
+   "uf": "SC",
+   "url": "https://schroeder.sc.gov.br/licitacao/dispensa-42-2026-pms/",
+   "regras_18": [],
+   "pista_id": "aac2d0660d",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4205803",
+   "municipio": "Garuva",
+   "uf": "SC",
+   "url": "https://servicos.garuva.sc.gov.br/uploads/sites/614/2023/08/661346_PRODUTO_DEFGHIJ.pdf",
+   "regras_18": [],
+   "pista_id": "df1aa924a1",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4203303",
+   "municipio": "Campo Alegre",
+   "uf": "SC",
+   "url": "https://campoalegre.sc.gov.br/noticia-516866/",
+   "regras_18": [],
+   "pista_id": "181d3fdac1",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4205308",
+   "municipio": "Faxinal dos Guedes",
+   "uf": "SC",
+   "url": "https://faxinal.sc.gov.br/noticia-554279/",
+   "regras_18": [],
+   "pista_id": "ad3a6bccc8",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4205308",
+   "municipio": "Faxinal dos Guedes",
+   "uf": "SC",
+   "url": "https://consulta.tce.sc.gov.br/Diario/dotc-e2025-12-02.pdf",
+   "regras_18": [],
+   "pista_id": "6eb00eacd7",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2607901",
+   "municipio": "Jaboatão dos Guararapes",
+   "uf": "PE",
+   "url": "https://data.queridodiario.ok.org.br/2607901/2020-03-20/5f58163a5f77b1851da02e2b0d6459e92844b6dd.pdf",
+   "regras_18": [],
+   "pista_id": "edabdeeb17",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2607901",
+   "municipio": "Jaboatão dos Guararapes",
+   "uf": "PE",
+   "url": "https://data.queridodiario.ok.org.br/2607901/2020-03-14/0c8343bf7e4810f498c29a27a6a80723d7318749.pdf",
+   "regras_18": [],
+   "pista_id": "9cd439c41d",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3556206",
+   "municipio": "Valinhos",
+   "uf": "SP",
+   "url": "https://www.valinhos.sp.gov.br/portal/leis_decretos/20365/",
+   "regras_18": [],
+   "pista_id": "b35cabe16d",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "54 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4218608",
+   "municipio": "Trombudo Central",
+   "uf": "SC",
+   "url": "https://www.cmtc.sc.gov.br/proposicoes/Projetos-de-Leis-Complementares/0/1/0/11867",
+   "regras_18": [],
+   "pista_id": "0afdad3a07",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "77 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4204103",
+   "municipio": "Caxambu do Sul",
+   "uf": "SC",
+   "url": "https://www.caxambudosul.sc.gov.br/",
+   "regras_18": [],
+   "pista_id": "b481295e67",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "50 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4211454",
+   "municipio": "Nova Itaberaba",
+   "uf": "SC",
+   "url": "https://www.novaitaberaba.sc.gov.br/",
+   "regras_18": [],
+   "pista_id": "7eadfd954d",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "3169 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "ESTRUTURA ORGANIZACIONAL- PREFEITURA DE AUTAZES 2025 - Prefeitura de Autazes Acessibilidade Email Serviço Cidadão Ouvidoria Portal da Transparência e-SIC Home P"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "07/08/2025",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "07/08/2025",
+   "natureza": null,
+   "ibge": "1300300",
+   "municipio": "Autazes",
+   "uf": "AM",
+   "url": "https://autazes.am.gov.br/downloads/8/estrutura-organizacional-prefeitura-de-autazes-2025",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "69cb1aa5a8",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "a40bcb65789b09e4e7e73a8f782a80fc0f7ace8359dcce1620cf5c58b1081e16",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial",
+     "busca_web"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "23 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2905800",
+   "municipio": "Camamu",
+   "uf": "BA",
+   "url": "https://www.camamu.ba.gov.br/site/PlanoMunicipal",
+   "regras_18": [],
+   "pista_id": "6479d055fe",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "23 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2918001",
+   "municipio": "Jequié",
+   "uf": "BA",
+   "url": "https://transparencia.jequie.ba.gov.br/plano-municipal-educacao",
+   "regras_18": [],
+   "pista_id": "c892281c17",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "136 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3202801",
+   "municipio": "Itapemirim",
+   "uf": "ES",
+   "url": "https://www.itapemirim.es.gov.br/downloads/categoria/plano-municipal-de-saude/10017",
+   "regras_18": [],
+   "pista_id": "da4136afa6",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "43 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3105608",
+   "municipio": "Barbacena",
+   "uf": "MG",
+   "url": "https://barbacena.mg.gov.br/saneamento_basico/?pmb=2",
+   "regras_18": [],
+   "pista_id": "eb521a6fa7",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5002100",
+   "municipio": "Bela Vista",
+   "uf": "MS",
+   "url": "https://www.belavista.ms.gov.br/portal/download/arquivos/GnxAL/",
+   "regras_18": [],
+   "pista_id": "aa593ca105",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5002100",
+   "municipio": "Bela Vista",
+   "uf": "MS",
+   "url": "https://www.belavista.ms.gov.br/portal/download/arquivos/qCxAL/",
+   "regras_18": [],
+   "pista_id": "e0b133d0dd",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "143 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1706258",
+   "municipio": "Crixás do Tocantins",
+   "uf": "TO",
+   "url": "https://crixas.to.gov.br/noticias/participe-da-revisao-do-plano-municipal-de-saneamento-basico-decrixas-do-tocantins",
+   "regras_18": [],
+   "pista_id": "bf213b5375",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "172 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1706258",
+   "municipio": "Crixás do Tocantins",
+   "uf": "TO",
+   "url": "https://crixas.to.gov.br/noticias/crixas-do-tocantins-inicia-a-revisao-do-plano-municipal-de-saneamento-basico-e-convida-a-populacao-a-participar",
+   "regras_18": [],
+   "pista_id": "11fc974364",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3168101",
+   "municipio": "Tapira",
+   "uf": "MG",
+   "url": "https://www.tapira.mg.gov.br/portal/download/arquivos/KqoLA/",
+   "regras_18": [],
+   "pista_id": "0d220eeecf",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "50 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3153806",
+   "municipio": "Queluzito",
+   "uf": "MG",
+   "url": "https://queluzito.mg.gov.br/noticias/prefeitura-de-queluzito-convoca-comunidade-para-participar-da-elaboracao-do-novo-plano-municipal-de-educacao-20272037",
+   "regras_18": [],
+   "pista_id": "b2f4717c93",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "50 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3153806",
+   "municipio": "Queluzito",
+   "uf": "MG",
+   "url": "https://queluzito.mg.gov.br/noticias/oficina-de-instalacao-do-plano-municipal-de-educacao-20272037",
+   "regras_18": [],
+   "pista_id": "7f9aa36234",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3304508",
+   "municipio": "Rio das Flores",
+   "uf": "RJ",
+   "url": "https://riodasflores.rj.gov.br/ws/media-library/9c59f9d7c84545c989bc8ef33c554367/item-1-p6_riodasflores.pdf.crdownload",
+   "regras_18": [],
+   "pista_id": "94b37f3d1e",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "89 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4114609",
+   "municipio": "Marechal Cândido Rondon",
+   "uf": "PR",
+   "url": "https://www.mcr.pr.gov.br/cidadao/pagina/plano-municipal-de-educacao",
+   "regras_18": [],
+   "pista_id": "a95746ac29",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "91 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4114609",
+   "municipio": "Marechal Cândido Rondon",
+   "uf": "PR",
+   "url": "https://www.mcr.pr.gov.br/cidadao/pagina/plano-municipal-de-mobilidade",
+   "regras_18": [],
+   "pista_id": "7ada1496ea",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "85 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4118402",
+   "municipio": "Paranavaí",
+   "uf": "PR",
+   "url": "https://www.paranavai.pr.gov.br/cidadao/pagina/plano-municipal-de-saneamento-basico",
+   "regras_18": [],
+   "pista_id": "ea48de178b",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "97 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4304705",
+   "municipio": "Carazinho",
+   "uf": "RS",
+   "url": "https://www.carazinho.rs.gov.br/cidadao/pagina/plano-municipal-de-saneamento-basico-de-carazinho",
+   "regras_18": [],
+   "pista_id": "630a30bbf0",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "80 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4213203",
+   "municipio": "Pomerode",
+   "uf": "SC",
+   "url": "https://www.pomerode.sc.gov.br/cidadao/pagina/plano-municipal-de-educacao-pme",
+   "regras_18": [],
+   "pista_id": "9843c4ccab",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4101309",
+   "municipio": "Antônio Olinto",
+   "uf": "PR",
+   "url": "https://antonioolinto.pr.gov.br/portal/download/arquivos/sKo--/",
+   "regras_18": [],
+   "pista_id": "6f290e6a38",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "370 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1100080",
+   "municipio": "Costa Marques",
+   "uf": "RO",
+   "url": "https://transparencia.costamarques.ro.gov.br/PESQUISA/satisfacao-e-resultados/",
+   "regras_18": [],
+   "pista_id": "977d89781e",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "15 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3132008",
+   "municipio": "Itacambira",
+   "uf": "MG",
+   "url": "https://itacambira.mg.gov.br/noticias/plano-de-acao-da-politica-de-educacao-em-tempo-integral",
+   "regras_18": [],
+   "pista_id": "9046be318c",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "87 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3134103",
+   "municipio": "Itueta",
+   "uf": "MG",
+   "url": "https://itueta.mg.gov.br/extra/abrir-arquivo/downloads/%7BF8AD4F4D-1910-4E98-9E05-E73515450F83%7D/",
+   "regras_18": [],
+   "pista_id": "c7becad973",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "29 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5007307",
+   "municipio": "Rio Negro",
+   "uf": "MS",
+   "url": "https://www.rionegro.ms.gov.br/publicacoes?tipo=29",
+   "regras_18": [],
+   "pista_id": "4c310e197c",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "29 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5007307",
+   "municipio": "Rio Negro",
+   "uf": "MS",
+   "url": "https://www.rionegro.ms.gov.br/publicacoes?tipo=34",
+   "regras_18": [],
+   "pista_id": "9c0ad99d2d",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "23 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5221452",
+   "municipio": "Trombas",
+   "uf": "GO",
+   "url": "https://trombas.go.gov.br/transparencia/planos",
+   "regras_18": [],
+   "pista_id": "df222bce81",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3203353",
+   "municipio": "Marilândia",
+   "uf": "ES",
+   "url": "https://www.marilandia.es.gov.br/secretaria/ler/21/defesa-civil",
+   "regras_18": [],
+   "pista_id": "b198e270d0",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "132 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3301702",
+   "municipio": "Duque de Caxias",
+   "uf": "RJ",
+   "url": "https://portal.duquedecaxias.rj.gov.br/noticia/dia-nacional-do-voluntariado-uma-celebracao-para-quem-doa-seu-tempo-para-ajudar-o-proximo-7233",
+   "regras_18": [],
+   "pista_id": "a321b66232",
+   "origem": null,
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4318705",
+   "municipio": "São Leopoldo",
+   "uf": "RS",
+   "url": "http://www.saoleopoldo.rs.gov.br/noticia/38228/38228?titulo=Segundo+Workshop+para+Atualiza%C3%A7%C3%A3o+do+Plano+Municipal+de+Turismo+re%C3%BAne+agentes+p%C3%BAblicos+e+sociedade+civil",
+   "regras_18": [],
+   "pista_id": "b310714b11",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4318705",
+   "municipio": "São Leopoldo",
+   "uf": "RS",
+   "url": "http://www.saoleopoldo.rs.gov.br/evento/8077?titulo=Workshop+para+atualiza%C3%A7%C3%A3o+do+Plano+Municipal+de+Turismo",
+   "regras_18": [],
+   "pista_id": "f457bd91f9",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "155 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4104303",
+   "municipio": "Campo Mourão",
+   "uf": "PR",
+   "url": "https://www.campomourao.pr.gov.br/cidadao/noticia/plano-de-contingencia-reune-secretarias-e-forcas-de-seguranca-para-fortalecer-preparacao-de-campo-mourao",
+   "regras_18": [],
+   "pista_id": "cefe5c1344",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "50 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3153806",
+   "municipio": "Queluzito",
+   "uf": "MG",
+   "url": "https://queluzito.mg.gov.br/noticias/convocacao-da-populacao-para-participacao-da-2-oficina-do-plano-municipal-de-educacao-20272037",
+   "regras_18": [],
+   "pista_id": "e3d2758b80",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "67 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4108304",
+   "municipio": "Foz do Iguaçu",
+   "uf": "PR",
+   "url": "https://transparencia.foz.pr.gov.br/portaltransparencia/1/publicacoes/54",
+   "regras_18": [],
+   "pista_id": "43f54dc1b2",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "67 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4108304",
+   "municipio": "Foz do Iguaçu",
+   "uf": "PR",
+   "url": "https://transparencia.foz.pr.gov.br/portaltransparencia/1/publicacoes/69",
+   "regras_18": [],
+   "pista_id": "a41752e23c",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5002100",
+   "municipio": "Bela Vista",
+   "uf": "MS",
+   "url": "https://www.belavista.ms.gov.br/portal/download/arquivos/qnxAL/",
+   "regras_18": [],
+   "pista_id": "b6c07a3a20",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4101309",
+   "municipio": "Antônio Olinto",
+   "uf": "PR",
+   "url": "https://antonioolinto.pr.gov.br/portal/download/arquivos/qKo--/",
+   "regras_18": [],
+   "pista_id": "e6e09cd150",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "67 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1100049",
+   "municipio": "Cacoal",
+   "uf": "RO",
+   "url": "https://transparencia.cacoal.ro.gov.br/portaltransparencia/1/publicacoes/1224/442",
+   "regras_18": [],
+   "pista_id": "63e6df2711",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "256 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4317202",
+   "municipio": "Santa Rosa",
+   "uf": "RS",
+   "url": "https://prefeitura.santarosa.rs.gov.br/?page_id=10237",
+   "regras_18": [],
+   "pista_id": "a5a56d5bb8",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3168101",
+   "municipio": "Tapira",
+   "uf": "MG",
+   "url": "https://www.tapira.mg.gov.br/portal/download/arquivos/KBoLA/",
+   "regras_18": [],
+   "pista_id": "7c6e365412",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "5002100",
+   "municipio": "Bela Vista",
+   "uf": "MS",
+   "url": "https://www.belavista.ms.gov.br/portal/download/arquivos/dBxAL/",
+   "regras_18": [],
+   "pista_id": "cca3f3cf14",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "23 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2904902",
+   "municipio": "Cachoeira",
+   "uf": "BA",
+   "url": "https://transparencia.cachoeira.ba.gov.br/plano-municipal-saude",
+   "regras_18": [],
+   "pista_id": "444536785a",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "23 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2904902",
+   "municipio": "Cachoeira",
+   "uf": "BA",
+   "url": "https://transparencia.cachoeira.ba.gov.br/plano-municipal-educacao",
+   "regras_18": [],
+   "pista_id": "e8f693378c",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4101309",
+   "municipio": "Antônio Olinto",
+   "uf": "PR",
+   "url": "https://antonioolinto.pr.gov.br/portal/download/arquivos/hdo--/",
+   "regras_18": [],
+   "pista_id": "e9be84bd2a",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "136 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3146305",
+   "municipio": "Padre Paraíso",
+   "uf": "MG",
+   "url": "https://www.padreparaiso.mg.gov.br/downloads/categoria/plano-municipal-de-educacao/10055",
+   "regras_18": [],
+   "pista_id": "b0e3c7a9fb",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "136 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3148608",
+   "municipio": "Peçanha",
+   "uf": "MG",
+   "url": "https://www.pecanha.mg.gov.br/legislacao/assunto/plano-municipal-de-educacao/20081",
+   "regras_18": [],
+   "pista_id": "e53c389681",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "136 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3148608",
+   "municipio": "Peçanha",
+   "uf": "MG",
+   "url": "https://www.pecanha.mg.gov.br/legislacao/assunto/plano-m-de-saneamento-basico/10037",
+   "regras_18": [],
+   "pista_id": "0d26949c74",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "80 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1600600",
+   "municipio": "Santana",
+   "uf": "AP",
+   "url": "https://santana.ap.gov.br/unidades_administrativas/camara-municipal-de-santana/",
+   "regras_18": [],
+   "pista_id": "0b2d3e4326",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3306008",
+   "municipio": "Três Rios",
+   "uf": "RJ",
+   "url": "https://tresrios.rj.gov.br/estracoes-de-tratamento/",
+   "regras_18": [],
+   "pista_id": "f39b4cfd9e",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "145 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300605",
+   "municipio": "Bom Jesus do Itabapoana",
+   "uf": "RJ",
+   "url": "https://bomjesus.rj.gov.br/site/noticia/defesa_civil_de_bom_jesus_participa_do_lancamento_do_plancon_estadual_2026_2027/8310",
+   "regras_18": [],
+   "pista_id": "32ed083c13",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "186 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300308",
+   "municipio": "Barra do Piraí",
+   "uf": "RJ",
+   "url": "https://barradopirai.rj.gov.br/todas-as-noticias/5870909b-5c3a-47b1-b1b4-356bca269eac",
+   "regras_18": [],
+   "pista_id": "411d126a0d",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "180 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300308",
+   "municipio": "Barra do Piraí",
+   "uf": "RJ",
+   "url": "https://barradopirai.rj.gov.br/todas-as-noticias/8725ffd6-d0bb-42ce-9925-572503e2307c",
+   "regras_18": [],
+   "pista_id": "356f90f25e",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "82 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3303005",
+   "municipio": "Miracema",
+   "uf": "RJ",
+   "url": "https://www.rj.gov.br/pagina/agenda-do-governador3974",
+   "regras_18": [],
+   "pista_id": "69236e3292",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "79 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4211454",
+   "municipio": "Nova Itaberaba",
+   "uf": "SC",
+   "url": "https://novaitaberaba.atende.net/cidadao/pagina/plano-municipal-de-cultura",
+   "regras_18": [],
+   "pista_id": "791d656719",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "83 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4211454",
+   "municipio": "Nova Itaberaba",
+   "uf": "SC",
+   "url": "https://novaitaberaba.atende.net/cidadao/pagina/plano-de-contingencia-educacao",
+   "regras_18": [],
+   "pista_id": "250752cdea",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "141 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4203808",
+   "municipio": "Canoinhas",
+   "uf": "SC",
+   "url": "https://canoinhas.atende.net/cidadao/pagina/relatorio-de-monitoramento-e-avaliacao-do-plano-municipal-de-educacao-20152024-ano-base-2019",
+   "regras_18": [],
+   "pista_id": "cd467c85ba",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "69 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4203808",
+   "municipio": "Canoinhas",
+   "uf": "SC",
+   "url": "https://canoinhas.atende.net/cidadao/pagina/plano-de-contingencia",
+   "regras_18": [],
+   "pista_id": "ee6be144c0",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "123 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4204103",
+   "municipio": "Caxambu do Sul",
+   "uf": "SC",
+   "url": "https://caxambudosul.atende.net/cidadao/pagina/edital-plano-de-contingencia-caxambu-do-sul",
+   "regras_18": [],
+   "pista_id": "1b7e887266",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "titulo_nao_e_plano",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "15209 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Resoluções 2022 &#8211; Prefeitura Municipal de Alegre Cidade Jardim Mapa do Site DADOS ABERTOS Facebook Instagram YouTube WhatsApp Telefones Diário Oficial Dec"
+    },
+    "2_citacao": {
+     "ok": true,
+     "trecho": "Início Resoluções Resoluções 2022 RESOLUÇÕES 2022 COMUS-011-2022 - Dispõe sobre Plano de Contingência de Alegre para controle e prevenção da infecção causada pe",
+     "dados": {
+      "tipo": "plano publicado sem ato de aprovação localizado",
+      "numero": null,
+      "data": null,
+      "data_origem": null,
+      "data_trecho": null,
+      "sem_ato_de_aprovacao": true,
+      "orgao": "Prefeitura Municipal",
+      "titulo": "Plano de Contingência",
+      "trecho": "Início Resoluções Resoluções 2022 RESOLUÇÕES 2022 COMUS-011-2022 - Dispõe sobre Plano de Contingência de Alegre para controle e prevenção da infecção causada pe",
+      "prova_de_que_e_o_plano": "página com estrutura de plano e sem marca de notícia"
+     }
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3200201",
+   "municipio": "Alegre",
+   "uf": "ES",
+   "url": "https://www.alegre.es.gov.br/diariooficial/resolucoes-2022/",
+   "regras_18": [
+    "J15"
+   ],
+   "data_origem": null,
+   "pista_id": "5a3188d33e",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "c0ce33971f1c12a75a7e250b97f7a27c1848a7b9f59de6d2504bc2b857a415b1",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario",
+     "sitio_oficial"
+    ],
+    "encontrou": "https://www.alegre.es.gov.br/diariooficial/resolucoes-2022/",
+    "recusa_original": "citacao_incompleta"
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3205150",
+   "municipio": "Vila Pavão",
+   "uf": "ES",
+   "url": "https://www.vilapavao.es.gov.br/transparencia/secretaria/ler/12/secretaria-municipal-de-saude",
+   "regras_18": [],
+   "pista_id": "f98222b562",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "17908 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3301009",
+   "municipio": "Campos dos Goytacazes",
+   "uf": "RJ",
+   "url": "https://campos.rj.gov.br/noticias/6/",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "17dccd0148",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "5b22f2a39898f75e0b6d62900d623880926d179c79750dce5b64a7dbd02c909f"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "5724 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3301009",
+   "municipio": "Campos dos Goytacazes",
+   "uf": "RJ",
+   "url": "https://www.rj.gov.br/saude/node/3095",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "instrumento_estadual",
+   "pista_id": "54c5f46efe",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "36b248c2c2f3ed017bc665bc013c910d6b1e0ea79ba922bcebb0c9a23d146ec1"
+  },
+  {
+   "promove": false,
+   "motivo": "ente_nao_confirmado",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "39098 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": false,
+     "trecho": "o texto não nomeia \"Campos dos Goytacazes\""
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3301009",
+   "municipio": "Campos dos Goytacazes",
+   "uf": "RJ",
+   "url": "https://www.rj.gov.br/irm/sites/default/files/arquivos_paginas/D.O%2030-11-2026.pdf",
+   "regras_18": [],
+   "pista_id": "78fdcb5f44",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "d77ea36e6c6ac9445373d6f2bbfd203c00cd3f165d0a4be94adb9ebbae487be1"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3305109",
+   "municipio": "São João de Meriti",
+   "uf": "RJ",
+   "url": "http://www.rj.gov.br/drm/node/1045",
+   "regras_18": [],
+   "pista_id": "5f72c14d9f",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "0 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2930105",
+   "municipio": "Senhor do Bonfim",
+   "uf": "BA",
+   "url": "https://data.queridodiario.ok.org.br/2930105/2026-11-27/1685a3cd0545788ad7c4bc6ccc7cd35249f5981a.pdf",
+   "regras_18": [],
+   "pista_id": "60f73e98bf",
+   "origem": "querido_diario",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "98 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4206900",
+   "municipio": "Ibirama",
+   "uf": "SC",
+   "url": "https://ibirama.atende.net/cidadao/pagina/3-audiencia-publica-do-plano-municipal-de-habitacao",
+   "regras_18": [],
+   "pista_id": "94339d80d7",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3130200",
+   "municipio": "Igaratinga",
+   "uf": "MG",
+   "url": "https://igaratinga.mg.gov.br/arquivo/plano-municipal-de-saneamento",
+   "regras_18": [],
+   "pista_id": "fb5c358f8a",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4217303",
+   "municipio": "Saudades",
+   "uf": "SC",
+   "url": "https://saudades.sc.gov.br/portal-da-educacao-pme/",
+   "regras_18": [],
+   "pista_id": "1a0f3ed447",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4122651",
+   "municipio": "Rosário do Ivaí",
+   "uf": "PR",
+   "url": "https://www.rosariodoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1473069",
+   "regras_18": [],
+   "pista_id": "ccbc80708f",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4122651",
+   "municipio": "Rosário do Ivaí",
+   "uf": "PR",
+   "url": "https://www.rosariodoivai.pr.gov.br//index.php?sessao=b054603368vfb0&id=1478921",
+   "regras_18": [],
+   "pista_id": "15484e0fc8",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "136 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3150539",
+   "municipio": "Pingo-d'Água",
+   "uf": "MG",
+   "url": "https://www.pingodagua.mg.gov.br/downloads/categoria/plano-municipal-de-sanemanto/10007",
+   "regras_18": [],
+   "pista_id": "719f1da751",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "136 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3102209",
+   "municipio": "Alvarenga",
+   "uf": "MG",
+   "url": "https://www.alvarenga.mg.gov.br/downloads/categoria/plano-de-saude/10016",
+   "regras_18": [],
+   "pista_id": "1d820bccd4",
+   "origem": "descoberta",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4210555",
+   "municipio": "Marema",
+   "uf": "SC",
+   "url": "https://marema.sc.gov.br/plano-de-contingencia-de-protecao-edefesa-civil/",
+   "regras_18": [],
+   "pista_id": "9c8941e777",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "2731 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Gestão integrada de resíduos sólidos - Prefeitura de Marema Skip to content 12 de junho de 2024 Últimas Notícias SETOR DE TRIBUTAÇÃO/ FISCALI"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "29/04/2021",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "29/04/2021",
+   "natureza": null,
+   "ibge": "4210555",
+   "municipio": "Marema",
+   "uf": "SC",
+   "url": "https://marema.sc.gov.br/galeria/pagina-42949/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "292533dba0",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "24c24b83739cc0f5d8745c7c23281ede211fa8f227ed657ad67f1811e67549fa",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "citacao_incompleta",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "3135 caracteres de fonte oficial"
+    },
+    "1_identidade": {
+     "ok": true,
+     "trecho": "Plano Municipal de Educação - MUNICÍPIO de Jardinópolis Skip to content 10 de junho de 2024 Últimas Notícias Futsal Jardinópolis perdeu em jogo contra SMO Futsa"
+    },
+    "2_citacao": {
+     "ok": false,
+     "trecho": "",
+     "dados": {
+      "tipo": null,
+      "numero": null,
+      "data": "19/03/2024",
+      "detalhe": "sem tipo e número de ato"
+     }
+    }
+   },
+   "categoria": null,
+   "data": "19/03/2024",
+   "natureza": null,
+   "ibge": "4208955",
+   "municipio": "Jardinópolis",
+   "uf": "SC",
+   "url": "https://jardinopolis.sc.gov.br/pagina-143235/",
+   "regras_18": [],
+   "data_origem": null,
+   "pista_id": "1b478cfd21",
+   "origem": "descoberta",
+   "leu_documento": true,
+   "hash_evidencia": "e7ad456e9aa831ff6d5c2cdcf6efd40835c064865bd652c51129436df837daf0",
+   "busca_dirigida": {
+    "fontes": [
+     "querido_diario"
+    ],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4213906",
+   "municipio": "Presidente Castello Branco",
+   "uf": "SC",
+   "url": "https://castellobranco.sc.gov.br/galeria/plano-municipal-de-medidas-socioeducativas/",
+   "regras_18": [],
+   "pista_id": "73118d1e41",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4213906",
+   "municipio": "Presidente Castello Branco",
+   "uf": "SC",
+   "url": "https://castellobranco.sc.gov.br/galeria/plano-municipal-de-assistencia-social/",
+   "regras_18": [],
+   "pista_id": "a97e75d330",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "4213906",
+   "municipio": "Presidente Castello Branco",
+   "uf": "SC",
+   "url": "https://castellobranco.sc.gov.br/galeria/plano-municipal-de-saude/",
+   "regras_18": [],
+   "pista_id": "589cca19f4",
+   "origem": "descoberta",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "texto_nao_extraivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "187 caracteres extraídos"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3300407",
+   "municipio": "Barra Mansa",
+   "uf": "RJ",
+   "url": "https://portal.barramansa.rj.gov.br/todas-as-noticias/02005b0c-cc30-4c48-a0dc-a4300793484f",
+   "regras_18": [],
+   "pista_id": "2b43384117",
+   "origem": "busca_web",
+   "leu_documento": true
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "3303203",
+   "municipio": "Nilópolis",
+   "uf": "RJ",
+   "url": "http://www.rj.gov.br/agenersa/node/2028",
+   "regras_18": [],
+   "pista_id": "4aedd36fd2",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "sem_documento_primario",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "url fora dos padrões de fonte oficial: https://diof.io.org.br/api/diario-oficial/download/2026_12_039273001311.pdf"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "2905404",
+   "municipio": "Cairu",
+   "uf": "BA",
+   "url": "https://diof.io.org.br/api/diario-oficial/download/2026_12_039273001311.pdf",
+   "regras_18": [],
+   "pista_id": "f50574dc61",
+   "origem": "diario",
+   "leu_documento": false,
+   "busca_dirigida": {
+    "fontes": [],
+    "encontrou": null
+   }
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "7114 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1301902",
+   "municipio": "Itacoatiara",
+   "uf": "AM",
+   "url": "https://www.casacivil.am.gov.br/governo-do-amazonas-contabiliza-implantacao-de-32-miniusinas-de-oxigenio-em-13-municipios/",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "instrumento_estadual",
+   "pista_id": "a78cabf1c2",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "c13b1cf197403893ed78162dc2928f289ac3ec499182c3b27fd439be192e7552"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_inacessivel",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": false,
+     "trecho": "documento não obtido nesta tentativa"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1302504",
+   "municipio": "Manacapuru",
+   "uf": "AM",
+   "url": "https://www.camaramanacapuru.am.gov.br/transparencia/sislegis/sessoes/297/arquivo/pauta/visualizar",
+   "regras_18": [],
+   "pista_id": "5c0b9812ce",
+   "origem": "busca_web",
+   "leu_documento": false
+  },
+  {
+   "promove": false,
+   "motivo": "noticia_nao_e_documento",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "8003 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1303403",
+   "municipio": "Parintins",
+   "uf": "AM",
+   "url": "https://www.agenciaamazonas.am.gov.br/noticias/em-primeiro-dia-de-atividades-treinamento-da-adaf-capacita-servidores-a-por-em-pratica-plano-de-contingencia-estadual-para-influenza-aviaria/",
+   "regras_18": [
+    "J2"
+   ],
+   "encaminhar": "pista_dirigida",
+   "pista_id": "d0f5c6e6fb",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "27232d4b1ded77efcdc5ceffb60e1b2adf2b7055a78ea0dcb580199d35b9df35"
+  },
+  {
+   "promove": false,
+   "motivo": "documento_estadual",
+   "codebook": "1.8 (30/10/2026)",
+   "criterios": {
+    "0_documento_primario": {
+     "ok": true,
+     "trecho": "32104 caracteres de fonte oficial"
+    }
+   },
+   "categoria": null,
+   "data": null,
+   "natureza": null,
+   "ibge": "1304062",
+   "municipio": "Tabatinga",
+   "uf": "AM",
+   "url": "https://www.sejusc.am.gov.br/wp-content/uploads/2025/09/PUBLICACAO-DO-DIARIO-OFICIAL-210.pdf",
+   "regras_18": [
+    "J14"
+   ],
+   "encaminhar": "instrumento_estadual",
+   "pista_id": "a226d14efa",
+   "origem": "busca_web",
+   "leu_documento": true,
+   "hash_evidencia": "761654c102d31629a5403daf07d11d1885db0d1f3a4deb47a0ad4b35da35a4b0"
   }
  ]
 }
