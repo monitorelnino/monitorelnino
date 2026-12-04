@@ -1,6 +1,6 @@
 {
  "_governanca": "Listagens públicas de alertas, informes e centros de operações de emergência em saúde (handover da central de 03/12/2026, leva 2). `coletar_alertas_saude.py` lê cada listagem toda noite e grava data/saude_desfechos/alertas_saude.json: cada item como evento (emissor, número, data de publicação no portal, título, endereço, hash) e cada consulta com o hash da página, inclusive o dia sem item novo. Só listagem: o documento de cada item não é aberto aqui (D6). Peso zero; nenhuma página lê o arquivo (D1); evento não pontua nem vira pista de plano (D5).",
- "atualizado_em": "2026-12-03",
+ "atualizado_em": "2026-12-04",
  "eventos": {
   "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cme/alertas-epidemiologicos/alerta-epidemiologico-no-1-2026.pdf/view": {
    "fonte": "cme_alertas",
@@ -1003,10 +1003,28 @@
     "hash": "7defff98d1a46a1b0516ac301f1148fe215bae9d8a8bdd6a3ac3e7e793fff771",
     "atualizada_em": null,
     "novos": 0
+   },
+   "2026-12-04": {
+    "fonte": "cievs",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cievs",
+    "paginas": 1,
+    "itens": 0,
+    "hash": "7defff98d1a46a1b0516ac301f1148fe215bae9d8a8bdd6a3ac3e7e793fff771",
+    "atualizada_em": null,
+    "novos": 0
    }
   },
   "cme": {
    "2026-12-03": {
+    "fonte": "cme",
+    "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cme",
+    "paginas": 1,
+    "itens": 0,
+    "hash": "4523c5b97d13c571d81b12c5a178a3187b108c5af0e66ddd676f7d61c52226f5",
+    "atualizada_em": null,
+    "novos": 0
+   },
+   "2026-12-04": {
     "fonte": "cme",
     "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cme",
     "paginas": 1,
@@ -1025,6 +1043,15 @@
     "hash": "14e42a23902b8e95ad4b82dc939c296b83f28f73d74bdbda5ac9a36f1e885353",
     "atualizada_em": "2026-05-26",
     "novos": 1
+   },
+   "2026-12-04": {
+    "fonte": "cme_alertas",
+    "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cme/alertas-epidemiologicos",
+    "paginas": 1,
+    "itens": 1,
+    "hash": "14e42a23902b8e95ad4b82dc939c296b83f28f73d74bdbda5ac9a36f1e885353",
+    "atualizada_em": "2026-05-26",
+    "novos": 0
    }
   },
   "coes": {
@@ -1036,6 +1063,15 @@
     "hash": "77d520212828d5b425ceb3d9c99e9100102ceb97a9b8edbd707696739c647574",
     "atualizada_em": null,
     "novos": 8
+   },
+   "2026-12-04": {
+    "fonte": "coes",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes",
+    "paginas": 1,
+    "itens": 8,
+    "hash": "77d520212828d5b425ceb3d9c99e9100102ceb97a9b8edbd707696739c647574",
+    "atualizada_em": null,
+    "novos": 0
    }
   },
   "sala_nacional": {
@@ -1047,6 +1083,15 @@
     "hash": "a4913db33dddb36c768f5e60aac19e010bea3141b1a1cafb52fecf4f38c527a8",
     "atualizada_em": "2026-11-13",
     "novos": 19
+   },
+   "2026-12-04": {
+    "fonte": "sala_nacional",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes",
+    "paginas": 2,
+    "itens": 19,
+    "hash": "a4913db33dddb36c768f5e60aac19e010bea3141b1a1cafb52fecf4f38c527a8",
+    "atualizada_em": "2026-11-13",
+    "novos": 0
    }
   },
   "vigiar_2024": {
@@ -1058,6 +1103,15 @@
     "hash": "0db354140a40dd04f5ba117c61d049897aebf4f3dbbbba3120d6b749645b143c",
     "atualizada_em": "2026-07-14",
     "novos": 17
+   },
+   "2026-12-04": {
+    "fonte": "vigiar_2024",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024",
+    "paginas": 2,
+    "itens": 17,
+    "hash": "0db354140a40dd04f5ba117c61d049897aebf4f3dbbbba3120d6b749645b143c",
+    "atualizada_em": "2026-07-14",
+    "novos": 0
    }
   },
   "vigiar_2025": {
@@ -1069,6 +1123,15 @@
     "hash": "6830fd8e89434e2978318cb9263b8b70e006fa68be1a96ca7eaefc909997d0ad",
     "atualizada_em": "2026-07-14",
     "novos": 24
+   },
+   "2026-12-04": {
+    "fonte": "vigiar_2025",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025",
+    "paginas": 2,
+    "itens": 24,
+    "hash": "6830fd8e89434e2978318cb9263b8b70e006fa68be1a96ca7eaefc909997d0ad",
+    "atualizada_em": "2026-07-14",
+    "novos": 0
    }
   },
   "vigiar_2026": {
@@ -1080,6 +1143,15 @@
     "hash": "69f50fc40cfec0e6d608188e119f0368ac050c9fb4dcc2eb92ed885080a71d82",
     "atualizada_em": "2026-07-21",
     "novos": 21
+   },
+   "2026-12-04": {
+    "fonte": "vigiar_2026",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026",
+    "paginas": 2,
+    "itens": 21,
+    "hash": "69f50fc40cfec0e6d608188e119f0368ac050c9fb4dcc2eb92ed885080a71d82",
+    "atualizada_em": "2026-07-21",
+    "novos": 0
    }
   }
  }
