@@ -9,7 +9,7 @@ erra, o site publica um estado que não corresponde ao dado — reprova o portã
 fonte fora do ar é rotina, e uma falha isolada não é defeito do pipeline; erro em duas
 rodadas seguidas vira alerta, porque aí não é a fonte, é o coletor.
 
-Janela: 2026-11-27 a 2026-12-04 (1417 execução(ões) registrada(s), 7 dias de histórico).
+Janela: 2026-11-27 a 2026-12-04 (1423 execução(ões) registrada(s), 7 dias de histórico).
 
 ## Alertas
 
@@ -21,7 +21,7 @@ Janela: 2026-11-27 a 2026-12-04 (1417 execução(ões) registrada(s), 7 dias de 
 
 ## Cobertura em 15 dias
 
-cobertura 15d: 4959/5571 com verificação real até 2026-12-04 · por canal: web 197 · QD 527 · consorciado 1807 · DOE 4713
+cobertura 15d: 4959/5571 com verificação real até 2026-12-04 · por canal: web 205 · QD 527 · consorciado 1807 · DOE 4713
 
 ## Última execução de cada script
 
@@ -37,7 +37,7 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-04 · por canal: we
 | `gerar_resposta.py` | essencial | 2026-11-29 07:19 | 1 s | — | ok | — |
 | `gerar_saude_municipio.py` | essencial | 2026-12-03 01:43 | 1 s | — | ok | — |
 | `gerar_selos.py` | essencial | 2026-11-29 07:17 | 1 s | — | ok | — |
-| `recalcular_mare.py` | essencial | 2026-12-04 06:19 | 6 s | — | ok | — |
+| `recalcular_mare.py` | essencial | 2026-12-04 06:32 | 4 s | — | ok | — |
 | `analisar_decretos.py` | coletor | 2026-11-29 06:39 | 723 s | — | ok | — |
 | `aplicar_promocoes_do_juiz.py` | coletor | 2026-12-03 02:29 | 2 s | 0 | ok | — |
 | `atualizar.py` | coletor | 2026-11-29 04:42 | 9450 s | 150 | ok | — |
@@ -112,7 +112,7 @@ cobertura 15d: 4959/5571 com verificação real até 2026-12-04 · por canal: we
 | `julgar_saude_municipal.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `ler_planos_arboviroses.py` | coletor | 2026-12-03 08:57 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `monitorar_atos_resposta.py` | coletor | 2026-12-04 05:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
-| `monitorar_busca_web.py` | coletor | 2026-12-04 05:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
+| `monitorar_busca_web.py` | coletor | 2026-12-04 06:29 | 1 s | — | ok | — |
 | `monitorar_imprensa_regional.py` | coletor | 2026-12-04 05:17 | 2429 s | 20068 | **erro** (5 seguidas) | interrompido pelo prazo do elo |
 | `monitorar_imprensa_saude.py` | coletor | 2026-12-04 05:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
 | `monitorar_politica_por_inteiro.py` | coletor | 2026-12-04 05:58 | 0 s | — | pulado | prazo do elo esgotado antes de começar |
