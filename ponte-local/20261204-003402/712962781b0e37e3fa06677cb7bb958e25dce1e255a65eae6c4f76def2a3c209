@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de Nova Am&eacute;rica da Colina</title>
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.novaamericadacolina.pr.gov.br/assets/js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+
+    <meta charset="utf-8" />
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Content-Language" content="PT-BR" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="Prefeitura, Prefeitura Municipal de Nova America da Colina, Nova America da Colina" />
+    <meta name="author" content="IngÃ¡ Digital Ltda. - www.ingadigital.com.br" />
+    <meta name="URL" content="https://www.novaamericadacolina.pr.gov.br/" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+    <meta name="document-distribution" content="Global" />
+
+    <link rel="shortcut icon" href="https://www.novaamericadacolina.pr.gov.br/assets/images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css"/>
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Exo:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br/assets/css/lightbox.css">
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br/assets/css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br/assets/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br/assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br/assets/css/owl.theme.default.min.css">
+    
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br/assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br/assets/css/auto_contraste.css">
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br/assets/css/style-light.css">
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br/assets/css/effect.css">
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br/assets/css/flashy.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.novaamericadacolina.pr.gov.br//cookie/style.css">
+
+    <header>
+      <div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://www.novaamericadacolina.pr.gov.br/index.php?sessao=p0" target="_blank">Ver nossa pol&iacute;tica de privacidade?</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368p0b0&id= --><div class="topo row" style="background: #F2F2F2;">
+    <div class="container alinhamento">
+        <div class="col-md-12">
+            <div class="no-padding col-md-6 col-sm-12 hidden-sm hidden-xs endereco-topo">
+                <span class="acessibilidade"><i class="fa fa-map-marker" aria-hidden="true"></i> Av. Paran&aacute;, 276 - Centro - CEP 86230-000 - Nova Am&eacute;rica da Colina - PR</span>
+            </div>     
+            <div class="no-padding col-md-6 hidden-sm hidden-xs telefone-email">
+                <div class="no-padding col-md-6 col-lg-6 telefone-topo alinha-center">
+                    <span class="acessibilidade"><i class="fa fa-phone" aria-hidden="true"></i> (43) 3553-1698 </span>
+                </div>
+                <div class="no-padding col-lg-3 col-xs-6 col-md-6 webmail-topo alinha-center">
+                    <a href="https://webmail.novaamericadacolina.pr.gov.br/" target="_blank">
+                        <span class="acessibilidade"><i class="fa fa-envelope" aria-hidden="true"></i> Webmail </span>
+                    </a> 
+                </div>
+            </div>
+            <div id="menu_acessibilidade" class="col-xs-12 hidden-md hidden-sm hidden-lg alinhamento no-padding">
+                <ul>
+                    <div class="borda-acessibilidade">
+                        <div class="box-acessibilidade">
+                            <li id="teste"> 
+                                <a id="item_altocontraste" class="button-acessibilidade acessibilidade"  onClick="window.toggleContrast()" title="Ativar/desativar a alto contraste no site">
+                                    <i class="fa fa-adjust" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li id="teste">
+                                <button title="Aumentar fonte dos textos" alt="Aumentar fonte dos textos" onclick="fonte('a'), remove_acessibilidade();" class="botao-acessibilidade">A+</button>
+                            </li>
+                            <li id="teste">
+                                <button id="teste" title="Diminuir fonte dos textos" alt="Aumentar fonte dos textos" onclick="fonte('d'), remove_acessibilidade();" class="botao-acessibilidade">A-</button>
+                            </li> 
+                        </div>
+                    </div>            
+                </ul>
+                <div id="menu_acessibilidade"> 
+                    <ul>
+                        <div class="borda-acessibilidade">
+                            <div class="acessibilidade-contraste">
+                                <li class="acessibilidade-borda">
+                                    <a id="atalhos" class="borda-acess" title="Atalhos de Acessibilidade">
+                                        <img src="https://www.novaamericadacolina.pr.gov.br//assets/images/vector-05.svg" aria-hidden="true">
+                                        <span id="txt-acessibilidade">Acessibilidade</span>
+                                    </a>
+                                </li>
+                            </div>
+                        </div>                  
+                    </ul>
+                </div>  
+            </div> 
+        </div>      
+    </div>
+</div>
+
+<div class="logo row">
+    <div class="container">
+        <div class="col-xs-12 col-md-12 col-sm-12 col-lg-12 no-padding">
+            <div class="hidden-xs col-md-7 col-sm-7 col-lg-7 logo-topo no-padding alinha-start acessibilidade">
+                <a href="https://www.novaamericadacolina.pr.gov.br/">
+                    <img src="https://www.novaamericadacolina.pr.gov.br//assets/images/novaAmericaDaColina.svg" alt="Logo da Camara de NOVA AMERICA DA COLINA">
+                </a>
+            </div>
+            <div class="hidden-md hidden-sm hidden-lg logo-topo no-padding alinha-start acessibilidade">
+                <a href="https://www.novaamericadacolina.pr.gov.br/">
+                    <img src="https://www.novaamericadacolina.pr.gov.br//assets/images/novaAmericaDaColinaResp.svg" alt="Logo da Camara de NOVA AMERICA DA COLINA">
+                </a>
+            </div>
+        
+            <div id="menu_acessibilidade" class="hidden-xs col-md-5 col-sm-5 col-lg-5 alinha-acess no-padding">
+                <ul>
+                    <div class="borda-acessibilidade">
+                        <div class="box-acessibilidade">
+                            <li id="teste"> 
+                                <a id="item_altocontraste" class="button-acessibilidade acessibilidade"  onClick="window.toggleContrast()" title="Ativar/desativar a alto contraste no site">
+                                    <i class="fa fa-adjust" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li id="teste">
+                                <button title="Aumentar fonte dos textos" alt="Aumentar fonte dos textos" onclick="fonte('a'), remove_acessibilidade();" class="botao-acessibilidade">A+</button>
+                            </li>
+                            <li id="teste">
+                                <button id="teste" title="Diminuir fonte dos textos" alt="Aumentar fonte dos textos" onclick="fonte('d'), remove_acessibilidade();" class="botao-acessibilidade">A-</button>
+                            </li> 
+                        </div>
+                    </div>            
+                </ul>
+                <div id="menu_acessibilidade"> 
+                    <ul>
+                        <div class="borda-acessibilidade">
+                            <div class="acessibilidade-contraste">
+                                <li class="acessibilidade-borda">
+                                    <a id="atalhos" class="borda-acess" title="Atalhos de Acessibilidade">
+                                        <img src="https://www.novaamericadacolina.pr.gov.br//assets/images/vector-05.svg" aria-hidden="true">
+                                        <span id="txt-acessibilidade">Acessibilidade</span>
+                                    </a>
+                                </li>
+                            </div>
+                        </div>                  
+                    </ul>
+                </div>  
+            </div> 
+        </div>
+    </div>
+</div>    </header>
+    
+    <section>
+      <!-- Popup -->
+<div class="container-fluid topo-menu">
+  <div class="pai-circle">
+    <div id="circle">
+    </div>
+  </div>
+  <div class="container">
+    <div class="row">
+      
+      <div class="menu-topo col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+        <nav class="navbar navbar-default">
+          <div id="conteudo-pesquisa" class="overlay">
+              <span class="closebtn" onclick="closeSearch()" title="Close Overlay">x</span>
+              <div class="overlay-content">
+                  <form name="buscanews" 
+                      class="" 
+                      action="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368bxb0" 
+                      method="post" 
+                      onSubmit="return validaBusca();"
+                      id="form-pesquisa">
+                          <div class="col-lg-12 busca">
+                              <input type="text" class="input-text" placeholder="Digite o que procura..." name="busca">
+                              <button type="submit btn-default">BUSCAR</button>
+                          </div>
+                  </form>
+              </div>
+          </div>
+          <div class="container-fluid no-padding">
+        
+            <div class="navbar-header">
+              <button type="button" onclick="openSearch()"  class="hidden-md hidden-sm hidden-lg pull-left" id="btn-hidden-pesquisa"><i class="fa fa-search" aria-hidden="true"></i></button>
+              <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+            </div>
+
+            <div class="collapse navbar-collapse no-padding" id="bs-example-navbar-collapse-1">
+              <ul class="nav navbar-nav">
+                <li class="hidden-xs"><a href="https://www.novaamericadacolina.pr.gov.br/"><img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector-07.svg" alt=""></a></li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Munic&iacute;pio <i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                  <ul class="dropdown-menu dropdownhover-bottom">
+                  
+                      <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ncb0&id=1309">
+                              Hino                          </a>
+                      </li>
+                   
+                    <li role="separator" class="divider"></li>
+                  
+                      <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ncb0&id=1307">
+                              Hist&oacute;ria da Cidade                          </a>
+                      </li>
+                   
+                    <li role="separator" class="divider"></li>
+                  
+                      <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ncb0&id=1311">
+                              Mapa                           </a>
+                      </li>
+                   
+                    <li role="separator" class="divider"></li>
+                  
+                      <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ncb0&id=1310">
+                              S&iacute;mbolos                          </a>
+                      </li>
+                                    </ul>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Gest&atilde;o Atual <i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                  <ul class="dropdown-menu dropdownhover-bottom">
+                    <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li>
+                  </ul>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Secretarias <i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                  <ul class="dropdown-menu dropdownhover-bottom">
+                                              <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3853">
+                                    Administra&ccedil;&atilde;o e Planejamento                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1449">
+                                    Ag&ecirc;ncia do Trabalhador                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=4241">
+                                    Assist&ecirc;ncia &agrave; Mulher e ao Idoso                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1446">
+                                    Assist&ecirc;ncia Social                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1452">
+                                    Conselho Tutelar                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1444">
+                                    Contabilidade                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1454">
+                                    Controle Interno                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3851">
+                                    Desenvolvimento Municipal                                 </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1448">
+                                    Educa&ccedil;&atilde;o                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1442">
+                                    Licita&ccedil;&otilde;es                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3492">
+                                    Oficial Administrativo                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3496">
+                                    Ouvidoria P&uacute;blica Municipal                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3497">
+                                    Ouvidoria P&uacute;blica Municipal da Sa&uacute;de                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3852">
+                                    Recursos Humanos                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1450">
+                                    Sa&uacute;de                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3850">
+                                    Seguran&ccedil;a P&uacute;blica Municipal                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1453">
+                                    Tesouraria                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3493">
+                                    Transportes, Obras e Servi&ccedil;os P&uacute;blicos                                </a>
+                            </li>
+                                                <li role="separator" class="divider"></li>
+                            <li>
+                                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1445">
+                                    Tributa&ccedil;&atilde;o                                </a>
+                            </li>
+                                      </ul>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Servi&ccedil;os <i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                  <ul class="dropdown-menu dropdownhover-bottom">
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ncb0">Nossa Cidade</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b0546033683mb0">Licitações</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368a4b0">E-mails da Prefeitura</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368hlb0">Unidades de Saúde</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368d2b0">Contratos</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368csb0">Concursos/PSS</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368xwb0">Secretarias e Departamentos</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368pdb0">Plano Diretor</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368b4b0">Formulários</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368mpb0">Mapas</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368h7b0">Avisos Públicos</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=72fa060d86ap72&id_cliente=39" target="_blank"> Ata de Registro de Pre&ccedil;os </a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=b054603368yyb0" target="_blank"> Servidores publicos</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                        <li>
+                          <a class="acessibilidade" href="http://novaamericadacolina.pr.gov.br/index.php?sessao=b054603368sib0" target="_blank"> Carta de Servi&ccedil;os</a>
+                      </li>
+                      <li role="separator" class="divider"></li>
+                                    </ul>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Imprensa <i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                  <ul class="dropdown-menu dropdownhover-bottom">
+                    <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368obb0">Galeria de Obras</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a></li>
+                  </ul>
+                </li>
+                <li class="dropdown">
+                  <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="fadeIn">Contato <i class="fa fa-chevron-down" aria-hidden="true"></i></a>
+                  <ul class="dropdown-menu dropdownhover-bottom">
+                    <li><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=b071abbe6cctb0" target="_blank">Fale Conosco</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368a4b0">Emails da Prefeitura</a></li>
+                    <li role="separator" class="divider"></li>
+                    <li><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=29b6f4efd3uv29" target="_blank">Ouvidoria</a></li>
+                  </ul>
+                </li>
+                <li class="hidden-xs"><a onclick="openSearch()"><i class="fa fa-search" aria-hidden="true"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+      
+    </div>
+  </div>
+</div>
+<script>
+function openSearch() {
+  document.getElementById("conteudo-pesquisa").style.display = "block";
+}
+
+function closeSearch() {
+  document.getElementById("conteudo-pesquisa").style.display = "none";
+}
+</script><div class="hidden-xs" id="fundoBanner">
+<div class="container-fluid banner hidden-xs">
+    <div class="row">
+              <div id="banner-carousel" class="carousel slide" data-ride="carousel">
+        <div class="carousel-button-slider acessibilidade">
+                <a class="left-slider-banner acessibilidade" href="#banner-carousel" data-slide="prev">
+                    <img src="https://www.novaamericadacolina.pr.gov.br//assets/images/vector-14.svg" class="img-responsive">
+                </a>
+                <a class="right-slider-banner acessibilidade" href="#banner-carousel" data-slide="next">
+                    <img src="https://www.novaamericadacolina.pr.gov.br//assets/images/vector-15.svg" class="img-responsive">
+                </a>
+              </div>
+                    <ol class="carousel-indicators" >
+                            <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                                <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                            </ol>
+
+          <div class="carousel-inner">
+                            <div class="item active" id="banner">
+                <a href="" target="_blank">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/39/200326150742_whatsapp_image_20260320_at_15_06_17_jpeg.jpeg" 
+                    title="BANNER " 
+                    class="img-responsive"
+                    alt="BANNER ">
+                </a>
+              </div>  
+                            <div class="item " id="banner">
+                <a href="http://www.novaamericadacolina.pr.gov.br/" target="_blank">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/39/220125083239_whatsapp_image_20250122_at_08_29_48_jpeg.jpeg" 
+                    title="banner" 
+                    class="img-responsive"
+                    alt="banner">
+                </a>
+              </div>  
+                            
+          </div>
+        </div>
+          </div>
+  </div>
+</div><div class="div-acesso-rapido">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+
+        <div class="col-md-6 row-acesso-rapido acessibilidade">
+
+          <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 bloco-acesso-rapido">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=b054603368d1b0" target="_blank">
+              <div class="div-img">
+                <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector-08.svg" alt="">
+              </div>
+              <p class="titulo-acesso-rapido acessibilidade">DI&Aacute;RIO OFICIAL</p>
+            </a>
+          </div>
+
+          <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 bloco-acesso-rapido">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=39" target="_blank">
+              <div class="div-img">
+                <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector-09.svg" alt="">
+              </div>
+              <p class="titulo-acesso-rapido acessibilidade">TRANSPAR&Ecirc;NCIA</p>
+            </a>
+          </div>
+
+          <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 bloco-acesso-rapido">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=b0546033683mb0" target="_blank">
+              <div class="div-img">
+                <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector-10.svg" alt="">
+              </div>
+              <p class="titulo-acesso-rapido acessibilidade">LICITA&Ccedil;&Otilde;ES</p>
+            </a>
+          </div>
+
+          <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 bloco-acesso-rapido">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=b054603368ljb0&ntipo=3,4,5,18,19,20,22,23,32" target="_blank">
+              <div class="div-img">
+                <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector-11.svg" alt="">
+              </div>
+              <p class="titulo-acesso-rapido acessibilidade">LEIS MUNICIPAIS</p>
+            </a>
+          </div>
+
+          <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 bloco-acesso-rapido">
+            <a href="https://radar.tce.mt.gov.br/extensions/radar-da-transparencia-publica/radar-da-transparencia-publica.html" target="_blank">
+              <div class="div-img">
+                <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/radar_colina.svg" alt="Radar">
+              </div>
+              <p class="titulo-acesso-rapido acessibilidade">RADAR DA TRANSPAR&Ecirc;NCIA</p>
+            </a>
+          </div>
+
+          <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 bloco-acesso-rapido">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=b054603368csb0" target="_blank">
+              <div class="div-img">
+                <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector-12.svg" alt="">
+              </div>
+              <p class="titulo-acesso-rapido acessibilidade">CONCURSOS</p>
+            </a>
+          </div>
+
+          <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 bloco-acesso-rapido">
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=b054603368uvb0" target="_blank">
+              <div class="div-img">
+                <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector-13.svg" alt="">
+              </div>
+              <p class="titulo-acesso-rapido acessibilidade">OUVIDORIA</p>
+            </a>
+          </div>
+
+          <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 bloco-acesso-rapido">
+            <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=00c16addcdc100&id_cliente=39" target="_blank">
+              <div class="div-img">
+                <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector19.svg" alt="">
+              </div>
+              <p class="titulo-acesso-rapido acessibilidade">COVID-19</p>
+            </a>
+          </div>
+
+          <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 bloco-acesso-rapido">
+            <a href="#" data-toggle="modal" data-target="#modalEmpresa" title="Acessar">
+              <div class="div-img">
+                <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/empresas.png" alt="Empresas" style="width: 48px; height: 70px">
+              </div>
+              <p class="titulo-acesso-rapido acessibilidade">EMPRESAS</p>
+            </a>
+          </div>
+
+          <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6 bloco-acesso-rapido">
+            <a href="https://e-gov.betha.com.br/cdweb/resource.faces?params=DNocgqemH2sAx3_fxaMAXQ==" title="_blank">
+              <div class="div-img">
+                <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/IPTU.svg" alt="">
+              </div>
+              <p class="titulo-acesso-rapido acessibilidade">CIDAD&Atilde;O WEB</p>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Modal Empresa -->
+        <div id="modalEmpresa" class="modal fade" role="dialog">
+          <div class="modal-dialog">
+
+            <!-- Modal content-->
+            <div class="modal-content">
+              <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h1 class="modal-title">EMPRESAS</h1>
+              </div>
+              <div class="modal-body">
+                <p><a href="https://e-gov.betha.com.br/centraldousuario/processrequest?action=newUser" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Cadastro do Usu&aacute;rio </a> </p>
+                <!-- https://e-gov.betha.com.br/e-nota/login.faces?lastUrl=/selecaodemodulo.faces -->
+                <p><a href="https://nota-eletronica.betha.cloud/#/inicio" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Nota Eletr&ocirc;nica</a> </p>
+                <p><a href="https://e-gov.betha.com.br/livroeletronico2/02022-013/fiscal/cad_configuracoessolacessos.faces" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Livro Eletr&ocirc;nico</a> </p>
+                <!-- <p><a href="https://nota-eletronica.betha.cloud/#/inicio" target="_blank"><i class="fa fa-globe" aria-hidden="true"></i> Emiss&atilde;o de Nota Fiscal</a> </p> -->
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div><div class="container noticias">
+    <div class="row">
+        <div class="acessibilidade col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+            <span id="pre-titulo-noticias">DI&Aacute;RIO DE</span> <span id="titulo-noticias">NOT&Iacute;CIAS</span>
+        </div>
+
+        <div class="noticias-lista col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+
+            <div class="noticias-destaque col-xs-12 col-sm-12 col-md-8 col-lg-8">
+                <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                            <div class="item zoom">
+                            <a href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483050">
+                                <figure>
+                                                                        <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/39/gd_091026160441_wpp_logo_jpeg.jpeg" alt="PROCESSO DE ESCOLHA DE DIRETORES DAS INSTITUI&Ccedil;&Otilde;ES DE ENSINO DO MUNIC&Iacute;PIO DE NOVA AM&Eacute;RICA DA COLINA">
+                                    <figcaption class="acessibilidade">PROCESSO DE ESCOLHA DE DIRETORES DAS INSTITUI&Ccedil;&Otilde;ES DE ENSINO DO MUNIC&Iacute;PIO DE NOVA AM&Eacute;RICA DA COLINA</figcaption>
+                                </figure>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+
+            <div id="Noticiafundo" class="ultimas-noticias hidden-xs col-sm-12 col-md-4 col-lg-4">
+                                    <div class="item-ultimas zoom hoverable-noticia col-xs-6 col-sm-6 col-md-12 col-lg-12">
+                        <a href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483164">
+                            <figure>
+                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/39/161026173551_gestaodemocratica_1_jpg.jpg" alt="COMISS&Atilde;O INTERNA DA GEST&Atilde;O DEMOCR&Aacute;TICA - CMEI PROF&ordf; DEYANNI SETNI ROGATTI">
+                                <figcaption class="acessibilidade">COMISS&Atilde;O INTERNA DA GEST&Atilde;O DEMOCR&Aacute;TICA - CMEI PROF&ordf; DEYANNI SETNI ROGATTI</figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                                    <div class="item-ultimas zoom hoverable-noticia col-xs-6 col-sm-6 col-md-12 col-lg-12">
+                        <a href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483163">
+                            <figure>
+                                <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/39/161026173324_gestaodemocratica_jpg.jpg" alt="COMISS&Atilde;O INTERNA DA GEST&Atilde;O DEMOCR&Aacute;TICA  - ESCOLA MUN. FRANCISCO ESCORSIN ">
+                                <figcaption class="acessibilidade">COMISS&Atilde;O INTERNA DA GEST&Atilde;O DEMOCR&Aacute;TICA  - ESCOLA MUN. FRANCISCO ESCORSIN </figcaption>
+                            </figure>
+                        </a>
+                    </div>
+                            </div>
+            <div class="botao-ver-todas col-xs-12 alinha-center">
+                <a href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368n5b0" class="acessibilidade botao-ver">VER TODAS AS NOT&Iacute;CIAS</a>
+            </div>
+        </div>
+    </div>
+</div><div class="container-fluid galeria-obras">
+  <div class="container">
+    <div class="row">
+      <div class="no-padding col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <span id="pre-titulo-obras">GALERIA DE</span><span id="titulo-obras"> OBRAS</span>
+      </div>
+  
+      <div class="lista-galeria no-padding col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <div class="owl-eventos owl-carousel owl-theme owl-loaded owl-drag">
+                      <div class="item">
+              <a href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ovb0&id=3577">
+                <figure>
+                  <div class="titulo-artigo-obra">
+                                                                
+                    <img class="item-obra" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/39/gd_" alt="">
+                    <figcaption class="acessibilidade">
+                      <div style="text-align: center;">                                              
+                        <p class="texto-obra acessibilidade">CONSTRU&Ccedil;&Atilde;O DA QUADRA DE ESPORTES - OBRA PARALISADA</p>
+                      </div>      
+                    </figcaption>
+                  </div>
+                </figure>
+              </a>
+            </div>
+                      <div class="item">
+              <a href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ovb0&id=3576">
+                <figure>
+                  <div class="titulo-artigo-obra">
+                                                                
+                    <img class="item-obra" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/39/gd_" alt="">
+                    <figcaption class="acessibilidade">
+                      <div style="text-align: center;">                                              
+                        <p class="texto-obra acessibilidade">CONSTRU&Ccedil;&Atilde;O DE 20 UNIDADES HABITACIONAIS</p>
+                      </div>      
+                    </figcaption>
+                  </div>
+                </figure>
+              </a>
+            </div>
+                      <div class="item">
+              <a href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ovb0&id=3575">
+                <figure>
+                  <div class="titulo-artigo-obra">
+                                                                
+                    <img class="item-obra" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/39/gd_" alt="">
+                    <figcaption class="acessibilidade">
+                      <div style="text-align: center;">                                              
+                        <p class="texto-obra acessibilidade">REFORMA DA QUADRA DO CEDRO</p>
+                      </div>      
+                    </figcaption>
+                  </div>
+                </figure>
+              </a>
+            </div>
+                      <div class="item">
+              <a href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ovb0&id=3574">
+                <figure>
+                  <div class="titulo-artigo-obra">
+                                                                
+                    <img class="item-obra" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/39/gd_110826131710_10_1_png.png" alt="">
+                    <figcaption class="acessibilidade">
+                      <div style="text-align: center;">                                              
+                        <p class="texto-obra acessibilidade">REFORMA DA UBS</p>
+                      </div>      
+                    </figcaption>
+                  </div>
+                </figure>
+              </a>
+            </div>
+                  </div>     
+      </div>    
+    </div>
+  </div>
+</div>    </section>
+    <footer>
+      <div class="container-fluid horario-rodape no-padding">
+  <div class="container">
+    <div class="row">
+      <div class="horario-atendimento acessibilidade col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        HOR&Aacute;RIO DE ATENDIMENTO: DE SEGUNDA A SEXTA DAS 08H00 &Agrave;S 17H00      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid menu-rodape">
+  <div class="container">
+    <div class="row conteudo-rodape-mapa">
+
+      <div class="contato-rodape col-xs-12 col-sm-12 hidden-md hidden-lg no-padding">
+        <div>
+          <div class="acessibilidade">
+            <i class="fa fa-map" style="margin-right: 10px;" aria-hidden="true"></i>Av. Paran&aacute;, 276 - Centro - CEP 86230-000 - Nova Am&eacute;rica da Colina - PR          </div>
+
+          <div class="acessibilidade">
+            <i class="fa fa-phone" style="margin-right: 10px;" aria-hidden="true"></i>(43) 3553-1698          </div>
+
+          <div class="acessibilidade">
+            <i class="fa fa-envelope" style="margin-right: 10px;" aria-hidden="true"></i>gabinete@novaamericadacolina.pr.gov.br          </div>
+        </div>
+      </div>
+
+      <div class="menu-rodape hidden-xs hidden-sm col-md-12 col-lg-12 no-padding">
+        <div class="col-lg-2 col-md-2 col-sm-12 no-padding col-menu">
+          <ul>
+            <li class="acessibilidade titulo-menu-rodape acessibilidade">O Munic&iacute;pio</li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ncb0&id=1309">
+                    Hino                  </a>
+                </li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ncb0&id=1307">
+                    Hist&oacute;ria da Cidade                  </a>
+                </li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ncb0&id=1311">
+                    Mapa                   </a>
+                </li>
+                            <li>
+                  <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ncb0&id=1310">
+                    S&iacute;mbolos                  </a>
+                </li>
+                      </ul>
+        </div>
+        <div class="col-lg-2 col-md-2 col-sm-12 no-padding col-menu">
+          <ul>
+            <li class="acessibilidade titulo-menu-rodape acessibilidade">Gest&atilde;o Atual</li>
+            <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o Prefeito</a></li>
+            <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a></li>
+            <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368fpb0">Fale com o Prefeito</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-3 col-sm-12 no-padding col-menu">
+          <ul>
+            <li class="acessibilidade titulo-menu-rodape acessibilidade">Secretarias</li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3853">
+                  Administra&ccedil;&atilde;o e Planejamento                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1449">
+                  Ag&ecirc;ncia do Trabalhador                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=4241">
+                  Assist&ecirc;ncia &agrave; Mulher e ao Idoso                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1446">
+                  Assist&ecirc;ncia Social                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1452">
+                  Conselho Tutelar                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1444">
+                  Contabilidade                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1454">
+                  Controle Interno                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3851">
+                  Desenvolvimento Municipal                 </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1448">
+                  Educa&ccedil;&atilde;o                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1442">
+                  Licita&ccedil;&otilde;es                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3492">
+                  Oficial Administrativo                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3496">
+                  Ouvidoria P&uacute;blica Municipal                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3497">
+                  Ouvidoria P&uacute;blica Municipal da Sa&uacute;de                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3852">
+                  Recursos Humanos                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1450">
+                  Sa&uacute;de                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3850">
+                  Seguran&ccedil;a P&uacute;blica Municipal                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1453">
+                  Tesouraria                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=3493">
+                  Transportes, Obras e Servi&ccedil;os P&uacute;blicos                </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368svb0&id=1445">
+                  Tributa&ccedil;&atilde;o                </a>
+              </li>
+                      </ul>
+        </div>
+        <div class="col-lg-3 col-md-3 col-sm-12 no-padding col-menu">
+          <ul>
+            <li class="titulo-menu-rodape acessibilidade">Servi&ccedil;os</a></li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368ncb0">Nossa Cidade</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b0546033683mb0">Licitações</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368elb0">Instituições de Ensino</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368a4b0">E-mails da Prefeitura</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368hlb0">Unidades de Saúde</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368d2b0">Contratos</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368csb0">Concursos/PSS</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368xwb0">Secretarias e Departamentos</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368pdb0">Plano Diretor</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368b4b0">Formulários</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368mpb0">Mapas</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br//index.php?sessao=b054603368h7b0">Avisos Públicos</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?sessao=72fa060d86ap72&id_cliente=39" target="_blank"> Ata de Registro de Pre&ccedil;os </a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=b054603368yyb0" target="_blank"> Servidores publicos</a>
+              </li>
+                          <li>
+                <a class="acessibilidade" href="http://novaamericadacolina.pr.gov.br/index.php?sessao=b054603368sib0" target="_blank"> Carta de Servi&ccedil;os</a>
+              </li>
+                      </ul>
+        </div>
+        <div class="col-lg-2 col-md-2 col-sm-12 no-padding col-menu">
+          <ul>
+            <li class="titulo-menu-rodape acessibilidade">Imprensa</a></li>
+            <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368obb0">Galeria de Obras</a></li>
+            <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a></li>
+          </ul>
+          <ul><br>
+            <li class="titulo-menu-rodape acessibilidade">Contato</a></li>
+            <li><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=b071abbe6cctb0" target="_blank">Fale Conosco</a></li>
+            <li><a class="acessibilidade" href="https://www.novaamericadacolina.pr.gov.br/index.php?sessao=b054603368a4b0">Emails da Prefeitura</a></li>
+            <li><a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/?id_cliente=39&sessao=29b6f4efd3uv29" target="_blank">Ouvidoria</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mapa-redes">
+        <div class="rede-social">
+          <a class="rede-facebook" href="https://www.facebook.com/profile.php?id=100011399045456&mibextid=LQQJ4d" target="_blank">
+            <i class="fa fa-facebook-square"></i>
+          </a>
+          <a class="rede-instagram" href="https://www.instagram.com/novaamericadacolina/?igshid=MzRlODBiNWFlZA%3D%3D" target="_blank">
+            <i class="fa fa-instagram"></i>
+          </a>
+        </div>
+        <div class="mapa-site">
+          <a class="conteudo-mapa" href="http://novaamericadacolina.pr.gov.br/index.php?sessao=115499dbbbma11">
+            <i class="fa fa-sitemap"></i>
+            <p>Mapa do Site</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><div class="container-fluid att-download no-padding">
+  <div class="container no-padding">
+    <div class="row">
+      <div class="acessibilidade ultima-atualizacao no-padding hidden-xs hidden-sm col-md-4 col-lg-4">
+      &Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 09:00:43      </div>
+      
+      <div class="downloads-rodape no-padding hidden-xs hidden-sm hidden-md hidden-lg">
+        <div class="acessibilidade download-rodape-titulo no-padding hidden-xs hidden-sm col-md-4 col-lg-4">
+          DOWNLOADS:
+        </div>
+        <div class="google-play no-padding hidden-xs hidden-sm hidden-md hidden-lg">
+          <a href="http://www.ingadigital.com.br" target="_blank">
+            <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector-16.svg" alt="Google Play">
+          </a>
+        </div>
+        <div class="apple-store no-padding hidden-xs hidden-sm hidden-md hidden-lg">
+          <a href="http://www.ingadigital.com.br" target="_blank">
+            <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector-17.svg" alt="Apple Store">
+          </a>
+        </div>
+      </div>
+      
+      <div class="inga-digital no-padding col-xs-12 col-sm-12 col-md-12 col-lg-12">
+        <a href="http://www.ingadigital.com.br" target="_blank">
+          <img src="https://www.novaamericadacolina.pr.gov.br/assets/images/vector-18.svg" alt="Inga Digital">
+        </a>
+      </div>
+    </div>
+  </div>
+</div>    </footer>
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.0/dist/jquery.validate.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/prefeitura/js/jquery.maskedinput-1.1.2.js"></script>
+
+    <script type="text/javascript" src="https://www.novaamericadacolina.pr.gov.br/assets/js/bootstrap-dropdownhover.min.js"></script>
+    <script type="text/javascript" src="https://www.novaamericadacolina.pr.gov.br/assets/js/owl.carousel.min.js"></script>
+    <script type="text/javascript" src="https://www.novaamericadacolina.pr.gov.br/assets/js/auto_contraste.js"></script>
+    <script type="text/javascript" src="https://www.novaamericadacolina.pr.gov.br/assets/js/rafaelmln_acessibilidade.js"></script>
+    <script type="text/javascript" src="https://www.novaamericadacolina.pr.gov.br/assets/js/jquery.flashy.min.js"></script>
+    <script type="text/javascript" src="https://www.novaamericadacolina.pr.gov.br/assets/js/main.js"></script>
+    <script src="https://www.novaamericadacolina.pr.gov.br//cookie/caixa.js"></script>
+
+    <script type="text/javascript">
+      $(document).ready(function () {
+          $('#popup-modal_2').modal('show');
+          $('#popup-modal_1').modal('show');
+      });
+  </script>
+</body>
+</html>

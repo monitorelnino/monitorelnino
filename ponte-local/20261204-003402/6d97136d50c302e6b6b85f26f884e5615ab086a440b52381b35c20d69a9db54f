@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+      <title>Prefeitura Municipal de Santa Lucia</title>
+  <!-- CONFIG META DO SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+  <meta http-equiv="Content-Language" content="PT-BR" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Prefeitura, Prefeitura municipal de SANTA LUCIA, SANTA LUCIA" />
+  <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+  <meta name="URL" content="http://www.pmsantalucia.pr.gov.br/" />
+  <meta name="language" content="portuguese" />
+  <meta name="revisit-after" content="2 days" />
+  <meta name="document-state" content="Dynamic" />
+  <meta name="document-distribution" content="Global" />
+  <!-- CONFIG META DO SITE -->
+
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+  <link rel="icon" href="https://www.santalucia.pr.gov.br//assets/images/brasao.png" type="image/x-icon" />
+  <!-- ICONE DA ABA DO NAVEGADOR -->
+
+  <!-- CSS DE CONFIG CDNS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- CSS DE CONFIG CDNS -->
+
+  <!-- CSS PADRAO -->
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//assets/css/lightbox.css">
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//assets/css/inga_css.css" />
+
+  <link href="https://www.santalucia.pr.gov.br//assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://www.santalucia.pr.gov.br//assets/css/animate.min.css" rel="stylesheet">
+  <link href="https://www.santalucia.pr.gov.br//assets/css/bootstrap-dropdownhover.min.css" rel="stylesheet">
+
+  <!-- CSS PADRAO -->
+
+  <!-- FONTES DO SITE -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href=" https://fonts.cdnfonts.com/css/br-cobane " rel="stylesheet">
+
+  <!-- FONTES DO SITE -->
+
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//assets/css/conteudo-interno.css" />
+
+  <!-- css lightbox -->
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//assets/flash/css/style-light.css">
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//assets/flash/css/effect.css">
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//assets/flash/css/flashy.min.css">
+  <link rel="stylesheet" type="text/css" href="https://www.santalucia.pr.gov.br//cookie/style.css">
+
+
+  <!-- UIkit CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.23.11/dist/css/uikit.min.css" />
+
+  <!-- UIkit JS -->
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.23.11/dist/js/uikit.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/uikit@3.23.11/dist/js/uikit-icons.min.js"></script>
+
+
+  <!-- /end css lightbox -->
+
+  <!-- ACESSIBILIDADE -->
+  <link rel="alternate stylesheet" href="https://www.santalucia.pr.gov.br/assets/css/escuro.css" title="2">
+  <link rel="alternate stylesheet" href="https://www.santalucia.pr.gov.br/assets/css/claro.css" title="1">
+
+  <!-- ACESSIBILIDADE -->
+</head>
+
+<body>
+  <header>
+    <div class="cookies-container" id="cookie">
+  <div class="container">
+    <div class="cookies-content">
+
+      <div>
+        <p class="info-cookie"> Este site ultiliza cookies e outras tecnologias semelhantes para
+          melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+          a politica de privacidade?</p>
+      </div>
+      <div class="cookies-pref">
+        <button class="cookies-save btn btn-warning">Sim</button>
+        <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+      </div>
+      <div class="politica">
+        <a href="https://www.santalucia.pr.gov.br//index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+      </div>
+
+    </div>
+  </div>
+</div><div class="fundo-controle">
+    <div class="container container-fundo-controle">
+        <div class="controle">
+
+
+            <a href="https://www.santalucia.pr.gov.br/" class="linklogo">
+                <img src="https://www.santalucia.pr.gov.br//assets/images/logo-santa-lucia.png" alt="logo site" class="logo-images">
+            </a>
+
+
+            <div class="controle-topo">
+                <div class="itens-acessibilidade">
+                    <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12140&sessao=f7a5f4470302f7"
+                        class="control-link" target="_blank">
+                        <img src="https://www.santalucia.pr.gov.br//assets/images/acesso.png" class="logo-img">
+                        <p class="topo-control acessibilidade">ACESSO À INFORMAÇÃO</p>
+                    </a>
+
+                    <a href="https://radardatransparencia.atricon.org.br/" class="control-link" target="_blank">
+                        <img src="https://www.santalucia.pr.gov.br//assets/images/radar.png" class="logo-img">
+                        <p class="topo-control acessibilidade">RADAR DA TRANSPARÊNCIA</p>
+                    </a>
+
+                    <a href="" class="control-link" target="_blank">
+                        <img src="https://www.santalucia.pr.gov.br//assets/images/portal-do-servidor.png" class="logo-img">
+                        <p class="topo-control acessibilidade">PORTAL DO SERVIDOR/INTRANET</p>
+                    </a>
+
+                    <a href="#offcanvas-flip" class="control-link" uk-toggle>
+                        <img src="https://www.santalucia.pr.gov.br//assets/images/acessibili.svg" class="logo-img"
+                            style="width: 20.5px; height: 20.5px;">
+                        <p class="topo-control acessibilidade">ACESSIBILIDADE</p>
+                    </a>
+                </div>
+
+
+                <div class="controle-lupa">
+                    <div class="pesquisa">
+                        <form class="form-pesquisa" name="buscanews"
+                            action="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368bxb0"
+                            method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+
+                            <div class="barra_pesquisa">
+                                <input type="text" class="acessibilidade placeholder1" id="ipt-pesquisa" placeholder=""
+                                    name="busca" value="" title="Campo de pesquisa">
+                                <button type="submit" class="btn-lupa" aria-label="Buscar">
+                                    <img class="img_lupa" src="https://www.santalucia.pr.gov.br//assets/images/lupa.png" alt="Lupa">
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="offcanvas-flip" uk-offcanvas="flip: true; overlay: true">
+    <div class="uk-offcanvas-bar">
+        <button class="uk-offcanvas-close" type="button" uk-close></button>
+        <hr style="margin-top: 10px;">
+        <h3>Acessibilidade</h3>
+        <div class="font-topo location-AB">
+
+
+            <button class="btn-a" id="contrast"><img class="item-contraste acessibilidade"
+                    src="https://www.santalucia.pr.gov.br/assets/images/contraste.svg" alt=""></button>
+
+
+            <button class="btnFonte" onClick="fonte('a');" title="Aumentar fonte dos textos"
+                alt="Aumentar fonte dos textos"><strong>A+</strong></button>
+            <button class="btnFonte" onClick="fonte('d');" title="Diminuir fonte dos textos"
+                alt="Diminuir fonte dos textos"><strong>A-</strong></button>
+            <span class="dropVlibras">
+                <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                    <img class="img-libras" src="https://www.santalucia.pr.gov.br//assets/images/libras.svg" alt="Libras">
+                </a>
+
+
+
+                <div class="dropVlibras-content">
+                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                        <img src="http://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                    </a>
+                    <p class="infoVlibras">
+                        <a href="https://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser
+                            acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                    </p>
+
+
+
+
+                </div>
+            </span>
+        </div>
+        <br>
+        <hr>
+        <div class="informa">
+            <ul class="uk-list">
+                <h3>Visualiza&ccedil;&atilde;o</h3>
+                <li>
+                    <p>Os seguintes recursos melhoram a visualiza&ccedil;&atilde;o das informa&ccedil;&otilde;es:</p>
+                </li>
+                <li>
+                    <p>Tamanho do texto</p>
+                </li>
+                <li>
+                    <p>Para recursos relacionados ao tamanho do texto, utilize os bot&otilde;es localizados na parte
+                        superior esquerda.</p>
+                </li>
+            </ul>
+            <ul class="uk-list">
+
+                <li>
+                    <p><strong>A+</strong> : Aumentar o tamanho do texto </p>
+                </li>
+                <li>
+                    <p><strong>A-</strong> : Diminuir o tamanho do texto </p>
+                </li>
+                <hr>
+                <li>
+                    <h3>Alto-Contraste</h3>
+                    <p>Para o recurso de alto-contraste, utilize o bot&atilde;o localizado na parte superior direita.
+                    </p>
+                    <p><img class="img-contraste acessibilidade" src="https://www.santalucia.pr.gov.br//assets/images/contraste.svg"
+                            alt=""> : Altera para tema escuro </p>
+
+                </li>
+                <hr>
+                <li>
+                    <h3>Libras</h3>
+                    <p>O conte&uacute;do do Portal da Transpar&ecirc;ncia est&aacute; acess&iacute;vel em Libras
+                        atrav&eacute;s do VLibras , o tradutor autom&aacute;tico da L&iacute;ngua Portuguesa para a
+                        L&iacute;ngua Brasileira de Sinais. Utilize o bot&atilde;o localizado na parte superior direita.
+                    </p>
+                    <p><img class="img-libras" src="https://www.santalucia.pr.gov.br//assets/images/libras.svg" alt="Libras"> : Traduzir o
+                        texto para Libras </p>
+
+                </li>
+                <hr>
+                <li>
+                    <h3>Navega&ccedil;&atilde;o</h3>
+                    <p>Para conhecer a estrutura de do site, utilize o mapa do site.</p>
+                    <a href="http://ingainformatica.com.br/santalucia/www//index.php?sessao=115499dbbbma11">
+                        <img class="img-libras" src="https://www.santalucia.pr.gov.br//assets/images/mapa_branco.svg" alt="Libras">
+                        <span>Mapa Site</span>
+                    </a>
+
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<style>
+    .btnFonte {
+        background: transparent;
+        border: none;
+    }
+
+    .uk-offcanvas-close {
+        background: red;
+        border-radius: 20px;
+    }
+
+    .uk-offcanvas-close svg line {
+        stroke: white !important;
+    }
+
+    #contrast {
+    background: transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    }
+</style><div class="fundo_logo acessibilidade">
+    <div class="container no-padding">
+        <div class="controle-menu">
+            <nav class="navbar navbar-default">
+
+
+                <div class="responsivo navbar-header hidden-lg hidden-sm hidden-md menuResponsivo">
+                    <button type="button" class="navbar-toggle collapsed bnt_responsivo" data-toggle="collapse"
+                        data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <i class="fa fa-bars" aria-hidden="true"></i>
+                        <span class="t_menu">MENU SITE</span>
+                    </button>
+                </div>
+
+
+                <div class="dropdown collapse navbar-collapse no-padding acessibilidade"
+                    id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav menu-topo-nav">
+
+                        <!-- Home -->
+                        <li class="dropdown home hidden-xs">
+                            <a href="https://www.santalucia.pr.gov.br/">
+                                <img src="https://www.santalucia.pr.gov.br//assets/images/home.svg" alt="Home">
+                            </a>
+                        </li>
+
+
+                        <!-- Gestão Atual -->
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button"
+                                aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                data-animations="zoomIn">
+                                Gestão Atual <i class="fa fa-chevron-down pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368vpb0">Conhe&ccedil;a o
+                                        Prefeito</a></li>
+                                <li role="separator" class="divider"></li>
+
+                                <li><a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li><a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368gab0">
+                                        Composição da Câmara</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Município -->
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button"
+                                aria-haspopup="true" aria-expanded="false" data-hover="dropdown"
+                                data-animations="zoomIn">
+                                O Município<i class="fa fa-chevron-down pull-right"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                                                        <li>
+                                            <a class="acessibilidade"
+                                                href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368ncb0&id=1693">
+                                                Hist&oacute;ria                                            </a>
+                                        <li role="separator" class="divider"></li>
+                                </li>
+                                                    </ul>
+                    </li>
+
+                    <!-- Secretarias -->
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button"
+                            aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">
+                            Secretarias<i class="fa fa-chevron-down pull-right"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                                                            <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368svb0&id=3319">
+                                        Chefe de Gabinete                                    </a>
+                                <li role="separator" class="divider"></li>
+                        </li>
+                                                        <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368svb0&id=3156">
+                                        Secretaria de Administra&ccedil;&atilde;o                                    </a>
+                                <li role="separator" class="divider"></li>
+                        </li>
+                                                        <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368svb0&id=3159">
+                                        Secretaria de Agricultura e Meio Ambiente                                    </a>
+                                <li role="separator" class="divider"></li>
+                        </li>
+                                                        <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368svb0&id=3161">
+                                        Secretaria de Assist&ecirc;ncia Social                                    </a>
+                                <li role="separator" class="divider"></li>
+                        </li>
+                                                        <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368svb0&id=3158">
+                                        Secretaria de Educa&ccedil;&atilde;o e Cultura                                    </a>
+                                <li role="separator" class="divider"></li>
+                        </li>
+                                                        <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368svb0&id=3983">
+                                        Secretaria de Esportes                                    </a>
+                                <li role="separator" class="divider"></li>
+                        </li>
+                                                        <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368svb0&id=3157">
+                                        Secretaria de Finan&ccedil;as                                    </a>
+                                <li role="separator" class="divider"></li>
+                        </li>
+                                                        <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368svb0&id=3162">
+                                        Secretaria de Obras e Servi&ccedil;os Urbanos                                    </a>
+                                <li role="separator" class="divider"></li>
+                        </li>
+                                                        <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368svb0&id=3538">
+                                        Secretaria de Planejamento e Desenvolvimento Urbano                                    </a>
+                                <li role="separator" class="divider"></li>
+                        </li>
+                                                        <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368svb0&id=3160">
+                                        Secretaria de Sa&uacute;de                                    </a>
+                                <li role="separator" class="divider"></li>
+                        </li>
+                                            </ul>
+                    </li>
+
+                    <!-- Serviços -->
+                    <li class="acessbilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">
+                            Serviços <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                                                            <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368csb0">Concursos/PSS</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368cmb0">Conselhos Municipais</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368d1b0">Diário Oficial</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368a4b0">E-mails da Prefeitura</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368eqb0">Enquetes</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368b4b0">Formulários</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368obb0">Galeria de Obras</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368pdb0">Plano Diretor</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368a5b0">Requerimento de Alvará</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368xwb0">Secretarias</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade"
+                                        href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368xab0">Telefones Úteis</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="http://santalucia.pr.gov.br/index.php?sessao=b054603368vib0" target="_blank">
+                                        Carta de servi&ccedil;o ao usu&aacute;rio</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="http://200.0.51.251:7474/scf" target="_blank">
+                                        Controle de Frotas</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://ibb.co/0ypcG7CL" target="_blank">
+                                        Escala de M&eacute;dicos Sa&uacute;de</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="http://santaluciapr.equiplano.com.br:7474/transparencia/licitacoes" target="_blank">
+                                        Licita&ccedil;&otilde;es</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://esnfs.com.br/nfssolicitacaoacesso.edit.logic" target="_blank">
+                                        Nota Fiscal Eletr&ocirc;nica</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="http://santaluciapr.equiplano.com.br:7474/transparencia/relacaoObraIntervencao" target="_blank">
+                                        Obras</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://ibb.co/tT693LdP" target="_blank">
+                                        Pedidos de anu&ecirc;ncia </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://docs.google.com/forms/d/e/1FAIpQLScbfdRiytJc3pg9kyZdzbA-jq_MtfGV5NkbTVrYprRyt9UjSQ/viewform" target="_blank">
+                                        Pesquisa de Satisfa&ccedil;&atilde;o</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor" target="_blank">
+                                        Portal do MEI</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://transparencia.santalucia.pr.gov.br/" target="_blank">
+                                        Portal do PTI</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://radardatransparencia.atricon.org.br/" target="_blank">
+                                        Radar da Transpar&ecirc;ncia</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://www.facebook.com/prefeiturasantaluciapr" target="_blank">
+                                        Redes Sociais Oficiais</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://ibb.co/j9NBLxVh" target="_blank">
+                                        UBS - Santa L&uacute;cia</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                                <li>
+                                    <a class="acessibilidade" href="https://webmail.santalucia.pr.gov.br/" target="_blank">
+                                        Webmail</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+
+                                                        </ul>
+                    </li>
+
+                    <!-- Imprensa -->
+                    <li class="acessbilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">
+                            Imprensa <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu acessibilidade">
+                            <li><a
+                                    href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368n5b0">Notícias</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="li-submenu">
+                                <a class="a-submenu"
+                                    href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368zyb0">Agenda
+                                    de Eventos</a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+
+                            <li class="li-submenu">
+                                <a class="a-submenu"
+                                    href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368z5b0">Galeria
+                                    de
+                                    Eventos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+
+                            <li class="li-submenu">
+                                <a class="a-submenu"
+                                    href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368l0b0">Galeria
+                                    de
+                                    Vídeos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+
+                            <li class="li-submenu">
+                                <a class="a-submenu"
+                                    href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368obb0">Galeria
+                                    de
+                                    Obras</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+
+                            <li class="li-submenu">
+                                <a class="a-submenu"
+                                    href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368h7b0">Avisos
+                                    Públicos
+                                </a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+                    </li>
+
+                    <li class="li-submenu">
+                        <a class="a-submenu"
+                            href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368ptb0">Pontos
+                            Turísticos
+                        </a>
+                    </li>
+
+
+
+                    </ul>
+                    </li>
+
+                    <!-- Contato -->
+                    <li class="acessbilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade" type="button" data-toggle="dropdown"
+                            data-hover="dropdown" data-animations="zoomIn">
+                            Contato <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <ul class="dropdown-menu acessibilidade">
+                            <li>
+                                <a
+                                    href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368ctb0">Fale
+                                    Conosco</a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+
+                            <li>
+                                <a
+                                    href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368fpb0">Fale
+                                    com o Prefeito</a>
+                            </li>
+
+                            <li role="separator" class="divider"></li>
+
+                            <li>
+
+                                <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12140&sessao=77eb6300cfuv77" target="_blank">Ouvidoria
+                                </a>
+
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li>
+                                <a
+                                    href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368gfb0">Controladoria
+                                </a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+
+                        </ul>
+                    </li>
+                    </ul>
+                </div> <!-- /.navbar-collapse -->
+            </nav>
+            <!-- /.navbar -->
+        </div>
+    </div><!-- /.controle-menu -->
+</div> <!-- /.container -->  </header>
+  <div class="conteudo-interno">
+    <style>
+	.fundo-popup{
+    padding-right: 0 !important;
+}
+
+.modal-content{
+    border: none; 
+    box-shadow: none;
+    background: transparent; 
+    text-align: center;
+}
+
+.img-responsive{
+    width: 100%; 
+    padding-top: 35px;
+    padding-right: 30px;
+}
+
+.close{
+    font-size: 35px; 
+    color: #fff;
+    opacity: 1;
+    background-color: red !important; 
+    border-radius: 20px; 
+    width: 35px; 
+    height: 35px; 
+    position: absolute; 
+    right: 0; 
+    z-index: 1;
+}
+</style>
+
+	
+    <div class="fundo-popup modal fade" id="popup-modal_1" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="container-modal modal-dialog">
+            <div class="conteudo-modal modal-content">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <a href="#" target="_blank">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12140/180925110739_contatos_uteis_png.png" class="img-responsive">
+                </a>
+            </div>
+        </div>
+    </div>
+
+  		
+    <div class="fundo-popup modal fade" id="popup-modal_2" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="container-modal modal-dialog">
+            <div class="conteudo-modal modal-content">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <a href="#" target="_blank">
+                    <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12140/021226140801_whatsapp_image_20261202_at_14_06_00_jpeg.jpeg" class="img-responsive">
+                </a>
+            </div>
+        </div>
+    </div>
+
+  	<div class="acesso-rapido-p">
+    <div class="container">
+        <div class="fundo-acesso">
+            <h1 class="titulo-p">ACESSO <strong>RÁPIDO</strong></h1>
+            <div class="divisor"></div>
+        </div>
+    </div>
+</div>
+
+<div class="controle-botoes">
+    <div class="container no-padding">
+        <div class="acesso-rapido">
+
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=937195e73dlj93&nc=12140&id_tipo=18"
+                target="_blank" class="acesso-item" style="text-decoration: none;">
+                <img src="assets/images/atos.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Atos Normativos</p>
+            </a>
+
+            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368csb0" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/concursos.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Concurso Público</p>
+            </a>
+
+            <a href="http://santaluciapr.equiplano.com.br:7474/esportal/srhlogincontrachequebs.carregar.logic"
+                target="_blank" class="acesso-item" style="text-decoration: none;">
+                <img src="assets/images/contra-cheque.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Contra Cheque</p>
+            </a>
+
+            <a href="https://www.santalucia.pr.gov.br/index.php?sessao=b054603368d1b0" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/diario.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Diário Oficial</p>
+            </a>
+
+            <a href="https://leismunicipais.com.br/prefeitura/pr/santalucia" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/leis.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Leis Municipais</p>
+            </a>
+
+            <a href="http://santaluciapr.equiplano.com.br:7474/transparencia/licitacoes" class="acesso-item" style="text-decoration: none;" target="_blank">
+                <img src="assets/images/licitacoes.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Licitações</p>
+            </a>
+
+            <a href="http://santaluciapr.equiplano.com.br:7474/contribuinte/#/" class="acesso-item" style="text-decoration: none;" target="_blank">
+                <img src="assets/images/certidao.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Portal do Contribuinte</p>
+            </a>
+
+            <a href="https://esnfs.com.br/nfssolicitacaoacesso.edit.logic" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/nota-fiscal.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Nota Fiscal Eletrônica</p>
+            </a>
+
+            <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/portal-mei-acesso.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Portal do MEI</p>
+            </a>
+
+            <a href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=12140&sessao=19836113f7c219"
+                target="_blank" class="acesso-item" style="text-decoration: none;">
+                <img src="assets/images/contratacao.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Plano de Contratações Anual</p>
+            </a>
+
+            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368pdb0" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/plano-acesso.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Plano Diretor</p>
+            </a>
+
+            <a href="https://concursos.objetivas.com.br/index/todos/?busca=santa+lucia" target="_blank"
+                class="acesso-item" style="text-decoration: none;">
+                <img src="assets/images/processo-seletivo.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Processo Seletivo Simplificado</p>
+            </a>
+
+            <a href="https://www.ingadigital.com.br/transparencia/?id_cliente=12140" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/transparencia.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Transparência</p>
+            </a>
+
+            <a href="http://www.ingadigital.com.br/transparencia/index.php?sessao=a625d1447elja6&nc=12140&id_tipo=20" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/loa.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Emenda Impositivas dos Vereadores</p>
+            </a>
+
+            <a href="index.php?sessao=b054603368ixb0&id=4292" target="_blank" class="acesso-item"
+                style="text-decoration: none;">
+                <img src="assets/images/home-acs.svg" alt="Diário">
+                <p class="control-acesso-rapido acessibilidade">Programa minha casa minha vida</p>
+            </a>
+
+
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="lazer" role="dialog">
+    <div class="modal-dialog">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+
+            </div>
+            <div class="modal-body">
+                <p class="modal-forms"><a href="http://santaluciapr.equiplano.com.br:7474/transparencia/licitacoes"
+                        target="_blank" style="text-decoration: none;">LICITAÇÕES</a></p>
+
+                <p class="modal-forms"><a href="http://santaluciapr.equiplano.com.br:7474/contribuinte/#/"
+                        target="_blank" style="text-decoration: none;">CERTIDÕES</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .modal-body {
+        background: #37759E;
+    }
+
+    .modal-forms {
+        background: transparent;
+        margin: 10px 0;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+    }
+
+    .modal-body a {
+        display: block;
+        padding: 15px 16px;
+        background-color: #f0f4ff;
+        border-radius: 10px;
+        color: rgb(31, 111, 197);
+        margin: 5px 0;
+        font-weight: bold;
+        text-align: center;
+        font-size: 17px;
+        width: 80%;
+        box-shadow: 6px 7px 2px #d2cfcf82;
+    }
+
+    .modal-header {
+        border-bottom: 0 !important;
+    }
+</style><div class="fundo_banner">
+  <div class="container container_banner no-padding">
+    <div class="controle_banner">
+      <div id="carousel-example-banner" class="carousel slide corousel_geral" data-ride="carousel">
+                      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="diario-de-noticias">
+    <div class="container no-padding">
+        <div class="fundo-noticias">
+            <h1 class="titulo">DIÁRIO DE <strong> NOTÍCIAS</strong></h1>
+            <div class="divisor"></div>
+        </div>
+        <div class="controleNoticias">
+            <div class="noticias_destaque">
+                <div class="owl-noticia owl-carousel owl-theme owl-loaded owl-drag">
+                                            <div class="item img-container">
+                            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368vfb0&id=1484111">
+                                <div class="controleDestaque">                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12140/gd_021226140947_whatsapp_image_20261202_at_14_06_00_jpeg.jpeg"
+                                        alt="Santa L&uacute;cia inicia diagn&oacute;stico para elaborar Pol&iacute;tica Municipal de Educa&ccedil;&atilde;o Ambiental">
+                                    <p class="acessibilidade tituloDestaque">Santa L&uacute;cia inicia diagn&oacute;stico para elaborar Pol&iacute;tica Municipal de Educa&ccedil;&atilde;o Ambiental</p>
+                                </div>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483495">
+                                <div class="controleDestaque">                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12140/gd_291026165352_lista_de_candidatos_habilitados_png.png"
+                                        alt="Munic&iacute;pio de Santa L&uacute;cia divulga lista de candidatos inscritos e habilitados para diretores escolares">
+                                    <p class="acessibilidade tituloDestaque">Munic&iacute;pio de Santa L&uacute;cia divulga lista de candidatos inscritos e habilitados para diretores escolares</p>
+                                </div>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483151">
+                                <div class="controleDestaque">                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12140/gd_161026151140_whatsapp_image_20261016_at_15_06_11_jpeg.jpeg"
+                                        alt="Prefeitura de Santa L&uacute;cia prorroga inscri&ccedil;&otilde;es do Edital de Chamamento P&uacute;blico n&ordm; 01/2026 para projetos culturais">
+                                    <p class="acessibilidade tituloDestaque">Prefeitura de Santa L&uacute;cia prorroga inscri&ccedil;&otilde;es do Edital de Chamamento P&uacute;blico n&ordm; 01/2026 para projetos culturais</p>
+                                </div>
+                            </a>
+                        </div>
+                                            <div class="item img-container">
+                            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483083">
+                                <div class="controleDestaque">                                    <img class="item-destaque" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12140/gd_141026102534_whatsapp_image_20261014_at_10_19_58_jpeg.jpeg"
+                                        alt="Prefeitura de Santa L&uacute;cia promove consulta p&uacute;blica para a constru&ccedil;&atilde;o do novo Plano Municipal de Cultura">
+                                    <p class="acessibilidade tituloDestaque">Prefeitura de Santa L&uacute;cia promove consulta p&uacute;blica para a constru&ccedil;&atilde;o do novo Plano Municipal de Cultura</p>
+                                </div>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+            
+            <div class="noticiaEspecial">
+                <div class="itemEspecial">
+                                            <div class="gridEspeciais img-container">
+                            <a class="grid-img-0 " href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368vfb0&id=1483026"
+                                style="text-decoration: none;">
+                                <div class="controleEspecias">                                    <img class="imgEspecial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12140/gd_081026161244_edital_pnab_2026__santa_lucia_png.png"
+                                        alt="Edital de Chamamento P&uacute;blico n&ordm; 01/2026 - Sele&ccedil;&atilde;o de Projetos Culturais (PNAB)">
+                                    <p class="acessibilidade tituloEspecias t-0 ">Edital de Chamamento P&uacute;blico n&ordm; 01/2026 - Sele&ccedil;&atilde;o de Projetos Culturais (PNAB)</p>
+                                </div>
+                            </a>
+                        </div>
+                                            <div class="gridEspeciais img-container">
+                            <a class="grid-img-1 " href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482544"
+                                style="text-decoration: none;">
+                                <div class="controleEspecias">                                    <img class="imgEspecial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12140/gd_110926090555_audienciapublicasantaluciafeedajustada_png.png"
+                                        alt="Prefeitura de Santa L&uacute;cia divulga Audi&ecirc;ncia P&uacute;blica sobre Presta&ccedil;&atilde;o de Contas e Metas Fiscais">
+                                    <p class="acessibilidade tituloEspecias t-1 ">Prefeitura de Santa L&uacute;cia divulga Audi&ecirc;ncia P&uacute;blica sobre Presta&ccedil;&atilde;o de Contas e Metas Fiscais</p>
+                                </div>
+                            </a>
+                        </div>
+                                            <div class="gridEspeciais img-container">
+                            <a class="grid-img-2 " href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368vfb0&id=1482136"
+                                style="text-decoration: none;">
+                                <div class="controleEspecias">                                    <img class="imgEspecial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12140/gd_210826110810_chatgpt_image_21_de_ago__de_2026_110314_png.png"
+                                        alt="Programa Habitacional: Atualize Seu Cad&Uacute;nico">
+                                    <p class="acessibilidade tituloEspecias t-2 ">Programa Habitacional: Atualize Seu Cad&Uacute;nico</p>
+                                </div>
+                            </a>
+                        </div>
+                                            <div class="gridEspeciais img-container">
+                            <a class="grid-img-3 " href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368vfb0&id=1481936"
+                                style="text-decoration: none;">
+                                <div class="controleEspecias">                                    <img class="imgEspecial" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12140/gd_110826135537_whatsapp_image_20260811_at_13_52_41_1_jpeg.jpeg"
+                                        alt="Prefeitura de Santa L&uacute;cia promove Audi&ecirc;ncia P&uacute;blica sobre pavimenta&ccedil;&atilde;o da Estrada Rural Linha Santa Catarina">
+                                    <p class="acessibilidade tituloEspecias t-3 ">Prefeitura de Santa L&uacute;cia promove Audi&ecirc;ncia P&uacute;blica sobre pavimenta&ccedil;&atilde;o da Estrada Rural Linha Santa Catarina</p>
+                                </div>
+                            </a>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+        <div class="div_vertodas" uk-scrollspy="cls: uk-animation-slide-top; delay: 300; repeat: false">
+            <a id="btnVertodas" href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368n5b0"
+                class="acessibilidade btnVEr" style=" text-decoration:none;">OUTRAS NOTÍCIAS</a>
+        </div>
+    </div><div class="pref-servicos">
+    <div class="container container-servicos no-padding">
+        <div class="controle-servicos">
+            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368cmb0" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/conselhosMunicipais.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Conselhos Municipais</p>
+            </a>
+            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368a4b0" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/servicos.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">E-mails da Prefeitura</p>
+            </a>
+            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368b4b0" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/formulario.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Formulários</p>
+            </a>
+            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368z5b0" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/eventos.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Galeria de Eventos</p>
+            </a>
+            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368obb0" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/galeria.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Galeria de Obras</p>
+            </a>
+            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368gpb0" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/galeria-prefeitos.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Galeria de Prefeitos</p>
+            </a>
+            <a href="https://www.santalucia.pr.gov.br//index.php?sessao=b054603368a5b0" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/requerimento.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Requerimento de Alvarás</p>
+            </a>
+            <a href="http://200.0.51.251:7474/scf" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/controlet.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Controle de Frotas</p>
+            </a>
+            <a href="https://webmail.santalucia.pr.gov.br/" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/webmail.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Webmail</p>
+            </a>
+            <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/portal-mei.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Portal do MEI</p>
+            </a>
+            <a href="http://santaluciapr.equiplano.com.br:7474/transparencia/relacaoObraIntervencao" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/obras.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Obras</p>
+            </a>
+             <a href="https://radardatransparencia.atricon.org.br/" target="_blank" class="btn-servicos" style="text-decoration: none;">
+                <img src="assets/images/radar-servicos.svg" alt="Diário" class="img-servicos">
+                <p class="controle-servicos acessibilidade">Radar da Transparência</p>
+            </a>
+        </div>
+    </div>
+</div>  </div>
+  <footer>
+  
+    
+
+<div class="linha-superior"></div>
+<div class="container horario no-padding">
+    <div class="triangulo"></div>
+    <p class="horario_rodape acessibilidade">
+        HORÁRIO DE ATENDIMENTO: 07h30 &agrave;s 11h30 e das 13h00 &agrave;s 17h00 De segunda a sexta-feira    </p>
+</div>
+
+<div class="fundo-rodape">
+    <div class="container container-rodape no-padding">
+        <div class="col-vazia" aria-hidden="true"></div>
+
+        <a href="" class="logo-rodape">
+            <img src="https://www.santalucia.pr.gov.br//assets/images/logo-rodape.png" alt="Logo">
+        </a>
+
+        <div class="rodape-redes">
+            <p class="redes">CANAIS</p>
+            <a href="https://www.facebook.com/share/1ZhCxdMTGB/?mibextid=wwXIfr"><img src="https://www.santalucia.pr.gov.br//assets/images/facebook.png"  class="coluna-inferior" alt="Facebook" target="_blank"></a> 
+
+               <a href="https://www.instagram.com/prefeituradesantalucia?igsh=MTU2OGJpN3IyYnJjeg%3D%3D&utm_source=qr"><img src="https://www.santalucia.pr.gov.br//assets/images/insta.svg"  class="coluna-inferior" alt="Instagram" style="width: 24px" target="_blank"></a> 
+        </div>
+        
+    </div>
+
+    <div class="container no-padding">
+        <div class="info_rodape">
+
+            <a role="button" data-toggle="collapse" href="#collapseExample2" aria-expanded="false"
+                aria-controls="collapseExample" class="linkInfo">
+                <img src="https://www.santalucia.pr.gov.br//assets/images/localizacao.png" alt="Endereço" class="imgInfo imgLoc">
+                <p class="t_infoRodape acessibilidade">Avenida do Ros&aacute;rio, 228 - Centro - CEP:
+                    85795-000 - Santa Lúcia - Paraná
+                </p>
+            </a>
+
+            <a href="#" class="linkInfo">
+                <img src="https://www.santalucia.pr.gov.br//assets/images/telefone.png" alt="Telefone" class="imgInfo">
+                <p class="t_infoRodapeT acessibilidade">(45) 98816-1103</p>
+            </a>
+        </div>
+        <div class="divisor-rodape"></div>
+    </div>
+    <div class="rodape-inferior">
+        <div class="container container-rodape-inferior no-padding">
+
+
+            <div class="controle-dos-icones">
+                <a href="http://ingainformatica.com.br/santalucia/www//index.php?sessao=115499dbbbma11" style="text-decoration:none;">
+                    <div class="coluna-inferior coluna-esquerda">
+                        <img src="https://www.santalucia.pr.gov.br//assets/images/mapa-do-site.png" alt="Mapa do site">
+                        <span class="rodape">MAPA DO SITE</span>
+                    </div>
+                </a>
+                
+                <div class="coluna-inferior coluna-centro">
+                    Última atualização do site: 03/12/2026 09:16:01                </div>
+              
+
+                <a href="">
+                    <div class="coluna-inferior coluna-direita">
+                        <img src="https://www.santalucia.pr.gov.br//assets/images/inga.png" alt="Inga Digital">
+                    </div>
+                </a>
+            </div>
+        </div>
+
+              <div class="control-responsivo">
+                <div class="fundo-responsivo">
+
+                    <a href="" class="controll">
+                        <div class="coluna-inferior coluna-esquerda" style="text-decoration: none;">
+                            <img src="https://www.santalucia.pr.gov.br//assets/images/mapa-do-site.png" alt="Mapa do site">
+                            <span class="rodape">MAPA DO SITE</span>
+                        </div>
+                    </a>
+
+                    <a href="">
+                        <div class="coluna-inferior coluna-direita">
+                            <img src="https://www.santalucia.pr.gov.br//assets/images/inga.png" alt="Inga Digital">
+                        </div>
+                    </a>
+
+                    <div class="coluna-inferior coluna-centro">
+                        Última atualização do site: 03/12/2026 09:16:01                    </div>
+                </div>
+            </div>
+    </div>
+</div>  </footer>
+
+  
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.santalucia.pr.gov.br/assets/js/jquery.min.js"></script>
+  <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://www.santalucia.pr.gov.br//assets/js/main.js"></script>
+
+  <!-- JAVASCRIPT DO SITE -->
+
+  <!-- JS DE CONFIG CDNS -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js"></script>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+  <script src="https://www.santalucia.pr.gov.br//cookie/caixa.js"></script>
+
+  <!-- JS DE CONFIG CDNS -->
+
+  <!-- SCRIPT DO MODAL -->
+  <script type="text/javascript">
+    $(document).ready(function() {
+      $('#popup-modal_0').modal('show');
+      $('#popup-modal_1').modal('show');
+      $('#popup-modal_2').modal('show');
+      $('#popup-modal_3').modal('show');
+    });
+  </script>
+  <!-- SCRIPT DO MODAL -->
+
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+  <script>
+    function openNav() {
+      document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("pesquisa").style.height = "0%";
+    }
+  </script>
+  <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+  <!-- GOOGLE ANALITICS -->
+  <script>
+    (function(i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r;
+      i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date();
+      a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0];
+      a.async = 1;
+      a.src = g;
+      m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', '', 'auto');
+    ga('send', 'pageview');
+  </script>
+  <!-- GOOGLE ANALITICS -->
+
+  <!-- scripts-section lightbox-->
+  <!-- <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script> -->
+  <script type="text/javascript" src="https://www.santalucia.pr.gov.br//assets/flash/js/jquery.flashy.min.js"></script>
+  <script type="text/javascript" src="https://www.santalucia.pr.gov.br//assets/flash/js/jquery.flashy.js"></script>
+  <script type="text/javascript" src="https://www.santalucia.pr.gov.br//assets/flash/js/main.js"></script>
+  <!-- <script src="https://www.santalucia.pr.gov.br//assets/js/bootstrap.min.js"></script> -->
+  <script src="https://www.santalucia.pr.gov.br//assets/js/bootstrap-dropdownhover.min.js"></script>
+  <!-- /end scripts-section lightbox-->
+
+  <!-- ACESSIBILIDADE -->
+  <script type="text/javascript" src="https://www.santalucia.pr.gov.br/assets/js/alterar-contraste.js"></script>
+  <script src="https://www.santalucia.pr.gov.br/assets/js/fonte.js"></script>
+  <!-- ACESSIBILIDADE -->
+</body>
+
+</html>
+
+

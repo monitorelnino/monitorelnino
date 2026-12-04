@@ -1,0 +1,2165 @@
+
+
+
+<!DOCTYPE html>
+<html translate="no">
+
+<head>
+
+    <meta charset="ISO-8859-1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+		<title>Prefeitura Municipal de S&#227;o Pedro do Buti&#225;</title>
+		<meta name="description" content="Prefeitura Municipal de S&#227;o Pedro do Buti&#225;">
+		<meta name="author" content="Prefeitura Municipal de S&#227;o Pedro do Buti&#225;">
+		<meta name="keywords" content="Prefeitura Municipal de S&#227;o Pedro do Buti&#225;, Prefeitura, rs.gov.br, abase">
+	<meta name="robots" content="index, follow">
+	
+	
+	
+	<link rel="canonical" href="https://saopedrodobutia.rs.gov.br/site"/>
+	 <!-- <meta name="google-site-verification" content="rYZ_VUKgKg_Na5V3EgGbPh6DxAWL29pgWD-QtzicGmo" /> -->
+
+
+    <!-- Favicon -->
+    <link rel="icon" href="../../../Arquivos/1720/brasao.png" type="image/png" />
+
+    <!--Bootstrap Framework Version 3.3.7-->
+    <link href="/site/Layout/2019/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="/site/Layout/2019/css/owl.slider.css" rel="stylesheet">
+
+    <!-- Medical Icons -->
+    <link href="/site/Layout/2019/css/medical-icons.css" type="text/css" rel="stylesheet">
+
+
+    <!-- Stylesheets -->
+    <link href="/site/Layout/2019/css/style.css" type="text/css" rel="stylesheet" id="style">
+    <link href="/site/Layout/2019/css/components.css" type="text/css" rel="stylesheet" id="components">
+
+    <!--- Custom CSS Padrao -->
+    <link href="/site/Layout/2019/css/abase.css" type="text/css" rel="stylesheet" id="components">
+
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/2019/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/2019/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Arquivo de Cores de cada Site -->
+    <link href="../../../Arquivos/1720/custon.css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/2019/mapsOpen/leaflet.css" rel="stylesheet">
+    <!-- JQuery Version 3.1.0 -->
+    <script src="/site/Layout/2019/js/jquery.min.js" type="text/javascript"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <script src="/site/Layout/2019/mapsOpen/leaflet.js"></script>
+
+    <!--Google Fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Volkhov:400,400i" rel="stylesheet">
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-98880668-9", "auto");
+  ga("send", "pageview");
+
+</script>
+    <!-- Respond.js and HTML shiv provide HTML5 support in older browsers like IE9 and 8 -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+
+    <div class="loader-backdrop">
+        <!-- Loader -->
+        <div class="loader">
+        </div>
+    </div>
+	
+    <header class="header-1">
+			<!-- Header Style 1 -->
+			<div class="topbar">
+			<!-- Topbar -->
+			<div class="container">
+				<div class="row">
+				
+						<div class="col-md-9">
+							<ul class="social">
+									<li><a href="https://www.facebook.com/pmsaopedrodobutia"><i class="fa fa-facebook"></i></a></li>
+																									<li><a href="https://www.instagram.com/prefeituraspb/"><i class="fa fa-instagram"></i></a></li>
+																<li onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-folder-open"></i> Ir para conte&uacute;do</a></li>
+								<li onclick="rolar('menu');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-menu-hamburger"></i> Ir para menu</a></li>
+								<li onclick="rolar('footer');"><a href="javascript:void(0);"><i class="glyphicon glyphicon-triangle-bottom"></i> Ir para rodap&eacute;</a></li>
+								<li><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-sign-language"></i> Libras</a></li>
+								<li id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>	
+								<li id="aumenta_fonte"><a href="javascript:void(0);"> A+</a></li>
+								<li id="reduz_fonte"><a href="javascript:void(0);"> A-</a></li>
+								<li id="altocontraste"><a href="javascript:void(0);"> ALTO CONTRASTE</a></li>
+									<li><a href="/painel" target="_blank"> ACESSO RESTRITO</a></li>
+							</ul>
+						</div>
+				</div>		
+			</div>
+		</div> 
+		<nav class="navbar navbar-default">	
+            <!-- Navigation Bar -->	
+            <div class="container">
+                <div class="navbar-header">	
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-expanded="false">
+                        <span class="sr-only">Toggle Menu</span>
+                        <i class="fa fa-bars"></i>
+                    </button>
+								
+					
+						<a class="navbar-brand" href="http://saopedrodobutia.rs.gov.br/site">
+							<img class="brasao" src="/site/Brasoes/1720/cabecalho.png" alt="Prefeitura Municipal de S&#227;o Pedro do Buti&#225;"> <!-- Logo -->
+						</a>
+					
+																		
+                    <div class="titpref">
+					
+                        <span class="left sub-text"></span>
+						
+							<h1 class="number left"></h1>
+                    </div>
+                </div>			
+                <div class="collapse navbar-collapse" id="main-navigation">
+					
+                    <!-- Main Menu -->
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="mega-sub-menu">
+                            <a href="http://saopedrodobutia.rs.gov.br/site"><h2>Início</h2></a>
+                        </li>
+                        
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Conselhos</h2></a>
+							<ul id="menu-base1" class="mega-dropdown">
+
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="site/conteudos/7327-ConselhodaAssist&amp;ecirc;nciaSocial" target="_blank">
+														<h3>
+															Conselho da Assist&ecirc;ncia Social
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/7329-atas-do-conselho-da-assistecircncia-social">
+																<h3>
+																	Atas do Conselho da Assist&ecirc;ncia Social
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/7328-resoluccedilotildees-do-conselho-de-assistecircncia-social">
+																<h3>
+																	Resolu&ccedil;&otilde;es do Conselho de Assist&ecirc;ncia Social
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7187-pconselhodofundebp" target="_blank">
+												<h3>
+													Conselho do Fundeb
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7185-pconselhomunicipaldacrianccedilaedoadolescentep" target="_blank">
+												<h3>
+													Conselho Municipal da Criança e do Adolescente
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7186-pconselhomunicipaldeeducaccedilatildeop" target="_self">
+												<h3>
+													Conselho Municipal de Educação
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Secretarias</h2></a>
+							<ul id="menu-base1" class="mega-dropdown">
+
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6578-psecretari" target="_self">
+												<h3>
+													Secretaria de Administração e Fazenda
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6579-psecretari" target="_self">
+												<h3>
+													Secretaria de Agricultura, Pecuária, Meio Ambiente e Expansão Econômica
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6580-psecretari" target="_self">
+														<h3>
+															Secretaria de Educação, Cultura, Turismo, Desporto e Lazer
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7189-pescolasmunicipaisp" target="_blank">
+																<h3>
+																	Escolas Municipais
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7272-pfundebp" target="_blank">
+																<h3>
+																	FUNDEB - CONSELHO DO FUNDEB
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7271-plistadeesperacrechespuacuteblicasp" target="_blank">
+																<h3>
+																	Lista de Espera
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7270-pplanomunicipaldeeducaccedilatildeop" target="_blank">
+																<h3>
+																	Plano Municipal de Educação
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6581-psecretaria-de-obrasp" target="_self">
+														<h3>
+															Secretaria de Obras
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7274-pobrasp" target="_blank">
+																<h3>
+																	Obras
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/obras" target="_blank">
+																<h3>
+																	PROGRAMAS/AÇÕES/PROJETOS/OBRAS
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6582-psecretari" target="_self">
+														<h3>
+															Secretaria de Saúde e Bem Estar Social
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7325-plano-municipal-de-sauacutede-gestatildeo-2026---2029" target="_blank">
+																<h3>
+																	PLANO MUNICIPAL DE SA&Uacute;DE Gest&atilde;o: 2026 - 2029
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+														
+															<a href="/site/conteudos/7324-programaccedilatildeo-anual-de-sauacutede-ano-2026">
+																<h3>
+																	Programa&ccedil;&atilde;o Anual de Sa&uacute;de Ano 2026
+																</h3>
+															</a>
+														</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7323-prelatorioanualdegestatildeo2025p" target="_blank">
+																<h3>
+																	Relatório Anual de Gestão 2025
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Turismo</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/pontos-turisticos" target="_self">
+												<h3>
+													Pontos Turísticos
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Servi&#231;os</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/ConteudosDiversos/4885-legislacao-disipoa" target="_self">
+												<h3>
+													Departamento de Inspeção Sanitária - DISIPOA
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://nfg.sefaz.rs.gov.br/sorteio/Ganhadores.aspx" target="_blank">
+												<h3>
+													Nota Fiscal Gaúcha - Relação de Ganhadores
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/fundoaposentadoria" target="_self">
+												<h3>
+													RPPS
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Publica&#231;&#245;es</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/leis?pagina=1&amp;tipo=3&amp;ano=Todos&amp;busca=" target="_blank">
+												<h3>
+													Decretos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/editais?pagina=1&amp;tipo=1619&amp;busca=" target="_blank">
+												<h3>
+													Diversos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/editais?pagina=1&amp;tipo=1531&amp;busca=" target="_blank">
+												<h3>
+													Editais
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/leis?pagina=1&amp;tipo=1&amp;ano=Todos&amp;busca=" target="_blank">
+												<h3>
+													Leis
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://saopedrodobutia.rs.gov.br/site/licitacoes" target="_blank">
+												<h3>
+													Licitações
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/editais?pagina=1&amp;tipo=1618&amp;busca=" target="_blank">
+												<h3>
+													Portarias
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/7335-relaccedilatildeo-de-licitantes-eou-contratados-sancionados">
+												<h3>
+													Rela&ccedil;&atilde;o de Licitantes e/ou Contratados Sancionados
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Fale Conosco</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6353-pouvidoriap" target="_blank">
+												<h3>
+													Perguntas e Respostas - Ouvidoria
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7203-h2spanstylefontsize14ptduacutevidaspostodeidentificaccedilatildeospanh2" target="_blank">
+												<h3>
+													Perguntas e Respostas - Posto de Identificação
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7207-pstrongspanstylefontsize14ptduacutevidasnbspsecretariadeadministraccedilatildeoefazendaspanstrongp" target="_blank">
+												<h3>
+													Perguntas e Respostas - Secretaria de Administração e Fazenda
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7209-pspanstylefontsize14ptstrongperguntaserespostassecretariadeagriculturaemeioambientestrongspanp" target="_blank">
+												<h3>
+													Perguntas e Respostas - Secretaria de Agricultura e Meio Ambiente
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7213-pspanstylefontsize14ptstrongperguntaserespostassecretariadeeducaccedilatildeoculturaturismodesportoelazerstrongspanp" target="_blank">
+												<h3>
+													Perguntas e Respostas - Secretaria de Educação, Cultura, Turismo, Desporto e Lazer
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7210-pperguntaserespostassecretariadeobrasp" target="_blank">
+												<h3>
+													Perguntas e Respostas - Secretaria de Obras
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7205-pspanstylefontsize14ptstrongduacutevidassecretariadasauacutedeeassistecircnciasocialstrongspanp" target="_blank">
+												<h3>
+													Perguntas e Respostas - Secretaria de Saúde e Assistência Social
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6585-ptelefones-uacuteteisp" target="_self">
+												<h3>
+													Telefones Úteis
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>O Munic&#237;pio</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://saopedrodobutia.rs.gov.br/site/conteudos/6628-pstronghin" target="_self">
+												<h3>
+													Hino do Município de São Pedro do Butiá - RS
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://cidades.ibge.gov.br/brasil/rs/sao-pedro-do-butia/panorama" target="_blank">
+												<h3>
+													IBGE
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://saopedrodobutia.rs.gov.br/site/conteudos/6576-po-municiacutepiop" target="_self">
+												<h3>
+													O Município
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7194-h2datasectionidhcuwoxdatastart353dataend387spanstylefontsize18ptorganogramainstitucionalspanh2pdatastart388dataend434spanstylefontsize14ptstrongdatastart388dataend434prefeituramunicipaldesatildeopedrodobutiaacutestrongspanp" target="_blank">
+												<h3>
+													Organograma Municipal
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/prefeitos" target="_blank">
+												<h3>
+													Prefeitos
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Transpar&#234;ncia</h2></a>
+							<ul id="menu-base1" class="mega-dropdown">
+
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/atas" target="_blank">
+												<h3>
+													Atas
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="https://transparencia.abase.com.br/folha-de-pagamento/5upskx8wu%C3%87k=?entidade=0" target="_blank">
+														<h3>
+															Cargos e Salários
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7212-pstrongquadrodecargosefunccedilotildeespuacuteblicasdomuniciacutepiostrongp" target="_blank">
+																<h3>
+																	tabela com o padrão remuneratório dos cargos e funções
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="https://www.saopedrodobutia.rs.gov.br/site/concursos" target="_blank">
+														<h3>
+															Concursos
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/editais?pagina=1&amp;tipo=1531&amp;busca=" target="_self">
+																<h3>
+																	Processos Seletivos
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="verdelaft">
+											<a href="https://www.camarasaopedrodobutia.rs.gov.br/site/julgamentos?pagina=1&amp;tipo=55&amp;busca=" target="_blank">
+												<h3>
+													Contas do Prefeito
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/contaspublicas" target="_blank">
+												<h3>
+													Contas Públicas
+												</h3>
+											</a>
+										</li>
+										<li class="col-sm-12">
+											<ul class="mega-menu-items">
+												 <li class="heading verdelaft">
+													<a href="https://transparencia.abase.com.br/diarias/5upskx8wu%C3%87k=?&amp;mes=&amp;ano=2026&amp;entidade=0&amp;credorNome=&amp;cargo=&amp;tipo=undefined&amp;dia-mes=" target="_blank">
+														<h3>
+															Diárias
+														</h3>
+													</a>
+												</li>
+														<li class="verdelaft">
+															<a href="https://www.saopedrodobutia.rs.gov.br/site/diarias" target="_blank">
+																<h3>
+																	Regulamentação de Diárias
+																</h3>
+															</a>
+														</li>
+											</ul>
+										</li>
+										<li class="hr"></li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/7289-ldo-20232024">
+												<h3>
+													LDO 2023/2024
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/7290-ldo-20252026">
+												<h3>
+													LDO 2025/2026
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="/site/conteudos/7291-loa-2026">
+												<h3>
+													LOA 2026
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7288-pstrongplanoplurianualparaoquadriecircnio20262029edaacuteoutrasprovidecircnciasstrongp" target="_blank">
+												<h3>
+													Plano Plurianual (PPA)
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6355-ppoliacutetica-de-privacidadep" target="_blank">
+												<h3>
+													Politica de Privacidade
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://transparencia.abase.com.br/home/5upskx8wu%C3%87k=" target="_blank">
+												<h3>
+													Portal da Transparência
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7275-pstrongspanstylefontsize14ptrelaccedilatildeodeestaacutegiariosspanstrongp" target="_blank">
+												<h3>
+													Relação de Estagiários
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+						<li class="mega-sub-menu">
+							<a href="javascript:void(0);"><h2>Protocolos</h2></a>
+							<ul id="menu-base1" class="sub-menu">
+
+										<li class="verdelaft">
+											<a href="https://portalcidadaosaopedrodobutia.gespamweb.com.br/consulta-processo/1/0/0" target="_blank">
+												<h3>
+													Consultar meu Protocolo
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6629-pmodelosderequerimentosp" target="_blank">
+												<h3>
+													Modelos de Requerimentos
+												</h3>
+											</a>
+										</li>
+										<li class="verdelaft">
+											<a href="https://portalcidadaosaopedrodobutia.gespamweb.com.br/Protocolo" target="_blank">
+												<h3>
+													Protocolo
+												</h3>
+											</a>
+										</li>
+							</ul>
+						</li>
+                                                <li>
+                            <a href="#"><i class="glyphicon glyphicon-search"></i></a>
+                            <ul class="sub-menu sub-menu2">
+                                <!-- Sub Menu -->
+                                <li class="mega-sub-menu">
+                                    <div class="widget">
+                                        <form class="search" method="get" action="/site/Pesquisa/Index">
+                                            <!-- Search Form -->
+                                            <div class="input-group">
+                                                <input type="text" name="q" class="form-control2" placeholder="Pesquisar">
+                                                <span class="input-group-btn">
+                                                    <button class="btnpesquisa" value="Pesquisar" type="submit"><i class="fa fa-paper-plane"></i></button>
+                                                </span>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <!--
+                        <li>
+                            <div class="mt-10">
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-time"></i>&nbsp8h  s 12h e 13:30h  s 16:30h</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-map-marker"></i>&nbspRua Helmuth Smidt,854</span><br/>
+                                <span style="float:right; font-weight: bold;"><i class="glyphicon glyphicon-phone-alt"></i>&nbspFone:55 3535 4900</span>
+                            </div>
+                        </li>
+                        -->
+                    </ul>
+                </div>
+            </div>		
+        </nav>
+	</header>
+	
+    <!-- Banner --->
+	
+                            <img src="https://sp1-object.adentro.com.br/sites/1720/Concursos/2020779/lj9c0geh6okrylsh9tr8_Butiaaaa.png" class="img-responsive banner" alt="Prefeitura Municipal de S&#227;o Pedro do Buti&#225;">
+	 <!-- Fim Banner -->
+    <!------------- Layout ----------------->
+    <div class="main-content" id="conteudo">
+        
+        <section>
+            
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+    <div class="col-md-12 col-sm-12 acesso3 department-single">
+
+        <!-- Variavel 1 te vira magrão -->
+        <aside class="sidebar acesso3">
+            <div class="widget widget-departments">
+                <h4 class="">Acesso Rápido</h4>
+                <ul class="largura col-md-12">
+                            <li class="col-md-12">
+                                <a href="https://portalcidadaosaopedrodobutia.gespamweb.com.br/emissao-iptu-v2">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fas fa-home"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>IPTU 2026</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://saopedrodobutia.gespamweb.com.br/Home/Sistema">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-globe"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Gespam Web</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://iss.abase.com.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Emiss&#227;o de Nota Fiscal</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://transparencia.abase.com.br/licitacoes/5upskx8wu%C3%87k=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-laptop"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Licita&#231;&#245;es</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://transparencia.abase.com.br/home/5upskx8wu%C3%87k=">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-search"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal da Transpar&#234;ncia</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://sites.google.com/view/faps-spb/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-edit"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do FAPS</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6353-pouvidoriap">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-info-circle"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Ouvidoria</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portaldoservidor.gespamweb.com.br/saoperdrodobutia">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-file-text-o"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Servidor</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:4:::NO::F50500_CD_ORGAO:81100&amp;cs=1q6yaBeJjjWEmq66xOPXGi1ZVRt8">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-laptop"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Licitacon</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://saopedrodobutia.cespro.com.br/">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-globe"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal da Legisla&#231;&#227;o</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.camarasaopedrodobutia.rs.gov.br/site">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>A C&#226;mara de Vereadores </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6356-pperguntas">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-comments"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Perguntas Frequentes</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://atendimento.receita.rs.gov.br/pessoa-juridica/servicos?servico=1989">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-legal"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Receita Estadual</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://portalcidadaosaopedrodobutia.gespamweb.com.br">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-user"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Portal do Cidad&#227;o </span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://reinfsaopedrodobutia.gespamweb.com.br">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-user"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>REINF</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.saopedrodobutia.rs.gov.br/site/contaspublicas">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa far fa-file-alt"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Relat&#243;rios Cont&#225;beis</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.saopedrodobutia.rs.gov.br/site/demonstrativoscontabeis">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa far fa-file-alt"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Demonstrativos Cont&#225;beis</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7199-previsatildeodedeacutebitosdeaacuteguap">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa far fa-money-bill-alt"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Revis&#227;o de D&#233;bitos de &#193;gua</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://fornecedor.gespamweb.com.br">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fas fa-users"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span> Portal do Fornecedor</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="col-md-12">
+                                <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7434-pdocumentosdareformatributaacuteriap">
+                                    <div class="elevado">
+                                        <span class="list-icon">
+                                            <i class="fa fa-classic fa-solid fa-gavel"></i><!-- Icone -->
+                                        </span>
+                                        <span class="list-text">
+                                            <span>Reforma Tribut&#225;ria</span> <!-- Titulo -->
+                                        </span>
+                                    </div>
+                                </a>
+                            </li>
+                </ul>
+            </div>
+        </aside>
+
+    </div>
+
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+<!-- _Noticias2019_1 -->
+
+    <div class="col-sm-12 col-md-12 no-padding pb-10">
+		<div class="col-sm-12 mt-20">
+            <div class="heading-block">
+                <h2 class="heading">NOTÍCIAS </h2>
+            </div>
+        </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-educacao-cultura-turismo-desporto-e-lazer/915782-psatildeo-pedro-do-butiaacute-instala-placa-da-obra-do-centro-artiacutestico-cultural-missioneirop');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1720/Noticias/2198768/lb5ok0gskxa0iyw3uota_c5789f54-9e1c-4ff3-8788-b142ca6e1577_min.jpg" alt="&lt;p&gt;S&amp;atilde;o Pedro do Buti&amp;aacute; instala placa da obra do Centro Art&amp;iacute;stico Cultural Missioneiro&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>S&atilde;o Pedro do Buti&aacute; instala placa da obra do Centro Art&iacute;stico Cultural Missioneiro</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 01/12/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Secretaria de Educa&#231;&#227;o, Cultura, Turismo, Desporto e Lazer">
+                                    <span class="btn btn-primary btn-sm">Secretaria de Educa&#231;&#227;o, Cultura, Turismo, Desporto e Lazer</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-obras/915786-po-clima-de-natal-jaacute-estaacute-tomando-conta-de-satildeo-pedro-do-butiaacutep');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1720/Noticias/2198790/jjiqdrkuw9aopl8zye4c_929767861_1144476548188325_4618037118283053913_n_min.jpg" alt="&lt;p&gt;O clima de Natal j&amp;aacute; est&amp;aacute; tomando conta de S&amp;atilde;o Pedro do Buti&amp;aacute;!&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>O clima de Natal j&aacute; est&aacute; tomando conta de S&atilde;o Pedro do Buti&aacute;!</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 25/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Secretaria de Obras">
+                                    <span class="btn btn-primary btn-sm">Secretaria de Obras</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-obras/915787-pmais-um-investimento-para-fortalecer-a-secretaria-de-obrasp');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1720/Noticias/2198792/bwahpeiixo26ol84p6am_921349122_1010751922071492_937415425419886805_n_min.jpg" alt="&lt;p&gt;MAIS UM INVESTIMENTO PARA FORTALECER A SECRETARIA DE OBRAS!&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>MAIS UM INVESTIMENTO PARA FORTALECER A SECRETARIA DE OBRAS!</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 23/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Secretaria de Obras">
+                                    <span class="btn btn-primary btn-sm">Secretaria de Obras</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-obras/915209-pmais-uma-etapa-do-capeamento-asfaacuteltico-na-rua-sete-de-setembro-eacute-iniciadap');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1720/Noticias/2190945/6cir01hfkd16bh0hyl7k_897776830_1124277007007359_7163019790093179415_n_min.jpg" alt="&lt;p&gt;MAIS UMA ETAPA DO CAPEAMENTO ASF&amp;Aacute;LTICO NA RUA SETE DE SETEMBRO &amp;Eacute; INICIADA!&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>MAIS UMA ETAPA DO CAPEAMENTO ASF&Aacute;LTICO NA RUA SETE DE SETEMBRO &Eacute; INICIADA!</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 10/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Secretaria de Obras">
+                                    <span class="btn btn-primary btn-sm">Secretaria de Obras</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-de-obras/915208-psecretaria-de-obras-inicia-preparaccedilatildeo-da-estrada-para-novo-calccedilamento-na-vila-santa-teresinhap');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1720/Noticias/2190943/tsvx642me4crejws5fco_897644246_1550485036884030_4028167999698389876_n_min.jpg" alt="&lt;p&gt;SECRETARIA DE OBRAS INICIA PREPARA&amp;Ccedil;&amp;Atilde;O DA ESTRADA PARA NOVO CAL&amp;Ccedil;AMENTO NA VILA SANTA TERESINHA&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>SECRETARIA DE OBRAS INICIA PREPARA&Ccedil;&Atilde;O DA ESTRADA PARA NOVO CAL&Ccedil;AMENTO NA VILA SANTA TERESINHA</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 10/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Secretaria de Obras">
+                                    <span class="btn btn-primary btn-sm">Secretaria de Obras</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 no-padding pb-10 mt-20">
+                <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/secretaria-da-saude-e-bem-estar-social/915211-pnovembro-azulbr-cuidar-da-sauacutede-tambeacutem-eacute-coisa-de-homemp');">
+
+                    <div class="cp-thumb">
+                        <div class="blog-box">
+
+										 <img src="https://sp1-object.adentro.com.br/sites/1720/Noticias/2190959/74ohlnpzvr32mj7q1myd_900798208_1799364984686385_3802999996490081017_n_min.jpg" alt="&lt;p&gt;NOVEMBRO AZUL&lt;br /&gt;Cuidar da sa&amp;uacute;de tamb&amp;eacute;m &amp;eacute; coisa de homem!&lt;/p&gt;">
+
+
+                            <br />
+                            <div style="overflow: hidden; height:120px">
+                                <h5 class="heading"><p>NOVEMBRO AZUL<br />Cuidar da sa&uacute;de tamb&eacute;m &eacute; coisa de homem!</p></h5>
+                            </div>
+                            <div class="blog-meta">
+                                <ul class="meta-list">
+                                    <li class="posted-on">
+                                        <i class="glyphicon glyphicon-calendar"></i> 10/11/2026
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="blog-excerpt">
+                                <a href="/site/noticias/Secretaria da Sa&#250;de e Bem Estar Social">
+                                    <span class="btn btn-primary btn-sm">Secretaria da Sa&#250;de e Bem Estar Social</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="widget widget-tags btnNot1Rodape">
+            <ul class="widget-list">
+                <li><a href="/site/noticias">Mais Notícias</a></li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+<div class="col-md-12 col-sm-12 pb-10 mt-30">
+    <!-- Variavel 1 te vira magrão -->
+    <ul class="department-list">
+        <!-- Troca cor do botao e a distancia da altura -->
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-ambulance"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>INFORMA&#199;&#213;ES COVID-19</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saopedrodobutia.rs.gov.br/site/diarias" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa far fa-file-alt"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Informa&#231;&#245;es de Di&#225;rias</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://nfg.sefaz.rs.gov.br/site/index.aspx" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-laptop"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Nota Fiscal Ga&#250;cha</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saopedrodobutia.rs.gov.br/site/sic" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-info-circle"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>E-SIC</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://portalcidadaosaopedrodobutia.gespamweb.com.br/" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fas fa-home"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>ITBI</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://saopedrodobutia.rs.gov.br/site/prefeitos" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-users"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Prefeitos</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saopedrodobutia.rs.gov.br/painel/publico/inscricoes-online/inscricoes/170" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-classic fa-solid fa-thumbs-up"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Pesquisa de Satisfa&#231;&#227;o</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://transparencia.abase.com.br/emendas-por-parlamentar/5upskx8wu%C3%87k=" target="_blank">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-classic fa-solid fa-handshake"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Emendas Parlamentares</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+		<div class="col-md-3" style="padding-left:0px !important;">
+            <li>
+                <!-- Variavel 2 te vira magrão -->
+                <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7434-pdocumentosdareformatributaacuteriap" target="_self">
+                    <span class="iconbox-4 list-icon">
+                        <i class="fa fa-classic fa-solid fa-gavel"></i>
+                    </span>
+                    <span class="list-text">
+                        <strong>Reforma Tribut&#225;ria</strong>
+                    </span>
+                </a>
+            </li>
+		</div>	
+    </ul>
+</div>
+
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+    <div class="faq mt-30 pb-10">
+        <div class="col-sm-12">
+                    <a href="../../../../../site/licitacoes/54291-disp">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    DISPENSA 62/2026 SHOW MUSICAL PARA EVENTO DE NATAL
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>30/11/2026 11h55min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/editais/18891-edital-de-audiencia-publica-n-012026-–-pnab-–-cicl">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    EDITAL DE AUDI&#202;NCIA P&#218;BLICA N&#186; 01/2026 – PNAB – CICLO 02 
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>26/11/2026 15h35min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/contaspublicas/30746-rreo">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    RREO 5&#186; BIMESTRE 2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>24/11/2026 11h25min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/contaspublicas/30526-rve-executivo-2026">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    RVE Executivo 2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>24/11/2026 11h23min</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="../../../../../site/contaspublicas/30525-rve-">
+                        <div class="faq-box">
+                            <div class="faq-header">
+                                <h4 class="heading">
+                                    RVE Legislativo 2026
+                                </h4>
+                                <div class="IconDate2"><i class="glyphicon glyphicon-calendar IconDate"></i>24/11/2026 11h22min</div>
+                            </div>
+                        </div>
+                    </a>
+        </div>
+
+    </div>
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-5">
+        <div class="container">
+
+
+
+<div class="pb-20 mt-20 no-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 no-padding">
+                <!-- variavel 1 Naruto -->
+                <ul class="abase-flex-row largura2">
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1">
+                                <img style="height:50px;" src="/site/Layout/2019/images/4.png" class="img-responsive" alt="Licitacon">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://atendimento.receita.rs.gov.br/informativos-pit">
+                                <img style="height:50px;" src="/site/Layout/2019/images/InformativoPitSA.png" class="img-responsive" alt="INFORMATIVO PIT">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="http://saopedrodobutia.rs.gov.br/site/sic">
+                                <img style="height:50px;" src="/site/Layout/2019/images/3.png" class="img-responsive" alt="Sic">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://radardatransparencia.atricon.org.br/index.html">
+                                <img style="height:50px;" src="/site/Layout/2019/images/TP.png" class="img-responsive" alt="TP">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://www.devolveicms.rs.gov.br/inicial">
+                                <img style="height:50px;" src="/site/Layout/2019/images/DEVOVEICMS.png" class="img-responsive" alt="DEVOLVE ICMS">
+                            </a>
+                        </div>
+                    </li>
+                    <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx">
+                                <img style="height:50px;" src="/site/Layout/2019/images/imgReceitaFed.png" class="img-responsive" alt="Receita Certa">
+                            </a>
+                        </div>
+                    </li>
+
+                                            <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://play.google.com/store/apps/details?id=br.com.abase.transparencia">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/APPTransparencia.png" class="img-responsive" alt="Ouvidoria">
+                                </a>
+                            </div>
+                        </li>
+                                        <li class="AlturaIgual">
+                        <div class="department-box-2 POuvidoria">
+                            <a href="http://saopedrodobutia.rs.gov.br/site/faleconosco">
+                                <img style="height:50px;" src="/site/Layout/2019/images/2.png" class="img-responsive" alt="Fale Conosco">
+                            </a>
+                        </div>
+                    </li>
+                        <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                                <a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa" target="_blank">
+                                    <img style="height:50px;" src="/site/Layout/2019/images/DividaIcone.png" class="img-responsive" alt="News Leader">
+                                </a>
+                            </div>
+                        </li>
+					
+										                        <li class="AlturaIgual">
+                            <div class="department-box-2 POuvidoria">
+                            <a href="https://sistema.ouvidorias.gov.br/publico/RS/S%C3%A3oMartinho/Manifestacao/RegistrarManifestacao" target="_blank">
+                                <img style="height:50px;" src="/site/Layout/2019/images/6.png" class="img-responsive" alt="E-Ouv">
+                                </a>
+							</div>
+						</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>        </div>
+    </div>
+    <div class="rowabase r-6">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-7">
+        <div class="container">
+
+
+<div class="col-sm-12 col-md-6">
+    <div class="department-box-1">
+        <h4 class="heading"> <span class="color1">Informações</span></h4>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="fa fa-phone"></i>Telefone:<strong> (55) 3369-1827</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="fa fa-clock-o"></i>Horário de Atendimento:<strong>07:45 &#224;s 11:45 e 13:30 &#224;s 16:30</strong>
+            </li>
+        </ul>
+        <ul class="contact-list">
+            <li class="color1">
+                <i class="glyphicon glyphicon-map-marker"></i>Endereço: <strong>Avenida J&#250;lio Schwengber, n&#186; 1645, Centro, CEP 97920-000, S&#227;o Pedro do Buti&#225; - RS</strong>
+            </li>
+        </ul>
+			<ul class="contact-list">
+				<li class="color1">
+					<i class="glyphicon glyphicon-map-marker"></i>Email: <strong>administracao@saopedrodobutia.rs.gov.br ou gabinete@saopedrodobutia.rs.gov.br</strong>
+				</li>
+			</ul>
+    </div>
+</div>   <div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+        
+            <div class="col-sm-12 mt-30 pb-10 col-md-6 abase-flex-row" id="tempo">
+            </div>
+
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+		
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/2019/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+                html += "<div class=\"col-md-4 col-sm-12 AlturaI\">" +
+                    "<div class=\"social-box PrevColor\">" +
+                    "<h5 class=\"heading\">" + diaDaSemana + " - " + dia + "</h5>" +
+                    "<div style=\"font-size: 70px;\">" +
+                    "<div class=\"clearfix bshadow0 pbs\">" +
+                    "<span class=\"icon-ch\">" +
+                  ""+ imagem + "" +
+                    "</span>" +
+                    "</div>" +
+                    "</div>" +
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h5 class=\"heading\">" + tempo + "</h5>" +
+                    "</div>" +
+                    "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+        </div>
+    </div>
+    <div class="rowabase r-8">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-28.123698495764266','-54.897592426726646'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+        </section>		
+    </div>
+    <!-- Fim  Layout -->
+	
+	<!-- Primary Footer -->	
+
+	<div class="container">
+        <div class="row">
+			<form>
+				<button formaction="../site/mapasite" allign="center">Mapa Do Site</button>
+			</form>	
+		</div>	
+	</div>	
+		<!--------------------- Rodap  ----------------------->
+		
+    <footer id="footer" class="footer-1">
+        <!-- Footer Style 1 -->
+            <div class="footer-pri pt-20 pb-40">
+                <!-- Primary Footer -->
+                <div class="container">
+                    <div class="row">
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Transpar&#234;ncia</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/atas">Atas</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://transparencia.abase.com.br/folha-de-pagamento/5upskx8wu%C3%87k=?entidade=0">Cargos e Salários</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/concursos">Concursos</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.camarasaopedrodobutia.rs.gov.br/site/julgamentos?pagina=1&amp;tipo=55&amp;busca=">Contas do Prefeito</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/contaspublicas">Contas Públicas</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://transparencia.abase.com.br/diarias/5upskx8wu%C3%87k=?&amp;mes=&amp;ano=2026&amp;entidade=0&amp;credorNome=&amp;cargo=&amp;tipo=undefined&amp;dia-mes=">Diárias</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/7289-ldo-20232024">
+                                                            LDO 2023/2024
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/7290-ldo-20252026">
+                                                            LDO 2025/2026
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/7291-loa-2026">
+                                                            LOA 2026
+                                                        </a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7288-pstrongplanoplurianualparaoquadriecircnio20262029edaacuteoutrasprovidecircnciasstrongp">Plano Plurianual (PPA)</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6355-ppoliacutetica-de-privacidadep">Politica de Privacidade</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://transparencia.abase.com.br/home/5upskx8wu%C3%87k=">Portal da Transparência</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/7275-pstrongspanstylefontsize14ptrelaccedilatildeodeestaacutegiariosspanstrongp">Relação de Estagiários</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Secretarias</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6578-psecretari">Secretaria de Administração e Fazenda</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6579-psecretari">Secretaria de Agricultura, Pecuária, Meio Ambiente e Expansão Econômica</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6580-psecretari">Secretaria de Educação, Cultura, Turismo, Desporto e Lazer</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6581-psecretaria-de-obrasp">Secretaria de Obras</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/conteudos/6582-psecretari">Secretaria de Saúde e Bem Estar Social</a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+                            <div class="col-sm-3">
+                                <aside class="">
+                                    <div class="widget widget-categories">
+                                        <h4 class="heading">Publica&#231;&#245;es</h4>
+                                        <ul class="widget-list">
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/leis?pagina=1&amp;tipo=3&amp;ano=Todos&amp;busca=">Decretos</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/editais?pagina=1&amp;tipo=1619&amp;busca=">Diversos</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/editais?pagina=1&amp;tipo=1531&amp;busca=">Editais</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/leis?pagina=1&amp;tipo=1&amp;ano=Todos&amp;busca=">Leis</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://saopedrodobutia.rs.gov.br/site/licitacoes">Licitações</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="https://www.saopedrodobutia.rs.gov.br/site/editais?pagina=1&amp;tipo=1618&amp;busca=">Portarias</a>
+
+                                                </li>
+                                                <li>
+                                                        <a href="/site/conteudos/7335-relaccedilatildeo-de-licitantes-eou-contratados-sancionados">
+                                                            Rela&ccedil;&atilde;o de Licitantes e/ou Contratados Sancionados
+                                                        </a>
+
+                                                </li>
+                                        </ul>
+                                    </div>
+                                </aside>
+                            </div>
+
+                        <div class="col-sm-3">
+                            <div class="widget widget-flickr">
+                                <h4 class="heading">Links &Uacute;teis</h4>
+                                <ul>
+                                </ul>
+                            </div>
+                            <div class="widget widget-about">
+                                <ul class="social social-2x">
+                                        <li><a href="https://www.facebook.com/pmsaopedrodobutia"><i class="fa fa-facebook"></i></a></li>
+                                                                                                                <li><a href="https://www.instagram.com/prefeituraspb/"><i class="fa fa-instagram"></i></a></li>
+                                                                                                            <li><a href=" http://gmail.com.br/"><i class="fa fa-envelope"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+		
+		        <div class="footer-sec">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+				
+                    <div class="col-sm-12">
+
+                            <a style="float: left;" class="left" href="http://saopedrodobutia.rs.gov.br/site">
+                                <img src="/site/Brasoes/1720/rodape.png" class="left tamanhoB" alt="Prefeitura Municipal de S&#227;o Pedro do Buti&#225;">  <!-- Logo Municipio  -->
+                            </a>
+						
+
+                        <span>Prefeitura Municipal de S&#227;o Pedro do Buti&#225;</span><br> <!-- Titulo Site  -->									
+                        <span>Avenida J&#250;lio Schwengber, n&#186; 1645, Centro, CEP 97920-000, S&#227;o Pedro do Buti&#225; - RS</span><br> <!-- Endere o  -->
+                        <span>(55) 3369-1827 / administracao@saopedrodobutia.rs.gov.br ou gabinete@saopedrodobutia.rs.gov.br </span><br> <!-- Contato  -->
+						
+						<br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>
+                        <div id="modal-feed" class="modal fade" role="dialog">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <form action="/site/Home/Feed" method="post">
+                                        <div class="modal-header">
+                                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                            <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                        </div>
+                                        <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                            <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                            <button type="submit" class="btn btn-primary">Confirmar</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		        <div class="box-cookies hide">
+            <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.<a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank"> Nossa Política de Privacidade</a></p>
+            <button class="btn-cookies">Aceitar!</button>
+        </div>
+        <div class="footer-sec footer-sec-abase">
+            <!-- Secondary Footer -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <a style="float: left;" class="left" href="http://www.abase.com.br" target="_blank">
+                            <img src="/site/Layout/images/logo-abase512.png" alt="Logo da Abase" style="height: 80px;">         <!-- Logo Abase -->
+                        </a>
+                        <span>Todos direitos reservados 2026 - Abase Sistemas e Solu&ccedil;&otilde;es LTDA</span><br>
+							<span>Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Solu&ccedil;&otilde;es Ltda</a></span>                        
+						<br />
+                        <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Nossa Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-------------- Fim Rodapé --------------->
+    <div id="back" ><i class="fa fa-angle-up"></i></div>
+
+    <!-- Modal -->
+    
+
+    
+
+
+    <!-- Bootstrap Version 3.3.7 -->
+    <script src="/site/Layout/2019/js/bootstrap.min.js" type="text/javascript"></script>
+
+    <!-- Owl Carousel 2.0.0 -->
+    <script src="/site/Layout/2019/js/owl.carousel.min.js" type="text/javascript"></script>
+
+    <!-- Bootstrap Select (Dropdown Styling) -->
+    <script src="/site/Layout/2019/js/bootstrap-select.min.js" type="text/javascript"></script>
+
+    <!-- Appear JS -->
+    <script src="/site/Layout/2019/js/jquery.appear.js" type="text/javascript"></script>
+
+    <!-- Count To JS -->
+    <script src="/site/Layout/2019/js/jquery.countTo.js" type="text/javascript"></script>
+
+    <!-- jQuery UI (Date Picker) -->
+    <script src="/site/Layout/2019/js/jquery-ui.min.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/jquery.prettyPhoto.js"></script>
+
+    <!-- Custom JS -->
+    <script src="/site/Layout/2019/js/script.js" type="text/javascript"></script>
+
+    <script src="/site/Layout/2019/js/acessibilidade.js"></script>
+
+    <!-- Padrao JS -->
+    <script src="/site/Layout/2019/js/padrao.js"></script>
+
+
+    <script>
+        (() => {
+            if (!localStorage.pureJavaScriptCookies) {
+                document.querySelector(".box-cookies").classList.remove('hide');
+            }
+
+            const acceptCookies = () => {
+                document.querySelector(".box-cookies").classList.add('hide');
+                localStorage.setItem("pureJavaScriptCookies", "accept");
+            };
+
+            const btnCookies = document.querySelector(".btn-cookies");
+
+            btnCookies.addEventListener('click', acceptCookies);
+        })();
+
+        /* AJUSTE DE IMAGENS */
+        resize();
+        window.onresize = resize;
+        window.setTimeout('resize()', 2000);
+        function resize() {
+
+            $('.cp-thumb img').replaceWith(function (i, v) {
+                if (this.src.indexOf('plus.png') == -1) {
+                    return $('<div />', {
+                        style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                    })
+                }
+            })
+        }
+
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+
+        function imprimir(idElemento) {
+            document.getElementById(idElemento).addEventListener("click", function () {
+                var printContents = document.getElementById('impressao').innerHTML;
+                var originalContents = document.body.innerHTML;
+                document.body.innerHTML = printContents;
+                window.print();
+                document.body.innerHTML = originalContents;
+            });
+        }
+		
+		var owl = $('.owl-carousel');
+		owl.owlCarousel({
+				items: 1,
+				loop:true,
+				margin:100,
+				autoplay:true,
+				autoplayTimeout:10000,
+				autoplayHoverPause:true
+		});        
+    </script>
+
+    <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+		<div vw-plugin-wrapper>
+			<div class="vw-plugin-top-wrapper"></div>
+		</div>
+	</div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+  </script>
+</body>
+</html>

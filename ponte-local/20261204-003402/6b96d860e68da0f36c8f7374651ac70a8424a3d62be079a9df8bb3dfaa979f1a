@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>    <title>Prefeitura Municipal de porto rico</title>
+    <!-- CONFIG META DO SITE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Content-Language" content="PT-BR" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords"
+        content="Prefeitura, Prefeitura municipal de PORTO RICO, PORTO RICO" />
+    <meta name="author" content="Ing&aacute; Digital Ltda. - www.ingadigital.com.br" />
+    <meta name="URL" content="http://www.pmportorico.pr.gov.br/" />
+    <meta name="language" content="portuguese" />
+    <meta name="revisit-after" content="2 days" />
+    <meta name="document-state" content="Dynamic" />
+    <meta name="document-distribution" content="Global" />
+    <!-- CONFIG META DO SITE -->
+
+    <!-- ICONE DA ABA DO NAVEGADOR -->
+    <link rel="icon" href="https://www.portorico.pr.gov.br/assets/images/brasao-ico.png" type="image/x-icon" />
+    <!-- ICONE DA ABA DO NAVEGADOR -->
+
+    <!-- CSS DE CONFIG CDNS -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://www.portorico.pr.gov.br/assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/alertify.min.css" />
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/alertifyjs/1.10.0/css/themes/default.min.css" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <!-- CSS DE CONFIG CDNS -->
+
+    <!-- CSS PADRAO -->
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/css/lightbox.css">
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/css/uikit.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/css/bootstrap-dropdownhover.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/css/owl.theme.default.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/css/inga_css.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- CSS PADRAO -->
+
+    <!-- FONTES DO SITE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@100;400;800&family=Poppins:wght@200;400;900&display=swap"
+        rel="stylesheet">
+
+
+    <!-- UIkit JS -->
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.12.2/dist/js/uikit-icons.min.js"></script>
+    <!-- /end css lightbox -->
+
+    <!-- FONTES DO SITE -->
+
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/css/conteudo-interno.css" />
+
+    <!-- css lightbox -->
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/flash/css/style-light.css">
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/flash/css/effect.css">
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/assets/flash/css/flashy.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.portorico.pr.gov.br/cookie/style.css">
+    <!-- /end css lightbox -->
+
+    <!-- ACESSIBILIDADE -->
+    <link rel="alternate stylesheet" href="https://www.portorico.pr.gov.br/assets/css/escuro.css" title="2">
+    <link rel="alternate stylesheet" href="https://www.portorico.pr.gov.br/assets/css/claro.css" title="1">
+    <!-- ACESSIBILIDADE -->
+
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M2BSKFS2HM"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-M2BSKFS2HM');
+    </script>
+
+
+
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="cookies-container" id="cookie">
+  <div class="container">
+    <div class="cookies-content">
+
+      <div>
+        <p class="info-cookie"> Este site ultiliza cookies e outras tecnologias semelhantes para
+          melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+          a politica de privacidade?</p>
+      </div>
+      <div class="cookies-pref">
+        <button class="cookies-save btn btn-warning">Sim</button>
+        <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+      </div>
+      <div class="politica">
+        <a href="https://www.portorico.pr.gov.br/index.php?sessao=p0">Ver nossa pol&iacute;tica de privacidade?</a>
+      </div>
+
+    </div>
+  </div>
+</div><div class="fundo_topo">
+    <div class="container container-topo-acess no-padding">
+        <div class="logo2  acessibilidade">
+            <img class="img-logo2" src="https://www.portorico.pr.gov.br/assets/images/logo.png" alt="logo">
+        </div>
+
+        <div class="acessibilidade-topo acessibilidade ">
+            <div class="fone_email">
+                <div class="fone">
+                    <img src="https://www.portorico.pr.gov.br/assets/images/telefone.svg" alt="" class="img-info-topo">
+                    <span class="info-topo acessibilidade">(44) 3427-1223/ (44)3427-1791</span>
+                </div>
+                <div class="mail">
+                    <img src="https://www.portorico.pr.gov.br/assets/images/envolope.svg" alt="" class="img-info-topo">
+                    <span class="info-topo acessibilidade">prefeitura@portorico.pr.gov.br</span>
+                </div>
+            </div>
+
+            <div class="font-topo location-AB">
+                <button class="btn-topo" onClick="fonte('a');"><strong>A+</strong></button>
+                <button class="btn-topo" onClick="fonte('d');"><strong>A-</strong></button>
+                <button class="btn-topo" id="contrast"><img class="img-contraste acessibilidade" src="https://www.portorico.pr.gov.br/assets/images/contraste.svg" alt="contraste"></i></button>
+            </div>
+            <div class="acessibilidade-icon">
+                <p class="titulo_acess animate__bounce">Acessibilidade</p>
+                <img class="img-cadeira" src="https://www.portorico.pr.gov.br/assets/images/cadeira.svg" alt="Cadeira">
+            </div>
+
+            <a href="https://portorico.cidades.geo.br/" class="georef" target="_blank">
+                <img src="https://www.portorico.pr.gov.br/assets/images/georreferenciamento-cinza.svg" alt="Georreferenciamento" class="img-georef" style="width:21px">
+            </a>
+        </div>
+        
+    </div>
+</div><div class="fundo_logo acessibilidade">
+    <div class="container no-padding">
+        <div class="controle-menu">
+            <div class="logo ">
+                <a href="https://www.portorico.pr.gov.br">
+                    <img class="img-logo" src="https://www.portorico.pr.gov.br/assets/images/brasao2.png" alt="logo">
+                </a>
+            </div>
+            <nav class="navbar navbar-default">
+                <div class="responsivo navbar-header hidden-lg hidden-sm hidden-md">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-hover="dropdown" data-animations="zoomIn" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+                <div class="dropdown collapse navbar-collapse no-padding acessibilidade" id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav menu-topo-nav">
+                        <li class="dropdown home hidden-xs">
+                            <a href="https://www.portorico.pr.gov.br"><img src="https://www.portorico.pr.gov.br/assets/images/home.svg"></img></a>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">Munic&iacute;pio<i class="fa fa-chevron-down pull-right"></i>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1510">
+
+                                            Atrativos Culturais 
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1512">
+
+                                            Atrativos Naturais 
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1515">
+
+                                            Bandeira
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1507">
+
+                                            Dados Socioecon&ocirc;micos 
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1508">
+
+                                            Dist&acirc;ncias
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1506">
+
+                                            Economia
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1514">
+
+                                            Hist&oacute;ria do Munic&iacute;pio 
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1509">
+
+                                            Hotelaria
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1505">
+
+                                            Informa&ccedil;&otilde;es B&aacute;sicas 
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1511">
+
+                                            Recursos Tur&iacute;sticos
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                                    <li>
+
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ncb0&id=1513">
+
+                                            Servi&ccedil;os Tur&iacute;sticos   
+                                        </a>
+
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+
+
+                                
+                            </ul>
+
+
+                        </li>
+
+                        <li class="dropdown">
+
+                            <a href="" class="dropdown-toggle acessibilidade" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown" data-animations="zoomIn">
+
+                                Gest&atilde;o Atual<i class="fa fa-chevron-down pull-right"></i>
+
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+                                <li>
+
+                                    <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368gab0" target="_blank">Conhe&ccedil;a o Prefeito</a>
+
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <!-- 
+                                <li>
+
+                                    <a class="acessibilidade" href="http://camaraportorico.pr.gov.br/vereadores/" target="_blank">Composi&ccedil;&aacute; da C&acirc;mara</a>
+
+                                </li> -->
+
+
+                            </ul>
+
+                        </li>
+
+
+                        <li class="acessbilidade dropdown">
+                            <a href="https://www.portorico.pr.gov.br/secretarias.php" class="dropdown-toggle acessibilidade" target="_blank">
+
+                                Secretarias
+
+                                <i class="fa fa-chevron-down pull-right"></i>
+
+                            </a>
+
+
+                        </li>
+                        <style>
+                            .navbar-default .navbar-nav>li>a:hover {
+                                color: #333;
+                                background-color: #e7e7e7;
+                            }
+                        </style>
+
+
+                        <li class="acessbilidade dropdown">
+                            <a href="#" href="#" class="acessbilidade dropdown-toggle acessibilidade" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Servi&ccedil;os <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368xwb0">Secretarias</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368csb0">Concursos</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368a2b0">Link's Úteis</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368agb0">Agenda.</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://portorico.eloweb.net/portaltransparencia/" target="_blank"> Portal da Transpar&ecirc;ncia </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://portorico.oxy.elotech.com.br/portal-contribuinte/inicio" target="_blank"> Portal do Contribuinte </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://portorico.oxy.elotech.com.br/iss/home" target="_blank"> Nota Fiscal Eletr&ocirc;nica</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="https://portorico.oxy.elotech.com.br/protocolo/aberturaProcessoExterno" target="_blank"> Protocolo Web</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.ingadigital.com.br/transparencia/index.php?id_cliente=12023&sessao=6d4e437c9euv6d" target="_blank"> Ouvidoria</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                    <li>
+                                        <a class="acessibilidade" href="http://www.portorico.pr.gov.br/index?sessao=b054603368z5b0" target="_blank"> Eventos</a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                
+
+                            </ul>
+                        </li>
+
+                        <li class="acessbilidade dropdown">
+                            <a href="#" href="#" class="acessbilidade dropdown-toggle acessibilidade" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Imprensa <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                            </a>
+                            <ul class="acessibilidade dropdown-menu">
+
+                                <li>
+                                    <a href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368agb0">Agenda Cultural</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368h5b0">Eventos Hist&oacute;ricos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ipb0">Informativos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368z5b0">Galeria de Eventos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368l0b0">Galeria de V&iacute;deos</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="acessbilidade dropdown">
+                            <a href="#" href="#" class="acessbilidade dropdown-toggle acessibilidade" type="button" data-toggle="dropdown" data-hover="dropdown" data-animations="zoomIn">Contato <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                            </a>
+                            <ul class="acessibilidade dropdown-menu">
+                                <li>
+                                <li>
+                                    <a href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368ctb0">Fale
+                                        Conosco</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368xab0">Telefones
+                                        &Uacute;teis</a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                <li>
+                                    <a href="https://portorico.oxy.elotech.com.br/portaltransparencia/1/perguntas">Perguntas Frequentes</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <div class="pesquisa hidden-lg hidden-md hidden-sm hidden-xs">
+                            <a href="#openModal hidden-xs">
+                                <!-- <img src="https://www.portorico.pr.gov.br/assets/images/procurar.svg"> -->
+                            </a>
+                        </div>
+                    </ul>
+
+                </div>
+            </nav>
+        </div>
+    </div>
+</div>
+<div class="fundo_pesquisa">
+    <div class="container no-padding">
+        <div class="pesquisa-topo">
+            <!-- DIV DATA  -->
+            <div class="data">
+                <div id="saudacao"></div>
+                <div id="data"></div>
+            </div>
+            <!-- DIV DATA  -->
+            <div class="busca-noticia hidden-xs">
+                <div id="conteudo-pesquisa">
+                    <form class="form-pesquisa" name="buscanews" action="https://www.portorico.pr.gov.br/index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                        <div class="input-group">
+                            <input type="text" class="acessibilidade form-control placeholder1" id="ipt-pesquisa" placeholder="Busca Not&iacute;cia" name="busca" value="" title="Campo pesquisar">
+                            <span class="input-group-addon">
+                                <button class="btn-lupa">
+                                    <img src="https://www.portorico.pr.gov.br/assets/images/lupa.svg" alt="lupa">
+                                </button>
+                            </span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="redes_topo">
+                <!-- <div class="face">
+                    <div class="btn_face">
+                        <a href="https://www.facebook.com/portoricoparana/" target="_blank">
+                            <img class="img-face" src="https://www.portorico.pr.gov.br/assets/images/face1.svg" alt="face">
+                            <i class="fa fa-facebook" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <p class="titulo-redes">Facebook</p>
+                </div> -->
+                <div class="insta">
+                    <div class="btn_insta">
+                        <a href="https://www.instagram.com/prefeituraportorico/?igshid=MzRlODBiNWFlZA%3D%3D" target="_blank">
+                            <!-- <img class="img-insta" src="https://www.portorico.pr.gov.br/assets/images/insta1.svg" alt="insta"> -->
+                            <i class="fa fa-instagram" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <p class="titulo-redes">Prefeitura</p>
+                </div>
+                <!-- <div class="insta">
+                    <div class="btn_insta">
+                        <a href="https://www.instagram.com/turismoportorico/?igshid=MzRlODBiNWFlZA%3D%3D" target="_blank">
+                            <img class="img-insta" src="https://www.portorico.pr.gov.br/assets/images/insta1.svg" alt="insta">
+                            <i class="fa fa-instagram" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <p class="titulo-redes">Turismo</p>
+                </div> -->
+            </div>
+        </div>
+        <div class="atendimento">
+            <img src="https://www.portorico.pr.gov.br/assets/images/relogio.svg" alt="" class="img-info"><span class="acessibilidade infos">Atendimento: Segunda a Sexta-Feira, das 08h00 &agrave;s 12h00 e das 13h00 &agrave;s 17h00</span>
+        </div>
+    </div>
+</div>
+<style>
+    .atendimento {
+        justify-content: center;
+        display: flex;
+        padding: 1rem;
+    }
+</style>
+
+
+<script>
+    const saudacaoElement = document.getElementById('saudacao');
+    const dataElement = document.getElementById('data');
+
+    const horaAtual = new Date().getHours();
+
+    if (horaAtual < 12.00) {
+        saudacaoElement.textContent = 'Bom dia!';
+    } else if (horaAtual < 18.30) {
+        saudacaoElement.textContent = 'Boa tarde!';
+    } else {
+        saudacaoElement.textContent = 'Boa noite!';
+    }
+
+    const options = {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+
+    };
+    const dataAtual = new Date().toLocaleDateString('pt-BR', options);
+    dataElement.textContent = `Hoje \u00e9 dia ${dataAtual}`;
+</script>    </header>
+    <div class="conteudo-interno">
+        <!-- Popup -->
+<style>
+.padding-teste1{
+    padding-right: 50% !important;
+}
+.padding-teste2{
+    padding-left: 50% !important;
+}
+
+.modal-dialog {
+    margin-top: 150px; 
+}
+
+.modal-dialog .close {
+    top: 20px; 
+}
+
+@media screen and (min-width: 450px){
+	#modal-popup{
+		width: 100%;
+		object-fit: contain;
+		height: 680px;
+	}
+}
+
+</style>
+    
+
+    		
+			<div id="popup-modal_1" class="modal fade padding-1" tabindex="-1" role="dialog"  aria-hidden="true">
+				<div class="modal-dialog">
+					<div class="modal-content" style="border: none; box-shadow: none;background: transparent; text-align: center;">
+						<button style="font-size: 35px; color: #fff; opacity: 1; background-color: red; border-radius: 20px; width: 35px; height: 35px; position: absolute; right: 0; z-index: 1;"type="button" class="close" data-dismiss="modal">&times;</button>
+						<div class="modal-body" style="padding: 0;">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 no-padding-left-right">
+								<a href="#">
+									<img id="modal-popup" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/031226164034_whatsapp_image_20261203_at_16_38_17_jpeg.jpeg" class="img-responsive" style="padding-top: 18px; padding-right: 18px;">
+								</a>
+							</div>
+						</div>
+					</div>
+				</div> 
+			</div>
+		
+		  <section class="imagem-video">
+
+    <!-- DIV VIDEO  -->
+
+    <video id="vid" width="100%" autoplay loop muted>
+        <source src="https://www.portorico.pr.gov.br/assets/images/portorico.mp4" type="video/mp4" loading="lazy">
+    </video>
+
+    <!-- DIV VIDEO  -->
+
+    <!-- CONFI BOTAO PLAY PAUSE -->
+
+    <div class="fundo-azul">
+        <!-- <button onclick="Play()" id="demo">
+            <img class="icon-play" src="https://www.portorico.pr.gov.br/assets/images/play.svg" alt="">
+        </button> -->
+    </div>
+
+    <!-- CONFI BOTAO PLAY PAUSE -->
+
+    <!-- IMAGEM ESTATICA  -->
+
+    <!-- <img id="img-topo" style="width: 100%;" src="https://www.portorico.pr.gov.br/assets/images/imagem.png" loading="lazy" alt="IMG"> -->
+
+    <!-- IMAGEM ESTATICA  -->
+
+    <div class="previsao_tempo">
+        <a class="weatherwidget-io" href="https://forecast7.com/pt/n22d77n53d27/porto-rico/" data-mode="Current" data-days="3" data-theme="original" data-basecolor="#fdfdfb" data-textcolor="#655d5d">Porto Rico, PR, Brazil</a>
+    </div>
+
+    <script>
+        var video = document.getElementById("vid");
+        var butn = document.getElementById("demo");
+        let botao = document.querySelector('.icon-play');
+
+        function Play() {
+            if (video.paused || botao.classList.contains('open')) {
+                video.play();
+                botao.classList.remove('open-play');
+                document.querySelector('.icon-play').src = "assets/images/pause.svg";
+            } else {
+                video.pause();
+                botao.classList.add('open-play');
+                document.querySelector('.icon-play').src = "assets/images/play-button.svg";
+            }
+        }
+    </script>
+
+
+    <!-- DIV VIDEO  -->
+</section>
+<!-- BOTOES  -->
+<div class="fundo-icones ">
+    <div class="container container-icones no-padding">
+        <div class="controle-icones ">
+            <!-- <a href="https://portorico.eloweb.net/portaltransparencia/1/" target="blank" class="link-btn" title="TRANSPAR&Ecirc;NCIA"> -->
+            <a href="https://portorico.oxy.elotech.com.br/portaltransparencia/1/" target="blank" class="link-btn" title="TRANSPAR&Ecirc;NCIA">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/transparencia.svg" alt="transparencia">
+                <p style="padding-right: 22%;" class="titulo-btn acessibilidade">TRANSPAR&Ecirc;NCIA</p>
+            </a>
+            <a href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368d1b0" target="blank" class="link-btn" title="DI&Aacute;RIO OFICIAL">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/diario.svg" alt="DI&Aacute;RIO OFICIAL">
+                <p style="padding-right: 25%;" class="titulo-btn acessibilidade">DI&Aacute;RIO OFICIAL</p>
+            </a>
+            <!-- <a href="https://portorico.eloweb.net/WebEloPortalRH/app/login;jsessionid=0FBD794276CB9728E1389FB90CB0DE3B?execution=e1s1" target="blank" class="link-btn" title="PORTAL RH"> -->
+            <!-- <a href="https://portorico.oxy.elotech.com.br/governo-digital/" target="blank" class="link-btn" title="PORTAL RH">  Ultimo Link cadastrado -->
+            <a href="https://openid.oxy.elotech.com.br/auth/realms/portorico-externo/protocol/openid-connect/auth?client_id=portal-govdigital-frontend&redirect_uri=https%3A%2F%2Fportorico.oxy.elotech.com.br%2Fgoverno-digital%2Fservidor&state=86a0ef02-c5f6-489e-84ed-64ce68ea1f9f&response_mode=fragment&response_type=code&scope=openid&nonce=02d56144-8c73-449e-9ac2-2c0e0353d4d1" target="blank" class="link-btn" title="PORTAL RH">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/rh.svg" alt="PORTAL RH">
+                <p style="padding-right:30%;" class="titulo-btn acessibilidade">PORTAL RH</p>
+            </a>
+            <a href="https://portorico.oxy.elotech.com.br/portaltransparencia/1/licitacoes" target="blank" class="link-btn" title="LICITA&Ccedil;&Otilde;ES">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/licita.svg" alt="LICITA&Ccedil;&Otilde;ES">
+                <p style="padding-right:40% ;" class="titulo-btn acessibilidade">LICITA&Ccedil;&Otilde;ES</p>
+            </a>
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12023&sessao=431d8a60d18j43" target="blank" class="link-btn" title="REMUME">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/remume.svg" alt="REMUME">
+                <p style="padding-right:40%;" class="titulo-btn acessibilidade">REMUME</p>
+            </a>
+            <a href="http://www.ingadigital.com.br/transparencia/?id_cliente=12023&sessao=76ea9d179epf76" target="blank" class="link-btn" title="RECOMENDA&Ccedil;&Otilde;ES DO MP">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/mp.svg" alt="RECOMENDA&Ccedil;&Otilde;ES DO MP">
+                <p class="titulo-btn acessibilidade">RECOMENDA&Ccedil;&Otilde;ES DO MP</p>
+            </a>
+            <a href="https://leismunicipais.com.br/prefeitura/pr/porto-rico;" target="blank" class="link-btn" title="LEIS MUNICIPAIS">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/leis.svg" alt="LEIS MUNICIPAIS">
+                <p style="padding-right:25% ;" class="titulo-btn acessibilidade">LEIS MUNICIPAIS</p>
+            </a>
+            <!-- <a href="https://www.visiteportorico.com.br/" target="blank" class="link-btn" title="TURISMO"> -->
+            <!-- <a href="https://www.instagram.com/turismoportorico/?igshid=MzRlODBiNWFlZA%3D%3D" target="blank" class="link-btn" title="TURISMO">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/turismo.svg" alt="TURISMO">
+                <p style="padding-right:45%;" class="titulo-btn acessibilidade">TURISMO</p>
+            </a> -->
+
+            <a href="https://portorico.cidades.geo.br/" target="blank" class="link-btn" title="GEORREFERENCIAMENTO">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/geolocalizacao.svg" alt="GEORREFERENCIAMENTO" style="width:30px;">
+                <p class="titulo-btn acessibilidade">GEORREFERENCIAMENTO</p>
+            </a>
+
+            <a href="https://radardatransparencia.atricon.org.br/" target="blank" class="link-btn" title="TRANSPAR&Ecirc;NCIA P&Uacute;BLICA" style="padding: 1rem; text-align: center;">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/publica.svg" alt="TRANSPAR&Ecirc;NCIA P&Uacute;BLICA">
+                <p class="titulo-btn acessibilidade">RADAR DA TRANSPAR&Ecirc;NCIA P&Uacute;BLICA</p>
+            </a>
+            <a href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368csb0" target="blank" class="link-btn" title="TRANSPAR&Ecirc;NCIA P&Uacute;BLICA">
+                <img style="width: 20%;" class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/concurso1.svg" alt="TRANSPAR&Ecirc;NCIA P&Uacute;BLICA">
+                <p style="padding-right:25%;" class="titulo-btn acessibilidade">CONCURSOS</p>
+            </a>
+        </div>
+
+        <div class="controle-icones controle-icones-inferior">
+             <!-- <a href="https://portorico.eloweb.net/portal-contribuinte/inicio" target="blank" class="link-btn" title="PORTAL DO CONTRIBUINTE">  -->
+            <a href="https://portorico.oxy.elotech.com.br/portal-contribuinte" target="blank" class="link-btn" title="PORTAL DO CONTRIBUINTE">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/portal.svg" alt="PORTAL DO CONTRIBUINTE">
+                <p class="titulo-btn acessibilidade">PORTAL DO CONTRIBUINTE</p>
+            </a>
+           <!--  <a href="https://portorico.oxy.elotech.com.br/iss" target="blank" class="link-btn" title="NOTA FISCAL ELETR&Ocirc;NICA">  -->
+            <a href="https://portorico.oxy.elotech.com.br/iss/home" target="blank" class="link-btn" title="NOTA FISCAL ELETR&Ocirc;NICA">
+                <img class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/nota.svg" alt="NOTA FISCAL ELETR&Ocirc;NICA">
+                <p class="titulo-btn acessibilidade">NOTA FISCAL ELETR&Ocirc;NICA</p>
+            </a>
+             <a href="https://openid.oxy.elotech.com.br/auth/realms/portorico-externo/protocol/openid-connect/auth?client_id=itbi-cidadao&redirect_uri=https%3A%2F%2Fportorico.oxy.elotech.com.br%2Fcidadao%2F&state=eeb3f4f0-5ba6-4c0a-a78c-97c709b58f10&response_mode=fragment&response_type=code&scope=openid" target="blank" class="link-btn" title="ITBI ONLINE">
+                <img style="width: 15%;" class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/ITBI.svg" alt="ITBI ONLINE">
+                <p style="padding-right:25%;" class="titulo-btn acessibilidade">ITBI ONLINE</p>
+            </a>
+            <a href="https://portorico.oxy.elotech.com.br/portaltransparencia/1/publicacoes/1147" target="blank" class="link-btn" title="EXCLUS&Atilde;O TAXA DE LIXO" style="padding: 1rem; text-align: center;">
+                <img style="width: 15%;" class="img-icon" src="https://www.portorico.pr.gov.br/assets/images/imposto.svg" alt="EXCLUSAO DE TAXA DE LIXO">
+                <p  class="titulo-btn acessibilidade">EXCLUS&Atilde;O TAXA DE LIXO</p>
+            </a>
+        </div> 
+
+
+
+
+    </div>
+</div>
+<!-- BOTOES  -->
+
+
+<!-- <script>
+    ! function(d, s, id) {
+        var js, fjs = d.getElementsByTagName(s)[0];
+        if (!d.getElementById(id)) {
+            js = d.createElement(s);
+            js.id = id;
+            js.src = 'https://weatherwidget.io/js/widget.min.js';
+            fjs.parentNode.insertBefore(js, fjs);
+        }
+    }(document, 'script', 'weatherwidget-io-js');
+</script> -->
+<script>
+    "use strict";
+
+    function __weatherwidget_init() {
+        var a = document.getElementsByClassName("weatherwidget-io"),
+            i = [];
+        if (0 !== a.length) {
+            for (var t = function(t) {
+                    var e = a[t],
+                        o = {};
+                    o.id = "weatherwidget-io-" + t, o.href = e.href, o.label_1 = e.getAttribute("data-label_1"), o.label_2 = e.getAttribute("data-label_2"), o.font = e.getAttribute("data-font"), o.icons = e.getAttribute("data-icons"), o.mode = e.getAttribute("data-mode"), o.days = e.getAttribute("data-days"), o.theme = e.getAttribute("data-theme"), o.basecolor = e.getAttribute("data-basecolor"), o.accent = e.getAttribute("data-accent"), o.textcolor = e.getAttribute("data-textcolor"), o.textAccent = e.getAttribute("data-textAccent"), o.highcolor = e.getAttribute("data-highcolor"), o.lowcolor = e.getAttribute("data-lowcolor"), o.suncolor = e.getAttribute("data-suncolor"), o.mooncolor = e.getAttribute("data-mooncolor"), o.cloudcolor = e.getAttribute("data-cloudcolor"), o.cloudfill = e.getAttribute("data-cloudfill"), o.raincolor = e.getAttribute("data-raincolor"), o.snowcolor = e.getAttribute("data-snowcolor"), o.windcolor = e.getAttribute("data-windcolor"), o.fogcolor = e.getAttribute("data-fogcolor"), o.thundercolor = e.getAttribute("data-thundercolor"), o.hailcolor = e.getAttribute("data-hailcolor"), o.dayscolor = e.getAttribute("data-dayscolor"), o.tempcolor = e.getAttribute("data-tempcolor"), o.desccolor = e.getAttribute("data-desccolor"), o.label1color = e.getAttribute("data-label1color"), o.label2color = e.getAttribute("data-label2color"), o.shadow = e.getAttribute("data-shadow"), o.scale = e.getAttribute("data-scale"), (r = document.getElementById(o.id)) && e.removeChild(r), i[o.id] = document.createElement("iframe"), i[o.id].setAttribute("id", o.id), i[o.id].setAttribute("class", "weatherwidget-io-frame"), i[o.id].setAttribute("title", "Weather Widget"), i[o.id].setAttribute("scrolling", "no"), i[o.id].setAttribute("frameBorder", "0"), i[o.id].setAttribute("width", "100%"), i[o.id].setAttribute("src", "https://weatherwidget.io/w/"), i[o.id].style.display = "block", i[o.id].style.position = "absolute", i[o.id].style.top = "0", i[o.id].onload = function() {
+                        i[o.id].contentWindow.postMessage(o, "https://weatherwidget.io")
+                    }, e.style.display = "block", e.style.position = "unset", e.style.height = "150px", e.style.padding = "0", e.style.overflow = "hidden", e.style.textAlign = "left", e.style.textIndent = "-299rem", e.appendChild(i[o.id])
+                }, e = 0, o = Math.min(a.length, 10); e < o; e++) {
+                var r;
+                t(e)
+            }
+            window.addEventListener("message", function(t) {
+                "https://weatherwidget.io" === t.origin && i[t.data.wwId] && i[t.data.wwId].parentNode && (i[t.data.wwId].style.height = t.data.wwHeight + "px", i[t.data.wwId].parentNode.style.height = t.data.wwHeight + "px")
+            })
+        } else setTimeout(__weatherwidget_init, 1500)
+    }
+    setTimeout(__weatherwidget_init, 100);
+</script><div id="fundoBanner">
+    <div class="container banner">
+        <div class="row row-banner">
+                            <div id="banner-carousel" class="carousel slide" data-ride="carousel">
+                                        <ol class="carousel-indicators">
+                                                    <li data-target="#banner-carousel" data-slide-to="0" class="active"></li>
+                                                    <li data-target="#banner-carousel" data-slide-to="1" class=""></li>
+                                                    <li data-target="#banner-carousel" data-slide-to="2" class=""></li>
+                                                    <li data-target="#banner-carousel" data-slide-to="3" class=""></li>
+                                            </ol>
+
+                    <div class="carousel-inner">
+                                                    <div class="item active" id="banner">
+                                <a href="">
+                                    <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/171023155755_canal_e_pr_jpg.jpg" title="Canal e Porto" class="img-responsive" alt="Canal e Porto">
+                                </a>
+                            </div>
+                                                    <div class="item " id="banner">
+                                <a href="">
+                                    <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/171023150342_site_prefeiturafotos77_1_jpg.jpg" title="Foto noturno" class="img-responsive" alt="Foto noturno">
+                                </a>
+                            </div>
+                                                    <div class="item " id="banner">
+                                <a href="">
+                                    <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/171023144610_foto_2_prainha_jpg.jpg" title="Prainha" class="img-responsive" alt="Prainha">
+                                </a>
+                            </div>
+                                                    <div class="item " id="banner">
+                                <a href="">
+                                    <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/171023143847_foto_1_jpg.jpg" title="Canal " class="img-responsive" alt="Canal ">
+                                </a>
+                            </div>
+                        
+                    </div>
+                </div>
+                        <div class="carousel-button-slider acessibilidade">
+                <a class="left-slider acessibilidade" href="#banner-carousel" data-slide="prev">
+                    <img src="https://www.portorico.pr.gov.br/assets/images/esquerda.svg" class="img-responsive">
+                </a>
+                <a class="right-slider acessibilidade" href="#banner-carousel" data-slide="next">
+                    <img src="https://www.portorico.pr.gov.br/assets/images/direita.svg" class="img-responsive">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <div class="controller-noticia">
+        <div class="t_noticias">
+            <h1 class="tituloNoticias">NOT&Iacute;CIAS</h1>
+            <div class="barra"></div>
+        </div>
+        <div class="noticias controle_noticias">
+            <div id="fundoDestaque">
+                <div class="container no-padding">
+                    <div class="row row-destaque">
+                        <div id="destaque-carousel" class="carousel slide" data-ride="carousel">
+                            <!-- <ol class="carousel-indicators">
+                                                                    <li data-target="#destaque-carousel" data-slide-to="0" class="active"></li>
+                                                                    <li data-target="#destaque-carousel" data-slide-to="1" class=""></li>
+                                                                    <li data-target="#destaque-carousel" data-slide-to="2" class=""></li>
+                                                                    <li data-target="#destaque-carousel" data-slide-to="3" class=""></li>
+                                                                    <li data-target="#destaque-carousel" data-slide-to="4" class=""></li>
+                                                            </ol> -->
+
+                            <div class="carousel-inner">
+                                                                    <div class="item active" id="destaque">
+                                        <a class="a-noticia" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483914">
+                                            <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/gd_231126150303_whatsapp_image_20261123_at_14_57_07_5_jpeg.jpeg" title="EDUCA&Ccedil;&Atilde;O DE PORTO RICO HOMENAGEIA PROFESSORAS DESTAQUES DO ANO DE 2026" class="img-responsive imgDestaque" alt="EDUCA&Ccedil;&Atilde;O DE PORTO RICO HOMENAGEIA PROFESSORAS DESTAQUES DO ANO DE 2026">
+                                            <div class="titulo-noticia">
+                                                <div class="controller-titulo">
+                                                    <p class="tituloultimas t-">EDUCA&Ccedil;&Atilde;O DE PORTO RICO HOMENAGEIA PROFESSORAS DESTAQUES DO ANO DE 2026</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                    <div class="item " id="destaque">
+                                        <a class="a-noticia" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368vfb0&id=1483800">
+                                            <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/gd_161126151914_whatsapp_image_20261109_at_09_36_00_jpeg.jpeg" title="PREFEITURA DE PORTO RICO REALIZA ENTREGA DE TELHAS PARA FAM&Iacute;LIAS" class="img-responsive imgDestaque" alt="PREFEITURA DE PORTO RICO REALIZA ENTREGA DE TELHAS PARA FAM&Iacute;LIAS">
+                                            <div class="titulo-noticia">
+                                                <div class="controller-titulo">
+                                                    <p class="tituloultimas t-">PREFEITURA DE PORTO RICO REALIZA ENTREGA DE TELHAS PARA FAM&Iacute;LIAS</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                    <div class="item " id="destaque">
+                                        <a class="a-noticia" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482931">
+                                            <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/gd_051026113153_infraaprova_jpg.jpg" title="NOVIDADE NA INFRAESTRUTURA: PROCESSOS AGORA S&Atilde;O 100% DIGITAIS!" class="img-responsive imgDestaque" alt="NOVIDADE NA INFRAESTRUTURA: PROCESSOS AGORA S&Atilde;O 100% DIGITAIS!">
+                                            <div class="titulo-noticia">
+                                                <div class="controller-titulo">
+                                                    <p class="tituloultimas t-">NOVIDADE NA INFRAESTRUTURA: PROCESSOS AGORA S&Atilde;O 100% DIGITAIS!</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                    <div class="item " id="destaque">
+                                        <a class="a-noticia" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482507">
+                                            <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/gd_090926161400_img1694_jpg.JPG" title="DESFILE DE  7 DE SETEMBRO EM PORTO RICO RE&Uacute;NE COMUNIDADE  EM CELEBRA&Ccedil;&Atilde;O  &Agrave; INDEPENDENCIA DO BRASIL" class="img-responsive imgDestaque" alt="DESFILE DE  7 DE SETEMBRO EM PORTO RICO RE&Uacute;NE COMUNIDADE  EM CELEBRA&Ccedil;&Atilde;O  &Agrave; INDEPENDENCIA DO BRASIL">
+                                            <div class="titulo-noticia">
+                                                <div class="controller-titulo">
+                                                    <p class="tituloultimas t-">DESFILE DE  7 DE SETEMBRO EM PORTO RICO RE&Uacute;NE COMUNIDADE  EM CELEBRA&Ccedil;&Atilde;O  &Agrave; INDEPENDENCIA DO BRASIL</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                                                    <div class="item " id="destaque">
+                                        <a class="a-noticia" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368vfb0&id=1482366">
+                                            <img loading="lazy" src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/gd_020926093246_whatsapp_image_20260902_at_08_53_54_2_jpeg.jpeg" title="CMEI CIRANDINHA REALIZA MOMENTO DE SOCIALIZA&Ccedil;&Atilde;O DE BOAS PR&Aacute;TICAS PEDAG&Oacute;GICAS " class="img-responsive imgDestaque" alt="CMEI CIRANDINHA REALIZA MOMENTO DE SOCIALIZA&Ccedil;&Atilde;O DE BOAS PR&Aacute;TICAS PEDAG&Oacute;GICAS ">
+                                            <div class="titulo-noticia">
+                                                <div class="controller-titulo">
+                                                    <p class="tituloultimas t-">CMEI CIRANDINHA REALIZA MOMENTO DE SOCIALIZA&Ccedil;&Atilde;O DE BOAS PR&Aacute;TICAS PEDAG&Oacute;GICAS </p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                                            </div>
+                        </div>
+                        <div class="carousel-button-slider acessibilidade" style="filter: invert(1);">
+                            <a class="left-slider acessibilidade" href="#destaque-carousel" data-slide="prev">
+                                <img src="https://www.portorico.pr.gov.br/assets/images/esquerda.svg" class="img-responsive">
+                            </a>
+                            <a class="right-slider acessibilidade" href="#destaque-carousel" data-slide="next">
+                                <img src="https://www.portorico.pr.gov.br/assets/images/direita.svg" class="img-responsive">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="controle_especiais">
+                                    <div class="card-noticia">
+                        <a class="link_especiais t-0" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481449">
+                                                        <img class="imgUltimas t-0 " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/160726155927_whatsapp_image_20260716_at_09_46_15_asssistencia_jpeg.jpeg" alt="CURSO DE EMPREENDEDORISMO RURAL">
+                            <div class="titulosUltimas">
+                                <p class="acessibilidade ultimasData t-0 ">Quinta-feira, 16 de julho de 2026</p>
+                                <p class="acessibilidade tituloUltimas t-0 ">CURSO DE EMPREENDEDORISMO RURAL</p>
+                                <p class="acessibilidade ultimasArtigo t-0 ">&nbsp;Assistencia Social...</p>
+                            </div>
+                        </a>
+                    </div>
+                                    <div class="card-noticia">
+                        <a class="link_especiais t-1" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368vfb0&id=1481166">
+                                                        <img class="imgUltimas t-1 " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/010726162237_whatsapp_image_20260520_at_16_25_16_jpeg.jpeg" alt="A&Ccedil;&Atilde;O SECRETARIA DE EDUCA&Ccedil;&Atilde;O-FORMA&Ccedil;&Atilde;O DOS PROFESSORES  DO MUNICIPIO EM RELA&Ccedil;&Atilde;O A EDUCA&Ccedil;&Atilde;O SOCIOEMOCIONAL">
+                            <div class="titulosUltimas">
+                                <p class="acessibilidade ultimasData t-1 ">Quarta-feira, 01 de julho de 2026</p>
+                                <p class="acessibilidade tituloUltimas t-1 ">A&Ccedil;&Atilde;O SECRETARIA DE...</p>
+                                <p class="acessibilidade ultimasArtigo t-1 ">A&Ccedil;&Atilde;O SECRETARIA...</p>
+                            </div>
+                        </a>
+                    </div>
+                                    <div class="card-noticia">
+                        <a class="link_especiais t-2" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368vfb0&id=1480888">
+                                                        <img class="imgUltimas t-2 " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/220626160050_aviso_assistencia_jpeg.jpeg" alt=" AVISO ASSIST&Ecirc;NCIA SOCIAL">
+                            <div class="titulosUltimas">
+                                <p class="acessibilidade ultimasData t-2 ">Segunda-feira, 22 de junho de 2026</p>
+                                <p class="acessibilidade tituloUltimas t-2 "> AVISO ASSIST&Ecirc;NCIA SOCIAL</p>
+                                <p class="acessibilidade ultimasArtigo t-2 ">&nbsp;Informamos que a...</p>
+                            </div>
+                        </a>
+                    </div>
+                                    <div class="card-noticia">
+                        <a class="link_especiais t-3" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368vfb0&id=1480813">
+                                                        <img class="imgUltimas t-3 " src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/180626160654_whatsapp_image_20260612_at_11_17_34_jpeg.jpeg" alt=" CMEI CIRANDINHA PROMOVE OFICINAS DO BRINCAR E FORTALECE A PARCERIA ENTRE FAM&Iacute;LIA E ESCOLA">
+                            <div class="titulosUltimas">
+                                <p class="acessibilidade ultimasData t-3 ">Quinta-feira, 18 de junho de 2026</p>
+                                <p class="acessibilidade tituloUltimas t-3 "> CMEI CIRANDINHA PROMOVE OFICINAS DO...</p>
+                                <p class="acessibilidade ultimasArtigo t-3 ">CMEI CIRANDINHA PROMOVE...</p>
+                            </div>
+                        </a>
+                    </div>
+                            </div>
+        </div>
+    </div>
+</div><!-- <div class="fundo-banner-rodape">
+    <div class="container no-padding">
+        <div class="img-controle">
+            <a class="link-banner-rodape" href="https://www.portorico.pr.gov.br/index.php?sessao=b054603368b1b0&id=534" target="_blank">
+                <img class="img-banner-rodape" src="https://www.portorico.pr.gov.br/assets/images/baner-rodape.png" alt="img-banner">
+            </a>
+        </div>
+    </div>
+</div> -->
+
+
+
+
+<div class="fundo-mapa">
+    <div class="container no-padding">
+        <div class="controle-mapa">
+            <div class="mapa">
+                <iframe class="mapa-frame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4459.511794302532!2d-53.26988872386148!3d-22.7750992331796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x948db12eef965f2b%3A0x36caea0cb5ff122f!2sPrefeitura%20Municipal%20de%20Porto%20Rico!5e1!3m2!1spt-BR!2sbr!4v1695067988732!5m2!1spt-BR!2sbr" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <!-- <div id="fotos" class="carousel slide" data-ride="carousel">
+                                <ol class="carousel-indicators">
+                                            <li data-target="#fotos" data-slide-to="0" class="active"></li>
+                                                <li data-target="#fotos" data-slide-to="1" class=""></li>
+                                                <li data-target="#fotos" data-slide-to="2" class=""></li>
+                                        </ol>
+                <div class="carousel-inner">
+                                        <div class="item active" id="foto">
+                        <a href="http://ingainformatica.com.br/portorico/www//index.php?sessao=b054603368ppb0">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/140217110916_vista_aerea_19_jpg.jpg" title="" class="img-responsive" alt="">
+                        </a>
+                    </div>
+                                        <div class="item " id="foto">
+                        <a href="http://ingainformatica.com.br/portorico/www//index.php?sessao=b054603368ppb0">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/140217110902_vista_aerea_18_jpg.jpg" title="" class="img-responsive" alt="">
+                        </a>
+                    </div>
+                                        <div class="item " id="foto">
+                        <a href="http://ingainformatica.com.br/portorico/www//index.php?sessao=b054603368ppb0">
+                            <img src="https://www.controlemunicipal.com.br/inga/sistema/imagens/12023/140217110850_vista_aerea_17_jpg.jpg" title="" class="img-responsive" alt="">
+                        </a>
+                    </div>
+                    
+                </div>
+
+            </div> -->
+        </div>
+    </div>
+</div>    </div>
+    <footer>
+        <div class="fundo_rodape acessibilidade">
+    <div class="container container-informacoes no-padding acessibilidade">
+        <div class="info_rodape acessibilidade">
+            <img class="img_rodape" src="https://www.portorico.pr.gov.br/assets/images/logo_rodape.png" alt="logo">
+            <div class="informacoes acessibilidade">
+                <div class="informacoes_relogio">
+                    <img src="https://www.portorico.pr.gov.br/assets/images/relogio.svg" alt="" class="img-info"><span class="acessibilidade infos">Hor&aacute;rio de Atendimento: Segunda a Sexta-Feira, das 08h00 &agrave;s 12h00 e das 13h00 &agrave;s 17h00</span>
+                </div>
+                <div class="informacoes_geral acessibilidade">
+                    <div class="info">
+                        <img src="https://www.portorico.pr.gov.br/assets/images/ponto.svg" alt="" class="img-info"><span class="infos acessibilidade">Av. Jo&atilde;o Carraro, 557</span>
+                    </div>
+                    <div class="info">
+                        <img src="https://www.portorico.pr.gov.br/assets/images/telefone.svg" alt="" class="img-info"><span class="infos acessibilidade">(44) 3427-1223/ (44)3427-1791</span>
+                    </div>
+                    <div class="info">
+                        <img src="https://www.portorico.pr.gov.br/assets/images/envolope.svg" alt="" class="img-info"><span class="infos acessibilidade">prefeitura@portorico.pr.gov.br</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="linha-separdor"></div>
+
+    <div class="container container-mapa-site no-padding acessibilidade">
+        <div class="mapa-site acessibilidade">
+            <a class="link-mapa" style="text-decoration: none;" href="https://www.portorico.pr.gov.br/index.php?sessao=115499dbbbma11" target="_blank">
+                <img src="https://www.portorico.pr.gov.br/assets/images/mapa_site.svg" alt="" class="img-mapa">
+                <span class="titulo-mapa acessibilidade">MAPA DO SITE</span>
+            </a>
+            <div class="atualizacao-rodape">
+                <div>
+                    <span  class="horario-rodape acessibilidade">&Uacute;ltima atualiza&ccedil;&atilde;o do site: 03/12/2026 16:56:32</span>
+                </div>
+            </div>
+
+            <div class="logo-inga">
+                <a href="http://ingadigital.com.br/" target="_blank">
+                    <img src="https://www.portorico.pr.gov.br/assets/images/logo_inga.svg" alt="" class="img-inga">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>    </footer>
+    <!-- JAVASCRIPT DO SITE -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.portorico.pr.gov.br/assets/js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://www.controlemunicipal.com.br/site/geral/js/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"
+        integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous">
+    </script>
+    <script type="text/javascript" src="https://www.portorico.pr.gov.br/assets/js/main.js"></script>
+    <!-- JAVASCRIPT DO SITE -->
+
+    <!-- JS DE CONFIG CDNS -->
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/alertifyjs/1.10.0/alertify.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.0.0-beta.3/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.iframetracker/1.1.0/jquery.iframetracker.min.js">
+    </script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js">
+    </script>
+    <!-- JS DE CONFIG CDNS -->
+    <!-- <script type="text/javascript" src="https://www.portorico.pr.gov.br/assets/flash/js/jquery.flashy.min.js"></script>
+    <script type="text/javascript" src="https://www.portorico.pr.gov.br/assets/flash/js/jquery.flashy.js"></script>
+    <script type="text/javascript" src="https://www.portorico.pr.gov.br/assets/flash/js/main.js"></script> -->
+    <script src="https://www.portorico.pr.gov.br/cookie/caixa.js"></script>
+    <script src="https://www.portorico.pr.gov.br/assets/js/animacao.js"></script>
+    <script src="https://www.portorico.pr.gov.br/assets/js/bootstrap-dropdownhover.min.js"></script>
+
+    <!-- SCRIPT DO MODAL -->
+    <script type="text/javascript">
+    $(document).ready(function() {
+        $('#popup-modal_2').modal('show');
+        $('#popup-modal_1').modal('show');
+    });
+    </script>
+    <!-- SCRIPT DO MODAL -->
+
+    <!-- SCRIPT DE BARRA DE PESQUISA -->
+    <script>
+    function openNav() {
+        document.getElementById("pesquisa").style.height = "100%";
+    }
+
+    function closeNav() {
+        document.getElementById("pesquisa").style.height = "0%";
+    }
+    </script>
+    <!-- SCRIPT DE BARRA DE PESQUISA -->
+
+
+    <script>
+    $(function() {
+        // This will select everything with the class smoothScroll
+        // This should prevent problems with carousel, scrollspy, etc...
+        $('.smoothScroll').click(function() {
+            if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location
+                .hostname == this.hostname) {
+                var target = $(this.hash);
+                target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+                if (target.length) {
+                    $('html,body').animate({
+                        scrollTop: target.offset().top
+                    }, 1000); // The number here represents the speed of the scroll in milliseconds
+                    return false;
+                }
+            }
+        });
+    });
+
+    // Change the speed to whatever you want
+    // Personally i think 1000 is too much
+    // Try 800 or below, it seems not too much but it will make a difference
+    </script>
+
+    <!-- ACESSIBILIDADE -->
+    <script type="text/javascript" src="https://www.portorico.pr.gov.br/assets/js/alterar-contraste.js"></script>
+    <script src="https://www.portorico.pr.gov.br/assets/js/fonte.js"></script>
+    <!-- ACESSIBILIDADE -->
+</body>
+<!-- <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script> -->
+
+</html>

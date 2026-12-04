@@ -1,0 +1,1964 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+    <link href="/site/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Prefeitura Municipal de Cap&#227;o do Cip&#243; - RS</title>
+		<meta name="description" content="Prefeitura Municipal de Cap&#227;o do Cip&#243; - RS" />
+		<meta name="keywords" content="Prefeitura Municipal de Cap&#227;o do Cip&#243; - RS, Prefeitura, rs.gov.br, abase, camara">
+    <meta name="robots" content="index,follow">
+
+    <link rel="shortcut icon" href="../../../Arquivos/440/brasao.png" type="image/png" />
+
+    <!-- Custom CSS -->
+    <link href="/site/Layout/css/custom.css" rel="stylesheet">
+    <!-- Color CSS -->
+    <link href="../../../Arquivos/440/custom.css" rel="stylesheet">
+    <!-- Mega Menu -->
+    <link href="/site/Layout/css/mega-menu.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="/site/Layout/css/bootstrap-theme.min.css" rel="stylesheet">
+    <!-- Materialize CSS -->
+    <link href="/site/Layout/css/materialize.css" rel="stylesheet">
+    
+    <!-- Font Awesome 7.1.0 -->
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/all.min.css" />
+	<link rel="stylesheet" href="/site/Layout/2025/fontawesome/css/v4-shims.min.css" />
+		
+	<!-- CSS do Slick -->
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Owl Slider -->
+    <link href="/site/Layout/css/owl.slider.css" rel="stylesheet">
+    <!-- Abase -->
+    <link href="/site/Layout/css/abase.css" rel="stylesheet">
+    <!-- Pretty Photo -->
+    <link href="/site/Layout/css/prettyPhoto.css" rel="stylesheet" />
+    <link href="/site/Layout/css/vendors.css" type="text/css" rel="stylesheet">
+    <!-- Map Open Street View-->
+    <link href="/site/Layout/mapsOpen/leaflet.css" rel="stylesheet">
+
+    <script src="/site/Layout/js/jquery-1.11.2.min.js"></script>
+    <script src="/site/Layout/js/jquery.prettyPhoto.js"></script>
+    <script src="/site/Layout/mapsOpen/leaflet.js"></script>
+    <script src="/site/Scripts/mascaras.js"></script>
+    <script src="/site/Scripts/mask.js"></script>
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+<script>
+  (function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,"script","https://www.google-analytics.com/analytics.js","ga");
+
+  ga("create", "UA-98880668-33", "auto");
+  ga("send", "pageview");
+
+</script>    <style>
+        #salvaContraste {
+            color: black;
+            height: 40px !important;
+            margin-left: 20px !important;
+        }
+
+        .searchBox {
+            padding: 0.05cm;
+        }
+    </style>
+</head>
+<body>
+
+    <!--  .searchBox { width: 50%; } -->
+    <!-- Main Wrapper Start -->
+    <div id="wrapper" class="wrapper">
+
+        <!-- Header Start -->
+        <div id="cp-header" class="cp-header">
+            <!-- BARRA DE ACESSIBILIDADE -->
+            <div class="cp-topbar" id="topo">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12 col-md-6 col-lg-5" style="padding-right:0px !important; padding-left: 0px !important">
+                            <ul class="toplinks">
+                                <li st class="waves-button" onclick="rolar('conteudo');"><a href="javascript:void(0);"><i class="fa fa-folder-o"></i> Ir para conteúdo</a></li>
+                                <li class="waves-button" onclick="rolar('menu');"><a href="javascript:void(0);"><i class="fa fa-bars "></i> Ir para menu</a></li>
+                                <li class="waves-button" onclick="rolar('footer');"><a href="javascript:void(0);"><i class="fa fa-angle-double-down"></i> Ir para rodapé</a></li>
+                                <li class="waves-button"><a href="http://www.vlibras.gov.br/" target="_blank"><i class="fa fa-hand-paper-o"></i> Libras</a></li>
+								<li class="waves-button" id="botaoAlternar"><a><i class="fa fa-eye"></i> Leitor</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-xs-3 col-sm-2 col-md-1" style="padding-right:0px !important; padding-left: 20px !important">
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="aumenta_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-plus"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="col-xs-6 col-sm-6 col-md-6">
+                                <ul class="toplinks">
+                                    <li class="waves-button" id="reduz_fonte" style="font-size:10px;"><a href="javascript:void(0);"> A <i class="fa fa-minus"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!--    <div class="col-xs-6 col-sm-6 col-md-5" style="padding-right:0px !important; padding-left: 0px !important">-->
+                        <div class="col-xs-9 col-sm-7 col-md-4" style="padding-right:0px !important; padding-left: 20px !important">
+                            <ul class="toplinks">
+                                <li class="waves-button" id="altocontraste"><a href="javascript:void(0);">ALTO CONTRASTE</a></li>
+                                    <li class="waves-button"><a href="/painel" target="_blank">ACESSO RESTRITO</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-2 col-md-1 col-lg-2 right" style="padding-right:0px !important; padding-left: 0px !important">
+                            <div class="searchBox">
+                                <form action="/site/Busca/Index" id="cse-search-box2">
+                                    <input type="hidden" name="cx" value="002068025997486153223:6fgckk7n3b0">
+                                    <input type="hidden" name="ie" value="UTF-8">
+
+                                    <!-- Pesquisa Google -->
+                                    <table>
+                                        <tr>
+                                            <td style="color: #000;">
+                                                <input class="input_pesquisa_google" type="text" placeholder="Buscar com Google" name="q" size="15" style="border-style: double;font-family: sans-serif;border-radius: 2px;border-width: 1px;border-color: #E8E8E8;padding: 0px;">
+                                            </td>
+                                            <td>
+                                                <input type="submit" name="sa" value="Ir" style="border: 1px double; padding-top: 2px; padding-bottom: 2px; padding-left: 15px; padding-right: 15px; margin-left: 5px; border-radius: 2px;">
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                </form>
+                            </div>
+                        </div>
+                        <!--   </div>-->
+
+
+                    </div>
+                </div>
+            </div>
+            <!-- FIM BARRA DE ACESSIBILIDADE -->
+            <!-- CABEÇALHO PREFITURA -->
+            <div class="cp-logo-row" style="padding:15px 0;">
+                <div class="container">
+                    <div class="row">
+                                <div class="col-md-2">
+                        <div class="logo">
+                            <a href="http://capaodocipo.rs.gov.br/site">
+                                <img class="brasao" src="/site/Brasoes/440/cabecalho.png" alt="Prefeitura Municipal de Cap&#227;o do Cip&#243; - RS">
+                            </a>
+                        </div>
+                    </div>					
+                            <div class="col-md-10">
+                    <div class="col-md-12 no-padding">
+                        <h1 class="pull-right">Prefeitura Municipal de Cap&#227;o do Cip&#243; - RS</h1>
+                    </div>
+
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+                                 Endereço: Rua Catarino Garcia dos Santos, 374, Centro, Cap&#227;o do Cip&#243;. CEP: 97753-000
+                        </h4>
+
+                    </div>
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <h4 class="pull-right" style="font-size: 14px; font-weight: normal;">
+
+
+
+
+                                 Horário de Atendimento: Segunda-feira a quinta-feira: 08h &#224;s 12h e 13h &#224;s 17h. Sexta-feira: 08h &#224;s 14h, sem intervalo ao meio-dia.
+
+                                 Telefone: (55) 933004037
+                        </h4>
+							
+
+                    </div>
+
+				
+                    <div class="col-xs-12 cp-topsocial no-padding">
+                        <ul class="pull-right margin-off no-padding">
+							
+							<!-- covid mauricio 
+-->
+							                                <li class="">
+                                    <a href="https://paineis.tcers.tc.br/extensions/licitacon/mapa.html" target="_blank"><img src="/site/Layout/images/obras2.png" /></a>
+                                </li>
+                                                                                                                                                                                                                                                                                            <!-- <li class="">
+                                    <a href="https://www.devolveicms.rs.gov.br/inicial" target="_blank"><img id="DevolveIcms" src="~/Layout/images/DEVOVEICMS.png" style="height:40px !important; margin-left:20px !important" /></a>
+                                </li> -->
+                                    <li class="">
+                                        <a href="/site/sic" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/acesso a informação.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+                                    <li class="">
+                                        <a href="/site/faleconosco" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/faleConosco.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                    </li>
+
+                                                            <li class="">
+                                    <a href="https://portal.tce.rs.gov.br/aplicprod/f?p=50500:1" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Licitacon.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                </li>
+														                                                                    <li class="">
+                                            <a href="https://sistema.ouvidorias.gov.br/publico/RS/Cap%C3%A3odoCip%C3%B3/Manifestacao/RegistrarManifestacao" target="_blank"><img src="/site/Layout/images/gallery/EOuv.png" style="height:40px !important; margin-left:20px !important;" /></a>
+                                        </li>
+                                    <li class="">
+                                        <a href="/site/ouvidoria" target="_blank"><img id="salvaContraste" src="/site/Layout/images/gallery/Ouvidoria75.png" style="height:40px !important; margin-left:5px !important;" /></a>
+                                    </li>
+
+                                <li class=""><a href="https://www.facebook.com/prefeituramunicipaldecapaodocipo" target="_blank"><i id="salvaContraste" class="fa fa-facebook" style="height:40px !important; margin-left:5px !important;"></i></a></li>
+                                                                                                                    <li class=""><a href="https://www.instagram.com/prefeituradecapaodocipo/" target="_blank"><i id="salvaContraste" class="fa fa-instagram" style="height:40px !important; margin-left:5px !important;"></i></a></li>
+                                                    </ul>
+
+                    </div>
+                </div>
+                <!-- FIM col-md-10 -->
+            </div>
+        </div>
+    </div>
+    <!-- FIM CABEÇALHO PREFITURA -->
+    <!-- Mega Menu Start -->
+    <div class="cp-megamenu" id="menu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="cp-mega-menu">
+                        <label for="mobile-button"><i class="fa fa-bars"></i></label>
+                        <!-- mobile click button to show menu -->
+                        <input id="mobile-button" type="checkbox">
+                        <ul class="collapse main-menu">
+                            <!-- Brasão menor quando rola a pag
+                            <li class="slogo">
+                                <a href="javascript:void(0);" onclick="rolar('topo');">
+                                    <img src="~/Brasoes/440/menu.png" alt="">
+                                </a>
+                            </li>
+                                -->
+
+                            <li>
+                                <a href="http://capaodocipo.rs.gov.br/site">
+                                    Início
+                                </a>
+                            </li>
+
+							
+                                <li>
+                                    <a href="javascript:void(0);">ExpoCip&#243;</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                   <a href="/site/conteudos/2928-aberturaoficialda6&#170;expocipo" target="_blank">
+														6ª Expocipó
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/conteudos/2927-1&#176;-casamento-coletivo">
+                                                                    1° Casamento Coletivo
+                                                                </a>
+                                                                <a href="/site/conteudos/2932-expositores-6-expocipo">
+                                                                    Expositores 6ª Expocipó
+                                                                </a>
+                                                                <a href="/site/conteudos/2926-ix-festcancao">
+                                                                    IX Festcanção
+                                                                </a>
+                                                                <a href="/site/conteudos/2934-palestra">
+                                                                    Palestra
+                                                                </a>
+                                                                <a href="/site/conteudos/2925-parque-de-exposicoes-amandio-alcantara">
+                                                                    Parque de Exposições Amândio Alcântara 
+                                                                </a>
+                                                                <a href="/site/conteudos/2924-reuniao-de-prefeitos">
+                                                                    Reunião de prefeitos
+                                                                </a>
+                                                                <a href="/site/conteudos/2933-shows">
+                                                                    Shows
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														6ª Expocipó
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/eventos" target="_blank">
+                                                                    Abertura oficial da 6ª Expocipó
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														 7ª ExpoCipó
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6692-pconvite-n" target="_blank">
+                                                                    Convite na capital para a 7° ExpoCipó
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6695-pexpositoresp" target="_blank">
+                                                                    Expositores 
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6699-pfest-canc" target="_blank">
+                                                                    Fest canção e palestras
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6691-planccedil" target="_blank">
+                                                                    Lançamento da 7° ExpoCipó
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6693-pprotocolo" target="_blank">
+                                                                    Protocolo de abertura da 7° ExpoCipó
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6694-pshowsp" target="_blank">
+                                                                    Shows 
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6696-pveloterrap" target="_blank">
+                                                                    Veloterra
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6700-p8ordf-expocipoacutep" target="_blank">
+														8ª ExpoCipó
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://capaodocipo.rs.gov.br/site/noticias/expocipo/907265-planccedilamento-da-8ordf-expocipoacutep" target="_blank">
+                                                                    Lançamento da 8° ExpoCipó
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Munic&#237;pio</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/544-pgabinetep" target="_blank">
+                                                            Gabinete
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/542-phistoacuteriap" target="_blank">
+                                                            História
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Secretarias</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/534-psecretaria-de-agricultura-e-pecuaacuteriap" target="_blank">
+                                                            Secretaria de Agricultura e Pecuária
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/535-psecretaria-de-desenvolvimento-social-e-habitaccedilatildeop" target="_blank">
+                                                            Secretaria de Desenvolvimento Social e Habitação
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/536-psecretaria-de-educaccedilatildeop" target="_blank">
+                                                            Secretaria de Educação
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/537-psecretaria-de-fazendap" target="_blank">
+                                                            Secretaria de Fazenda
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/533-psecretaria-de-gestatildeo-e-planejamentop" target="_blank">
+                                                            Secretaria de Gestão e Planejamento
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/539-psecretaria-de-obrasp" target="_blank">
+                                                            Secretaria de Obras
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/540-psecretaria-de-sauacutedep" target="_blank">
+                                                            Secretaria de Saúde
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/538-psecretari" target="_blank">
+                                                            Secretaria do Meio Ambiente
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Conselhos</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="" target="_blank">
+                                                            Conselho Municipal de Desporto - CMD
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                   <a href="https://www.capaodocipo.rs.gov.br/site/Noticias" target="_blank">
+														Conselho Municipal de Educação
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/conteudos/2907-leis-e-resolucoes">
+                                                                    LEIS E RESOLUÇÕES
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														Conselho Tutelar
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/conteudos/3055-pconselho-tutelarp">
+                                                                    <p>Conselho Tutelar</p>
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Contatos</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="/site/conteudos/541-pdados-cadastraisp">
+                                                            <p>Dados Cadastrais</p>
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="/site/conteudos/543-ptelefones-uacuteteisp">
+                                                            <p>Telefones &Uacute;teis</p>
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">SERVI&#199;OS</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                   <a href="" target="_blank">
+														Transporte Escolar
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/conteudos/3053-dados-do-transporte-escolar-2019">
+                                                                    Dados do Transporte Escolar 2019
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														Transporte Universitário
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="/site/conteudos/3054-dados-transp-universitario-2019">
+                                                                    Dados Transp. Universitário 2019
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">RPPS-CIP&#211;</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                   <a href="" target="_blank">
+														Comitê de Investimentos
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=130&amp;busca=" target="_blank">
+                                                                    Atas - Comitê de Investimentos
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=131&amp;busca=" target="_blank">
+                                                                    Certificação - Comitê de Investimentos
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=132&amp;busca=" target="_blank">
+                                                                    Portarias do Comitê de Investimentos
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														Conselho Municipal de Previdência
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=133&amp;busca=" target="_blank">
+                                                                    Atas de Reuniões Deliberativas
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=151&amp;busca=" target="_blank">
+                                                                    Certificações dos Membros do Conselho de Previdência
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=152&amp;busca=" target="_blank">
+                                                                    Portarias de Nomeações do Conselho Municipal de Previdência Social
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6326-prppsp" target="_blank">
+                                                            E-mail institucional
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														Financeiro RPPS
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=134&amp;busca=" target="_blank">
+                                                                    Avaliação Atuarial - RPPS
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=136&amp;busca=" target="_blank">
+                                                                    Conjuntura Econômica e Financeira - RPPS
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=137&amp;busca=" target="_blank">
+                                                                    Credenciamento - RPPS
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=139&amp;busca=" target="_blank">
+                                                                    CRP - Certificado de Regularidade Previdenciária 
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=140&amp;busca=" target="_blank">
+                                                                    DAIR - Demonstrativo das Aplicações e Investimentos dos Recursos
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=141&amp;busca=" target="_blank">
+                                                                    DIPR - Demonstrativo de Informações Previdenciárias de Repasses
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=23695&amp;busca=" target="_blank">
+                                                                    DPIN - Demonstrativo das Políticas de Investimento 
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=142&amp;busca=" target="_blank">
+                                                                    DRAA - Demonstrativo de Resultados de Análise Atuarial
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=143&amp;busca=" target="_blank">
+                                                                    Política de Investimentos - RPPS
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=144&amp;busca=" target="_blank">
+                                                                    Prestação de Contas - Financeiro RPPS
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=316&amp;busca=" target="_blank">
+                                                                    Relatório de Aplicação e Resgate - APR
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														Gestão e Atos Administrativos - RPPS
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=147&amp;busca=" target="_blank">
+                                                                    Cronograma de Pagamentos Inativos RPPS
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=148&amp;busca=" target="_blank">
+                                                                    Cronograma de Reuniões 
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=314&amp;busca=" target="_blank">
+                                                                    Portarias - Gestão Administrativa e Financeira do RPPS
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														Leigislação - RPPS
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=145&amp;busca=" target="_blank">
+                                                                    Leis RPPS
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_self">
+														Transparência
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=313&amp;busca=" target="_blank">
+                                                                    Audiência Pública RPPS
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=332&amp;busca=" target="_blank">
+                                                                    Balanços Anuais RPPS
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=146&amp;busca=" target="_blank">
+                                                                    Informativo Financeiro
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=23674&amp;busca=" target="_blank">
+                                                                    Regras de Aposentadoria Lei Municipal nº 937/2019
+                                                                </a>
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=315&amp;busca=" target="_blank">
+                                                                    Relatório de Gestão - RPPS
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">SA&#218;DE</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                   <a href="" target="_blank">
+														BOLETIM COVID-19
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/3248-boletim-epidemiologico-atualizado-periodicamente" target="_self">
+                                                                    BOLETIM EPIDEMIOLÓGICO
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=258&amp;busca=" target="_self">
+                                                            PAS - PROGRAMAÇÃO ANUAL DE SAÚDE
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=259&amp;busca=" target="_self">
+                                                            PMS - PLANO MUNICIPAL DE SAÚDE
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=260&amp;busca=" target="_self">
+                                                            RAG - RELATÓRIO ANUAL DE GESTÃO
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=23706&amp;busca=" target="_blank">
+                                                            RDQA - Relatório Detalhado do Quadrimestre Anterior
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                   <a href="" target="_blank">
+														VACINAÇÃO COVID-19
+													</a>
+                                                    <i class="fa fa-angle-right"></i>
+                                                    <ul class="drop-down one-column hover-expand">
+                                                                <a href="https://www.bio.fiocruz.br/index.php/br/produtos/vacinas/covid-19-recombinante" target="_blank">
+                                                                    Vacina Covid-19 Bio-Manguinhos FIOCRUZ - site oficial
+                                                                </a>
+                                                                <a href="https://portal.fiocruz.br/vacina-covid19-contratos-e-documentos" target="_blank">
+                                                                    Vacina Covid-19 Fundação Oswaldo Cruz - site oficial
+                                                                </a>
+                                                                <a href="https://vacinacovid.butantan.gov.br" target="_blank">
+                                                                    Vacina Covid-19 Instituto Butantã - site oficial
+                                                                </a>
+                                                                <a href="https://www.janssen.com/brasil/" target="_blank">
+                                                                    Vacina Covid-19 Janssen Brasil - site oficial
+                                                                </a>
+                                                                <a href="https://www.pfizer.com.br" target="_blank">
+                                                                    Vacina Covid-19 Pfizer - site oficial
+                                                                </a>
+                                                    </ul>
+                                            </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0);">Calend&#225;rio de eventos</a>
+                                    <ul class="drop-down one-column hover-fade">
+
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/noticias/cultura/896754-pcalendaacuterio-de-eventosp" target="_blank">
+                                                            Calendário de eventos 2025
+                                                        </a>
+                                            </li>
+                                            <li>
+                                                        <a href="https://www.capaodocipo.rs.gov.br/site/noticias/educacao/907156-pcalendaacuterio-do-ano-letivo-2026p" target="_blank">
+                                                            Calendário de eventos 2026
+                                                        </a>
+                                            </li>
+                                    </ul>
+                                </li>
+                            <li class="search-bar">
+                                <i class="fa fa-search"></i>
+                                <ul class="" style="margin-top: 20px;">
+                                    <li>
+                                        <form method="get" action="/site/Pesquisa/Index">
+                                            <table>
+                                                <tr>
+                                                    <td>
+                                                        <input type="text" name="q" placeholder="Faça sua pesquisa aqui" required="required">
+                                                    </td>
+                                                    <td>
+                                                        <input type="submit" value="Pesquisar">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </form>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Mega Menu End -->
+</div>
+<!-- Header End -->
+<!-- Main Featured Slider -->
+    <div class="cp-banner-container">
+        <div class="owl-carousel owl-theme full-news-slider">
+
+                        <div class="item">
+                            <a href="#"><img class="banner" src="https://sp1-object.adentro.com.br/sites/440/Indefinido/2175732/q45ff8bub8jevmy44i87_Semnome1920x410px3.png" alt="Prefeitura Municipal de Cap&#227;o do Cip&#243; - RS"></a>
+                        </div>
+
+        </div>
+    </div>
+
+<!-- Main Featured End -->
+<!-- Main Content Start -->
+<div class="main-content" id="conteudo">
+
+    
+    <section>
+        
+
+
+
+
+
+
+
+
+
+    <div class="rowabase r-0">
+        <div class="container">
+
+
+
+        </div>
+    </div>
+    <div class="rowabase r-1">
+        <div class="container">
+
+
+
+<!-- _NoticiasOK -->
+
+        <div class="col-sm-12 col-md-8 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                    <h2>Notícias</h2>
+                </div>
+                <div class="loadmore-holder-right section-title-center"> <a class="loadmore-right waves-effect waves-button" href="/site/Noticias">+ Notícias </a> </div>
+            </div>
+            <ul class="grid">
+
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/arrecadacao/915897-pspan-style&quot;font-size-12pt&quot;&#128218;-educaccedilatildeo-fiscal-conscientizar-desde-a-infacircnciaspanp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/440/Noticias/2199858/3nurkytsclimqnoi9wdy_WhatsApp_Image_2026-12-02_at_12.50.22_1.jpeg" alt="&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&#128218; EDUCA&amp;Ccedil;&amp;Atilde;O FISCAL: CONSCIENTIZAR DESDE A INF&amp;Acirc;NCIA!&lt;/span&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/arrecadacao">ARRECADA&#199;&#195;O</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/arrecadacao/915897-pspan-style&quot;font-size-12pt&quot;&#128218;-educaccedilatildeo-fiscal-conscientizar-desde-a-infacircnciaspanp">
+                                                      <p><span style="font-size: 12pt;">📚 EDUCA&Ccedil;&Atilde;O FISCAL: CONSCIENTIZAR DESDE A INF&Acirc;NCIA!</span></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 03/12/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/educacao/915458-pportaria-4302026p');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/440/Noticias/2195335/x9t54hkv0oobawyljoed_PORTARIA_430-2026.pdf" alt="&lt;p&gt;PORTARIA 430/2026&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-spring-green waves-effect waves-button" href="/site/noticias/educacao">EDUCA&#199;&#195;O</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/educacao/915458-pportaria-4302026p">
+                                                      <p>PORTARIA 430/2026</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 18/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/arrecadacao/915244-pemspan-style&quot;font-size-12pt&quot;&#127881;-nota-fiscal-gauacutecha-ndash-ganhadora-de-outubrospanemp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/440/Noticias/2191311/htfkw3k41epk2ruzyrfp_WhatsApp_Image_2026-11-11_at_09.02.47.jpeg" alt="&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&#127881; Nota Fiscal Ga&amp;uacute;cha &amp;ndash; Ganhadora de Outubro!&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/arrecadacao">ARRECADA&#199;&#195;O</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/arrecadacao/915244-pemspan-style&quot;font-size-12pt&quot;&#127881;-nota-fiscal-gauacutecha-ndash-ganhadora-de-outubrospanemp">
+                                                      <p><em><span style="font-size: 12pt;">🎉 Nota Fiscal Ga&uacute;cha &ndash; Ganhadora de Outubro!</span></em></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 11/11/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/gestao/914856-pcadastro-reserva-cursos-carreta-do-saberp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/440/Noticias/2186836/f3n4etmq15h8va9g6noz_FOLDER.jpg" alt="&lt;p&gt;CADASTRO RESERVA CURSOS CARRETA DO SABER&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-purple waves-effect waves-button" href="/site/noticias/gestao">Gest&#227;o</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/gestao/914856-pcadastro-reserva-cursos-carreta-do-saberp">
+                                                      <p>CADASTRO RESERVA CURSOS CARRETA DO SABER</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 27/10/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/arrecadacao/914757-pstrongspan-style&quot;font-size-12pt&quot;&#127881;-accedilatildeo-premiada-ndash-2ordm-semestre-de-2026-&#128717;️&#128176;spanstrongp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/440/Noticias/2185585/d8uqocg8hludlmuh040z_Acao_Premiada_Valorize_o_Comercio_Local.png" alt="&lt;p&gt;&lt;strong&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&#127881; A&amp;Ccedil;&amp;Atilde;O PREMIADA &amp;ndash; 2&amp;ordm; SEMESTRE DE 2026 &#128717;️&#128176;&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/arrecadacao">ARRECADA&#199;&#195;O</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/arrecadacao/914757-pstrongspan-style&quot;font-size-12pt&quot;&#127881;-accedilatildeo-premiada-ndash-2ordm-semestre-de-2026-&#128717;️&#128176;spanstrongp">
+                                                      <p><strong><span style="font-size: 12pt;">🎉 A&Ccedil;&Atilde;O PREMIADA &ndash; 2&ordm; SEMESTRE DE 2026 🛍️💰</span></strong></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 23/10/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/desenvolvimento-social/914702-prefeitura-de-capao-do-cipo-mobilizou-esforcos-e-prestou-auxilio-as-familias-atingidas-pelo-temporal-de-granizo');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/440/Noticias/2184990/crt4xo44u9uj6lt8nxla_Juntos_Superamos_o_Temporal.png" alt="Prefeitura de Cap&#227;o do Cip&#243; mobilizou esfor&#231;os e prestou aux&#237;lio &#224;s fam&#237;lias atingidas pelo temporal de granizo"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-orange waves-effect waves-button" href="/site/noticias/desenvolvimento-social">Desenvolvimento Social</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/desenvolvimento-social/914702-prefeitura-de-capao-do-cipo-mobilizou-esforcos-e-prestou-auxilio-as-familias-atingidas-pelo-temporal-de-granizo">
+                                                      Prefeitura de Capão do Cipó mobilizou esforços e prestou auxílio às famílias atingidas pelo temporal de granizo
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 21/10/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/educacao/914686-edital-de-matriculas-e-rematriculas-para-o-ano-letivo-2027');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/440/Noticias/2184843/qk54fs4rchmdwmpzcmvh_WhatsApp_Image_2026-10-21_at_10.39.32_1.jpeg" alt="EDITAL DE MATR&#205;CULAS E REMATR&#205;CULAS PARA O ANO LETIVO 2027"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-spring-green waves-effect waves-button" href="/site/noticias/educacao">EDUCA&#199;&#195;O</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/educacao/914686-edital-de-matriculas-e-rematriculas-para-o-ano-letivo-2027">
+                                                      EDITAL DE MATRÍCULAS E REMATRÍCULAS PARA O ANO LETIVO 2027
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 21/10/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/fazenda/914578-pleilatildeo-012026nbspp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/440/Noticias/2182641/zkdi20g74w0k1zmc9jwn_LOTE_04.jpg" alt="&lt;p&gt;LEIL&amp;Atilde;O 01/2026&amp;nbsp;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-spink waves-effect waves-button" href="/site/noticias/fazenda">FAZENDA</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/fazenda/914578-pleilatildeo-012026nbspp">
+                                                      <p>LEIL&Atilde;O 01/2026&nbsp;</p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 16/10/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+                        <li class="col-xs-12 col-sm-4">
+                              <div class="cp-news-post-excerpt" style="cursor: pointer;" onclick="window.location.replace('/site/noticias/arrecadacao/914562-pstrong&#127881;-nota-fiscal-gauacutecha-conheccedila-a-ganhadora-de-setembrostrongp');">
+                                  
+
+                                        <div class="cp-thumb"><img src="https://sp1-object.adentro.com.br/sites/440/Noticias/2182098/3w3ehl5006ygiq8r2euc_Vencedora_da_Nota_Fiscal_Gaucha_Setembro_2026.png" alt="&lt;p&gt;&lt;strong&gt;&#127881; Nota Fiscal Ga&amp;uacute;cha: conhe&amp;ccedil;a a ganhadora de setembro!&lt;/strong&gt;&lt;/p&gt;"></div>
+
+
+                                  <div class="cp-post-content">
+                                      <div class="catname"><a class="catname-btn btn-dark-cyan waves-effect waves-button" href="/site/noticias/arrecadacao">ARRECADA&#199;&#195;O</a></div>
+                                      <div style="overflow: hidden;height:50px;">
+                                          <h3>
+                                              <a href="/site/noticias/arrecadacao/914562-pstrong&#127881;-nota-fiscal-gauacutecha-conheccedila-a-ganhadora-de-setembrostrongp">
+                                                      <p><strong>🎉 Nota Fiscal Ga&uacute;cha: conhe&ccedil;a a ganhadora de setembro!</strong></p>
+                                              </a>
+                                          </h3>
+                                      </div>
+                                      <ul class="cp-post-tools">
+                                          <li><i class="icon-1"></i> 16/10/2026</li>
+                                      </ul>
+                                  </div>
+                              </div>
+                    </li>
+
+            </ul>
+        </div>
+
+
+
+                                            <div style="margin: 10px 0;" class="col-xs-12 inner-title no-padding">
+                                                <div class="col-xs-12 no-padding">
+                                                        <a href="https://iss.abase.com.br/" target="_self" class="col-xs-6 col-sm-12 m10" style="display:inline-table !important">
+
+<img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/440/LinksDestaque/1989726/po3k4nc9h8ujtrg2v9u8_bd9621e1-710e-48a2-83a7-6e20ab148715.jpg" alt="Destaque">                                                         </a>
+                                        </div>
+                                    </div>
+    </div>
+
+
+<div id="acesso-rapido-custom-btn">
+
+    <center>
+            <style>
+            .margin-acesso-rapido {
+                margin-left: 3px !important;
+                margin-right: 3px !important;
+            }
+            </style>
+                <div class="col-sm-12 col-md-4  m30">
+                    <div class="cp-news-grid-style-1">
+                        <div class="col-xs-12 no-padding">
+                                            <div class="abase2 no-padding col-xs-12">
+                                                <div class="abase2 section-title-center blue-border">
+                                                    <h2>Acesso Rápido</h2>
+                                                </div>
+                                            </div>
+                                            <div class="col-xs-12 no-padding AlturaIgual">
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://transparencia.abase.com.br/home/dtdWAtH&#199;ZYU=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-search"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal da Transpar&#234;ncia
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.capaodocipo.rs.gov.br/site/licitacoes" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-legal"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Licita&#231;&#245;es
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.capaodocipo.rs.gov.br/site/ouvidoria" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-commenting-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Ouvidoria
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.capaodocipo.rs.gov.br/site/editais" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-book"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Editais
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.capaodocipo.rs.gov.br/site/concursos" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Concursos
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.capaodocipo.rs.gov.br/painel/publico/inscricoes-online/inscricoes/141" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-edit"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Lista de Espera Para Vagas nas Escolas Municipais
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://leismunicipais.com.br/leis/rs/capaodocipo/?o=tcers" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Legisla&#231;&#227;o Municipal BLM
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.capaodocipo.cespro.com.br/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-balance-scale"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Legisla&#231;&#227;o Municipal
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://portalcidadaocapaodocipo.gespamweb.com.br" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-user"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal do Cidad&#227;o 
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://fornecedor.gespamweb.com.br/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal do Fornecedor
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://portaldoservidor.gespamweb.com.br/capaodocipo" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal do Servidor
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://capaodocipo.gespamweb.com.br" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa "></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    GespamWeb
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.capaodocipo.rs.gov.br/site/sic" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-info-circle"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    e-SIC
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.capaodocipo.rs.gov.br/site/sic/consultasic" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-info-circle"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Consulta e-SIC
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.capaodocipo.rs.gov.br/site/audiencias" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Audi&#234;ncias P&#250;blicas
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://www.capaodocipo.rs.gov.br/site/contaspublicas" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-legal"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Contas P&#250;blicas
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="http://cmcapaodocipo.rs.gov.br/" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    C&#226;mara de Vereadores
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.capaodocipo.rs.gov.br/site/conteudos/4630-fundeb" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    FUNDEB
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://capaodocipo.rs.gov.br/site/conteudos/5265-pleilatildeo-presencialp" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-legal"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Leil&#227;o Presencial
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.capaodocipo.rs.gov.br/site/conteudos/4337-valor-terra-nua" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-money"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Valor da terra NUA
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://www.capaodocipo.rs.gov.br/site/conteudos/7072-ppac-2026p" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-file-text-o"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    PAC 2026
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://transparencia.abase.com.br/emendas-por-parlamentar/dtdWAtH%C3%87ZYU=" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fa-classic fa-solid fa-handshake"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Emenda Parlamentar
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-xs-12 col-sm-6 col-md-12 inner-title abase2">
+                                                            <a class="abase2 loadmore-rapido " href="https://fornecedor.gespamweb.com.br" target="_blank">
+                                                                <div class="abase2 col-xs-3 inner-title">
+                                                                    <i class="loadmore-rapido-icone fa fas fa-users"></i>
+                                                                </div>
+                                                                <div class="col-xs-9 no-padding inner-title" style="overflow:hidden;height:44px;">
+                                                                    Portal do Fornecedor
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                            </div>
+                                            </div>
+                                    </div>
+                                </div>
+
+    </center>
+</div>
+        </div>
+    </div>
+    <div class="rowabase r-2">
+        <div class="container">
+
+
+
+        <div style="margin: 10px 0;" class="col-xs-12 inner-title">
+            <div class="col-xs-12 no-padding lnkDesq1">
+            <a href="http://www.rs.gov.br/" target="_blank" class="col-sm-6 col-md-4 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/440/LinksDestaque/233/c01o0tv9f8j1ithax0ak_RS_gov_303N..png" alt="Destaque">         </a>
+            <a href="http://www2.tce.rs.gov.br/portal/page/portal/tcers/" target="_blank" class="col-sm-6 col-md-4 m10" style="display:inline-table !important">
+            
+ <img class="img-link-uteis cp-thumb" src="https://sp1-object.adentro.com.br/sites/440/LinksDestaque/234/qok2vfhocjslkapg6vcr_tce_297I..png" alt="Destaque">         </a>
+    </div>
+    </div>
+<br />
+        </div>
+    </div>
+    <div class="rowabase r-3">
+        <div class="container">
+
+
+
+    <div class="col-sm-12 col-md-6 m30">
+        <div class="cp-news-grid-style-1">
+            <div class="col-xs-12 no-padding">
+                <div class="section-title-center blue-border">
+                        <h2>Últimas Atualizações</h2>
+                </div>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="cp-sidebar-content">
+                <ul class="no-padding">
+
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/licitacoes/54347-auto" style="font-size: 15px">AUTORIZA&#199;&#195;O DISPENSA N&#186;303</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 14h04min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/licitacoes/54346-auto" style="font-size: 15px">AUTORIZA&#199;&#195;O INEXIGIBILIDADE N&#186;47</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 14h04min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/licitacoes/54345-avis" style="font-size: 15px">AVISO DE RECEBIMENTO DE PROPOSTAS ADICIONAIS DISPENSA N&#186; 324</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 13h43min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/fundeb/193-portaria-4482026-cacsfundeb" style="font-size: 15px">PORTARIA 448/2026 CACS/FUNDEB</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 12h30min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="small-post">
+                                    <div class="cp-post-content-eventos nome-evento">
+                                        <span><a href="../../../../../site/licitacoes/54329-auto" style="font-size: 15px">AUTORIZA&#199;&#195;O DISPENSA N&#186;313</a></span>
+                                        <ul class="cp-post-tools">
+                                            <li><i class="fa fa-calendar"></i> 03/12/2026 09h30min</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                </ul>
+
+            </div>
+        </div>
+
+        
+    </div>
+<div class="col-sm-12 col-md-6 m30">
+    <div class="cp-news-grid-style-1">
+        <div class="col-xs-12 no-padding">
+            <div class="section-title-center blue-border">
+                <h2>Previsão do Tempo</h2>
+            </div>
+        </div>
+        <div class="widget popular-post">
+            <div class="">
+                <ul class="grid no-padding abase-flex-row" id="tempo"></ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    $.ajax({
+        dataType: "json",
+        url: '/site/Home/PrevisaoTempo',
+        success: function (data) {
+			
+			if (!data ||
+				data.length == 0 ||
+				!data[0].previsao ||
+				data[0].previsao.dia == "null" ||
+				data[0].previsao.tempo == "null") {
+		
+				$("#tempo").html(
+					"<li style='width:100%;text-align:center;padding:30px 15px;'>" +
+						"<div class='social-box PrevColor'>" +
+							"<h4>Previsão do tempo indisponível no momento.</h4>" +
+							"<p>Tente novamente mais tarde.</p>" +
+						"</div>" +
+					"</li>"
+				);
+		
+				return;
+			}
+		
+            var html = "";
+            var semana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"]
+            for (var i = 0; i < 3; i++) {
+                var dia = new Date(data[i].previsao.dia.split('-')[0], data[i].previsao.dia.split('-')[1] - 1, data[i].previsao.dia.split('-')[2]);
+                var diaDaSemana = semana[dia.getDay()];
+                dia = dataFormatada(dia);
+                var imagem = "<img src=\"/site/Layout/images/tempo/" + data[i].previsao.tempo + ".png\">";
+                var tempo = data[i].previsao.tempo;
+                var maxima = data[i].previsao.maxima + "ºC";
+                var minima = data[i].previsao.minima + "ºC";
+                switch (tempo) {
+                    case "ec":
+                        tempo = "Encoberto com Chuvas Isoladas";
+                        break;
+                    case "ci":
+                        tempo = "Chuvas Isoladas";
+                        break;
+                    case "c":
+                        tempo = "Chuva";
+                        break;
+                    case "in":
+                        tempo = "Instável";
+                        break;
+                    case "pp":
+                        tempo = "Poss. de Pancadas de Chuva";
+                        break;
+                    case "cm":
+                        tempo = "Chuva pela Manhã";
+                        break;
+                    case "cn":
+                        tempo = "Chuva a Noite";
+                        break;
+                    case "pt":
+                        tempo = "Pancadas de Chuva a Tarde";
+                        break;
+                    case "pm":
+                        tempo = "Pancadas de Chuva pela Manhã";
+                        break;
+                    case "np":
+                        tempo = "Nublado e Pancadas de Chuva";
+                        break;
+                    case "pc":
+                        tempo = "Pancadas de Chuva";
+                        break;
+                    case "pn":
+                        tempo = "Parcialmente Nublado";
+                        break;
+                    case "cv":
+                        tempo = "Chuvisco";
+                        break;
+                    case "ch":
+                        tempo = "Chuvoso";
+                        break;
+                    case "t":
+                        tempo = "Tempestade";
+                        break;
+                    case "ps":
+                        tempo = "Predomínio de Sol";
+                        break;
+                    case "e":
+                        tempo = "Encoberto";
+                        break;
+                    case "n":
+                        tempo = "Nublado";
+                        break;
+                    case "cl":
+                        tempo = "Céu Claro";
+                        break;
+                    case "n":
+                        tempo = "Nevoeiro";
+                        break;
+                    case "g":
+                        tempo = "Geada";
+                        break;
+                    case "ne":
+                        tempo = "neve";
+                        break;
+                    case "nd":
+                        tempo = "Não Definido";
+                        break;
+                    case "pnt":
+                        tempo = "Pancadas de Chuva a Noite";
+                        break;
+                    case "psc":
+                        tempo = "Possibilidade de Chuva";
+                        break;
+                    case "pcm":
+                        tempo = "Possibilidade de Chuva pela Manhã";
+                        break;
+                    case "pct":
+                        tempo = "Possibilidade de Chuva a Tarde";
+                        break;
+                    case "pcn":
+                        tempo = "Possibilidade de Chuva a Noite";
+                        break;
+                    case "npt":
+                        tempo = "Nublado com Pancadas a Tarde";
+                        break;
+                    case "npn":
+                        tempo = "Nublado com Pancadas a Noite";
+                        break;
+                    case "ncn":
+                        tempo = "Nublado com Poss. de Chuva a Noite";
+                        break;
+                    case "nct":
+                        tempo = "Nublado com Poss. de Chuva a Tarde";
+                        break;
+                    case "ncm":
+                        tempo = "Nubl. c/ Poss. de Chuva pela Manhã";
+                        break;
+                    case "npm":
+                        tempo = "Nublado com Pancadas pela Manhã";
+                        break;
+                    case "npp":
+                        tempo = "Nublado com Possibilidade de Chuva";
+                        break;
+                    case "vn":
+                        tempo = "Variação de Nebulosidade";
+                        break;
+                    case "ct":
+                        tempo = "Chuva a Tarde";
+                        break;
+                    case "ppn":
+                        tempo = "Poss. de Panc. de Chuva a Noite";
+                        break;
+                    case "ppt":
+                        tempo = "Poss. de Panc. de Chuva a Tarde";
+                        break;
+                    case "ppm":
+                        tempo = "Poss. de Panc. de Chuva pela Manhã";
+                        break;
+                }
+
+                   html += "<div class=\"col-md-4 col-sm-12 AlturaIgual\">" +
+                    "<div class=\"social-box PrevColor\">" +
+                    "<h5 class=\"heading\">" + diaDaSemana + " - " + dia + "</h5>" +
+                    "<div style=\"font-size: 70px;\">" +
+                    "<div class=\"clearfix bshadow0 pbs\">" +
+                    "<span class=\"icon-ch\">" +
+                  ""+ imagem + "" +
+                    "</span>" +
+                    "</div>" +
+                    "</div>" +
+                    "<span class=\"PrevTempMax\">" + maxima + "</span>" +
+                    "<span class=\"PrevTempMin\">" + minima + "</span>" +
+                    "<h5 class=\"heading\">" + tempo + "</h5>" +
+                    "</div>" +
+                    "</div>";
+            }
+            $("#tempo").html(html);
+        }
+    });
+
+    function dataFormatada(data) {
+        var dia = data.getDate();
+        if (dia.toString().length == 1)
+            dia = "0" + dia;
+        var mes = data.getMonth() + 1;
+        if (mes.toString().length == 1)
+            mes = "0" + mes;
+        var ano = data.getFullYear();
+        return dia + "/" + mes + "/" + ano;
+    }
+
+</script>
+
+        </div>
+    </div>
+    <div class="rowabase r-4">
+        <div class="container">
+
+
+
+<meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no" />
+        <div class="col-xs-12 m30">
+            <div id="map-openstreet"></div>
+        </div>
+    <script>
+        var map = L.map('map-openstreet').setView(['-28.9333','-54.5524'], 15);
+        
+        
+		L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+			attribution: '&copy; OpenStreetMap contributors',
+			maxZoom: 19,
+			detectRetina: true
+		}).addTo(map);
+
+
+
+    </script>
+        </div>
+    </div>
+
+    </section>
+
+</div>
+<!-- Main Content End -->
+	<div class="container">
+		<div class="col-xs-12 cp-topsocial no-padding">
+			<ul class="margin-off" style="text-align:center;">
+					<li class="" style="height:fit-content">
+						<a href="http://www.educacaofiscal.rs.gov.br/media/yfvjptly/informativo-35.pdf" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/InformativoPitSA.png" style="height:89px; width:250px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://nfg.sefaz.rs.gov.br/ReceitaCerta/SaibaMais.aspx" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/imgReceitaFed.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://www.devolveicms.rs.gov.br/inicial" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/DEVOVEICMS.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://radardatransparencia.atricon.org.br/index.html" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/TP.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+					<li class="" style="height:fit-content">
+						<a href="https://receita.fazenda.rs.gov.br/conteudo/16753/informativo-pit-n%C2%BA-9---fevereiro-2022" style="height:fit-content" target="_blank"><img id="salvaContrast" src="/site/Layout/2019/images/receita-estadual.png" style="height:89px; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+									<li class="" style="height:fit-content">
+						<a href="https://atendimento.receita.rs.gov.br/lista-de-debitos-inscritos-em-divida-ativa" style="height:fit-content" target="_blank"><img id="salvaContraste" src="/site/Layout/images/DividaIcone.png" style="height:89px !important; width:250px !important; margin-left: 20px !important;" /></a>
+					</li>
+																							</ul>
+		</div>
+	</div>
+<!-- Footer Start -->
+<footer id="footer" class="footer">
+        <div class="footer-three">
+            <div class="container">
+                <div class="row">
+                    <form>
+                        <button formaction="../site/mapasite" allign="left">Mapa Do Site</button>
+                    </form>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>RPPS-CIP&#211;</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Comitê de Investimentos
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Conselho Municipal de Previdência
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6326-prppsp" target="_blank">
+                                                E-mail institucional
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Financeiro RPPS
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Gestão e Atos Administrativos - RPPS
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Leigislação - RPPS
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                Transparência
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>ExpoCip&#243;</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="/site/conteudos/2928-6-expocipo">
+                                                6ª Expocipó
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                6ª Expocipó
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                 7ª ExpoCipó
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.capaodocipo.rs.gov.br/site/conteudos/6700-p8ordf-expocipoacutep" target="_blank">
+                                                8ª ExpoCipó
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-3">
+                            <div class="col-xs-12 no-padding">
+                                <div class="titulo-rodape">
+                                    <span>SA&#218;DE</span>
+                                </div>
+                            </div>
+                            <ul class="cp-post-content">
+                                    <li>
+                                            <a href="" target="_blank">
+                                                BOLETIM COVID-19
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=258&amp;busca=" target="_blank">
+                                                PAS - PROGRAMAÇÃO ANUAL DE SAÚDE
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=259&amp;busca=" target="_blank">
+                                                PMS - PLANO MUNICIPAL DE SAÚDE
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=260&amp;busca=" target="_blank">
+                                                RAG - RELATÓRIO ANUAL DE GESTÃO
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="https://www.capaodocipo.rs.gov.br/site/ConteudosDiversos?pagina=1&amp;tipo=23706&amp;busca=" target="_blank">
+                                                RDQA - Relatório Detalhado do Quadrimestre Anterior
+                                            </a>
+                                    </li>
+                                    <li>
+                                            <a href="" target="_blank">
+                                                VACINAÇÃO COVID-19
+                                            </a>
+                                    </li>
+                            </ul>
+                        </div>
+
+                    <div class="col-xs-12 col-sm-6 col-md-2">
+                        <div class="col-xs-12 no-padding">
+                            <div class="titulo-rodape">
+                                <span>Link Úteis</span>
+                            </div>
+                        </div>
+                        <ul class="cp-post-content">
+
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+<div class="footer-one footer-widgets">
+    <div class="box-cookies hide">
+        <p class="msg-cookies">Este site usa cookies para garantir que você obtenha a melhor experiência.</p>
+        <button class="btn-cookies">Aceitar!</button>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-2">
+                <a href="javascript:void(0);" onclick="rolar('topo');">
+                    <img src="/site/Brasoes/440/rodape.png" class="brasao-rp" alt="LOGO PREFEITURA">
+                </a>
+            </div>
+            <div class="col-md-8 marTB-Rodape texto-info-rodape">
+                <span>
+                    Prefeitura Municipal de Cap&#227;o do Cip&#243; - RS
+                    <br />
+Rua Catarino Garcia dos Santos, 374, Centro, Cap&#227;o do Cip&#243;. CEP: 97753-000                    <br />
+(55) 933004037                                             / gabinete@capaodocipo.rs.gov.br
+                    <br /><a href="javascript:void(0)" data-toggle="modal" data-target="#modal-feed">Inscreva-se para receber atualizações</a>				
+                    <div id="modal-feed" class="modal fade" role="dialog">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <form action="/site/Home/Feed" method="post">
+                                    <div class="modal-header">
+                                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                        <h4 class="modal-title">Informe seu endereço de e-mail</h4>
+                                    </div>
+                                    <div class="modal-body" style="padding-left: 25px; padding-right: 25px;">
+                                        <input name="email" required="required" type="email" class="form-control" placeholder="E-Mail"><span class="material-bar"></span>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-default" data-dismiss="modal">Fechar</button>
+                                        <button type="submit" class="btn btn-primary">Confirmar</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+                                                                                    </div>
+    </div>
+</div>
+    <div class="footer-four">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2">
+                    <a href="http://www.abase.com.br" target="_blank">
+						<img src="/site/Layout/images/logo-abase512.png" alt="Abase Sistemas" style="height: 80px;">
+                    </a>
+                </div>
+                <div class="col-md-8">
+                    <p>
+                        Todos direitos reservados 2026 © Abase Sistemas e Soluções LTDA
+                        <br />
+                        Desenvolvido por <a href="http://www.abase.com.br" target="_blank">Abase Sistemas e Soluções Ltda</a>                        
+						<br />
+                        Nossa <a href="https://sitearquivos.s3-us-west-2.amazonaws.com/1260/Conteudos/4753/lyblp430cwsm1xo6ch4u_ABASE-PoliticadePrivacidadeeCookieseTermodeUso2022(1).pdf" target="_blank">Política de Privacidade</a>
+                    </p>
+                </div>
+                <div class="col-md-2">
+                        <a href="/painel" style="float:right;">
+                            <img src="/site/Layout/images/cadeado.png" style="height: 32px; " alt="Acesso Administrativo" />
+                        </a>
+                                            <a href="http://webmail.capaodocipo.rs.gov.br/" target="_blank" style="float:right;">
+                            <img src="/site/Layout/images/email.png" style="height: 32px;" alt="Acesso Administrativo" />
+                        </a>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Footer End -->
+
+</div>
+<!-- Main Wrapper End -->
+<!-- Js Files-->
+<script src="/site/Layout/js/jquery-migrate-1.2.1.min.js"></script>
+<script src="/site/Layout/js/bootstrap.min.js"></script>
+<script src="/site/Layout/js/materialize.min.js"></script>
+<script src="/site/Layout/js/owl.carousel.min.js"></script>
+<script src="/site/Layout/js/custom.js"></script>
+<script src="/site/Layout/js/acessibilidade.js"></script>
+<script src="/site/Scripts/jquery.jqprint-0.3.js"></script>
+
+
+<script>
+    (() => {
+        if (!localStorage.pureJavaScriptCookies) {
+            document.querySelector(".box-cookies").classList.remove('hide');
+        }
+
+        const acceptCookies = () => {
+            document.querySelector(".box-cookies").classList.add('hide');
+            localStorage.setItem("pureJavaScriptCookies", "accept");
+        };
+
+        const btnCookies = document.querySelector(".btn-cookies");
+
+        btnCookies.addEventListener('click', acceptCookies);
+    })();
+
+    /* AJUSTE DE IMAGENS */
+    resize();
+    window.onresize = resize;
+    window.setTimeout('resize()', 2000);
+    function resize() {
+
+        $('.cp-thumb img').replaceWith(function (i, v) {
+            if (this.src.indexOf('plus.png') == -1) {
+                return $('<div />', {
+                    style: 'background-image: url(' + this.src + ');' +
+                        'width:' + this.width + 'px;' +
+                        'height:' + (this.width / 1.63) + 'px;' +
+                        'background-repeat: no-repeat;' +
+                        'background-position: center;' +
+                        'background-size: cover;' +
+                        'display: inline-block;'
+                })
+            }
+        })
+    }
+</script>
+
+
+<script>
+        function rolar(id) {
+            $('html, body').animate({
+                scrollTop: $("#" + id).offset().top
+            }, 500);
+        };
+
+        function imprimir(idElemento) {
+            $("#" + idElemento).jqprint();
+            return (false);
+        }
+
+            
+        if ($(".full-news-slider").length) {
+            $(".full-news-slider").owlCarousel({
+                autoplayHoverPause: true,
+                navigation: true,
+                slideSpeed: 300,
+                paginationSpeed: 400,
+                pagination: false,
+                singleItem: true
+            });
+        }
+        
+</script>
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+
+  <script>
+      let leituraAtivada = localStorage.getItem('leituraAtivada') === 'true';
+      let lendoMensagemDeAtivacao = false;
+
+      const botaoAlternar = document.getElementById('botaoAlternar');
+      const icone = botaoAlternar.querySelector('i');
+
+      botaoAlternar.addEventListener('click', (evento) => {
+          evento.preventDefault();
+
+          leituraAtivada = !leituraAtivada;
+          localStorage.setItem('leituraAtivada', leituraAtivada);
+
+          if (leituraAtivada) {
+              icone.className = "fa fa-eye-slash";
+              lerMensagemDeAtivacao("Leitor de texto ativado");
+
+          } else {
+              icone.className = "fa fa-eye";
+              lerMensagemDeAtivacao("Leitor de texto desativado");
+          }
+      });
+
+      function lerTexto(texto) {
+          const fala = new SpeechSynthesisUtterance(texto);
+          speechSynthesis.speak(fala);
+      }
+
+      function lerMensagemDeAtivacao(mensagem) {
+          lendoMensagemDeAtivacao = true; 
+          const fala = new SpeechSynthesisUtterance(mensagem);
+          fala.onend = () => {
+              lendoMensagemDeAtivacao = false; 
+          };
+          speechSynthesis.cancel();
+          speechSynthesis.speak(fala);
+      }
+
+      document.addEventListener('mouseover', (evento) => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              const texto = evento.target.textContent || evento.target.alt || "";
+              if (texto.trim()) {
+                  speechSynthesis.cancel(); 
+                  lerTexto(texto);
+              }
+          }
+      });
+
+      document.addEventListener('mouseout', () => {
+          if (leituraAtivada && !lendoMensagemDeAtivacao) { 
+              speechSynthesis.cancel();
+          }
+      });
+	  
+	  $('.search-bar > i').on('click', function (e) {
+		e.stopPropagation();
+	
+		let menu = $(this).siblings('ul');
+	
+		$('.search-bar ul').not(menu).hide();
+	
+		menu.stop(true, true).slideToggle(150);
+	});
+	
+	$(document).on('click', function () {
+		$('.search-bar ul').hide();
+	});
+	
+	$('.search-bar ul').on('click', function (e) {
+		e.stopPropagation();
+	});
+  </script>
+  
+</body>
+
+</html>
