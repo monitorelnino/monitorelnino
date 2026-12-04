@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="UTF-8">
+
+    <link rel='stylesheet' href='https://controlemunicipal.com.br/site/geral/css/lightbox.css'>
+    <title>Prefeitura Municipal de Fenix</title>
+
+    <!-- Responsividade -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 3.3.7 -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+    <!-- Font Awesome 4.7.0 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- UIkit CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.21.13/dist/css/uikit.min.css" />
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" type="text/css" href="http://fenix.pr.gov.br/assets/css/main.css">
+
+    <!-- CSS Cookies -->
+    <link rel="stylesheet" type="text/css" href="http://fenix.pr.gov.br//cookie/style.css">
+
+    <link rel="shortcut icon" href="http://fenix.pr.gov.br/assets/images/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header>
+        <div class="topo">
+    <div class="container container-topo">
+        <div class="controller-topo">
+            <div class="infoTopo">
+                <a href="https://wa.me/5544997211407" target="_blank">
+                    <div class="topo-informacoes" style="width: 212px;">
+                        <img src="http://fenix.pr.gov.br/assets/images/telefone-topo.svg" alt="Telefone">
+                        <p class="txtInfo acessibilidade">44 3272-8000 / 44 92000-6590</p>
+                    </div>
+                </a>
+                <span class="separador"></span>
+                <a href="mailto:pmfenix@fenix.pr.gov.br" target="_blank">
+                    <div class="topo-informacoes">
+                        <img src="http://fenix.pr.gov.br/assets/images/email-topo.svg" alt="E-mail">
+                        <p class="txtInfo acessibilidade">
+                            pmfenix@fenix.pr.gov.br                        </p>
+                    </div>
+                </a>
+                <span class="separador"></span>
+                <a href="https://www.google.com/maps/search/?api=1&query=R.+JosÃ©+de+Anchieta,+1641,+Alto+ParanÃ¡,+PR"
+                    target="_blank">
+                    <div class="topo-informacoes">
+                        <img src="http://fenix.pr.gov.br/assets/images/pin-topo.svg" alt="EndereÃ§o">
+                        <p class="txtInfo acessibilidade">
+                            Rua Jangada, n&ordm; 25 - Centro
+                        </p>
+                    </div>
+                </a>
+            </div>
+            <div class="controle_topo">
+                <div class="contraste">
+                    <button class="t_acessi acessibilidade" onClick="fonte('a');" title="Aumentar fonte dos textos"
+                        alt="Aumentar fonte dos textos"><strong>A+</strong></button>
+                    <button class="t_acessi acessibilidade" onClick="fonte('d');" title="Diminuir fonte dos textos"
+                        alt="Diminuir fonte dos textos"><strong>A-</strong></button>
+                    <button class="t_acessi" onClick="alterarContraste();" id="contrast"><img class="img-contraste acessibilidade"
+                            src="http://fenix.pr.gov.br/assets/images/contraste-topo.svg" alt="contraste"></button>
+                </div>
+                <span class="separador"></span>
+                <a uk-toggle href="#offcanvas-flip" class="link_acess">
+                    <p class="txtInfo acessibilidade">Acessibilidade</p>
+                    <img class="img_acess" src="http://fenix.pr.gov.br/assets/images/acessibilidade-topo.svg"
+                        alt="acessibilidade">
+                </a>
+                <span class="separador"></span>
+                <a href="https://fenix.oxy.elotech.com.br/portal-servidor/home">
+                    <p class="txtInfo acessibilidade">Portal do Servidor</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="offcanvas-flip" uk-offcanvas="flip: true; overlay: true">
+    <div class="uk-offcanvas-bar">
+        <button class="uk-offcanvas-close" type="button" uk-close></button>
+        <hr style="margin-top: 10px;">
+        <h3>Acessibilidade</h3>
+        <div class="font-topo location-AB">
+            <button class="t_acessib" onClick="fonte('a');" title="Aumentar fonte dos textos" alt="Aumentar fonte dos textos"><strong>A+</strong></button>
+            <button class="t_acessib" onClick="fonte('d');" title="Diminuir fonte dos textos" alt="Diminuir fonte dos textos"><strong>A-</strong></button>
+            <button class="t_acessib" onClick="fonte('n');" title="Resetar fonte dos textos" alt="Resetar fonte dos textos"><strong>A</strong></button>
+            <span class="dropVlibras">
+                <a href="https://www.gov.br/governodigital/pt-br/vlibras/" target="__blank" style="color: #ffff;">
+                    <img class="img-libras" src="http://fenix.pr.gov.br/assets/images/maos.svg" alt="Libras">
+                </a>
+                <div class="dropVlibras-content">
+                    <a href="https://www.gov.br/governodigital/pt-br/vlibras/">
+                        <img src="https://www.ingadigital.com.br/transparencia/images/vlibras.gif">
+                    </a>
+                    <p class="infoVlibras">
+                        <a href="httpss://www.gov.br/governodigital/pt-br/vlibras/">O conte&uacute;do desse site pode ser acess&iacute;vel em Libras usando o <b>VLibras</b></a>
+                    </p>
+                </div>
+            </span>
+        </div>
+        <br>
+        <hr style="margin-top: 10px;">
+        <h3>Audio</h3>
+        <button class="t_acessib" id="audioBtn">
+            <i class="fa fa-assistive-listening-systems" style="font-size: 25px;" aria-hidden="true"></i>
+        </button>
+        <br>
+        <hr>
+        <div class="informa">
+            <ul class="uk-list">
+                <h3>Visualiza&ccedil;&atilde;o</h3>
+                <li>
+                    <p>Os seguintes recursos melhoram a visualiza&ccedil;&atilde;o das informa&ccedil;&otilde;es:</p>
+                </li>
+                <li>
+                    <p>Tamanho do texto</p>
+                </li>
+                <li>
+                    <p>Para recursos relacionados ao tamanho do texto, utilize os bot&otilde;es localizados na parte superior esquerda.</p>
+                </li>
+            </ul>
+            <ul class="uk-list">
+
+                <li>
+                    <p><strong>A+</strong> : Aumentar o tamanho do texto </p>
+                </li>
+                <li>
+                    <p><strong>A-</strong> : Diminuir o tamanho do texto </p>
+                </li>
+                <li>
+                    <p><strong>A</strong> : Reseta o tamanho do texto </p>
+                </li>
+                <hr>
+                <li>
+                    <h3>Alto-Contraste</h3>
+                    <p>Para o recurso de alto-contraste, utilize o bot&atilde;o localizado na parte superior direita.</p>
+                    <p><img class="img-contraste acessibilidade" src="http://fenix.pr.gov.br/assets/images/contraste-branco.svg" alt=""> : Altera para tema escuro </p>
+
+                </li>
+                <hr>
+                <li>
+                    <h3>Libras</h3>
+                    <p>O conte&uacute;do do Portal da Transpar&ecirc;ncia est&aacute; acess&iacute;vel em Libras atrav&eacute;s do VLibras , o tradutor autom&aacute;tico da L&iacute;ngua Portuguesa para a L&iacute;ngua Brasileira de Sinais. Utilize o bot&atilde;o localizado na parte superior direita.</p>
+                    <p><img class="img-libras" src="http://fenix.pr.gov.br/assets/images/maos.svg" alt="Libras"> : Traduzir o texto para Libras </p>
+
+                </li>
+                <hr>
+                <li>
+                    <h3>Navega&ccedil;&atilde;o</h3>
+                    <p>Para conhecer a estrutura de do site, utilize o mapa do site.</p>
+                    <a href="http://fenix.pr.gov.br/index.php?sessao=115499dbbbma11">
+                        <img class="img-libras" src="http://fenix.pr.gov.br/assets/images/mapa_site.svg" alt="Libras">
+                        <span>Mapa Site</span>
+                    </a>
+
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<script>
+function alterarContraste() {
+    var body = document.body;
+    var ativo = body.classList.toggle('alto-contraste');
+    var valor = ativo ? '2' : '1';
+    if (typeof window.setActiveStyleSheet === 'function') {
+        window.setActiveStyleSheet(valor);
+    }
+    try { localStorage.setItem('contrast-bar', valor); } catch(e){}
+    document.cookie = "contrast-bar=" + valor + "; path=/; max-age=" + (365 * 24 * 60 * 60);
+}
+
+(function() {
+    var salvo = "";
+    try { salvo = localStorage.getItem('contrast-bar'); } catch(e){}
+    if (!salvo && document.cookie) {
+        var match = document.cookie.match(/contrast-bar=([^;]+)/);
+        if (match) salvo = match[1];
+    }
+    if (salvo === '2') {
+        if (document.body) {
+            document.body.classList.add('alto-contraste');
+        } else {
+            document.addEventListener('DOMContentLoaded', function() {
+                document.body.classList.add('alto-contraste');
+            });
+        }
+    }
+})();
+</script><div class="brasao-pesquisa">
+    <div class="container container-brasao">
+        <div class="controller-brasao">
+            <div class="brasao">
+                <a href="http://fenix.pr.gov.br/">
+                    <img src="assets/images/brasao-topo.png" alt="BrasÃ£o da Prefeitura de FÃªnix">
+                </a>
+            </div>
+            <div class="redes-sociais">
+                <a class="redes-icones" href="https://www.facebook.com/fenexense.fenix" target="_blank">
+                    <img src="assets/images/facebook-topo.png" alt="Facebook">
+                </a>
+                <a class="redes-icones" href="https://www.instagram.com/prefeituramunicipaldefenix/" target="_blank">
+                    <img src="assets/images/instagram-topo.png" alt="Instagram">
+                </a>
+                <a class="redes-icones" href="https://www.youtube.com/channel/UCnD7GEVa5GElY4F_R5ukSVg" target="_blank">
+                    <img src="assets/images/youtube-topo.png" alt="Youtube">
+                </a>
+            </div>
+            <div class="controle_busca">
+                <form class="form-pesquisa" name="buscanews" action="http://fenix.pr.gov.br//index.php?sessao=b054603368bxb0" method="POST" id="form-pesquisa" onSubmit="return validaBusca();">
+                    <div class="barra_pesquisa">
+                        <input type="text" class="acessibilidade  placeholder1" id="ipt-pesquisa" placeholder="O que voc&ecirc; procura?" name="busca" value="" title="Campo de pesquisa">
+                        <button type="submit" class="btn-pesquisa" title="Pesquisar" aria-label="Pesquisar">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div><div class="fundo-menu">
+    <div class="container no-padding">
+        <nav class="navbar navbar-default controle-menu">
+            <div class="responsivo navbar-header hidden-lg hidden-sm hidden-md menuResponsivo">
+                <button type="button" class="navbar-toggle collapsed bnt-responsivo-menu" data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-menu" aria-expanded="false">
+                    <i class="fa fa-bars img-btn-responsivo" aria-hidden="true" style="color: aliceblue;"></i>
+                </button>
+            </div>
+
+            <div class="dropdown collapse navbar-collapse no-padding acessibilidade"
+                id="bs-example-navbar-collapse-menu">
+                <ul class="nav navbar-nav menu-topo-nav-2 controle-menu-2">
+
+                    <li class="dropdown home hidden-xs">
+                        <a href="http://fenix.pr.gov.br/" style="padding-left:0px;">
+                            <img src="http://fenix.pr.gov.br/assets/images/homepage.svg" alt="Home" class="icone-home">
+                        </a>
+                    </li>
+
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">Munic&iacute;pio</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                                                                <li class="menu-padding">
+                                        <a class="acessibilidade text-menu"
+                                            href="http://fenix.pr.gov.br//index.php?sessao=b054603368ncb0&id=1416">
+                                            Aspectos hist&oacute;ricos                                         </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li class="menu-padding">
+                                        <a class="acessibilidade text-menu"
+                                            href="http://fenix.pr.gov.br//index.php?sessao=b054603368ncb0&id=1417">
+                                            Bandeira                                         </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li class="menu-padding">
+                                        <a class="acessibilidade text-menu"
+                                            href="http://fenix.pr.gov.br//index.php?sessao=b054603368ncb0&id=1418">
+                                            Bras&atilde;o de F&ecirc;nix                                         </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li class="menu-padding">
+                                        <a class="acessibilidade text-menu"
+                                            href="http://fenix.pr.gov.br//index.php?sessao=b054603368ncb0&id=1419">
+                                            Dados Estat&iacute;sticos                                         </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li class="menu-padding">
+                                        <a class="acessibilidade text-menu"
+                                            href="http://fenix.pr.gov.br//index.php?sessao=b054603368ncb0&id=1420">
+                                            Estes Foram os Primeiros                                         </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li class="menu-padding">
+                                        <a class="acessibilidade text-menu"
+                                            href="http://fenix.pr.gov.br//index.php?sessao=b054603368ncb0&id=1421">
+                                            F&ecirc;nix Eternizada                                         </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                                        <li class="menu-padding">
+                                        <a class="acessibilidade text-menu"
+                                            href="http://fenix.pr.gov.br//index.php?sessao=b054603368ncb0&id=1422">
+                                            Hino de F&ecirc;nix                                         </a>
+                                    </li>
+                                    <li role="separator" class="divider"></li>
+                                                            </ul>
+                    </li>
+
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">Gest&atilde;o Atual</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="http://fenix.pr.gov.br/index.php?sessao=b054603368gpb0">Galeria de Prefeitos</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">Secretarias</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                                                            <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=2992">
+                                        Administra&ccedil;&atilde;o                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                                <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=3001">
+                                        Agricultura e Pecu&aacute;ria                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                                <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=2999">
+                                        Assist&ecirc;ncia e Desenvolvimento Social                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                                <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=2996">
+                                        Educa&ccedil;&atilde;o, Cultura e Esporte                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                                <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=2994">
+                                        Finan&ccedil;as                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                                <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=3000">
+                                        Ind&uacute;stria e Com&eacute;rcio                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                                <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=2993">
+                                        Recursos Humanos                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                                <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=2998">
+                                        Sa&uacute;de                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                                <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=4269">
+                                        Secretaria Municipal de Compras                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                                <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=4271">
+                                        Secretaria Municipal de Esportes e Lazer                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                                <li class="menu-padding">
+                                    <a class="acessibilidade text-menu"
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368svb0&id=3002">
+                                        Turismo e Meio Ambiente                                    </a>
+                                </li>
+                                <li role="separator" class="divider"></li>
+                                                        </ul>
+                    </li>
+
+                    <li class="acessibilidade dropdown menu-servicos">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">Servi&ccedil;os</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                                                            <li class="lista-height"><a href="http://fenix.pr.gov.br/index.php?sessao=b054603368ixb0&id=3390"
+                                        target="_self"><span
+                                            class="acessibilidade"> NFS-e Pad&atilde;o Nacional</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="http://177.86.68.68:8080/portaltransparencia/contratos"
+                                        target="_blank"><span
+                                            class="acessibilidade">Contratos</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="https://www.ingadigital.com.br/transparencia/index.php?sessao=48aa8d14083k48&nc=104"
+                                        target="_blank"><span
+                                            class="acessibilidade">Credenciamentos</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="https://fenix.oxy.elotech.com.br/portaltransparencia/1/publicacoes/1111"
+                                        target="_blank"><span
+                                            class="acessibilidade">Decretos</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="http://www.diariomunicipal.com.br/amp/pesquisar"
+                                        target="_blank"><span
+                                            class="acessibilidade">Di&aacute;rio Oficial Dos Munic&iacute;pios - AMP</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="http://www.fenix.pr.gov.br/index.php?sessao=b054603368h5b0"
+                                        target="_blank"><span
+                                            class="acessibilidade">Eventos Hist&oacute;ricos </span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="http://www.fenix.pr.gov.br/index.php?sessao=b054603368b4b0"
+                                        target="_self"><span
+                                            class="acessibilidade">Formul&aacute;rio</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="http://www.fenix.pr.gov.br/index.php?sessao=b054603368z5b0"
+                                        target="_blank"><span
+                                            class="acessibilidade">Galeria de Eventos</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="http://177.86.68.68:8080/portaltransparencia/publicacoes/1039/316"
+                                        target="_blank"><span
+                                            class="acessibilidade">Plano Diretor</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="http://fenix.pr.gov.br/index.php?sessao=b054603368ixb0&id=1963"
+                                        target="_blank"><span
+                                            class="acessibilidade">Plano Municipal de Seguran&ccedil;a Alimentar e Nutricional</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="http://www.fenix.pr.gov.br/index.php?sessao=b054603368ixb0&id=792"
+                                        target="_blank"><span
+                                            class="acessibilidade">Saneamento B&aacute;sico</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a href="http://www.prevfogo.pr.gov.br/modules/conteudo/conteudo.php?conteudo=1"
+                                        target="_blank"><span
+                                            class="acessibilidade">Solicita&ccedil;&atilde;o de Vistoria </span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                                                        <li class="lista-height"><a
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368vpb0"
+                                        target=""><span
+                                            class="acessibilidade">Conheça o Prefeito</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368xwb0"
+                                        target=""><span
+                                            class="acessibilidade">Secretarias</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368ncb0"
+                                        target=""><span
+                                            class="acessibilidade">Nossa Cidade</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368elb0"
+                                        target=""><span
+                                            class="acessibilidade">Instituições de Ensino</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368hlb0"
+                                        target=""><span
+                                            class="acessibilidade">Hospitais e Postos</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368gpb0"
+                                        target=""><span
+                                            class="acessibilidade">Galeria de Prefeitos</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368a4b0"
+                                        target=""><span
+                                            class="acessibilidade">E-mails da Prefeitura</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368cmb0"
+                                        target=""><span
+                                            class="acessibilidade">Conselhos Municipais</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                            <li class="lista-height"><a
+                                        href="http://fenix.pr.gov.br//index.php?sessao=b054603368l0b0"
+                                        target=""><span
+                                            class="acessibilidade">Galeria de Vídeos</span></a></li>
+                                            <li role="separator" class="divider"></li>
+                                                    </ul>
+                    </li>
+
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">Imprensa</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu" href="http://fenix.pr.gov.br/index.php?sessao=2l0b0">Galeria
+                                    de V&iacute;deos</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="http://fenix.pr.gov.br/index.php?sessao=b054603368n5b0">Not&iacute;cias</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="acessibilidade dropdown">
+                        <a href="#" class="dropdown-toggle acessibilidade titulo-menu" type="button"
+                            data-hover="dropdown" data-animations="zoomIn" data-toggle="dropdown">
+                            <span class="txt-titulo-menu">Contatos</span>
+                            <img src="./assets/images/seta-menu.svg" alt="Seta menu" class="seta-menu">
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="https://www.ingadigital.com.br/transparencia/index.php?id_cliente=104&sessao=875a3a1bf1uv87"
+                                    target="_blank">Ouvidoria</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="https://www.ingadigital.com.br/transparencia/?id_cliente=104&sessao=b054603368uvb0&ouvidoria_saude"
+                                    target="_blank">Ouvidoria Sa&uacute;de</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="http://fenix.pr.gov.br/index.php?sessao=b054603368ctb0" target="_blank">Fale
+                                    Conosco</a>
+                            </li>
+                            <li role="separator" class="divider"></li>
+                            <li class="menu-padding">
+                                <a class="acessibilidade text-menu"
+                                    href="http://177.86.68.68:8080/portaltransparencia/perguntas"
+                                    target="_blank">Perguntas Frequentes</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </nav>
+    </div>
+</div>    </header>
+
+    <section>
+                    <div class="container no-padding-left-right padding-mobile" style="margin-top: 2em; min-height: 500px;">
+                <div id='corpo-responsivo'><style>
+	/* NAVEGAÃ§ÃƒO */
+
+.sw_area_navegacao .sw_area_links_navegacao .sw_navegacao_inativo::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 100%;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 0 35px 14px;
+  border-color: transparent transparent #e9eaec transparent;
+  transition: 0.2s;
+}
+
+.sw_area_navegacao .sw_area_links_navegacao .sw_navegacao_inativo::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 35px 14px 0 0;
+  border-color: #e9eaec transparent transparent transparent;
+  transition: 0.2s;
+}
+
+.sw_area_navegacao .sw_area_links_navegacao .sw_navegacao {
+  height: 35px;
+  line-height: 35px;
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+  margin: 1px 0;
+  margin-right: 2px;
+  margin-right: calc(17px);
+  font-size: 12px !important;
+  color: #444;
+  padding: 0 15px;
+  background: #e9eaec;
+  transition: 0.2s;
+}
+
+.sw_area_navegacao .sw_area_links_navegacao .sw_navegacao_inativo {
+  height: 35px;
+  line-height: 35px;
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+  margin: 1px 0;
+  margin-right: 2px;
+  margin-right: calc(17px);
+  font-size: 12px !important;
+  color: #444;
+  padding: 0 15px;
+  background: #e9eaec;
+  transition: 0.2s;
+}
+
+.sw_area_navegacao .sw_area_links_navegacao .sw_navegacao::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 100%;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 0 35px 14px;
+  border-color: transparent transparent #c9cbd0 transparent;
+  transition: 0.2s;
+}
+
+.sw_area_navegacao .sw_area_links_navegacao .sw_navegacao::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 35px 14px 0 0;
+  border-color: #c9cbd0 transparent transparent transparent;
+  transition: 0.2s;
+}
+
+.sw_area_navegacao {
+  text-align: initial;
+}
+</style>
+
+
+<div class="acessibilidade row">
+
+	<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+
+		
+			<ol class="breadcrumb">
+				<li><a href="http://fenix.pr.gov.br/">In&iacute;cio</a></li>
+				<li class="active"><a href="http://fenix.pr.gov.br//index.php?sessao=b054603368ipb0&id=1963">Informativos</a></li>
+
+									<li class="active">Plano Municipal De Seguran&ccedil;a Alimentar E Nutricional - F&ecirc;nix </li>
+				
+			</ol>
+
+		
+		<!-- <h4>Segunda-feira, 30 de novembro de 2020</h4> -->
+
+		
+
+
+
+					<h3 class="acessibilidade">Plano Municipal De Seguran&ccedil;a Alimentar E Nutricional - F&ecirc;nix </h3>
+		
+							
+	</div>
+</div>
+
+<p class="acessibilidade clearfix">&nbsp;</p>
+
+
+	<div class="acessibilidade panel panel-default">
+		<div class="panel-heading">
+			<div class="acessibilidade panel-title">Galeria de Anexos.</div>
+		</div>
+		<div class="acessibilidade panel-body">
+
+			<script>console.log(104)</script>
+				<a class="acessibilidade col-lg-12 col-md-12 col-sm-12 col-xs-12" href="https://www.controlemunicipal.com.br/inga/sistema/arquivos/104/301120082451_plano_seguranca_alimentar_novo_pdf.pdf" target="_blank" title="Plano Municipal De Segurança Alimentar E Nutricional - Fênix " class="img-thumbnail" style="margin: 3px; width:  100%; height: auto; overflow: hidden;">
+					<img src="https://www.controlemunicipal.com.br/site/geral/images/ico_pdf.png" style="max-height: 50px; margin:5px;" alt="Plano Municipal De Seguran&ccedil;a Alimentar E Nutricional - F&ecirc;nix " />
+																<b> Plano Municipal De Segurança Alimentar E Nutricional - Fênix  </b>
+					
+				</a>
+			
+		</div>
+	</div>
+	</div>            </div>
+                </section>
+
+    <footer>
+
+        <div class="horario-fundo">
+    <div class="container">
+        <div class="controller-horario acessibilidade">
+            <div class="horario" uk-scrollspy="cls: uk-animation-slide-rigth; delay: 600; repeat: false">
+                <p class="tituloHorario">Hor&aacute;rio de Atendimento:
+                    Segunda &agrave; Sexta das 07:30 &agrave;s 11:30 e 13:00 &agrave;s 17:00 | Hor&aacute;rio das Sess&otilde;es: Segunda &agrave;s 19h
+                </p>
+            </div>
+        </div>
+    </div>
+</div><div class="rodape-fundo">
+    <div class="container container-rodape">
+        <div class="controller-rodape">
+            <div class="informacoes-rodape">
+                <div class="infoRodape">
+                    <div class="brasao-rodape">
+                        <a href="http://fenix.pr.gov.br/#">
+                            <img src="http://fenix.pr.gov.br/assets/images/brasao-topo.png" alt="BrasÃ£o RodapÃ©">
+                        </a>
+                    </div>
+
+                    <div class="info-rodape">
+                        <a href="https://wa.me/5544997211407" target="_blank">
+                            <div class="rodape-informacoes" style="width: 212px;">
+                                <img src="http://fenix.pr.gov.br/assets/images/telefone-topo.svg" alt="Telefone">
+                                <p class="txtInfo-rodape acessibilidade">
+                                    44 3272-8000 / 44 92000-6590                                </p>
+                            </div>
+                        </a>
+                        <span class="separador-rodape"></span>
+                        <a href="#" target="_blank">
+                            <div class="rodape-informacoes">
+                                <img src="http://fenix.pr.gov.br/assets/images/email-topo.svg" alt="E-mail">
+                                <p class="txtInfo-rodape acessibilidade">
+                                    pmfenix@fenix.pr.gov.br                                </p>
+                            </div>
+                        </a>
+                        <span class="separador-rodape"></span>
+                        <a href="https://www.google.com/maps/search/?api=1&query=R.+JosÃ©+de+Anchieta,+1641,+Alto+ParanÃ¡,+PR"
+                            target="_blank">
+                            <div class="rodape-informacoes">
+                                <img src="http://fenix.pr.gov.br/assets/images/pin-topo.svg" alt="EndereÃ§o">
+                                <p class="txtInfo-rodape acessibilidade">
+                                    Rua Jangada, n&ordm; 25 - Centro
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="rodape-inga">
+    <div class="container container-inga">
+        <div class="controller-rodape-inga">
+            <div class="info-inga">
+                <div class="rodape-informacoes-inga">
+                    <p class="txtInfo-rodape-inga acessibilidade">
+                        Prefeitura Municipal de F&ecirc;nix - Rua Jangada, n&ordm; 25 - CEP 86950-000 -
+                        Centro - &Uacute;tima atualiza&ccedil;&atilde;o do site: 2026-11-27 15:44:05                    </p>
+                </div>
+            </div>
+            <div class="logo-inga">
+                <a href="https://ingadigital.com.br/" target="_blank" class="logoingadigital">
+                    <img src="http://fenix.pr.gov.br/assets/images/inga-black.svg" alt="IngÃ¡ Digital">
+                </a>
+            </div>
+        </div>
+    </div>
+</div><div class="cookies-container" id="cookie">
+  <div class="cookies-content">
+    <div>
+      <p>
+        Este site ultiliza cookies e outras tecnologias semelhantes para
+        melhorar a sua experi&ecirc;ncia em nossa plataforma. Voc&ecirc; aceita
+        a politica de privacidade?
+    </div>
+    <div class="cookies-pref">
+      <button class="cookies-save btn btn-warning btn-cookie">Sim</button>
+      <button onclick="fechar()" class="btn btn-light cookies-no" style="color: #000;">N&atilde;o</button>
+    </div>
+    <div class="politica">
+      <a href="http://fenix.pr.gov.br//index.php?sessao=p0"><strong>Ver nossa pol&iacute;tica de privacidade?</strong></a>
+    </div>
+  </div>
+</div>
+
+
+
+    </footer>
+
+    <!-- Cookies -->
+    <script src="http://fenix.pr.gov.br//cookie/caixa.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+
+    <!-- Bootstrap 3.3.7 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+    <!-- POPUP: abre todos os popups (popup-modal_N) -->
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('[id^="popup-modal_"]').modal('show');
+        });
+    </script>
+
+    <!-- UIkit JS -->
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.21.13/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.21.13/dist/js/uikit-icons.min.js"></script>
+
+    <!-- ACESSIBILIDADE -->
+    <script type="text/javascript" src="http://fenix.pr.gov.br/assets/js/alterar-contraste.js"></script>
+    <script src="http://fenix.pr.gov.br/assets/js/fonte.js"></script>
+    <!-- ACESSIBILIDADE -->
+
+</body>
+
+</html>
