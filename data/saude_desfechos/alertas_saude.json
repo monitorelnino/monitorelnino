@@ -1,0 +1,1086 @@
+{
+ "_governanca": "Listagens públicas de alertas, informes e centros de operações de emergência em saúde (handover da central de 03/12/2026, leva 2). `coletar_alertas_saude.py` lê cada listagem toda noite e grava data/saude_desfechos/alertas_saude.json: cada item como evento (emissor, número, data de publicação no portal, título, endereço, hash) e cada consulta com o hash da página, inclusive o dia sem item novo. Só listagem: o documento de cada item não é aberto aqui (D6). Peso zero; nenhuma página lê o arquivo (D1); evento não pontua nem vira pista de plano (D5).",
+ "atualizado_em": "2026-12-03",
+ "eventos": {
+  "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cme/alertas-epidemiologicos/alerta-epidemiologico-no-1-2026.pdf/view": {
+   "fonte": "cme_alertas",
+   "emissor": "Ministério da Saúde, Comitê de Monitoramento de Eventos (coordenado pelo Cievs Nacional)",
+   "tipo": "alerta epidemiológico",
+   "titulo": "Alerta Epidemiológico nº 01/2026",
+   "numero": "01/2026",
+   "publicado_em": "2026-05-18",
+   "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cme/alertas-epidemiologicos/alerta-epidemiologico-no-1-2026.pdf/view",
+   "hash": "27c24a984cb4a8756f663a7e456255bc71a5486e0831549f05c9bcd307e0d8fd",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/coes/arboviroses": {
+   "fonte": "coes",
+   "emissor": "Ministério da Saúde, SVSA, centros de operações de emergência",
+   "tipo": "centro de operações de emergência",
+   "titulo": "COE Dengue e outras Arboviroses (2024)",
+   "numero": null,
+   "publicado_em": null,
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/arboviroses",
+   "hash": "b8ca01e66a0eedbe6d488963005c1e34778b7bb2a3f8c1449f71acdc85513aee",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/coes/centro-de-operacoes-de-emergencia-em-saude-coe": {
+   "fonte": "coes",
+   "emissor": "Ministério da Saúde, SVSA, centros de operações de emergência",
+   "tipo": "centro de operações de emergência",
+   "titulo": "GOV.BR",
+   "numero": null,
+   "publicado_em": null,
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/centro-de-operacoes-de-emergencia-em-saude-coe",
+   "hash": "9582a628cd5560a5332bf92e0ba705fe610d97a84b2b26dbd4eaee12086b98d0",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/coes/chuvas-intensas-e-inundacoes-no-sul": {
+   "fonte": "coes",
+   "emissor": "Ministério da Saúde, SVSA, centros de operações de emergência",
+   "tipo": "centro de operações de emergência",
+   "titulo": "COE Chuvas Intensas e Inundações no Sul",
+   "numero": null,
+   "publicado_em": null,
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/chuvas-intensas-e-inundacoes-no-sul",
+   "hash": "ad993ba9ff5553509bb6aa70397e300969adf3bbc5d7c3420b74e1dfc44f1954",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/coes/coe-yanomami": {
+   "fonte": "coes",
+   "emissor": "Ministério da Saúde, SVSA, centros de operações de emergência",
+   "tipo": "centro de operações de emergência",
+   "titulo": "COE Yanomami",
+   "numero": null,
+   "publicado_em": null,
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/coe-yanomami",
+   "hash": "b1def41b1aa451c6fe9f310bb44d717afc90729805dd20483cd2229d53e83d6e",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/coes/dengue-e-outras-arboviroses": {
+   "fonte": "coes",
+   "emissor": "Ministério da Saúde, SVSA, centros de operações de emergência",
+   "tipo": "centro de operações de emergência",
+   "titulo": "COE Dengue e outras Arboviroses (2025)",
+   "numero": null,
+   "publicado_em": null,
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/dengue-e-outras-arboviroses",
+   "hash": "d5c5d2691726e57ef372525edbafb5e1b11a8ab0688a9594539f3f84fcfb1f48",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/coes/monkeypox": {
+   "fonte": "coes",
+   "emissor": "Ministério da Saúde, SVSA, centros de operações de emergência",
+   "tipo": "centro de operações de emergência",
+   "titulo": "COE Monkeypox (2022)",
+   "numero": null,
+   "publicado_em": null,
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/monkeypox",
+   "hash": "e6274f6ecd55bdd2cf2d68f4b38121ac177bbb11d612774681c73a9ee74c5344",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/coes/mpox": {
+   "fonte": "coes",
+   "emissor": "Ministério da Saúde, SVSA, centros de operações de emergência",
+   "tipo": "centro de operações de emergência",
+   "titulo": "COE Mpox",
+   "numero": null,
+   "publicado_em": null,
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/mpox",
+   "hash": "9d38fbccca0da8938d13504a1bdc54c35591f74368a6a63af61cf1863c313b8f",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/coes/publicacoes": {
+   "fonte": "coes",
+   "emissor": "Ministério da Saúde, SVSA, centros de operações de emergência",
+   "tipo": "centro de operações de emergência",
+   "titulo": "Publicações COE",
+   "numero": null,
+   "publicado_em": null,
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/publicacoes",
+   "hash": "a5e41a679ec8921b48aa3a1fd1568696d581c96490b88cd4a4e661ed06e2ea33",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-09-se-39-e-40-2024.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 9 | SE 39 e 40 - 2024",
+   "numero": "9",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-09-se-39-e-40-2024.pdf/view",
+   "hash": "8143794b8aa7cc417f551675f59d42121b78bb9f66d5b084c97a954f8971c8d5",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-1.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 1 | SE 31 - 2024",
+   "numero": "1",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-1.pdf/view",
+   "hash": "6d86968238a15bcbcc182fd4ce8ba7ecedf905b7b2d24a1934b82e3fbbbcc9c5",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-10-se-41-2024/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 10 | SE 41 - 2024",
+   "numero": "10",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-10-se-41-2024/view",
+   "hash": "2dfb15e980877094af783274a88f2e864312f8a7fda17db94e857e0ae72047a7",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-11-se-42-2024/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 11 | SE 42 - 2024",
+   "numero": "11",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-11-se-42-2024/view",
+   "hash": "e15a4020b0c00ad2c85c5b0e73fd43c323ab99c968b9c40745ea7a44604667c9",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-12-se-43-2024/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 12 | SE 43 - 2024",
+   "numero": "12",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-12-se-43-2024/view",
+   "hash": "889a9f4f3d2a3c8ad4364b45e22cbbaf5f2a0d65d3ff5fffdbfa998f7be1ab6a",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-13-se-44-2024/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 13 | SE 44 - 2024",
+   "numero": "13",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-13-se-44-2024/view",
+   "hash": "88a85d282c3a76b00414629f3c0b1f0e656bf686e222f345378465a8b4015f65",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-14-se-45-2024.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 14 | SE 45 - 2024",
+   "numero": "14",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-14-se-45-2024.pdf/view",
+   "hash": "ec7e23e4aa6580b63cd4d44ad7aada5b40976ef74d15d8f5d00ca8ccef572e3b",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-15-se-46-2024.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 15 | SE 46 - 2024",
+   "numero": "15",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-15-se-46-2024.pdf/view",
+   "hash": "57dd40ab63f9b8605cca58a49dc79a9804bd2715b31156c216e60877bdba3d3d",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-16-se-47-2024.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 16 | SE 47 - 2024",
+   "numero": "16",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-16-se-47-2024.pdf/view",
+   "hash": "48bd723c029094ef4a82e61e9db7b106669f90ed7250e45dc6dc09e88a45e6f8",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-17-se-48-2024.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 17 | SE 48 - 2024",
+   "numero": "17",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-17-se-48-2024.pdf/view",
+   "hash": "73f12f70bc96eb13127cb1aea77cc441d9f1b74f43a6ff2f2ed21366862e9fe7",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-18-se-49-2024.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 18 | SE 49 - 2024",
+   "numero": "18",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-18-se-49-2024.pdf/view",
+   "hash": "6b6b54b4e3c21c984ef01a68f43e305326c83b0677213505ee3cf3f60dc6a17a",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-19-se-50-2024.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 19 | SE 50 - 2024",
+   "numero": "19",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-19-se-50-2024.pdf/view",
+   "hash": "d9f4c27c1c28d5423d3851fe7df3251a5fc69932f0c22dbf89a50f3a27b24cde",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-2.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 2 | SE 32 - 2024",
+   "numero": "2",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-2.pdf/view",
+   "hash": "305f7294d3267fa72e33f828b200d913b520c2529008bcdac9209f7a048c9340",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-3.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 3 | SE 33 - 2024",
+   "numero": "3",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-3.pdf/view",
+   "hash": "e0ba7834f1696cfde7da80b5ff6432a235308400a8a72cdd1641a751a6ed9395",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-4.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 4 | SE 34 - 2024",
+   "numero": "4",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-4.pdf/view",
+   "hash": "d5a1b860376f9cb5faa8bab7cd994965e19c4f37441227d7c75cbee98133cf91",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-5.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 5 | SE 35 - 2024",
+   "numero": "5",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-5.pdf/view",
+   "hash": "a9aea67d782f1d29cb6ebae4121cc3e9a0131169118ed35276e22d5b693200b8",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-6.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 6 | SE 36 - 2024",
+   "numero": "6",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-6.pdf/view",
+   "hash": "80fdf5690ed43ba260ab64560925b32f5c5c3d45544ee7e0f3478fbfa3676178",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-7.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 7 | SE 37 - 2024",
+   "numero": "7",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-7.pdf/view",
+   "hash": "c281ca5fad952dfc5d050c980d4bee3d60ef74f5d8ae6e4c49f7923f891a789e",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-8.pdf/view": {
+   "fonte": "sala_nacional",
+   "emissor": "Ministério da Saúde, Sala Nacional de Emergências Climáticas em Saúde",
+   "tipo": "informe da sala nacional",
+   "titulo": "Informe da Sala Nacional - Edição 8 | SE 38 - 2024",
+   "numero": "8",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes/informe-da-sala-nacional-edicao-8.pdf/view",
+   "hash": "5ebfd3343f42c96d368214d27db24dc84304954e0c674e5bf1c883df1a6e6ade",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-41.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 41",
+   "numero": "41",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-41.pdf/view",
+   "hash": "1a59933caf2e1d8abec0f985f38d85d1ff6d11de5c04b179963ec23c3795eb5a",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-42.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 42",
+   "numero": "42",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-42.pdf/view",
+   "hash": "de04b6fd147e48478a44fddae1d0cc925e00a877cdb03e5a140bea3053074f56",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-43.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 43",
+   "numero": "43",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-43.pdf/view",
+   "hash": "fc1bc41a450635252c6c1402fea1259a0bb6037bfe03691868e0dbfc0d6bd183",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-44.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 44",
+   "numero": "44",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-44.pdf/view",
+   "hash": "a49cbba7fe37338a2cddec4593481841dff962613e104d7be72c7043893dac40",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-45.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 45",
+   "numero": "45",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-45.pdf/view",
+   "hash": "bf921778e80a0bc3aee883d69b155142a0b059ba1aa7aa331e6ff19b2fe5c193",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-46.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 46",
+   "numero": "46",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-46.pdf/view",
+   "hash": "0fcefa318a781ac899ff4eb092daf3defd6cf5de475b7486111e1864ce04cc4f",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-47/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 47",
+   "numero": "47",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-47/view",
+   "hash": "015665e210364bfa16651f23e69da108fe7cba7a3cf4e9d20d65b5e655d018b7",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-48/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 48",
+   "numero": "48",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-48/view",
+   "hash": "4eacf09cd26dfa69f520bae14c94aa151509f7bfb3cdd47345285856070cec99",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-49/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 49",
+   "numero": "49",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-49/view",
+   "hash": "7a31670aa9ea4651e951423e21a37a7f407b5ccafd37fd65f8d7dd93e379e62e",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-50.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 50",
+   "numero": "50",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-50.pdf/view",
+   "hash": "1c5b91163546955ea15974bf06c93e21003621374afe23ed55e51aa752ddcb5b",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-51.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 51",
+   "numero": "51",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-51.pdf/view",
+   "hash": "043aac84fefce3b332ffc368fb5fca975ba95b1682a6d9e7cf05340ac51399aa",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-35.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 35",
+   "numero": "35",
+   "publicado_em": "2024-09-02",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-35.pdf/view",
+   "hash": "324b751d8cc3d87b600e5a6ab9c8c081859000081ed4fba1531d26460f6dc626",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-36.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 36",
+   "numero": "36",
+   "publicado_em": "2024-09-10",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-36.pdf/view",
+   "hash": "99c2b642f536f62a7ad5fc1d9f5635779d4e0eae219330892208d4ac83bd828a",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-37.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 37",
+   "numero": "37",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-37.pdf/view",
+   "hash": "15f652843445237722f92815951a1fce821a16c729494e2bb833a2f04a5127df",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-38.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 38",
+   "numero": "38",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-38.pdf/view",
+   "hash": "ab1123fe509b0f420d5c558681d5cb49359d43de5ed4212e4324cfb04a5f34f3",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-39.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 39",
+   "numero": "39",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-39.pdf/view",
+   "hash": "c162866bb6d3a174d72386119fc17a7ea4163aa7b69f4ef38c7b1cb411911efe",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-40.pdf/view": {
+   "fonte": "vigiar_2024",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Queimadas | Semana Epidemiológica 40",
+   "numero": "40",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024/informe-queimadas-se-no-40.pdf/view",
+   "hash": "ab5227b0e44ff16e145567579b7369f101c2efe7988c30dd5cda133e1333f051",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-27.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 27",
+   "numero": "27",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-27.pdf/view",
+   "hash": "1fbca656d915d1136438637339f33b8fd3050e1629e4fad1c460aef87e60ffca",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-28.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 28",
+   "numero": "28",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-28.pdf/view",
+   "hash": "2885d6b55de13d1b1ec5ec35204cb980f480c369f463dc5833dee45e1b614d0d",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-29.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 29",
+   "numero": "29",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-29.pdf/view",
+   "hash": "54b2157159c28b328029f4952ad6095c81094680ce4560003b33f6f5a91522c5",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-30.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 30",
+   "numero": "30",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-30.pdf/view",
+   "hash": "36a663b249a2833055abe567763095ec607440e346017635fd7399ba3011a262",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-31.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 31",
+   "numero": "31",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-31.pdf/view",
+   "hash": "72bcd7f2322b9a7b4c07380edd96df6e0506986ffefb8a03721bfac33b88ff54",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-32.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 32",
+   "numero": "32",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-32.pdf/view",
+   "hash": "8e48e058396ac9a34bbfa77851e92edf91c791dcf24de762a48d7188b0c6f397",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-33.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 33",
+   "numero": "33",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-33.pdf/view",
+   "hash": "3d26167f651bc0fca47bc15097d617df014de08f505d54ea3bc4e1a20449531e",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-34.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 34",
+   "numero": "34",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-34.pdf/view",
+   "hash": "e0802f62b9389529d77bb43f9d1aaff743250f00c2efcd73fa6d04ce09dadff7",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-35.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 35",
+   "numero": "35",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-35.pdf/view",
+   "hash": "b3daf4039cd5e2e8e36ac796502aa311ea96efb45438d78d3fb460eaaa04dc05",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-36.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 36",
+   "numero": "36",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-36.pdf/view",
+   "hash": "d3451de9d1d3373f661e7a95e1176a524578706fd3824103d5bcd44e6e082445",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-37.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 37",
+   "numero": "37",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-37.pdf/view",
+   "hash": "1a5aabbe1d65f628a652235ca4a257f499466296e2140b1441814d8af55ae9fa",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-38.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 38",
+   "numero": "38",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-38.pdf/view",
+   "hash": "553c40489688fd40f7ea0f5fa5463d0d725dc2bb83c6c64e6673c0ba3c1fe6ab",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-39.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 39",
+   "numero": "39",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-39.pdf/view",
+   "hash": "01700596f3ffba7ec8ae0da43a7c0555e233f57c360241417e2c5664b8d498ec",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-40.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 40",
+   "numero": "40",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-40.pdf/view",
+   "hash": "8df64dca02f68eedf6e3f51afdc695690c7a15b37acf72e3513b1d5550f6901c",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-41.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 41",
+   "numero": "41",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-41.pdf/view",
+   "hash": "fc28482d5cd03c47167a4fe4041f4ad8d199e4bb86a9e4bd495389b3ef4dfc48",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-42.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 42",
+   "numero": "42",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-42.pdf/view",
+   "hash": "a205d24eb8f9dcec284c2ab36ffc64caea9b8d59af66336b0df8d82aaa0f64eb",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-43.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 43",
+   "numero": "43",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-43.pdf/view",
+   "hash": "45e078af52a6ab610e5c9cc5d825505c83c555f499e4dcd3a4b3f26890c3e143",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-44.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 44",
+   "numero": "44",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-44.pdf/view",
+   "hash": "8e22348ba14e25c62af31b57271d734c7a53096d0e917b77ec65704caf45cab9",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-45.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 45",
+   "numero": "45",
+   "publicado_em": "2025-12-09",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-45.pdf/view",
+   "hash": "511d69f55cad17f776e15390428f4faafe9bf325d04852266e74d6959298b219",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-46.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 46",
+   "numero": "46",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-46.pdf/view",
+   "hash": "b6a9d69e45c960dbd00c1943d81e6406924ee15844c219d3896c0f8ba5a943b6",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-47.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 47",
+   "numero": "47",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-47.pdf/view",
+   "hash": "cd974a10caa8a2457862b601dd2bbb81532953da4fd03989271a543c7cca6fbc",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-48.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 48",
+   "numero": "48",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-48.pdf/view",
+   "hash": "7fecb4186b9026edf22d7b531a2f712c008f27a5513017a9e3ee253949ab22c8",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-49.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 49",
+   "numero": "49",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-49.pdf/view",
+   "hash": "ce27b829dc1d36916b6a448698a37571d17871e3755b7827ca3f47be4ffb9a5c",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-50.pdf/view": {
+   "fonte": "vigiar_2025",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 50",
+   "numero": "50",
+   "publicado_em": "2026-07-07",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025/informe-monitoramento-de-incendios-florestais-se-50.pdf/view",
+   "hash": "d78d567362cceac09be141678dc2037ad5b88f80f619537d6070ce8cae3314b8",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-2013-monitoramento-de-incendios-florestais-para-vigilancia-em-saude-semana-epidemiologica-37": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 37",
+   "numero": "37",
+   "publicado_em": "2026-09-21",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-2013-monitoramento-de-incendios-florestais-para-vigilancia-em-saude-semana-epidemiologica-37",
+   "hash": "939b599f4141c1509c89d87f3bd6e21e9960c548402da08eafaee69fc4c2e402",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-27.pdf/view": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 27",
+   "numero": "27",
+   "publicado_em": "2026-07-14",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-27.pdf/view",
+   "hash": "e6187d170cd5b1c9f400216b8b102fed781877831dcb8ad121aa2dd28553c11e",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-28.pdf/view": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 28",
+   "numero": "28",
+   "publicado_em": "2026-07-22",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-28.pdf/view",
+   "hash": "1b68d41e89fbb432390df6552261641f9deab91a8ddb76f99b54aa5154f995f1",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-31.pdf/view": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 31",
+   "numero": "31",
+   "publicado_em": "2026-08-11",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-31.pdf/view",
+   "hash": "018307fbcbe4947405ad341b31c5d810d52828e297005bb5f2f3cf7091f0db11",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-32.pdf/view": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 32",
+   "numero": "32",
+   "publicado_em": "2026-08-19",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-32.pdf/view",
+   "hash": "27db46dd09348557e81b8840acc8a688eb6aa31a48157c7bfc87db7f0aff53f9",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-33.pdf/view": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 33",
+   "numero": "33",
+   "publicado_em": "2026-08-25",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-33.pdf/view",
+   "hash": "c29dabaf13cb7383fc323078df9f3671b3e575fd26c146a8a38550b636bcae0e",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-34.pdf/view": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 34",
+   "numero": "34",
+   "publicado_em": "2026-09-02",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-34.pdf/view",
+   "hash": "6c0bc48390989dfb9d8a3a5d901be56143d87d1322f0a9ca5c85b949e2bd01cf",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-35": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 35",
+   "numero": "35",
+   "publicado_em": "2026-09-10",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-35",
+   "hash": "0d06e562e7c9883f1080ec151d88c0382a7c03e2c861f8fe6ad9fb589e29f1e3",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-36": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 36",
+   "numero": "36",
+   "publicado_em": "2026-09-14",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-36",
+   "hash": "333a3bb45caa732fe18b2ef14ec00fba68101199d5b43d99281cbefc8ff388fd",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-39": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 39",
+   "numero": "39",
+   "publicado_em": "2026-10-05",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-39",
+   "hash": "e6ca0c87a47e7cff82ed60315140ba73cd30bf5e7b1cf5f384f8befd90877a5f",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-40": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 40",
+   "numero": "40",
+   "publicado_em": "2026-10-13",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-40",
+   "hash": "70da3fa930566690f5c82254771cb81f27e48e1d0093b3d1671291cabb7c7237",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-41": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 41",
+   "numero": "41",
+   "publicado_em": "2026-10-19",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-41",
+   "hash": "e92c3766cd4478bd380c1aac7ce515531769694f6c261a4423d621699f5ba83c",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-42": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 42",
+   "numero": "42",
+   "publicado_em": "2026-10-26",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-42",
+   "hash": "1c38963ec74db47f384d5987add7cee3b376269f069f18fddbe0405d62e37755",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-43": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 43",
+   "numero": "43",
+   "publicado_em": "2026-11-03",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-43",
+   "hash": "4d85f6bb98333ec707bc09cfe591f18c5a0a11695d4bcce6a151169852b8a176",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-44": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 44",
+   "numero": "44",
+   "publicado_em": "2026-11-09",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-44",
+   "hash": "c79b7e54341114a627742cc284a4d5657a27cb292e4441aa7b484e2b5fac3163",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-45": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 45",
+   "numero": "45",
+   "publicado_em": "2026-11-16",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-45",
+   "hash": "0cab9b486ad3f63c44f6d6a1cf53347beffd708e1b62062ff662caf6700b5e45",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-46": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 46",
+   "numero": "46",
+   "publicado_em": "2026-11-23",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-46",
+   "hash": "3ede6cf1f0918c25674edf917d2e45acea7897afbc506bae7af78ead13039580",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-para-vigilancia-em-saude-semana-epidemiologica-47": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 47",
+   "numero": "47",
+   "publicado_em": "2026-11-30",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-para-vigilancia-em-saude-semana-epidemiologica-47",
+   "hash": "5c15ba24011c18a75aeff26c8b5ed749e2b576ed1b302e9be896dbaf2665ac7a",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-se-29.pdf/view": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 29",
+   "numero": "29",
+   "publicado_em": "2026-07-29",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-se-29.pdf/view",
+   "hash": "6191bae107309120a1fb8bf9b4e692fd22b84fd1a59a7a88c024e4972dcfb3d9",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-se-30.pdf/view": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 30",
+   "numero": "30",
+   "publicado_em": "2026-08-04",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/informe-monitoramento-de-incendios-florestais-se-30.pdf/view",
+   "hash": "2e7dca331b4e978ff99df703d8ef2ee4e8f1cfe23bb818de3b9161a1728fc5ef",
+   "visto_em": "2026-12-03"
+  },
+  "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/monitoramento-de-incendios-florestais-38": {
+   "fonte": "vigiar_2026",
+   "emissor": "Ministério da Saúde, SVSA, VIGIAR",
+   "tipo": "informe de monitoramento de incêndios florestais",
+   "titulo": "Informe – Monitoramento de Incêndios Florestais para Vigilância em Saúde | Semana Epidemiológica 38",
+   "numero": "38",
+   "publicado_em": "2026-09-28",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026/monitoramento-de-incendios-florestais-38",
+   "hash": "0879e6070a3378b4134a080d3b700f3af146d6d76df6da60af38932b2812df34",
+   "visto_em": "2026-12-03"
+  }
+ },
+ "consultas": {
+  "cievs": {
+   "2026-12-03": {
+    "fonte": "cievs",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/cievs",
+    "paginas": 1,
+    "itens": 0,
+    "hash": "7defff98d1a46a1b0516ac301f1148fe215bae9d8a8bdd6a3ac3e7e793fff771",
+    "atualizada_em": null,
+    "novos": 0
+   }
+  },
+  "cme": {
+   "2026-12-03": {
+    "fonte": "cme",
+    "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cme",
+    "paginas": 1,
+    "itens": 0,
+    "hash": "4523c5b97d13c571d81b12c5a178a3187b108c5af0e66ddd676f7d61c52226f5",
+    "atualizada_em": null,
+    "novos": 0
+   }
+  },
+  "cme_alertas": {
+   "2026-12-03": {
+    "fonte": "cme_alertas",
+    "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cme/alertas-epidemiologicos",
+    "paginas": 1,
+    "itens": 1,
+    "hash": "14e42a23902b8e95ad4b82dc939c296b83f28f73d74bdbda5ac9a36f1e885353",
+    "atualizada_em": "2026-05-26",
+    "novos": 1
+   }
+  },
+  "coes": {
+   "2026-12-03": {
+    "fonte": "coes",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes",
+    "paginas": 1,
+    "itens": 8,
+    "hash": "77d520212828d5b425ceb3d9c99e9100102ceb97a9b8edbd707696739c647574",
+    "atualizada_em": null,
+    "novos": 8
+   }
+  },
+  "sala_nacional": {
+   "2026-12-03": {
+    "fonte": "sala_nacional",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/resposta-a-emergencias/sala-nacional-de-emergencias-climaticas-em-saude/informes",
+    "paginas": 2,
+    "itens": 19,
+    "hash": "a4913db33dddb36c768f5e60aac19e010bea3141b1a1cafb52fecf4f38c527a8",
+    "atualizada_em": "2026-11-13",
+    "novos": 19
+   }
+  },
+  "vigiar_2024": {
+   "2026-12-03": {
+    "fonte": "vigiar_2024",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2024",
+    "paginas": 2,
+    "itens": 17,
+    "hash": "0db354140a40dd04f5ba117c61d049897aebf4f3dbbbba3120d6b749645b143c",
+    "atualizada_em": "2026-07-14",
+    "novos": 17
+   }
+  },
+  "vigiar_2025": {
+   "2026-12-03": {
+    "fonte": "vigiar_2025",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2025",
+    "paginas": 2,
+    "itens": 24,
+    "hash": "6830fd8e89434e2978318cb9263b8b70e006fa68be1a96ca7eaefc909997d0ad",
+    "atualizada_em": "2026-07-14",
+    "novos": 24
+   }
+  },
+  "vigiar_2026": {
+   "2026-12-03": {
+    "fonte": "vigiar_2026",
+    "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigiar/monitoramento-de-incendios-florestais/2026",
+    "paginas": 2,
+    "itens": 21,
+    "hash": "69f50fc40cfec0e6d608188e119f0368ac050c9fb4dcc2eb92ed885080a71d82",
+    "atualizada_em": "2026-07-21",
+    "novos": 21
+   }
+  }
+ }
+}
