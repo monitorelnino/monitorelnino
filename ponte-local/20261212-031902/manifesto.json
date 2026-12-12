@@ -1,0 +1,822 @@
+{
+ "ponte_local": "4",
+ "cliente": "MonitorElNinoBrasil/2.2.4 (+https://monitorelnino.com.br; ponte no Brasil, programa local v4)",
+ "gerado_em": "2026-12-12T03:42:24+00:00",
+ "itens": [
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=4109203&size=1",
+   "em": "2026-12-12T03:19:02+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=5209804&size=1",
+   "em": "2026-12-12T03:19:03+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=5209952&size=1",
+   "em": "2026-12-12T03:19:06+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://www.doutormauriciocardoso.rs.gov.br/",
+   "em": "2026-12-12T03:19:09+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://arabuta.sc.gov.br/",
+   "em": "2026-12-12T03:19:09+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://paraiso.sc.gov.br/",
+   "em": "2026-12-12T03:19:10+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://paraiso.sc.gov.br/",
+   "em": "2026-12-12T03:19:47+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://www.paraiso.sc.gov.br/",
+   "em": "2026-12-12T03:20:11+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://www.paraiso.sc.gov.br/",
+   "em": "2026-12-12T03:20:47+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://acegua.rs.gov.br/",
+   "em": "2026-12-12T03:21:11+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://www.acegua.rs.gov.br/",
+   "em": "2026-12-12T03:21:11+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://jundia.al.gov.br/",
+   "em": "2026-12-12T03:21:12+00:00",
+   "erro": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://senadorgeorginoavelino.rn.gov.br/",
+   "em": "2026-12-12T03:21:13+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://itamaratideminas.mg.gov.br/",
+   "em": "2026-12-12T03:21:13+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://pradoferreira.pr.gov.br/",
+   "em": "2026-12-12T03:21:14+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://www.pradoferreira.pr.gov.br/",
+   "em": "2026-12-12T03:21:15+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://pedragrande.rn.gov.br/",
+   "em": "2026-12-12T03:21:16+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://conceicaodabarrademinas.mg.gov.br/",
+   "em": "2026-12-12T03:21:17+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://conceicaodabarrademinas.mg.gov.br/",
+   "em": "2026-12-12T03:21:54+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://www.conceicaodabarrademinas.mg.gov.br/",
+   "em": "2026-12-12T03:22:18+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://www.conceicaodabarrademinas.mg.gov.br/",
+   "em": "2026-12-12T03:22:54+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://www.fernandodenoronha.pe.gov.br/",
+   "em": "2026-12-12T03:23:18+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://www.fernandodenoronha.pe.gov.br/",
+   "em": "2026-12-12T03:23:54+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://godoymoreira.pr.gov.br/",
+   "em": "2026-12-12T03:24:19+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain "
+  },
+  {
+   "url": "https://planaltoalegre.sc.gov.br/",
+   "em": "2026-12-12T03:24:19+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://www.godoymoreira.pr.gov.br/",
+   "em": "2026-12-12T03:24:21+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain "
+  },
+  {
+   "url": "https://cristaldosul.rs.gov.br/",
+   "em": "2026-12-12T03:24:21+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://www.cristaldosul.rs.gov.br/",
+   "em": "2026-12-12T03:24:22+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://ranchoalegredoeste.pr.gov.br/",
+   "em": "2026-12-12T03:24:22+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain "
+  },
+  {
+   "url": "https://www.ranchoalegredoeste.pr.gov.br/",
+   "em": "2026-12-12T03:24:23+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain "
+  },
+  {
+   "url": "https://arvoredo.sc.gov.br/",
+   "em": "2026-12-12T03:24:23+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://santahelena.sc.gov.br/",
+   "em": "2026-12-12T03:24:24+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://santahelena.sc.gov.br/",
+   "em": "2026-12-12T03:25:01+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://www.santahelena.sc.gov.br/",
+   "em": "2026-12-12T03:25:25+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://www.santahelena.sc.gov.br/",
+   "em": "2026-12-12T03:26:01+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://presidentenereu.sc.gov.br/",
+   "em": "2026-12-12T03:26:25+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://presidentenereu.sc.gov.br/",
+   "em": "2026-12-12T03:27:01+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://www.presidentenereu.sc.gov.br/",
+   "em": "2026-12-12T03:27:25+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://pirapo.rs.gov.br/",
+   "em": "2026-12-12T03:28:02+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "http://www.presidentenereu.sc.gov.br/",
+   "em": "2026-12-12T03:28:02+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://uniflor.pr.gov.br/",
+   "em": "2026-12-12T03:28:26+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain "
+  },
+  {
+   "url": "https://www.uniflor.pr.gov.br/",
+   "em": "2026-12-12T03:28:26+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain "
+  },
+  {
+   "url": "https://doisirmaosdasmissoes.rs.gov.br/",
+   "em": "2026-12-12T03:28:27+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://santarosadelima.sc.gov.br/",
+   "em": "2026-12-12T03:28:27+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://ubiretama.rs.gov.br/",
+   "em": "2026-12-12T03:28:28+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "http://belem.pa.gov.br/",
+   "em": "2026-12-12T03:28:28+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://belohorizonte.mg.gov.br/",
+   "em": "2026-12-12T03:29:04+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://df.gov.br/",
+   "em": "2026-12-12T03:29:42+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "http://belohorizonte.mg.gov.br/",
+   "em": "2026-12-12T03:29:43+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://www.belohorizonte.mg.gov.br/",
+   "em": "2026-12-12T03:30:06+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "http://www.belem.pa.gov.br/",
+   "em": "2026-12-12T03:30:08+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://brasilia.df.gov.br/",
+   "em": "2026-12-12T03:30:44+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://brasilia.df.gov.br/",
+   "em": "2026-12-12T03:31:20+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://www.brasilia.df.gov.br/",
+   "em": "2026-12-12T03:31:44+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://www.brasilia.df.gov.br/",
+   "em": "2026-12-12T03:32:21+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://prefeituradebrasilia.df.gov.br/",
+   "em": "2026-12-12T03:32:45+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://prefeiturabrasilia.df.gov.br/",
+   "em": "2026-12-12T03:32:45+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://pmbrasilia.df.gov.br/",
+   "em": "2026-12-12T03:32:45+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=a4969467-f6a0-3198-a01e-d0ee71c3b023",
+   "em": "2026-12-12T03:32:46+00:00",
+   "status": 200,
+   "tipo": "application/pdf",
+   "final": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=a4969467-f6a0-3198-a01e-d0ee71c3b023",
+   "bytes": 905320,
+   "sha256": "043ad0cd69f3e51d5ecae12676b09d77bee4246e1d789235363f5e542015e986"
+  },
+  {
+   "url": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=2523b5f5-b962-3a74-9d1e-40308189e7a5",
+   "em": "2026-12-12T03:32:48+00:00",
+   "status": 200,
+   "tipo": "application/pdf",
+   "final": "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=2523b5f5-b962-3a74-9d1e-40308189e7a5",
+   "bytes": 71846,
+   "sha256": "8a4f0abd9720b74aa8c0a99e47319c926e02c38183cf4b6316b1a085d56b29df"
+  },
+  {
+   "url": "https://santarosa.rs.gov.br/",
+   "em": "2026-12-12T03:32:52+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "http://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2004/Decreto/D5296.htm",
+   "em": "2026-12-12T03:32:52+00:00",
+   "erro": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  {
+   "url": "http://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6949.htm",
+   "em": "2026-12-12T03:32:53+00:00",
+   "erro": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  {
+   "url": "http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/Decreto/D7724.htm",
+   "em": "2026-12-12T03:32:57+00:00",
+   "erro": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  {
+   "url": "https://imbituva.pr.gov.br/index.php?sessao=b054603368vfb0&id=1469219",
+   "em": "2026-12-12T03:33:00+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1010"
+  },
+  {
+   "url": "https://jeceaba.mg.gov.br/jeceaba/index.php/pmsb",
+   "em": "2026-12-12T03:33:01+00:00",
+   "erro": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+  },
+  {
+   "url": "https://penha.sc.gov.br/cms/pagina/ver/codMapaItem/149723",
+   "em": "2026-12-12T03:33:07+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://rbsp.sesab.ba.gov.br/index.php/rbsp/article/download/3484/2832",
+   "em": "2026-12-12T03:33:44+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://saobernardo.sp.gov.br/web/sbc/plano-municipal-de-saneamento-basico",
+   "em": "2026-12-12T03:33:45+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://saocarlos.sp.gov.br/index.php/prefeitura/utilidade-publica/plano-municipal-de-seguranca-publica.html",
+   "em": "2026-12-12T03:34:21+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://transparencia.governodeguajeru.ba.gov.br/index.php/buscar/45",
+   "em": "2026-12-12T03:34:24+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://transparencia.governodeguajeru.ba.gov.br/index.php/transparencia/pesquisapublicacoes?txt_busca=plano+municipal+de+EDUCA%C3%87%C3%83O",
+   "em": "2026-12-12T03:34:25+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://itapiranga.sc.gov.br/cidadao/pagina/plano-de-contingencia",
+   "em": "2026-12-12T03:34:28+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/1021",
+   "em": "2026-12-12T03:34:28+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/1026",
+   "em": "2026-12-12T03:34:29+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/1042",
+   "em": "2026-12-12T03:34:32+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/1054",
+   "em": "2026-12-12T03:34:36+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/354",
+   "em": "2026-12-12T03:34:39+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/364",
+   "em": "2026-12-12T03:34:42+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/367",
+   "em": "2026-12-12T03:34:46+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/426",
+   "em": "2026-12-12T03:34:49+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/434",
+   "em": "2026-12-12T03:34:52+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/440",
+   "em": "2026-12-12T03:34:56+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/441",
+   "em": "2026-12-12T03:34:59+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/443",
+   "em": "2026-12-12T03:35:02+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/444",
+   "em": "2026-12-12T03:35:06+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/448",
+   "em": "2026-12-12T03:35:09+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/450",
+   "em": "2026-12-12T03:35:13+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/454",
+   "em": "2026-12-12T03:35:16+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/455",
+   "em": "2026-12-12T03:35:19+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/458",
+   "em": "2026-12-12T03:35:23+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/463",
+   "em": "2026-12-12T03:35:26+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/466",
+   "em": "2026-12-12T03:35:30+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/756",
+   "em": "2026-12-12T03:35:33+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/762",
+   "em": "2026-12-12T03:35:36+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/776",
+   "em": "2026-12-12T03:35:40+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/777",
+   "em": "2026-12-12T03:35:43+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "http://www.rj.gov.br/drm/node/932",
+   "em": "2026-12-12T03:35:46+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "https://cachoeirinha.rs.gov.br/cidadao/pagina/plano-municipal-de-educacao",
+   "em": "2026-12-12T03:35:50+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://cachoeirinha.rs.gov.br/cidadao/pagina/plano-municipal-de-saneamento-basico",
+   "em": "2026-12-12T03:35:50+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://cachoeirinha.rs.gov.br/cidadao/pagina/plano-municipal-de-saude",
+   "em": "2026-12-12T03:35:53+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://camponovo.rs.gov.br/cidadao/pagina/plano-municipal-de-educacao",
+   "em": "2026-12-12T03:35:56+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://concordia.sc.gov.br/cidadao/pagina/plano-municipal-de-turismo",
+   "em": "2026-12-12T03:35:57+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://guaraciaba.sc.gov.br/cidadao/pagina/plano-municipal-de-gestao-integrada-de-residu",
+   "em": "2026-12-12T03:35:58+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://guaraciaba.sc.gov.br/cidadao/pagina/plano-municipal-de-saneamento-basico",
+   "em": "2026-12-12T03:35:59+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://jeceaba.mg.gov.br/jeceaba/index.php/principal/noticia/2829/Administração-Municipal-de-Jeceaba-dá-início-à-construção-do-Plano-Municipal-de-Educação-para-o-período-de-2027-a-2037",
+   "em": "2026-12-12T03:36:02+00:00",
+   "erro": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 56-57: ordinal not in range(128)"
+  },
+  {
+   "url": "http://www.inhacora.rs.gov.br/covid-19/plano-de-acao-municipal/",
+   "em": "2026-12-12T03:36:02+00:00",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+   "url": "https://www.rr.gov.br/",
+   "em": "2026-12-12T03:36:02+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://bombeiros.ba.gov.br/",
+   "em": "2026-12-12T03:36:39+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://www.bombeiros.ba.gov.br/",
+   "em": "2026-12-12T03:37:15+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://www2.sed.sc.gov.br/secretaria/imprensa/noticias/31536-luiz-fernando-vampiro-deixa-a-secretaria-de-estado-da-educacao-nesta-quinta-feira",
+   "em": "2026-12-12T03:37:52+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://jeceaba.mg.gov.br/arq_publications/3298360bc132160b8093bad3a783d272.pdf",
+   "em": "2026-12-12T03:37:52+00:00",
+   "erro": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+  },
+  {
+   "url": "https://novaesperancadosudoeste.pr.gov.br/doc/men/422/",
+   "em": "2026-12-12T03:37:55+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "https://www3.uberlandia.mg.gov.br/",
+   "em": "2026-12-12T03:37:56+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://taquara.rs.gov.br/",
+   "em": "2026-12-12T03:37:57+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://coronelvivida.pr.gov.br/categoria/plano-municipal-de-educacao/",
+   "em": "2026-12-12T03:37:58+00:00",
+   "status": 503,
+   "erro": "HTTP 503"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2409100&size=1",
+   "em": "2026-12-12T03:38:00+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2410405&size=1",
+   "em": "2026-12-12T03:38:01+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2512408&size=1",
+   "em": "2026-12-12T03:38:04+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=3525201&size=1",
+   "em": "2026-12-12T03:38:07+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://pmaltoparaiso.ro.gov.br/",
+   "em": "2026-12-12T03:38:10+00:00",
+   "erro": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>"
+  },
+  {
+   "url": "https://bentogoncalves.rs.gov.br/",
+   "em": "2026-12-12T03:38:11+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://bentogoncalves.rs.gov.br/",
+   "em": "2026-12-12T03:38:47+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://www.cristopolis.ba.io.org.br/",
+   "em": "2026-12-12T03:39:11+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://bauru.sp.gov.br/",
+   "em": "2026-12-12T03:39:48+00:00",
+   "erro": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+  },
+  {
+   "url": "http://pontagrossa.pr.gov.br/",
+   "em": "2026-12-12T03:39:48+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://www.cristopolis.ba.io.org.br/",
+   "em": "2026-12-12T03:40:24+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "http://www.pontagrossa.pr.gov.br/",
+   "em": "2026-12-12T03:40:46+00:00",
+   "erro": "URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a"
+  },
+  {
+   "url": "https://prefeituradebonito.ms.gov.br/",
+   "em": "2026-12-12T03:41:22+00:00",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+   "url": "https://prefeiturabonito.ms.gov.br/",
+   "em": "2026-12-12T03:41:22+00:00",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+   "url": "https://pmbonito.ms.gov.br/",
+   "em": "2026-12-12T03:41:22+00:00",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+   "url": "https://ibge.gov.br.ms.gov.br/",
+   "em": "2026-12-12T03:41:22+00:00",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+   "url": "https://cajobi.sp.gov.br/wp-json/wp/v2/media?search=conting%C3%AAncia&mime_type=application/pdf&per_page=10",
+   "em": "2026-12-12T03:41:23+00:00",
+   "status": 500,
+   "erro": "HTTP 500"
+  },
+  {
+   "url": "https://juquitiba.sp.gov.br/wp-content/uploads/2021/03/Plano-Municipal-de-Educação-2014-2023.pdf",
+   "em": "2026-12-12T03:41:25+00:00",
+   "erro": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 56-57: ordinal not in range(128)"
+  },
+  {
+   "url": "https://juquitiba.sp.gov.br/wp-content/uploads/2021/05/PLANO-DE-AÇÃO-DURANTE-A-PANDEMIA-COVID-2021.pdf",
+   "em": "2026-12-12T03:41:27+00:00",
+   "erro": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 42-43: ordinal not in range(128)"
+  },
+  {
+   "url": "https://antigo.saude.sc.gov.br/coronavirus/arquivos/Portaria_179_Criacao_COE.pdf",
+   "em": "2026-12-12T03:41:30+00:00",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+   "url": "https://www.spdo.ms.gov.br/diariodoe/",
+   "em": "2026-12-12T03:41:30+00:00",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+   "url": "https://portalcgm.riobranco.ac.gov.br/lai/wp-content/uploads/2013/09/PLANO-DE-CONTING%C3%8ANCIA-INUNDA%C3%87%C3%83O-GRADUAL-PMRB-2025.pdf",
+   "em": "2026-12-12T03:41:30+00:00",
+   "erro": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=1506500&size=1",
+   "em": "2026-12-12T03:41:31+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=1507508&size=1",
+   "em": "2026-12-12T03:41:31+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=1508407&size=1",
+   "em": "2026-12-12T03:41:34+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2101731&size=1",
+   "em": "2026-12-12T03:41:37+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2101806&size=1",
+   "em": "2026-12-12T03:41:40+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2102408&size=1",
+   "em": "2026-12-12T03:41:43+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2104107&size=1",
+   "em": "2026-12-12T03:41:46+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2104552&size=1",
+   "em": "2026-12-12T03:41:49+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2104628&size=1",
+   "em": "2026-12-12T03:41:52+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2104651&size=1",
+   "em": "2026-12-12T03:41:56+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2107456&size=1",
+   "em": "2026-12-12T03:41:59+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2200301&size=1",
+   "em": "2026-12-12T03:42:02+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2205102&size=1",
+   "em": "2026-12-12T03:42:05+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2205359&size=1",
+   "em": "2026-12-12T03:42:08+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2205409&size=1",
+   "em": "2026-12-12T03:42:11+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2205458&size=1",
+   "em": "2026-12-12T03:42:14+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2205508&size=1",
+   "em": "2026-12-12T03:42:17+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+   "url": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2205516&size=1",
+   "em": "2026-12-12T03:42:20+00:00",
+   "erro": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  }
+ ]
+}
