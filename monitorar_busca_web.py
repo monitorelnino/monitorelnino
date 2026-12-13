@@ -48,7 +48,7 @@ USO
 """
 import json, os, random, re, sys, tempfile, time, urllib.parse, urllib.request
 from pathlib import Path
-from datetime import date, timedelta
+from datetime import timedelta
 import funil
 import motores_busca
 from coletores_base import log_busca, registrar_lacuna, marcar_fonte_consultada, referencia_ibge, ler, gravar, rodar_autoteste, ua_de, hoje_editorial, pendentes_na_janela
@@ -241,10 +241,10 @@ def buscar_searxng(query: str, timeout: int = 20, motores: list = None) -> dict:
 def web_do_metabuscador():
     """`consulta -> resposta do SearXNG`, no ritmo do projeto; None se a instância não responde."""
     try:
-        buscar_searxng("teste", timeout=5)
+        buscar_searxng("teste", timeout=5, motores=list(motores_busca.MOTORES))
     except Exception:  # noqa: BLE001
         return None
-    return lambda q: (time.sleep(espera_do_ritmo()), buscar_searxng(q))[1]
+    return lambda q: (time.sleep(espera_do_ritmo()), buscar_searxng(q, motores=list(motores_busca.MOTORES)))[1]
 
 
 def relevante(resultado: dict, nome_municipio: str) -> bool:
@@ -644,12 +644,12 @@ def autoteste():
                                                             RespostaFalsa())[1]
         try:
             buscar_searxng("teste", motores=["bing", "brave"])
-            buscar_searxng("teste")
+            web_do_metabuscador()   # 03/12: a sonda do metabuscador também pede só os motores medidos
         finally:
             urllib.request.urlopen = real
         com = urllib.parse.parse_qs(urllib.parse.urlparse(capturadas[0]).query)
         sem = urllib.parse.parse_qs(urllib.parse.urlparse(capturadas[1]).query)
-        return com.get("engines") == ["bing,brave"] and "engines" not in sem
+        return com.get("engines") == ["bing,brave"] and sem.get("engines") == ["google cse"]
 
     def t21_rodada_por_uf():
         """B1: a consulta estadual é por UF, com site:<uf>.gov.br, e a pista nunca leva rótulo."""

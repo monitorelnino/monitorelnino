@@ -339162,7 +339162,7 @@
    "autoridade": "indefinido",
    "objeto": "indefinido",
    "destino": "indefinido",
-   "status": "pista — inacessivel_persistente: 7 tentativas sem leitura do documento; continua no registro, fora da fila",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
    "origem_do_coletor": "busca_web",
    "url_final": "https://novamamore.ro.gov.br/wp-content/uploads/2024/03/Plano-de-Contingencia-de-Protecao-e-Defesa-Civil-Nova-Mamore.pdf",
    "alvo": "1100338",
@@ -339178,7 +339178,7 @@
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
    "id": "44456cec8b",
    "nivel_confianca": "B",
-   "status_anterior": "pista — inacessivel_persistente: 6 tentativas sem leitura do documento; continua no registro, fora da fila",
+   "status_anterior": "pista — inacessivel_persistente: 7 tentativas sem leitura do documento; continua no registro, fora da fila",
    "repeticoes": 1,
    "pontos_confianca": 3,
    "sinais": [
@@ -339242,9 +339242,11 @@
    ],
    "retentativas_buscador2": [
     "2026-11-28",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-03"
    ],
-   "retentar_buscador2_em": "2026-12-03"
+   "retentar_buscador2_em": "documento não lido até 2026-12-03",
+   "proxima_tentativa_em": "2026-12-03"
   },
   {
    "municipio": "Guajará",
@@ -438900,7 +438902,7 @@
    "autoridade": "indefinido",
    "objeto": "el_nino",
    "destino": "indefinido",
-   "status": "pista — inacessivel_persistente: 7 tentativas sem leitura do documento; continua no registro, fora da fila",
+   "status": "pista — na fila, aguardando busca dirigida e juiz",
    "origem_do_coletor": "busca_web",
    "url_final": "https://resende.rj.gov.br/conteudo/downloads/defesa-civil/gestaos-de-riscos/planos-de-contigencia/PLANCON%20-%20CHUVAS%20INTENSAS.pdf",
    "alvo": "3304201",
@@ -438916,7 +438918,7 @@
    },
    "atribuicao_corrigida_em": "2026-11-16",
    "atribuicao_corrigida_por": "dominio_oficial_do_documento",
-   "status_anterior": "pista — inacessivel_persistente: 6 tentativas sem leitura do documento; continua no registro, fora da fila",
+   "status_anterior": "pista — inacessivel_persistente: 7 tentativas sem leitura do documento; continua no registro, fora da fila",
    "pontos_confianca": 5,
    "sinais": [
     "fonte_oficial",
@@ -438978,9 +438980,11 @@
    ],
    "retentativas_buscador2": [
     "2026-11-28",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-03"
    ],
-   "retentar_buscador2_em": "2026-12-03"
+   "retentar_buscador2_em": "documento não lido até 2026-12-03",
+   "proxima_tentativa_em": "2026-12-03"
   },
   {
    "municipio": "União da Vitória",
@@ -483337,16 +483341,14 @@
     }
    ],
    "proxima_tentativa_em": "2026-12-07",
-   "buscador2_em": "2026-12-01",
+   "buscador2_em": "2026-12-03",
    "seguimento": {
-    "data": "01/12/2026",
+    "data": "03/12/2026",
     "via": "",
     "candidatos": 0,
     "pistas_novas": 0,
-    "falhas": [
-     "pagina: HTTPError 404"
-    ],
-    "tentativas": 1012
+    "falhas": [],
+    "lacuna": "página ausente (HTTP 404) até 2026-12-03"
    }
   },
   {
@@ -507104,16 +507106,14 @@
     }
    ],
    "proxima_tentativa_em": "2026-12-07",
-   "buscador2_em": "2026-12-01",
+   "buscador2_em": "2026-12-03",
    "seguimento": {
-    "data": "01/12/2026",
+    "data": "03/12/2026",
     "via": "",
     "candidatos": 0,
     "pistas_novas": 0,
-    "falhas": [
-     "pagina: HTTPError 404"
-    ],
-    "tentativas": 1015
+    "falhas": [],
+    "lacuna": "página ausente (HTTP 404) até 2026-12-03"
    }
   },
   {
