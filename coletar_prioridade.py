@@ -16,6 +16,7 @@ SIDRA = "https://apisidra.ibge.gov.br/values"
 # Convenção de sinais do IBGE: "-" é zero absoluto; ".." não se aplica; "..." não disponível; "X" omitido por sigilo.
 SINAIS = {"-": 0, "..": "nao_se_aplica", "...": "nao_publicado", "X": "nao_publicado"}
 MOTIVOS = ("nao_publicado", "nao_se_aplica", "fonte_indisponivel", "sem_lancamento")
+PESO = {None: -1, "nao_publicado": 0, "nao_se_aplica": 0, "sem_lancamento": 1, "fonte_indisponivel": 2}   # valor pesa 3
 
 
 def url_sidra(v: dict, referencia: str) -> str:
@@ -75,11 +76,10 @@ def ler_atlas(corpo: bytes, decl: dict) -> dict:
 
 # tipo -> pedidos de uma fonte: [(endereço, leitor do corpo -> {variável: {código: valor}})]
 def ler_siconfi(corpo: bytes, decl: dict, consulta: str) -> dict:
-    """{variável: valor} de uma resposta do SICONFI para um município: sem itens, o ente não entregou o demonstrativo
-    (`nao_publicado`); entregou sem a conta, `sem_lancamento` (nunca zero). Pura."""
+    """{variável: valor} do SICONFI num município: sem itens, `nao_publicado`; sem a conta, `sem_lancamento` (nunca zero). Pura."""
     itens = json.loads(corpo).get("items") or []
     achado = lambda v: next((i["valor"] for i in itens if i["conta"].startswith(v["conta"]) and i["coluna"] == v["coluna"]), "sem_lancamento")
-    return {n: achado(v) if itens else "nao_publicado" for n, v in decl["variaveis"].items() if v["consulta"] == consulta}
+    return {n: achado(v) if itens else "nao_publicado" for n, v in decl["variaveis"].items() if consulta in str(v["consulta"]).split()}
 
 
 # (endereço, leitor, consulta, o que a falha quer dizer); por município (SICONFI): uma consulta, o hash de cada resposta.
@@ -87,7 +87,7 @@ LEITORES = {"sidra": lambda d, _m: [(u := url_sidra(v, d["referencia"]), lambda 
             "planilha": lambda d, _m: [(d["url"], lambda c: ler_planilha(c, d), d["url"], {})],
             "atlas": lambda d, _m: [(d["url"], lambda c: ler_atlas(c, d), d["url"], {})],
             "siconfi": lambda d, m: [(u.format(ibge=c), lambda b, c=c, k=k: {v: {c: x} for v, x in ler_siconfi(b, d, k).items()}, u,
-                                      {v: {c: "fonte_indisponivel"} for v, x in d["variaveis"].items() if x["consulta"] == k})
+                                      {v: {c: "fonte_indisponivel"} for v, x in d["variaveis"].items() if k in x["consulta"].split()})
                                      for k, u in d["consultas"].items() for c in m]}
 
 
@@ -122,8 +122,8 @@ def coletar(nome: str, decl: dict, hoje: str, codigos: list) -> dict:
     with ThreadPoolExecutor(4) as ex:
         for (url, _l, chave, _f), corpo, novo, erro in ex.map(um, LEITORES[decl["tipo"]](decl, codigos)):
             c = consultas.setdefault(chave, {"endpoint": chave, "parametros": {}, "data": hoje, "variaveis": []})
-            for v, m in novo.items():
-                lidos.setdefault(v, {}).update(m)
+            for v, m in novo.items():   # duas consultas (RREO e Simplificado): fica o valor, senão o motivo mais forte
+                lidos.setdefault(v, {}).update({c: x for c, x in m.items() if PESO.get(x, 3) >= PESO.get(lidos[v].get(c), 3)})
             if erro:
                 c.update(erro=erro) if url == chave else c.setdefault("erros", {}).update({url.rsplit("=", 1)[1]: erro})
                 continue

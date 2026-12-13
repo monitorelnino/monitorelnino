@@ -252,18 +252,19 @@
     "eixo": "fiscal",
     "fonte": "Tesouro Nacional, Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro (SICONFI), API de dados abertos",
     "licenca": "dado público do Tesouro Nacional, reprodução com citação da fonte",
-    "referencia": "exercício de 2025 (DCA; RREO do 6º bimestre)",
+    "referencia": "exercício de 2025 (DCA; RREO ou RREO Simplificado do 6º bimestre)",
     "tipo": "siconfi",
     "consultas": {
       "dca_despesa": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-E&id_ente={ibge}",
       "dca_receita": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/dca?an_exercicio=2025&no_anexo=DCA-Anexo%20I-C&id_ente={ibge}",
-      "rreo_rcl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2025&nr_periodo=6&co_tipo_demonstrativo=RREO&no_anexo=RREO-Anexo%2003&id_ente={ibge}"
+      "rreo_rcl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2025&nr_periodo=6&co_tipo_demonstrativo=RREO&no_anexo=RREO-Anexo%2003&id_ente={ibge}",
+      "rreo_rcl_simplificado": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2025&nr_periodo=6&co_tipo_demonstrativo=RREO%20Simplificado&no_anexo=RREO-Anexo%2003&id_ente={ibge}"
     },
     "variaveis": {
       "receita_corrente_liquida": {
         "nome": "Receita corrente líquida, últimos 12 meses",
         "unidade": "R$",
-        "consulta": "rreo_rcl",
+        "consulta": "rreo_rcl rreo_rcl_simplificado",
         "conta": "RECEITA CORRENTE LÍQUIDA",
         "coluna": "TOTAL (ÚLTIMOS 12 MESES)"
       },

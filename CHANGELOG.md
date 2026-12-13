@@ -9,6 +9,10 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-04 · #2350 · Prioridade: RCL do RREO Simplificado
+
+A receita corrente líquida dos municípios pequenos, que entregam o relatório bimestral na versão simplificada, passa a ser lida; antes ficava como não publicada em 2.353 municípios.
+
 ## 2026-12-03 · #2341 · Renderizador com prazo único
 
 A leitura de página pelo navegador passa a fazer uma navegação só, com prazo abaixo do teto de quem a chama. Em quarenta e três sites de prefeitura, o processo era interrompido antes de responder.
