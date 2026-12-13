@@ -9,6 +9,9 @@ altera pesos, créditos ou componentes do índice exige **versão maior**
 documentação, novos portões de verificação e reconhecimentos editoriais
 não pontuados permanecem na versão corrente.
 
+## 2026-12-03 · #2347 · Saúde: catálogo de desfechos pelo disco
+
+O status de cada desfecho de saúde passa a sair do arquivo em disco e da data do dado. Entram conjuntivite e infecções de pele (atenção primária), abandono do tratamento da tuberculose e surtos de doenças de transmissão hídrica e alimentar, e cada desfecho diz o plano e a página que o nomeiam.
 ## 2026-12-03 · #2341 · Renderizador com prazo único
 
 A leitura de página pelo navegador passa a fazer uma navegação só, com prazo abaixo do teto de quem a chama. Em quarenta e três sites de prefeitura, o processo era interrompido antes de responder.
@@ -39,6 +42,10 @@ O log mensal de buscas que cresce com execuções novas deixa de ser reprovado c
 
 ## 2026-12-03 · #2334 · Gravação cria a pasta do arquivo
 A gravação atômica dos dados passa a criar a pasta de destino quando ela ainda não existe; a primeira coleta da camada de prioridade falhava por isso. Três coletores que criavam a pasta por conta própria deixam de fazê-lo.
+
+## 2026-12-03 · #2336 · Saúde: os 22 indicadores do plano de seca
+
+Os indicadores dos estágios do plano de seca do Ministério da Saúde passam a ser lidos toda noite no dado do Monitor, com situação, data e fonte, ou o motivo da ausência. É camada de pesquisa: nenhuma página a lê. Sai um script de página que não desenhava nada.
 
 ## 2026-12-03 · #2336 · Saúde: os 22 indicadores do plano de seca
 

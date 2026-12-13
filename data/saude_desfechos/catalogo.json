@@ -14,13 +14,23 @@
    "sistema": "Sivep-DDA / Sinan (surtos DTHA); SISAB (atendimentos APS)",
    "periodicidade": "semanal",
    "fonte_aberta": "SISAB, relatório público de produção (formulário sem login, exportação CSV): atendimentos individuais na atenção primária com CIAP-2 D11, D70, D73 ou CID-10 A00–A09, por UF e mês, de 2013 em diante. O Sivep-DDA não tem conjunto aberto nem página no TabNet público (17/10/2026).",
-   "status_coleta": "candidato",
+   "status_coleta": "coletado",
    "rota": {
     "sistema": "SISAB (relatório público de produção)",
     "url": "https://sisab.saude.gov.br/paginas/acessoRestrito/relatorio/federal/saude/RelSauProducao.xhtml",
     "provado_em": "17/10/2026",
     "prova": "executor (run 39033172689): 27 UFs, jan/2019 a ago/2026, nenhuma célula vazia, 200 s; o CSV devolve os filtros aplicados e o coletor confere",
     "coletor": "coletar_sisab.py --desfecho diarreias"
+   },
+   "arquivo": "diarreias.json",
+   "arquivo_historico": {
+    "arquivo": "dda_serie.json",
+    "status": "fonte_desatualizada",
+    "motivo": "série semanal do Sivep-DDA pelo depósito no Zenodo de 18/06/2026, até a semana 23 de 2026; não cobre o ciclo"
+   },
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 15–16"
    }
   },
   {
@@ -30,13 +40,19 @@
    "sistema": "Sinan (surto DTHA)",
    "periodicidade": "semanal",
    "fonte_aberta": "DTHA só por TabNet; busca no portal em 29/09/2026 devolveu zero conjuntos.",
-   "status_coleta": "nao_coletavel_por_maquina",
+   "status_coleta": "coletado",
    "rota": {
-    "sistema": "SINAN surto DTA (.dbc no FTP do DATASUS)",
+    "sistema": "SINAN, ficha de surto de DTA (.dbc no FTP do DATASUS)",
     "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/",
-    "arquivos": "FINAIS/SDTA* (11), PRELIM/SDTA* (6)",
-    "provado_em": null,
-    "prova": "arquivos listados em 17/10/2026; ainda não decodificados"
+    "arquivos": "FINAIS/SDTA*, PRELIM/SDTA*",
+    "provado_em": "03/12/2026",
+    "prova": "válvula 47198481737: SDTABR26 preliminar, 1.377 surtos (A08 1.217), DT_SIN_PRI até set/2026; cada registro é um surto notificado. Conferência de uma célula com o TabNet: pendente",
+    "coletor": "coletar_datasus_dbc.py --desfecho dtha"
+   },
+   "arquivo": "dtha.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 15–16"
    }
   },
   {
@@ -47,7 +63,11 @@
    "periodicidade": "semanal",
    "fonte_aberta": "SINAN/OpenDataSUS (contagem de notificações, primária) + InfoDengue (Fiocruz/FGV) só para o nível de alerta",
    "status_coleta": "coletado",
-   "arquivo": "serie_uf.json"
+   "arquivo": "serie_uf.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 15"
+   }
   },
   {
    "id": "chik",
@@ -57,7 +77,11 @@
    "periodicidade": "semanal",
    "fonte_aberta": "SINAN/OpenDataSUS (contagem de notificações, primária) + InfoDengue só para o nível de alerta",
    "status_coleta": "coletado",
-   "arquivo": "chik_serie_uf.json"
+   "arquivo": "chik_serie_uf.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 15"
+   }
   },
   {
    "id": "malaria",
@@ -66,7 +90,7 @@
    "sistema": "Sivep-Malária",
    "periodicidade": "semanal",
    "fonte_aberta": "SIVEP-Malária só por BI público e TabNet; nenhum conjunto no Portal de Dados Abertos (busca de 29/09/2026 devolveu zero).",
-   "status_coleta": "coletado",
+   "status_coleta": "fonte_desatualizada",
    "rota": {
     "sistema": "SINAN malária fora da Amazônia (.dbc no FTP do DATASUS)",
     "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/",
@@ -74,6 +98,12 @@
     "provado_em": "19/10/2026",
     "prova": "MALABR26 preliminar: CLASSI_FIN=1 (225) cruza com exame positivo (RESULT 2, 4, 5, 8) e CLASSI_FIN=2 (485) com exame negativo (RESULT 1); 8 arquivos lidos, 2019–2026; a Amazônia Legal é SIVEP-Malária, sem rota de máquina e declarada como lacuna no arquivo",
     "coletor": "coletar_datasus_dbc.py --desfecho malaria"
+   },
+   "arquivo": "malaria.json",
+   "lacuna": "último mês com dado: maio de 2026, antes do ciclo; arquivo do DATASUS igual desde 19/10/2026. A Amazônia Legal é notificada no SIVEP-Malária, sem rota de máquina medida (só BI público e TabNet; nenhum conjunto no Portal de Dados Abertos em 29/09/2026).",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 15"
    }
   },
   {
@@ -83,7 +113,7 @@
    "sistema": "Sinan",
    "periodicidade": "semanal",
    "fonte_aberta": "SINAN, microdados .dbc no FTP do DATASUS (finais até 2024, preliminares 2025–2026); o TabNet dá o mesmo número.",
-   "status_coleta": "candidato",
+   "status_coleta": "coletado",
    "rota": {
     "sistema": "SINAN (.dbc no FTP do DATASUS)",
     "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/",
@@ -91,6 +121,11 @@
     "provado_em": "17/10/2026",
     "prova": "LEPTBR26 preliminar: 1.594 confirmados (CLASSI_FIN=1) por UF de residência = TabNet leptobr.def, 2026: 1.594; RS 180 = 180; as 27 UFs iguais",
     "coletor": "coletar_datasus_dbc.py --desfecho leptospirose"
+   },
+   "arquivo": "leptospirose.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 15"
    }
   },
   {
@@ -109,7 +144,11 @@
     "prova": "RD<UF><AAMM>.dbc lidos pelo leitor da E1: 92 meses (jan/2019 a ago/2026) nas 27 UFs, em três rodadas de 19 e 21/10/2026 no executor; soma do Brasil e taxa por 100 mil; TabNet conferido em 17/10/2026 em jul/2026: AP igual, CE 2,0% abaixo (METODOLOGIA §110). Faixa habitual e cortes do mapa sobre 2019 a 2025; último mês publicado parcial.",
     "coletor": "coletar_sih.py"
    },
-   "arquivo": "internacoes_desidratacao.json"
+   "arquivo": "internacoes_desidratacao.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 15"
+   }
   },
   {
    "id": "desnutricao",
@@ -118,12 +157,17 @@
    "sistema": "SISVAN / SIH",
    "periodicidade": "mensal",
    "fonte_aberta": "SISVAN estado nutricional publica CSV por ano no portal, mas o último é 2023 — três anos de defasagem para um ciclo que começou em 2026. Internações por desnutrição (E40 a E46) no SIH/SUS: o coletor `coletar_sih.py` lê o grupo desde 30/11/2026; a série entra quando a releitura do histórico terminar.",
-   "status_coleta": "candidato",
+   "status_coleta": "coletado",
    "rota": {
     "sistema": "SIH/SUS (AIH reduzida, .dbc no FTP do DATASUS)",
     "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/200801_/Dados/",
     "arquivos": "RD<UF><AAMM>.DBC, diagnóstico principal E40 a E46",
     "coletor": "coletar_sih.py"
+   },
+   "arquivo": "internacoes_desnutricao.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 15"
    }
   },
   {
@@ -134,7 +178,11 @@
    "periodicidade": "semanal",
    "fonte_aberta": "e-SUS Notifica / Portal de Dados Abertos do SUS — as duas rotas que o portal declara recusam acesso automatizado (API OpenSearch 401, CSV 403) e o conjunto por ano vai de 2020 a 2024, sem o ano do ciclo (medido em 01/10/2026)",
    "status_coleta": "nao_coletado",
-   "arquivo": "sindrome_gripal_serie.json"
+   "arquivo": "sindrome_gripal_serie.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 16"
+   }
   },
   {
    "id": "srag",
@@ -145,7 +193,11 @@
    "fonte_aberta": "SIVEP-Gripe / Portal de Dados Abertos do SUS — banco por ano epidemiológico, atualização semanal (fonte primária; substitui o InfoGripe, cujo repositório passou a exigir login em 09/2026)",
    "status_coleta": "coletado",
    "arquivo": "srag_serie.json",
-   "coletado_em": "02/10/2026"
+   "coletado_em": "02/10/2026",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 16"
+   }
   },
   {
    "id": "ira",
@@ -163,7 +215,11 @@
     "prova": "RD<UF><AAMM>.dbc lidos pelo leitor da E1: 92 meses (jan/2019 a ago/2026) nas 27 UFs, em três rodadas de 19 e 21/10/2026 no executor; soma do Brasil e taxa por 100 mil; TabNet conferido em 17/10/2026 em jul/2026: AP igual, CE 2,0% abaixo (METODOLOGIA §110). Faixa habitual e cortes do mapa sobre 2019 a 2025; último mês publicado parcial.",
     "coletor": "coletar_sih.py"
    },
-   "arquivo": "internacoes_respiratorias.json"
+   "arquivo": "internacoes_respiratorias.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 16"
+   }
   },
   {
    "id": "asma_dpoc",
@@ -172,12 +228,17 @@
    "sistema": "SIH/SUS (CID J40 a J47)",
    "periodicidade": "mensal",
    "fonte_aberta": "SIH/SUS: arquivos mensais de internações (AIH reduzida, .dbc) no FTP público do DATASUS, por UF e mês de processamento. Substitui, desde 30/11/2026, a contagem de T59 (efeito tóxico de gases, fumaças e vapores), que somava de 0 a 3 internações por UF ao mês. O coletor `coletar_sih.py` lê o grupo; a série entra quando a releitura do histórico (desde jan/2019) terminar.",
-   "status_coleta": "candidato",
+   "status_coleta": "coletado",
    "rota": {
     "sistema": "SIH/SUS (AIH reduzida, .dbc no FTP do DATASUS)",
     "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/200801_/Dados/",
     "arquivos": "RD<UF><AAMM>.DBC, diagnóstico principal J40 a J47",
     "coletor": "coletar_sih.py"
+   },
+   "arquivo": "internacoes_asma_dpoc.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 16"
    }
   },
   {
@@ -196,7 +257,11 @@
     "prova": "RD<UF><AAMM>.dbc lidos pelo leitor da E1: 92 meses (jan/2019 a ago/2026) nas 27 UFs, em três rodadas de 19 e 21/10/2026 no executor; soma do Brasil e taxa por 100 mil; TabNet conferido em 17/10/2026 em jul/2026: AP igual, CE 2,0% abaixo (METODOLOGIA §110). Faixa habitual e cortes do mapa sobre 2019 a 2025; último mês publicado parcial.",
     "coletor": "coletar_sih.py"
    },
-   "arquivo": "internacoes_cardio.json"
+   "arquivo": "internacoes_cardio.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 16–17"
+   }
   },
   {
    "id": "renal",
@@ -214,7 +279,11 @@
     "prova": "RD<UF><AAMM>.dbc lidos pelo leitor da E1: 92 meses (jan/2019 a ago/2026) nas 27 UFs, em três rodadas de 19 e 21/10/2026 no executor; soma do Brasil e taxa por 100 mil; TabNet conferido em 17/10/2026 em jul/2026: AP igual, CE 2,0% abaixo (METODOLOGIA §110). Faixa habitual e cortes do mapa sobre 2019 a 2025; último mês publicado parcial.",
     "coletor": "coletar_sih.py"
    },
-   "arquivo": "internacoes_renal.json"
+   "arquivo": "internacoes_renal.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 15 e 17"
+   }
   },
   {
    "id": "calor_agravo",
@@ -232,7 +301,11 @@
     "prova": "RD<UF><AAMM>.dbc lidos pelo leitor da E1: 92 meses (jan/2019 a ago/2026) nas 27 UFs, em três rodadas de 19 e 21/10/2026 no executor; soma do Brasil e taxa por 100 mil; TabNet conferido em 17/10/2026 em jul/2026: AP igual, CE 2,0% abaixo (METODOLOGIA §110). Faixa habitual e cortes do mapa sobre 2019 a 2025; último mês publicado parcial.",
     "coletor": "coletar_sih.py"
    },
-   "arquivo": "internacoes_calor.json"
+   "arquivo": "internacoes_calor.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 16"
+   }
   },
   {
    "id": "pele_olhos",
@@ -241,7 +314,19 @@
    "sistema": "SISAB / Sinan (tracoma)",
    "periodicidade": "mensal",
    "fonte_aberta": "SIH/SUS por TabNet ou arquivos .dbc no FTP do DATASUS (formato proprietário comprimido); o Portal de Dados Abertos publica só indicadores agregados da RIPSA. Conferido em 29/09/2026.",
-   "status_coleta": "nao_coletavel_por_maquina"
+   "status_coleta": "coletado",
+   "arquivo": "pele_olhos.json",
+   "rota": {
+    "sistema": "SISAB (relatório público de produção)",
+    "url": "https://sisab.saude.gov.br/paginas/acessoRestrito/relatorio/federal/saude/RelSauProducao.xhtml",
+    "provado_em": "03/12/2026",
+    "prova": "válvula 47203520950: 27 UFs, 2019–2026; códigos do formulário medidos na válvula 47198385588 (CIAP-2 F70, F71, S09, S10, S11, S76, S84; CID-10 H10, L00–L05, L08)",
+    "coletor": "coletar_sisab.py --desfecho pele_olhos"
+   },
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 15–16"
+   }
   },
   {
    "id": "saude_mental",
@@ -259,6 +344,10 @@
     "provado_em": "23/10/2026",
     "prova": "jan/2019 a ago/2026 nas 27 UFs, consolidado e parcial por UF; lido por máquina em 23/10/2026; grupo com autoteste de 36 casos sem rede (PR #965). Conferência com TabNet deste grupo não feita",
     "coletor": "coletar_sih.py"
+   },
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 15–17"
    }
   },
   {
@@ -277,6 +366,10 @@
     "provado_em": "19/10/2026",
     "prova": "94 meses de jan/2019 a out/2026 nas 27 UFs, faixa habitual sem 2020 e 2021; mês corrente parcial; o painel por causa saiu do portal (17/10/2026)",
     "coletor": "coletar_obitos.py"
+   },
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 5, p. 38 (indicador c2 do estágio de crise)"
    }
   },
   {
@@ -295,6 +388,10 @@
     "provado_em": "23/10/2026",
     "prova": "jan/2019 a ago/2026 nas 27 UFs; lido por máquina em 23/10/2026; lista transcrita de duas cópias concordantes, texto do DOU não lido (PR #965). Conferência com TabNet deste grupo não feita",
     "coletor": "coletar_sih.py"
+   },
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 17"
    }
   },
   {
@@ -304,7 +401,20 @@
    "sistema": "Sinan-TB",
    "periodicidade": "mensal",
    "fonte_aberta": "SINAN-TB (.dbc no FTP do DATASUS): `TUBEBR12`–`TUBEBR19` finais e `TUBEBR20`–`TUBEBR25` preliminares, um arquivo por ano de notificação, todo o país. Decodificado em 19/10/2026 pelo leitor `coletar_datasus_dbc.py`: TUBEBR25 com 112.482 notificações (110.969 de 2025, 1.513 de 2026) e `SITUA_ENCE` lido (cura, abandono, óbito, transferência; 44.410 sem encerramento). Rota: proporção de abandono entre os casos encerrados, por UF de residência e ano. Conferência de uma célula com o TabNet e coletor ainda não feitos.",
-   "status_coleta": "candidato"
+   "status_coleta": "coletado",
+   "arquivo": "tb_continuidade.json",
+   "rota": {
+    "sistema": "SINAN-TB (.dbc no FTP do DATASUS)",
+    "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/",
+    "arquivos": "FINAIS/TUBE*, PRELIM/TUBE*",
+    "provado_em": "03/12/2026",
+    "prova": "válvula 47198481737: TUBEBR26 preliminar, 57.996 registros, SITUA_ENCE e DT_ENCERRA preenchidos; abandono = SITUA_ENCE 2 ou 10, no mês do encerramento. Conferência de uma célula com o TabNet: pendente",
+    "coletor": "coletar_datasus_dbc.py --desfecho tb_continuidade"
+   },
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 17"
+   }
   },
   {
    "id": "hepatite_a",
@@ -322,15 +432,176 @@
     "prova": "RD<UF><AAMM>.dbc lidos pelo leitor da E1: 92 meses (jan/2019 a ago/2026) nas 27 UFs, em três rodadas de 19 e 21/10/2026 no executor; soma do Brasil e taxa por 100 mil; TabNet conferido em 17/10/2026 em jul/2026: AP igual, CE 2,0% abaixo (METODOLOGIA §110). Faixa habitual e cortes do mapa sobre 2019 a 2025; último mês publicado parcial.",
     "coletor": "coletar_sih.py"
    },
-   "arquivo": "hepatite_a.json"
+   "arquivo": "hepatite_a.json",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 15–16"
+   }
+  },
+  {
+   "id": "parasitoses",
+   "nome": "Doenças parasitárias (verminoses, parasitoses)",
+   "comprometimento": "água; saneamento; alimentos",
+   "sistema": "SIH (CID-10 B65–B83); SISAB",
+   "periodicidade": "mensal",
+   "fonte_aberta": "SIH/SUS por microdados .dbc e relatório público do SISAB; nenhum coletor escrito",
+   "status_coleta": "candidato",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 15–17"
+   }
+  },
+  {
+   "id": "intoxicacao_exogena",
+   "nome": "Intoxicação exógena (inclusive pela fumaça)",
+   "comprometimento": "alimentos; qualidade do ar",
+   "sistema": "SINAN (ficha de intoxicação exógena)",
+   "periodicidade": "semanal",
+   "fonte_aberta": "SINAN IEXO em .dbc no FTP do DATASUS; nenhum coletor escrito",
+   "status_coleta": "candidato",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 15–16"
+   }
+  },
+  {
+   "id": "gestacao",
+   "nome": "Impactos em gestantes: comprometimento do feto e parto prematuro",
+   "comprometimento": "segurança alimentar",
+   "sistema": "SINASC",
+   "periodicidade": "mensal",
+   "fonte_aberta": "SINASC em .dbc no FTP do DATASUS (semanas de gestação); nenhum coletor escrito",
+   "status_coleta": "candidato",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 15"
+   }
+  },
+  {
+   "id": "suicidio",
+   "nome": "Ideação suicida e suicídio",
+   "comprometimento": "saúde mental",
+   "sistema": "SIM (CID-10 X60–X84)",
+   "periodicidade": "mensal",
+   "fonte_aberta": "SIM em .dbc no FTP do DATASUS; nenhum coletor escrito",
+   "status_coleta": "candidato",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 16"
+   }
+  },
+  {
+   "id": "musculoesqueleticas",
+   "nome": "Doenças musculoesqueléticas",
+   "comprometimento": "água",
+   "sistema": "SISAB (CIAP-2, capítulo L)",
+   "periodicidade": "mensal",
+   "fonte_aberta": "relatório público do SISAB; nenhum coletor escrito",
+   "status_coleta": "candidato",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 15"
+   }
+  },
+  {
+   "id": "alergias_micoses",
+   "nome": "Doenças alérgicas e infecciosas por fungos (micoses)",
+   "comprometimento": "qualidade do ar; serviços",
+   "sistema": "SISAB",
+   "periodicidade": "mensal",
+   "fonte_aberta": "relatório público do SISAB; nenhum coletor escrito",
+   "status_coleta": "candidato",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 16–17"
+   }
+  },
+  {
+   "id": "metabolicos",
+   "nome": "Distúrbios metabólicos e doenças não transmissíveis (diabetes, câncer)",
+   "comprometimento": "segurança alimentar; serviços",
+   "sistema": "SIH (CID-10 E10–E14)",
+   "periodicidade": "mensal",
+   "fonte_aberta": "SIH/SUS por microdados .dbc; nenhum coletor escrito",
+   "status_coleta": "candidato",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, pp. 15 e 17"
+   }
+  },
+  {
+   "id": "hanseniase_continuidade",
+   "nome": "Continuidade do tratamento da hanseníase",
+   "comprometimento": "serviços",
+   "sistema": "SINAN (hanseníase)",
+   "periodicidade": "mensal",
+   "fonte_aberta": "SINAN HANS em .dbc no FTP do DATASUS; nenhum coletor escrito",
+   "status_coleta": "candidato",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 17"
+   }
+  },
+  {
+   "id": "hiv_continuidade",
+   "nome": "Continuidade do tratamento de HIV/aids",
+   "comprometimento": "serviços",
+   "sistema": "Siclom (dispensação de antirretrovirais)",
+   "periodicidade": "mensal",
+   "fonte_aberta": "não localizamos conjunto aberto de dispensação por município até o corte",
+   "status_coleta": "nao_publicado",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 17"
+   }
+  },
+  {
+   "id": "vacinacao",
+   "nome": "Vacinação e rede de frio",
+   "comprometimento": "serviços",
+   "sistema": "SI-PNI",
+   "periodicidade": "mensal",
+   "fonte_aberta": "doses aplicadas no portal de dados abertos do Ministério; a rede de frio (perda de vacinas por falta de energia) não tem série pública localizada",
+   "status_coleta": "candidato",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 17"
+   }
+  },
+  {
+   "id": "servicos_suspensos",
+   "nome": "Serviços interrompidos: unidades sem água ou insumos, diálise, oxigênio, cirurgias e partos",
+   "comprometimento": "serviços",
+   "sistema": "sem sistema público",
+   "periodicidade": "evento",
+   "fonte_aberta": "não localizamos série pública até o corte",
+   "status_coleta": "nao_publicado",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 17"
+   }
+  },
+  {
+   "id": "saude_trabalhador",
+   "nome": "Saúde dos trabalhadores afetados",
+   "comprometimento": "serviços",
+   "sistema": "SINAN (agravos relacionados ao trabalho)",
+   "periodicidade": "mensal",
+   "fonte_aberta": "SINAN em .dbc no FTP do DATASUS; nenhum coletor escrito",
+   "status_coleta": "candidato",
+   "origem": {
+    "plano": "ms_plano_seca_2026",
+    "pagina": "Quadro 2, p. 17"
+   }
   }
  ],
  "_vocabulario_status": {
-  "coletado": "há coletor e o arquivo declarado existe em disco",
+  "coletado": "há coletor, o arquivo declarado existe em disco e a série tem dado dentro do ciclo (de 29/06/2026 em diante)",
   "candidato": "fonte existe em formato legível por máquina; coletor ainda não escrito",
   "nao_coletado": "há coletor, e a fonte falhou ou não respondeu — lacuna declarada",
   "nao_coletavel_por_maquina": "a fonte pública existe só como consulta interativa (TabNet) ou atrás de autenticação; não há arquivo nem API aberta para ler",
-  "fonte_desatualizada": "a fonte é legível por máquina, mas parou de publicar dado corrente"
+  "fonte_desatualizada": "a fonte é legível por máquina, mas parou de publicar dado corrente",
+  "nao_publicado": "a fonte não publica o dado em forma pública (D4 do handover de 03/12/2026)"
  },
  "abertura_saude_fontes": {
   "_governanca": "Fonte nomeada de cada mecanismo do 1º parágrafo da abertura da Saúde (HANDOVER_SAUDE_PAGINA §1.1), lida pela máquina em 17/10/2026 (runner, válvula coleta-dia/2026-10-17-sonda-sus). Mecanismo sem fonte localizada sai da frase; a divergência fica registrada aqui.",

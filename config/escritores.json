@@ -311,6 +311,18 @@
    "escritor": "noturno_desfechos.yml",
    "por_que": "Indicadores dos estágios dos planos de saúde (handover da central de 03/12/2026): escrito só por `gerar_gatilhos.py`, no fim do elo dos desfechos, depois do dado que ele lê; definições em `config/gatilhos_planos.json`. Nenhuma página o lê (portão `prioridade`)."
   },
+  "data/saude_desfechos/pele_olhos.json": {
+   "escritor": "noturno_desfechos.yml",
+   "por_que": "Desfecho do SUS (leva 4 do handover de saúde, 03/12/2026): escrito só por `coletar_sisab.py --desfecho pele_olhos`, pela função comum `desfechos_sus.gravar_desfecho`; nenhuma página o lê (a seção de desfechos tem lista fixa)."
+  },
+  "data/saude_desfechos/tb_continuidade.json": {
+   "escritor": "noturno_desfechos.yml",
+   "por_que": "Desfecho do SUS, tuberculose, abandono de tratamento (SINAN-TB) (leva 4 do handover de saúde, 03/12/2026): escrito só por `coletar_datasus_dbc.py --desfecho tb_continuidade`, pela função comum `desfechos_sus.gravar_desfecho`; nenhuma página o lê."
+  },
+  "data/saude_desfechos/dtha.json": {
+   "escritor": "noturno_desfechos.yml",
+   "por_que": "Desfecho do SUS, surtos de DTHA (SINAN, ficha de surto) (leva 4 do handover de saúde, 03/12/2026): escrito só por `coletar_datasus_dbc.py --desfecho dtha`, pela função comum `desfechos_sus.gravar_desfecho`; nenhuma página o lê."
+  },
   "data/saude_desfechos/alertas_saude.json": {
    "escritor": "noturno_saude.yml",
    "por_que": "Alertas, informes e COEs do Ministério da Saúde pela listagem pública (leva 2 do handover de saúde, 03/12/2026): escrito só por `coletar_alertas_saude.py`; eventos só crescem, consulta do dia por fonte. Nenhuma página o lê (portão `prioridade`)."

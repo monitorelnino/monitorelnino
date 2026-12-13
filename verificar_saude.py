@@ -23,6 +23,21 @@ CONSIST = {"COBRE", "PARCIAL", "DIFERE", "SEM", "NEUTRO"}
 PREDITIVAS = re.compile(r"\b(prevemos|projetamos|estimamos|acreditamos que (?:haver|vai)|vai haver|haverá surto|epidemia (?:vai|deve))\b", re.I)
 
 
+def estado_da_serie(p) -> str:
+    """ausente, lacuna (só lacuna declarada), antes_do_ciclo ou no_ciclo, pela maior chave AAAA-NN do arquivo, em qualquer nível;
+    a série é semanal se alguma chave passa de 12. O ciclo começa em 29/06/2026 (mês 07, semana 27)."""
+    c = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+    if not c or (c.get("lacuna") and not c.get("serie")):
+        return "lacuna" if c else "ausente"
+    chaves, pilha = set(), [c]
+    while pilha:
+        x = pilha.pop()
+        chaves |= {k for k in x if re.fullmatch(r"20\d\d-\d\d", k)} if isinstance(x, dict) else set()
+        pilha += list(x.values()) if isinstance(x, dict) else x if isinstance(x, list) else []
+    semanal = any(int(k[5:]) > 12 for k in chaves)
+    return "no_ciclo" if chaves and max(chaves) >= ("2026-27" if semanal else "2026-07") else "antes_do_ciclo"
+
+
 def checar(html: str, suf: dict, ssin: dict, sfed: dict, motor: str, indice: dict, atos: dict) -> list:
     erros = []
     # (a) crédito por figura: cada cartão com svg/canvas precisa de chamada fonteFigura(id)
@@ -109,36 +124,17 @@ def checar(html: str, suf: dict, ssin: dict, sfed: dict, motor: str, indice: dic
         if (_sd / "catalogo.json").exists():
             for d in json.load(open(_sd / "catalogo.json", encoding="utf-8")).get("desfechos", []):
                 if not (d.get("id") and d.get("sistema") and d.get("periodicidade") and d.get("status_coleta")): erros.append(f"(o) catálogo: desfecho incompleto {d.get('id')}")
-                # 29/09/2026 (bloco 4): "coletado" tem de ter arquivo em disco. O catálogo declarava
-                # `srag` como coletado desde 09/09 com `srag_serie.json` inexistente — a fonte havia
-                # caído (o repositório do InfoGripe passou a exigir login) e a declaração ficou para
-                # trás. Estado de coleta que não olha o dado é promessa, não registro.
+                # O status sai do disco e da data do dado (29/09 e 02/10/2026; leva 4 do handover de saúde, 03/12/2026): desfecho
+                # com rota ou "coletado" declara o arquivo; "coletado" exige série em disco com dado no ciclo; série no ciclo que o
+                # catálogo não chama de coletada, ou parada antes dele e não chamada de `fonte_desatualizada`, reprova.
+                _i, _st, _estado = d.get("id"), d.get("status_coleta"), estado_da_serie(_sd / d.get("arquivo", "-"))
+                if ((d.get("rota") or {}).get("coletor") or _st == "coletado") and not d.get("arquivo"):
+                    erros.append(f"(o) catálogo: {_i} tem rota ou diz 'coletado' e não declara o arquivo")
                 if d.get("arquivo"):
-                    _alvo = _sd / d["arquivo"]
-                    _existe = _alvo.exists()
-                    # 02/10/2026: arquivo em disco pode guardar SÉRIE ou LACUNA DECLARADA. O de
-                    # síndrome gripal guarda lacuna (`serie: []` com o motivo medido: API 401,
-                    # CSV 403), e chamá-lo de "coletado" diria que temos a série — temos a prova
-                    # de que a fonte recusou, que é outra coisa. O portão passa a olhar o
-                    # conteúdo, e continua cobrando as duas direções.
-                    _so_lacuna = False
-                    if _existe:
-                        try:
-                            _conteudo = json.loads(_alvo.read_text(encoding="utf-8"))
-                            _serie = _conteudo.get("serie")
-                            _so_lacuna = bool(_conteudo.get("lacuna")) and not _serie
-                        except Exception:  # noqa: BLE001 — arquivo ilegível cai no caso de sempre
-                            _so_lacuna = False
-                    if d.get("status_coleta") == "coletado" and not _existe:
-                        erros.append(f"(o) catálogo: {d.get('id')} diz 'coletado' e "
-                                     f"data/saude_desfechos/{d['arquivo']} não existe")
-                    if d.get("status_coleta") == "coletado" and _so_lacuna:
-                        erros.append(f"(o) catálogo: {d.get('id')} diz 'coletado' e "
-                                     f"data/saude_desfechos/{d['arquivo']} guarda lacuna "
-                                     f"declarada, não série")
-                    if d.get("status_coleta") != "coletado" and _existe and not _so_lacuna:
-                        erros.append(f"(o) catálogo: {d.get('id')} tem "
-                                     f"data/saude_desfechos/{d['arquivo']} em disco e não diz 'coletado'")
+                    _certo = {"no_ciclo": "coletado", "antes_do_ciclo": "fonte_desatualizada"}.get(_estado)
+                    if (_st == "coletado" and _estado in ("ausente", "lacuna")) or (_certo and _st != _certo):
+                        erros.append(f"(o) catálogo: {_i} diz {_st!r} e data/saude_desfechos/{d['arquivo']} está "
+                                     f"{_estado.replace('_', ' ')}" + (f": diga {_certo!r}" if _certo else ""))
         if (_sd / "instrumentos.json").exists():
             for i in json.load(open(_sd / "instrumentos.json", encoding="utf-8")).get("federais", []):
                 if str(i.get("status", "")).startswith("localizado e lido") and not (i.get("url") and i.get("lido_em")): erros.append(f"(o) instrumento lido sem url/data: {i.get('id')}")
@@ -227,6 +223,12 @@ def autoteste() -> int:
     for nome, fn in casos.items():
         ok = bool(fn()); print(("  ✓ " if ok else "  ✗ ") + f"negativo acusado: {nome}"); falhas += (not ok)
     # O positivo que segura as duas grafias do crédito: sem ele, tirar o alias passaria calado.
+    import tempfile
+    with tempfile.TemporaryDirectory() as t:   # estado da série: mês e semana do ciclo, série parada antes dele, lacuna
+        arq = {n: (pathlib.Path(t) / n, pathlib.Path(t, n).write_text(json.dumps(c), newline="\n")) for n, c in {"m": {"serie": {"BA": {"2026-07": 1}}},
+               "s": {"uf": {"2026-26": 1, "2026-13": 1}}, "v": {"serie": {"BA": {"2026-05": 1}}}, "l": {"lacuna": "x", "serie": []}}.items()}
+        ok = [estado_da_serie(arq[n][0]) for n in "msvl"] == ["no_ciclo", "antes_do_ciclo", "antes_do_ciclo", "lacuna"]
+    print(("  ✓ " if ok else "  ✗ ") + "estado da série pelo disco e pela data"); falhas += (not ok)
     real = not checar(html, suf, ssin, sfed, motor, idx, atos)
     print(("  ✓ " if real else "  ✗ ") + "a página real não é acusada"); falhas += (not real)
     return 1 if falhas else 0

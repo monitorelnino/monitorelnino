@@ -33,7 +33,10 @@ jobs:
       comandos: |
         coletar_datasus_dbc.py --desfecho leptospirose
         coletar_datasus_dbc.py --desfecho malaria
+        coletar_datasus_dbc.py --desfecho tb_continuidade
+        coletar_datasus_dbc.py --desfecho dtha
         coletar_sisab.py --desfecho diarreias
+        coletar_sisab.py --desfecho pele_olhos
         desfechos_sus.py --derivar
         coletar_obitos.py
         coletar_sim.py --orcamento 600

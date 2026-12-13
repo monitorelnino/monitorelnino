@@ -188,7 +188,8 @@ def carregar_fila():
         "itens": []})
 
 
-def registrar(fila: dict, achados: list) -> list:
+def registrar(fila: dict, achados: list, status: str = "pendente_confirmacao_documento") -> list:
+    """Põe na fila os achados inéditos (pela identidade da pista), com as três travas de campo. Também o usa sondar_paineis."""
     vistos = {i["hash"] for i in fila["itens"]}
     ineditos = []
     for a in achados:
@@ -197,8 +198,8 @@ def registrar(fila: dict, achados: list) -> list:
             continue
         a["documento_oficial_confirmado"] = None
         a["promovivel"] = False
-        a["status"] = "pendente_confirmacao_documento"
-        a["descoberto_em"] = time.strftime("%Y-%m-%d")
+        a["status"] = status
+        a["descoberto_em"] = hoje_editorial().isoformat()   # a data da redação, não a do executor
         fila["itens"].append(a)
         vistos.add(a["hash"])
         ineditos.append(a)

@@ -150,20 +150,17 @@ def precisa_reprocessar(anterior: dict, hash_novo: str, hoje, dias=DIAS_ENTRE_CO
     return (hoje - antes).days >= dias
 
 
-def fundir(anterior: dict, registros: list) -> dict:
-    """Junta os registros do Semiárido ao arquivo, sem apagar o que os outros coletores gravaram.
-
-    O arquivo é de três famílias — Casa Civil, Sudene e MMA — e cada coletor escreve só a sua
-    chave. Um coletor que reescrevesse o arquivo inteiro apagaria as outras duas na primeira
-    rodada em que corresse sozinho. Função pura."""
+def fundir(anterior: dict, registros: list, campos=("semiarido",)) -> dict:
+    """Junta os registros de uma lista federal ao arquivo, sem apagar o que os outros coletores gravaram (Semiárido aqui;
+    o MMA usa esta com os seus `campos`). O arquivo é de três famílias — Casa Civil, Sudene e MMA — e cada coletor escreve
+    só a sua chave. Quem saiu da lista fica com os campos falsos: sair de uma lista é informação, e quem sumisse do
+    arquivo apareceria como nunca listado. Função pura."""
     fora = dict(anterior or {})
     municipios = dict(fora.get("municipios") or {})
     novos = {r["codigo_ibge"] for r in registros}
     for codigo, registro in list(municipios.items()):
-        if codigo not in novos and registro.get("semiarido"):
-            registro = dict(registro)
-            registro["semiarido"] = False          # saiu da delimitação: registra, não some
-            municipios[codigo] = registro
+        if codigo not in novos and any(registro.get(c) for c in campos):
+            municipios[codigo] = {**registro, **{c: False for c in campos}}
     for r in registros:
         atual = dict(municipios.get(r["codigo_ibge"]) or {})
         atual.update(r)
